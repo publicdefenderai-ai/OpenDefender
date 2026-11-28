@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(617);
+  expect(charges).toHaveLength(626);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -287,4 +287,13 @@ test("Texas roadway duties preserve specific fines and conditional duties",async
  expect(charges.find(c=>c.id==="tx-trc-504-945-number-color-one-prior")?.maxPenalty).toContain("maximum fine of $600");
  expect(charges.find(c=>c.id==="tx-trc-545-421-imminent-danger")?.maxPenalty).toMatch(/^Class A/);
  expect(charges.find(c=>c.id==="tx-trc-550-025-license-under-200")?.description).toContain("ONLY IF REQUESTED AND AVAILABLE");
+});
+
+
+test("Texas supervision and obstruction scopes require exact conduct and status",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-supervision-obstruction.json","utf8"));
+ expect(batch).toHaveLength(10);expect(charges.some(c=>c.id==="tx-accessory-after-the-fact")).toBe(false);expect(charges.some(c=>c.id==="tx-forgery")).toBe(false);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-38-05-warn-ordinary")?.maxPenalty).toMatch(/^Class A/);expect(charges.find(c=>c.id==="tx-pc-38-14-attempt")?.maxPenalty).toMatch(/^State jail/);
+ expect(charges.find(c=>c.id==="tx-pc-38-112-super-intensive")?.description).toContain("not merely on ordinary parole");
 });

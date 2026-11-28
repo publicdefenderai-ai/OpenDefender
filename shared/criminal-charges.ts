@@ -1,5 +1,5 @@
 import { NEW_YORK_PLACEHOLDER_HOLD_IDS } from './new-york-placeholder-hold';
-import { texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedRecords } from "./texas-reviewed";
+import { texasHeldHinderingId, texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedRecords } from "./texas-reviewed";
 import { texasDwiRecords } from "./texas-dwi";
 import { floridaRemainingChargeText, floridaRemainingDisplayName } from "./florida-legacy-remaining";
 import { floridaSexualChargeText, floridaSexualDisplayName } from "./florida-legacy-sexual";
@@ -94874,7 +94874,7 @@ for (const group of ["Violent Crimes", "Sexual Offenses"]) {
   chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
 }
 for (const group of ["Public Order"]) {
-  const ids = texasReviewedRecords.filter(row => ["37.08", "37.10", "38.10", "42.01", "42.03", "42.12", "42.07", "42.072", "33.07", "42.09", "42.091", "42.092"].includes(row.references[0].section)).map(row => row.id);
+  const ids = texasReviewedRecords.filter(row => ["37.08", "37.10", "38.05", "38.112", "38.14", "38.10", "42.01", "42.03", "42.12", "42.07", "42.072", "33.07", "42.09", "42.091", "42.092"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
 }
 for (const group of ["Weapons", "Public Order"]) {
@@ -94926,7 +94926,7 @@ function withAuthorityDisplayName(charge: CriminalCharge): CriminalCharge {
 export function getChargeById(id: string): CriminalCharge | undefined {
   const normalizedId = normalizeChargeId(id);
   if (
-    normalizedId === texasHeldDisorderlyId || normalizedId === texasHeldThreatId || normalizedId === texasHeldOfficerId || texasHeldFraudIds.has(normalizedId) || normalizedId === texasHeldRoadId || texasHeldDeliveryIds.has(normalizedId) || normalizedId === texasHeldCarryId || normalizedId === texasHeldTheftId ||
+    normalizedId === texasHeldHinderingId || normalizedId === texasHeldDisorderlyId || normalizedId === texasHeldThreatId || normalizedId === texasHeldOfficerId || texasHeldFraudIds.has(normalizedId) || normalizedId === texasHeldRoadId || texasHeldDeliveryIds.has(normalizedId) || normalizedId === texasHeldCarryId || normalizedId === texasHeldTheftId ||
     NY_CHARGE_IDS_REQUIRING_RESELECTION.has(normalizedId) ||
     OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(normalizedId)
   ) return undefined;

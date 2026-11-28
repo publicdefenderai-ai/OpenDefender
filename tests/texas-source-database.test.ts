@@ -35,15 +35,15 @@ describe("Texas authority manifest", () => {
 
     expect(manifest.catalogRecords).toHaveLength(txCount);
     expect(new Set(manifest.catalogRecords.map((record) => record.chargeId)).size).toBe(txCount);
-    expect(seed.sources).toHaveLength(310);
-    expect(seed.snapshots).toHaveLength(7757);
-    expect(seed.links).toHaveLength(7757);
-    expect(seed.selectableChargeIds).toHaveLength(617);
+    expect(seed.sources).toHaveLength(317);
+    expect(seed.snapshots).toHaveLength(7886);
+    expect(seed.links).toHaveLength(7886);
+    expect(seed.selectableChargeIds).toHaveLength(626);
     expect(seed.selectableChargeIds).toContain("tx-aggravated-assault");
     expect(seed.selectableChargeIds).not.toContain("tx-bank-robbery");
     expect(seed.selectableChargeIds).not.toContain("tx-wire-fraud");
     expect(manifest.catalogRecords.filter((record) =>
-      record.disposition === "require_exact_reselection")).toHaveLength(78);
+      record.disposition === "require_exact_reselection")).toHaveLength(79);
   });
 
   it("stores TCSS text, hashes, currentness evidence, and official source identity", () => {

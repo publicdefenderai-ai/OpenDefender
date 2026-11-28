@@ -1,0 +1,40 @@
+{
+  "source": "https://www.dps.texas.gov/administration/crime_records/pages/aareststatsoffense26.xlsx",
+  "sha256": "779a075cbb9e423f75330cda4fe9d89585c0b28fe41c5b577cd50161309b9483",
+  "workbookAsOf": "As of 01-13-2026 4:24PM",
+  "year": 2025,
+  "statewideAdult": 831210,
+  "statewideJuvenile": 44782,
+  "eligibleCodes": 2378,
+  "excludedCodes": 57,
+  "excludedAdult": 71549,
+  "rows": [
+    {
+      "rank": 167,
+      "code": "48990010",
+      "label": "HINDER APPREHENSION OR PROSECUTION KNOWN FELON",
+      "law": "PC",
+      "citation": "38.05(d)",
+      "adult": 359,
+      "juvenile": 2
+    },
+    {
+      "rank": 169,
+      "code": "50990056",
+      "label": "TAMPER W/ELECTRONIC MONITORING DEVICE",
+      "law": "PC",
+      "citation": "38.112(b)",
+      "adult": 355,
+      "juvenile": 31
+    },
+    {
+      "rank": 194,
+      "code": "52030022",
+      "label": "ATTEMPT TO TAKE WEAPON FROM AN OFFICER",
+      "law": "PC",
+      "citation": "38.14",
+      "adult": 268,
+      "juvenile": 11
+    }
+  ]
+}

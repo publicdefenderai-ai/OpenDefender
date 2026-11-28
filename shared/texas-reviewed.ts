@@ -1,3 +1,4 @@
+import supervisionObstruction from "./texas-supervision-obstruction.json";
 import roadwayDuties from "./texas-roadway-duties.json";
 import serviceForgery from "./texas-service-forgery.json";
 import disorderlyClassC from "./texas-disorderly-class-c.json";
@@ -42,6 +43,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...supervisionObstruction,
   ...roadwayDuties,
   ...serviceForgery,
   ...disorderlyClassC,
@@ -155,7 +157,14 @@ export function isTexasAmbiguousDisorderly(charge: TexasSavedSelection, jurisdic
     (/^(?:(?:Tex\.\s*)?Penal Code\s*)?(?:§\s*)?42\.01(?:$|\()/.test(charge.code?.trim() ?? "") || /^disorderly conduct$/i.test(charge.name.trim()));
 }
 
+export const texasHeldHinderingId = "tx-accessory-after-the-fact";
+export function isTexasAmbiguousHindering(charge: TexasSavedSelection, jurisdiction?: string) {
+  if (charge.id) return charge.id === texasHeldHinderingId;
+  return /^(TX|Texas)$/i.test(jurisdiction ?? "") &&
+    (/^(?:(?:Tex\.\s*)?Penal Code\s*)?(?:§\s*)?38\.05(?:$|\()/.test(charge.code?.trim() ?? "") || /^(?:accessory after the fact|hindering apprehension(?: or prosecution)?)$/i.test(charge.name.trim()));
+}
+
 export function needsTexasChargeReselection(charge: TexasSavedSelection, jurisdiction?: string) {
-  return isTexasAmbiguousDisorderly(charge, jurisdiction) || isTexasAmbiguousThreat(charge, jurisdiction) || isTexasAmbiguousOfficerAssault(charge, jurisdiction) || isTexasAmbiguousFraud(charge, jurisdiction) || isTexasAmbiguousCollision(charge, jurisdiction) || isTexasAmbiguousDelivery(charge, jurisdiction) || isTexasHeldTheftSelection(charge, jurisdiction) || isTexasHeldCarrySelection(charge, jurisdiction) ||
+  return isTexasAmbiguousHindering(charge, jurisdiction) || isTexasAmbiguousDisorderly(charge, jurisdiction) || isTexasAmbiguousThreat(charge, jurisdiction) || isTexasAmbiguousOfficerAssault(charge, jurisdiction) || isTexasAmbiguousFraud(charge, jurisdiction) || isTexasAmbiguousCollision(charge, jurisdiction) || isTexasAmbiguousDelivery(charge, jurisdiction) || isTexasHeldTheftSelection(charge, jurisdiction) || isTexasHeldCarrySelection(charge, jurisdiction) ||
     isTexasAmbiguousVehicleBurglary(charge, jurisdiction);
 }
