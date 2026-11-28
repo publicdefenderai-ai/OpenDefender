@@ -1,0 +1,908 @@
+[
+  {
+    "id": "tx-pc-38-05-harbor-ordinary",
+    "name": "Hindering apprehension: harboring (ordinary)",
+    "officialTitle": "HINDERING APPREHENSION OR PROSECUTION.",
+    "category": "misdemeanor",
+    "code": "38.05(a)(1)",
+    "citation": "Tex. Penal Code § 38.05(a)(1)",
+    "conduct": "Acting with intent to hinder another person’s arrest, prosecution, conviction or punishment for an offense; a child’s arrest, detention, adjudication or disposition for delinquent conduct violating state penal law; or another person’s arrest under a warrant or capias. Harboring or concealing the other person. This choice does not include the additional actual felony-status and knowledge findings required by (d). Mere association, family relationship or assistance without the specified intent does not establish this offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying enhancement findings require separate analysis; none is presumed. H.B.8 (2007) separated the existing felony rule into (d) and expressly included registration offenses; it did not first create the felony grade. Its changed law applies from September 1, 2007, with earlier law retained if any offense element predates that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-05-harbor-known-felony",
+    "name": "Hindering apprehension: harboring (known felony status)",
+    "officialTitle": "HINDERING APPREHENSION OR PROSECUTION.",
+    "category": "felony",
+    "code": "38.05(a)(1)",
+    "citation": "Tex. Penal Code § 38.05(a)(1)",
+    "conduct": "Acting with intent to hinder another person’s arrest, prosecution, conviction or punishment for an offense; a child’s arrest, detention, adjudication or disposition for delinquent conduct violating state penal law; or another person’s arrest under a warrant or capias. Harboring or concealing the other person. The person assisted must actually have the qualifying status: under arrest for, charged with or convicted of a felony; or in custody/detention for, alleged by petition to have engaged in, or adjudicated for felony-grade delinquent conduct. The actor must KNOW that qualifying felony status. A suspicion, accusation alone outside these statuses, or the actor’s own felony history does not substitute for these findings. Registration offenses under art.62.102 can qualify but this is not itself a registration-duty offense.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. H.B.8 (2007) separated the existing felony rule into (d) and expressly included registration offenses; it did not first create the felony grade. Its changed law applies from September 1, 2007, with earlier law retained if any offense element predates that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "48990010"
+  },
+  {
+    "id": "tx-pc-38-05-means-ordinary",
+    "name": "Hindering apprehension: means of avoidance or escape (ordinary)",
+    "officialTitle": "HINDERING APPREHENSION OR PROSECUTION.",
+    "category": "misdemeanor",
+    "code": "38.05(a)(2)",
+    "citation": "Tex. Penal Code § 38.05(a)(2)",
+    "conduct": "Acting with intent to hinder another person’s arrest, prosecution, conviction or punishment for an offense; a child’s arrest, detention, adjudication or disposition for delinquent conduct violating state penal law; or another person’s arrest under a warrant or capias. Providing or aiding provision of a means to avoid arrest or effect escape. This choice does not include the additional actual felony-status and knowledge findings required by (d). Mere association, family relationship or assistance without the specified intent does not establish this offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying enhancement findings require separate analysis; none is presumed. H.B.8 (2007) separated the existing felony rule into (d) and expressly included registration offenses; it did not first create the felony grade. Its changed law applies from September 1, 2007, with earlier law retained if any offense element predates that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-05-means-known-felony",
+    "name": "Hindering apprehension: means of avoidance or escape (known felony status)",
+    "officialTitle": "HINDERING APPREHENSION OR PROSECUTION.",
+    "category": "felony",
+    "code": "38.05(a)(2)",
+    "citation": "Tex. Penal Code § 38.05(a)(2)",
+    "conduct": "Acting with intent to hinder another person’s arrest, prosecution, conviction or punishment for an offense; a child’s arrest, detention, adjudication or disposition for delinquent conduct violating state penal law; or another person’s arrest under a warrant or capias. Providing or aiding provision of a means to avoid arrest or effect escape. The person assisted must actually have the qualifying status: under arrest for, charged with or convicted of a felony; or in custody/detention for, alleged by petition to have engaged in, or adjudicated for felony-grade delinquent conduct. The actor must KNOW that qualifying felony status. A suspicion, accusation alone outside these statuses, or the actor’s own felony history does not substitute for these findings. Registration offenses under art.62.102 can qualify but this is not itself a registration-duty offense.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. H.B.8 (2007) separated the existing felony rule into (d) and expressly included registration offenses; it did not first create the felony grade. Its changed law applies from September 1, 2007, with earlier law retained if any offense element predates that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "48990010"
+  },
+  {
+    "id": "tx-pc-38-05-warn-ordinary",
+    "name": "Hindering apprehension: warning (ordinary)",
+    "officialTitle": "HINDERING APPREHENSION OR PROSECUTION.",
+    "category": "misdemeanor",
+    "code": "38.05(a)(3)",
+    "citation": "Tex. Penal Code § 38.05(a)(3)",
+    "conduct": "Acting with intent to hinder another person’s arrest, prosecution, conviction or punishment for an offense; a child’s arrest, detention, adjudication or disposition for delinquent conduct violating state penal law; or another person’s arrest under a warrant or capias. Warning the other person of impending discovery or apprehension. A warning connected with an effort to bring the person into compliance with the law is a statutory defense under (b), not automatically criminal assistance. This choice does not include the additional actual felony-status and knowledge findings required by (d). Mere association, family relationship or assistance without the specified intent does not establish this offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying enhancement findings require separate analysis; none is presumed. H.B.8 (2007) separated the existing felony rule into (d) and expressly included registration offenses; it did not first create the felony grade. Its changed law applies from September 1, 2007, with earlier law retained if any offense element predates that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-05-warn-known-felony",
+    "name": "Hindering apprehension: warning (known felony status)",
+    "officialTitle": "HINDERING APPREHENSION OR PROSECUTION.",
+    "category": "felony",
+    "code": "38.05(a)(3)",
+    "citation": "Tex. Penal Code § 38.05(a)(3)",
+    "conduct": "Acting with intent to hinder another person’s arrest, prosecution, conviction or punishment for an offense; a child’s arrest, detention, adjudication or disposition for delinquent conduct violating state penal law; or another person’s arrest under a warrant or capias. Warning the other person of impending discovery or apprehension. A warning connected with an effort to bring the person into compliance with the law is a statutory defense under (b), not automatically criminal assistance. The person assisted must actually have the qualifying status: under arrest for, charged with or convicted of a felony; or in custody/detention for, alleged by petition to have engaged in, or adjudicated for felony-grade delinquent conduct. The actor must KNOW that qualifying felony status. A suspicion, accusation alone outside these statuses, or the actor’s own felony history does not substitute for these findings. Registration offenses under art.62.102 can qualify but this is not itself a registration-duty offense.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. H.B.8 (2007) separated the existing felony rule into (d) and expressly included registration offenses; it did not first create the felony grade. Its changed law applies from September 1, 2007, with earlier law retained if any offense element predates that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.05",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "48990010"
+  },
+  {
+    "id": "tx-pc-38-112-ordinary",
+    "name": "Electronic monitoring interference (ordinary)",
+    "officialTitle": "TAMPERING WITH ELECTRONIC MONITORING DEVICE.",
+    "category": "felony",
+    "code": "38.112(a)",
+    "citation": "Tex. Penal Code § 38.112(a)",
+    "conduct": "A person REQUIRED to submit to electronic location monitoring under art.42.035 or as a condition of community supervision, parole, mandatory supervision or bail KNOWINGLY removes or disables the tracking device they must wear, or causes, conspires or cooperates with another to remove or disable it. Mere technical failure, an accidental loss of signal, or any breach of a supervision condition is not automatically this offense. Section (c) excludes removal or disabling by a health care provider as defined in Health and Safety Code §161.201 due to MEDICAL NECESSITY; both qualifications matter. This choice excludes the special §508.317(d) super-intensive program finding.",
+    "penalty": "State jail felony: ordinarily 180 days to two years in a state jail and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. S.B.1004 created this offense effective September 1, 2023; this provision is not retroactively applied to earlier conduct. For conduct while on parole or mandatory supervision, art.42.08(b-1) permits concurrent sentencing or, after revocation, a consecutive sentence; stacking is not automatic.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.112",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.112",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.112",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.035",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.08",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.317",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "161.201",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "50990056"
+  },
+  {
+    "id": "tx-pc-38-112-super-intensive",
+    "name": "Electronic monitoring interference (super-intensive supervision)",
+    "officialTitle": "TAMPERING WITH ELECTRONIC MONITORING DEVICE.",
+    "category": "felony",
+    "code": "38.112(a)",
+    "citation": "Tex. Penal Code § 38.112(a)",
+    "conduct": "A person REQUIRED to submit to electronic location monitoring under art.42.035 or as a condition of community supervision, parole, mandatory supervision or bail KNOWINGLY removes or disables the tracking device they must wear, or causes, conspires or cooperates with another to remove or disable it. Mere technical failure, an accidental loss of signal, or any breach of a supervision condition is not automatically this offense. Section (c) excludes removal or disabling by a health care provider as defined in Health and Safety Code §161.201 due to MEDICAL NECESSITY; both qualifications matter. The person must be IN the super-intensive supervision program described by Government Code §508.317(d), not merely on ordinary parole or wearing a monitor.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. S.B.1004 created this offense effective September 1, 2023; this provision is not retroactively applied to earlier conduct. For conduct while on parole or mandatory supervision, art.42.08(b-1) permits concurrent sentencing or, after revocation, a consecutive sentence; stacking is not automatic.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.112",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.112",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.112",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.035",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.08",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.317",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "161.201",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "50990056"
+  },
+  {
+    "id": "tx-pc-38-14-take",
+    "name": "Taking an officer’s listed weapon",
+    "officialTitle": "TAKING OR ATTEMPTING TO TAKE WEAPON FROM PEACE OFFICER, FEDERAL SPECIAL INVESTIGATOR, EMPLOYEE OR OFFICIAL OF CORRECTIONAL FACILITY, PAROLE OFFICER, COMMUNITY SUPERVISION AND CORRECTIONS DEPARTMENT OFFICER, OR COMMISSIONED SECURITY OFFICER.",
+    "category": "felony",
+    "code": "38.14(b)",
+    "citation": "Tex. Penal Code § 38.14(b)",
+    "conduct": "Intentionally or knowingly and WITH FORCE taking that protected person’s firearm, nightstick, stun gun or personal-protection chemical dispensing device from a peace officer, federal special investigator, correctional-facility employee or official, parole officer, community-supervision-and-corrections-department officer, or COMMISSIONED security officer. It does not cover every employee or private guard merely by job label. The firearm definition is §46.01; a stun gun here propels wired darts/projectiles delivering an incapacitating electrical pulse; the commissioned-security definition is §1702.002(5). A distinctive uniform/badge or self-identification supports the statutory presumption of knowledge of the specified status; under §2.05 it is a permissive inference, not a substitute for proving the remaining elements. Section (d) provides a defense when the protected person was using force against the defendant or another EXCEEDING the amount permitted by law. The defense is not erased merely because the target is an officer. This completed-taking scope uses (e)(1).",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. S.B.1754 removed the former additional intention-to-harm element effective September 1, 2019. If ANY element occurred earlier, the Act preserves earlier law, including that element; current wording is not applied retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1702.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.31",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "2A.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-14-attempt",
+    "name": "Attempting to take an officer’s listed weapon",
+    "officialTitle": "TAKING OR ATTEMPTING TO TAKE WEAPON FROM PEACE OFFICER, FEDERAL SPECIAL INVESTIGATOR, EMPLOYEE OR OFFICIAL OF CORRECTIONAL FACILITY, PAROLE OFFICER, COMMUNITY SUPERVISION AND CORRECTIONS DEPARTMENT OFFICER, OR COMMISSIONED SECURITY OFFICER.",
+    "category": "felony",
+    "code": "38.14(b)",
+    "citation": "Tex. Penal Code § 38.14(b)",
+    "conduct": "Intentionally or knowingly and WITH FORCE attempting to take that protected person’s firearm, nightstick, stun gun or personal-protection chemical dispensing device from a peace officer, federal special investigator, correctional-facility employee or official, parole officer, community-supervision-and-corrections-department officer, or COMMISSIONED security officer. It does not cover every employee or private guard merely by job label. The firearm definition is §46.01; a stun gun here propels wired darts/projectiles delivering an incapacitating electrical pulse; the commissioned-security definition is §1702.002(5). A distinctive uniform/badge or self-identification supports the statutory presumption of knowledge of the specified status; under §2.05 it is a permissive inference, not a substitute for proving the remaining elements. Section (d) provides a defense when the protected person was using force against the defendant or another EXCEEDING the amount permitted by law. The defense is not erased merely because the target is an officer. This attempt is expressly punished under (e)(2); do not apply a further generic attempt-grade reduction.",
+    "penalty": "State jail felony: ordinarily 180 days to two years in a state jail and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. S.B.1754 removed the former additional intention-to-harm element effective September 1, 2019. If ANY element occurred earlier, the Act preserves earlier law, including that element; current wording is not applied retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.14",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1702.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.31",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "2A.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ],
+    "dpsCode": "52030022"
+  }
+]

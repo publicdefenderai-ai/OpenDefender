@@ -1,4 +1,4 @@
-import { texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasReviewedById, texasReviewedUrl } from "@shared/texas-reviewed";
+import { texasHeldHinderingId, texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasReviewedById, texasReviewedUrl } from "@shared/texas-reviewed";
 import { texasReviewedTextHashes } from "./texas-reviewed-hashes";
 import { createHash } from "node:crypto";
 import { criminalCharges, type CriminalCharge } from "@shared/criminal-charges";
@@ -238,7 +238,7 @@ function provisionFromDocument(
 }
 
 export function texasReferencesForCharge(charge: CriminalCharge) {
-  if (charge.id === texasHeldDisorderlyId || charge.id === texasHeldThreatId || charge.id === texasHeldOfficerId || texasHeldFraudIds.has(charge.id) || charge.id === texasHeldRoadId || charge.id === texasHeldCarryId || texasHeldDeliveryIds.has(charge.id)) return [];
+  if (charge.id === texasHeldHinderingId || charge.id === texasHeldDisorderlyId || charge.id === texasHeldThreatId || charge.id === texasHeldOfficerId || texasHeldFraudIds.has(charge.id) || charge.id === texasHeldRoadId || charge.id === texasHeldCarryId || texasHeldDeliveryIds.has(charge.id)) return [];
   const reviewed = texasReviewedById.get(charge.id);
   if (reviewed) return reviewed.references;
   return parseTexasCitation(CHARGE_CITATIONS[charge.id]?.citation ?? "").map((ref, i) => ({
@@ -261,7 +261,7 @@ export function buildTexasManifestRecord(
       catalogCode: charge.code,
       catalogCategory: charge.category,
       disposition: "require_exact_reselection",
-      dispositionReason: error ?? (charge.id === texasHeldDisorderlyId ? "The section-wide disorderly-conduct identity requires selection of the applicable reviewed conduct and grading branch; no automatic successor is assigned." : charge.id === texasHeldThreatId ? "The section-wide terroristic-threat identity requires selection of its intent and grading branch." : charge.id === texasHeldOfficerId ? "The legacy officer-assault identity requires selection of the applicable role, conduct and grade." : texasHeldFraudIds.has(charge.id) ? "The generic fraud identity requires selection of its conduct and quantity/grade branch." : charge.id === texasHeldRoadId ? "The generic collision identity requires selection of the applicable duty and injury/damage grade." : texasHeldDeliveryIds.has(charge.id) ? "The section-wide drug identity requires selection of the applicable substance group and weight branch." : charge.id === texasHeldCarryId ? "The section-wide carrying-weapons identity requires selection of the applicable conduct and grading branch." :
+      dispositionReason: error ?? (charge.id === texasHeldHinderingId ? "The generic hindering identity requires exact conduct and grade reselection; no automatic successor is assigned." : charge.id === texasHeldDisorderlyId ? "The section-wide disorderly-conduct identity requires selection of the applicable reviewed conduct and grading branch; no automatic successor is assigned." : charge.id === texasHeldThreatId ? "The section-wide terroristic-threat identity requires selection of its intent and grading branch." : charge.id === texasHeldOfficerId ? "The legacy officer-assault identity requires selection of the applicable role, conduct and grade." : texasHeldFraudIds.has(charge.id) ? "The generic fraud identity requires selection of its conduct and quantity/grade branch." : charge.id === texasHeldRoadId ? "The generic collision identity requires selection of the applicable duty and injury/damage grade." : texasHeldDeliveryIds.has(charge.id) ? "The section-wide drug identity requires selection of the applicable substance group and weight branch." : charge.id === texasHeldCarryId ? "The section-wide carrying-weapons identity requires selection of the applicable conduct and grading branch." :
         "The catalog citation is not a Texas statutory citation supported by TCSS; do not infer a state-law replacement."),
       canonicalTitle: null,
       provisions: [],
@@ -357,6 +357,7 @@ export function buildTexasSourceDatabaseSeed(
   manifest: TexasAuthorityManifest,
 ): AuthoritySourceDatabaseSeed {
   for (const record of manifest.catalogRecords) {
+    if (record.chargeId === texasHeldHinderingId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas hindering identity requires exact reselection");
     if (record.chargeId === texasHeldThreatId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas terroristic-threat identity requires exact reselection");
     if (record.chargeId === texasHeldOfficerId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas officer-assault identity requires exact reselection");
     if (texasHeldFraudIds.has(record.chargeId) && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas fraud identity requires exact reselection");
@@ -388,6 +389,7 @@ export function buildTexasSourceDatabaseSeed(
   const snapshots: AuthoritySnapshotSeed[] = [];
   const links: AuthorityChargeLinkSeed[] = [];
   for (const record of manifest.catalogRecords) {
+    if (record.chargeId === texasHeldHinderingId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas hindering identity requires exact reselection");
     if (record.disposition !== "retain" && record.disposition !== "exact_alias_rename") continue;
     for (const provision of record.provisions) {
       if (!sources.has(provision.sourceKey)) {
