@@ -10,8 +10,8 @@ describe("committed Texas deployment seed", () => {
     expect(manifest.source).toBe(
       "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",
     );
-    expect(manifest.catalogRecords).toHaveLength(705);
-    expect(seed.selectableChargeIds).toHaveLength(626);
+    expect(manifest.catalogRecords).toHaveLength(728);
+    expect(seed.selectableChargeIds).toHaveLength(649);
     expect(seed.sources.every((source) =>
       source.canonicalUrl.startsWith("https://tcss.legis.texas.gov/resources/"),
     )).toBe(true);

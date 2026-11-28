@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(626);
+  expect(charges).toHaveLength(649);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -296,4 +296,13 @@ test("Texas supervision and obstruction scopes require exact conduct and status"
  for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
  expect(charges.find(c=>c.id==="tx-pc-38-05-warn-ordinary")?.maxPenalty).toMatch(/^Class A/);expect(charges.find(c=>c.id==="tx-pc-38-14-attempt")?.maxPenalty).toMatch(/^State jail/);
  expect(charges.find(c=>c.id==="tx-pc-38-112-super-intensive")?.description).toContain("not merely on ordinary parole");
+});
+
+
+test("Texas mail and identifier scopes retain addressee and instrument thresholds",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-mail-identity.json","utf8"));
+ expect(batch).toHaveLength(23);expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-31-20-negotiable-up-to-5")?.maxPenalty).toMatch(/^State jail/);expect(charges.find(c=>c.id==="tx-pc-31-20-negotiable-6-9")?.maxPenalty).toMatch(/^Third-degree/);
+ expect(charges.find(c=>c.id==="tx-pc-31-11-reasonable")?.description).toContain("AFFIRMATIVE DEFENSE");
 });

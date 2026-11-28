@@ -1,3 +1,5 @@
+import mailRows from "../../../shared/texas-mail-identity.json";
+import mailEvidence from "../output/texas-mail-identity-evidence.json";
 import supervisionRows from "../../../shared/texas-supervision-obstruction.json";
 import supervisionEvidence from "../output/texas-supervision-obstruction-evidence.json";
 import roadwayRows from "../../../shared/texas-roadway-duties.json";
@@ -84,6 +86,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["mail-identity", { rows: mailRows, evidence: Object.entries(mailEvidence) }],
   ["supervision-obstruction", { rows: supervisionRows, evidence: Object.entries(supervisionEvidence) }],
   ["roadway-duties", { rows: roadwayRows, evidence: Object.entries(roadwayEvidence) }],
   ["service-forgery", { rows: serviceRows, evidence: Object.entries(serviceEvidence) }],

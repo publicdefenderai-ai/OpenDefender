@@ -1,3 +1,4 @@
+import mailIdentity from "./texas-mail-identity.json";
 import supervisionObstruction from "./texas-supervision-obstruction.json";
 import roadwayDuties from "./texas-roadway-duties.json";
 import serviceForgery from "./texas-service-forgery.json";
@@ -34,7 +35,7 @@ import additions from "./texas-assault-public-intoxication.json";
 import { texasDwiConduct, texasDwiQualifications, texasDwiRecords } from "./texas-dwi";
 export { texasDwiUrl as texasReviewedUrl } from "./texas-dwi";
 
-const labels: Record<string, string> = { LG: "Loc. Gov’t", PW: "Parks & Wild.", CP: "Civ. Prac. & Rem.", TX: "Tax", FI: "Fin.", UT: "Util.", OC: "Occ.", GV: "Gov’t", IN: "Ins.", HS: "Health & Safety", HR: "Hum. Res.", PE: "Penal", TN: "Transp.", FA: "Fam.", AL: "Alco. Bev." };
+const labels: Record<string, string> = { BC: "Bus. & Com.", LG: "Loc. Gov’t", PW: "Parks & Wild.", CP: "Civ. Prac. & Rem.", TX: "Tax", FI: "Fin.", UT: "Util.", OC: "Occ.", GV: "Gov’t", IN: "Ins.", HS: "Health & Safety", HR: "Hum. Res.", PE: "Penal", TN: "Transp.", FA: "Fam.", AL: "Alco. Bev." };
 
 export function texasReviewedCitation(ref: { code: string; section: string; subdivision?: string | null }) {
   if (ref.code === "CR") return `Tex. Code Crim. Proc. art. ${ref.section}${ref.subdivision ?? ""}`;
@@ -43,6 +44,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...mailIdentity,
   ...supervisionObstruction,
   ...roadwayDuties,
   ...serviceForgery,

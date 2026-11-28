@@ -1,0 +1,3157 @@
+[
+  {
+    "id": "tx-pc-31-20-deprive-under-10",
+    "name": "Mail theft: deprivation (fewer than 10 addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. with intent to DEPRIVE the addressee of the mail. The ordinary (c) ladder counts fewer than 10 addressees, NOT the number of envelopes, pieces or instruments. This scope excludes the separate facilitation findings required by (d) or (d-1), and carries no automatic age/disability increase. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "23160001"
+  },
+  {
+    "id": "tx-pc-31-20-deprive-10-29",
+    "name": "Mail theft: deprivation (at least 10 but fewer than 30 addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. with intent to DEPRIVE the addressee of the mail. The ordinary (c) ladder counts at least 10 but fewer than 30 addressees, NOT the number of envelopes, pieces or instruments. This scope excludes the separate facilitation findings required by (d) or (d-1), and carries no automatic age/disability increase. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "State jail felony: ordinarily 180 days to two years in a state jail and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-deprive-30-plus",
+    "name": "Mail theft: deprivation (30 or more addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. with intent to DEPRIVE the addressee of the mail. The ordinary (c) ladder counts 30 or more addressees, NOT the number of envelopes, pieces or instruments. This scope excludes the separate facilitation findings required by (d) or (d-1), and carries no automatic age/disability increase. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-instrument-under-10",
+    "name": "Mail theft: instrument intent (fewer than 10 addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. with intent to STEAL a negotiable instrument. The ordinary (c) ladder counts fewer than 10 addressees, NOT the number of envelopes, pieces or instruments. This scope excludes the separate facilitation findings required by (d) or (d-1), and carries no automatic age/disability increase. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "23160001"
+  },
+  {
+    "id": "tx-pc-31-20-instrument-10-29",
+    "name": "Mail theft: instrument intent (at least 10 but fewer than 30 addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. with intent to STEAL a negotiable instrument. The ordinary (c) ladder counts at least 10 but fewer than 30 addressees, NOT the number of envelopes, pieces or instruments. This scope excludes the separate facilitation findings required by (d) or (d-1), and carries no automatic age/disability increase. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "State jail felony: ordinarily 180 days to two years in a state jail and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-instrument-30-plus",
+    "name": "Mail theft: instrument intent (30 or more addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. with intent to STEAL a negotiable instrument. The ordinary (c) ladder counts 30 or more addressees, NOT the number of envelopes, pieces or instruments. This scope excludes the separate facilitation findings required by (d) or (d-1), and carries no automatic age/disability increase. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-identity-under-10",
+    "name": "Mail theft: identity facilitation (fewer than 10 addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to DEPRIVE the addressee of the mail under (b)(1); the mail must actually contain an item of identifying information and the actor must intend to facilitate an offense under §32.51. Identifying information alone does not establish that additional intent. The (d) ladder counts fewer than 10 addressees. This choice has no proved elderly/disabled-addressee enhancement; the top first-degree tier is not increased by (e) or (e-1). Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "State jail felony: ordinarily 180 days to two years in a state jail and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-identity-under-10-vulnerable",
+    "name": "Mail theft: identity facilitation (fewer than 10 addressees; known vulnerable addressee)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to DEPRIVE the addressee of the mail under (b)(1); the mail must actually contain an item of identifying information and the actor must intend to facilitate an offense under §32.51. Identifying information alone does not establish that additional intent. The (d) ladder counts fewer than 10 addressees. The actor must have KNOWN or had REASON TO BELIEVE at the time that an addressee from whom mail was appropriated was elderly (65 or older) or a disabled individual as defined in §22.04(c), covering its listed defined conditions OR the separate substantial-inability-to-protect-or-care-for-oneself alternative. This is a proved finding, not presumed from the count. The increase applies only to the first three (d) tiers. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-identity-10-19",
+    "name": "Mail theft: identity facilitation (at least 10 but fewer than 20 addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to DEPRIVE the addressee of the mail under (b)(1); the mail must actually contain an item of identifying information and the actor must intend to facilitate an offense under §32.51. Identifying information alone does not establish that additional intent. The (d) ladder counts at least 10 but fewer than 20 addressees. This choice has no proved elderly/disabled-addressee enhancement; the top first-degree tier is not increased by (e) or (e-1). Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-identity-10-19-vulnerable",
+    "name": "Mail theft: identity facilitation (at least 10 but fewer than 20 addressees; known vulnerable addressee)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to DEPRIVE the addressee of the mail under (b)(1); the mail must actually contain an item of identifying information and the actor must intend to facilitate an offense under §32.51. Identifying information alone does not establish that additional intent. The (d) ladder counts at least 10 but fewer than 20 addressees. The actor must have KNOWN or had REASON TO BELIEVE at the time that an addressee from whom mail was appropriated was elderly (65 or older) or a disabled individual as defined in §22.04(c), covering its listed defined conditions OR the separate substantial-inability-to-protect-or-care-for-oneself alternative. This is a proved finding, not presumed from the count. The increase applies only to the first three (d) tiers. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Second-degree felony: ordinarily two to twenty years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-identity-20-49",
+    "name": "Mail theft: identity facilitation (at least 20 but fewer than 50 addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to DEPRIVE the addressee of the mail under (b)(1); the mail must actually contain an item of identifying information and the actor must intend to facilitate an offense under §32.51. Identifying information alone does not establish that additional intent. The (d) ladder counts at least 20 but fewer than 50 addressees. This choice has no proved elderly/disabled-addressee enhancement; the top first-degree tier is not increased by (e) or (e-1). Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Second-degree felony: ordinarily two to twenty years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-identity-20-49-vulnerable",
+    "name": "Mail theft: identity facilitation (at least 20 but fewer than 50 addressees; known vulnerable addressee)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to DEPRIVE the addressee of the mail under (b)(1); the mail must actually contain an item of identifying information and the actor must intend to facilitate an offense under §32.51. Identifying information alone does not establish that additional intent. The (d) ladder counts at least 20 but fewer than 50 addressees. The actor must have KNOWN or had REASON TO BELIEVE at the time that an addressee from whom mail was appropriated was elderly (65 or older) or a disabled individual as defined in §22.04(c), covering its listed defined conditions OR the separate substantial-inability-to-protect-or-care-for-oneself alternative. This is a proved finding, not presumed from the count. The increase applies only to the first three (d) tiers. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-identity-50-plus",
+    "name": "Mail theft: identity facilitation (50 or more addressees)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(1)",
+    "citation": "Tex. Penal Code § 31.20(b)(1)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to DEPRIVE the addressee of the mail under (b)(1); the mail must actually contain an item of identifying information and the actor must intend to facilitate an offense under §32.51. Identifying information alone does not establish that additional intent. The (d) ladder counts 50 or more addressees. This choice has no proved elderly/disabled-addressee enhancement; the top first-degree tier is not increased by (e) or (e-1). Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-negotiable-up-to-5",
+    "name": "Mail theft: instrument facilitation (five or fewer negotiable instruments)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to STEAL a negotiable instrument under (b)(2); the mail must actually contain such an instrument and the actor must intend to facilitate a specific offense under Chapter 32, not merely possess financial paperwork. The (d-1) ladder counts five or fewer negotiable instruments, NOT addressees. Exactly five instruments remain in its lowest tier even though they meet the separate presumption threshold. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. This choice has no proved elderly/disabled-addressee enhancement; the top first-degree tier is not increased by (e) or (e-1). Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "State jail felony: ordinarily 180 days to two years in a state jail and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-negotiable-up-to-5-vulnerable",
+    "name": "Mail theft: instrument facilitation (five or fewer negotiable instruments; known vulnerable addressee)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to STEAL a negotiable instrument under (b)(2); the mail must actually contain such an instrument and the actor must intend to facilitate a specific offense under Chapter 32, not merely possess financial paperwork. The (d-1) ladder counts five or fewer negotiable instruments, NOT addressees. Exactly five instruments remain in its lowest tier even though they meet the separate presumption threshold. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. The actor must have KNOWN or had REASON TO BELIEVE at the time that an addressee from whom a negotiable instrument was appropriated was elderly (65 or older) or a disabled individual as defined in §22.04(c), covering its listed defined conditions OR the separate substantial-inability-to-protect-or-care-for-oneself alternative. This is a proved finding, not presumed from the count. The increase applies only to the first three (d-1) tiers. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-negotiable-6-9",
+    "name": "Mail theft: instrument facilitation (more than five but fewer than 10 negotiable instruments)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to STEAL a negotiable instrument under (b)(2); the mail must actually contain such an instrument and the actor must intend to facilitate a specific offense under Chapter 32, not merely possess financial paperwork. The (d-1) ladder counts more than five but fewer than 10 negotiable instruments, NOT addressees. Exactly five instruments remain in its lowest tier even though they meet the separate presumption threshold. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. This choice has no proved elderly/disabled-addressee enhancement; the top first-degree tier is not increased by (e) or (e-1). Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-negotiable-6-9-vulnerable",
+    "name": "Mail theft: instrument facilitation (more than five but fewer than 10 negotiable instruments; known vulnerable addressee)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to STEAL a negotiable instrument under (b)(2); the mail must actually contain such an instrument and the actor must intend to facilitate a specific offense under Chapter 32, not merely possess financial paperwork. The (d-1) ladder counts more than five but fewer than 10 negotiable instruments, NOT addressees. Exactly five instruments remain in its lowest tier even though they meet the separate presumption threshold. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. The actor must have KNOWN or had REASON TO BELIEVE at the time that an addressee from whom a negotiable instrument was appropriated was elderly (65 or older) or a disabled individual as defined in §22.04(c), covering its listed defined conditions OR the separate substantial-inability-to-protect-or-care-for-oneself alternative. This is a proved finding, not presumed from the count. The increase applies only to the first three (d-1) tiers. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Second-degree felony: ordinarily two to twenty years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-negotiable-10-49",
+    "name": "Mail theft: instrument facilitation (at least 10 but fewer than 50 negotiable instruments)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to STEAL a negotiable instrument under (b)(2); the mail must actually contain such an instrument and the actor must intend to facilitate a specific offense under Chapter 32, not merely possess financial paperwork. The (d-1) ladder counts at least 10 but fewer than 50 negotiable instruments, NOT addressees. Exactly five instruments remain in its lowest tier even though they meet the separate presumption threshold. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. This choice has no proved elderly/disabled-addressee enhancement; the top first-degree tier is not increased by (e) or (e-1). Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "Second-degree felony: ordinarily two to twenty years in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-negotiable-10-49-vulnerable",
+    "name": "Mail theft: instrument facilitation (at least 10 but fewer than 50 negotiable instruments; known vulnerable addressee)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to STEAL a negotiable instrument under (b)(2); the mail must actually contain such an instrument and the actor must intend to facilitate a specific offense under Chapter 32, not merely possess financial paperwork. The (d-1) ladder counts at least 10 but fewer than 50 negotiable instruments, NOT addressees. Exactly five instruments remain in its lowest tier even though they meet the separate presumption threshold. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. The actor must have KNOWN or had REASON TO BELIEVE at the time that an addressee from whom a negotiable instrument was appropriated was elderly (65 or older) or a disabled individual as defined in §22.04(c), covering its listed defined conditions OR the separate substantial-inability-to-protect-or-care-for-oneself alternative. This is a proved finding, not presumed from the count. The increase applies only to the first three (d-1) tiers. Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-20-negotiable-50-plus",
+    "name": "Mail theft: instrument facilitation (50 or more negotiable instruments)",
+    "officialTitle": "MAIL THEFT.",
+    "category": "felony",
+    "code": "31.20(b)(2)",
+    "citation": "Tex. Penal Code § 31.20(b)(2)",
+    "conduct": "Intentionally appropriating mail WITHOUT the addressee’s effective consent. Mail includes the listed letters, cards, packages, bags or other sealed articles delivered by a common carrier/delivery service while in transit or delivered but not yet received by the addressee, and articles left for collection for delivery. Appropriation and effective consent follow §31.01; accidental receipt alone does not establish this offense. With intent to STEAL a negotiable instrument under (b)(2); the mail must actually contain such an instrument and the actor must intend to facilitate a specific offense under Chapter 32, not merely possess financial paperwork. The (d-1) ladder counts 50 or more negotiable instruments, NOT addressees. Exactly five instruments remain in its lowest tier even though they meet the separate presumption threshold. A negotiable instrument must satisfy Business & Commerce Code §3.104, including its check rule and exclusions; it is not every piece of identifying or financial paperwork. This choice has no proved elderly/disabled-addressee enhancement; the top first-degree tier is not increased by (e) or (e-1). Possession of mail from at least FIVE ADDRESSEES creates the (b-1) rebuttable presumption of nonconsensual appropriation and intent to deprive. Possession of mail with at least FIVE NEGOTIABLE INSTRUMENTS creates the separate (b-2) presumption of nonconsensual appropriation, intent to steal the instruments and Chapter 32 facilitation. These different counts are not interchangeable. Under §2.05(a), these are permissive jury inferences subject to proof of predicate facts beyond a reasonable doubt, not automatic guilt or irrebuttable elements. Neither presumption applies to a business/commercial entity or governmental agency engaged in lawful business/government activity under (b-3).",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison and a fine up to $10,000. Qualifying enhancement findings require separate analysis; none is presumed. Mail theft was created September 1, 2019. S.B.1281 changed the mail/conduct scope, added the negotiable-instrument branch and presumptions effective September 1, 2025. If ANY offense element predates that date, earlier law applies, including the former mailbox-or-premises restriction; the current formulation is not retroactive.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(b-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(d-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(e-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.20",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.51",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "3.104",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-11-alter",
+    "name": "Identification-number tampering: alteration",
+    "officialTitle": "TAMPERING WITH IDENTIFICATION NUMBERS.",
+    "category": "misdemeanor",
+    "code": "31.11(a)(1)",
+    "citation": "Tex. Penal Code § 31.11(a)(1)",
+    "conduct": "Knowingly or intentionally removing, altering or obliterating a serial number or other PERMANENT identification marking on tangible personal property. The statute covers tangible personal property, not just vehicles. Under (b), it is an AFFIRMATIVE DEFENSE that the actor owned the property or acted with the owner’s effective consent; was a peace officer actually discharging official duties; or met the specified assigned-vehicle-number department employee/agent or approved-applicant conditions. Ownership is not silently erased, and the defendant’s affirmative-defense burden follows §2.04. Property may be treated as stolen for custody/disposition under (c); that does not independently prove a separate theft offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying enhancement findings require separate analysis; none is presumed. The retained current section includes the September 1, 2009 agency-name amendment; it did not create the Class A grade. Earlier conduct requires its applicable statutory version.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.201",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2A.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "23990066"
+  },
+  {
+    "id": "tx-pc-31-11-known",
+    "name": "Identification-number tampering: known altered marking",
+    "officialTitle": "TAMPERING WITH IDENTIFICATION NUMBERS.",
+    "category": "misdemeanor",
+    "code": "31.11(a)(2)(A)",
+    "citation": "Tex. Penal Code § 31.11(a)(2)(A)",
+    "conduct": "Possessing, selling or offering for sale tangible personal property while KNOWING its serial number or other permanent identification marking has been removed, altered or obliterated. The statute covers tangible personal property, not just vehicles. Under (b), it is an AFFIRMATIVE DEFENSE that the actor owned the property or acted with the owner’s effective consent; was a peace officer actually discharging official duties; or met the specified assigned-vehicle-number department employee/agent or approved-applicant conditions. Ownership is not silently erased, and the defendant’s affirmative-defense burden follows §2.04. Property may be treated as stolen for custody/disposition under (c); that does not independently prove a separate theft offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying enhancement findings require separate analysis; none is presumed. The retained current section includes the September 1, 2009 agency-name amendment; it did not create the Class A grade. Earlier conduct requires its applicable statutory version.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.201",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2A.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "23990066"
+  },
+  {
+    "id": "tx-pc-31-11-reasonable",
+    "name": "Identification-number tampering: reasonable-person knowledge",
+    "officialTitle": "TAMPERING WITH IDENTIFICATION NUMBERS.",
+    "category": "misdemeanor",
+    "code": "31.11(a)(2)(B)",
+    "citation": "Tex. Penal Code § 31.11(a)(2)(B)",
+    "conduct": "Possessing, selling or offering for sale tangible personal property where a REASONABLE PERSON IN THE ACTOR’S POSITION would have known that its serial number or other permanent identification marking had been removed, altered or obliterated. This is the statutory alternative to actual knowledge, not a rule that every unmarked object is illegal. The statute covers tangible personal property, not just vehicles. Under (b), it is an AFFIRMATIVE DEFENSE that the actor owned the property or acted with the owner’s effective consent; was a peace officer actually discharging official duties; or met the specified assigned-vehicle-number department employee/agent or approved-applicant conditions. Ownership is not silently erased, and the defendant’s affirmative-defense burden follows §2.04. Property may be treated as stolen for custody/disposition under (c); that does not independently prove a separate theft offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying enhancement findings require separate analysis; none is presumed. The retained current section includes the September 1, 2009 agency-name amendment; it did not create the Class A grade. Earlier conduct requires its applicable statutory version.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.11",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.201",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2A.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ],
+    "dpsCode": "23990066"
+  }
+]
