@@ -122,7 +122,8 @@ export default {
             "\"I am exercising my right to remain silent\"",
             "\"I want to speak to a lawyer\"",
             "Limits and risks",
-            "The right to remain silent does not eliminate applicable identification or immigration-document duties",
+            "The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders",
+            "Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties",
             "Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law",
             "False statements or false documents can have separate legal consequences"
           ],
@@ -168,9 +169,10 @@ export default {
             "\"I want to speak to a lawyer\"",
             "You can ask: \"Am I free to leave?\"",
             "Limits and risks",
-            "Don't answer questions about status, birthplace, or nationality",
+            "The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders",
             "Don't sign any documents",
-            "Don't show foreign IDs or passports"
+            "Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties",
+            "Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law"
           ],
           [
             "Select a scenario to see step-by-step instructions on what to do during an ICE encounter.",
@@ -227,7 +229,8 @@ export default {
             "\"I do not consent to a search\"",
             "\"I want to speak to a lawyer\"",
             "Limits and risks",
-            "The right to remain silent does not eliminate applicable identification or immigration-document duties",
+            "The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders",
+            "Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties",
             "Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law",
             "Don't physically resist"
           ],
@@ -417,7 +420,8 @@ export default {
             "\"Estoy ejerciendo mi derecho a guardar silencio\"",
             "\"Quiero hablar con un abogado\"",
             "Límites y riesgos",
-            "El derecho a guardar silencio no elimina las obligaciones aplicables de identificación o documentación migratoria",
+            "El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas",
+            "Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables",
             "Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable",
             "Las declaraciones o documentos falsos pueden tener consecuencias legales separadas"
           ],
@@ -463,9 +467,10 @@ export default {
             "\"Quiero hablar con un abogado\"",
             "Puede preguntar: \"¿Soy libre de irme?\"",
             "Límites y riesgos",
-            "No conteste preguntas sobre estatus, lugar de nacimiento o nacionalidad",
+            "El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas",
             "No firme ningún documento",
-            "No muestre identificaciones o pasaportes extranjeros"
+            "Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables",
+            "Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable"
           ],
           [
             "Seleccione un escenario para ver instrucciones paso a paso sobre qué hacer durante un encuentro con ICE.",
@@ -522,7 +527,8 @@ export default {
             "\"No doy mi consentimiento para un registro\"",
             "\"Quiero hablar con un abogado\"",
             "Límites y riesgos",
-            "El derecho a guardar silencio no elimina las obligaciones aplicables de identificación o documentación migratoria",
+            "El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas",
+            "Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables",
             "Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable",
             "No se resista físicamente"
           ],
@@ -712,7 +718,8 @@ export default {
             "\"I am exercising my right to remain silent\"",
             "\"I want to speak to a lawyer\"",
             "Limits and risks",
-            "The right to remain silent does not eliminate applicable identification or immigration-document duties",
+            "The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders",
+            "Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties",
             "Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law",
             "False statements or false documents can have separate legal consequences"
           ],
@@ -758,9 +765,10 @@ export default {
             "\"I want to speak to a lawyer\"",
             "You can ask: \"Am I free to leave?\"",
             "Limits and risks",
-            "Don't answer questions about status, birthplace, or nationality",
+            "The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders",
             "Don't sign any documents",
-            "Don't show foreign IDs or passports"
+            "Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties",
+            "Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law"
           ],
           [
             "Select a scenario to see step-by-step instructions on what to do during an ICE encounter.",
@@ -817,7 +825,8 @@ export default {
             "\"I do not consent to a search\"",
             "\"I want to speak to a lawyer\"",
             "Limits and risks",
-            "The right to remain silent does not eliminate applicable identification or immigration-document duties",
+            "The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders",
+            "Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties",
             "Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law",
             "Don't physically resist"
           ],

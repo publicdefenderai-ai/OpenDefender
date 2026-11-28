@@ -165,12 +165,14 @@ const scenarios: Scenario[] = [
         },
         dontItems: {
           en: [
-            'The right to remain silent does not eliminate applicable identification or immigration-document duties',
+            'The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders',
+            'Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties',
             'Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law',
             'False statements or false documents can have separate legal consequences'
           ],
           es: [
-            'El derecho a guardar silencio no elimina las obligaciones aplicables de identificación o documentación migratoria',
+            'El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas',
+            'Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables',
             'Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable',
             'Las declaraciones o documentos falsos pueden tener consecuencias legales separadas'
           ]
@@ -265,14 +267,16 @@ const scenarios: Scenario[] = [
         },
         dontItems: {
           en: [
-            'Don\'t answer questions about status, birthplace, or nationality',
+            'The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders',
             'Don\'t sign any documents',
-            'Don\'t show foreign IDs or passports'
+            'Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties',
+            'Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law'
           ],
           es: [
-            'No conteste preguntas sobre estatus, lugar de nacimiento o nacionalidad',
+            'El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas',
             'No firme ningún documento',
-            'No muestre identificaciones o pasaportes extranjeros'
+            'Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables',
+            'Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable'
           ]
         }
       },
@@ -397,12 +401,14 @@ const scenarios: Scenario[] = [
         },
         dontItems: {
           en: [
-            'The right to remain silent does not eliminate applicable identification or immigration-document duties',
+            'The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders',
+            'Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties',
             'Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law',
             'Don\'t physically resist'
           ],
           es: [
-            'El derecho a guardar silencio no elimina las obligaciones aplicables de identificación o documentación migratoria',
+            'El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas',
+            'Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables',
             'Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable',
             'No se resista físicamente'
           ]
