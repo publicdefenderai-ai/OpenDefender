@@ -69,9 +69,9 @@ function DocumentsContent() {
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Clock className="h-4 w-4" />
-                <span lang="en">
+                <span>
                   {t(
-                    "attorney.documents.sessionNote",
+                    "attorneyPortal.documents.sessionNote",
                     "Your session will automatically end after 1 hour of inactivity."
                   )}
                 </span>

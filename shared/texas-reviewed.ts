@@ -1,3 +1,6 @@
+import supervisionObstruction from "./texas-supervision-obstruction.json";
+import roadwayDuties from "./texas-roadway-duties.json";
+import serviceForgery from "./texas-service-forgery.json";
 import disorderlyClassC from "./texas-disorderly-class-c.json";
 import deadlyFluid from "./texas-deadly-fluid.json";
 import recordsBail from "./texas-records-bail.json";
@@ -40,6 +43,9 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...supervisionObstruction,
+  ...roadwayDuties,
+  ...serviceForgery,
   ...disorderlyClassC,
   ...deadlyFluid,
   ...recordsBail,
@@ -123,11 +129,11 @@ export function isTexasAmbiguousCollision(charge: TexasSavedSelection, jurisdict
     (/^(?:(?:Tex\.\s*)?(?:Transp\.|Transportation) Code\s*)?(?:§\s*)?550\.(?:021|022|024)(?:$|\()/.test(charge.code?.trim() ?? "") || /^hit(?:-| )and(?:-| )run$/i.test(charge.name.trim()));
 }
 
-export const texasHeldFraudIds = new Set(["tx-identity-theft", "tx-credit-card-fraud"]);
+export const texasHeldFraudIds = new Set(["tx-identity-theft", "tx-credit-card-fraud", "tx-forgery"]);
 export function isTexasAmbiguousFraud(charge: TexasSavedSelection, jurisdiction?: string) {
   if (charge.id) return texasHeldFraudIds.has(charge.id);
   return /^(TX|Texas)$/i.test(jurisdiction ?? "") &&
-    (/^(?:(?:Tex\.\s*)?Penal Code\s*)?(?:§\s*)?32\.(?:315|31|51)(?:$|\()/.test(charge.code?.trim() ?? "") || /^(?:identity theft|credit card fraud)$/i.test(charge.name.trim()));
+    (/^(?:(?:Tex\.\s*)?Penal Code\s*)?(?:§\s*)?32\.(?:21|315|31|51)(?:$|\()/.test(charge.code?.trim() ?? "") || /^(?:forgery|identity theft|credit card fraud)$/i.test(charge.name.trim()));
 }
 
 export const texasHeldOfficerId = "tx-assault-on-peace-officer";
@@ -151,7 +157,14 @@ export function isTexasAmbiguousDisorderly(charge: TexasSavedSelection, jurisdic
     (/^(?:(?:Tex\.\s*)?Penal Code\s*)?(?:§\s*)?42\.01(?:$|\()/.test(charge.code?.trim() ?? "") || /^disorderly conduct$/i.test(charge.name.trim()));
 }
 
+export const texasHeldHinderingId = "tx-accessory-after-the-fact";
+export function isTexasAmbiguousHindering(charge: TexasSavedSelection, jurisdiction?: string) {
+  if (charge.id) return charge.id === texasHeldHinderingId;
+  return /^(TX|Texas)$/i.test(jurisdiction ?? "") &&
+    (/^(?:(?:Tex\.\s*)?Penal Code\s*)?(?:§\s*)?38\.05(?:$|\()/.test(charge.code?.trim() ?? "") || /^(?:accessory after the fact|hindering apprehension(?: or prosecution)?)$/i.test(charge.name.trim()));
+}
+
 export function needsTexasChargeReselection(charge: TexasSavedSelection, jurisdiction?: string) {
-  return isTexasAmbiguousDisorderly(charge, jurisdiction) || isTexasAmbiguousThreat(charge, jurisdiction) || isTexasAmbiguousOfficerAssault(charge, jurisdiction) || isTexasAmbiguousFraud(charge, jurisdiction) || isTexasAmbiguousCollision(charge, jurisdiction) || isTexasAmbiguousDelivery(charge, jurisdiction) || isTexasHeldTheftSelection(charge, jurisdiction) || isTexasHeldCarrySelection(charge, jurisdiction) ||
+  return isTexasAmbiguousHindering(charge, jurisdiction) || isTexasAmbiguousDisorderly(charge, jurisdiction) || isTexasAmbiguousThreat(charge, jurisdiction) || isTexasAmbiguousOfficerAssault(charge, jurisdiction) || isTexasAmbiguousFraud(charge, jurisdiction) || isTexasAmbiguousCollision(charge, jurisdiction) || isTexasAmbiguousDelivery(charge, jurisdiction) || isTexasHeldTheftSelection(charge, jurisdiction) || isTexasHeldCarrySelection(charge, jurisdiction) ||
     isTexasAmbiguousVehicleBurglary(charge, jurisdiction);
 }

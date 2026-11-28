@@ -1,5 +1,8 @@
 import {test,expect,type Page} from '@playwright/test';
 import published from '../fixtures/attorney-catalog-published';
+import en from '../../client/src/locales/en';
+import es from '../../client/src/locales/es';
+import zh from '../../client/src/locales/zh';
 async function access(page:Page,enabled=true,verified=true) {
  await page.route('**/api/attorney/config',r=>r.fulfill({json:{success:true,enabled}}));
  await page.route('**/api/attorney/session',r=>r.fulfill({json:{success:true,isVerified:verified,expiresAt:new Date(Date.now()+3600_000).toISOString(),timeRemaining:3600}}));
@@ -12,6 +15,9 @@ for(const language of ['en','es','zh']) for(const theme of ['light','dark']) tes
  await page.route('**/api/attorney/templates?*',r=>{const category=new URL(r.request().url()).searchParams.get('category')!;categories.push(category);return r.fulfill({json:{success:true,templates:published.templates.filter(t=>t.category===category)}});});
  await page.goto('/attorney/documents');
  const root=page.locator('.attorney-catalog');await expect(root).toBeVisible();
+ const sessionNote=root.getByText(({en,es,zh} as const)[language as 'en'|'es'|'zh'].translation.attorneyPortal.documents.sessionNote,{exact:true});
+ await expect(sessionNote).toBeVisible();
+ await expect(sessionNote).not.toHaveAttribute('lang','en');
  await expect(page.locator('main')).toHaveCount(1);
  await expect(root.locator('a[href="/attorney"]')).toBeVisible();
  await expect(root).toContainText("Separate attorney filing drafts: these DOCX documents are not part of a defendant's Case Roadmap, chat guidance, PDF, or print plan.");
