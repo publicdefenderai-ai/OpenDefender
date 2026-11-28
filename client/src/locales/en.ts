@@ -8278,7 +8278,7 @@ export default {
       },
       "q7": {
         "question": "Can a US citizen spouse or child petition for the removed person to return legally?",
-        "answer": "US citizens can typically file petitions for certain family members, including spouses and parents. However, someone who has been removed typically needs to address the bar to reentry before a petition can result in a visa or green card. The specific process depends on the relationship, the length of time the person was in the US without status, and other factors. This process typically takes years and involves multiple government agencies. Note: In May 2026, USCIS issued a policy memo (PM-602-0199) tightening the discretionary standards for adjustment of status applications. Because removed persons already go through consular processing abroad, this memo primarily affects the standards applied when any resulting application is reviewed. An immigration attorney can advise on whether this path is available and how current policy applies to a specific situation."
+        "answer": "A US citizen may petition for a spouse or, if the citizen is at least 21, a parent. An approved family petition does not itself grant a visa, permission to return, or a waiver of inadmissibility. A person abroad generally uses consular processing; adjustment of status is a different procedure for eligible people inside the US. Prior removal, unlawful presence, and other circumstances can create separate barriers. Permission to reapply after removal and any necessary waiver have distinct eligibility requirements; neither is automatic or available in every case. The available process and timing depend on the individual record."
       }
     }
   },

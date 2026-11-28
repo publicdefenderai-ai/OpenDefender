@@ -144,35 +144,37 @@ const scenarios: Scenario[] = [
       },
       {
         title: {
-          en: 'Step 3: Exercise Your Rights',
-          es: 'Paso 3: Ejerza Sus Derechos'
+          en: 'Step 3: Rights and Options',
+          es: 'Paso 3: Derechos y Opciones'
         },
         description: {
-          en: 'Clearly state that you are exercising your constitutional rights.',
-          es: 'Declare claramente que está ejerciendo sus derechos constitucionales.'
+          en: 'If you choose to invoke these rights, possible wording includes:',
+          es: 'Si decide ejercer estos derechos, estas son algunas frases posibles:'
         },
         doItems: {
           en: [
-            'Say: "I do not consent to your entry"',
-            'Say: "I am exercising my right to remain silent"',
-            'Say: "I want to speak to a lawyer"'
+            '"I do not consent to your entry"',
+            '"I am exercising my right to remain silent"',
+            '"I want to speak to a lawyer"'
           ],
           es: [
-            'Diga: "No doy mi consentimiento para su entrada"',
-            'Diga: "Estoy ejerciendo mi derecho a guardar silencio"',
-            'Diga: "Quiero hablar con un abogado"'
+            '"No doy mi consentimiento para su entrada"',
+            '"Estoy ejerciendo mi derecho a guardar silencio"',
+            '"Quiero hablar con un abogado"'
           ]
         },
         dontItems: {
           en: [
-            'Don\'t answer questions about immigration status',
-            'Don\'t provide documents showing nationality',
-            'Don\'t lie or give false information'
+            'The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders',
+            'Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties',
+            'Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law',
+            'False statements or false documents can have separate legal consequences'
           ],
           es: [
-            'No conteste preguntas sobre estatus migratorio',
-            'No proporcione documentos que muestren nacionalidad',
-            'No mienta ni dé información falsa'
+            'El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas',
+            'Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables',
+            'Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable',
+            'Las declaraciones o documentos falsos pueden tener consecuencias legales separadas'
           ]
         }
       }
@@ -244,35 +246,37 @@ const scenarios: Scenario[] = [
       },
       {
         title: {
-          en: 'Step 2: Exercise Your Rights',
-          es: 'Paso 2: Ejerza Sus Derechos'
+          en: 'Step 2: Rights and Options',
+          es: 'Paso 2: Derechos y Opciones'
         },
         description: {
-          en: 'You have the right to remain silent and to an attorney.',
-          es: 'Tiene derecho a guardar silencio y a un abogado.'
+          en: 'If you choose to remain silent or request a lawyer, possible wording includes:',
+          es: 'Si decide guardar silencio o solicitar un abogado, estas son algunas frases posibles:'
         },
         doItems: {
           en: [
-            'Say: "I am exercising my right to remain silent"',
-            'Say: "I want to speak to a lawyer"',
+            '"I am exercising my right to remain silent"',
+            '"I want to speak to a lawyer"',
             'You can ask: "Am I free to leave?"'
           ],
           es: [
-            'Diga: "Estoy ejerciendo mi derecho a guardar silencio"',
-            'Diga: "Quiero hablar con un abogado"',
+            '"Estoy ejerciendo mi derecho a guardar silencio"',
+            '"Quiero hablar con un abogado"',
             'Puede preguntar: "¿Soy libre de irme?"'
           ]
         },
         dontItems: {
           en: [
-            'Don\'t answer questions about status, birthplace, or nationality',
+            'The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders',
             'Don\'t sign any documents',
-            'Don\'t show foreign IDs or passports'
+            'Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties',
+            'Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law'
           ],
           es: [
-            'No conteste preguntas sobre estatus, lugar de nacimiento o nacionalidad',
+            'El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas',
             'No firme ningún documento',
-            'No muestre identificaciones o pasaportes extranjeros'
+            'Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables',
+            'Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable'
           ]
         }
       },
@@ -376,34 +380,36 @@ const scenarios: Scenario[] = [
       },
       {
         title: {
-          en: 'Step 2: Exercise Your Rights',
-          es: 'Paso 2: Ejerza Sus Derechos'
+          en: 'Step 2: Rights and Options',
+          es: 'Paso 2: Derechos y Opciones'
         },
         description: {
-          en: 'Even if detained, you have rights.',
-          es: 'Incluso si está detenido, tiene derechos.'
+          en: 'Even if detained, you have rights. If you choose to invoke them, possible wording includes:',
+          es: 'Incluso si está detenido, tiene derechos. Si decide ejercerlos, estas son algunas frases posibles:'
         },
         doItems: {
           en: [
-            'Say: "I am exercising my right to remain silent"',
-            'Say: "I do not consent to a search"',
-            'Ask for an attorney'
+            '"I am exercising my right to remain silent"',
+            '"I do not consent to a search"',
+            '"I want to speak to a lawyer"'
           ],
           es: [
-            'Diga: "Estoy ejerciendo mi derecho a guardar silencio"',
-            'Diga: "No doy mi consentimiento para un registro"',
-            'Pida un abogado'
+            '"Estoy ejerciendo mi derecho a guardar silencio"',
+            '"No doy mi consentimiento para un registro"',
+            '"Quiero hablar con un abogado"'
           ]
         },
         dontItems: {
           en: [
-            'Don\'t answer questions about immigration status',
-            'Don\'t provide documents showing nationality',
+            'The right to remain silent can include questions about immigration status, citizenship and birthplace; separate rules can apply at borders and for some visa holders',
+            'Voluntarily showing documents indicating nationality can provide evidence in immigration proceedings; this does not remove applicable document duties',
+            'Under 8 U.S.C. §1304(e), noncitizens age 18 or older must carry the registration certificate or receipt card issued to them; other document duties depend on applicable law',
             'Don\'t physically resist'
           ],
           es: [
-            'No conteste preguntas sobre estatus migratorio',
-            'No proporcione documentos que muestren nacionalidad',
+            'El derecho a guardar silencio puede incluir preguntas sobre estatus migratorio, ciudadanía y lugar de nacimiento; pueden aplicarse reglas distintas en las fronteras y para algunos titulares de visas',
+            'Mostrar voluntariamente documentos que indiquen nacionalidad puede aportar pruebas en procedimientos migratorios; esto no elimina las obligaciones documentales aplicables',
+            'Según 8 U.S.C. §1304(e), los no ciudadanos de 18 años o más deben portar el certificado o tarjeta de registro que se les haya emitido; otras obligaciones documentales dependen de la ley aplicable',
             'No se resista físicamente'
           ]
         }
@@ -629,7 +635,7 @@ export function ScenarioGuide({ scenarioId }: ScenarioGuideProps) {
               <div className="bg-green-50 dark:bg-green-950/30 rounded-lg p-4">
                 <h4 className="font-semibold text-green-700 dark:text-green-400 mb-3 flex items-center gap-2">
                   <CheckCircle2 className="h-5 w-5" />
-                  {lang === 'es' ? 'HAGA ESTO' : 'DO THIS'}
+                  {lang === 'es' ? 'Opciones e información' : 'Options and information'}
                 </h4>
                 <ul className="space-y-2">
                   {currentScenario.steps[activeStep].doItems[lang].map((item, idx) => (
@@ -645,7 +651,7 @@ export function ScenarioGuide({ scenarioId }: ScenarioGuideProps) {
               <div className="bg-red-50 dark:bg-red-950/30 rounded-lg p-4">
                 <h4 className="font-semibold text-red-700 dark:text-red-400 mb-3 flex items-center gap-2">
                   <XCircle className="h-5 w-5" />
-                  {lang === 'es' ? 'NO HAGA ESTO' : 'DON\'T DO THIS'}
+                  {lang === 'es' ? 'Límites y riesgos' : 'Limits and risks'}
                 </h4>
                 <ul className="space-y-2">
                   {currentScenario.steps[activeStep].dontItems[lang].map((item, idx) => (

@@ -16,6 +16,11 @@ for (const language of ['en','es','zh'] as const) for (const theme of ['light','
       await faq.locator('summary').focus();await page.keyboard.press('Enter');await expect(faq.locator('p')).toBeVisible();
     }
     for(const text of [...captured[language].text,...captured[language].faq]) await expect(root).toContainText(text);
+    const familyAnswer=faqs.nth(6);
+    await expect(familyAnswer).not.toContainText('PM-602-0199');
+    await expect(familyAnswer).toContainText('21');
+    await expect(familyAnswer).toContainText(language==='en'?'does not itself grant a visa':language==='es'?'no otorga por sí sola una visa':'本身并不授予签证');
+    await expect(familyAnswer).toContainText(language==='en'?'neither is automatic or available in every case':language==='es'?'ninguno es automático ni está disponible en todos los casos':'两者都不是自动获准，也并非适用于所有情况');
     for(const href of captured[language].links) await expect(root.locator(`a[href="${href}"]`).first()).toBeVisible();
     const orgs=root.locator('.after-deportation-organizations a');await expect(orgs).toHaveCount(8);
     for(const link of await orgs.all()) await expect(link).toHaveAccessibleName(new RegExp(afterDeportationDesign[language].newTab));
