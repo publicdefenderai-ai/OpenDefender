@@ -34,6 +34,8 @@ export interface TexasSourceDocument {
 }
 
 const CODE_MAP: Array<[string, string]> = [
+  ["Bus. & Com. Code", "BC"],
+  ["Business & Commerce Code", "BC"],
   ["Loc. Gov’t Code", "LG"],
   ["Local Government Code", "LG"],
   ["Fin. Code", "FI"],
@@ -67,6 +69,7 @@ const CODE_MAP: Array<[string, string]> = [
 ];
 
 const CODE_PREFIX: Record<string, string> = {
+  BC: "Tex. Bus. & Com. Code",
   LG: "Tex. Loc. Gov’t Code",
   FI: "Tex. Fin. Code",
   UT: "Tex. Util. Code",

@@ -94889,6 +94889,10 @@ for (const group of ["Violent Crimes", "Theft & Property"]) {
   const ids = texasReviewedRecords.filter(row => ["29.02", "29.03", "29.04", "20.02"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
 }
+for (const group of ["Property Crimes", "Theft Crimes"]) {
+  const ids = texasReviewedRecords.filter(row => ["31.11", "31.20"].includes(row.references[0].section)).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
 for (const group of ["Fraud Crimes", "Theft Crimes"]) {
   const ids = texasReviewedRecords.filter(row => ["31.04", "32.21", "32.31", "32.315", "32.51"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
