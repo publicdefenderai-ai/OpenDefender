@@ -39,6 +39,11 @@ for (const language of ['en', 'es', 'zh'] as const) for (const theme of ['light'
    for(let j=0;j<baseline.fragments.length;j++) {
     await steps.nth(j).click();await expect(steps.nth(j)).toHaveAttribute('aria-pressed','true');
     for(const fragment of baseline.fragments[j]) await expect(root.locator('#scenarios')).toContainText(fragment);
+    await expect(root.locator('#scenarios')).not.toContainText(language==='es'?'No proporcione documentos que muestren nacionalidad':"Don't provide documents showing nationality");
+    if(i===0 && j===2) {
+     await expect(root.locator('#scenarios')).toContainText(language==='es'?'Si decide ejercer estos derechos':'If you choose to invoke these rights');
+     await expect(root.locator('#scenarios')).toContainText(language==='es'?'certificado o tarjeta de registro que se les haya emitido':'registration certificate or receipt card issued to them');
+    }
     expect(await root.locator('#scenarios button,#scenarios p,#scenarios li').evaluateAll(els=>els.filter(e=>{const r=e.getBoundingClientRect();return r.left< -1||r.right>innerWidth+1}).map(e=>e.textContent))).toEqual([]);
    }
   }
