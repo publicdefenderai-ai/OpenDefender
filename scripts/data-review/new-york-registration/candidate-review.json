@@ -1,0 +1,772 @@
+{
+  "packetKind": "consequence_research",
+  "status": "candidate_only_no_activation",
+  "scopeNotes": [
+    "13 consequence statements, not 13 charges. Applies to the §130.20 conviction family including attempts; no new attempted-offense catalog records.",
+    "No offense-date commencement is inferred from publisher revision dates. Historical cases, out-of-state/nonresident cases and youth adjudication eligibility require separate review.",
+    "This packet does not clear the registration publication prerequisite: individualized court designation, judicial constraints, chronology, complete applicable duties, API comparison and product integration remain outstanding.",
+    "Not an exhaustive compliance guide: travel, residency restrictions, other convictions, failure-to-register liability and all collateral duties remain outside this packet."
+  ],
+  "publicationPrerequisites": [
+    "Official API comparison",
+    "Offense and conviction chronology and historical applicability",
+    "Judicial and constitutional limits; complete applicable consequences",
+    "Reviewed localized product integration without imperative advice"
+  ],
+  "records": [
+    {
+      "candidateId": "ny-13020-registration-qualifying-conviction",
+      "section": "130.20",
+      "scope": "qualifying-conviction",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "An adult conviction of Penal Law §130.20, or an attempt to commit it, is expressly included in the sex-offense definition. This is not a determination that an arrest, accusation or youthful-offender adjudication is a qualifying conviction.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-A",
+        "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7",
+        "start": 491,
+        "end": 1373,
+        "text": "2. \"Sex offense\" means:  (a) (i) a conviction of or a conviction for\nan attempt to commit any of the provisions of sections 120.70, 130.20,\n130.25, 130.30, former section 130.40, former section 130.45, sections\n130.60, 230.34, 230.34-a, 250.50, 255.25, 255.26 and 255.27 or article\ntwo hundred sixty-three of the penal law, or section 135.05, 135.10,\n135.20 or 135.25 of such law relating to kidnapping offenses, provided\nthe victim of such kidnapping or related offense is less than seventeen\nyears old and the offender is not the parent of the victim, or section\n230.04, where the person patronized is in fact less than seventeen years\nof age, 230.05, 230.06, 230.11, 230.12, 230.13, subdivision two of\nsection 230.30, section 230.32, 230.33, or 230.34 of the penal law, or\nsection 230.25 of the penal law where the person prostituted is in fact\nless than seventeen years old, or "
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-youthful-offender",
+      "section": "130.20",
+      "scope": "youthful-offender",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "A youthful-offender adjudication is not a judgment of conviction for a crime or other offense. This packet does not determine eligibility for that adjudication; age alone does not establish it.",
+      "evidence": {
+        "sourceKey": "ny:CPL:720.35",
+        "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2",
+        "start": 67,
+        "end": 973,
+        "text": "1. A youthful offender adjudication is not a judgment of conviction\nfor a crime or any other offense, and does not operate as a\ndisqualification of any person so adjudged to hold public office or\npublic employment or to receive any license granted by public authority\nbut shall be deemed a conviction only for the purposes of transfer of\nsupervision and custody pursuant to section two hundred fifty-nine-m of\nthe executive law. A defendant for whom a youthful offender adjudication\nwas substituted, who was originally charged with prostitution as defined\nin section 230.00 of the penal law, shall be deemed a \"sexually\nexploited child\" as defined in subdivision one of section four hundred\nforty-seven-a of the social services law and therefore shall not be\nconsidered an adult for purposes related to the charges in the youthful\noffender proceeding or a proceeding under section 170.80 of this\nchapter.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-court-determination",
+      "section": "130.20",
+      "scope": "court-determination",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "The sentencing court determines the special designation and notification level using the statutory process and board recommendation. The person has hearing and counsel rights; the state bears a clear-and-convincing burden for facts supporting its requested determinations. The misdemeanor grade does not itself determine the risk level. Noncustodial determinations follow §168-D(2)–(3).",
+      "evidence": {
+        "sourceKey": "ny:COR:168-N",
+        "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1",
+        "start": 33,
+        "end": 6426,
+        "text": "1. A determination that an offender\nis a sexual predator, sexually violent offender, or predicate sex\noffender as defined in subdivision seven of section one hundred\nsixty-eight-a of this article shall be made prior to the discharge,\nparole, release to post-release supervision or release of such offender\nby the sentencing court applying the guidelines established in\nsubdivision five of section one hundred sixty-eight-l of this article\nafter receiving a recommendation from the board pursuant to section one\nhundred sixty-eight-l of this article.\n\n2. In addition, applying the guidelines established in subdivision\nfive of section one hundred sixty-eight-l of this article, the\nsentencing court shall also make a determination with respect to the\nlevel of notification, after receiving a recommendation from the board\npursuant to section one hundred sixty-eight-l of this article. Both\ndeterminations of the sentencing court shall be made thirty calendar\ndays prior to discharge, parole or release.\n\n3. No later than thirty days prior to the board's recommendation, the\nsex offender shall be notified that his or her case is under review and\nthat he or she is permitted to submit to the board any information\nrelevant to the review. Upon receipt of the board's recommendation, the\nsentencing court shall determine whether the sex offender was previously\nfound to be eligible for assigned counsel in the underlying case. Where\nsuch a finding was previously made, the court shall assign counsel to\nrepresent the offender, pursuant to article eighteen-B of the county\nlaw. At least twenty days prior to the determination proceeding, the\nsentencing court shall notify the district attorney, the sex offender\nand the sex offender's counsel, in writing, of the date of the\ndetermination proceeding and shall also provide the district attorney,\nthe sex offender and the sex offender's counsel with a copy of the\nrecommendation received from the board and any statement of the reasons\nfor the recommendation received from the board. This notice shall\ninclude the following statement or a substantially similar statement:\n\"This proceeding is being held to determine whether you will be\nclassified as a level 3 offender (risk of repeat offense is high), a\nlevel 2 offender (risk of repeat offense is moderate), or a level 1\noffender (risk of repeat offense is low), or whether you will be\ndesignated as a sexual predator, a sexually violent offender or a\npredicate sex offender, which will determine how long you must register\nas a sex offender and how much information can be provided to the public\nconcerning your registration. If you fail to appear at this proceeding,\nwithout sufficient excuse, it shall be held in your absence. Failure to\nappear may result in a longer period of registration or a higher level\nof community notification because you are not present to offer evidence\nor contest evidence offered by the district attorney.\" The written\nnotice to the sex offender shall also advise the offender that he or she\nhas a right to a hearing prior to the court's determination, and that he\nor she has the right to be represented by counsel at the hearing. If\ncounsel has been assigned to represent the offender at the determination\nproceeding, the notice shall also provide the name, address and\ntelephone number of the assigned counsel. Where counsel has not been\nassigned, the notice shall advise the sex offender that counsel will be\nappointed if he or she is financially unable to retain counsel, and a\nreturnable form shall be enclosed in the court's notice to the sex\noffender on which the sex offender may apply for assignment of counsel.\nIf the sex offender applies for assignment of counsel and the court\nfinds that the offender is financially unable to retain counsel, the\ncourt shall assign counsel to represent the sex offender pursuant to\narticle eighteen-B of the county law. If the district attorney seeks a\ndetermination that differs from the recommendation submitted by the\nboard, at least ten days prior to the determination proceeding the\ndistrict attorney shall provide to the court and the sex offender a\nstatement setting forth the determinations sought by the district\nattorney together with the reasons for seeking such determinations. The\ncourt shall allow the sex offender to appear and be heard. The state\nshall appear by the district attorney, or his or her designee, who shall\nbear the burden of proving the facts supporting the determinations\nsought by clear and convincing evidence. Where there is a dispute\nbetween the parties concerning the determinations, the court shall\nadjourn the hearing as necessary to permit the sex offender or the\ndistrict attorney to obtain materials relevant to the determinations\nfrom the state board of examiners of sex offenders or any state or local\nfacility, hospital, institution, office, agency, department or division.\nSuch materials may be obtained by subpoena if not voluntarily provided\nto the requesting party. In making the determinations the court shall\nreview any victim's statement and any relevant materials and evidence\nsubmitted by the sex offender and the district attorney and the\nrecommendation and any materials submitted by the board, and may\nconsider reliable hearsay evidence submitted by either party, provided\nthat it is relevant to the determinations. Facts previously proven at\ntrial or elicited at the time of entry of a plea of guilty shall be\ndeemed established by clear and convincing evidence and shall not be\nrelitigated. The court shall render an order setting forth its\ndeterminations and the findings of fact and conclusions of law on which\nthe determinations are based. A copy of the order shall be submitted by\nthe court to the division. Upon application of either party, the court\nshall seal any portion of the court file or record which contains\nmaterial that is confidential under any state or federal statute. Either\nparty may appeal as of right from the order pursuant to the provisions\nof articles fifty-five, fifty-six and fifty-seven of the civil practice\nlaw and rules. Where counsel has been assigned to represent the sex\noffender upon the ground that the sex offender is financially unable to\nretain counsel, that assignment shall be continued throughout the\npendency of the appeal, and the person may appeal as a poor person\npursuant to article eighteen-B of the county law.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-twenty-year",
+      "section": "130.20",
+      "scope": "twenty-year",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "Annual registration and verification last twenty years from initial registration for level one or an unclassified person only when the person has no sexual-predator, sexually-violent-offender or predicate-sex-offender designation.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-H",
+        "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa",
+        "start": 52,
+        "end": 415,
+        "text": "1. The duration of\nregistration and verification for a sex offender who has not been\ndesignated a sexual predator, or a sexually violent offender, or a\npredicate sex offender, and who is classified as a level one risk, or\nwho has not yet received a risk level classification, shall be annually\nfor a period of twenty years from the initial date of registration.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-lifetime",
+      "section": "130.20",
+      "scope": "lifetime",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "Section 168-H(2) provides annual lifetime registration for the specified special designations or level two or three, with its on-or-after March 11, 2002 qualifier. Eligible level-two registrants may obtain court-ordered relief under §168-O(1); lifetime does not mean automatic release after thirty years.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-H",
+        "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa",
+        "start": 415,
+        "end": 1036,
+        "text": "2. The duration of registration and verification for a sex offender\nwho, on or after March eleventh, two thousand two, is designated a\nsexual predator, or a sexually violent offender, or a predicate sex\noffender, or who is classified as a level two or level three risk, shall\nbe annually for life. Notwithstanding the foregoing, a sex offender who\nis classified as a level two risk and who is not designated a sexual\npredator, a sexually violent offender or a predicate sex offender, may\nbe relieved of the duty to register and verify as provided by\nsubdivision one of section one hundred sixty-eight-o of this article.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-relief",
+      "section": "130.20",
+      "scope": "relief",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "A level-two registrant without a sexual-predator, sexually-violent-offender or predicate designation may seek relief after at least thirty years registered. Relief requires a granted petition and clear and convincing proof that repeat-offense risk and threat to public safety make registration or verification no longer necessary. Such petitions cannot be considered more than once every two years; relief does not excuse a future qualifying conviction.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-O",
+        "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f",
+        "start": 46,
+        "end": 1585,
+        "text": "1. Any sex offender who\nis classified as a level two risk, and who has not been designated a\nsexual predator, or a sexually violent offender, or a predicate sex\noffender, who is required to register or verify pursuant to this article\nand who has been registered for a minimum period of thirty years may be\nrelieved of any further duty to register upon the granting of a petition\nfor relief by the sentencing court or by the court which made the\ndetermination regarding duration of registration and level of\nnotification. The sex offender shall bear the burden of proving by clear\nand convincing evidence that his or her risk of repeat offense and\nthreat to public safety is such that registration or verification is no\nlonger necessary. Such petition, if granted, shall not relieve the\npetitioner of the duty to register pursuant to this article upon\nconviction of any offense requiring registration in the future. Such a\npetition shall not be considered more than once every two years. In the\nevent that the sex offender's petition for relief is granted, the\ndistrict attorney may appeal as of right from the order pursuant to the\nprovisions of articles fifty-five, fifty-six and fifty-seven of the\ncivil practice law and rules. Where counsel has been assigned to\nrepresent the sex offender upon the ground that the sex offender is\nfinancially unable to retain counsel, that assignment shall be continued\nthroughout the pendency of the appeal, and the person may appeal as a\npoor person pursuant to article eighteen-B of the county law.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-modification",
+      "section": "130.20",
+      "scope": "modification",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "Modification of the notification level is a separate court process, not automatic termination of registration. The registrant bears a clear-and-convincing burden, and such a petition cannot be considered more than annually.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-O",
+        "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f",
+        "start": 1585,
+        "end": 2713,
+        "text": "2. Any sex offender required to register or verify pursuant to this\narticle may petition the sentencing court or the court which made the\ndetermination regarding the level of notification for an order modifying\nthe level of notification. The petition shall set forth the level of\nnotification sought, together with the reasons for seeking such\ndetermination. The sex offender shall bear the burden of proving the\nfacts supporting the requested modification by clear and convincing\nevidence. Such a petition shall not be considered more than annually. In\nthe event that the sex offender's petition to modify the level of\nnotification is granted, the district attorney may appeal as of right\nfrom the order pursuant to the provisions of articles fifty-five,\nfifty-six and fifty-seven of the civil practice law and rules. Where\ncounsel has been assigned to represent the sex offender upon the ground\nthat the sex offender is financially unable to retain counsel, that\nassignment shall be continued throughout the pendency of the appeal, and\nthe person may appeal as a poor person pursuant to article eighteen-B of\nthe county law.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-initial-registration",
+      "section": "130.20",
+      "scope": "initial-registration",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "Registration is due at least ten calendar days before discharge, parole, post-release supervision or release from confinement or commitment; for probation, a fine, conditional discharge or unconditional discharge, it occurs when sentence is imposed. Section 168-E separately requires facility notification and provision of the form at least fifteen days before release and its transmission at least ten days before release.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-F",
+        "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1",
+        "start": 41,
+        "end": 523,
+        "text": "1. Any sex offender shall,\n(a) at least ten calendar days prior to discharge, parole, release to\npost-release supervision or release from any state or local correctional\nfacility, hospital or institution where he or she was confined or\ncommitted, or, (b) at the time sentence is imposed for any sex offender\nreleased on probation or discharged upon payment of a fine, conditional\ndischarge or unconditional discharge, register with the division on a\nform prepared by the division.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-annual-verification",
+      "section": "130.20",
+      "scope": "annual-verification",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "Annual verification uses a signed form mailed within ten calendar days after receipt confirming residence; level two and three also confirm employment. The statute states a residence-unchanged exception to its failure-to-mail violation provision. Photo duties are separate.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-F",
+        "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1",
+        "start": 523,
+        "end": 4059,
+        "text": "2. For a sex offender required to register under this article on each\nanniversary of the sex offender's initial registration date during the\nperiod in which he is required to register under this section the\nfollowing applies:\n\n(a) The sex offender shall mail the verification form to the division\nwithin ten calendar days after receipt of the form.\n\n(b) The verification form shall be signed by the sex offender, and\nstate that he still resides at the address last reported to the\ndivision.\n\n(b-1) If the sex offender has been given a level two or three\ndesignation, such offender shall sign the verification form, and state\nthat he or she still is employed at the address last reported to the\ndivision.\n\n(b-2) If the sex offender has been given a level three designation, he\nor she shall personally appear at the law enforcement agency having\njurisdiction within twenty days of the first anniversary of the sex\noffender's initial registration and every year thereafter during the\nperiod of registration for the purpose of providing a current photograph\nof such offender. The law enforcement agency having jurisdiction shall\nphotograph the sex offender and shall promptly forward a copy of such\nphotograph to the division. For purposes of this paragraph, if such sex\noffender is confined in a state or local correctional facility, the\nlocal law enforcement agency having jurisdiction shall be the warden,\nsuperintendent, sheriff or other person in charge of the state or local\ncorrectional facility.\n\n(b-3) If the sex offender has been given a level one or level two\ndesignation, he or she shall personally appear at the law enforcement\nagency having jurisdiction within twenty days of the third anniversary\nof the sex offender's initial registration and every three years\nthereafter during the period of registration for the purpose of\nproviding a current photograph of such offender. The law enforcement\nagency having jurisdiction shall photograph the sex offender and shall\npromptly forward a copy of such photograph to the division. For purposes\nof this paragraph, if such sex offender is confined in a state or local\ncorrectional facility, the local law enforcement agency having\njurisdiction shall be the warden, superintendent, sheriff or other\nperson in charge of the state or local correctional facility.\n\n(c) If the sex offender fails to mail the signed verification form to\nthe division within ten calendar days after receipt of the form, he or\nshe shall be in violation of this section unless he proves that he or\nshe has not changed his or her residence address.\n\n(c-1) If the sex offender, to whom a notice has been mailed at the\nlast reported address pursuant to paragraph b of subdivision one of\nsection one hundred sixty-eight-b of this article, fails to personally\nappear at the law enforcement agency having jurisdiction, as provided in\nparagraph (b-2) or (b-3) of this subdivision, within twenty days of the\nanniversary of the sex offender's initial registration, or an alternate\nlater date scheduled by the law enforcement agency having jurisdiction,\nhe or she shall be in violation of this section. The duty to personally\nappear for such updated photograph shall be temporarily suspended during\nany period in which the sex offender is confined in any hospital or\ninstitution, and such sex offender shall personally appear for such\nupdated photograph no later than ninety days after release from such\nhospital or institution, or an alternate later date scheduled by the law\nenforcement agency having jurisdiction.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-photograph",
+      "section": "130.20",
+      "scope": "photograph",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "Level three has a photo appearance within twenty days of the first registration anniversary and annually thereafter; levels one and two within twenty days of the third anniversary and every three years thereafter. Section 168-F(2)(c-1) permits an alternate later agency date and suspends the personal photo duty during hospital or institutional confinement, with appearance no later than ninety days after release or an alternate later agency date. Correctional-facility photography uses the official in charge under (b-2)/(b-3).",
+      "evidence": {
+        "sourceKey": "ny:COR:168-F",
+        "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1",
+        "start": 1228,
+        "end": 4059,
+        "text": "(b-2) If the sex offender has been given a level three designation, he\nor she shall personally appear at the law enforcement agency having\njurisdiction within twenty days of the first anniversary of the sex\noffender's initial registration and every year thereafter during the\nperiod of registration for the purpose of providing a current photograph\nof such offender. The law enforcement agency having jurisdiction shall\nphotograph the sex offender and shall promptly forward a copy of such\nphotograph to the division. For purposes of this paragraph, if such sex\noffender is confined in a state or local correctional facility, the\nlocal law enforcement agency having jurisdiction shall be the warden,\nsuperintendent, sheriff or other person in charge of the state or local\ncorrectional facility.\n\n(b-3) If the sex offender has been given a level one or level two\ndesignation, he or she shall personally appear at the law enforcement\nagency having jurisdiction within twenty days of the third anniversary\nof the sex offender's initial registration and every three years\nthereafter during the period of registration for the purpose of\nproviding a current photograph of such offender. The law enforcement\nagency having jurisdiction shall photograph the sex offender and shall\npromptly forward a copy of such photograph to the division. For purposes\nof this paragraph, if such sex offender is confined in a state or local\ncorrectional facility, the local law enforcement agency having\njurisdiction shall be the warden, superintendent, sheriff or other\nperson in charge of the state or local correctional facility.\n\n(c) If the sex offender fails to mail the signed verification form to\nthe division within ten calendar days after receipt of the form, he or\nshe shall be in violation of this section unless he proves that he or\nshe has not changed his or her residence address.\n\n(c-1) If the sex offender, to whom a notice has been mailed at the\nlast reported address pursuant to paragraph b of subdivision one of\nsection one hundred sixty-eight-b of this article, fails to personally\nappear at the law enforcement agency having jurisdiction, as provided in\nparagraph (b-2) or (b-3) of this subdivision, within twenty days of the\nanniversary of the sex offender's initial registration, or an alternate\nlater date scheduled by the law enforcement agency having jurisdiction,\nhe or she shall be in violation of this section. The duty to personally\nappear for such updated photograph shall be temporarily suspended during\nany period in which the sex offender is confined in any hospital or\ninstitution, and such sex offender shall personally appear for such\nupdated photograph no later than ninety days after release from such\nhospital or institution, or an alternate later date scheduled by the law\nenforcement agency having jurisdiction.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-ninety-day-verification",
+      "section": "130.20",
+      "scope": "ninety-day-verification",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "A sexual predator or level-three registrant personally verifies the address every ninety calendar days after the specified release or supervision/discharge start. The duty is temporarily suspended during correctional-facility, hospital or institutional confinement and immediately recommences on release. This is not a rule for every lifetime registrant.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-F",
+        "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1",
+        "start": 4059,
+        "end": 5239,
+        "text": "3. The provisions of subdivision two of this section shall be applied\nto a sex offender required to register under this article except that\nsuch sex offender designated as a sexual predator or having been given a\nlevel three designation must personally verify his or her address with\nthe local law enforcement agency every ninety calendar days after the\ndate of release or commencement of parole or post-release supervision,\nor probation, or release on payment of a fine, conditional discharge or\nunconditional discharge. At such time the law enforcement agency having\njurisdiction may take a new photograph of such sex offender if it\nappears that the offender has had a change in appearance since the most\nrecent photograph taken pursuant to paragraph (b-2) of subdivision two\nof this section. If such photograph is taken, the law enforcement agency\nshall promptly forward a copy of such photograph to the division. The\nduty to personally verify shall be temporarily suspended during any\nperiod in which the sex offender is confined to any state or local\ncorrectional facility, hospital or institution and shall immediately\nrecommence on the date of the sex offender's release.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-changes",
+      "section": "130.20",
+      "scope": "changes",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "Registration of changes to address, the specified internet accounts or identifiers, or higher-education enrollment, attendance, employment or residence status is due no later than ten calendar days after change. A ten-dollar fee accompanies address or higher-education-status changes; failure to pay does not affect acceptance of the change.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-F",
+        "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1",
+        "start": 5239,
+        "end": 6066,
+        "text": "4. Any sex offender shall register with the division no later than ten\ncalendar days after any change of address, internet accounts with\ninternet access providers belonging to such offender, internet\nidentifiers that such offender uses, or his or her status of enrollment,\nattendance, employment or residence at any institution of higher\neducation. A fee of ten dollars, as authorized by subdivision eight of\nsection one hundred sixty-eight-b of this article, shall be submitted by\nthe sex offender each time such offender registers any change of address\nor any change of his or her status of enrollment, attendance, employment\nor residence at any institution of higher education. Any failure or\nomission to submit the required fee shall not affect the acceptance by\nthe division of the change of address or change of status.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    },
+    {
+      "candidateId": "ny-13020-registration-reversal-pardon",
+      "section": "130.20",
+      "scope": "reversal-pardon",
+      "recordKind": "consequence_statement",
+      "publicationStatus": "research_only_blocked",
+      "summary": "The registration duty does not apply when the conviction was reversed on appeal or pardoned by the governor. This does not resolve other convictions or other jurisdictions.",
+      "evidence": {
+        "sourceKey": "ny:COR:168-F",
+        "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1",
+        "start": 6066,
+        "end": 6251,
+        "text": "5. The duty to register under the provisions of this article shall not\nbe applicable to any sex offender whose conviction was reversed upon\nappeal or who was pardoned by the governor.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:COR:168-D",
+          "contentSha256": "51969037823a8aabda900f1ce7d6553538a6480f6aeea62ff6a6c6763356dabc"
+        },
+        {
+          "sourceKey": "ny:COR:168-E",
+          "contentSha256": "4840309c672bf61149bb11223acede159134385456ffcca09fc1107d3043418c"
+        },
+        {
+          "sourceKey": "ny:COR:168-H",
+          "contentSha256": "4d5525600fa8acda7e86fc16c4421bf7f49c753782542d8e43c81557427723aa"
+        },
+        {
+          "sourceKey": "ny:COR:168-N",
+          "contentSha256": "7c9360559099ce8eccf64927fb5ccbb3977cbe11fe5e45ec5e1e130f5ef4a6f1"
+        },
+        {
+          "sourceKey": "ny:COR:168-O",
+          "contentSha256": "45a08039f6b72419052ca935bb5714af89bc13182024bdfdc69b8782973cc06f"
+        },
+        {
+          "sourceKey": "ny:CPL:720.35",
+          "contentSha256": "a3b9e058376208745daa24ac2c451606eecfbe98775eb16b5e2d8cbf5f5becc2"
+        },
+        {
+          "sourceKey": "ny:COR:168-A",
+          "contentSha256": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7"
+        },
+        {
+          "sourceKey": "ny:COR:168-F",
+          "contentSha256": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1"
+        },
+        {
+          "sourceKey": "ny:COR:168-L",
+          "contentSha256": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c"
+        },
+        {
+          "sourceKey": "ny:PEN:130.20",
+          "contentSha256": "9d308e7f666d106e5f7328fd017b5213de9029d84cb84c42584c6d392dc76847"
+        }
+      ],
+      "limitations": "Current adult-conviction framework only; no individualized risk, historical applicability or complete compliance determination."
+    }
+  ]
+}
