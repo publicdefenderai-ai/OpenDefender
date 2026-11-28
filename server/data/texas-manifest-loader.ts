@@ -1,3 +1,4 @@
+import { expandTexasManifest } from "./texas-manifest-format";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { criminalCharges } from "@shared/criminal-charges";
@@ -12,7 +13,7 @@ export const TEXAS_MANIFEST_PATH = resolve(
 export function loadTexasAuthorityManifest(
   manifestPath: string = TEXAS_MANIFEST_PATH,
 ): TexasAuthorityManifest {
-  const raw = JSON.parse(readFileSync(manifestPath, "utf8")) as {
+  const raw = expandTexasManifest(JSON.parse(readFileSync(manifestPath, "utf8"))) as {
     jurisdiction?: string;
     generatedAt?: string;
     source?: string;

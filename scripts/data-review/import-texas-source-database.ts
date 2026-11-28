@@ -1,3 +1,4 @@
+import { compactTexasManifest } from "../../server/data/texas-manifest-format";
 /**
  * Import and verify the complete Texas catalog against the Texas Legislative
  * Council's TCSS static HTML resources. This is the only Texas authority
@@ -203,7 +204,7 @@ export async function main(): Promise<void> {
   };
   const outputPath = path.join(process.cwd(), "scripts/data-review/output/tx-source-manifest.json");
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
-  fs.writeFileSync(outputPath, JSON.stringify(manifest, null, 2));
+  fs.writeFileSync(outputPath, JSON.stringify(compactTexasManifest(manifest), null, 2) + "\n");
   console.log(JSON.stringify({
     outputPath,
     catalogRecords: catalogRecords.length,

@@ -23,3 +23,7 @@ Before handing off any batch that adds, retires, holds or changes a selectable i
 - Run typecheck and build. Record actual exit codes, exact revisions and any unresolved failures. Before merge, test the combined order against current main and update dependent drafts so they preserve both source decisions and corrections.
 
 Research-only packets that change none of these surfaces still require evidence replay and their focused tests; a later publication integration must run these consistency checks.
+
+## Texas compact manifest updates
+
+Texas stores repeated provision text once in its manifest. Expand with `expandTexasManifest`, apply the authorized record changes, and write with `compactTexasManifest`; do not append inline content to compact records. Preserve all acquisition/effective dates and existing snapshot hashes. Run the offline canonical-format check and the ordinary consistency checks. The [storage contract](texas-manifest-storage.md) explains the loader compatibility boundary and independent preconversion baseline.
