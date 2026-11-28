@@ -1,0 +1,39 @@
+import { describe, it, expect } from "vitest";
+import candidate from "../scripts/data-review/output/texas-mail-key-candidate.json";
+import { extractTexasEnactment } from "../scripts/data-review/lib/texas-enactment";
+import { checkTexasMailKeyCandidate } from "../scripts/data-review/check-texas-mail-key-candidate";
+import { loadTexasAuthorityManifest } from "../server/data/texas-manifest-loader";
+import { texasReviewedRecords } from "../shared/texas-reviewed";
+
+describe("enactment-specific mail-key research", () => {
+ it("replays enacted conduct and grading without adding eligible records", () => {
+  expect(checkTexasMailKeyCandidate()).toMatchObject({scopes:2,catalogAdditions:0});
+  expect(candidate.scopes.map(r=>r.degree)).toEqual(["F3","F2"]);
+  expect(candidate.scopes.every(r=>r.conductSubdivision==="(b)"&&r.gradingSubdivision==="(c)")).toBe(true);
+  expect(candidate.scopes[1].condition).toContain("under this section");
+  const manifest=loadTexasAuthorityManifest();
+  for(const row of candidate.scopes){expect(manifest.catalogRecords.some(r=>r.chargeId===row.id)).toBe(false);expect(texasReviewedRecords.some(r=>r.id===row.id)).toBe(false);}
+ });
+ it("rejects altered research grades, prior conditions and subdivision bindings",()=>{
+  for(const field of ["degree","condition","conductSubdivision","gradingSubdivision"] as const){
+   const packet=structuredClone(candidate);packet.scopes[1][field]+=" changed";
+   expect(()=>checkTexasMailKeyCandidate(packet)).toThrow(/scope mapping/);
+  }
+ });
+ it("extracts the mail-key body, never the first gift-card (b)/(c)",()=>{
+  const r=extractTexasEnactment(candidate.document.text,candidate.enactment);
+  expect(candidate.document.text.slice(r.start,r.end)).toBe(r.text);
+  expect(r.text).toContain('"Postal service"');expect(r.text).not.toContain("gift card");expect(r.text).not.toContain("artificially generated");
+ });
+ it.each(["act","title","effectiveDate","section"] as const)("rejects a mismatched %s",field=>{
+  expect(()=>extractTexasEnactment(candidate.document.text,{...candidate.enactment,[field]:candidate.enactment[field]+" changed"})).toThrow();
+ });
+ it("rejects duplicate enactment blocks and conflicting history",()=>{
+  expect(()=>extractTexasEnactment(candidate.document.text+" "+candidate.document.text,candidate.enactment)).toThrow(/duplicate/);
+  expect(()=>extractTexasEnactment(candidate.document.text.replace(`Added by ${candidate.enactment.act},`,"Added by a different Act,"),candidate.enactment)).toThrow(/history/);
+ });
+ it("rejects missing mail text even when sibling references name its Act",()=>{
+  const r=extractTexasEnactment(candidate.document.text,candidate.enactment);
+  expect(()=>extractTexasEnactment(candidate.document.text.slice(0,r.start)+candidate.document.text.slice(r.end),candidate.enactment)).toThrow();
+ });
+});
