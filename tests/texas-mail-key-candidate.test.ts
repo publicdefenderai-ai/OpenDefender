@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { describe, it, expect } from "vitest";
 import candidate from "../scripts/data-review/output/texas-mail-key-candidate.json";
 import { extractTexasEnactment } from "../scripts/data-review/lib/texas-enactment";
@@ -19,6 +20,20 @@ describe("enactment-specific mail-key research", () => {
    const packet=structuredClone(candidate);packet.scopes[1][field]+=" changed";
    expect(()=>checkTexasMailKeyCandidate(packet)).toThrow(/scope mapping/);
   }
+ });
+ it("rejects coordinated date and footer changes even with a recomputed source hash",()=>{
+  const packet=structuredClone(candidate);
+  const oldFooter=`Added by ${packet.enactment.act}, eff. ${packet.enactment.effectiveDate}.`;
+  packet.enactment.effectiveDate="September 2, 2025";
+  packet.document.effectiveDateStart=packet.enactment.effectiveDate;
+  packet.document.text=packet.document.text.replace(oldFooter,`Added by ${packet.enactment.act}, eff. ${packet.enactment.effectiveDate}.`);
+  expect(packet.document.text).not.toBe(candidate.document.text);
+  packet.document.textSha256=createHash("sha256").update(packet.document.text).digest("hex");
+  expect(()=>checkTexasMailKeyCandidate(packet)).toThrow(/Enactment identity/);
+ });
+ it.each(["code","section","sourceUrl","effectiveDateStart"] as const)("rejects changed document %s",field=>{
+  const packet=structuredClone(candidate);packet.document[field]+=" changed";
+  expect(()=>checkTexasMailKeyCandidate(packet)).toThrow(/Document identity/);
  });
  it("extracts the mail-key body, never the first gift-card (b)/(c)",()=>{
   const r=extractTexasEnactment(candidate.document.text,candidate.enactment);
