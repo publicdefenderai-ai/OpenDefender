@@ -1,0 +1,866 @@
+[
+  {
+    "id": "tx-pc-25-071-direct-ordinary",
+    "name": "Bias/prejudice protective order: direct threatening communication (ordinary)",
+    "officialTitle": "VIOLATION OF PROTECTIVE ORDER PREVENTING OFFENSE CAUSED BY BIAS OR PREJUDICE.",
+    "category": "misdemeanor",
+    "code": "25.071(a)(2)(A)",
+    "citation": "Tex. Penal Code § 25.071(a)(2)(A)",
+    "conduct": "Knowingly or intentionally violating an order issued under Code of Criminal Procedure Chapter 7B, Subchapter C, by the specified conduct. This requires an actual qualifying bias-or-prejudice protective order and violation of its terms, not merely a dispute or an allegation of bias. Articles 7B.101–.103 govern the request, required court findings and enforcement, including constable service. Directly communicating with a protected individual in a threatening or harassing manner. This ordinary-grade scope excludes two or more prior §25.071 convictions and violation of the order by committing an assault. Either finding makes §25.071(d) a third-degree felony; an ordinary communication or proximity allegation alone does not establish assault. Section (c) prohibits arresting a person protected by the order for violating that order. Section (b) permits prosecution under this section and another applicable Penal Code provision; the separate offense must independently be established. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying general enhancement findings require separate analysis; none is presumed. The Chapter 7B cross-reference applies from January 1, 2021; earlier conduct requires the applicable former provisions. The bias/prejudice offense itself was created in 2001, not 2021. This is not a finding that any particular order is valid or enforceable.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.103",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-071-direct-priors",
+    "name": "Bias/prejudice protective order: direct threatening communication (two priors)",
+    "officialTitle": "VIOLATION OF PROTECTIVE ORDER PREVENTING OFFENSE CAUSED BY BIAS OR PREJUDICE.",
+    "category": "felony",
+    "code": "25.071(a)(2)(A)",
+    "citation": "Tex. Penal Code § 25.071(a)(2)(A)",
+    "conduct": "Knowingly or intentionally violating an order issued under Code of Criminal Procedure Chapter 7B, Subchapter C, by the specified conduct. This requires an actual qualifying bias-or-prejudice protective order and violation of its terms, not merely a dispute or an allegation of bias. Articles 7B.101–.103 govern the request, required court findings and enforcement, including constable service. Directly communicating with a protected individual in a threatening or harassing manner. The F3 branch requires TWO OR MORE prior convictions UNDER §25.071 shown at trial; §25.07 or §25.072 convictions are not silently substituted. Section (c) prohibits arresting a person protected by the order for violating that order. Section (b) permits prosecution under this section and another applicable Penal Code provision; the separate offense must independently be established. ",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying general enhancement findings require separate analysis; none is presumed. The Chapter 7B cross-reference applies from January 1, 2021; earlier conduct requires the applicable former provisions. The bias/prejudice offense itself was created in 2001, not 2021. This is not a finding that any particular order is valid or enforceable.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.103",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-071-indirect-ordinary",
+    "name": "Bias/prejudice protective order: threat through another person (ordinary)",
+    "officialTitle": "VIOLATION OF PROTECTIVE ORDER PREVENTING OFFENSE CAUSED BY BIAS OR PREJUDICE.",
+    "category": "misdemeanor",
+    "code": "25.071(a)(2)(B)",
+    "citation": "Tex. Penal Code § 25.071(a)(2)(B)",
+    "conduct": "Knowingly or intentionally violating an order issued under Code of Criminal Procedure Chapter 7B, Subchapter C, by the specified conduct. This requires an actual qualifying bias-or-prejudice protective order and violation of its terms, not merely a dispute or an allegation of bias. Articles 7B.101–.103 govern the request, required court findings and enforcement, including constable service. Communicating a threat through another person to a protected individual. This ordinary-grade scope excludes two or more prior §25.071 convictions and violation of the order by committing an assault. Either finding makes §25.071(d) a third-degree felony; an ordinary communication or proximity allegation alone does not establish assault. Section (c) prohibits arresting a person protected by the order for violating that order. Section (b) permits prosecution under this section and another applicable Penal Code provision; the separate offense must independently be established. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying general enhancement findings require separate analysis; none is presumed. The Chapter 7B cross-reference applies from January 1, 2021; earlier conduct requires the applicable former provisions. The bias/prejudice offense itself was created in 2001, not 2021. This is not a finding that any particular order is valid or enforceable.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.103",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-071-indirect-priors",
+    "name": "Bias/prejudice protective order: threat through another person (two priors)",
+    "officialTitle": "VIOLATION OF PROTECTIVE ORDER PREVENTING OFFENSE CAUSED BY BIAS OR PREJUDICE.",
+    "category": "felony",
+    "code": "25.071(a)(2)(B)",
+    "citation": "Tex. Penal Code § 25.071(a)(2)(B)",
+    "conduct": "Knowingly or intentionally violating an order issued under Code of Criminal Procedure Chapter 7B, Subchapter C, by the specified conduct. This requires an actual qualifying bias-or-prejudice protective order and violation of its terms, not merely a dispute or an allegation of bias. Articles 7B.101–.103 govern the request, required court findings and enforcement, including constable service. Communicating a threat through another person to a protected individual. The F3 branch requires TWO OR MORE prior convictions UNDER §25.071 shown at trial; §25.07 or §25.072 convictions are not silently substituted. Section (c) prohibits arresting a person protected by the order for violating that order. Section (b) permits prosecution under this section and another applicable Penal Code provision; the separate offense must independently be established. ",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying general enhancement findings require separate analysis; none is presumed. The Chapter 7B cross-reference applies from January 1, 2021; earlier conduct requires the applicable former provisions. The bias/prejudice offense itself was created in 2001, not 2021. This is not a finding that any particular order is valid or enforceable.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.103",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-071-no-contact-ordinary",
+    "name": "Bias/prejudice protective order: communication barred by order (ordinary)",
+    "officialTitle": "VIOLATION OF PROTECTIVE ORDER PREVENTING OFFENSE CAUSED BY BIAS OR PREJUDICE.",
+    "category": "misdemeanor",
+    "code": "25.071(a)(2)(C)",
+    "citation": "Tex. Penal Code § 25.071(a)(2)(C)",
+    "conduct": "Knowingly or intentionally violating an order issued under Code of Criminal Procedure Chapter 7B, Subchapter C, by the specified conduct. This requires an actual qualifying bias-or-prejudice protective order and violation of its terms, not merely a dispute or an allegation of bias. Articles 7B.101–.103 govern the request, required court findings and enforcement, including constable service. Communicating in any manner with the protected individual, but only if the order prohibits ANY communication with that individual. This ordinary-grade scope excludes two or more prior §25.071 convictions and violation of the order by committing an assault. Either finding makes §25.071(d) a third-degree felony; an ordinary communication or proximity allegation alone does not establish assault. Section (c) prohibits arresting a person protected by the order for violating that order. Section (b) permits prosecution under this section and another applicable Penal Code provision; the separate offense must independently be established. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying general enhancement findings require separate analysis; none is presumed. The Chapter 7B cross-reference applies from January 1, 2021; earlier conduct requires the applicable former provisions. The bias/prejudice offense itself was created in 2001, not 2021. This is not a finding that any particular order is valid or enforceable.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(a)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.103",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-071-no-contact-priors",
+    "name": "Bias/prejudice protective order: communication barred by order (two priors)",
+    "officialTitle": "VIOLATION OF PROTECTIVE ORDER PREVENTING OFFENSE CAUSED BY BIAS OR PREJUDICE.",
+    "category": "felony",
+    "code": "25.071(a)(2)(C)",
+    "citation": "Tex. Penal Code § 25.071(a)(2)(C)",
+    "conduct": "Knowingly or intentionally violating an order issued under Code of Criminal Procedure Chapter 7B, Subchapter C, by the specified conduct. This requires an actual qualifying bias-or-prejudice protective order and violation of its terms, not merely a dispute or an allegation of bias. Articles 7B.101–.103 govern the request, required court findings and enforcement, including constable service. Communicating in any manner with the protected individual, but only if the order prohibits ANY communication with that individual. The F3 branch requires TWO OR MORE prior convictions UNDER §25.071 shown at trial; §25.07 or §25.072 convictions are not silently substituted. Section (c) prohibits arresting a person protected by the order for violating that order. Section (b) permits prosecution under this section and another applicable Penal Code provision; the separate offense must independently be established. ",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying general enhancement findings require separate analysis; none is presumed. The Chapter 7B cross-reference applies from January 1, 2021; earlier conduct requires the applicable former provisions. The bias/prejudice offense itself was created in 2001, not 2021. This is not a finding that any particular order is valid or enforceable.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(a)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.103",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-071-proximity-ordinary",
+    "name": "Bias/prejudice protective order: prohibited proximity (ordinary)",
+    "officialTitle": "VIOLATION OF PROTECTIVE ORDER PREVENTING OFFENSE CAUSED BY BIAS OR PREJUDICE.",
+    "category": "misdemeanor",
+    "code": "25.071(a)(3)",
+    "citation": "Tex. Penal Code § 25.071(a)(3)",
+    "conduct": "Knowingly or intentionally violating an order issued under Code of Criminal Procedure Chapter 7B, Subchapter C, by the specified conduct. This requires an actual qualifying bias-or-prejudice protective order and violation of its terms, not merely a dispute or an allegation of bias. Articles 7B.101–.103 govern the request, required court findings and enforcement, including constable service. Going to or near the protected individual’s residence or place of employment or business in violation of the order; proximity alone without a prohibited location under the qualifying order is not enough. This ordinary-grade scope excludes two or more prior §25.071 convictions and violation of the order by committing an assault. Either finding makes §25.071(d) a third-degree felony; an ordinary communication or proximity allegation alone does not establish assault. Section (c) prohibits arresting a person protected by the order for violating that order. Section (b) permits prosecution under this section and another applicable Penal Code provision; the separate offense must independently be established. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying general enhancement findings require separate analysis; none is presumed. The Chapter 7B cross-reference applies from January 1, 2021; earlier conduct requires the applicable former provisions. The bias/prejudice offense itself was created in 2001, not 2021. This is not a finding that any particular order is valid or enforceable.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.103",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-071-proximity-priors",
+    "name": "Bias/prejudice protective order: prohibited proximity (two priors)",
+    "officialTitle": "VIOLATION OF PROTECTIVE ORDER PREVENTING OFFENSE CAUSED BY BIAS OR PREJUDICE.",
+    "category": "felony",
+    "code": "25.071(a)(3)",
+    "citation": "Tex. Penal Code § 25.071(a)(3)",
+    "conduct": "Knowingly or intentionally violating an order issued under Code of Criminal Procedure Chapter 7B, Subchapter C, by the specified conduct. This requires an actual qualifying bias-or-prejudice protective order and violation of its terms, not merely a dispute or an allegation of bias. Articles 7B.101–.103 govern the request, required court findings and enforcement, including constable service. Going to or near the protected individual’s residence or place of employment or business in violation of the order; proximity alone without a prohibited location under the qualifying order is not enough. The F3 branch requires TWO OR MORE prior convictions UNDER §25.071 shown at trial; §25.07 or §25.072 convictions are not silently substituted. Section (c) prohibits arresting a person protected by the order for violating that order. Section (b) permits prosecution under this section and another applicable Penal Code provision; the separate offense must independently be established. ",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying general enhancement findings require separate analysis; none is presumed. The Chapter 7B cross-reference applies from January 1, 2021; earlier conduct requires the applicable former provisions. The bias/prejudice offense itself was created in 2001, not 2021. This is not a finding that any particular order is valid or enforceable.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.071",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "7B.103",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-072-ordinary",
+    "name": "Repeated protective-order or bond violations (ordinary)",
+    "officialTitle": "REPEATED VIOLATION OF CERTAIN COURT ORDERS OR CONDITIONS OF BOND IN FAMILY VIOLENCE, CHILD ABUSE OR NEGLECT, SEXUAL ASSAULT OR ABUSE, INDECENT ASSAULT, STALKING, OR TRAFFICKING CASE.",
+    "category": "felony",
+    "code": "25.072(a)",
+    "citation": "Tex. Penal Code § 25.072(a)",
+    "conduct": "During a period of TWELVE MONTHS OR LESS, engaging TWO OR MORE TIMES in conduct each constituting an offense under §25.07. Two convictions are not required, and two accusations alone do not establish the conduct. Each act must violate a qualifying safety bond condition or qualifying protective order and satisfy §25.07’s particular conduct and mental-state requirements. This does not aggregate §25.071 violations merely because they also involve an order. This F3 scope excludes the additional finding in §25.072(e) that at least one act was punishable as a state jail felony under §25.07(g)(1)(B), which makes the repeated offense F2. The jury must unanimously agree the defendant committed at least two qualifying acts within the period. Section (c) limits conviction in the same criminal action for another offense containing the alleged conduct, subject to its alternative-charge, outside-period and lesser-included provisions. Section (d) bars multiple §25.072(a) counts when all alleged conduct violates one court order or one setting of bond. These protections are distinct from the offense’s two-act requirement.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a fine up to $10,000. Qualifying general enhancement findings require separate analysis; none is presumed. H.B.2073 added the F2 branch effective September 1, 2025. If ANY element predates that date, the Act retains earlier law; current grading is not applied retroactively. The repeated-violation offense existed before this amendment.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-072-qualifying-weapon",
+    "name": "Repeated protective-order or bond violations (qualifying weapon act)",
+    "officialTitle": "REPEATED VIOLATION OF CERTAIN COURT ORDERS OR CONDITIONS OF BOND IN FAMILY VIOLENCE, CHILD ABUSE OR NEGLECT, SEXUAL ASSAULT OR ABUSE, INDECENT ASSAULT, STALKING, OR TRAFFICKING CASE.",
+    "category": "felony",
+    "code": "25.072(a)",
+    "citation": "Tex. Penal Code § 25.072(a)",
+    "conduct": "During a period of TWELVE MONTHS OR LESS, engaging TWO OR MORE TIMES in conduct each constituting an offense under §25.07. Two convictions are not required, and two accusations alone do not establish the conduct. Each act must violate a qualifying safety bond condition or qualifying protective order and satisfy §25.07’s particular conduct and mental-state requirements. This does not aggregate §25.071 violations merely because they also involve an order. At least one act must be punishable as a STATE JAIL FELONY specifically under §25.07(g)(1)(B): the defendant violated an order or bond condition in a manner described by §25.07(a)(1),(2),(3),(5),(6),or(7) WHILE POSSESSING a deadly weapon. Subsection (a)(4) firearm possession alone is excluded. Section (g)(1) is subject to (g)(2): the two-prior or assault/stalking F3 branches are not treated as this state-jail predicate. Any weapon allegation or any felony violation does not suffice. The jury must unanimously agree the defendant committed at least two qualifying acts within the period. Section (c) limits conviction in the same criminal action for another offense containing the alleged conduct, subject to its alternative-charge, outside-period and lesser-included provisions. Section (d) bars multiple §25.072(a) counts when all alleged conduct violates one court order or one setting of bond. These protections are distinct from the offense’s two-act requirement.",
+    "penalty": "Second-degree felony: ordinarily two to twenty years in prison and a fine up to $10,000. Qualifying general enhancement findings require separate analysis; none is presumed. H.B.2073 added the F2 branch effective September 1, 2025. If ANY element predates that date, the Act retains earlier law; current grading is not applied retroactively. The repeated-violation offense existed before this amendment.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.072",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "25.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
