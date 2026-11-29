@@ -1,12 +1,8 @@
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
-import { BookOpen, Scale, Landmark, LogOut, Clock, Loader2, ChevronRight, Timer } from "lucide-react";
 import { Link } from "wouter";
 import { useTranslation } from "react-i18next";
-
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
@@ -14,16 +10,16 @@ import { VerificationGuard } from "@/components/attorney/verification-guard";
 import { SessionTimer } from "@/components/attorney/session-timer";
 import { useAttorneySession } from "@/hooks/use-attorney-session";
 import type { PlaybookSummary } from "@shared/playbooks/schema";
+import { attorneyPlaybooksDesign } from "@/locales/attorney-playbooks-design";
+import "./playbooks.css";
 
-// ─── Phase definitions ────────────────────────────────────────────────────────
-
-interface Phase {
-  id: string;
-  label: string;
-  description: string;
-  ids: string[];
+function useCopy() {
+  const { i18n } = useTranslation();
+  const language = (i18n.resolvedLanguage || i18n.language || "en").split("-")[0];
+  return { copy: attorneyPlaybooksDesign[language === "es" || language === "zh" ? language : "en"], language };
 }
 
+interface Phase { id: string; label: string; description: string; ids: string[]; }
 const CRIMINAL_PHASES: Phase[] = [
   {
     id: "arrest",
@@ -90,238 +86,98 @@ const IMMIGRATION_PHASES: Phase[] = [
   },
 ];
 
-// ─── Difficulty styling ───────────────────────────────────────────────────────
 
-const difficultyConfig: Record<string, { label: string; className: string }> = {
-  basic:        { label: "Basic",        className: "bg-green-100 text-green-800 dark:bg-green-900/40 dark:text-green-300" },
-  intermediate: { label: "Intermediate", className: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300" },
-  advanced:     { label: "Advanced",     className: "bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-300" },
-};
-
-// ─── Playbook card ────────────────────────────────────────────────────────────
-
-function PlaybookCard({ playbook }: { playbook: PlaybookSummary }) {
-  const diff = difficultyConfig[playbook.difficultyLevel] ?? difficultyConfig.basic;
-
+function PlaybookRow({ playbook }: { playbook: PlaybookSummary }) {
   return (
-    <Link href={`/attorney/playbooks/${playbook.id}`}>
-      <div className="editorial-card editorial-card-interactive group h-full flex flex-col p-4 cursor-pointer">
-        {/* Top row: difficulty badge + chevron */}
-        <div className="flex items-center justify-between mb-3">
-          <span className={`text-[11px] font-semibold px-2 py-0.5 rounded-full ${diff.className}`}>
-            {diff.label}
-          </span>
-          <ChevronRight className="h-4 w-4 text-muted-foreground group-hover:text-[var(--editorial-signal)] transition-colors" />
-        </div>
-
-        {/* Name */}
-        <p className="font-semibold text-sm leading-snug mb-1.5 group-hover:text-[var(--editorial-signal)] transition-colors">
-          {playbook.name}
-        </p>
-
-        {/* Tagline */}
-        <p className="text-xs text-muted-foreground leading-relaxed flex-1">
-          {playbook.tagline}
-        </p>
-
-        {/* Timeline footer */}
-        {playbook.typicalTimeline && (
-          <div className="flex items-center gap-1.5 mt-3 pt-3 border-t">
-            <Timer className="h-3 w-3 text-muted-foreground shrink-0" />
-            <span className="text-[11px] text-muted-foreground">{playbook.typicalTimeline}</span>
-          </div>
-        )}
+    <Link className="playbook-catalog-row" href={`/attorney/playbooks/${playbook.id}`} lang="en">
+      <div><h3>{playbook.name}</h3><p>{playbook.tagline}</p></div>
+      <div className="playbook-catalog-meta">
+        <span>{playbook.difficultyLevel.charAt(0).toUpperCase() + playbook.difficultyLevel.slice(1)}</span>
+        {playbook.typicalTimeline && <span>{playbook.typicalTimeline}</span>}
       </div>
     </Link>
   );
 }
 
-// ─── Phase section ────────────────────────────────────────────────────────────
-
-function PhaseSection({ phase, playbooks }: { phase: Phase; playbooks: PlaybookSummary[] }) {
-  const phasePlaybooks = phase.ids
-    .map((id) => playbooks.find((p) => p.id === id))
-    .filter(Boolean) as PlaybookSummary[];
-
-  if (phasePlaybooks.length === 0) return null;
-
-  return (
-    <div>
-      {/* Phase header */}
-      <div className="mb-3">
-        <div className="flex items-baseline gap-2.5">
-          <h3 className="text-base font-semibold text-foreground">{phase.label}</h3>
-          <span className="text-xs text-muted-foreground">
-            {phasePlaybooks.length} {phasePlaybooks.length === 1 ? "playbook" : "playbooks"}
-          </span>
-        </div>
-        <p className="text-xs text-muted-foreground mt-0.5">{phase.description}</p>
-      </div>
-
-      {/* Card grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        {phasePlaybooks.map((playbook) => (
-          <PlaybookCard key={playbook.id} playbook={playbook} />
-        ))}
-      </div>
-    </div>
-  );
-}
-
-// ─── Category view ────────────────────────────────────────────────────────────
-
-async function fetchPlaybooks(category: string): Promise<PlaybookSummary[]> {
-  const res = await fetch(`/api/attorney/playbooks?category=${category}`, {
-    credentials: "include",
-  });
-  const data = await res.json();
-  if (!data.success) throw new Error(data.error || "Failed to load playbooks");
-  return data.playbooks;
-}
-
-interface CategoryPlaybooksProps {
-  category: "criminal" | "immigration";
-}
-
-function CategoryPlaybooks({ category }: CategoryPlaybooksProps) {
+function CategoryPlaybooks({ category }: { category: "criminal" | "immigration" }) {
+  const { copy } = useCopy();
   const [playbooks, setPlaybooks] = useState<PlaybookSummary[]>([]);
-  const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [status, setStatus] = useState<"loading" | "error" | "ready">("loading");
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
-    setIsLoading(true);
-    setError(null);
-    fetchPlaybooks(category)
-      .then(setPlaybooks)
-      .catch((err) => setError(err.message))
-      .finally(() => setIsLoading(false));
-  }, [category]);
+    const controller = new AbortController();
+    setStatus("loading");
+    async function load() {
+      try {
+        const res = await fetch(`/api/attorney/playbooks?category=${category}`, { credentials: "include", signal: controller.signal });
+        const data = await res.json();
+        if (!res.ok || !data.success || !Array.isArray(data.playbooks)) throw new Error("Unavailable");
+        if (!controller.signal.aborted) { setPlaybooks(data.playbooks); setStatus("ready"); }
+      } catch {
+        if (!controller.signal.aborted) setStatus("error");
+      }
+    }
+    load();
+    return () => controller.abort();
+  }, [category, attempt]);
 
-  if (isLoading) {
-    return (
-      <Card>
-        <CardContent className="flex items-center justify-center py-12">
-          <Loader2 className="h-6 w-6 text-[var(--editorial-signal)] animate-spin mr-3" />
-          <p className="text-muted-foreground text-sm">Loading playbooks...</p>
-        </CardContent>
-      </Card>
-    );
-  }
-
-  if (error) {
-    return (
-      <Card className="border-red-200">
-        <CardContent className="flex items-center justify-center py-12 text-center">
-          <p className="text-red-600 text-sm">{error}</p>
-        </CardContent>
-      </Card>
-    );
-  }
+  if (status === "loading") return <p className="playbook-catalog-state" role="status">{copy.loading}</p>;
+  if (status === "error") return <div className="playbook-catalog-state" role="alert"><p>{copy.error}</p><Button variant="outline" onClick={() => setAttempt(n => n + 1)}>{copy.retry}</Button></div>;
+  if (!playbooks.length) return <p className="playbook-catalog-state" role="status">{copy.empty}</p>;
 
   const phases = category === "criminal" ? CRIMINAL_PHASES : IMMIGRATION_PHASES;
+  const assigned = new Set(phases.flatMap(phase => phase.ids));
+  const groups = phases.map(phase => ({ ...phase, english: true, rows: phase.ids.map(id => playbooks.find(p => p.id === id)).filter((p): p is PlaybookSummary => !!p) })).filter(phase => phase.rows.length);
+  const others = playbooks.filter(p => !assigned.has(p.id));
+  if (others.length) groups.push({ id: "other", label: copy.other, description: copy.otherDescription, ids: others.map(p => p.id), english: false, rows: others });
 
-  return (
-    <div className="space-y-8">
-      {phases.map((phase) => (
-        <PhaseSection key={phase.id} phase={phase} playbooks={playbooks} />
-      ))}
-    </div>
-  );
+  return <>
+    <nav className="playbook-catalog-nav" aria-label={copy.navigation}>
+      {groups.map(group => <a key={group.id} lang={group.english ? "en" : undefined} href={`#playbooks-${category}-${group.id}`} onClick={() => document.getElementById(`playbooks-${category}-${group.id}`)?.focus()}>{group.label}</a>)}
+    </nav>
+    {groups.map(group => <section className="playbook-catalog-group" key={group.id} aria-labelledby={`playbooks-${category}-${group.id}`}>
+      <div className="playbook-catalog-group-intro" lang={group.english ? "en" : undefined}>
+        <h2 id={`playbooks-${category}-${group.id}`} tabIndex={-1}>{group.label}</h2>
+        <p>{group.description}</p><span className="playbook-catalog-count" lang="en">{group.rows.length} {group.rows.length === 1 ? "playbook" : "playbooks"}</span>
+      </div>
+      <div>{group.rows.map(playbook => <PlaybookRow key={playbook.id} playbook={playbook} />)}</div>
+    </section>)}
+  </>;
 }
-
-// ─── Page ─────────────────────────────────────────────────────────────────────
 
 function PlaybooksContent() {
   useScrollToTop();
   const { t } = useTranslation();
+  const { copy, language } = useCopy();
   const { endSession } = useAttorneySession();
-
-  return (
-    <div className="min-h-screen bg-background">
-      <Header />
-      <SessionTimer />
-
-      {/* Hero */}
-      <section className="border-b border-border/60 bg-[var(--editorial-paper-deep)] py-10 md:py-14">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4 }}
-          >
-            <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[var(--editorial-signal)] mb-5">
-              <BookOpen className="h-6 w-6 text-white" />
-            </div>
-            <h1 className="text-2xl sm:text-3xl font-bold mb-2 text-foreground">
-              {t("attorneyPortal.playbooks.title", "Case Playbooks")}
-            </h1>
-            <p className="text-muted-foreground max-w-xl mx-auto text-sm sm:text-base">
-              {t(
-                "attorneyPortal.playbooks.subtitle",
-                "Stage-by-stage strategic roadmaps for criminal and immigration defense."
-              )}
-            </p>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Content */}
-      <section className="py-6 md:py-10">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <Tabs defaultValue="criminal" className="space-y-8">
-            <TabsList className="grid w-full grid-cols-2 max-w-xs mx-auto">
-              <TabsTrigger value="criminal" className="gap-2">
-                <Scale className="h-4 w-4" />
-                {t("attorney.playbooks.criminal", "Criminal")}
-              </TabsTrigger>
-              <TabsTrigger value="immigration" className="gap-2">
-                <Landmark className="h-4 w-4" />
-                {t("attorney.playbooks.immigration", "Immigration")}
-              </TabsTrigger>
-            </TabsList>
-
-            <TabsContent value="criminal">
-              <CategoryPlaybooks category="criminal" />
-            </TabsContent>
-
-            <TabsContent value="immigration">
-              <CategoryPlaybooks category="immigration" />
-            </TabsContent>
-          </Tabs>
-
-          {/* Footer controls */}
-          <div className="mt-10 pt-6 border-t flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="flex items-center gap-2 text-xs text-muted-foreground">
-              <Clock className="h-3.5 w-3.5" />
-              <span>
-                {t(
-                  "attorney.documents.sessionNote",
-                  "Your session will automatically end after 1 hour of inactivity."
-                )}
-              </span>
-            </div>
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={endSession}
-              className="text-red-600 border-red-200 hover:bg-red-50 hover:text-red-700 dark:border-red-800 dark:hover:bg-red-950"
-            >
-              <LogOut className="h-4 w-4 mr-2" />
-              {t("attorneyPortal.documents.endSession", "End Session")}
-            </Button>
-          </div>
-        </div>
-      </section>
-
-      <Footer />
+  return <div className="min-h-screen bg-background">
+    <Header />
+    <div className="playbook-catalog" data-skip-content tabIndex={-1}>
+      <div className="playbook-catalog-top">
+        <Link href="/attorney">{t("attorneyPortal.verify.backToPortal", "Back to Attorney Portal")}</Link>
+        <SessionTimer variant="inline" />
+      </div>
+      <header className="playbook-catalog-heading">
+        <h1>{t("attorneyPortal.playbooks.title", "Case Playbooks")}</h1>
+        <p>{t("attorneyPortal.playbooks.subtitle", "Stage-by-stage strategic roadmaps for criminal and immigration defense.")}</p>
+      </header>
+      <p className="playbook-catalog-notice">{copy.estimates}</p>
+      {language !== "en" && <p className="playbook-catalog-language">{copy.english}</p>}
+      <Tabs defaultValue="criminal">
+        <TabsList className="playbook-catalog-tabs">
+          <TabsTrigger value="criminal">{t("attorneyPortal.documents.criminal", "Criminal")}</TabsTrigger>
+          <TabsTrigger value="immigration">{t("attorneyPortal.documents.immigration", "Immigration")}</TabsTrigger>
+        </TabsList>
+        <TabsContent value="criminal"><CategoryPlaybooks category="criminal" /></TabsContent>
+        <TabsContent value="immigration"><CategoryPlaybooks category="immigration" /></TabsContent>
+      </Tabs>
+      <div className="playbook-catalog-session"><p>{copy.session}</p><Button variant="outline" onClick={endSession}>{t("attorneyPortal.documents.endSession", "End Session")}</Button></div>
     </div>
-  );
+    <Footer />
+  </div>;
 }
 
 export default function AttorneyPlaybooks() {
-  return (
-    <VerificationGuard>
-      <PlaybooksContent />
-    </VerificationGuard>
-  );
+  return <VerificationGuard><PlaybooksContent /></VerificationGuard>;
 }

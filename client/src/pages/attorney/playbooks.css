@@ -1,0 +1,40 @@
+.playbook-catalog { width: min(1120px,100% - 64px); margin: auto; padding: 40px 0 64px; outline: none; }
+.playbook-catalog-top, .playbook-catalog-session { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+.playbook-catalog-top a { min-height: 44px; display: inline-flex; align-items: center; color: var(--primary); font-weight: 600; }
+.playbook-catalog-heading { padding: 36px 0 28px; max-width: 800px; }
+.playbook-catalog h1 { font-size: clamp(2.5rem,5vw,4rem); line-height: 1.1; letter-spacing: -.04em; font-weight: 500; margin-bottom: 24px; }
+.playbook-catalog-heading p { font-size: 1.125rem; line-height: 1.75; color: var(--muted-foreground); }
+.playbook-catalog-notice { border-left: 3px solid var(--primary); background: var(--muted); padding: 20px; line-height: 1.7; margin-bottom: 24px; }
+.playbook-catalog-language { color: var(--muted-foreground); line-height: 1.7; margin-bottom: 20px; }
+.playbook-catalog .playbook-catalog-tabs { height: auto; max-width: 100%; background: transparent; border-bottom: 1px solid var(--border); border-radius: 0; padding: 0; gap: 24px; }
+.playbook-catalog-tabs [role=tab] { white-space: normal; min-height: 48px; padding: 12px 4px; border-radius: 0; font-size: 1.125rem; border-bottom: 3px solid transparent; }
+.playbook-catalog-tabs [role=tab][data-state=active] { background: none; box-shadow: none; color: var(--primary); border-bottom-color: var(--primary); }
+.playbook-catalog-nav { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 20px 0; }
+.playbook-catalog-nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--primary); font-weight: 600; }
+.playbook-catalog-group { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.8fr); gap: 44px; border-top: 1px solid var(--border); padding: 32px 0; }
+.playbook-catalog h2 { font-size: 1.5rem; font-weight: 500; line-height: 1.35; letter-spacing: -.02em; scroll-margin-top: 100px; }
+.playbook-catalog-group-intro p { color: var(--muted-foreground); font-size: .9375rem; line-height: 1.7; margin: 12px 0; }
+.playbook-catalog-count { color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+.playbook-catalog-row { display: grid; grid-template-columns: minmax(0,1fr) 160px; gap: 24px; padding: 24px 16px; border-bottom: 1px solid var(--border); }
+.playbook-catalog-row:first-child { padding-top: 12px; }
+.playbook-catalog-row:last-child { border-bottom: 0; }
+.playbook-catalog-row:hover { background: var(--muted); }
+.playbook-catalog-row h3 { color: var(--primary); font-weight: 600; font-size: 1.1rem; line-height: 1.45; margin-bottom: 10px; }
+.playbook-catalog-row p, .playbook-catalog-meta { color: var(--muted-foreground); line-height: 1.75; font-size: .9375rem; }
+.playbook-catalog-meta { display: flex; flex-direction: column; gap: 12px; font-size: .875rem; }
+.playbook-catalog-state { padding: 40px 0; line-height: 1.7; }
+.playbook-catalog-state button { margin-top: 20px; min-height: 44px; }
+.playbook-catalog-session { border-top: 1px solid var(--border); padding-top: 28px; }
+.playbook-catalog-session p { color: var(--muted-foreground); line-height: 1.7; }
+.playbook-catalog-session button { min-height: 44px; white-space: normal; height: auto; }
+.playbook-catalog a:focus-visible, .playbook-catalog h2:focus { outline: 2px solid var(--primary); outline-offset: 4px; }
+.playbook-catalog a:hover h3, .playbook-catalog-nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.playbook-catalog * { min-width: 0; overflow-wrap: anywhere; }
+@media(max-width:750px) {
+ .playbook-catalog { width: calc(100% - 40px); padding: 24px 0 48px; }
+ .playbook-catalog-group, .playbook-catalog-row { grid-template-columns: minmax(0,1fr); gap: 16px; }
+ .playbook-catalog-top { flex-direction: column; align-items: flex-start; }
+ .playbook-catalog-meta { flex-direction: row; flex-wrap: wrap; gap: 8px 20px; }
+ .playbook-catalog-row { padding-inline: 8px; }
+}
+@media print { .playbook-catalog { width: 100%; padding: 0; } .playbook-catalog-top, .playbook-catalog-nav, .playbook-catalog-session { display: none; } .playbook-catalog-row { break-inside: avoid; } }
