@@ -1,0 +1,33 @@
+{
+  "status": "judicial_excerpt_research_only",
+  "sourceUrl": "https://www.nycourts.gov/Reporter/3dseries/2010/2010_03801.htm",
+  "title": "People v Zona",
+  "citation": "14 NY3d 488 (2010), 2010 NY Slip Op 03801",
+  "court": "New York Court of Appeals",
+  "decisionDate": "2010-05-06",
+  "accessedAt": "2026-11-30T20:16:55Z",
+  "acquisitionMethod": "official_web_reader_excerpt_only",
+  "rawDocumentRetained": false,
+  "rawDocumentSha256": null,
+  "normalization": "Selected majority-opinion excerpts only; official reporter page marker removed from burden excerpt; no other wording changes. Not a complete opinion or CJI acquisition.",
+  "excerpts": [
+    {
+      "id": "burden",
+      "text": "However, in evaluating the constitutionality of this statute, we have held that a good faith claim of right is properly a defense—not an affirmative defense—and thus, \"the people have the burden of disproving such defense beyond a reasonable doubt\"",
+      "locator": "14 NY3d 492–493, majority opinion; official reporter page marker omitted",
+      "excerptSha256": "0d0030970562297f4c4903897c5e3cf9b675b6d1bff8881274c91db3f00ddd34"
+    },
+    {
+      "id": "instruction-evidence",
+      "text": "In determining whether to instruct a jury on a claimed defense, the court must view the evidence adduced at trial in the light most favorable to the defendant",
+      "locator": "14 NY3d 493, majority opinion",
+      "excerptSha256": "ac466e0c3e8ecadc7ca0c4f16e17309bd2635fb2263ca45ba0f59ef6221e565e"
+    },
+    {
+      "id": "subjective-good-faith",
+      "text": "It may be that a public servant could have no reasonable basis for such a belief, but subjective good faith, not reasonableness, is the test.",
+      "locator": "14 NY3d 493, majority opinion",
+      "excerptSha256": "082bb0d26e5f52ff24be55cd4399329df30ad1c51f267a7512a5596d6629bdcf"
+    }
+  ]
+}

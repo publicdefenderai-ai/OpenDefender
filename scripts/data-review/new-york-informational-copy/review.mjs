@@ -7,6 +7,13 @@ const here=new URL('./',import.meta.url);
 const hash=t=>createHash('sha256').update(t).digest('hex');
 const sourceBytes=fs.readFileSync(new URL('../new-york-first-pass/candidate-sources.json',here),'utf8');
 const parentBytes=fs.readFileSync(new URL('../new-york-first-pass/candidate-review.json',here),'utf8');
+const judicialBytes=fs.readFileSync(new URL('claim-of-right-judicial-excerpts.json',here),'utf8');
+export function judicialEvidence(bytes=judicialBytes){
+ if(hash(bytes)!=='89f38e3d54a20ff6ac4c59a19c73ef758a539f78eb31098b9055251b87edd6d2')throw Error('Judicial excerpt package mismatch');
+ const packet=JSON.parse(bytes);
+ for(const excerpt of packet.excerpts)if(hash(excerpt.text)!==excerpt.excerptSha256)throw Error('Judicial excerpt integrity failed');
+ return {packageSha256:hash(bytes),...packet};
+}
 const definitions=[
  {id:'ny-petit-larceny',section:'155.25',items:[
   ['larceny-intent','155.05','1. A person','2. Larceny',
@@ -14,9 +21,9 @@ const definitions=[
    'El hurto requiere tomar, obtener o retener indebidamente bienes de su propietario, con intención de privar a otra persona de ellos o apropiárselos para sí o para una tercera persona.',
    '盗窃要求不当拿走、取得或扣留所有人的财物，并具有剥夺他人财物或将其据为己有或归第三人所有的意图。'],
   ['claim-of-right','155.15','1. In any prosecution','2. In any prosecution',
-   'For larceny by trespassory taking or embezzlement, a good-faith claim of right is an affirmative defense under §155.15(1). That provision does not establish this defense for every form of larceny.',
-   'En el hurto mediante apoderamiento no autorizado o malversación, la alegación de un derecho sobre los bienes hecha de buena fe constituye una defensa afirmativa conforme al §155.15(1). Esa disposición no establece esta defensa para todas las formas de hurto.',
-   '对于以非法拿取或侵占方式实施的盗窃，基于善意主张对财物享有权利，可构成§155.15(1)规定的积极抗辩。该款并未为所有形式的盗窃规定这一抗辩。']
+   'For larceny by trespassory taking or embezzlement, a good-faith claim of right is a defense that the prosecution must disprove beyond a reasonable doubt when raised by the evidence. Although §155.15(1) calls it an affirmative defense, the Court of Appeals rejected that burden shift. Subjective good faith, not objective reasonableness, is the test. A jury instruction depends on supporting evidence viewed in the defendant’s favor; this does not establish the defense for every form of larceny.',
+   'En el hurto mediante apoderamiento no autorizado o malversación, la alegación de un derecho sobre los bienes hecha de buena fe es una defensa que la fiscalía debe refutar más allá de toda duda razonable cuando la prueba la plantea. Aunque el §155.15(1) la denomina defensa afirmativa, el Tribunal de Apelaciones rechazó ese traslado de la carga de la prueba. El criterio es la buena fe subjetiva, no la razonabilidad objetiva. Una instrucción al jurado depende de prueba que la respalde, considerada del modo más favorable al acusado; esto no establece la defensa para todas las formas de hurto.',
+   '对于以非法拿取或侵占方式实施的盗窃，善意主张对财物享有权利是一项抗辩；当证据提出该抗辩时，控方须排除合理怀疑地予以反驳。虽然§155.15(1)称其为积极抗辩，纽约州最高审级上诉法院已否定这种举证责任转移。判断标准是主观善意，而非客观合理性。是否向陪审团作出相关指示，取决于从最有利于被告的角度审视的支持性证据；这并不表示该抗辩适用于所有形式的盗窃。']
  ]},
  {id:'ny-criminal-possession-of-stolen-property',section:'165.40',items:[
   ['knowledge','165.40','A person is guilty','Criminal possession of stolen property in the fifth degree is',
@@ -61,7 +68,7 @@ export function build(){
   return {id,section,status:'candidate_only_not_for_runtime',replacementMode:'replace_entire_urgentActions_array_not_append',parentRecordSha256:hash(JSON.stringify(p)),items:items.map(([key,s,start,end,en,es,zh])=>{
    const source=sources.find(x=>x.sourceKey===`ny:PEN:${s}`);if(!source||hash(source.text)!==source.contentSha256)throw Error('Source integrity failed');
    const a=source.text.indexOf(start),b=end?source.text.indexOf(end,a+start.length):source.text.length;if(a<0||b<=a)throw Error('Statutory span missing');
-   return {key,scope:`PEN ${s}`,content:{en:{text:en,translationDraft:false},es:{text:es,translationDraft:true},zh:{text:zh,translationDraft:true}},evidence:{sourceKey:source.sourceKey,contentSha256:source.contentSha256,start:a,end:b,text:source.text.slice(a,b)}};
+   return {...(key==='claim-of-right'?{judicialQualification:judicialEvidence()}:{}),key,scope:`PEN ${s}`,content:{en:{text:en,translationDraft:false},es:{text:es,translationDraft:true},zh:{text:zh,translationDraft:true}},evidence:{sourceKey:source.sourceKey,contentSha256:source.contentSha256,start:a,end:b,text:source.text.slice(a,b)}};
   })};
  });
  return {status:'candidate_copy_no_publication_or_activation',parentPacketSha256:hash(parentBytes),retainedSourcesSha256:hash(sourceBytes),presentation:{replaceImperativeHeading:true,labels:{en:'Information about this charge',es:'Información sobre este cargo',zh:'有关此项指控的信息'}},rows,remainingRequirements:['Human review of language and precise legal scope','API comparison and applicable offense-date/CJI review','Apply complete parent corrections, identity and citation changes together','Replace the whole old action array and imperative heading across screen, saved guidance, print and PDF','Preserve exact legacy holds and test all product paths before publication']};
