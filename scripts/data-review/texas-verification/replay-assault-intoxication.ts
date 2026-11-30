@@ -1,3 +1,5 @@
+import inhalantRows from "../../../shared/texas-drug-test-inhalants.json";
+import inhalantEvidence from "../output/texas-drug-test-inhalants-evidence.json";
 import orderRows from "../../../shared/texas-protective-order-followups.json";
 import orderEvidence from "../output/texas-protective-order-followups-evidence.json";
 import mailRows from "../../../shared/texas-mail-identity.json";
@@ -88,6 +90,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["drug-test-inhalants", { rows: inhalantRows, evidence: Object.entries(inhalantEvidence) }],
   ["protective-order-followups", { rows: orderRows, evidence: Object.entries(orderEvidence) }],
   ["mail-identity", { rows: mailRows, evidence: Object.entries(mailEvidence) }],
   ["supervision-obstruction", { rows: supervisionRows, evidence: Object.entries(supervisionEvidence) }],
