@@ -16,16 +16,20 @@ for (const language of ['en','es','zh'] as const) for (const theme of ['light','
     await expect(page.locator('main')).toHaveCount(1);
     for(const text of [book.tagline,book.overview,book.typicalTimeline,...book.tags,...book.keyConsiderations]) await expect(root).toContainText(text);
     await expect(root.locator('details[open]')).toHaveCount(1);
+    await expect(root.locator('.playbook-detail-meta')).toContainText(copy[language][book.difficultyLevel]);
+    for (const [index, stage] of book.stages.entries()) await expect(root.getByRole('heading',{level:2,name:`${index + 1}. ${stage.name}`,exact:true})).toBeVisible();
     for (const [index, stage] of book.stages.entries()) {
-      const section = root.locator('details').nth(index);
+      const section = root.locator('.playbook-detail-stage').nth(index);
+      await expect(section.getByRole('heading',{level:2})).toHaveText(`${index + 1}. ${stage.name}`);
+      await expect(section.locator('summary h2')).toHaveCount(0);
       const jump = root.getByRole('navigation').getByRole('link',{name:stage.name,exact:true});
       await jump.focus(); await page.keyboard.press('Enter');
       await expect(section.locator('summary')).toBeFocused();
-      await expect(section).toHaveAttribute('open','');
+      await expect(section.locator('details')).toHaveAttribute('open','');
       for(const text of [stage.name,stage.timeline,stage.description,...stage.pitfalls,...(stage.clientGuidance?[stage.clientGuidance]:[])]) await expect(section).toContainText(text);
       for(const action of stage.keyActions) {
         const row=section.locator('.playbook-detail-actions li').filter({hasText:action.text});
-        await expect(row).toContainText(copy[language][action.priority as 'critical'|'high'|'standard']);
+        await expect(row.locator('.playbook-detail-priority')).toHaveText(action.priority === 'standard' ? '' : copy[language][action.priority]);
         if('deadline' in action) await expect(row).toContainText(action.deadline!);
       }
       for(const template of stage.relevantTemplates) {

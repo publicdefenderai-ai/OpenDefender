@@ -10,7 +10,7 @@
 .playbook-detail h3 { font-size: 1.125rem; font-weight: 600; margin: 26px 0 12px; }
 .playbook-detail p, .playbook-detail li { line-height: 1.8; }
 .playbook-detail p { margin: 8px 0; }
-.playbook-detail-category, .playbook-detail-meta { text-transform: capitalize; }
+.playbook-detail-category { text-transform: capitalize; }
 .playbook-detail-category, .playbook-detail-meta, .playbook-detail-note, .playbook-detail-tags { color: var(--muted-foreground); font-size: .875rem; }
 .playbook-detail-tagline { font-size: 1.2rem; }
 .playbook-detail-meta { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 18px; }
@@ -22,8 +22,8 @@
 .playbook-detail-stage summary { cursor: pointer; display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; list-style: none; min-height: 44px; }
 .playbook-detail-stage summary::-webkit-details-marker { display: none; }
 .playbook-detail-stage summary::after { content: '+'; color: var(--primary); font-size: 24px; }
-.playbook-detail-stage[open] summary::after { content: '−'; }
-.playbook-detail-stage small { display: block; color: var(--muted-foreground); font-size: .875rem; font-weight: 400; margin-top: 8px; }
+.playbook-detail-stage details[open] summary::after { content: '−'; }
+
 .playbook-detail-body { padding: 18px 0 20px; }
 .playbook-detail-actions { list-style: none; }
 .playbook-detail-actions li { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--border); }
@@ -62,7 +62,7 @@
  .playbook-detail-hero { display: block !important; padding-top: 0; }
  .playbook-detail-actions li, .playbook-detail-templates article { break-inside: avoid; }
  .playbook-detail-top, .playbook-detail-nav, .playbook-detail-controls { display: none; }
- .playbook-detail-stage summary::after { display: none; }
+ .playbook-detail-stage summary { display: none; }
  .playbook-detail-stage { break-inside: auto; }
  .playbook-detail-stage h2, .playbook-detail h3 { break-after: avoid; }
  .playbook-detail-considerations { background: transparent; }
