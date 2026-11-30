@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(659);
+  expect(charges).toHaveLength(671);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -314,5 +314,14 @@ test("Texas protective-order followups preserve exact predicates and exclude hel
  for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
  expect(charges.find(c=>c.id==="tx-pc-25-072-qualifying-weapon")?.description).toContain("WHILE POSSESSING");
  expect(charges.find(c=>c.id==="tx-pc-25-071-no-contact-ordinary")?.description).toContain("prohibits ANY communication");
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+});
+
+
+test("Texas drug-test and inhalant scopes retain intent, lawful-test and recipient conditions",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-drug-test-inhalants.json","utf8"));expect(batch).toHaveLength(12);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-hsc-481-133-use")?.description).toContain("LAWFULLY ADMINISTERED");
+ expect(charges.find(c=>c.id==="tx-hsc-485-033-deliver")?.description).toContain("AT THE TIME");
  expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
 });

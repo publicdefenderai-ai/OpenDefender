@@ -1,0 +1,40 @@
+{
+  "source": "https://www.dps.texas.gov/administration/crime_records/pages/aareststatsoffense26.xlsx",
+  "sha256": "779a075cbb9e423f75330cda4fe9d89585c0b28fe41c5b577cd50161309b9483",
+  "workbookAsOf": "As of 01-13-2026 4:24PM",
+  "year": 2025,
+  "statewideAdult": 831210,
+  "statewideJuvenile": 44782,
+  "eligibleCodes": 2378,
+  "excludedCodes": 57,
+  "excludedAdult": 71549,
+  "rows": [
+    {
+      "rank": 107,
+      "code": "35990071",
+      "label": "FAL DRUG TEST FALSIFICATION DEVICE",
+      "law": "HSC",
+      "citation": "481.133(a)",
+      "adult": 968,
+      "juvenile": 6
+    },
+    {
+      "rank": 201,
+      "code": "35990178",
+      "label": "POSS USE INHALE/INGEST VOLATILE CHEM",
+      "law": "HSC",
+      "citation": "485.03100000000001",
+      "adult": 254,
+      "juvenile": 0
+    },
+    {
+      "rank": 239,
+      "code": "35990182",
+      "label": "INHALANT PARAPHERNALIA USE/POSS TO INHALE",
+      "law": "HSC",
+      "citation": "485.03300000000002",
+      "adult": 185,
+      "juvenile": 1
+    }
+  ]
+}

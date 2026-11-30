@@ -1,0 +1,956 @@
+[
+  {
+    "id": "tx-hsc-481-133-use",
+    "name": "Drug-test falsification: using",
+    "officialTitle": "OFFENSE: FALSIFICATION OF DRUG TEST RESULTS.",
+    "category": "misdemeanor",
+    "code": "481.133(a)",
+    "citation": "Tex. Health & Safety Code § 481.133(a)",
+    "conduct": "Knowingly or intentionally using a substance or device DESIGNED TO FALSIFY drug-test results. Here a drug test means a LAWFULLY ADMINISTERED test designed to detect a controlled substance or marihuana, as defined in §481.133(c). Mere possession of an ordinary product, an inaccurate result alone, or a test outside that definition does not establish these elements. This choice distinguishes personal use or intended use from delivery or intended delivery; a failed test is not required by the quoted offense text.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The offense was added effective September 1, 1991 and renumbered to §481.133 effective November 12, 1991; renumbering did not create a new 2025 offense.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-481-133-possess",
+    "name": "Drug-test falsification: possessing with intent to use",
+    "officialTitle": "OFFENSE: FALSIFICATION OF DRUG TEST RESULTS.",
+    "category": "misdemeanor",
+    "code": "481.133(a)",
+    "citation": "Tex. Health & Safety Code § 481.133(a)",
+    "conduct": "Knowingly or intentionally possessing with intent to use a substance or device DESIGNED TO FALSIFY drug-test results. Here a drug test means a LAWFULLY ADMINISTERED test designed to detect a controlled substance or marihuana, as defined in §481.133(c). Mere possession of an ordinary product, an inaccurate result alone, or a test outside that definition does not establish these elements. This choice distinguishes personal use or intended use from delivery or intended delivery; a failed test is not required by the quoted offense text.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The offense was added effective September 1, 1991 and renumbered to §481.133 effective November 12, 1991; renumbering did not create a new 2025 offense.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-481-133-deliver",
+    "name": "Drug-test falsification: delivering",
+    "officialTitle": "OFFENSE: FALSIFICATION OF DRUG TEST RESULTS.",
+    "category": "misdemeanor",
+    "code": "481.133(b)",
+    "citation": "Tex. Health & Safety Code § 481.133(b)",
+    "conduct": "Knowingly or intentionally delivering a substance or device DESIGNED TO FALSIFY drug-test results. Here a drug test means a LAWFULLY ADMINISTERED test designed to detect a controlled substance or marihuana, as defined in §481.133(c). Mere possession of an ordinary product, an inaccurate result alone, or a test outside that definition does not establish these elements. This choice distinguishes personal use or intended use from delivery or intended delivery; a failed test is not required by the quoted offense text.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The offense was added effective September 1, 1991 and renumbered to §481.133 effective November 12, 1991; renumbering did not create a new 2025 offense.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-481-133-possess-deliver",
+    "name": "Drug-test falsification: possessing with intent to deliver",
+    "officialTitle": "OFFENSE: FALSIFICATION OF DRUG TEST RESULTS.",
+    "category": "misdemeanor",
+    "code": "481.133(b)",
+    "citation": "Tex. Health & Safety Code § 481.133(b)",
+    "conduct": "Knowingly or intentionally possessing with intent to deliver a substance or device DESIGNED TO FALSIFY drug-test results. Here a drug test means a LAWFULLY ADMINISTERED test designed to detect a controlled substance or marihuana, as defined in §481.133(c). Mere possession of an ordinary product, an inaccurate result alone, or a test outside that definition does not establish these elements. This choice distinguishes personal use or intended use from delivery or intended delivery; a failed test is not required by the quoted offense text.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The offense was added effective September 1, 1991 and renumbered to §481.133 effective November 12, 1991; renumbering did not create a new 2025 offense.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-481-133-manufacture-deliver",
+    "name": "Drug-test falsification: manufacturing with intent to deliver",
+    "officialTitle": "OFFENSE: FALSIFICATION OF DRUG TEST RESULTS.",
+    "category": "misdemeanor",
+    "code": "481.133(b)",
+    "citation": "Tex. Health & Safety Code § 481.133(b)",
+    "conduct": "Knowingly or intentionally manufacturing with intent to deliver a substance or device DESIGNED TO FALSIFY drug-test results. Here a drug test means a LAWFULLY ADMINISTERED test designed to detect a controlled substance or marihuana, as defined in §481.133(c). Mere possession of an ordinary product, an inaccurate result alone, or a test outside that definition does not establish these elements. This choice distinguishes personal use or intended use from delivery or intended delivery; a failed test is not required by the quoted offense text.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The offense was added effective September 1, 1991 and renumbered to §481.133 effective November 12, 1991; renumbering did not create a new 2025 offense.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.133",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-485-031-use",
+    "name": "Abusable volatile chemical: use",
+    "officialTitle": "POSSESSION AND USE.",
+    "category": "misdemeanor",
+    "code": "485.031(a)",
+    "citation": "Tex. Health & Safety Code § 485.031(a)",
+    "conduct": "Inhaling, ingesting, applying or using an abusable volatile chemical WITH INTENT to inhale, ingest, apply or use it in a manner BOTH contrary to directions, cautions or warnings on its container label AND designed to affect the actor’s central nervous system; induce intoxication, hallucination or elation; or alter eyesight, thought, balance or coordination. Neither contrary-to-label handling alone nor an effect alone replaces these combined requirements. The substance must meet §485.001(1), not merely be a chemical or aerosol. The general chemical branch includes the statutory hazardous-inhalation labeling requirement AND specified possible effects, with exclusions for regulated pesticides, food/drugs/cosmetics and alcoholic beverages. The separate nitrous-oxide branch carries those listed product exclusions. Classification of a particular product requires the applicable labeling and regulatory facts; ordinary food, medical or occupational use is not treated as automatically criminal. Section 485.031(c) supplies a defense, not automatic immunity: the first requester of emergency medical help for another’s possible overdose must request during an ongoing emergency, remain until help arrives and cooperate; alternatively the actor must be the possible-overdose victim for whom help is requested during an ongoing emergency. Section (d) excludes an arrest in progress or specified search warrant when help is requested; concurrent offenses outside its expressly listed lower-level drug exceptions; prior conviction or deferred adjudication under Chapters 485,481 or483; a prior acquittal successfully using the listed overdose defenses; or ANY overdose-help request by the actor in the eighteen months preceding the date of the current offense. Evidence for offenses lacking the defense remains admissible under (e). ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. H.B.1694 added the emergency-overdose defense effective September 1, 2021. Its changes apply prospectively, retaining earlier law if any offense element occurred before that date; the possession/use offense itself predates the defense.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "485.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": "(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.115",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.1151",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.116",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.1161",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.117",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.118",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.119",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.121",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.125",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "483.041",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-485-031-possess",
+    "name": "Abusable volatile chemical: possession with intended misuse",
+    "officialTitle": "POSSESSION AND USE.",
+    "category": "misdemeanor",
+    "code": "485.031(a)",
+    "citation": "Tex. Health & Safety Code § 485.031(a)",
+    "conduct": "Possessing an abusable volatile chemical WITH INTENT to inhale, ingest, apply or use it in a manner BOTH contrary to directions, cautions or warnings on its container label AND designed to affect the actor’s central nervous system; induce intoxication, hallucination or elation; or alter eyesight, thought, balance or coordination. Neither contrary-to-label handling alone nor an effect alone replaces these combined requirements. The substance must meet §485.001(1), not merely be a chemical or aerosol. The general chemical branch includes the statutory hazardous-inhalation labeling requirement AND specified possible effects, with exclusions for regulated pesticides, food/drugs/cosmetics and alcoholic beverages. The separate nitrous-oxide branch carries those listed product exclusions. Classification of a particular product requires the applicable labeling and regulatory facts; ordinary food, medical or occupational use is not treated as automatically criminal. Section 485.031(c) supplies a defense, not automatic immunity: the first requester of emergency medical help for another’s possible overdose must request during an ongoing emergency, remain until help arrives and cooperate; alternatively the actor must be the possible-overdose victim for whom help is requested during an ongoing emergency. Section (d) excludes an arrest in progress or specified search warrant when help is requested; concurrent offenses outside its expressly listed lower-level drug exceptions; prior conviction or deferred adjudication under Chapters 485,481 or483; a prior acquittal successfully using the listed overdose defenses; or ANY overdose-help request by the actor in the eighteen months preceding the date of the current offense. Evidence for offenses lacking the defense remains admissible under (e). ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. H.B.1694 added the emergency-overdose defense effective September 1, 2021. Its changes apply prospectively, retaining earlier law if any offense element occurred before that date; the possession/use offense itself predates the defense.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "485.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": "(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.115",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.1151",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.116",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.1161",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.117",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.118",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.119",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.121",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.125",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "483.041",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-485-033-use",
+    "name": "Inhalant paraphernalia: using",
+    "officialTitle": "INHALANT PARAPHERNALIA.",
+    "category": "misdemeanor",
+    "code": "485.033(a)",
+    "citation": "Tex. Health & Safety Code § 485.033(a)",
+    "conduct": "Knowingly using INHALANT PARAPHERNALIA as defined by §485.001(8): equipment/materials intended for introducing an abusable volatile chemical into the body, including the specified concentrating/holding containers. Ordinary equipment alone is not enough. The intended use must introduce the chemical into the body IN VIOLATION OF §485.031, including its combined contrary-to-label and intended-effect requirements. The substance must meet §485.001(1), not merely be a chemical or aerosol. The general chemical branch includes the statutory hazardous-inhalation labeling requirement AND specified possible effects, with exclusions for regulated pesticides, food/drugs/cosmetics and alcoholic beverages. The separate nitrous-oxide branch carries those listed product exclusions. Classification of a particular product requires the applicable labeling and regulatory facts; ordinary food, medical or occupational use is not treated as automatically criminal. The overdose defense in §485.031(c) expressly addresses prosecution under §485.031(a); this packet does not extend it automatically to this separate paraphernalia offense.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The current section number and volatile-chemical wording date to September 1, 2001. Earlier conduct requires the governing earlier statute; current text is not retroactively assumed.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-485-033-possess",
+    "name": "Inhalant paraphernalia: possessing with intent to use",
+    "officialTitle": "INHALANT PARAPHERNALIA.",
+    "category": "misdemeanor",
+    "code": "485.033(a)",
+    "citation": "Tex. Health & Safety Code § 485.033(a)",
+    "conduct": "Knowingly possessing with intent to use INHALANT PARAPHERNALIA as defined by §485.001(8): equipment/materials intended for introducing an abusable volatile chemical into the body, including the specified concentrating/holding containers. Ordinary equipment alone is not enough. The intended use must introduce the chemical into the body IN VIOLATION OF §485.031, including its combined contrary-to-label and intended-effect requirements. The substance must meet §485.001(1), not merely be a chemical or aerosol. The general chemical branch includes the statutory hazardous-inhalation labeling requirement AND specified possible effects, with exclusions for regulated pesticides, food/drugs/cosmetics and alcoholic beverages. The separate nitrous-oxide branch carries those listed product exclusions. Classification of a particular product requires the applicable labeling and regulatory facts; ordinary food, medical or occupational use is not treated as automatically criminal. The overdose defense in §485.031(c) expressly addresses prosecution under §485.031(a); this packet does not extend it automatically to this separate paraphernalia offense.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The current section number and volatile-chemical wording date to September 1, 2001. Earlier conduct requires the governing earlier statute; current text is not retroactively assumed.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-485-033-deliver",
+    "name": "Inhalant paraphernalia: delivering or selling",
+    "officialTitle": "INHALANT PARAPHERNALIA.",
+    "category": "misdemeanor",
+    "code": "485.033(b)(1)(A)",
+    "citation": "Tex. Health & Safety Code § 485.033(b)(1)(A)",
+    "conduct": "Knowingly delivering or selling INHALANT PARAPHERNALIA as defined by §485.001(8): equipment/materials intended for introducing an abusable volatile chemical into the body, including the specified concentrating/holding containers. Ordinary equipment alone is not enough. AT THE TIME of the delivery, possession or manufacture, the actor must also KNOW the recipient or intended recipient intends illegal inhalation, ingestion, application, use or other introduction into the body IN VIOLATION OF §485.031. Knowledge of mere receipt or lawful intended use does not establish this second requirement. The substance must meet §485.001(1), not merely be a chemical or aerosol. The general chemical branch includes the statutory hazardous-inhalation labeling requirement AND specified possible effects, with exclusions for regulated pesticides, food/drugs/cosmetics and alcoholic beverages. The separate nitrous-oxide branch carries those listed product exclusions. Classification of a particular product requires the applicable labeling and regulatory facts; ordinary food, medical or occupational use is not treated as automatically criminal. The overdose defense in §485.031(c) expressly addresses prosecution under §485.031(a); this packet does not extend it automatically to this separate paraphernalia offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The current section number and volatile-chemical wording date to September 1, 2001. Earlier conduct requires the governing earlier statute; current text is not retroactively assumed.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(b)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-485-033-possess-deliver",
+    "name": "Inhalant paraphernalia: possessing with intent to deliver or sell",
+    "officialTitle": "INHALANT PARAPHERNALIA.",
+    "category": "misdemeanor",
+    "code": "485.033(b)(1)(B)",
+    "citation": "Tex. Health & Safety Code § 485.033(b)(1)(B)",
+    "conduct": "Knowingly possessing with intent to deliver or sell INHALANT PARAPHERNALIA as defined by §485.001(8): equipment/materials intended for introducing an abusable volatile chemical into the body, including the specified concentrating/holding containers. Ordinary equipment alone is not enough. AT THE TIME of the delivery, possession or manufacture, the actor must also KNOW the recipient or intended recipient intends illegal inhalation, ingestion, application, use or other introduction into the body IN VIOLATION OF §485.031. Knowledge of mere receipt or lawful intended use does not establish this second requirement. The substance must meet §485.001(1), not merely be a chemical or aerosol. The general chemical branch includes the statutory hazardous-inhalation labeling requirement AND specified possible effects, with exclusions for regulated pesticides, food/drugs/cosmetics and alcoholic beverages. The separate nitrous-oxide branch carries those listed product exclusions. Classification of a particular product requires the applicable labeling and regulatory facts; ordinary food, medical or occupational use is not treated as automatically criminal. The overdose defense in §485.031(c) expressly addresses prosecution under §485.031(a); this packet does not extend it automatically to this separate paraphernalia offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The current section number and volatile-chemical wording date to September 1, 2001. Earlier conduct requires the governing earlier statute; current text is not retroactively assumed.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(b)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-hsc-485-033-manufacture-deliver",
+    "name": "Inhalant paraphernalia: manufacturing with intent to deliver or sell",
+    "officialTitle": "INHALANT PARAPHERNALIA.",
+    "category": "misdemeanor",
+    "code": "485.033(b)(1)(C)",
+    "citation": "Tex. Health & Safety Code § 485.033(b)(1)(C)",
+    "conduct": "Knowingly manufacturing with intent to deliver or sell INHALANT PARAPHERNALIA as defined by §485.001(8): equipment/materials intended for introducing an abusable volatile chemical into the body, including the specified concentrating/holding containers. Ordinary equipment alone is not enough. AT THE TIME of the delivery, possession or manufacture, the actor must also KNOW the recipient or intended recipient intends illegal inhalation, ingestion, application, use or other introduction into the body IN VIOLATION OF §485.031. Knowledge of mere receipt or lawful intended use does not establish this second requirement. The substance must meet §485.001(1), not merely be a chemical or aerosol. The general chemical branch includes the statutory hazardous-inhalation labeling requirement AND specified possible effects, with exclusions for regulated pesticides, food/drugs/cosmetics and alcoholic beverages. The separate nitrous-oxide branch carries those listed product exclusions. Classification of a particular product requires the applicable labeling and regulatory facts; ordinary food, medical or occupational use is not treated as automatically criminal. The overdose defense in §485.031(c) expressly addresses prosecution under §485.031(a); this packet does not extend it automatically to this separate paraphernalia offense.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Qualifying repeat-offense findings require separate analysis; none is presumed. The current section number and volatile-chemical wording date to September 1, 2001. Earlier conduct requires the governing earlier statute; current text is not retroactively assumed.",
+    "references": [
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(b)(1)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.033",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "485.031",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
