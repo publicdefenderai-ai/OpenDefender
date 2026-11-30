@@ -1,0 +1,171 @@
+{
+  "status": "chronology_research_not_publication_approval",
+  "effectiveDate": "2019-04-12",
+  "dateBasis": "Chapter55 PartOO section5 immediate commencement plus official signing; chapter59 PartMMM section3 ties its amendments to the same commencement.",
+  "enactmentEvidence": [
+    {
+      "sourceKey": "ny:enactment:2019:55:OO",
+      "contentSha256": "c08f389abd58f29d3c60048bc13887c507f9eb48eb4d5f750105c790d43b80a2",
+      "pageSha256": "6907e91aba5d6789e59fcd5969ca52604aa5debe54f4bf01b60f2eeb33993eba",
+      "expandedBillTextSha256": "eea7975f0ad43f0148d02826f027d27f7942310b832594587e1938e7c6a2e214",
+      "retrievedAt": "2026-11-30T06:36:02.810149+00:00",
+      "signatureEvidence": "Apr 12, 2019 signed chap.55",
+      "commencement": {
+        "sourceKey": "ny:enactment:2019:55:OO",
+        "contentSha256": "c08f389abd58f29d3c60048bc13887c507f9eb48eb4d5f750105c790d43b80a2",
+        "start": 8422,
+        "end": 8469,
+        "text": "   § 5. This act shall take effect immediately."
+      }
+    },
+    {
+      "sourceKey": "ny:enactment:2019:59:MMM",
+      "contentSha256": "9fb53a25dec7edf3b4378a88e0c7142da5280e74ff02e742918a3a5c9b107cda",
+      "pageSha256": "0608199b031edf29e94f9e98d877a3166a99f9c5f333ef152c8b2de92b7d8b44",
+      "expandedBillTextSha256": "3f8dcd5cf62418a7d461fe313376ce87effafde130c6d15444f217e38e6242f2",
+      "retrievedAt": "2026-11-30T06:36:03.045001+00:00",
+      "signatureEvidence": "Apr 12, 2019 signed chap.59",
+      "commencement": {
+        "sourceKey": "ny:enactment:2019:59:MMM",
+        "contentSha256": "9fb53a25dec7edf3b4378a88e0c7142da5280e74ff02e742918a3a5c9b107cda",
+        "start": 2527,
+        "end": 2911,
+        "text": "   §  3.  This  act  shall  take  effect on the same date and in the same\n manner as part OO of a chapter of the laws of 2019  amending  the  penal\n law  and  the  criminal  procedure  law  relating  to  reducing  certain\n sentences of imprisonment for misdemeanors to three  hundred  sixty-four\n days,  as  proposed  in  legislative bill numbers S.1505-C and A.2005-C,\n takes effect."
+      }
+    }
+  ],
+  "finalAmendment": {
+    "sourceKey": "ny:enactment:2019:59:MMM",
+    "contentSha256": "9fb53a25dec7edf3b4378a88e0c7142da5280e74ff02e742918a3a5c9b107cda",
+    "start": 11,
+    "end": 1421,
+    "text": "   Section  1. Paragraphs (d) and (e) of subdivision 1-a of section 70.15\n of the penal law, as added by section 2 of part OO of a chapter  of  the\n laws  of  2019  amending  the  penal  law and the criminal procedure law\n relating to reducing certain sentences of imprisonment for  misdemeanors\n to  three  hundred  sixty-four  days,  as  proposed  in legislative bill\n numbers S.1505-C and A.2005-C, are amended to read as follows:\n   (d) Any sentence for a misdemeanor conviction  imposed  prior  to  the\n effective  date  of  this  subdivision  that  is  other  than a definite\n sentence of imprisonment of one year may be set aside,  upon  motion  of\n the  defendant  under section 440.20 of the criminal procedure law based\n on a showing that the judgment and sentence under the law in  effect  at\n the  time  of  conviction  imposed  prior  to the effective date of this\n subdivision is likely to result in [severe] collateral consequences,  in\n order to permit the court to resentence the defendant in accordance with\n the amendatory provisions of this subdivision.\n   (e) Resentence by operation of law is without prejudice to an individ-\n ual  seeking  further relief pursuant to paragraph [(i)] (J) of subdivi-\n sion one of section 440.10 of the criminal  procedure  law.  Nothing  in\n this  section is intended to diminish or abrogate any rights or remedies\n otherwise available to the individual.\n"
+  },
+  "statements": [
+    {
+      "id": "class-a-maximum",
+      "summary": "For the three Class A first-pass identities, a definite imprisonment sentence may not exceed 364 days. This is a maximum, not a mandatory custodial sentence.",
+      "evidence": {
+        "sourceKey": "ny:PEN:70.15",
+        "contentSha256": "c42ad9782002f5f2f67b588cecd5fd447758be9d6b94d546bdeb806abc8f25a6",
+        "start": 67,
+        "end": 297,
+        "text": "1. Class A misdemeanor. A sentence of imprisonment for a class A\nmisdemeanor shall be a definite sentence. When such a sentence is\nimposed the term shall be fixed by the court, and shall not exceed three\nhundred sixty-four days.\n\n"
+      }
+    },
+    {
+      "id": "ameliorative-application",
+      "summary": "Section 70.15(1-a)(a)–(b) applies the 364-day interpretation to the specified one-year misdemeanor sentence language, including persons sentenced before, on or after the effective date for crimes committed before, on or after that date. The correction is not limited to conduct after April 12, 2019.",
+      "evidence": {
+        "sourceKey": "ny:PEN:70.15",
+        "contentSha256": "c42ad9782002f5f2f67b588cecd5fd447758be9d6b94d546bdeb806abc8f25a6",
+        "start": 297,
+        "end": 1083,
+        "text": "1-a. (a) Notwithstanding the provisions of any other law, whenever the\nphrase \"one year\" or \"three hundred sixty-five days\" or \"365 days\" or\nany similar phrase appears in any provision of this chapter or any other\nlaw in reference to the definite sentence or maximum definite sentence\nof imprisonment that is imposed, or has been imposed, or may be imposed\nafter enactment of this subdivision, for a misdemeanor conviction in\nthis state, such phrase shall mean, be interpreted and be applied as\nthree hundred sixty-four days.\n\n(b) The amendatory provisions of this subdivision are ameliorative and\nshall apply to all persons who are sentenced before, on or after the\neffective date of this subdivision, for a crime committed before, on or\nafter the effective date of this subdivision.\n\n"
+      }
+    },
+    {
+      "id": "prior-one-year-sentence",
+      "summary": "A qualifying pre-effective-date definite one-year or 365-day misdemeanor sentence becomes 364 days by operation of law; paragraph (c) also provides for a certificate reflecting that sentence. This does not itself vacate the conviction.",
+      "evidence": {
+        "sourceKey": "ny:PEN:70.15",
+        "contentSha256": "c42ad9782002f5f2f67b588cecd5fd447758be9d6b94d546bdeb806abc8f25a6",
+        "start": 1083,
+        "end": 1829,
+        "text": "(c) Any sentence for a misdemeanor conviction imposed prior to the\neffective date of this subdivision that is a definite sentence of\nimprisonment of one year, or three hundred sixty-five days, shall, by\noperation of law, be changed to, mean and be interpreted and applied as\na sentence of three hundred sixty-four days. In addition to any other\nright of a person to obtain a record of a proceeding against him or her,\na person so sentenced prior to the effective date of this subdivision\nshall be entitled to obtain, from the criminal court or the clerk\nthereof, a certificate of conviction, as described in subdivision one of\nsection 60.60 of the criminal procedure law, setting forth such sentence\nas the sentence specified in this paragraph.\n\n"
+      }
+    },
+    {
+      "id": "other-prior-sentence",
+      "summary": "A different pre-effective-date misdemeanor sentence may be set aside on a defendant’s CPL440.20 motion based on the stated collateral-consequences showing, to permit resentencing. This is distinct from the automatic one-year sentence reduction and is not a promise that a motion will be granted. The final text does not require the adjective “severe.”",
+      "evidence": {
+        "sourceKey": "ny:PEN:70.15",
+        "contentSha256": "c42ad9782002f5f2f67b588cecd5fd447758be9d6b94d546bdeb806abc8f25a6",
+        "start": 1829,
+        "end": 2424,
+        "text": "(d) Any sentence for a misdemeanor conviction imposed prior to the\neffective date of this subdivision that is other than a definite\nsentence of imprisonment of one year may be set aside, upon motion of\nthe defendant under section 440.20 of the criminal procedure law based\non a showing that the judgment and sentence under the law in effect at\nthe time of conviction imposed prior to the effective date of this\nsubdivision is likely to result in collateral consequences, in order to\npermit the court to resentence the defendant in accordance with the\namendatory provisions of this subdivision.\n\n"
+      }
+    },
+    {
+      "id": "further-relief",
+      "summary": "Paragraph (e) preserves pursuit of further relief under CPL440.10(1)(j) and other rights or remedies; it does not grant that relief automatically. Full procedural eligibility and federal immigration effects are outside this packet.",
+      "evidence": {
+        "sourceKey": "ny:PEN:70.15",
+        "contentSha256": "c42ad9782002f5f2f67b588cecd5fd447758be9d6b94d546bdeb806abc8f25a6",
+        "start": 2424,
+        "end": 2737,
+        "text": "(e) Resentence by operation of law is without prejudice to an\nindividual seeking further relief pursuant to paragraph (j) of\nsubdivision one of section 440.10 of the criminal procedure law. Nothing\nin this section is intended to diminish or abrogate any rights or\nremedies otherwise available to the individual.\n\n"
+      }
+    },
+    {
+      "id": "class-b-maximum",
+      "summary": "The §140.10 first-pass Class B identity has a definite imprisonment maximum of three months under §70.15(2). The 2019 Class A reduction does not replace that separate Class B maximum.",
+      "evidence": {
+        "sourceKey": "ny:PEN:70.15",
+        "contentSha256": "c42ad9782002f5f2f67b588cecd5fd447758be9d6b94d546bdeb806abc8f25a6",
+        "start": 2737,
+        "end": 2950,
+        "text": "2. Class B misdemeanor. A sentence of imprisonment for a class B\nmisdemeanor shall be a definite sentence. When such a sentence is\nimposed the term shall be fixed by the court, and shall not exceed three\nmonths.\n\n"
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "parentRecordSha256": "7f17d7b95911a96e0297c9d573dab50ae2e00cb40ece879ed412d61126955544",
+      "grade": "A",
+      "ordinaryImprisonmentMaximum": "364 days",
+      "applicableStatements": [
+        "class-a-maximum",
+        "ameliorative-application",
+        "prior-one-year-sentence",
+        "other-prior-sentence",
+        "further-relief"
+      ],
+      "status": "research_only_other_publication_requirements_remain"
+    },
+    {
+      "id": "ny-criminal-possession-of-stolen-property",
+      "section": "165.40",
+      "parentRecordSha256": "903815ac185e817206cc57653f7f634714558819a74d2f55215a32abddb51408",
+      "grade": "A",
+      "ordinaryImprisonmentMaximum": "364 days",
+      "applicableStatements": [
+        "class-a-maximum",
+        "ameliorative-application",
+        "prior-one-year-sentence",
+        "other-prior-sentence",
+        "further-relief"
+      ],
+      "status": "research_only_other_publication_requirements_remain"
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "parentRecordSha256": "97284f98402b6142970867f7d4f2b558a01a3cb0b2775b050fc21806f7edf29c",
+      "grade": "A",
+      "ordinaryImprisonmentMaximum": "364 days",
+      "applicableStatements": [
+        "class-a-maximum",
+        "ameliorative-application",
+        "prior-one-year-sentence",
+        "other-prior-sentence",
+        "further-relief"
+      ],
+      "status": "research_only_other_publication_requirements_remain"
+    },
+    {
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "parentRecordSha256": "720e382dd43068c7d20a2bdfe5fd5635dc381373e6d9f2595788635245e18f4f",
+      "grade": "B",
+      "ordinaryImprisonmentMaximum": "three months",
+      "applicableStatements": [
+        "class-b-maximum"
+      ],
+      "status": "research_only_other_publication_requirements_remain"
+    }
+  ],
+  "scope": "Four existing first-pass identities only. No fine, restitution, fee, youth, corporate or special-sentencing determination. No immigration outcome or procedural entitlement beyond the bound statutory text is promised. This dates the imprisonment amendment chain, not every offense or dependency amendment."
+}
