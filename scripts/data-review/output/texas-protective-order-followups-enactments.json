@@ -1,0 +1,37 @@
+{
+  "id": "HB02073",
+  "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02073F.htm",
+  "retrievedAt": "2026-11-29T18:55:52.368962+00:00",
+  "text": "89(R) HB 2073 - Enrolled version - Bill Text td { font-family: Courier, Arial, sans-serif; font-size: 10pt; } table { empty-cells:show; } H.B. No. 2073 AN ACT relating to increasing the criminal penalty for certain violations of certain court orders or conditions of bond in cases involving family violence, child abuse or neglect, sexual assault or abuse, indecent assault, stalking, or trafficking. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. Section 25.07(g), Penal Code, is amended to read as follows: (g) An offense under this section is a Class A misdemeanor, except the offense is: (1) subject to Subdivision (2), a state jail felony if : (A) it is shown at the trial of the offense that the defendant violated an order issued under Subchapter A, Chapter 7B, Code of Criminal Procedure, following the defendant's conviction of or placement on deferred adjudication community supervision for an offense, if the order was issued with respect to a victim of that offense; or (B) the defendant violates an order or a condition of bond in the manner described by Subsection (a)(1), (2), (3), (5), (6), or (7) while possessing a deadly weapon; or (2) a felony of the third degree if it is shown on the trial of the offense that the defendant: (A) has previously been convicted two or more times of an offense under this section or two or more times of an offense under Section 25.072, or has previously been convicted of an offense under this section and an offense under Section 25.072; or (B) has violated the order or the condition of bond by committing an assault or the offense of stalking. SECTION 2. Section 25.072(e), Penal Code, is amended to read as follows: (e) An offense under this section is a felony of the third degree , except the offense is a felony of the second degree if it is shown on the trial of the offense that at least one time the person engaged in conduct that was punishable as a state jail felony under Section 25.07(g)(1)(B) . SECTION 3. The changes in law made by this Act apply only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 4. This Act takes effect September 1, 2025. ______________________________ ______________________________ President of the Senate Speaker of the House I certify that H.B. No. 2073 was passed by the House on May 10, 2025, by the following vote: Yeas 134, Nays 0, 1 present, not voting. ______________________________ Chief Clerk of the House I certify that H.B. No. 2073 was passed by the Senate on May 26, 2025, by the following vote: Yeas 31, Nays 0. ______________________________ Secretary of the Senate APPROVED: _____________________ Date _____________________ Governor",
+  "textSha256": "13d0b278edba6551674a17d0b149a7422db55c36073376e1b8f5f2afc5893f5e",
+  "spans": [
+    {
+      "section": "1",
+      "start": 457,
+      "end": 1620,
+      "text": "SECTION 1. Section 25.07(g), Penal Code, is amended to read as follows: (g) An offense under this section is a Class A misdemeanor, except the offense is: (1) subject to Subdivision (2), a state jail felony if : (A) it is shown at the trial of the offense that the defendant violated an order issued under Subchapter A, Chapter 7B, Code of Criminal Procedure, following the defendant's conviction of or placement on deferred adjudication community supervision for an offense, if the order was issued with respect to a victim of that offense; or (B) the defendant violates an order or a condition of bond in the manner described by Subsection (a)(1), (2), (3), (5), (6), or (7) while possessing a deadly weapon; or (2) a felony of the third degree if it is shown on the trial of the offense that the defendant: (A) has previously been convicted two or more times of an offense under this section or two or more times of an offense under Section 25.072, or has previously been convicted of an offense under this section and an offense under Section 25.072; or (B) has violated the order or the condition of bond by committing an assault or the offense of stalking. ",
+      "sha256": "6c36c3f2925a3c441b0fa1a8864368619ee61eb88568ba0581450112b84a8e52"
+    },
+    {
+      "section": "2",
+      "start": 1620,
+      "end": 1983,
+      "text": "SECTION 2. Section 25.072(e), Penal Code, is amended to read as follows: (e) An offense under this section is a felony of the third degree , except the offense is a felony of the second degree if it is shown on the trial of the offense that at least one time the person engaged in conduct that was punishable as a state jail felony under Section 25.07(g)(1)(B) . ",
+      "sha256": "ae27b6e751ebfe8614946437428e8f87903ae117bfad93ea5e0cd89ae03bda2d"
+    },
+    {
+      "section": "3",
+      "start": 1983,
+      "end": 2450,
+      "text": "SECTION 3. The changes in law made by this Act apply only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. ",
+      "sha256": "c98a523dac2b7fde3cf4a7b66c9730d895166ebdf05a8a9646eb54e5184a191e"
+    },
+    {
+      "section": "4",
+      "start": 2450,
+      "end": 2502,
+      "text": "SECTION 4. This Act takes effect September 1, 2025. ",
+      "sha256": "54ca5686cbf7c0b58dc6bcfbae1492857894b507e5646ac9d361338de97246cc"
+    }
+  ]
+}
