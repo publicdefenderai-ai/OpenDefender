@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(649);
+  expect(charges).toHaveLength(659);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -305,4 +305,14 @@ test("Texas mail and identifier scopes retain addressee and instrument threshold
  for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
  expect(charges.find(c=>c.id==="tx-pc-31-20-negotiable-up-to-5")?.maxPenalty).toMatch(/^State jail/);expect(charges.find(c=>c.id==="tx-pc-31-20-negotiable-6-9")?.maxPenalty).toMatch(/^Third-degree/);
  expect(charges.find(c=>c.id==="tx-pc-31-11-reasonable")?.description).toContain("AFFIRMATIVE DEFENSE");
+});
+
+
+test("Texas protective-order followups preserve exact predicates and exclude held aliases",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-protective-order-followups.json","utf8"));
+ expect(batch).toHaveLength(10);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-25-072-qualifying-weapon")?.description).toContain("WHILE POSSESSING");
+ expect(charges.find(c=>c.id==="tx-pc-25-071-no-contact-ordinary")?.description).toContain("prohibits ANY communication");
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
 });

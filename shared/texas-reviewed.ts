@@ -1,3 +1,4 @@
+import orderFollowups from "./texas-protective-order-followups.json";
 import mailIdentity from "./texas-mail-identity.json";
 import supervisionObstruction from "./texas-supervision-obstruction.json";
 import roadwayDuties from "./texas-roadway-duties.json";
@@ -44,6 +45,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...orderFollowups,
   ...mailIdentity,
   ...supervisionObstruction,
   ...roadwayDuties,

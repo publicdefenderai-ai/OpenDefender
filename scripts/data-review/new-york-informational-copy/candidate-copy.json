@@ -1,0 +1,283 @@
+{
+  "status": "candidate_copy_no_publication_or_activation",
+  "parentPacketSha256": "16eb1c997e5cdecd3bb48cbf79429644c1a8faff65ae8007249022eb636a4f3a",
+  "retainedSourcesSha256": "14311ab2b982245dbec8c9b22bf20a29edfcfb1530e49b5140fa42ae2311b8d3",
+  "presentation": {
+    "replaceImperativeHeading": true,
+    "labels": {
+      "en": "Information about this charge",
+      "es": "Información sobre este cargo",
+      "zh": "有关此项指控的信息"
+    }
+  },
+  "rows": [
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "status": "candidate_only_not_for_runtime",
+      "replacementMode": "replace_entire_urgentActions_array_not_append",
+      "parentRecordSha256": "7f17d7b95911a96e0297c9d573dab50ae2e00cb40ece879ed412d61126955544",
+      "items": [
+        {
+          "key": "larceny-intent",
+          "scope": "PEN 155.05",
+          "content": {
+            "en": {
+              "text": "Larceny requires a wrongful taking, obtaining or withholding of an owner’s property, with intent to deprive another of it or appropriate it to oneself or a third person.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "El hurto requiere tomar, obtener o retener indebidamente bienes de su propietario, con intención de privar a otra persona de ellos o apropiárselos para sí o para una tercera persona.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "盗窃要求不当拿走、取得或扣留所有人的财物，并具有剥夺他人财物或将其据为己有或归第三人所有的意图。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 28,
+            "end": 265,
+            "text": "1. A person steals property and commits larceny when, with intent to\ndeprive another of property or to appropriate the same to himself or to\na third person, he wrongfully takes, obtains or withholds such property\nfrom an owner thereof.\n\n"
+          }
+        },
+        {
+          "key": "claim-of-right",
+          "scope": "PEN 155.15",
+          "content": {
+            "en": {
+              "text": "For larceny by trespassory taking or embezzlement, a good-faith claim of right is an affirmative defense under §155.15(1). That provision does not establish this defense for every form of larceny.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "En el hurto mediante apoderamiento no autorizado o malversación, la alegación de un derecho sobre los bienes hecha de buena fe constituye una defensa afirmativa conforme al §155.15(1). Esa disposición no establece esta defensa para todas las formas de hurto.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "对于以非法拿取或侵占方式实施的盗窃，基于善意主张对财物享有权利，可构成§155.15(1)规定的积极抗辩。该款并未为所有形式的盗窃规定这一抗辩。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:155.15",
+            "contentSha256": "18ff822295f0ec13eecea9dc2c8ecf52de1d46f426c7b6413d0aa716a4356722",
+            "start": 29,
+            "end": 220,
+            "text": "1. In any prosecution for larceny committed by trespassory taking or\nembezzlement, it is an affirmative defense that the property was\nappropriated under a claim of right made in good faith.\n\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ny-criminal-possession-of-stolen-property",
+      "section": "165.40",
+      "status": "candidate_only_not_for_runtime",
+      "replacementMode": "replace_entire_urgentActions_array_not_append",
+      "parentRecordSha256": "903815ac185e817206cc57653f7f634714558819a74d2f55215a32abddb51408",
+      "items": [
+        {
+          "key": "knowledge",
+          "scope": "PEN 165.40",
+          "content": {
+            "en": {
+              "text": "Section 165.40 requires knowing possession of stolen property; possession alone is not the complete offense.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "El §165.40 requiere poseer bienes a sabiendas de que son robados; la mera posesión no constituye por sí sola el delito completo.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "§165.40要求明知财物系赃物而持有；仅仅持有并不满足该罪的全部要件。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:165.40",
+            "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+            "start": 70,
+            "end": 315,
+            "text": "A person is guilty of criminal possession of stolen property in the\nfifth degree when he knowingly possesses stolen property, with intent to\nbenefit himself or a person other than an owner thereof or to impede the\nrecovery by an owner thereof.\n\n"
+          }
+        },
+        {
+          "key": "alternative-intents",
+          "scope": "PEN 165.40",
+          "content": {
+            "en": {
+              "text": "The required intent is to benefit oneself or someone other than an owner, or to impede an owner’s recovery of the property. These are alternative intents.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "La intención requerida es beneficiarse a sí mismo o a alguien que no sea propietario, o impedir que un propietario recupere los bienes. Son intenciones alternativas.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "所要求的意图是使本人或所有人以外的人获益，或阻碍所有人追回财物。这些意图是并列的可选要件。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:165.40",
+            "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+            "start": 70,
+            "end": 315,
+            "text": "A person is guilty of criminal possession of stolen property in the\nfifth degree when he knowingly possesses stolen property, with intent to\nbenefit himself or a person other than an owner thereof or to impede the\nrecovery by an owner thereof.\n\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "status": "candidate_only_not_for_runtime",
+      "replacementMode": "replace_entire_urgentActions_array_not_append",
+      "parentRecordSha256": "97284f98402b6142970867f7d4f2b558a01a3cb0b2775b050fc21806f7edf29c",
+      "items": [
+        {
+          "key": "right-and-belief",
+          "scope": "PEN 145.00",
+          "content": {
+            "en": {
+              "text": "Section 145.00 requires both absence of a right to act and absence of reasonable grounds to believe such a right exists, together with the conduct specified in a subdivision.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "El §145.00 requiere tanto la ausencia de un derecho a actuar como la ausencia de motivos razonables para creer que existe ese derecho, junto con la conducta especificada en una subdivisión.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "§145.00要求行为人既无权实施该行为，也没有合理理由相信自己有此权利，并实施了某一分款规定的行为。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:145.00",
+            "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+            "start": 50,
+            "end": 222,
+            "text": "A person is guilty of criminal mischief in the fourth degree when,\nhaving no right to do so nor any reasonable ground to believe that he or\nshe has such right, he or she:\n\n"
+          }
+        },
+        {
+          "key": "reckless-threshold",
+          "scope": "PEN 145.00",
+          "content": {
+            "en": {
+              "text": "The reckless-damage branch in §145.00(3) requires damage exceeding $250. The intentional-damage branch in subdivision (1) does not state that dollar threshold.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "La modalidad de daños imprudentes del §145.00(3) requiere daños superiores a $250. La modalidad de daños intencionales de la subdivisión (1) no establece ese umbral monetario.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "§145.00(3)的鲁莽损坏分支要求损失超过250美元。第(1)款的故意损坏分支并未规定这一金额门槛。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:145.00",
+            "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+            "start": 222,
+            "end": 572,
+            "text": "1. Intentionally damages property of another person; or\n\n2. Intentionally participates in the destruction of an abandoned\nbuilding as defined in section one thousand nine hundred seventy-one-a\nof the real property actions and proceedings law; or\n\n3. Recklessly damages property of another person in an amount\nexceeding two hundred fifty dollars; or\n\n"
+          }
+        },
+        {
+          "key": "emergency-equipment",
+          "scope": "PEN 145.00",
+          "content": {
+            "en": {
+              "text": "Under subdivision (4), an ownership interest in communication equipment is not a defense to the specified intentional disabling or removal intended to prevent a request for emergency assistance while the person is seeking that assistance.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "Según la subdivisión (4), tener un interés de propiedad en el equipo de comunicación no es una defensa frente a su inutilización o retirada intencional en las circunstancias especificadas, con el propósito de impedir una solicitud de ayuda de emergencia mientras la persona intenta obtenerla.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "根据第(4)款，在规定情形下，为阻止正在寻求紧急援助的人提出求助而故意使通信设备失效或移除设备，行为人对该设备享有所有权权益并不构成抗辩。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:145.00",
+            "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+            "start": 572,
+            "end": 1281,
+            "text": "4. With intent to prevent a person from communicating a request for\nemergency assistance, intentionally disables or removes telephonic, TTY\nor similar communication sending equipment while that person: (a) is\nattempting to seek or is engaged in the process of seeking emergency\nassistance from police, law enforcement, fire or emergency medical\nservices personnel; or (b) is attempting to seek or is engaged in the\nprocess of seeking emergency assistance from another person or entity in\norder to protect himself, herself or a third person from imminent\nphysical injury. The fact that the defendant has an ownership interest\nin such equipment shall not be a defense to a charge pursuant to this\nsubdivision.\n\n"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "status": "candidate_only_not_for_runtime",
+      "replacementMode": "replace_entire_urgentActions_array_not_append",
+      "parentRecordSha256": "720e382dd43068c7d20a2bdfe5fd5635dc381373e6d9f2595788635245e18f4f",
+      "items": [
+        {
+          "key": "specified-premises",
+          "scope": "PEN 140.10",
+          "content": {
+            "en": {
+              "text": "Section 140.10 requires knowing unlawful entry or remaining and one of the specific conditions in subdivisions (a)–(g). The conditions concern enclosed property, specified school or camp settings, public housing, or a posted railroad no-trespass zone; a generic warning alone does not replace those conditions.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "El §140.10 requiere entrar o permanecer ilícitamente a sabiendas y una de las condiciones específicas de las subdivisiones (a)–(g). Se refieren a terrenos cercados, determinados contextos escolares o de campamentos, viviendas públicas o una zona ferroviaria con avisos de prohibición de acceso; una advertencia genérica por sí sola no sustituye esas condiciones.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "§140.10要求明知而非法进入或逗留，并符合第(a)至(g)款中的某项特定条件。这些条件涉及围闭物业、特定学校或营地场所、公共住房或设有禁止进入标示的铁路区域；一般性警告本身不能代替这些条件。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:140.10",
+            "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+            "start": 49,
+            "end": 1836,
+            "text": "A person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n(a) which is fenced or otherwise enclosed in a manner designed to\nexclude intruders; or\n\n(b) where the building is utilized as an elementary or secondary\nschool or a children's overnight camp as defined in section one thousand\nthree hundred ninety-two of the public health law or a summer day camp\nas defined in section one thousand three hundred ninety-two of the\npublic health law in violation of conspicuously posted rules or\nregulations governing entry and use thereof; or\n\n(c) located within a city with a population in excess of one million\nand where the building or real property is utilized as an elementary or\nsecondary school in violation of a personally communicated request to\nleave the premises from a principal, custodian or other person in charge\nthereof; or\n\n(d) located outside of a city with a population in excess of one\nmillion and where the building or real property is utilized as an\nelementary or secondary school in violation of a personally communicated\nrequest to leave the premises from a principal, custodian, school board\nmember or trustee, or other person in charge thereof; or\n\n(e) where the building is used as a public housing project in\nviolation of conspicuously posted rules or regulations governing entry\nand use thereof; or\n\n(f) where a building is used as a public housing project in violation\nof a personally communicated request to leave the premises from a\nhousing police officer or other person in charge thereof; or\n\n(g) where the property consists of a right-of-way or yard of a\nrailroad or rapid transit railroad which has been designated and\nconspicuously posted as a no-trespass railroad zone.\n\n"
+          }
+        },
+        {
+          "key": "public-premises",
+          "scope": "PEN 140.00",
+          "content": {
+            "en": {
+              "text": "For premises open to the public, §140.00(5) recognizes permission to enter or remain unless a person defies a lawful order personally communicated by the owner or another authorized person. Permission for a public part of a building does not extend to a nonpublic part.",
+              "translationDraft": false
+            },
+            "es": {
+              "text": "En los lugares abiertos al público, el §140.00(5) reconoce permiso para entrar o permanecer, salvo que una persona desobedezca una orden lícita comunicada personalmente por el propietario u otra persona autorizada. El permiso para una parte pública de un edificio no se extiende a una parte no pública.",
+              "translationDraft": true
+            },
+            "zh": {
+              "text": "对于向公众开放的场所，§140.00(5)认可进入或逗留的许可，但违抗所有人或其他获授权者亲自传达的合法命令者除外。进入建筑物公共部分的许可不延伸至非公共部分。",
+              "translationDraft": true
+            }
+          },
+          "evidence": {
+            "sourceKey": "ny:PEN:140.00",
+            "contentSha256": "c7cd579ded50b32cd28c39123e520b89acac12d5686a550988560284011efd37",
+            "start": 880,
+            "end": 2318,
+            "text": "5. \"Enter or remain unlawfully.\" A person \"enters or remains\nunlawfully\" in or upon premises when he is not licensed or privileged to\ndo so. A person who, regardless of his intent, enters or remains in or\nupon premises which are at the time open to the public does so with\nlicense and privilege unless he defies a lawful order not to enter or\nremain, personally communicated to him by the owner of such premises or\nother authorized person. A license or privilege to enter or remain in a\nbuilding which is only partly open to the public is not a license or\nprivilege to enter or remain in that part of the building which is not\nopen to the public. A person who enters or remains upon unimproved and\napparently unused land, which is neither fenced nor otherwise enclosed\nin a manner designed to exclude intruders, does so with license and\nprivilege unless notice against trespass is personally communicated to\nhim by the owner of such land or other authorized person, or unless such\nnotice is given by posting in a conspicuous manner. A person who enters\nor remains in or about a school building without written permission from\nsomeone authorized to issue such permission or without a legitimate\nreason which includes a relationship involving custody of or\nresponsibility for a pupil or student enrolled in the school or without\nlegitimate business or a purpose relating to the operation of the school\ndoes so without license and privilege."
+          }
+        }
+      ]
+    }
+  ],
+  "remainingRequirements": [
+    "Human review of language and precise legal scope",
+    "API comparison and applicable offense-date/CJI review",
+    "Apply complete parent corrections, identity and citation changes together",
+    "Replace the whole old action array and imperative heading across screen, saved guidance, print and PDF",
+    "Preserve exact legacy holds and test all product paths before publication"
+  ]
+}
