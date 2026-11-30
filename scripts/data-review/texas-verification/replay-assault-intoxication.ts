@@ -1,3 +1,5 @@
+import arsonRows from "../../../shared/texas-arson-damage.json";
+import arsonEvidence from "../output/texas-arson-damage-evidence.json";
 import inhalantRows from "../../../shared/texas-drug-test-inhalants.json";
 import inhalantEvidence from "../output/texas-drug-test-inhalants-evidence.json";
 import orderRows from "../../../shared/texas-protective-order-followups.json";
@@ -90,6 +92,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["arson-damage", { rows: arsonRows, evidence: Object.entries(arsonEvidence) }],
   ["drug-test-inhalants", { rows: inhalantRows, evidence: Object.entries(inhalantEvidence) }],
   ["protective-order-followups", { rows: orderRows, evidence: Object.entries(orderEvidence) }],
   ["mail-identity", { rows: mailRows, evidence: Object.entries(mailEvidence) }],

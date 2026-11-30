@@ -1,3 +1,4 @@
+import arsonDamage from "./texas-arson-damage.json";
 import drugTestInhalants from "./texas-drug-test-inhalants.json";
 import orderFollowups from "./texas-protective-order-followups.json";
 import mailIdentity from "./texas-mail-identity.json";
@@ -46,6 +47,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...arsonDamage,
   ...drugTestInhalants,
   ...orderFollowups,
   ...mailIdentity,

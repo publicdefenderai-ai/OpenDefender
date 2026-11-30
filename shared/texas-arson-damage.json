@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "tx-pc-28-02-open-land",
+    "name": "Arson: open-space land",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a)(1)",
+    "citation": "Tex. Penal Code § 28.02(a)(1)",
+    "conduct": "Starting a fire, regardless of whether it continues after ignition, or causing an explosion WITH INTENT to damage or destroy vegetation, a fence or a structure on open-space land. Actual continuing flames or completed property destruction are not substituted for that required intent. Section (b) EXCEPTS controlled burning of open-space land: unwanted vegetation, owner consent, and a fire controlled and limited to a designated area, under §28.01(5)–(6). The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Under §28.02(d), first-degree felony (5–99 years or life, possible fine up to $10,000) if any person suffered bodily injury or death BY REASON OF the offense, OR the intended target was a habitation or place of assembly or worship. These conditions do not require every fire to have injured someone. This packet applies the current statutory text; earlier conduct requires its applicable earlier version. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-city",
+    "name": "Arson: incorporated city or town",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a)(2)(A)",
+    "citation": "Tex. Penal Code § 28.02(a)(2)(A)",
+    "conduct": "Starting a fire, regardless of whether it continues after ignition, or causing an explosion WITH INTENT to damage or destroy a building, habitation or vehicle, knowing it is within an incorporated city or town. Actual continuing flames or completed property destruction are not substituted for that required intent. Section (c) supplies a DEFENSE specific to this city-limit branch when the actor obtained a permit or other written authorization BEFORE the fire/explosion, granted in accordance with a city ordinance, if any, regulating fires and explosions. It is not a blanket defense to all arson branches. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Under §28.02(d), first-degree felony (5–99 years or life, possible fine up to $10,000) if any person suffered bodily injury or death BY REASON OF the offense, OR the intended target was a habitation or place of assembly or worship. These conditions do not require every fire to have injured someone. This packet applies the current statutory text; earlier conduct requires its applicable earlier version. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-insured",
+    "name": "Arson: insured property",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a)(2)(B)",
+    "citation": "Tex. Penal Code § 28.02(a)(2)(B)",
+    "conduct": "Starting a fire, regardless of whether it continues after ignition, or causing an explosion WITH INTENT to damage or destroy a building, habitation or vehicle, knowing it is insured against damage or destruction. Actual continuing flames or completed property destruction are not substituted for that required intent. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Under §28.02(d), first-degree felony (5–99 years or life, possible fine up to $10,000) if any person suffered bodily injury or death BY REASON OF the offense, OR the intended target was a habitation or place of assembly or worship. These conditions do not require every fire to have injured someone. This packet applies the current statutory text; earlier conduct requires its applicable earlier version. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-secured",
+    "name": "Arson: mortgage or security interest",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a)(2)(C)",
+    "citation": "Tex. Penal Code § 28.02(a)(2)(C)",
+    "conduct": "Starting a fire, regardless of whether it continues after ignition, or causing an explosion WITH INTENT to damage or destroy a building, habitation or vehicle, knowing it is subject to a mortgage or other security interest. Actual continuing flames or completed property destruction are not substituted for that required intent. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Under §28.02(d), first-degree felony (5–99 years or life, possible fine up to $10,000) if any person suffered bodily injury or death BY REASON OF the offense, OR the intended target was a habitation or place of assembly or worship. These conditions do not require every fire to have injured someone. This packet applies the current statutory text; earlier conduct requires its applicable earlier version. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-another-land",
+    "name": "Arson: located on another’s property",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a)(2)(D)",
+    "citation": "Tex. Penal Code § 28.02(a)(2)(D)",
+    "conduct": "Starting a fire, regardless of whether it continues after ignition, or causing an explosion WITH INTENT to damage or destroy a building, habitation or vehicle, knowing it is located on property belonging to another. Actual continuing flames or completed property destruction are not substituted for that required intent. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Under §28.02(d), first-degree felony (5–99 years or life, possible fine up to $10,000) if any person suffered bodily injury or death BY REASON OF the offense, OR the intended target was a habitation or place of assembly or worship. These conditions do not require every fire to have injured someone. This packet applies the current statutory text; earlier conduct requires its applicable earlier version. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a)(2)(D)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-another-inside",
+    "name": "Arson: another’s property inside",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a)(2)(E)",
+    "citation": "Tex. Penal Code § 28.02(a)(2)(E)",
+    "conduct": "Starting a fire, regardless of whether it continues after ignition, or causing an explosion WITH INTENT to damage or destroy a building, habitation or vehicle, knowing property belonging to another is located within it. Actual continuing flames or completed property destruction are not substituted for that required intent. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Under §28.02(d), first-degree felony (5–99 years or life, possible fine up to $10,000) if any person suffered bodily injury or death BY REASON OF the offense, OR the intended target was a habitation or place of assembly or worship. These conditions do not require every fire to have injured someone. This packet applies the current statutory text; earlier conduct requires its applicable earlier version. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a)(2)(E)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-reckless-danger",
+    "name": "Arson: reckless danger from intentional property burning",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a)(2)(F)",
+    "citation": "Tex. Penal Code § 28.02(a)(2)(F)",
+    "conduct": "Starting a fire, regardless of whether it continues after ignition, or causing an explosion WITH INTENT to damage or destroy a building, habitation or vehicle, while reckless about whether the burning or explosion will endanger an individual’s life or the safety of another’s property. Actual continuing flames or completed property destruction are not substituted for that required intent. Recklessness concerns the danger; the intent to damage or destroy the target remains required. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Under §28.02(d), first-degree felony (5–99 years or life, possible fine up to $10,000) if any person suffered bodily injury or death BY REASON OF the offense, OR the intended target was a habitation or place of assembly or worship. These conditions do not require every fire to have injured someone. This packet applies the current statutory text; earlier conduct requires its applicable earlier version. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a)(2)(F)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-manufacture-fire",
+    "name": "Arson: reckless controlled-substance manufacturing fire",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a-1)",
+    "citation": "Tex. Penal Code § 28.02(a-1)",
+    "conduct": "RECKLESSLY starting a fire or causing an explosion WHILE manufacturing or attempting to manufacture a controlled substance, with actual damage by that fire/explosion to a building, habitation or vehicle. A drug allegation or dangerous process alone does not replace the required fire/explosion and damage. Controlled substance is governed by §1.07 and Health & Safety Code §481.002. Section (g) allows prosecution under this or another applicable subsection/section; it does not erase the distinct elements. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Under §28.02(e), third-degree felony (2–10 years, possible fine up to $10,000) if any person suffered bodily injury or death by reason of the offense. H.B.1634 added this manufacturing branch effective September 1, 2005; the current §28.02 text also incorporates H.B.3224 effective September 1, 2009. Earlier conduct requires the applicable earlier text. Section 28.10 increases punishment to the third-degree felony range (2–10 years, possible fine up to $10,000) for a Chapter28 misdemeanor or state-jail offense only upon a trial finding that it was committed in the course of §20.05(a)(2): knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. Mere presence, citizenship or immigration status does not establish that conduct. This is a conditional punishment rule, not a declaration that every such misdemeanor is ordinarily a felony. It took effect February 6, 2024; the Act preserves earlier law if any offense element occurred before that date. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a-1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-reckless-building",
+    "name": "Arson: intentional fire with reckless building damage",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a-2)(1)",
+    "citation": "Tex. Penal Code § 28.02(a-2)(1)",
+    "conduct": "INTENTIONALLY starting a fire or causing an explosion, and in doing so recklessly damaging or destroying a building belonging to another. Unlike subsection (a), this branch does not require intent to destroy the target, but it does require the specified reckless RESULT; mere risk does not suffice. Section (g) preserves prosecution under another applicable subsection/section, with its own elements. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "State jail felony under §28.02(f): ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. The first-degree rule in (d) governs subsection (a), not automatically this (a-2) branch—even when the result is injury or death. H.B.3224 added (a-2) effective September 1, 2009; its change applies prospectively and earlier law is retained if any offense element predates that date. Section 28.10 increases punishment to the third-degree felony range (2–10 years, possible fine up to $10,000) for a Chapter28 misdemeanor or state-jail offense only upon a trial finding that it was committed in the course of §20.05(a)(2): knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. Mere presence, citizenship or immigration status does not establish that conduct. This is a conditional punishment rule, not a declaration that every such misdemeanor is ordinarily a felony. It took effect February 6, 2024; the Act preserves earlier law if any offense element occurred before that date. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a-2)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-02-reckless-injury",
+    "name": "Arson: intentional fire with reckless bodily injury or death",
+    "officialTitle": "ARSON.",
+    "category": "felony",
+    "code": "28.02(a-2)(2)",
+    "citation": "Tex. Penal Code § 28.02(a-2)(2)",
+    "conduct": "INTENTIONALLY starting a fire or causing an explosion, and in doing so recklessly causing another person bodily injury or death. Unlike subsection (a), this branch does not require intent to destroy the target, but it does require the specified reckless RESULT; mere risk does not suffice. Section (g) preserves prosecution under another applicable subsection/section, with its own elements. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "State jail felony under §28.02(f): ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. The first-degree rule in (d) governs subsection (a), not automatically this (a-2) branch—even when the result is injury or death. H.B.3224 added (a-2) effective September 1, 2009; its change applies prospectively and earlier law is retained if any offense element predates that date. Section 28.10 increases punishment to the third-degree felony range (2–10 years, possible fine up to $10,000) for a Chapter28 misdemeanor or state-jail offense only upon a trial finding that it was committed in the course of §20.05(a)(2): knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. Mere presence, citizenship or immigration status does not establish that conduct. This is a conditional punishment rule, not a declaration that every such misdemeanor is ordinarily a felony. It took effect February 6, 2024; the Act preserves earlier law if any offense element occurred before that date. Separate repeat-offender or other punishment findings require their own facts and are not presumed. Section 12.50(a), (b)(5) and (c) separately increases arson punishment by one offense category only if trial evidence establishes that the area was, at the time of the offense, subject to a qualifying disaster declaration or emergency evacuation order. Arson already punishable as a first-degree felony is NOT increased under that section; its special smuggling minimums do not apply to arson. No disaster or evacuation finding is presumed. This summary does not assume cumulative stacking of separate punishment enhancements.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(a-2)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.02",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-04-reckless-damage",
+    "name": "Reckless damage or destruction of property",
+    "officialTitle": "RECKLESS DAMAGE OR DESTRUCTION.",
+    "category": "misdemeanor",
+    "code": "28.04(a)",
+    "citation": "Tex. Penal Code § 28.04(a)",
+    "conduct": "WITHOUT the owner’s effective consent, recklessly damaging or destroying property of the owner. Recklessness requires awareness and conscious disregard of a substantial and unjustifiable risk under §6.03(c), not an accident alone. Owner and effective-consent definitions in §1.07 govern. This offense has no §28.03 dollar-value ladder. The definitions in §28.01 govern: habitation includes overnight-adapted structures or vehicles and the specified secured or appurtenant portions; building and vehicle are broader than everyday labels. Under §28.05, the actor’s own property interest is not a defense when another person has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, without a jail term authorized by that ordinary classification. The offense predates the separate 2024 punishment enhancement; an earlier offense requires the governing earlier law. Section 28.10 increases punishment to the third-degree felony range (2–10 years, possible fine up to $10,000) for a Chapter28 misdemeanor or state-jail offense only upon a trial finding that it was committed in the course of §20.05(a)(2): knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. Mere presence, citizenship or immigration status does not establish that conduct. This is a conditional punishment rule, not a declaration that every such misdemeanor is ordinarily a felony. It took effect February 6, 2024; the Act preserves earlier law if any offense element occurred before that date. Separate repeat-offender or other punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.04",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.04",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
