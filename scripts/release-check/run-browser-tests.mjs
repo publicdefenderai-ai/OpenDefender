@@ -90,6 +90,7 @@ const testProcess = spawn(
     "tests/e2e/attorney-access-design.spec.ts",
   "tests/e2e/attorney-playbooks-design.spec.ts",
   "tests/e2e/attorney-playbook-detail-design.spec.ts",
+  "tests/e2e/attorney-wizard-design.spec.ts",
   "tests/e2e/attorney-catalog-design.spec.ts",
   "tests/e2e/attorney-workspace-design.spec.ts",
     "tests/e2e/workplace-raids-design.spec.ts",

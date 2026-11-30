@@ -1,176 +1,52 @@
-/**
- * Document Wizard Page
- *
- * Multi-step wizard for generating attorney documents.
- * Loads template based on URL parameter and guides user through form completion.
- */
-
 import { useEffect, useState } from "react";
-import { useParams, useLocation } from "wouter";
-import { motion } from "framer-motion";
-import { ArrowLeft, FileText, Loader2, AlertCircle } from "lucide-react";
-import { Link } from "wouter";
+import { Link, useParams, useLocation } from "wouter";
 import { useTranslation } from "react-i18next";
-
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Alert, AlertDescription } from "@/components/ui/alert";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 import { VerificationGuard } from "@/components/attorney/verification-guard";
 import { SessionTimer } from "@/components/attorney/session-timer";
 import { TemplateWizard } from "@/components/attorney/template-wizard";
 import { fetchTemplate } from "@/lib/attorney-api";
+import { attorneyWizardDesign } from "@/locales/attorney-wizard-design";
 import type { DocumentTemplate } from "@shared/templates/schema";
+import "./document-wizard.css";
 
 function DocumentWizardContent() {
   useScrollToTop();
-  const { t } = useTranslation();
-  const params = useParams<{ templateId: string }>();
+  const { i18n } = useTranslation();
+  const language = (i18n.resolvedLanguage || i18n.language || "en").split("-")[0];
+  const copy = attorneyWizardDesign[language === "es" || language === "zh" ? language : "en"];
+  const { templateId } = useParams<{ templateId: string }>();
   const [, setLocation] = useLocation();
-
   const [template, setTemplate] = useState<DocumentTemplate | null>(null);
-  const [isLoading, setIsLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
-    async function loadTemplate() {
-      if (!params.templateId) {
-        setError("No template specified");
-        setIsLoading(false);
-        return;
-      }
+    let active = true;
+    setLoading(true);
+    setError(false);
+    setTemplate(null);
+    fetchTemplate(templateId || "").then(result => {
+      if (!active) return;
+      if (result.success && result.template) setTemplate(result.template);
+      else setError(true);
+    }).catch(() => { if (active) setError(true); }).finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [templateId, attempt]);
 
-      try {
-        const result = await fetchTemplate(params.templateId);
-
-        if (result.success && result.template) {
-          setTemplate(result.template);
-        } else {
-          setError(result.error || "Template not found");
-        }
-      } catch (err: any) {
-        setError(err.message || "Failed to load template");
-      } finally {
-        setIsLoading(false);
-      }
-    }
-
-    loadTemplate();
-  }, [params.templateId]);
-
-  const handleComplete = () => {
-    setLocation("/attorney/documents");
-  };
-
-  if (isLoading) {
-    return (
-      <div className="min-h-screen bg-background">
-        <Header />
-        <SessionTimer />
-
-        <section className="py-12">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6">
-            <Card className="editorial-card">
-              <CardContent className="flex flex-col items-center justify-center py-16">
-                <Loader2 className="h-12 w-12 text-[var(--editorial-signal)] animate-spin mb-4" />
-                <p className="text-muted-foreground">Loading template...</p>
-              </CardContent>
-            </Card>
-          </div>
-        </section>
-
-        <Footer />
-      </div>
-    );
-  }
-
-  if (error || !template) {
-    return (
-      <div className="min-h-screen bg-background">
-        <Header />
-        <SessionTimer />
-
-        <section className="py-12">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6">
-            <Alert variant="destructive">
-              <AlertCircle className="h-4 w-4" />
-              <AlertDescription>
-                {error || "Template not found"}
-              </AlertDescription>
-            </Alert>
-
-            <div className="mt-6">
-              <Link href="/attorney/documents">
-                <Button variant="outline">
-                  <ArrowLeft className="h-4 w-4 mr-2" />
-                  Back to Documents
-                </Button>
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        <Footer />
-      </div>
-    );
-  }
-
-  return (
-    <div className="min-h-screen bg-background">
-      <Header />
-      <SessionTimer />
-
-      {/* Hero Section */}
-      <section className="border-b border-border/60 bg-[var(--editorial-paper-deep)] py-8 md:py-12">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            {/* Back Link */}
-            <Link href="/attorney/documents">
-              <Button variant="ghost" size="sm" className="mb-4 -ml-2">
-                <ArrowLeft className="h-4 w-4 mr-2" />
-                Back to Documents
-              </Button>
-            </Link>
-
-            <div className="flex items-start gap-4">
-              <div className="flex-shrink-0 w-14 h-14 rounded-lg bg-[var(--editorial-signal)] flex items-center justify-center">
-                <FileText className="h-7 w-7 text-white" />
-              </div>
-              <div>
-                <h1 className="text-2xl sm:text-3xl font-bold text-foreground">
-                  {template.name}
-                </h1>
-                <p className="text-muted-foreground mt-1">
-                  {template.description}
-                </p>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Wizard Content */}
-      <section className="py-8 md:py-12">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <TemplateWizard template={template} onComplete={handleComplete} />
-        </div>
-      </section>
-
-      <Footer />
-    </div>
-  );
+  return <><Header /><div className="attorney-wizard-page" data-skip-content tabIndex={-1}>
+    <div className="attorney-wizard-top"><Link href="/attorney/documents">{copy.back}</Link><SessionTimer variant="inline" /></div>
+    {loading ? <p role="status" className="attorney-wizard-status">{copy.loading}</p> : error || !template ? <div className="attorney-wizard-status"><p role="alert">{copy.error}</p><button onClick={() => setAttempt(attempt + 1)}>{copy.retry}</button></div> : <>
+      <div className="attorney-wizard-heading" lang="en"><h1>{template.name}</h1><p>{template.description}</p></div>
+      {language !== "en" && <p className="attorney-wizard-language">{copy.english}</p>}
+      <TemplateWizard key={template.id} template={template} onComplete={() => setLocation("/attorney/documents")} />
+    </>}
+  </div><Footer /></>;
 }
 
 export default function DocumentWizard() {
-  return (
-    <VerificationGuard>
-      <DocumentWizardContent />
-    </VerificationGuard>
-  );
+  return <VerificationGuard><DocumentWizardContent /></VerificationGuard>;
 }

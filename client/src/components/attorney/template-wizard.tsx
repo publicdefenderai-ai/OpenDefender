@@ -5,11 +5,11 @@
  * Handles step navigation, form state, and document generation.
  */
 
-import { useState, useMemo, useCallback } from "react";
+import { useState, useMemo, useCallback, useEffect, useRef } from "react";
 import { useForm, FormProvider } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { motion, AnimatePresence } from "framer-motion";
+
 import {
   ChevronLeft,
   ChevronRight,
@@ -26,7 +26,7 @@ import {
 } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+import { attorneyWizardDesign } from "@/locales/attorney-wizard-design";
 import { Input } from "@/components/ui/input";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Checkbox } from "@/components/ui/checkbox";
@@ -111,6 +111,7 @@ function StatuteLookupWidget() {
           </p>
           <div className="flex gap-2">
             <Input
+              aria-label="Statute citation"
               placeholder="e.g. Cal. Penal Code § 187"
               value={citationInput}
               onChange={(e) => setCitationInput(e.target.value)}
@@ -192,6 +193,11 @@ function StatuteLookupWidget() {
 }
 
 export function TemplateWizard({ template, onComplete }: TemplateWizardProps) {
+  const { i18n } = useTranslation();
+  const language = (i18n.resolvedLanguage || i18n.language || "en").split("-")[0];
+  const copy = attorneyWizardDesign[language === "es" || language === "zh" ? language : "en"];
+  const stepPanel = useRef<HTMLDivElement>(null);
+  const initialStep = useRef(true);
   const [step, setStep] = useState<WizardStep>("jurisdiction");
   const isImmigrationTemplate = template.supportedJurisdictions.includes("EOIR");
   const [jurisdictionSelection, setJurisdictionSelection] = useState<JurisdictionSelection>(
@@ -320,6 +326,12 @@ export function TemplateWizard({ template, onComplete }: TemplateWizardProps) {
       : totalSteps;
 
   const progress = (currentStepNumber / totalSteps) * 100;
+  const stepNames = [isImmigrationTemplate ? "Filing Court" : "Filing Context", ...formSections.map(section => section.name), ...(isImmigrationTemplate ? [] : ["Pre-Filing Verification"]), "Generating Draft", "Document Preview"];
+  useEffect(() => {
+    if (initialStep.current) { initialStep.current = false; return; }
+    stepPanel.current?.focus();
+  }, [step, currentFormSectionIndex]);
+
 
   // Navigation handlers
   const handleNext = useCallback(async () => {
@@ -468,22 +480,14 @@ export function TemplateWizard({ template, onComplete }: TemplateWizardProps) {
           <>
             <FormProvider {...form}>
               <form onSubmit={(e) => e.preventDefault()}>
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={currentSection.id}
-                    initial={{ opacity: 0, x: 20 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    exit={{ opacity: 0, x: -20 }}
-                    transition={{ duration: 0.2 }}
-                  >
+                <div key={currentSection.id}>
                     <TemplateFormSection section={currentSection} jurisdictionContext={jurisdictionSelection} />
                     {isLastFormSection && (
                       <div className="mt-6">
                         <TurnstileCaptcha onVerify={setCaptchaToken} size="normal" />
                       </div>
                     )}
-                  </motion.div>
-                </AnimatePresence>
+                </div>
               </form>
             </FormProvider>
             <StatuteLookupWidget />
@@ -646,7 +650,7 @@ export function TemplateWizard({ template, onComplete }: TemplateWizardProps) {
   };
 
   return (
-    <div className="space-y-6">
+    <div className="attorney-wizard-flow space-y-6" lang="en">
       {/* AI Unavailable Banner */}
       {aiUnavailable && (
         <Alert className="border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/50">
@@ -658,24 +662,27 @@ export function TemplateWizard({ template, onComplete }: TemplateWizardProps) {
       )}
 
       {/* Progress Bar */}
-      <div className="space-y-2">
+      <div className="attorney-wizard-progress space-y-2" aria-live="polite">
         <div className="flex justify-between text-sm text-muted-foreground">
           <span>Step {currentStepNumber} of {totalSteps}</span>
           <span>{Math.round(progress)}% complete</span>
         </div>
-        <Progress value={progress} className="h-2" />
+        <Progress value={progress} aria-label="Drafting progress" className="h-1" />
       </div>
 
       {/* Step Content */}
-      <Card>
-        <CardContent className="p-6">
+      <div className="attorney-wizard-layout">
+        <aside aria-label={copy.outline} lang={language}>
+          <ol className="attorney-wizard-outline" lang="en">{stepNames.map((name, index) => <li key={`${index}-${name}`} aria-current={currentStepNumber === index + 1 ? "step" : undefined}>{name}</li>)}</ol>
+        </aside>
+        <div className="attorney-wizard-step" ref={stepPanel} tabIndex={-1} role="region" aria-label={stepNames[currentStepNumber - 1]}>
           {renderStepContent()}
-        </CardContent>
-      </Card>
+        </div>
+      </div>
 
       {/* Navigation Buttons — the checklist step renders its own inline buttons */}
       {step !== "generate" && step !== "preview" && step !== "checklist" && (
-        <div className="flex justify-between">
+        <div className="attorney-wizard-navigation">
           <Button
             variant="outline"
             onClick={handleBack}
