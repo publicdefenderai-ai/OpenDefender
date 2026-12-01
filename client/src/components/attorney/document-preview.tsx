@@ -6,6 +6,7 @@
  */
 
 import { useState } from "react";
+import { flushSync } from "react-dom";
 import { motion } from "framer-motion";
 import { FileText, Download, Printer, AlertTriangle, CheckCircle2 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -57,7 +58,8 @@ export function DocumentPreview({
   }
 
   function handleConfirmDownload() {
-    setShowReviewDialog(false);
+    // Close the portal before the browser captures the printable document.
+    flushSync(() => setShowReviewDialog(false));
     if (pendingAction === "print") {
       window.print();
     } else {
@@ -67,8 +69,8 @@ export function DocumentPreview({
 
   return (
     <>
-      <Card className="h-full flex flex-col">
-        <CardHeader className="flex-shrink-0 flex flex-row items-center justify-between pb-3">
+      <Card className="attorney-draft-preview h-full flex flex-col">
+        <CardHeader className="attorney-draft-toolbar flex-shrink-0 flex flex-row items-center justify-between pb-3">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 bg-blue-100 dark:bg-blue-900 rounded-lg flex items-center justify-center">
               <FileText className="h-5 w-5 text-blue-600 dark:text-blue-400" />
@@ -108,7 +110,7 @@ export function DocumentPreview({
             <div className="p-6 space-y-6 max-w-[8.5in] mx-auto">
               {/* Document Preview styled like a legal document */}
               <div
-                className="bg-white dark:bg-slate-950 shadow-lg rounded-lg p-8 space-y-6 font-serif"
+                className="attorney-draft-paper bg-white dark:bg-slate-950 shadow-lg rounded-lg p-8 space-y-6 font-serif"
                 style={{ fontFamily: "Times New Roman, serif" }}
               >
                 {/* Caption Section */}
@@ -166,8 +168,8 @@ export function DocumentPreview({
       </Card>
 
       {/* Mandatory Review Gate Dialog */}
-      <Dialog open={showReviewDialog} onOpenChange={setShowReviewDialog}>
-        <DialogContent className="max-w-md">
+      {showReviewDialog && <Dialog open onOpenChange={setShowReviewDialog}>
+        <DialogContent className="max-w-md" lang="en">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2">
               <AlertTriangle className="h-5 w-5 text-amber-500" />
@@ -212,7 +214,7 @@ export function DocumentPreview({
             </Button>
           </DialogFooter>
         </DialogContent>
-      </Dialog>
+      </Dialog>}
     </>
   );
 }
@@ -408,7 +410,8 @@ function formatHearingType(value: string, jurisdiction?: string): string {
 function formatDate(dateString: string): string {
   if (!dateString) return "";
   try {
-    const date = new Date(dateString);
+    // Date inputs are calendar dates, not UTC timestamps.
+    const date = new Date(/^\d{4}-\d{2}-\d{2}$/.test(dateString) ? `${dateString}T12:00:00` : dateString);
     return date.toLocaleDateString("en-US", {
       weekday: "long",
       year: "numeric",

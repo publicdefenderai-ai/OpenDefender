@@ -75,7 +75,7 @@ export function TemplateFormSection({ section, jurisdictionContext }: TemplateFo
   return (
     <div className="space-y-6">
       <div className="border-b pb-2">
-        <h3 className="text-lg font-semibold">{section.name}</h3>
+        <h2 className="text-lg font-semibold">{section.name}</h2>
         {section.helpText && (
           <p className="text-sm text-muted-foreground mt-1">{section.helpText}</p>
         )}
@@ -113,7 +113,7 @@ function TemplateInputField({ input }: TemplateInputFieldProps) {
                     <Info className="h-4 w-4 text-muted-foreground" />
                   </button>
                 </TooltipTrigger>
-                <TooltipContent side="top" className="max-w-xs">
+                <TooltipContent lang="en" side="top" className="max-w-xs">
                   <p>{input.helpText}</p>
                 </TooltipContent>
               </Tooltip>
@@ -188,10 +188,12 @@ function renderInputControl(input: TemplateInput, field: any) {
           value={field.value || ""}
           onValueChange={field.onChange}
         >
-          <SelectTrigger>
-            <SelectValue placeholder={input.placeholder || "Select an option"} />
-          </SelectTrigger>
-          <SelectContent>
+          <FormControl>
+            <SelectTrigger>
+              <SelectValue placeholder={input.placeholder || "Select an option"} />
+            </SelectTrigger>
+          </FormControl>
+          <SelectContent lang="en">
             {input.validation?.options?.slice().sort((a, b) => a.label.localeCompare(b.label)).map((option) => (
               <SelectItem key={option.value} value={option.value}>
                 {option.label}
@@ -591,7 +593,7 @@ export function JurisdictionSelector({
           <SelectTrigger className="w-full">
             <SelectValue placeholder="Select a jurisdiction..." />
           </SelectTrigger>
-          <SelectContent>
+          <SelectContent lang="en">
             {availableJurisdictions.map((jurisdiction) => (
               <SelectItem key={jurisdiction.value} value={jurisdiction.value}>
                 {jurisdiction.label}
@@ -614,17 +616,19 @@ export function JurisdictionSelector({
                   { type: "state" as const, label: "State Court" },
                   { type: "federal" as const, label: "Federal Court" },
                 ].map((ct) => (
-                  <div
+                  <button
+                    type="button"
                     key={ct.type}
+                    aria-pressed={(value.courtType || "state") === ct.type}
                     onClick={() => handleCourtTypeChange(ct.type)}
                     className={`flex-1 p-3 rounded-lg border-2 cursor-pointer transition-colors text-center ${
                       (value.courtType || "state") === ct.type
-                        ? "border-blue-500 bg-blue-50 dark:bg-blue-950/30"
+                        ? "border-primary bg-[var(--editorial-signal-soft)]"
                         : "border-slate-200 dark:border-slate-700 hover:border-slate-300"
                     }`}
                   >
-                    <p className="font-medium text-sm">{ct.label}</p>
-                  </div>
+                    <span className="font-medium text-sm">{ct.label}</span>
+                  </button>
                 ))}
               </div>
             </div>
@@ -642,7 +646,7 @@ export function JurisdictionSelector({
                 <SelectTrigger className="w-full">
                   <SelectValue placeholder="Select a county..." />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent lang="en">
                   {countyList.map((c) => (
                     <SelectItem key={c.value} value={c.value}>
                       {c.label}
@@ -672,7 +676,7 @@ export function JurisdictionSelector({
                 <SelectTrigger className="w-full">
                   <SelectValue placeholder="Select a federal district..." />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent lang="en">
                   {availableDistricts.map((d) => (
                     <SelectItem key={d.code} value={d.code}>
                       {d.label}
@@ -700,7 +704,7 @@ export function JurisdictionSelector({
                 <SelectTrigger className="w-full">
                   <SelectValue placeholder="Select a division..." />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent lang="en">
                   {selectedDistrictDivisions.map((d) => (
                     <SelectItem key={d.value} value={d.value}>
                       {d.label}

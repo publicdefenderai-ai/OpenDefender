@@ -1,0 +1,45 @@
+.attorney-wizard-page { max-width: 1160px; margin: auto; padding: 40px 32px 64px; overflow-wrap: anywhere; }
+.attorney-wizard-top { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 18px; border-bottom: 1px solid var(--border); padding-bottom: 20px; }
+.attorney-wizard-top a { display: inline-flex; align-items: center; min-height: 44px; color: var(--primary); text-underline-offset: 4px; }
+.attorney-wizard-top a:hover { text-decoration: underline; }
+.attorney-wizard-heading { margin: 32px 0; max-width: 850px; }
+.attorney-wizard-heading h1 { font-size: clamp(2rem,4.5vw,3rem); line-height: 1.15; font-weight: 500; letter-spacing: -.035em; margin-bottom: 20px; }
+.attorney-wizard-heading p { font-size: 1.0625rem; line-height: 1.8; color: var(--muted-foreground); }
+.attorney-wizard-language { font-size: .875rem; color: var(--muted-foreground); margin: 20px 0; }
+.attorney-wizard-status { padding: 48px 0; }
+.attorney-wizard-status button { border: 1px solid var(--border); padding: 12px 20px; margin-top: 16px; }
+.attorney-wizard-layout { display: grid; grid-template-columns: 190px minmax(0,1fr); gap: 45px; padding-top: 12px; }
+.attorney-wizard-outline { list-style: none; padding: 0; }
+.attorney-wizard-outline li { font-size: .875rem; line-height: 1.6; padding: 12px 0 12px 14px; border-left: 2px solid var(--border); color: var(--muted-foreground); }
+.attorney-wizard-outline li[aria-current=step] { color: var(--primary); border-color: var(--primary); font-weight: 600; }
+.attorney-wizard-step { min-width: 0; }
+.attorney-wizard-step:focus { outline: none; }
+.attorney-wizard-step h2, .attorney-wizard-step h3 { font-weight: 500; }
+.attorney-wizard-step p { line-height: 1.75; }
+.attorney-wizard-page :is(input,textarea,[role=combobox]) { min-height: 44px; font-size: 16px; border-radius: 3px; }
+.attorney-wizard-page textarea { min-height: 130px; }
+.attorney-wizard-page button:not([role=checkbox]) { min-height: 44px; white-space: normal; height: auto; }
+.attorney-wizard-navigation { margin-left: 235px; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid var(--border); padding-top: 24px; }
+.attorney-wizard-page :is(a,button,input,textarea):focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.attorney-wizard-page .attorney-draft-preview { border: 0; box-shadow: none; background: transparent; }
+.attorney-wizard-page .attorney-draft-toolbar { flex-wrap: wrap; gap: 20px; padding-inline: 0; }
+.attorney-wizard-page .attorney-draft-paper { box-shadow: none; border: 1px solid var(--border); border-radius: 0; }
+@media(max-width:700px) {
+ .attorney-wizard-page { padding: 28px 22px 44px; }
+ .attorney-wizard-layout { grid-template-columns: minmax(0,1fr); gap: 20px; }
+ .attorney-wizard-outline { display: none; }
+ .attorney-wizard-navigation { margin-left: 0; }
+ .attorney-wizard-page .attorney-draft-paper { padding: 16px; }
+ .attorney-wizard-page .attorney-draft-preview [data-radix-scroll-area-viewport] > div { min-width: 0 !important; display: block !important; }
+ .attorney-wizard-page .attorney-draft-preview .max-w-\[8\.5in\] { padding: 0; }
+}
+@media print {
+ .attorney-wizard-page { padding: 0; max-width: none; }
+ .attorney-wizard-top, .attorney-wizard-heading, .attorney-wizard-language, .attorney-wizard-progress, .attorney-wizard-layout > aside, .attorney-wizard-navigation, .attorney-wizard-page .attorney-draft-toolbar { display: none !important; }
+ .attorney-wizard-layout { display: block; }
+ .attorney-wizard-page .attorney-draft-paper { background: white; color: black; border: 0; }
+ .attorney-wizard-page .attorney-draft-paper * { color: black !important; opacity: 1 !important; transform: none !important; }
+ .attorney-wizard-page .attorney-draft-preview { display: block; height: auto; overflow: visible; }
+ .attorney-wizard-page .attorney-draft-preview > div, .attorney-wizard-page .attorney-draft-preview > div > div, .attorney-wizard-page [data-radix-scroll-area-viewport] { overflow: visible !important; height: auto !important; }
+ .attorney-wizard-page [data-radix-scroll-area-viewport] > div { display: block !important; }
+}
