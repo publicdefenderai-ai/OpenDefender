@@ -1,0 +1,100 @@
+[
+  {
+    "section": "145.00(1)",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(1).pdf",
+    "accessedAt": "2026-12-01T05:53:20Z",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "rawDocumentSha256": null,
+    "normalization": "PDF line breaks joined; footnote markers excluded; bracketed optional instruction text retained where quoted. Not a complete PDF acquisition. Printed revision/applicability labels are not independently verified enactment chronology.",
+    "excerpts": [
+      {
+        "id": "intent",
+        "page": 1,
+        "text": "Intent means conscious objective or purpose. Thus, a person INTENTIONALLY damages property of another person when that person's conscious objective or purpose is to damage property of another person.",
+        "excerptSha256": "e1880070d5bcd82082ddb8442460fb086771cefeb13c1eedaf20596689721454"
+      },
+      {
+        "id": "actual-damage",
+        "page": 1,
+        "text": "While the extent of damage necessary to sustain a conviction for fourth degree criminal mischief is slight, some amount of damage is required.",
+        "excerptSha256": "4b248b9dc5b4b864d8b86be7220bc4ea2069b4bc4d9ca7b84580cfc9db358fe0"
+      }
+    ]
+  },
+  {
+    "section": "145.00(3)",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(3).pdf",
+    "accessedAt": "2026-12-01T05:53:20Z",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "rawDocumentSha256": null,
+    "normalization": "PDF line breaks joined; footnote markers excluded; bracketed optional instruction text retained where quoted. Not a complete PDF acquisition. Printed revision/applicability labels are not independently verified enactment chronology.",
+    "excerpts": [
+      {
+        "id": "risk",
+        "page": 1,
+        "text": "when that person does so by engaging in conduct which creates or contributes to a substantial and unjustifiable risk that such damage will occur, and",
+        "excerptSha256": "fb061291696906ad0f79f7fae9f4d7ccfe23168537e353a86b9dd4a3dd8cfff7"
+      },
+      {
+        "id": "disregard",
+        "page": 2,
+        "text": "when he or she is aware of and consciously disregards that risk, and when the risk is of such nature and degree that disregarding it constitutes a gross deviation from the standard of conduct that a reasonable person would observe in the situation.",
+        "excerptSha256": "c54ca4b40e369cfa6ffc39226c613380e95ff9a2f7e9da771bf209d2b09ac127"
+      },
+      {
+        "id": "intoxication",
+        "page": 2,
+        "text": "A person who creates such a risk but is unaware of it solely by reason of his or her voluntary intoxication also acts recklessly.",
+        "excerptSha256": "8ef016896cee7319928f35d9467cd37a4f6aeeb2b3f395610ae010ce521e797d"
+      },
+      {
+        "id": "valuation",
+        "page": 2,
+        "text": "The amount of damage to property is determined by the cost of repair or the replacement of the property, whichever is less.",
+        "excerptSha256": "890322534d4bc4b725b79d3e11b22d2246a53fea429fa6db90764f4cf860b20c"
+      }
+    ]
+  },
+  {
+    "section": "145.00(4)",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(4).pdf",
+    "accessedAt": "2026-12-01T05:53:20Z",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "rawDocumentSha256": null,
+    "normalization": "PDF line breaks joined; footnote markers excluded; bracketed optional instruction text retained where quoted. Not a complete PDF acquisition. Printed revision/applicability labels are not independently verified enactment chronology.",
+    "excerpts": [
+      {
+        "id": "dual-intent",
+        "page": 2,
+        "text": "INTENT means conscious objective or purpose. Thus, a person INTENTIONALLY disables or removes telephonic, TTY or similar communication sending equipment when that person’s conscious objective or purpose is to disable or remove such equipment. Further, a person does so WITH INTENT to prevent another from communicating a request for emergency assistance when the person’s conscious objective or purpose is to prevent that other person from communicating a request for emergency assistance.",
+        "excerptSha256": "00405503f84c8358a25e655b96b9131289f66cec977e504f38c7fdaeb3828d0a"
+      }
+    ]
+  },
+  {
+    "section": "140.10(a)",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(a).pdf",
+    "accessedAt": "2026-12-01T05:53:20Z",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "rawDocumentSha256": null,
+    "normalization": "PDF line breaks joined; footnote markers excluded; bracketed optional instruction text retained where quoted. Not a complete PDF acquisition. Printed revision/applicability labels are not independently verified enactment chronology.",
+    "excerpts": [
+      {
+        "id": "knowing-unlawfulness",
+        "page": 3,
+        "text": "A person KNOWINGLY enters [remains] unlawfully in a building [or upon real property] which is fenced or otherwise enclosed in a manner designed to exclude intruders when that person is aware that he or she is entering [remaining] in such building [or upon such real property] without license or privilege to do so.",
+        "excerptSha256": "e4c70bcbd556845ec8eefa60415debce7bf080e7ad3abfb4f9280d036c892e09"
+      },
+      {
+        "id": "stay-away-order",
+        "page": 2,
+        "text": "A person who is subject to and knows of an order of protection directing him/her to stay away from a building which he/she knowingly enters, even by invitation or permission, UNLAWFULLY enters that building.",
+        "excerptSha256": "07f62d4fc904a7472e907d64dc8bc1bd8c30caba3c1c2e3e650d8d3e458bdb91"
+      }
+    ]
+  }
+]
