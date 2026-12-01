@@ -1,0 +1,41 @@
+import {describe,it,expect} from 'vitest';import fs from 'node:fs';import {createHash} from 'node:crypto';
+import {build,validate,instructions} from '../scripts/data-review/new-york-property-remaining-instructions/review.mjs';
+import {loadResearch} from '../scripts/data-review/new-york-readiness/review.mjs';
+const hash=(s:string)=>createHash('sha256').update(s).digest('hex');
+const path='scripts/data-review/new-york-property-remaining-instructions/';
+const packet=JSON.parse(fs.readFileSync(path+'candidate-instructions.json','utf8'));
+const bytes=fs.readFileSync(path+'instruction-excerpts.json','utf8');
+const sources=JSON.parse(fs.readFileSync('scripts/data-review/new-york-first-pass/candidate-sources.json','utf8'));
+describe('Remaining bounded NY property instruction scopes',()=>{
+ it('replays four scopes on two exact existing identities',()=>{
+  expect(validate(packet)).toBe(true);expect(packet).toEqual(build());expect(packet.records.map((r:any)=>[r.id,r.section,r.subdivision])).toEqual([['ny-vandalism','145.00','(2)'],['ny-trespass-after-warning','140.10','(e)'],['ny-trespass-after-warning','140.10','(f)'],['ny-trespass-after-warning','140.10','(g)']]);
+ });
+ it('retains exact source spans, dependency identities and acquisition timestamps',()=>{
+  expect(packet.records[0].dependencies.map((s:any)=>s.sourceKey)).toEqual(['ny:RPA:1971','ny:RPA:1971-A']);
+  for(const r of packet.records){const e=r.statutoryEvidence,s=sources.find((s:any)=>s.sourceKey===e.sourceKey);expect(s.text.slice(e.start,e.end)).toBe(e.text);expect(hash(s.text)).toBe(e.contentSha256);expect(e.retrievedAt).toBe(s.retrievedAt);expect(s.text.startsWith(r.statutoryLead)).toBe(true);for(const d of r.dependencies)expect(d).toEqual(sources.find((s:any)=>s.sourceKey===d.sourceKey));}
+ });
+ it('does not equate vacancy with certification or destruction with total demolition',()=>{
+  const r=packet.records[0],t=r.content.en.text;for(const s of ['certified as abandoned','not merely a vacant','fixture or structural part','entire building is not required','departmental/owner permission','absence of reasonable grounds'])expect(t).toContain(s);
+  expect(r.dependencies[0].text).toContain('make and file among its records a');expect(r.dependencies[1].text).toContain('certified as abandoned');
+ });
+ it('separates posted rules from personally communicated requests and preserves knowledge',()=>{
+  const e=packet.records[1].content.en.text,f=packet.records[2].content.en.text;
+  expect(e).toContain('awareness of the absence of license or privilege');expect(e).toContain('nonresident');expect(e).toContain('conspicuously posted');
+  expect(f).toContain('personally communicated');expect(f).toContain('housing police officer or another person in charge');expect(f).toContain('a sign alone does not establish');
+ });
+ it('retains designated posted railroad scope and holds the unverified purpose gloss',()=>{
+  const r=packet.records[3];expect(r.content.en.text).toContain('designated and conspicuously posted');expect(r.content.en.text).toContain('Mere proximity');expect(r.status).toBe('partial_candidate_instruction_gloss_held');expect(r.incorporatedExcerptIds).toEqual(['zone']);
+  expect(packet.holds).toHaveLength(1);expect(packet.holds[0].scope).toBe('140.10(g)');expect(packet.holds[0].status).toBe('unresolved_source_discrepancy_no_publication');
+  expect(r.instructionEvidence.excerpts[1].text).toContain('purpose relating to the operation of the railroad');expect(r.dependencies[0].text).not.toContain('operation of the railroad');expect(r.dependencies[0].text).toContain('operation of the school');
+  for(const l of ['en','es','zh'])expect(r.content[l].text).not.toContain('legitimate reason');
+ });
+ it('keeps excerpt limitations and draft translations explicit',()=>{
+  for(const r of packet.records){for(const l of ['es','zh'])expect(r.content[l].translationDraft).toBe(true);const i=r.instructionEvidence;expect(i.rawDocumentRetained).toBe(false);expect(i.rawDocumentSha256).toBeNull();expect(i.normalization).toContain('not independently verified chronology');for(const e of i.excerpts)expect(hash(e.text)).toBe(e.excerptSha256);}
+  expect(packet.records[0].content.es.text).toContain('certificada');expect(packet.records[0].content.zh.text).toContain('认证');
+ });
+ it('rejects coordinated excerpt hashes, scope changes and removal of the hold',()=>{
+  const e=JSON.parse(bytes);e[0].excerpts[0].text='Any vacant building.';e[0].excerpts[0].excerptSha256=hash(e[0].excerpts[0].text);expect(()=>instructions(JSON.stringify(e,null,2)+'\n')).toThrow();
+  for(const mutate of [(p:any)=>p.holds=[],(p:any)=>p.records[3].incorporatedExcerptIds.push('unresolved-gloss'),(p:any)=>p.records[0].subdivision='(1)',(p:any)=>p.records[2].content.en.text='Any sign is enough.',(p:any)=>p.records[0].dependencies[0].retrievedAt='2026-12-01']){const p=structuredClone(packet);mutate(p);expect(()=>validate(p)).toThrow();}
+ });
+ it('does not count new offenses or clear publication readiness',async()=>{const {inventory}=await loadResearch();expect(inventory.packets.some((p:any)=>p.name==='new-york-property-remaining-instructions')).toBe(false);expect(inventory.counts.publicationReady).toBe(0);expect(packet.status).toBe('candidate_instructions_no_publication_or_activation');});
+});
