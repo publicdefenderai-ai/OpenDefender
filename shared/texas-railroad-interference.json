@@ -1,0 +1,2000 @@
+[
+  {
+    "id": "tx-pc-28-07-projectile-ordinary",
+    "name": "Railroad interference: object/weapon at train without bodily-injury enhancement",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(1)",
+    "citation": "Tex. Penal Code § 28.07(b)(1)",
+    "conduct": "Throwing an object or discharging a firearm or weapon AT A TRAIN OR RAIL-MOUNTED WORK EQUIPMENT. This target limitation is narrower than every kind of railroad property. This ordinary branch does not include the bodily-injury condition in (c). Unlike (b)(2), this branch’s text does not make lack of effective owner consent an element. The loss ladder in (e) is not this branch’s grading rule. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. This offense and its bodily-injury grading predate the 2015 loss-band amendment; earlier conduct requires its governing earlier version. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-projectile-injury",
+    "name": "Railroad interference: object/weapon at train causing bodily injury",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(1)",
+    "citation": "Tex. Penal Code § 28.07(b)(1)",
+    "conduct": "Throwing an object or discharging a firearm or weapon AT A TRAIN OR RAIL-MOUNTED WORK EQUIPMENT. This target limitation is narrower than every kind of railroad property. This branch additionally requires that the actor CAUSES BODILY INJURY TO ANOTHER under (c); fear, a near miss or property damage alone is not that result. Bodily injury uses §1.07’s physical pain, illness or impairment definition. Unlike (b)(2), this branch’s text does not make lack of effective owner consent an element. The loss ladder in (e) is not this branch’s grading rule. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. This offense and its bodily-injury grading predate the 2015 loss-band amendment; earlier conduct requires its governing earlier version. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-entry",
+    "name": "Railroad interference: entry or remaining with knowledge",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(A)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(A)",
+    "conduct": "WITHOUT the owner’s effective consent, entering or remaining on railroad property KNOWING that it is railroad property. Mere accidental or unknowing presence does not supply that express knowledge. Under §28.07(f), this conduct is NOT an offense under this section when undertaken by an employee of the railroad or a representative of a labor organization that represents OR IS SEEKING TO REPRESENT the railroad’s employees, AS LONG AS that employee/representative has a right to engage in the conduct under the Railway Labor Act (45 U.S.C. §151 et seq.). Employee or union status alone does not establish that federal right; the activity, applicable agreement and governing federal law matter. This qualification does not automatically excuse separate tampering, obstruction, derailment or projectile conduct. The loss ladder in (e) does not turn this entry/remain branch into a value-graded felony. Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, with no jail term authorized by that ordinary classification. This entry/remain rule predates the 2015 loss-band amendment; earlier conduct requires the governing earlier law. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-tamper-under-100",
+    "name": "Railroad tampering: loss less than $100",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(B)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(B)",
+    "conduct": "WITHOUT the owner’s effective consent, tampering with railroad property; (a)(2) defines tamper as moving, altering or interfering with that property. This choice requires the applicable conduct and pecuniary loss of less than $100. No $100 minimum applies to the ordinary Class C branch. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, with no jail term authorized by that ordinary classification. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-tamper-100-750",
+    "name": "Railroad tampering: loss $100 to less than $750",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(B)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(B)",
+    "conduct": "WITHOUT the owner’s effective consent, tampering with railroad property; (a)(2) defines tamper as moving, altering or interfering with that property. This choice requires the applicable conduct and pecuniary loss of $100 to less than $750. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-tamper-750-2500",
+    "name": "Railroad tampering: loss $750 to less than $2,500",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(B)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(B)",
+    "conduct": "WITHOUT the owner’s effective consent, tampering with railroad property; (a)(2) defines tamper as moving, altering or interfering with that property. This choice requires the applicable conduct and pecuniary loss of $750 to less than $2,500. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-tamper-2500-30000",
+    "name": "Railroad tampering: loss $2,500 to less than $30,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(B)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(B)",
+    "conduct": "WITHOUT the owner’s effective consent, tampering with railroad property; (a)(2) defines tamper as moving, altering or interfering with that property. This choice requires the applicable conduct and pecuniary loss of $2,500 to less than $30,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-tamper-30000-150000",
+    "name": "Railroad tampering: loss $30,000 to less than $150,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(B)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(B)",
+    "conduct": "WITHOUT the owner’s effective consent, tampering with railroad property; (a)(2) defines tamper as moving, altering or interfering with that property. This choice requires the applicable conduct and pecuniary loss of $30,000 to less than $150,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-tamper-150000-300000",
+    "name": "Railroad tampering: loss $150,000 to less than $300,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(B)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(B)",
+    "conduct": "WITHOUT the owner’s effective consent, tampering with railroad property; (a)(2) defines tamper as moving, altering or interfering with that property. This choice requires the applicable conduct and pecuniary loss of $150,000 to less than $300,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-tamper-300000-plus",
+    "name": "Railroad tampering: loss $300,000 or more",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(B)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(B)",
+    "conduct": "WITHOUT the owner’s effective consent, tampering with railroad property; (a)(2) defines tamper as moving, altering or interfering with that property. This choice requires the applicable conduct and pecuniary loss of $300,000 or more. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-obstruct-under-100",
+    "name": "Railroad track obstruction: loss less than $100",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(C)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(C)",
+    "conduct": "WITHOUT the owner’s effective consent, placing an obstruction on a railroad TRACK OR RIGHT-OF-WAY. This choice requires the applicable conduct and pecuniary loss of less than $100. No $100 minimum applies to the ordinary Class C branch. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, with no jail term authorized by that ordinary classification. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-obstruct-100-750",
+    "name": "Railroad track obstruction: loss $100 to less than $750",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(C)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(C)",
+    "conduct": "WITHOUT the owner’s effective consent, placing an obstruction on a railroad TRACK OR RIGHT-OF-WAY. This choice requires the applicable conduct and pecuniary loss of $100 to less than $750. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-obstruct-750-2500",
+    "name": "Railroad track obstruction: loss $750 to less than $2,500",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(C)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(C)",
+    "conduct": "WITHOUT the owner’s effective consent, placing an obstruction on a railroad TRACK OR RIGHT-OF-WAY. This choice requires the applicable conduct and pecuniary loss of $750 to less than $2,500. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-obstruct-2500-30000",
+    "name": "Railroad track obstruction: loss $2,500 to less than $30,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(C)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(C)",
+    "conduct": "WITHOUT the owner’s effective consent, placing an obstruction on a railroad TRACK OR RIGHT-OF-WAY. This choice requires the applicable conduct and pecuniary loss of $2,500 to less than $30,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-obstruct-30000-150000",
+    "name": "Railroad track obstruction: loss $30,000 to less than $150,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(C)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(C)",
+    "conduct": "WITHOUT the owner’s effective consent, placing an obstruction on a railroad TRACK OR RIGHT-OF-WAY. This choice requires the applicable conduct and pecuniary loss of $30,000 to less than $150,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-obstruct-150000-300000",
+    "name": "Railroad track obstruction: loss $150,000 to less than $300,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(C)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(C)",
+    "conduct": "WITHOUT the owner’s effective consent, placing an obstruction on a railroad TRACK OR RIGHT-OF-WAY. This choice requires the applicable conduct and pecuniary loss of $150,000 to less than $300,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-obstruct-300000-plus",
+    "name": "Railroad track obstruction: loss $300,000 or more",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(C)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(C)",
+    "conduct": "WITHOUT the owner’s effective consent, placing an obstruction on a railroad TRACK OR RIGHT-OF-WAY. This choice requires the applicable conduct and pecuniary loss of $300,000 or more. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(C)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-derail-under-100",
+    "name": "Railroad derailment: loss less than $100",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(D)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(D)",
+    "conduct": "WITHOUT the owner’s effective consent, causing, in any manner, the DERAILMENT of a train, railroad car or other railroad property that MOVES ON TRACKS. This choice requires the applicable conduct and pecuniary loss of less than $100. No $100 minimum applies to the ordinary Class C branch. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, with no jail term authorized by that ordinary classification. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(D)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-derail-100-750",
+    "name": "Railroad derailment: loss $100 to less than $750",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(D)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(D)",
+    "conduct": "WITHOUT the owner’s effective consent, causing, in any manner, the DERAILMENT of a train, railroad car or other railroad property that MOVES ON TRACKS. This choice requires the applicable conduct and pecuniary loss of $100 to less than $750. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(D)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-derail-750-2500",
+    "name": "Railroad derailment: loss $750 to less than $2,500",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "misdemeanor",
+    "code": "28.07(b)(2)(D)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(D)",
+    "conduct": "WITHOUT the owner’s effective consent, causing, in any manner, the DERAILMENT of a train, railroad car or other railroad property that MOVES ON TRACKS. This choice requires the applicable conduct and pecuniary loss of $750 to less than $2,500. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(D)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-derail-2500-30000",
+    "name": "Railroad derailment: loss $2,500 to less than $30,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(D)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(D)",
+    "conduct": "WITHOUT the owner’s effective consent, causing, in any manner, the DERAILMENT of a train, railroad car or other railroad property that MOVES ON TRACKS. This choice requires the applicable conduct and pecuniary loss of $2,500 to less than $30,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years and possible fine up to $10,000) only on a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country contrary to federal law by concealing, harboring or shielding a person from detection. Status alone does not establish that conduct. It took effect February 6, 2024, with earlier law retained if any element predates that date; cumulative stacking is not presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(D)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-derail-30000-150000",
+    "name": "Railroad derailment: loss $30,000 to less than $150,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(D)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(D)",
+    "conduct": "WITHOUT the owner’s effective consent, causing, in any manner, the DERAILMENT of a train, railroad car or other railroad property that MOVES ON TRACKS. This choice requires the applicable conduct and pecuniary loss of $30,000 to less than $150,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(D)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-derail-150000-300000",
+    "name": "Railroad derailment: loss $150,000 to less than $300,000",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(D)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(D)",
+    "conduct": "WITHOUT the owner’s effective consent, causing, in any manner, the DERAILMENT of a train, railroad car or other railroad property that MOVES ON TRACKS. This choice requires the applicable conduct and pecuniary loss of $150,000 to less than $300,000. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(D)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-07-derail-300000-plus",
+    "name": "Railroad derailment: loss $300,000 or more",
+    "officialTitle": "INTERFERENCE WITH RAILROAD PROPERTY.",
+    "category": "felony",
+    "code": "28.07(b)(2)(D)",
+    "citation": "Tex. Penal Code § 28.07(b)(2)(D)",
+    "conduct": "WITHOUT the owner’s effective consent, causing, in any manner, the DERAILMENT of a train, railroad car or other railroad property that MOVES ON TRACKS. This choice requires the applicable conduct and pecuniary loss of $300,000 or more. The actor must CAUSE the loss supporting this higher grade; unrelated loss is not automatically attributed to the offense. The (c) bodily-injury grade belongs to (b)(1), not automatically this separate branch. Section (f)’s Railway Labor Act qualification expressly addresses entry/remain under (b)(2)(A), not a blanket exception for this conduct. Section 6.02(b)–(c) supplies the mental-state framework where a definition does not prescribe one: a culpable state remains required unless the definition plainly dispenses with it; when required, intent, knowledge or recklessness suffices. This summary does not turn the unqualified statutory verbs into automatic liability for an accident or treat criminal negligence alone as that default. The applicable mental state and its relation to the charged conduct remain material. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place, or reasonable replacement cost if that value cannot be ascertained; damaged property uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have special rules. If (a)–(c) cannot determine loss, (d) deems it greater than $750 but less than $2,500, not zero. No aggregation of unrelated incidents is presumed.  Railroad property under §28.07(a)(1) includes listed trains, locomotives, cars, cabooses, work equipment, rolling stock, safety devices, switches or connections owned, leased, operated or possessed by a railroad, and tracks, rails, bridges, trestles or rights-of-way owned or used by one. A location merely near a railroad is not automatically railroad property. Owner and effective-consent definitions in §1.07 govern. Section 28.05 does not make the actor’s own interest a defense when another has an interest the actor is not entitled to infringe. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. H.B.1396’s current loss bands took effect September 1, 2015, with earlier law retained if any offense element predates that date. It amended the grading rather than creating the underlying offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(b)(2)(D)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.07",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  }
+]

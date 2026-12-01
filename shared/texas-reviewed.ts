@@ -1,3 +1,4 @@
+import railroadInterference from "./texas-railroad-interference.json";
 import propertyInterference from "./texas-property-interference.json";
 import arsonDamage from "./texas-arson-damage.json";
 import drugTestInhalants from "./texas-drug-test-inhalants.json";
@@ -48,6 +49,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...railroadInterference,
   ...propertyInterference,
   ...arsonDamage,
   ...drugTestInhalants,
