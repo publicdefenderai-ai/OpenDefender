@@ -1,0 +1,24 @@
+{
+  "status": "instruction_excerpt_research_only",
+  "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/165-40.pdf",
+  "title": "Criminal possession of stolen property in the fifth degree, Penal Law §165.40",
+  "accessedAt": "2026-12-01T04:48:47Z",
+  "acquisitionMethod": "official_web_reader_excerpt_only",
+  "rawDocumentRetained": false,
+  "rawDocumentSha256": null,
+  "normalization": "Selected instruction excerpts; PDF line breaks joined with spaces and footnote markers excluded. No complete PDF bytes retained. The printed offense-date label is not independently verified enactment chronology.",
+  "excerpts": [
+    {
+      "id": "knowledge",
+      "page": 1,
+      "text": "A person KNOWINGLY possesses stolen property when that person is aware that he or she is in possession of property and is aware that such property is stolen.",
+      "excerptSha256": "007406ff2036b330fb0a8a585e1f7112139acbf7cafddeb76a59a17b1b01d38a"
+    },
+    {
+      "id": "permissive-intent",
+      "page": 2,
+      "text": "This means that, if the People have proven beyond a reasonable doubt that the defendant knowingly possessed stolen property, you may, but you are not required to, infer from that fact that the defendant possessed it with the intent to benefit himself/herself or a person other than an owner thereof or to impede its recovery by an owner thereof.",
+      "excerptSha256": "da1ce00a147fc1d5000bcfd3598887dae5f7116552417c8c950c448b60917d2f"
+    }
+  ]
+}
