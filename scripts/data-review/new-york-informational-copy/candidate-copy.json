@@ -44,19 +44,53 @@
           }
         },
         {
+          "judicialQualification": {
+            "packageSha256": "89f38e3d54a20ff6ac4c59a19c73ef758a539f78eb31098b9055251b87edd6d2",
+            "status": "judicial_excerpt_research_only",
+            "sourceUrl": "https://www.nycourts.gov/Reporter/3dseries/2010/2010_03801.htm",
+            "title": "People v Zona",
+            "citation": "14 NY3d 488 (2010), 2010 NY Slip Op 03801",
+            "court": "New York Court of Appeals",
+            "decisionDate": "2010-05-06",
+            "accessedAt": "2026-11-30T20:16:55Z",
+            "acquisitionMethod": "official_web_reader_excerpt_only",
+            "rawDocumentRetained": false,
+            "rawDocumentSha256": null,
+            "normalization": "Selected majority-opinion excerpts only; official reporter page marker removed from burden excerpt; no other wording changes. Not a complete opinion or CJI acquisition.",
+            "excerpts": [
+              {
+                "id": "burden",
+                "text": "However, in evaluating the constitutionality of this statute, we have held that a good faith claim of right is properly a defense—not an affirmative defense—and thus, \"the people have the burden of disproving such defense beyond a reasonable doubt\"",
+                "locator": "14 NY3d 492–493, majority opinion; official reporter page marker omitted",
+                "excerptSha256": "0d0030970562297f4c4903897c5e3cf9b675b6d1bff8881274c91db3f00ddd34"
+              },
+              {
+                "id": "instruction-evidence",
+                "text": "In determining whether to instruct a jury on a claimed defense, the court must view the evidence adduced at trial in the light most favorable to the defendant",
+                "locator": "14 NY3d 493, majority opinion",
+                "excerptSha256": "ac466e0c3e8ecadc7ca0c4f16e17309bd2635fb2263ca45ba0f59ef6221e565e"
+              },
+              {
+                "id": "subjective-good-faith",
+                "text": "It may be that a public servant could have no reasonable basis for such a belief, but subjective good faith, not reasonableness, is the test.",
+                "locator": "14 NY3d 493, majority opinion",
+                "excerptSha256": "082bb0d26e5f52ff24be55cd4399329df30ad1c51f267a7512a5596d6629bdcf"
+              }
+            ]
+          },
           "key": "claim-of-right",
           "scope": "PEN 155.15",
           "content": {
             "en": {
-              "text": "For larceny by trespassory taking or embezzlement, a good-faith claim of right is an affirmative defense under §155.15(1). That provision does not establish this defense for every form of larceny.",
+              "text": "For larceny by trespassory taking or embezzlement, a good-faith claim of right is a defense that the prosecution must disprove beyond a reasonable doubt when raised by the evidence. Although §155.15(1) calls it an affirmative defense, the Court of Appeals rejected that burden shift. Subjective good faith, not objective reasonableness, is the test. A jury instruction depends on supporting evidence viewed in the defendant’s favor; this does not establish the defense for every form of larceny.",
               "translationDraft": false
             },
             "es": {
-              "text": "En el hurto mediante apoderamiento no autorizado o malversación, la alegación de un derecho sobre los bienes hecha de buena fe constituye una defensa afirmativa conforme al §155.15(1). Esa disposición no establece esta defensa para todas las formas de hurto.",
+              "text": "En el hurto mediante apoderamiento no autorizado o malversación, la alegación de un derecho sobre los bienes hecha de buena fe es una defensa que la fiscalía debe refutar más allá de toda duda razonable cuando la prueba la plantea. Aunque el §155.15(1) la denomina defensa afirmativa, el Tribunal de Apelaciones rechazó ese traslado de la carga de la prueba. El criterio es la buena fe subjetiva, no la razonabilidad objetiva. Una instrucción al jurado depende de prueba que la respalde, considerada del modo más favorable al acusado; esto no establece la defensa para todas las formas de hurto.",
               "translationDraft": true
             },
             "zh": {
-              "text": "对于以非法拿取或侵占方式实施的盗窃，基于善意主张对财物享有权利，可构成§155.15(1)规定的积极抗辩。该款并未为所有形式的盗窃规定这一抗辩。",
+              "text": "对于以非法拿取或侵占方式实施的盗窃，善意主张对财物享有权利是一项抗辩；当证据提出该抗辩时，控方须排除合理怀疑地予以反驳。虽然§155.15(1)称其为积极抗辩，纽约州最高审级上诉法院已否定这种举证责任转移。判断标准是主观善意，而非客观合理性。是否向陪审团作出相关指示，取决于从最有利于被告的角度审视的支持性证据；这并不表示该抗辩适用于所有形式的盗窃。",
               "translationDraft": true
             }
           },

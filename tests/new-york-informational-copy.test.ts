@@ -24,7 +24,7 @@ describe('NY first-publication informational copy candidate',()=>{
  });
  it('preserves dual larceny intent and limits claim-of-right to its stated modes',()=>{
   expect(item('larceny-intent').content.en.text).toContain('deprive another');expect(item('larceny-intent').content.en.text).toContain('or appropriate');
-  expect(item('claim-of-right').content.en.text).toContain('trespassory taking or embezzlement');expect(item('claim-of-right').content.en.text).toContain('affirmative defense');expect(item('claim-of-right').content.en.text).toContain('does not establish this defense for every');
+  expect(item('claim-of-right').content.en.text).toContain('trespassory taking or embezzlement');expect(item('claim-of-right').content.en.text).toContain('affirmative defense');expect(item('claim-of-right').content.en.text).toContain('does not establish the defense for every');
  });
  it('preserves knowledge and both alternative stolen-property intents',()=>{
   expect(item('knowledge').content.en.text).toContain('knowing possession');expect(item('alternative-intents').content.en.text).toContain('other than an owner');expect(item('alternative-intents').content.en.text).toContain('or to impede');
