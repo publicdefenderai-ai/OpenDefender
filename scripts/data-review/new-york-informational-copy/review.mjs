@@ -14,6 +14,12 @@ export function judicialEvidence(bytes=judicialBytes){
  for(const excerpt of packet.excerpts)if(hash(excerpt.text)!==excerpt.excerptSha256)throw Error('Judicial excerpt integrity failed');
  return {packageSha256:hash(bytes),...packet};
 }
+const instructionBytes=fs.readFileSync(new URL('stolen-property-instruction-excerpts.json',here),'utf8');
+export function stolenPropertyInstruction(bytes=instructionBytes){
+ if(hash(bytes)!=='8901eaa7e98c1cae9002d916fc3a71a6b9bfba9510a9b91e5293c5e86f21cadb')throw Error('Instruction excerpt package mismatch');
+ const p=JSON.parse(bytes);for(const e of p.excerpts)if(hash(e.text)!==e.excerptSha256)throw Error('Instruction excerpt integrity failed');
+ return {packageSha256:hash(bytes),...p};
+}
 const definitions=[
  {id:'ny-petit-larceny',section:'155.25',items:[
   ['larceny-intent','155.05','1. A person','2. Larceny',
@@ -27,13 +33,13 @@ const definitions=[
  ]},
  {id:'ny-criminal-possession-of-stolen-property',section:'165.40',items:[
   ['knowledge','165.40','A person is guilty','Criminal possession of stolen property in the fifth degree is',
-   'Section 165.40 requires knowing possession of stolen property; possession alone is not the complete offense.',
-   'El §165.40 requiere poseer bienes a sabiendas de que son robados; la mera posesión no constituye por sí sola el delito completo.',
-   '§165.40要求明知财物系赃物而持有；仅仅持有并不满足该罪的全部要件。'],
+   'Section 165.40 requires knowing possession of stolen property: awareness of possession and awareness that the property is stolen. Possession alone is not the complete offense; §165.55(1) does not turn possession alone into proof of knowledge.',
+   'El §165.40 requiere poseer bienes a sabiendas: tener conocimiento tanto de la posesión como de que los bienes son robados. La mera posesión no constituye por sí sola el delito completo; el §165.55(1) no convierte la mera posesión en prueba de ese conocimiento.',
+   '§165.40要求明知而持有赃物：既知道自己持有财物，也知道财物是赃物。仅仅持有并不满足该罪的全部要件；§165.55(1)并不将单纯持有转化为明知的证明。'],
   ['alternative-intents','165.40','A person is guilty','Criminal possession of stolen property in the fifth degree is',
-   'The required intent is to benefit oneself or someone other than an owner, or to impede an owner’s recovery of the property. These are alternative intents.',
-   'La intención requerida es beneficiarse a sí mismo o a alguien que no sea propietario, o impedir que un propietario recupere los bienes. Son intenciones alternativas.',
-   '所要求的意图是使本人或所有人以外的人获益，或阻碍所有人追回财物。这些意图是并列的可选要件。']
+   'The required intent is to benefit oneself or someone other than an owner, or to impede an owner’s recovery of the property. These are alternative intents. Under the §165.55(1) instruction, only after the prosecution proves knowing possession of stolen property beyond a reasonable doubt may the jury infer this intent; it need not do so. This is a permissive inference of intent, not a mandatory finding or a shift of the prosecution’s burden. Separate presumptions in §165.55(2)–(4) require their own facts and instruction review.',
+   'La intención requerida es beneficiarse a sí mismo o a alguien que no sea propietario, o impedir que un propietario recupere los bienes. Son intenciones alternativas. Según la instrucción del §165.55(1), solo después de que la fiscalía pruebe más allá de toda duda razonable la posesión a sabiendas de bienes robados, el jurado puede inferir esa intención, pero no está obligado a hacerlo. Es una inferencia permitida sobre la intención, no una conclusión obligatoria ni un traslado de la carga de la fiscalía. Las presunciones del §165.55(2)–(4) requieren sus propios hechos y revisión de instrucciones.',
+   '所要求的意图是使本人或所有人以外的人获益，或阻碍所有人追回财物。这些意图是并列的可选要件。根据§165.55(1)的陪审团指示，只有在控方排除合理怀疑地证明明知而持有赃物之后，陪审团才可以推断该意图，但并非必须如此。这是允许的意图推断，并非强制认定或转移控方的举证责任。§165.55(2)至(4)的其他推定需要各自的事实基础及指示审查。']
  ]},
  {id:'ny-vandalism',section:'145.00',items:[
   ['right-and-belief','145.00','A person is guilty','1. Intentionally',
@@ -68,7 +74,10 @@ export function build(){
   return {id,section,status:'candidate_only_not_for_runtime',replacementMode:'replace_entire_urgentActions_array_not_append',parentRecordSha256:hash(JSON.stringify(p)),items:items.map(([key,s,start,end,en,es,zh])=>{
    const source=sources.find(x=>x.sourceKey===`ny:PEN:${s}`);if(!source||hash(source.text)!==source.contentSha256)throw Error('Source integrity failed');
    const a=source.text.indexOf(start),b=end?source.text.indexOf(end,a+start.length):source.text.length;if(a<0||b<=a)throw Error('Statutory span missing');
-   return {...(key==='claim-of-right'?{judicialQualification:judicialEvidence()}:{}),key,scope:`PEN ${s}`,content:{en:{text:en,translationDraft:false},es:{text:es,translationDraft:true},zh:{text:zh,translationDraft:true}},evidence:{sourceKey:source.sourceKey,contentSha256:source.contentSha256,start:a,end:b,text:source.text.slice(a,b)}};
+   const inferenceSource=sources.find(x=>x.sourceKey==='ny:PEN:165.55');
+   const inferenceEnd=inferenceSource.text.indexOf('2. A collateral');
+   if(hash(inferenceSource.text)!==inferenceSource.contentSha256||inferenceEnd<0)throw Error('Inference statutory source invalid');
+   return {...(['knowledge','alternative-intents'].includes(key)?{instructionQualification:stolenPropertyInstruction(),additionalEvidence:{sourceKey:inferenceSource.sourceKey,contentSha256:inferenceSource.contentSha256,start:0,end:inferenceEnd,text:inferenceSource.text.slice(0,inferenceEnd)}}:{}),...(key==='claim-of-right'?{judicialQualification:judicialEvidence()}:{}),key,scope:`PEN ${s}`,content:{en:{text:en,translationDraft:false},es:{text:es,translationDraft:true},zh:{text:zh,translationDraft:true}},evidence:{sourceKey:source.sourceKey,contentSha256:source.contentSha256,start:a,end:b,text:source.text.slice(a,b)}};
   })};
  });
  return {status:'candidate_copy_no_publication_or_activation',parentPacketSha256:hash(parentBytes),retainedSourcesSha256:hash(sourceBytes),presentation:{replaceImperativeHeading:true,labels:{en:'Information about this charge',es:'Información sobre este cargo',zh:'有关此项指控的信息'}},rows,remainingRequirements:['Human review of language and precise legal scope','API comparison and applicable offense-date/CJI review','Apply complete parent corrections, identity and citation changes together','Replace the whole old action array and imperative heading across screen, saved guidance, print and PDF','Preserve exact legacy holds and test all product paths before publication']};

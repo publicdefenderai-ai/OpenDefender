@@ -112,19 +112,51 @@
       "parentRecordSha256": "903815ac185e817206cc57653f7f634714558819a74d2f55215a32abddb51408",
       "items": [
         {
+          "instructionQualification": {
+            "packageSha256": "8901eaa7e98c1cae9002d916fc3a71a6b9bfba9510a9b91e5293c5e86f21cadb",
+            "status": "instruction_excerpt_research_only",
+            "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/165-40.pdf",
+            "title": "Criminal possession of stolen property in the fifth degree, Penal Law §165.40",
+            "accessedAt": "2026-12-01T04:48:47Z",
+            "acquisitionMethod": "official_web_reader_excerpt_only",
+            "rawDocumentRetained": false,
+            "rawDocumentSha256": null,
+            "normalization": "Selected instruction excerpts; PDF line breaks joined with spaces and footnote markers excluded. No complete PDF bytes retained. The printed offense-date label is not independently verified enactment chronology.",
+            "excerpts": [
+              {
+                "id": "knowledge",
+                "page": 1,
+                "text": "A person KNOWINGLY possesses stolen property when that person is aware that he or she is in possession of property and is aware that such property is stolen.",
+                "excerptSha256": "007406ff2036b330fb0a8a585e1f7112139acbf7cafddeb76a59a17b1b01d38a"
+              },
+              {
+                "id": "permissive-intent",
+                "page": 2,
+                "text": "This means that, if the People have proven beyond a reasonable doubt that the defendant knowingly possessed stolen property, you may, but you are not required to, infer from that fact that the defendant possessed it with the intent to benefit himself/herself or a person other than an owner thereof or to impede its recovery by an owner thereof.",
+                "excerptSha256": "da1ce00a147fc1d5000bcfd3598887dae5f7116552417c8c950c448b60917d2f"
+              }
+            ]
+          },
+          "additionalEvidence": {
+            "sourceKey": "ny:PEN:165.55",
+            "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+            "start": 0,
+            "end": 261,
+            "text": "§ 165.55 Criminal possession of stolen property; presumptions.\n\n1. A person who knowingly possesses stolen property is presumed to\npossess it with intent to benefit himself or a person other than an\nowner thereof or to impede the recovery by an owner thereof.\n\n"
+          },
           "key": "knowledge",
           "scope": "PEN 165.40",
           "content": {
             "en": {
-              "text": "Section 165.40 requires knowing possession of stolen property; possession alone is not the complete offense.",
+              "text": "Section 165.40 requires knowing possession of stolen property: awareness of possession and awareness that the property is stolen. Possession alone is not the complete offense; §165.55(1) does not turn possession alone into proof of knowledge.",
               "translationDraft": false
             },
             "es": {
-              "text": "El §165.40 requiere poseer bienes a sabiendas de que son robados; la mera posesión no constituye por sí sola el delito completo.",
+              "text": "El §165.40 requiere poseer bienes a sabiendas: tener conocimiento tanto de la posesión como de que los bienes son robados. La mera posesión no constituye por sí sola el delito completo; el §165.55(1) no convierte la mera posesión en prueba de ese conocimiento.",
               "translationDraft": true
             },
             "zh": {
-              "text": "§165.40要求明知财物系赃物而持有；仅仅持有并不满足该罪的全部要件。",
+              "text": "§165.40要求明知而持有赃物：既知道自己持有财物，也知道财物是赃物。仅仅持有并不满足该罪的全部要件；§165.55(1)并不将单纯持有转化为明知的证明。",
               "translationDraft": true
             }
           },
@@ -137,19 +169,51 @@
           }
         },
         {
+          "instructionQualification": {
+            "packageSha256": "8901eaa7e98c1cae9002d916fc3a71a6b9bfba9510a9b91e5293c5e86f21cadb",
+            "status": "instruction_excerpt_research_only",
+            "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/165-40.pdf",
+            "title": "Criminal possession of stolen property in the fifth degree, Penal Law §165.40",
+            "accessedAt": "2026-12-01T04:48:47Z",
+            "acquisitionMethod": "official_web_reader_excerpt_only",
+            "rawDocumentRetained": false,
+            "rawDocumentSha256": null,
+            "normalization": "Selected instruction excerpts; PDF line breaks joined with spaces and footnote markers excluded. No complete PDF bytes retained. The printed offense-date label is not independently verified enactment chronology.",
+            "excerpts": [
+              {
+                "id": "knowledge",
+                "page": 1,
+                "text": "A person KNOWINGLY possesses stolen property when that person is aware that he or she is in possession of property and is aware that such property is stolen.",
+                "excerptSha256": "007406ff2036b330fb0a8a585e1f7112139acbf7cafddeb76a59a17b1b01d38a"
+              },
+              {
+                "id": "permissive-intent",
+                "page": 2,
+                "text": "This means that, if the People have proven beyond a reasonable doubt that the defendant knowingly possessed stolen property, you may, but you are not required to, infer from that fact that the defendant possessed it with the intent to benefit himself/herself or a person other than an owner thereof or to impede its recovery by an owner thereof.",
+                "excerptSha256": "da1ce00a147fc1d5000bcfd3598887dae5f7116552417c8c950c448b60917d2f"
+              }
+            ]
+          },
+          "additionalEvidence": {
+            "sourceKey": "ny:PEN:165.55",
+            "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+            "start": 0,
+            "end": 261,
+            "text": "§ 165.55 Criminal possession of stolen property; presumptions.\n\n1. A person who knowingly possesses stolen property is presumed to\npossess it with intent to benefit himself or a person other than an\nowner thereof or to impede the recovery by an owner thereof.\n\n"
+          },
           "key": "alternative-intents",
           "scope": "PEN 165.40",
           "content": {
             "en": {
-              "text": "The required intent is to benefit oneself or someone other than an owner, or to impede an owner’s recovery of the property. These are alternative intents.",
+              "text": "The required intent is to benefit oneself or someone other than an owner, or to impede an owner’s recovery of the property. These are alternative intents. Under the §165.55(1) instruction, only after the prosecution proves knowing possession of stolen property beyond a reasonable doubt may the jury infer this intent; it need not do so. This is a permissive inference of intent, not a mandatory finding or a shift of the prosecution’s burden. Separate presumptions in §165.55(2)–(4) require their own facts and instruction review.",
               "translationDraft": false
             },
             "es": {
-              "text": "La intención requerida es beneficiarse a sí mismo o a alguien que no sea propietario, o impedir que un propietario recupere los bienes. Son intenciones alternativas.",
+              "text": "La intención requerida es beneficiarse a sí mismo o a alguien que no sea propietario, o impedir que un propietario recupere los bienes. Son intenciones alternativas. Según la instrucción del §165.55(1), solo después de que la fiscalía pruebe más allá de toda duda razonable la posesión a sabiendas de bienes robados, el jurado puede inferir esa intención, pero no está obligado a hacerlo. Es una inferencia permitida sobre la intención, no una conclusión obligatoria ni un traslado de la carga de la fiscalía. Las presunciones del §165.55(2)–(4) requieren sus propios hechos y revisión de instrucciones.",
               "translationDraft": true
             },
             "zh": {
-              "text": "所要求的意图是使本人或所有人以外的人获益，或阻碍所有人追回财物。这些意图是并列的可选要件。",
+              "text": "所要求的意图是使本人或所有人以外的人获益，或阻碍所有人追回财物。这些意图是并列的可选要件。根据§165.55(1)的陪审团指示，只有在控方排除合理怀疑地证明明知而持有赃物之后，陪审团才可以推断该意图，但并非必须如此。这是允许的意图推断，并非强制认定或转移控方的举证责任。§165.55(2)至(4)的其他推定需要各自的事实基础及指示审查。",
               "translationDraft": true
             }
           },

@@ -29,9 +29,9 @@ describe('Judicial qualification of the NY claim-of-right copy candidate',()=>{
   expect(item.content.zh.text).toContain('主观善意，而非客观合理性');
   for(const l of ['es','zh'])expect(item.content[l].translationDraft).toBe(true);
  });
- it('preserves all other eight copy items byte-for-byte and leaves publication blocked',()=>{
-  const other=packet.rows.flatMap((r:any)=>r.items).filter((i:any)=>i.key!=='claim-of-right');
-  expect(other).toHaveLength(8);expect(hash(JSON.stringify(other))).toBe('10ad997ba2d58311bc6e75f9856ec1c194080d68dbb3bb1991013a9b2df989a4');
+ it('preserves the six unrelated copy items byte-for-byte and leaves publication blocked',()=>{
+  const other=packet.rows.flatMap((r:any)=>r.items).filter((i:any)=>!['claim-of-right','knowledge','alternative-intents'].includes(i.key));
+  expect(other).toHaveLength(6);expect(hash(JSON.stringify(other))).toBe('f58c879f3240fe03d05f07161591917624ea67719428790f0f4b58355254dc7f');
   expect(packet.status).toBe('candidate_copy_no_publication_or_activation');
   expect(packet.remainingRequirements).toContain('API comparison and applicable offense-date/CJI review');
  });
