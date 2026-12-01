@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {createHash} from 'node:crypto';
+import {firstPublication} from './first-publication.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url));
 export const repo=path.resolve(here,'../../..');
 const reviewRoot=path.dirname(here);
@@ -76,8 +77,11 @@ export async function collect(directory,{apiKey=process.env.NY_SENATE_API_KEY,fe
  }catch(error){for(const name of ['inventory.json','api-candidate.json','comparison.json']){const file=path.join(output,name);if(fs.existsSync(file))fs.unlinkSync(file);}throw Error('Candidate comparison failed; no complete artifacts written. Review connectivity and exact source responses in the approved environment.');}
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
- try{const [mode,directory,...extra]=process.argv.slice(2);if(extra.length||!['--inventory','--collect'].includes(mode)||(mode==='--inventory'&&directory))throw Error('Usage: review.mjs --inventory | --collect /new/external/directory; no credential arguments');
-  if(mode==='--inventory'){const {inventory}=await loadResearch();console.log(JSON.stringify(inventory,null,2));}
-  else{const report=await collect(directory??'');console.log(JSON.stringify(report.counts));if(report.counts.differences)process.exitCode=2;}
+ try{const [mode,directory,...extra]=process.argv.slice(2);const modes=['--inventory','--collect','--first-publication-inventory','--collect-first-publication'];const inventoryMode=mode?.endsWith('inventory');
+  if(extra.length||!modes.includes(mode)||(inventoryMode&&directory))throw Error('Invalid candidate-only arguments');
+  const bounded=mode.includes('first-publication');
+  const prepared=bounded?await firstPublication(await loadResearch()):undefined;
+  if(inventoryMode){const {inventory}=prepared??await loadResearch();console.log(JSON.stringify(inventory,null,2));}
+  else{const report=await collect(directory??'',{prepared});console.log(JSON.stringify(report.counts));if(report.counts.differences)process.exitCode=2;}
  }catch{console.error('NY candidate operation did not complete. Check arguments, approved API access, output boundary and retained evidence. No authority approved.');process.exitCode=1;}
 }
