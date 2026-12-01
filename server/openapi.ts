@@ -11,20 +11,20 @@ OpenDefender provides free, open access to legal information and resources. This
 ## Legal and Data Notice
 OpenDefender provides general educational information drawn from public legal sources and curated or synthesized datasets. API data is not legal advice, is not tailored to all facts, and may be incomplete, estimated, outdated, mistranslated, or incorrect. Some charge entries and statute identifiers are organizational or synthesized rather than verbatim official code. Verify important details, deadlines, and citations with a qualified attorney and the current official source.
 
-Full notice: https://opendefender.net/disclaimers
+Full notice: https://opendefender.ai/disclaimers
 
-Data sources and methodology: https://opendefender.net/data-sources
+Data sources and methodology: https://opendefender.ai/data-sources
 
-Privacy policy: https://opendefender.net/privacy-policy
+Privacy policy: https://opendefender.ai/privacy-policy
 
-Notice & Disclosures: https://opendefender.net/disclaimers
+Notice & Disclosures: https://opendefender.ai/disclaimers
 
 ## Rate Limits
 - **All public v1 endpoints**: A shared limit of 60 requests per minute per IP address
 
 ## Data Attribution
 When using this data, please include attribution:
-> Data provided by OpenDefender (opendefender.net)
+> Data provided by OpenDefender (opendefender.ai)
 
 ## Security Notes
 - All endpoints are read-only (GET requests only)

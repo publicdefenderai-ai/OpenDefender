@@ -352,7 +352,7 @@ export default function ApiDocs() {
             </p>
             <div className="api-reference-attribution">
               Data provided by{" "}
-              <a href="https://opendefender.net">OpenDefender</a>
+              <a href="https://opendefender.ai">OpenDefender</a>
             </div>
           </div>
         </section>

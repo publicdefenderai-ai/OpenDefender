@@ -27,6 +27,11 @@ describe("API reference contract", () => {
       })),
     );
   });
+  it("preserves the canonical domain in OpenAPI resource links and attribution", () => {
+    expect(openApiSpec.info.description).toContain("https://opendefender.ai/disclaimers");
+    expect(openApiSpec.info.description).toContain("Data provided by OpenDefender (opendefender.ai)");
+    expect(openApiSpec.info.description).not.toContain("opendefender.net");
+  });
   it("uses path parameters without inventing query parameters", () => {
     expect(
       exampleRequest(
