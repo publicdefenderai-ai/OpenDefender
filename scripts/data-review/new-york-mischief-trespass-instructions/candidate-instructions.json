@@ -1,0 +1,279 @@
+{
+  "status": "candidate_instructions_no_publication_or_activation",
+  "instructionPackageSha256": "5ccaa2e91f05f533d65a9aac07b785cf4d88871d9361c9c0be54951bc8fbd6ff",
+  "records": [
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(1)",
+      "status": "instruction_qualification_only",
+      "content": {
+        "en": {
+          "text": "For §145.00(1), the conscious objective must be damage to another person’s property; an intentional act alone does not establish intent to damage it. Some actual damage is required, even though this branch states no dollar threshold. The prosecution must also establish absence of a right to act and absence of reasonable grounds to believe such a right exists.",
+          "translationDraft": false
+        },
+        "es": {
+          "text": "En el §145.00(1), el objetivo consciente debe ser dañar bienes de otra persona; un acto intencional por sí solo no demuestra intención de dañarlos. Se requiere algún daño real, aunque esta modalidad no establece un umbral monetario. La fiscalía también debe demostrar que no existía un derecho a actuar ni motivos razonables para creer que existía.",
+          "translationDraft": true
+        },
+        "zh": {
+          "text": "§145.00(1)要求有意识地以损坏他人财物为目的；仅仅故意实施某个行为，并不证明具有损坏财物的意图。即使该分支没有规定金额门槛，也须存在实际损坏。控方还须证明行为人无权如此行为，也没有合理理由相信自己有此权利。",
+          "translationDraft": true
+        }
+      },
+      "statutoryLead": "§ 145.00 Criminal mischief in the fourth degree.\n\nA person is guilty of criminal mischief in the fourth degree when,\nhaving no right to do so nor any reasonable ground to believe that he or\nshe has such right, he or she:\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "retrievedAt": "2026-11-20T22:47:21.858566+00:00",
+        "start": 222,
+        "end": 279,
+        "text": "1. Intentionally damages property of another person; or\n\n"
+      },
+      "mentalStateEvidence": {
+        "sourceKey": "ny:PEN:15.05",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/15.05",
+        "section": "15.05",
+        "officialTitle": "Culpability; definitions of culpable mental states",
+        "text": "§ 15.05 Culpability; definitions of culpable mental states.\n\nThe following definitions are applicable to this chapter:\n\n1. \"Intentionally.\" A person acts intentionally with respect to a\nresult or to conduct described by a statute defining an offense when his\nconscious objective is to cause such result or to engage in such\nconduct.\n\n2. \"Knowingly.\" A person acts knowingly with respect to conduct or to\na circumstance described by a statute defining an offense when he is\naware that his conduct is of such nature or that such circumstance\nexists.\n\n3. \"Recklessly.\" A person acts recklessly with respect to a result or\nto a circumstance described by a statute defining an offense when he is\naware of and consciously disregards a substantial and unjustifiable risk\nthat such result will occur or that such circumstance exists. The risk\nmust be of such nature and degree that disregard thereof constitutes a\ngross deviation from the standard of conduct that a reasonable person\nwould observe in the situation.  A person who creates such a risk but is\nunaware thereof solely by reason of voluntary intoxication also acts\nrecklessly with respect thereto.\n\n4. \"Criminal negligence.\" A person acts with criminal negligence with\nrespect to a result or to a circumstance described by a statute defining\nan offense when he fails to perceive a substantial and unjustifiable\nrisk that such result will occur or that such circumstance exists. The\nrisk must be of such nature and degree that the failure to perceive it\nconstitutes a gross deviation from the standard of care that a\nreasonable person would observe in the situation.",
+        "contentSha256": "d46131dd4d8df91c1dc2a4d60afdde2b975f31d75d583acd7ba527e73fc624a0",
+        "pageSha256": "aa0212ff803e7af2e892055b7377be4d15b3c480e1720586906beafe6dbc2fc1",
+        "retrievedAt": "2026-11-21T07:37:16.625191+00:00",
+        "effectiveDateStart": null,
+        "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+        "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+      },
+      "instructionEvidence": {
+        "section": "145.00(1)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(1).pdf",
+        "accessedAt": "2026-12-01T05:53:20Z",
+        "acquisitionMethod": "official_web_reader_excerpt_only",
+        "rawDocumentRetained": false,
+        "rawDocumentSha256": null,
+        "normalization": "PDF line breaks joined; footnote markers excluded; bracketed optional instruction text retained where quoted. Not a complete PDF acquisition. Printed revision/applicability labels are not independently verified enactment chronology.",
+        "excerpts": [
+          {
+            "id": "intent",
+            "page": 1,
+            "text": "Intent means conscious objective or purpose. Thus, a person INTENTIONALLY damages property of another person when that person's conscious objective or purpose is to damage property of another person.",
+            "excerptSha256": "e1880070d5bcd82082ddb8442460fb086771cefeb13c1eedaf20596689721454"
+          },
+          {
+            "id": "actual-damage",
+            "page": 1,
+            "text": "While the extent of damage necessary to sustain a conviction for fourth degree criminal mischief is slight, some amount of damage is required.",
+            "excerptSha256": "4b248b9dc5b4b864d8b86be7220bc4ea2069b4bc4d9ca7b84580cfc9db358fe0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(3)",
+      "status": "instruction_qualification_only",
+      "content": {
+        "en": {
+          "text": "Section 145.00(3) requires actual damage exceeding $250 and recklessness, not an accident alone: awareness and conscious disregard of a substantial and unjustifiable risk, constituting a gross deviation from reasonable conduct. Unawareness solely from voluntary intoxication does not exclude recklessness. The instruction measures damage by repair or replacement cost, whichever is less. The no-right and no-reasonable-ground requirements also remain.",
+          "translationDraft": false
+        },
+        "es": {
+          "text": "El §145.00(3) requiere daños reales superiores a $250 e imprudencia consciente, no un mero accidente: conocimiento y desatención consciente de un riesgo sustancial e injustificable, con una desviación grave de la conducta razonable. La falta de conocimiento debida únicamente a intoxicación voluntaria no excluye esa imprudencia. La instrucción mide el daño por el menor costo entre reparación y reemplazo. También se mantienen los requisitos de ausencia de derecho y de motivos razonables para creer que existe.",
+          "translationDraft": true
+        },
+        "zh": {
+          "text": "§145.00(3)要求实际损失超过250美元并构成鲁莽，而非仅仅发生意外：意识到重大且不合理的风险，却有意识地无视该风险，严重偏离合理行为标准。仅因自愿醉酒或自愿摄入致醉物而未意识到风险，并不排除鲁莽。陪审团指示以维修费和重置费中较低者衡量损失。无权行为且无合理理由相信有此权利的要求仍然适用。",
+          "translationDraft": true
+        }
+      },
+      "statutoryLead": "§ 145.00 Criminal mischief in the fourth degree.\n\nA person is guilty of criminal mischief in the fourth degree when,\nhaving no right to do so nor any reasonable ground to believe that he or\nshe has such right, he or she:\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "retrievedAt": "2026-11-20T22:47:21.858566+00:00",
+        "start": 469,
+        "end": 572,
+        "text": "3. Recklessly damages property of another person in an amount\nexceeding two hundred fifty dollars; or\n\n"
+      },
+      "mentalStateEvidence": {
+        "sourceKey": "ny:PEN:15.05",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/15.05",
+        "section": "15.05",
+        "officialTitle": "Culpability; definitions of culpable mental states",
+        "text": "§ 15.05 Culpability; definitions of culpable mental states.\n\nThe following definitions are applicable to this chapter:\n\n1. \"Intentionally.\" A person acts intentionally with respect to a\nresult or to conduct described by a statute defining an offense when his\nconscious objective is to cause such result or to engage in such\nconduct.\n\n2. \"Knowingly.\" A person acts knowingly with respect to conduct or to\na circumstance described by a statute defining an offense when he is\naware that his conduct is of such nature or that such circumstance\nexists.\n\n3. \"Recklessly.\" A person acts recklessly with respect to a result or\nto a circumstance described by a statute defining an offense when he is\naware of and consciously disregards a substantial and unjustifiable risk\nthat such result will occur or that such circumstance exists. The risk\nmust be of such nature and degree that disregard thereof constitutes a\ngross deviation from the standard of conduct that a reasonable person\nwould observe in the situation.  A person who creates such a risk but is\nunaware thereof solely by reason of voluntary intoxication also acts\nrecklessly with respect thereto.\n\n4. \"Criminal negligence.\" A person acts with criminal negligence with\nrespect to a result or to a circumstance described by a statute defining\nan offense when he fails to perceive a substantial and unjustifiable\nrisk that such result will occur or that such circumstance exists. The\nrisk must be of such nature and degree that the failure to perceive it\nconstitutes a gross deviation from the standard of care that a\nreasonable person would observe in the situation.",
+        "contentSha256": "d46131dd4d8df91c1dc2a4d60afdde2b975f31d75d583acd7ba527e73fc624a0",
+        "pageSha256": "aa0212ff803e7af2e892055b7377be4d15b3c480e1720586906beafe6dbc2fc1",
+        "retrievedAt": "2026-11-21T07:37:16.625191+00:00",
+        "effectiveDateStart": null,
+        "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+        "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+      },
+      "instructionEvidence": {
+        "section": "145.00(3)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(3).pdf",
+        "accessedAt": "2026-12-01T05:53:20Z",
+        "acquisitionMethod": "official_web_reader_excerpt_only",
+        "rawDocumentRetained": false,
+        "rawDocumentSha256": null,
+        "normalization": "PDF line breaks joined; footnote markers excluded; bracketed optional instruction text retained where quoted. Not a complete PDF acquisition. Printed revision/applicability labels are not independently verified enactment chronology.",
+        "excerpts": [
+          {
+            "id": "risk",
+            "page": 1,
+            "text": "when that person does so by engaging in conduct which creates or contributes to a substantial and unjustifiable risk that such damage will occur, and",
+            "excerptSha256": "fb061291696906ad0f79f7fae9f4d7ccfe23168537e353a86b9dd4a3dd8cfff7"
+          },
+          {
+            "id": "disregard",
+            "page": 2,
+            "text": "when he or she is aware of and consciously disregards that risk, and when the risk is of such nature and degree that disregarding it constitutes a gross deviation from the standard of conduct that a reasonable person would observe in the situation.",
+            "excerptSha256": "c54ca4b40e369cfa6ffc39226c613380e95ff9a2f7e9da771bf209d2b09ac127"
+          },
+          {
+            "id": "intoxication",
+            "page": 2,
+            "text": "A person who creates such a risk but is unaware of it solely by reason of his or her voluntary intoxication also acts recklessly.",
+            "excerptSha256": "8ef016896cee7319928f35d9467cd37a4f6aeeb2b3f395610ae010ce521e797d"
+          },
+          {
+            "id": "valuation",
+            "page": 2,
+            "text": "The amount of damage to property is determined by the cost of repair or the replacement of the property, whichever is less.",
+            "excerptSha256": "890322534d4bc4b725b79d3e11b22d2246a53fea429fa6db90764f4cf860b20c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(4)",
+      "status": "instruction_qualification_only",
+      "content": {
+        "en": {
+          "text": "Section 145.00(4) requires both intentional disabling or removal of the specified communication equipment and intent to prevent the request for emergency assistance, while the other person is attempting to seek or is seeking that assistance. The request must concern the specified emergency services or protection from imminent physical injury through another person or entity. Ownership of the equipment is not a defense to this subdivision; the no-right and no-reasonable-ground requirements remain.",
+          "translationDraft": false
+        },
+        "es": {
+          "text": "El §145.00(4) requiere tanto inutilizar o retirar intencionalmente el equipo de comunicación especificado como la intención de impedir la solicitud de ayuda de emergencia, mientras la otra persona intenta obtenerla o la está solicitando. La solicitud debe referirse a los servicios de emergencia especificados o a protección frente a lesiones físicas inminentes mediante otra persona o entidad. La propiedad del equipo no es una defensa para esta subdivisión; se mantienen los requisitos de ausencia de derecho y de motivos razonables para creer que existe.",
+          "translationDraft": true
+        },
+        "zh": {
+          "text": "§145.00(4)既要求故意使规定的通信设备失效或将其移除，也要求具有阻止紧急求助的意图，且另一人当时正在尝试求助或求助过程中。求助须涉及规定的紧急服务，或通过其他人或实体保护本人或第三人免遭迫在眉睫的身体伤害。拥有设备并非该分款的抗辩；无权行为且无合理理由相信有此权利的要求仍然适用。",
+          "translationDraft": true
+        }
+      },
+      "statutoryLead": "§ 145.00 Criminal mischief in the fourth degree.\n\nA person is guilty of criminal mischief in the fourth degree when,\nhaving no right to do so nor any reasonable ground to believe that he or\nshe has such right, he or she:\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "retrievedAt": "2026-11-20T22:47:21.858566+00:00",
+        "start": 572,
+        "end": 1281,
+        "text": "4. With intent to prevent a person from communicating a request for\nemergency assistance, intentionally disables or removes telephonic, TTY\nor similar communication sending equipment while that person: (a) is\nattempting to seek or is engaged in the process of seeking emergency\nassistance from police, law enforcement, fire or emergency medical\nservices personnel; or (b) is attempting to seek or is engaged in the\nprocess of seeking emergency assistance from another person or entity in\norder to protect himself, herself or a third person from imminent\nphysical injury. The fact that the defendant has an ownership interest\nin such equipment shall not be a defense to a charge pursuant to this\nsubdivision.\n\n"
+      },
+      "mentalStateEvidence": {
+        "sourceKey": "ny:PEN:15.05",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/15.05",
+        "section": "15.05",
+        "officialTitle": "Culpability; definitions of culpable mental states",
+        "text": "§ 15.05 Culpability; definitions of culpable mental states.\n\nThe following definitions are applicable to this chapter:\n\n1. \"Intentionally.\" A person acts intentionally with respect to a\nresult or to conduct described by a statute defining an offense when his\nconscious objective is to cause such result or to engage in such\nconduct.\n\n2. \"Knowingly.\" A person acts knowingly with respect to conduct or to\na circumstance described by a statute defining an offense when he is\naware that his conduct is of such nature or that such circumstance\nexists.\n\n3. \"Recklessly.\" A person acts recklessly with respect to a result or\nto a circumstance described by a statute defining an offense when he is\naware of and consciously disregards a substantial and unjustifiable risk\nthat such result will occur or that such circumstance exists. The risk\nmust be of such nature and degree that disregard thereof constitutes a\ngross deviation from the standard of conduct that a reasonable person\nwould observe in the situation.  A person who creates such a risk but is\nunaware thereof solely by reason of voluntary intoxication also acts\nrecklessly with respect thereto.\n\n4. \"Criminal negligence.\" A person acts with criminal negligence with\nrespect to a result or to a circumstance described by a statute defining\nan offense when he fails to perceive a substantial and unjustifiable\nrisk that such result will occur or that such circumstance exists. The\nrisk must be of such nature and degree that the failure to perceive it\nconstitutes a gross deviation from the standard of care that a\nreasonable person would observe in the situation.",
+        "contentSha256": "d46131dd4d8df91c1dc2a4d60afdde2b975f31d75d583acd7ba527e73fc624a0",
+        "pageSha256": "aa0212ff803e7af2e892055b7377be4d15b3c480e1720586906beafe6dbc2fc1",
+        "retrievedAt": "2026-11-21T07:37:16.625191+00:00",
+        "effectiveDateStart": null,
+        "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+        "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+      },
+      "instructionEvidence": {
+        "section": "145.00(4)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(4).pdf",
+        "accessedAt": "2026-12-01T05:53:20Z",
+        "acquisitionMethod": "official_web_reader_excerpt_only",
+        "rawDocumentRetained": false,
+        "rawDocumentSha256": null,
+        "normalization": "PDF line breaks joined; footnote markers excluded; bracketed optional instruction text retained where quoted. Not a complete PDF acquisition. Printed revision/applicability labels are not independently verified enactment chronology.",
+        "excerpts": [
+          {
+            "id": "dual-intent",
+            "page": 2,
+            "text": "INTENT means conscious objective or purpose. Thus, a person INTENTIONALLY disables or removes telephonic, TTY or similar communication sending equipment when that person’s conscious objective or purpose is to disable or remove such equipment. Further, a person does so WITH INTENT to prevent another from communicating a request for emergency assistance when the person’s conscious objective or purpose is to prevent that other person from communicating a request for emergency assistance.",
+            "excerptSha256": "00405503f84c8358a25e655b96b9131289f66cec977e504f38c7fdaeb3828d0a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(a)",
+      "status": "instruction_qualification_only",
+      "content": {
+        "en": {
+          "text": "For §140.10(a), the person must be aware that entering or remaining is without license or privilege, and the building or real property must be fenced or enclosed to exclude intruders. A generic warning does not replace that enclosure condition. The instruction also explains that a person subject to and aware of an order of protection directing them to stay away from a building enters unlawfully even if invited; this is not a rule that every protective order forbids entry. Other §140.10 branches have their own conditions.",
+          "translationDraft": false
+        },
+        "es": {
+          "text": "En el §140.10(a), la persona debe saber que entra o permanece sin licencia o autorización, y el edificio o terreno debe estar cercado o cerrado para excluir intrusos. Una advertencia genérica no sustituye esa condición. La instrucción también explica que una persona sujeta a una orden de protección, y que sabe que esta le exige mantenerse alejada de un edificio, entra ilícitamente aunque sea invitada; no significa que toda orden de protección prohíba entrar. Las demás modalidades del §140.10 tienen sus propias condiciones.",
+          "translationDraft": true
+        },
+        "zh": {
+          "text": "§140.10(a)要求行为人知道自己未经许可或授权而进入或逗留，且建筑物或土地须设有旨在排除侵入者的围栏或围闭设施。一般性警告不能代替这一条件。陪审团指示还说明：受保护令约束、并知道该令要求其远离某建筑物的人，即使获邀进入，仍属非法进入；这并不意味着任何保护令都禁止进入。§140.10其他分支有各自的条件。",
+          "translationDraft": true
+        }
+      },
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 193,
+        "end": 282,
+        "text": "(a) which is fenced or otherwise enclosed in a manner designed to\nexclude intruders; or\n\n"
+      },
+      "mentalStateEvidence": {
+        "sourceKey": "ny:PEN:15.05",
+        "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/15.05",
+        "section": "15.05",
+        "officialTitle": "Culpability; definitions of culpable mental states",
+        "text": "§ 15.05 Culpability; definitions of culpable mental states.\n\nThe following definitions are applicable to this chapter:\n\n1. \"Intentionally.\" A person acts intentionally with respect to a\nresult or to conduct described by a statute defining an offense when his\nconscious objective is to cause such result or to engage in such\nconduct.\n\n2. \"Knowingly.\" A person acts knowingly with respect to conduct or to\na circumstance described by a statute defining an offense when he is\naware that his conduct is of such nature or that such circumstance\nexists.\n\n3. \"Recklessly.\" A person acts recklessly with respect to a result or\nto a circumstance described by a statute defining an offense when he is\naware of and consciously disregards a substantial and unjustifiable risk\nthat such result will occur or that such circumstance exists. The risk\nmust be of such nature and degree that disregard thereof constitutes a\ngross deviation from the standard of conduct that a reasonable person\nwould observe in the situation.  A person who creates such a risk but is\nunaware thereof solely by reason of voluntary intoxication also acts\nrecklessly with respect thereto.\n\n4. \"Criminal negligence.\" A person acts with criminal negligence with\nrespect to a result or to a circumstance described by a statute defining\nan offense when he fails to perceive a substantial and unjustifiable\nrisk that such result will occur or that such circumstance exists. The\nrisk must be of such nature and degree that the failure to perceive it\nconstitutes a gross deviation from the standard of care that a\nreasonable person would observe in the situation.",
+        "contentSha256": "d46131dd4d8df91c1dc2a4d60afdde2b975f31d75d583acd7ba527e73fc624a0",
+        "pageSha256": "aa0212ff803e7af2e892055b7377be4d15b3c480e1720586906beafe6dbc2fc1",
+        "retrievedAt": "2026-11-21T07:37:16.625191+00:00",
+        "effectiveDateStart": null,
+        "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+        "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+      },
+      "instructionEvidence": {
+        "section": "140.10(a)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(a).pdf",
+        "accessedAt": "2026-12-01T05:53:20Z",
+        "acquisitionMethod": "official_web_reader_excerpt_only",
+        "rawDocumentRetained": false,
+        "rawDocumentSha256": null,
+        "normalization": "PDF line breaks joined; footnote markers excluded; bracketed optional instruction text retained where quoted. Not a complete PDF acquisition. Printed revision/applicability labels are not independently verified enactment chronology.",
+        "excerpts": [
+          {
+            "id": "knowing-unlawfulness",
+            "page": 3,
+            "text": "A person KNOWINGLY enters [remains] unlawfully in a building [or upon real property] which is fenced or otherwise enclosed in a manner designed to exclude intruders when that person is aware that he or she is entering [remaining] in such building [or upon such real property] without license or privilege to do so.",
+            "excerptSha256": "e4c70bcbd556845ec8eefa60415debce7bf080e7ad3abfb4f9280d036c892e09"
+          },
+          {
+            "id": "stay-away-order",
+            "page": 2,
+            "text": "A person who is subject to and knows of an order of protection directing him/her to stay away from a building which he/she knowingly enters, even by invitation or permission, UNLAWFULLY enters that building.",
+            "excerptSha256": "07f62d4fc904a7472e907d64dc8bc1bd8c30caba3c1c2e3e650d8d3e458bdb91"
+          }
+        ]
+      }
+    }
+  ],
+  "remainingRequirements": [
+    "Complete raw CJI packaging and applicable chronology",
+    "Other145.00 and140.10 subdivisions not cleared by these excerpts",
+    "API comparison, exact identity and citation integration",
+    "Language review and saved-guidance/print/PDF integration",
+    "Existing runtime holds unchanged"
+  ]
+}
