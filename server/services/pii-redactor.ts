@@ -234,9 +234,16 @@ const ADDITIONAL_PII_PATTERNS = {
 /**
  * Redact text using NLP-based detection, @redactpii/node, and custom patterns
  */
-function redactText(text: string | undefined): string {
+export function redactText(text: string | undefined): string {
   if (!text) return '';
   
+  // Explicit labels cover identifiers that English NLP cannot reliably recognize.
+  // Keep court dates and citations intact; birth dates require a birth-date label.
+  text = text
+    .replace(/((?:my name is|client name|full name|name|me llamo|mi nombre es|nombre completo|nombre)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
+    .replace(/((?:姓名|名字|我叫)\s*[:：]?\s*)[\p{Script=Han}·]{2,8}/gu, '$1[REDACTED_NAME]')
+    .replace(/((?:fecha de nacimiento|出生日期)\s*[:：]?\s*)[0-9年月日/ .-]{6,20}/giu, '$1[REDACTED_DOB]');
+
   // First pass: Use @redactpii/node for standard PII (email, SSN, phone, credit card)
   let redacted = redactor.redact(text);
   
@@ -269,6 +276,9 @@ function redactText(text: string | undefined): string {
   redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.ACCOUNT_NUMBER, '[REDACTED_ACCOUNT]');
   redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.DOB, '[REDACTED_DOB]');
   
+  redacted = redacted.replace(/\b[A-Z]{1,2}\d{6,8}\b/gi, '[REDACTED_ID]');
+  redacted = redacted.replace(/\b([A-Z]{2})\s+(\d{5}(?:-\d{4})?)\b/g, '$1 [REDACTED_ZIP]');
+
   // Restore institutional titles
   institutionalTitlePlaceholders.forEach((original, placeholder) => {
     redacted = redacted.replace(placeholder, original);

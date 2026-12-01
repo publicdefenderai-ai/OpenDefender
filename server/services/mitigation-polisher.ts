@@ -1,3 +1,4 @@
+import { redactText } from "./pii-redactor";
 /**
  * Mitigation Builder — AI Narrative Polish Service
  *
@@ -278,7 +279,11 @@ export async function polishMitigationNarrative(
     return { success: false, error: 'AI service is not configured on this server.' };
   }
 
-  const filled = filterFilled(fields);
+  const filtered = filterFilled(fields);
+  const knownName = filtered.clientName?.trim();
+  const filled = Object.fromEntries(Object.entries(filtered).map(([key, value]) => [key,
+    key === 'clientName' ? '[REDACTED_NAME]' : redactText(knownName ? value.split(knownName).join('[REDACTED_NAME]') : value)
+  ])) as typeof filtered;
 
   // Need at least one narrative field (beyond metadata) to polish
   const narrativeFields = Object.entries(filled).filter(

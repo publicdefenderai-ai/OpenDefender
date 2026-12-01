@@ -364,3 +364,10 @@ describe('DELETE /api/session/:sessionId: explicit guidance deletion', () => {
       .expect(404);
   });
 });
+
+ describe('Retired document free-form questions', () => {
+  it('rejects legacy chat requests before AI processing', async () => {
+    const result = await request(testApp).post('/api/document-summary/chat').send({question:'My private narrative',extractedText:'Private document'});
+    expect(result.status).toBe(410);
+  });
+ });

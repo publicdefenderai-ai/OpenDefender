@@ -1218,7 +1218,7 @@ export async function generateClaudeGuidance(
     try {
       parsedData = JSON.parse(jsonText);
     } catch (parseError) {
-      throw new Error(`Failed to parse Claude response as JSON: ${parseError instanceof Error ? parseError.message : 'Unknown parse error'}. Response preview: ${responseText.slice(0, 200)}...`);
+      throw new Error('Failed to parse Claude response as JSON');
     }
 
     parsedData = scopeGuidanceToSelectedCharges(parsedData, processedDetails);
@@ -1468,8 +1468,7 @@ export async function streamClaudeGuidance(
       parsedData = JSON.parse(jsonText);
     } catch (parseError) {
       throw new Error(
-        `Failed to parse streamed response as JSON: ${parseError instanceof Error ? parseError.message : 'Unknown error'}. ` +
-        `Received ${fullText.length} chars. Preview: ${fullText.slice(0, 200)}...`
+        'Failed to parse streamed response as JSON'
       );
     }
 

@@ -1,3 +1,4 @@
+import { PRIVATE_RECORD_TTL_MS, PRIVATE_CLEANUP_INTERVAL_MS } from "./config/privacy-retention";
 import { type User, type InsertUser, type LegalCase, type InsertLegalCase, type LegalResource, type InsertLegalResource, type CourtData, type InsertCourtData, type LegalAidOrganization, type InsertLegalAidOrganization, type Statute, type InsertStatute, type CaseFeedback, type InsertCaseFeedback, type PrivacyConsent, type InsertPrivacyConsent, type GuidanceFlag, type InsertGuidanceFlag } from "@shared/schema";
 import crypto from "crypto";
 import { randomUUID } from "crypto";
@@ -82,15 +83,16 @@ export class MemStorage implements IStorage {
     // Initialize with sample legal resources and organizations
     this.initializeSampleData();
     
-    // Start periodic cleanup of expired session data (every 15 minutes)
+    // Start periodic cleanup of expired session data (every five minutes)
     this.startPeriodicCleanup();
   }
 
   private startPeriodicCleanup() {
-    // Run cleanup every 15 minutes
+    // Run cleanup every five minutes
     this.cleanupInterval = setInterval(() => {
       this.cleanupExpiredSessions();
-    }, 15 * 60 * 1000);
+    }, PRIVATE_CLEANUP_INTERVAL_MS);
+    this.cleanupInterval.unref();
   }
 
   private cleanupExpiredSessions() {
@@ -101,22 +103,39 @@ export class MemStorage implements IStorage {
     // Clean up expired legal cases
     const caseEntries = Array.from(this.legalCases.entries());
     for (const [sessionId, legalCase] of caseEntries) {
-      if (legalCase.expiresAt && legalCase.expiresAt <= now) {
-        this.legalCases.delete(sessionId);
+      if (!legalCase.expiresAt || legalCase.expiresAt <= now) {
+        void this.deleteSessionData(sessionId);
         cleanedCases++;
       }
     }
     
-    // Clean up feedback older than 24 hours (associated with expired sessions)
-    const expiryThreshold = new Date(now.getTime() - 24 * 60 * 60 * 1000);
+    // Clean up feedback older than six hours (associated with expired sessions)
+    const expiryThreshold = new Date(now.getTime() - PRIVATE_RECORD_TTL_MS);
     const feedbackEntries = Array.from(this.caseFeedback.entries());
     for (const [id, feedback] of feedbackEntries) {
-      if (feedback.createdAt && feedback.createdAt <= expiryThreshold) {
+      if (!feedback.createdAt || feedback.createdAt <= expiryThreshold) {
         this.caseFeedback.delete(id);
         cleanedFeedback++;
       }
     }
     
+    // Remove secondary bindings together with their records.
+    this.feedbackBySession.clear();
+    for (const feedback of this.caseFeedback.values()) {
+      const ids = this.feedbackBySession.get(feedback.sessionId) ?? new Set<string>();
+      ids.add(feedback.caseId);
+      this.feedbackBySession.set(feedback.sessionId, ids);
+    }
+    for (const [id, consent] of this.privacyConsents) {
+      if (!consent.consentedAt || consent.consentedAt <= expiryThreshold) {
+        this.privacyConsents.delete(id);
+        this.consentIndex.delete(`${consent.sessionHash}_${consent.consentType}`);
+      }
+    }
+    for (const [id, flag] of this.guidanceFlags) {
+      if (!flag.flaggedAt || flag.flaggedAt <= expiryThreshold) this.guidanceFlags.delete(id);
+    }
+
     if (cleanedCases > 0 || cleanedFeedback > 0) {
       opsLog('privacy', `Removed ${cleanedCases} expired cases, ${cleanedFeedback} old feedback entries`);
     }
@@ -135,6 +154,17 @@ export class MemStorage implements IStorage {
       }
     }
     
+    const hash = crypto.createHash('sha256').update(sessionId).digest('hex');
+    for (const [id, consent] of this.privacyConsents) {
+      if (consent.sessionHash === hash) {
+        this.privacyConsents.delete(id);
+        this.consentIndex.delete(`${consent.sessionHash}_${consent.consentType}`);
+      }
+    }
+    for (const [id, flag] of this.guidanceFlags) {
+      if (flag.sessionIdHash === hash) this.guidanceFlags.delete(id);
+    }
+    this.feedbackBySession.delete(sessionId);
     devLog('privacy', `Session data deleted for session: ${sessionId.substring(0, 8)}...`);
   }
 
@@ -259,7 +289,7 @@ export class MemStorage implements IStorage {
   async createLegalCase(insertCase: InsertLegalCase): Promise<LegalCase> {
     const id = randomUUID();
     const now = new Date();
-    const expiresAt = new Date(now.getTime() + 24 * 60 * 60 * 1000); // 24 hours
+    const expiresAt = new Date(now.getTime() + PRIVATE_RECORD_TTL_MS); // Six hours
     
     const legalCase: LegalCase = {
       ...insertCase,
@@ -285,7 +315,7 @@ export class MemStorage implements IStorage {
     }
     // Clean up expired case
     if (legalCase) {
-      this.legalCases.delete(sessionId);
+      await this.deleteSessionData(sessionId);
     }
     return undefined;
   }
@@ -298,7 +328,7 @@ export class MemStorage implements IStorage {
   }
 
   async deleteLegalCase(sessionId: string): Promise<void> {
-    this.legalCases.delete(sessionId);
+    await this.deleteSessionData(sessionId);
   }
 
   async getLegalResources(jurisdiction?: string, category?: string): Promise<LegalResource[]> {
@@ -455,6 +485,7 @@ export class MemStorage implements IStorage {
   }
 
   async getCaseFeedbackStats(caseId: string): Promise<{ helpful: number; notHelpful: number }> {
+    this.cleanupExpiredSessions();
     let helpful = 0;
     let notHelpful = 0;
     
@@ -473,6 +504,7 @@ export class MemStorage implements IStorage {
   }
 
   async getCaseFeedbackBySession(sessionId: string): Promise<CaseFeedback[]> {
+    this.cleanupExpiredSessions();
     const caseIds = this.feedbackBySession.get(sessionId);
     if (!caseIds || caseIds.size === 0) return [];
     // Return only the feedback records matching this session via the index
@@ -483,10 +515,12 @@ export class MemStorage implements IStorage {
 
   // O(1) check: has this session already voted on this case?
   hasSessionVotedOnCase(sessionId: string, caseId: string): boolean {
+    this.cleanupExpiredSessions();
     return this.feedbackBySession.get(sessionId)?.has(caseId) ?? false;
   }
 
   async recordPrivacyConsent(insertConsent: InsertPrivacyConsent): Promise<PrivacyConsent> {
+    this.cleanupExpiredSessions();
     const uniqueKey = `${insertConsent.sessionHash}_${insertConsent.consentType}`;
 
     // O(1) lookup via secondary index (replaces O(n) Array.from scan)
@@ -511,8 +545,8 @@ export class MemStorage implements IStorage {
       consentType: insertConsent.consentType,
       consentVersion: insertConsent.consentVersion,
       granted: insertConsent.granted,
-      ipHash: insertConsent.ipHash ?? null,
-      userAgent: insertConsent.userAgent ?? null,
+      ipHash: null,
+      userAgent: null,
       consentedAt: new Date(),
     };
     this.privacyConsents.set(id, consent);
@@ -521,6 +555,7 @@ export class MemStorage implements IStorage {
   }
 
   async getPrivacyConsentStats(): Promise<{ total: number; granted: number; denied: number; byType: Record<string, number> }> {
+    this.cleanupExpiredSessions();
     const consents = Array.from(this.privacyConsents.values());
     const byType: Record<string, number> = {};
     
@@ -561,12 +596,14 @@ export class MemStorage implements IStorage {
   }
 
   async getGuidanceFlags(limit = 500): Promise<GuidanceFlag[]> {
+    this.cleanupExpiredSessions();
     return Array.from(this.guidanceFlags.values())
       .sort((a, b) => (b.flaggedAt?.getTime() ?? 0) - (a.flaggedAt?.getTime() ?? 0))
       .slice(0, limit);
   }
 
   async getGuidanceFlagSummary(): Promise<{ total: number; byReason: Record<string, number>; byJurisdiction: Record<string, number>; byConfidence: Record<string, number> }> {
+    this.cleanupExpiredSessions();
     const flags = Array.from(this.guidanceFlags.values());
     const byReason: Record<string, number> = {};
     const byJurisdiction: Record<string, number> = {};

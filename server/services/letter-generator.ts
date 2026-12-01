@@ -1,3 +1,4 @@
+import { redactText } from "./pii-redactor";
 import Anthropic from '@anthropic-ai/sdk';
 import { CLAUDE_MODEL_SONNET as CLAUDE_MODEL } from '../config/ai-model';
 import { recordAICost } from './cost-tracker';
@@ -118,7 +119,7 @@ export async function generateLetter(request: LetterRequest): Promise<LetterResu
     model: CLAUDE_MODEL,
     max_tokens: 1024,
     system: systemPrompt,
-    messages: [{ role: 'user', content: userPrompt }],
+    messages: [{ role: 'user', content: redactText(userPrompt) }],
   });
 
   const inputTokens = message.usage.input_tokens;

@@ -10,6 +10,10 @@ import { opsLog, devLog } from "../../utils/dev-logger";
 
 class AttorneyAuditLogger {
   private auditLog: AttorneyAuditEntry[] = [];
+  private cleanupTimer = setInterval(() => this.removeExpired(), 5 * 60 * 1000).unref();
+  private removeExpired(): void {
+    this.auditLog = this.auditLog.filter(entry => entry.timestamp.getTime() > Date.now() - 60 * 60 * 1000);
+  }
   private maxLogSize = 1000; // Keep last 1000 entries in memory
 
   /**
@@ -67,6 +71,7 @@ class AttorneyAuditLogger {
    * Add entry to the log with size management
    */
   private addEntry(entry: AttorneyAuditEntry): void {
+    this.removeExpired();
     this.auditLog.push(entry);
 
     // Trim old entries if exceeding max size
@@ -83,6 +88,7 @@ class AttorneyAuditLogger {
     byAction: Record<string, number>;
     lastHour: number;
   } {
+    this.removeExpired();
     const oneHourAgo = new Date(Date.now() - 60 * 60 * 1000);
     const byAction: Record<string, number> = {};
     let lastHour = 0;
@@ -108,6 +114,7 @@ class AttorneyAuditLogger {
    * Get recent audit entries (for admin viewing)
    */
   getRecentEntries(limit: number = 50): AttorneyAuditEntry[] {
+    this.removeExpired();
     return this.auditLog.slice(-limit);
   }
 

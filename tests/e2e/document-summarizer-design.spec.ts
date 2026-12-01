@@ -64,7 +64,7 @@ for (const language of ['en', 'es', 'zh']) for (const theme of ['light', 'dark']
   });
 }
 
-test('summary keeps upload payload, result warnings, follow-up questions and download', async ({ page }, testInfo) => {
+test('summary keeps upload, result warnings and download without free-form questions', async ({ page }, testInfo) => {
   await setup(page);
   let uploadBody = '';
   await page.route('**/api/document-summary/summarize', route => {
@@ -78,11 +78,6 @@ test('summary keeps upload payload, result warnings, follow-up questions and dow
       usageMetrics: { inputTokens: 1, outputTokens: 1, estimatedCost: 0 },
     } } });
   });
-  let questionBody: any;
-  await page.route('**/api/document-summary/chat', route => {
-    questionBody = route.request().postDataJSON();
-    return route.fulfill({ json: { success: true, answer: 'It describes a fictional meeting.', citations: [{ quote: 'Fictional meeting note.', context: 'Original note' }] } });
-  });
   await page.goto('/document-summarizer');
   await page.getByRole('checkbox').check();
   await page.getByTestId('summary-consent-continue').click();
@@ -94,10 +89,7 @@ test('summary keeps upload payload, result warnings, follow-up questions and dow
   await expect(page.getByText('Fictional test deadline')).toBeVisible();
   await expect(page.getByText('Confirm the address.')).toBeVisible();
   await expect(page.getByText('Disclaimer', { exact: true })).toBeVisible();
-  await page.getByRole('textbox', { name: 'Ask a question about the document' }).fill('What does this note describe?');
-  await page.getByRole('textbox', { name: 'Ask a question about the document' }).press('Enter');
-  await expect(page.getByText('It describes a fictional meeting.')).toBeVisible();
-  expect(questionBody).toMatchObject({ question: 'What does this note describe?', extractedText: 'Fictional meeting note.', conversationHistory: [], language: 'en' });
+  await expect(page.locator('.document-summarizer input[type=text], .document-summarizer textarea')).toHaveCount(0);
   const download = page.waitForEvent('download');
   await page.getByRole('button', { name: 'Download Summary', exact: true }).click();
   expect((await download).suggestedFilename()).toMatch(/^document-summary-.*\.txt$/);

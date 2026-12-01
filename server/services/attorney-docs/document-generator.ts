@@ -1,3 +1,4 @@
+import { redactText } from "../pii-redactor";
 /**
  * Document Generator Service
  *
@@ -538,7 +539,7 @@ async function generateAISection(
   };
 
   // Process template with safe data
-  const prompt = processTemplate(section.aiPromptTemplate, safeFormData);
+  const prompt = redactText(processTemplate(section.aiPromptTemplate, safeFormData));
 
   // Select system prompt based on court type
   const systemPrompt = courtType === "immigration"
@@ -668,7 +669,7 @@ export async function generateDocument(
   // Store document
   generatedDocuments.set(documentId, document);
 
-  opsLog('doc-generator', `Generated document ${documentId.substring(0, 8)} for session ${sessionId.substring(0, 8)}`);
+  opsLog('doc-generator', 'Generated document');
 
   return document;
 }

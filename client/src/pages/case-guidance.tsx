@@ -50,6 +50,7 @@ type EnhancedGuidanceResult = GuidanceViewModel;
 const GUIDANCE_RECOVERY_STORAGE_KEY = 'open-defender:case-guidance-recovery';
 
 interface StoredGuidanceRecovery {
+  expiresAt: number;
   pendingGuidanceData: any;
   guidanceTimedOut: boolean;
   guidanceRecoveryError: boolean;
@@ -65,6 +66,10 @@ function readStoredGuidanceRecovery(): StoredGuidanceRecovery | null {
     if (!stored) return null;
 
     const parsed = JSON.parse(stored) as Partial<StoredGuidanceRecovery>;
+    if (!Number.isFinite(parsed.expiresAt) || parsed.expiresAt! <= Date.now()) {
+      clearStoredGuidanceRecovery();
+      return null;
+    }
     if (
       !parsed.pendingGuidanceData ||
       typeof parsed.pendingGuidanceData !== 'object' ||
@@ -74,6 +79,7 @@ function readStoredGuidanceRecovery(): StoredGuidanceRecovery | null {
     }
 
     return {
+      expiresAt: parsed.expiresAt!,
       pendingGuidanceData: parsed.pendingGuidanceData as Record<string, unknown>,
       guidanceTimedOut: parsed.guidanceTimedOut === true,
       guidanceRecoveryError: parsed.guidanceRecoveryError === true,
@@ -341,6 +347,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       window.sessionStorage.setItem(
         GUIDANCE_RECOVERY_STORAGE_KEY,
         JSON.stringify({
+          expiresAt: readStoredGuidanceRecovery()?.expiresAt ?? Date.now() + 6 * 60 * 60 * 1000,
           pendingGuidanceData,
           guidanceTimedOut,
           guidanceRecoveryError,
@@ -457,6 +464,11 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   // Source checks intentionally run after the core roadmap is returned. Refresh
   // the saved session briefly so optional results become visible without making
   // initial guidance wait on an external provider.
+  useEffect(() => {
+    const timer = window.setInterval(() => { readStoredGuidanceRecovery(); }, 60_000);
+    return () => window.clearInterval(timer);
+  }, []);
+
   const pendingEnrichmentSessionId = guidanceResult?.validation?.sourceEnrichment?.status === 'pending'
     ? guidanceResult.sessionId
     : null;

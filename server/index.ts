@@ -1,3 +1,6 @@
+import { createPrivateSessionStore } from "./utils/private-session-store";
+import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
+import { requestLogger } from "./utils/request-log";
 import "dotenv/config";
 import { execSync } from "child_process";
 import express, { type Request, Response, NextFunction } from "express";
@@ -7,7 +10,7 @@ import session from "express-session";
 import { registerRoutes } from "./routes";
 import { registerV1Routes } from "./routes-v1";
 import { setupVite, serveStatic, log } from "./vite";
-import { opsLog } from "./utils/dev-logger";
+import { errLog, opsLog } from "./utils/dev-logger";
 import { initializeCostTracker } from "./services/cost-tracker";
 import { assertProductionEnv } from "./startup-checks";
 import { isCrossOriginRequest } from "./middleware/csrf-check";
@@ -81,6 +84,7 @@ app.use(cookieParser());
 // ============================================================================
 app.use(session({
   name: 'od.sid',
+  store: createPrivateSessionStore(),
   secret: process.env.SESSION_SECRET || 'dev-only-secret-change-in-production',
   resave: false,
   saveUninitialized: true, // issue a session ID to every visitor (needed for ownership binding)
@@ -88,7 +92,7 @@ app.use(session({
     httpOnly: true,
     sameSite: 'lax',
     secure: process.env.NODE_ENV === 'production',
-    maxAge: 24 * 60 * 60 * 1000, // 24 hours — matches legal case expiry
+    maxAge: PRIVATE_RECORD_TTL_MS, // Six-hour cookie lifetime
   },
 }));
 
@@ -143,7 +147,7 @@ app.use((req, res, next) => {
       const host = req.headers['host'];
 
       if (process.env.NODE_ENV === 'production' && isCrossOriginRequest({ origin, referer, host })) {
-        opsLog('security', `Cross-origin request blocked: origin=${origin ?? '(none)'} referer=${referer ?? '(none)'} -> ${host}`);
+        opsLog('security', 'Cross-origin request blocked');
         return res.status(403).json({
           success: false,
           error: 'Cross-origin requests not allowed'
@@ -155,64 +159,8 @@ app.use((req, res, next) => {
   next();
 });
 
-// Privacy-safe logging middleware - excludes sensitive data from logs
-const SENSITIVE_PATHS = [
-  '/api/legal-guidance', '/api/guidance', '/api/chat', '/api/legal-case', '/api/session',
-  '/api/document-summary', '/api/attorney/document-summary',
-];
-const SENSITIVE_FIELDS = ['incidentDescription', 'policeStatement', 'evidenceNotes', 'priorConvictions',
-  'employmentStatus', 'familySituation', 'arrestLocation', 'arrestDate',
-  'guidance', 'response', 'content', 'message', 'details'];
-
-function sanitizeForLogging(obj: any): any {
-  if (!obj || typeof obj !== 'object') return obj;
-  
-  const sanitized: Record<string, any> = {};
-  for (const [key, value] of Object.entries(obj)) {
-    if (SENSITIVE_FIELDS.some(field => key.toLowerCase().includes(field.toLowerCase()))) {
-      sanitized[key] = '[REDACTED]';
-    } else if (typeof value === 'object' && value !== null) {
-      sanitized[key] = Array.isArray(value) ? '[Array]' : '[Object]';
-    } else {
-      sanitized[key] = value;
-    }
-  }
-  return sanitized;
-}
-
-app.use((req, res, next) => {
-  const start = Date.now();
-  const path = req.path;
-  let capturedJsonResponse: Record<string, any> | undefined = undefined;
-
-  const originalResJson = res.json;
-  res.json = function (bodyJson, ...args) {
-    capturedJsonResponse = bodyJson;
-    return originalResJson.apply(res, [bodyJson, ...args]);
-  };
-
-  res.on("finish", () => {
-    const duration = Date.now() - start;
-    if (path.startsWith("/api")) {
-      let logLine = `${req.method} ${path} ${res.statusCode} in ${duration}ms`;
-      
-      // NEVER log response bodies for sensitive endpoints - privacy protection
-      const isSensitivePath = SENSITIVE_PATHS.some(p => path.startsWith(p));
-      if (capturedJsonResponse && !isSensitivePath) {
-        const sanitized = sanitizeForLogging(capturedJsonResponse);
-        logLine += ` :: ${JSON.stringify(sanitized)}`;
-      }
-
-      if (logLine.length > 120) {
-        logLine = logLine.slice(0, 119) + "…";
-      }
-
-      log(logLine);
-    }
-  });
-
-  next();
-});
+// Log operational metadata only, never response bodies or user-controlled paths.
+app.use(requestLogger(log));
 
 (async () => {
   if (process.env.RELEASE_CHECK !== "true") {
@@ -226,7 +174,7 @@ app.use((req, res, next) => {
     const message = err.message || "Internal Server Error";
 
     res.status(status).json({ message });
-    throw err;
+    errLog("Unhandled request error", err);
   });
 
   // importantly only setup vite in development and after

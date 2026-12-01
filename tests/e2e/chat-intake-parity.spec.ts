@@ -119,6 +119,7 @@ test('chat final submission requires CAPTCHA and sends its verified token', asyn
     window.onTurnstileLoad?.();
   ` }));
   await page.addInitScript(() => sessionStorage.setItem('open-defender:case-guidance-recovery', JSON.stringify({
+    expiresAt: Date.now() + 6 * 60 * 60 * 1000,
     reviewingTimedOutAnswers: true, guidanceTimedOut: false,
     pendingGuidanceData: { guidanceMode: 'ai', consentGiven: true, jurisdiction: 'PR', charges: [], chargesUnknown: true, caseStage: 'pretrial', custodyStatus: 'released', selectedConcerns: [], civilUrgency: {} },
   })));
@@ -153,5 +154,17 @@ test('chat clear-session uses the shared confirmation and clears recovery data',
   await page.getByTestId('button-confirm-clear-session').click();
   await expect(page).toHaveURL(/\/chat$/);
   expect(clearCount).toBe(1);
+  expect(await page.evaluate(() => sessionStorage.getItem('open-defender:case-guidance-recovery'))).toBeNull();
+});
+
+test('expired recovery answers are removed instead of restored', async ({ page }) => {
+  await setup(page);
+  await page.addInitScript(() => sessionStorage.setItem('open-defender:case-guidance-recovery', JSON.stringify({
+    expiresAt: Date.now() - 1,
+    reviewingTimedOutAnswers: true, guidanceTimedOut: true,
+    pendingGuidanceData: { jurisdiction: 'CA', charges: ['fictional-private-answer'] },
+  })));
+  await page.goto('/case-guidance');
+  await expect(page.getByTestId('button-start-guidance')).toBeVisible();
   expect(await page.evaluate(() => sessionStorage.getItem('open-defender:case-guidance-recovery'))).toBeNull();
 });
