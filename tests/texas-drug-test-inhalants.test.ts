@@ -1,3 +1,5 @@
+import baseline from "./fixtures/texas-manifest-compaction-baseline.json";
+import orderRows from "../shared/texas-protective-order-followups.json";
 import {it,expect} from "vitest";
 import {createHash} from "node:crypto";
 import rows from "../shared/texas-drug-test-inhalants.json";
@@ -43,6 +45,7 @@ it("replays exact records, rejects missing/changed evidence, and requires exact 
 it("preserves all 738 preceding records and manifest metadata exactly",async()=>{
  const {readFileSync}=await import("node:fs");const {expandTexasManifest}=await import("../server/data/texas-manifest-format");
  const m=expandTexasManifest(JSON.parse(readFileSync("scripts/data-review/output/tx-source-manifest.json","utf8"))) as any;
- const added=new Set(rows.map(r=>r.id));const prior={...m,catalogRecords:m.catalogRecords.filter((r:any)=>!added.has(r.chargeId))};
+ const priorIds=[...baseline.recordIds,...orderRows.map(r=>r.id)];const ids=new Set(priorIds);const prior={...m,catalogRecords:m.catalogRecords.filter((r:any)=>ids.has(r.chargeId))};
+ expect(prior.catalogRecords.map((r:any)=>r.chargeId)).toEqual(priorIds);
  expect(prior.catalogRecords).toHaveLength(738);expect(createHash("sha256").update(JSON.stringify(prior)).digest("hex")).toBe("3017c78782aa5058ffd9642f33dd20d79c20b80001a2265131db33701bdd2894");
 });

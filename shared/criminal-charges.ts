@@ -95025,3 +95025,8 @@ export function getSelectableCharges(): CriminalCharge[] {
     ...getChargesByJurisdiction('CA'),
   ];
 }
+
+// Reviewed arson and reckless damage retain their exact property-offense identities.
+for (const group of ["Property Crimes", "Theft & Property"]) {
+  chargeCategories[group] = Array.from(new Set([...(chargeCategories[group] ?? []), ...texasReviewedRecords.filter(row => ["28.02", "28.04"].includes(row.references[0].section)).map(row => row.id)]));
+}
