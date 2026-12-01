@@ -1,3 +1,4 @@
+import theftInstruments from "./texas-theft-instruments.json";
 import railroadInterference from "./texas-railroad-interference.json";
 import propertyInterference from "./texas-property-interference.json";
 import arsonDamage from "./texas-arson-damage.json";
@@ -49,6 +50,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...theftInstruments,
   ...railroadInterference,
   ...propertyInterference,
   ...arsonDamage,
