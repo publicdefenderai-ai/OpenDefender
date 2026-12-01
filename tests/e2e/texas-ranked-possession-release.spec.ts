@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(693);
+  expect(charges).toHaveLength(717);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -343,5 +343,15 @@ test("Texas graffiti and electrical infrastructure preserve exact loss and outag
  expect(charges.find(c=>c.id==="tx-pc-28-09-specified-method")?.description).toContain("AT LEAST TWO HOURS OR");
  expect(charges.find(c=>c.id==="tx-pc-28-09-specified-method")?.description).toContain("completed offense still requires the extended outage");
  expect(charges.find(c=>c.id==="tx-pc-28-08-protected-place")?.description).toContain("at least $750 but less than $30,000");
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+});
+
+test("Texas railroad scopes retain exact injury, loss and labor-right boundaries",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-railroad-interference.json","utf8"));expect(batch).toHaveLength(24);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-28-07-entry")?.description).toContain("AS LONG AS");
+ expect(charges.find(c=>c.id==="tx-pc-28-07-projectile-injury")?.maxPenalty).toMatch(/^Third-degree/);
+ expect(charges.find(c=>c.id==="tx-pc-28-07-obstruct-100-750")?.maxPenalty).toMatch(/^Class B/);
+ expect(charges.find(c=>c.id==="tx-pc-28-07-derail-300000-plus")?.description).toContain("MOVES ON TRACKS");
  expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
 });
