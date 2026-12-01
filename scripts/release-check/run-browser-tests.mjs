@@ -58,6 +58,7 @@ const testProcess = spawn(
     "test",
     "--config",
     "playwright.release.config.ts",
+    "tests/e2e/api-reference-design.spec.ts",
     "tests/e2e/navigation-accessibility.spec.ts",
     "tests/e2e/legal-review-l03-l04.spec.ts",
     "tests/e2e/immigration-content-updates.spec.ts",

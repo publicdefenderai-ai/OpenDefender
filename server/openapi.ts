@@ -11,22 +11,20 @@ OpenDefender provides free, open access to legal information and resources. This
 ## Legal and Data Notice
 OpenDefender provides general educational information drawn from public legal sources and curated or synthesized datasets. API data is not legal advice, is not tailored to all facts, and may be incomplete, estimated, outdated, mistranslated, or incorrect. Some charge entries and statute identifiers are organizational or synthesized rather than verbatim official code. Verify important details, deadlines, and citations with a qualified attorney and the current official source.
 
-Full notice: https://opendefender.ai/disclaimers
+Full notice: https://opendefender.net/disclaimers
 
-Data sources and methodology: https://opendefender.ai/data-sources
+Data sources and methodology: https://opendefender.net/data-sources
 
-Privacy policy: https://opendefender.ai/privacy-policy
+Privacy policy: https://opendefender.net/privacy-policy
 
-Notice & Disclosures: https://opendefender.ai/disclaimers
+Notice & Disclosures: https://opendefender.net/disclaimers
 
 ## Rate Limits
-- **Search endpoints**: 30 requests per minute
-- **Data endpoints**: 60 requests per minute
-- **All endpoints**: Rate limited by IP address
+- **All public v1 endpoints**: A shared limit of 60 requests per minute per IP address
 
 ## Data Attribution
 When using this data, please include attribution:
-> Data provided by OpenDefender (opendefender.ai)
+> Data provided by OpenDefender (opendefender.net)
 
 ## Security Notes
 - All endpoints are read-only (GET requests only)
@@ -92,6 +90,14 @@ For integration support or to report issues, please open an issue on our GitHub 
             example: "charge,diversion_program"
           },
           {
+            name: "jurisdiction",
+            in: "query",
+            required: false,
+            description: "Filter search results by jurisdiction code",
+            schema: { type: "string" },
+            example: "CA"
+          },
+          {
             name: "offset",
             in: "query",
             required: false,
@@ -146,7 +152,7 @@ For integration support or to report issues, please open an issue on our GitHub 
       get: {
         tags: ["Criminal Charges"],
         summary: "List criminal charges",
-        description: "Returns 7,155 curated or synthesized criminal-charge entries across 57 jurisdiction codes. Some statute identifiers are organizational placeholders; verify important details against official sources.",
+        description: "Returns currently available curated or synthesized criminal-charge entries. Publication checks may withhold records. Some statute identifiers are organizational placeholders; verify important details against official sources.",
         parameters: [
           {
             name: "jurisdiction",
@@ -223,13 +229,6 @@ For integration support or to report issues, please open an issue on our GitHub 
             description: "Charge ID (format: jurisdiction-charge-name)",
             schema: { type: "string" },
             example: "ca-dui-first-offense"
-          },
-          {
-            name: "lang",
-            in: "query",
-            required: false,
-            description: "Language for translated fields",
-            schema: { type: "string", enum: ["en", "es"], default: "en" }
           }
         ],
         responses: {
@@ -249,7 +248,7 @@ For integration support or to report issues, please open an issue on our GitHub 
       get: {
         tags: ["Diversion Programs"],
         summary: "List diversion programs",
-        description: "Returns pre-trial diversion and alternative sentencing programs. 73 programs across major U.S. metros.",
+        description: "Returns pre-trial diversion and alternative sentencing programs.",
         parameters: [
           {
             name: "state",

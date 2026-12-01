@@ -1,483 +1,394 @@
-import { BrandShieldIcon } from "@/components/brand-logo";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { 
-  Code, 
-  Database, 
-  Search, 
-  FileText, 
-  Download, 
-  ExternalLink,
-  Copy,
-  Check,
-  ChevronDown,
-  ChevronRight,
-  Zap,
-  Shield,
-  Globe,
-  Layout
-} from "lucide-react";
+import { endpoints, exampleRequest, type Endpoint } from "@/lib/api-reference";
+import { apiReferenceDesign } from "@/locales/api-reference-design";
+import "./api-docs.css";
 
-interface Endpoint {
-  method: string;
-  path: string;
-  summary: string;
-  description: string;
-  tag: string;
-  parameters?: any[];
-  exampleResponse?: any;
-}
-
-const endpoints: Endpoint[] = [
-  {
-    method: "GET",
-    path: "/api/v1/search",
-    summary: "Search all legal content",
-    description: "Full-text search across criminal charges, diversion programs, glossary, and more. Supports legal synonym expansion.",
-    tag: "Search",
-    parameters: [
-      { name: "q", required: true, description: "Search query (2-100 characters)", example: "DUI first offense" },
-      { name: "lang", required: false, description: "Language (en, es, or zh)", example: "en" },
-      { name: "types", required: false, description: "Filter by types (comma-separated)", example: "charge,glossary" },
-      { name: "limit", required: false, description: "Max results (1-50)", example: "20" }
-    ],
-    exampleResponse: {
-      success: true,
-      results: [{ document: { id: "ca-dui-first-offense", type: "charge", title: "DUI - First Offense" }, score: 85.5 }],
-      meta: { totalResults: 42, queryTime: 12 }
+type Copy = typeof apiReferenceDesign.en;
+function RequestExample({ text, copy }: { text: string; copy: Copy }) {
+  const [status, setStatus] = useState<"idle" | "copied" | "failed">("idle");
+  const timer = useRef<ReturnType<typeof setTimeout>>();
+  useEffect(() => () => clearTimeout(timer.current), []);
+  async function copyRequest() {
+    clearTimeout(timer.current);
+    try {
+      await navigator.clipboard.writeText(text);
+      setStatus("copied");
+    } catch {
+      setStatus("failed");
     }
-  },
-  {
-    method: "GET",
-    path: "/api/v1/charges",
-    summary: "List criminal charges",
-    description: "Browse 7,155 curated or synthesized criminal-charge entries across 57 jurisdiction codes (50 states, DC, Federal, and five territories). Verify statute details against official sources.",
-    tag: "Data",
-    parameters: [
-      { name: "jurisdiction", required: false, description: "Two-letter state code", example: "CA" },
-      { name: "category", required: false, description: "Charge category", example: "drug" },
-      { name: "limit", required: false, description: "Max results (1-100)", example: "50" },
-      { name: "offset", required: false, description: "Pagination offset", example: "0" }
-    ],
-    exampleResponse: {
-      success: true,
-      data: [{ id: "ca-dui-first-offense", name: "DUI - First Offense", jurisdiction: "CA", severity: "misdemeanor" }],
-      meta: { total: 7155, limit: 50, offset: 0 }
-    }
-  },
-  {
-    method: "GET",
-    path: "/api/v1/charges/:id",
-    summary: "Get charge details",
-    description: "Retrieve detailed information about a specific criminal charge including penalties and common defenses.",
-    tag: "Data",
-    parameters: [
-      { name: "id", required: true, description: "Charge ID", example: "ca-dui-first-offense" },
-      { name: "lang", required: false, description: "Language for translations (en, es, or zh)", example: "es" }
-    ]
-  },
-  {
-    method: "GET",
-    path: "/api/v1/diversion-programs",
-    summary: "List diversion programs",
-    description: "Browse 73 pre-trial diversion and alternative sentencing programs across major U.S. metros.",
-    tag: "Data",
-    parameters: [
-      { name: "state", required: false, description: "Filter by state", example: "CA" },
-      { name: "county", required: false, description: "Filter by county", example: "Los Angeles" },
-      { name: "type", required: false, description: "Program type", example: "drug_court" }
-    ]
-  },
-  {
-    method: "GET",
-    path: "/api/v1/glossary",
-    summary: "List legal terms",
-    description: "Get legal terminology definitions written at a 6th-8th grade reading level. Trilingual support (English, Spanish, Chinese).",
-    tag: "Data",
-    parameters: [
-      { name: "lang", required: false, description: "Language (en, es, or zh)", example: "en" }
-    ]
-  },
-  {
-    method: "GET",
-    path: "/api/v1/expungement-rules",
-    summary: "List expungement rules",
-    description: "Record expungement eligibility rules by state.",
-    tag: "Data",
-    parameters: [
-      { name: "state", required: false, description: "Filter by state", example: "CA" }
-    ]
-  },
-  {
-    method: "GET",
-    path: "/api/v1/export/charges",
-    summary: "Export all charges",
-    description: "Bulk export of criminal charges in JSON or CSV format for data analysis.",
-    tag: "Export",
-    parameters: [
-      { name: "format", required: false, description: "json or csv", example: "csv" },
-      { name: "jurisdiction", required: false, description: "Filter by jurisdiction", example: "CA" }
-    ]
-  },
-  {
-    method: "GET",
-    path: "/api/v1/export/diversion-programs",
-    summary: "Export diversion programs",
-    description: "Bulk export of diversion programs in JSON or CSV format.",
-    tag: "Export",
-    parameters: [
-      { name: "format", required: false, description: "json or csv", example: "json" }
-    ]
-  },
-  {
-    method: "GET",
-    path: "/api/v1/stats",
-    summary: "Get index statistics",
-    description: "Returns statistics about available data and search index.",
-    tag: "Search"
+    timer.current = setTimeout(() => setStatus("idle"), 4000);
   }
-];
-
-function CopyButton({ text }: { text: string }) {
-  const [copied, setCopied] = useState(false);
-  
-  const handleCopy = async () => {
-    await navigator.clipboard.writeText(text);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
-  
   return (
-    <Button variant="ghost" size="sm" onClick={handleCopy} className="h-8 px-2">
-      {copied ? <Check className="h-4 w-4 text-green-500" /> : <Copy className="h-4 w-4" />}
-    </Button>
+    <div className="api-reference-code">
+      <pre lang="en">
+        <code>{text}</code>
+      </pre>
+      <button type="button" onClick={copyRequest}>
+        {copy.copy}
+      </button>
+      <span role="status">
+        {status === "copied"
+          ? copy.copied
+          : status === "failed"
+            ? copy.failed
+            : ""}
+      </span>
+    </div>
   );
 }
 
-function EndpointCard({ endpoint }: { endpoint: Endpoint }) {
-  const [isExpanded, setIsExpanded] = useState(false);
-  const baseUrl = typeof window !== 'undefined' ? window.location.origin : '';
-  const fullUrl = `${baseUrl}${endpoint.path}`;
-  
-  const exampleParams = endpoint.parameters?.filter(p => p.example).map(p => `${p.name}=${encodeURIComponent(p.example)}`).join('&');
-  const exampleUrl = exampleParams ? `${fullUrl}?${exampleParams}` : fullUrl;
-  
+function EndpointReference({
+  endpoint,
+  origin,
+  copy,
+  language,
+}: {
+  endpoint: Endpoint;
+  origin: string;
+  copy: Copy;
+  language: string;
+}) {
   return (
-    <Card className="mb-4">
-      <CardHeader 
-        className="cursor-pointer hover:bg-muted/50 transition-colors"
-        onClick={() => setIsExpanded(!isExpanded)}
-      >
-        <div className="flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <Badge variant="secondary" className="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-100">
-              {endpoint.method}
-            </Badge>
-            <code className="text-sm font-mono bg-muted px-2 py-1 rounded">
-              {endpoint.path}
-            </code>
-          </div>
-          <div className="flex items-center gap-2">
-            <Badge variant="outline">{endpoint.tag}</Badge>
-            {isExpanded ? <ChevronDown className="h-4 w-4" /> : <ChevronRight className="h-4 w-4" />}
-          </div>
+    <details
+      className="api-reference-endpoint"
+      open={endpoint.path === "/api/v1/search"}
+    >
+      <summary lang="en">
+        <span className="api-reference-method">{endpoint.method}</span>
+        <span>
+          <code>{endpoint.path}</code>
+          <span className="api-reference-summary">{endpoint.summary}</span>
+        </span>
+      </summary>
+      <div className="api-reference-body" lang="en">
+        <p>{endpoint.description}</p>
+        {!!endpoint.parameters?.length && (
+          <table role="table">
+            <caption>Parameters</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader" scope="col">
+                  Name
+                </th>
+                <th role="columnheader" scope="col">
+                  Required
+                </th>
+                <th role="columnheader" scope="col">
+                  Description
+                </th>
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              {endpoint.parameters.map((parameter) => (
+                <tr role="row" key={parameter.name}>
+                  <th role="rowheader" scope="row">
+                    <code>{parameter.name}</code>
+                  </th>
+                  <td role="cell">
+                    {parameter.required ? "Required" : "Optional"}
+                  </td>
+                  <td role="cell">{parameter.description}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+        <h3>Example request</h3>
+        <div lang={language}>
+          <RequestExample text={exampleRequest(endpoint, origin)} copy={copy} />
         </div>
-        <CardDescription className="mt-2">{endpoint.summary}</CardDescription>
-      </CardHeader>
-      
-      {isExpanded && (
-        <CardContent className="border-t pt-4">
-          <p className="text-sm text-muted-foreground mb-4">{endpoint.description}</p>
-          
-          {endpoint.parameters && endpoint.parameters.length > 0 && (
-            <div className="mb-4">
-              <h4 className="font-semibold text-sm mb-2">Parameters</h4>
-              <div className="bg-muted rounded-lg overflow-hidden">
-                <table className="w-full text-sm">
-                  <thead className="bg-muted/80">
-                    <tr>
-                      <th className="text-left p-2 font-medium">Name</th>
-                      <th className="text-left p-2 font-medium">Required</th>
-                      <th className="text-left p-2 font-medium">Description</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {endpoint.parameters.map((param, i) => (
-                      <tr key={i} className="border-t border-border/50">
-                        <td className="p-2 font-mono text-xs">{param.name}</td>
-                        <td className="p-2">
-                          {param.required ? (
-                            <Badge variant="destructive" className="text-xs">Required</Badge>
-                          ) : (
-                            <Badge variant="secondary" className="text-xs">Optional</Badge>
-                          )}
-                        </td>
-                        <td className="p-2 text-muted-foreground">{param.description}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+        {endpoint.exampleResponse != null && (
+          <>
+            <h3>Example response (illustrative excerpt)</h3>
+            <p>
+              Example values are not current coverage counts or a guarantee that
+              a record is available.
+            </p>
+            <div className="api-reference-code">
+              <pre>
+                <code>{JSON.stringify(endpoint.exampleResponse, null, 2)}</code>
+              </pre>
             </div>
-          )}
-          
-          <div className="mb-4">
-            <h4 className="font-semibold text-sm mb-2">Example Request</h4>
-            <div className="bg-slate-900 text-slate-100 rounded-lg p-3 flex items-center justify-between">
-              <code className="text-xs break-all">curl "{exampleUrl.replace(':id', 'ca-dui-first-offense')}"</code>
-              <CopyButton text={`curl "${exampleUrl.replace(':id', 'ca-dui-first-offense')}"`} />
-            </div>
-          </div>
-          
-          {endpoint.exampleResponse && (
-            <div>
-              <h4 className="font-semibold text-sm mb-2">Example Response</h4>
-              <div className="bg-slate-900 text-slate-100 rounded-lg p-3 relative">
-                <pre className="text-xs overflow-x-auto">
-                  {JSON.stringify(endpoint.exampleResponse, null, 2)}
-                </pre>
-              </div>
-            </div>
-          )}
-        </CardContent>
-      )}
-    </Card>
+          </>
+        )}
+      </div>
+    </details>
   );
 }
 
 export default function ApiDocs() {
-  const { t } = useTranslation();
-  
-  const { data: stats } = useQuery({
-    queryKey: ['/api/v1/stats'],
+  const { i18n } = useTranslation();
+  const language = (i18n.resolvedLanguage || i18n.language || "en").split(
+    "-",
+  )[0];
+  const copy =
+    apiReferenceDesign[
+      language === "es" || language === "zh" ? language : "en"
+    ];
+  const root = useRef<HTMLDivElement>(null);
+  const origin = window.location.origin;
+  const stats = useQuery<{ totalDocuments: number; jurisdictions: number }>({
+    queryKey: ["/api/v1/stats"],
+    retry: false,
     queryFn: async () => {
-      const res = await fetch('/api/v1/stats');
-      return res.json();
-    }
+      const response = await fetch("/api/v1/stats");
+      const data = await response.json();
+      if (
+        !response.ok ||
+        data.success !== true ||
+        !Number.isInteger(data.totalDocuments) ||
+        data.totalDocuments < 0 ||
+        !Number.isInteger(data.jurisdictions) ||
+        data.jurisdictions < 0
+      )
+        throw new Error("Unavailable statistics");
+      return data;
+    },
   });
-
-  const searchEndpoints = endpoints.filter(e => e.tag === "Search");
-  const dataEndpoints = endpoints.filter(e => e.tag === "Data");
-  const exportEndpoints = endpoints.filter(e => e.tag === "Export");
-
+  useEffect(() => {
+    let snapshot: Array<[HTMLDetailsElement, boolean]> | null = null;
+    const before = () => {
+      if (snapshot) return;
+      snapshot = Array.from(
+        root.current?.querySelectorAll("details") || [],
+      ).map((element) => [element, element.open]);
+      snapshot.forEach(([element]) => {
+        element.open = true;
+      });
+    };
+    const after = () => {
+      snapshot?.forEach(([element, open]) => {
+        element.open = open;
+      });
+      snapshot = null;
+    };
+    window.addEventListener("beforeprint", before);
+    window.addEventListener("afterprint", after);
+    return () => {
+      after();
+      window.removeEventListener("beforeprint", before);
+      window.removeEventListener("afterprint", after);
+    };
+  }, []);
+  const groups = [
+    {
+      tag: "Search",
+      id: "api-search",
+      title: copy.search,
+      description:
+        'Full-text search with legal synonym expansion. Searching "lawyer" also finds "attorney", "counsel", etc.',
+    },
+    {
+      tag: "Data",
+      id: "api-data",
+      title: copy.data,
+      description:
+        "Access structured legal data including criminal charges, diversion programs, legal glossary, and expungement rules.",
+    },
+    {
+      tag: "Export",
+      id: "api-export",
+      title: copy.export,
+      description:
+        "Bulk download datasets in JSON or CSV format for data analysis and integration.",
+    },
+  ];
+  function jump(id: string) {
+    window.history.replaceState(null, "", `#${id}`);
+    const target = document.getElementById(id);
+    target?.scrollIntoView({ block: "start" });
+    target?.focus({ preventScroll: true });
+  }
   return (
-    <div className="min-h-screen bg-background">
+    <>
       <Header />
-      
-      <div data-skip-content tabIndex={-1} className="container mx-auto px-4 py-8 max-w-6xl">
-        <div className="mb-8">
-          <div className="flex items-center gap-3 mb-4">
-            <div className="p-2 rounded-lg bg-primary/10">
-              <Code className="h-6 w-6 text-primary" />
-            </div>
-            <div>
-              <h1 className="text-3xl font-bold">API Documentation</h1>
-              <p className="text-muted-foreground">OpenDefender — Open API v1</p>
+      <div className="api-reference" data-skip-content tabIndex={-1} ref={root}>
+        <div className="api-reference-hero">
+          <div>
+            <p>{copy.title} · Open API v1</p>
+            <h1>{copy.accent}</h1>
+            <p>{copy.intro}</p>
+            <div className="api-reference-links">
+              <a
+                href="/api/v1/openapi.json"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {copy.spec}
+                <span className="sr-only"> ({copy.newTab})</span>
+              </a>
+              <a
+                href="/api/v1/schemas"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {copy.schemas}
+                <span className="sr-only"> ({copy.newTab})</span>
+              </a>
             </div>
           </div>
-          
-          <p className="text-lg text-muted-foreground max-w-3xl mb-6">
-            Free, open access to legal information and resources. Integrate our datasets into your applications 
-            to help more people access legal guidance.
+          <section aria-label={copy.first}>
+            <h2>{copy.first}</h2>
+            <RequestExample
+              text={`curl "${origin}/api/v1/search?q=DUI&lang=en"`}
+              copy={copy}
+            />
+          </section>
+        </div>
+        <div className="api-reference-facts" lang="en">
+          <span>
+            <strong>GET</strong> · Read-only endpoints
+          </span>
+          <span>
+            <strong>Public data</strong> · No API key
+          </span>
+          <span>
+            <strong>60 / minute</strong> · Shared per-IP limit
+          </span>
+        </div>
+        <div className="api-reference-stats">
+          {stats.isPending ? (
+            <p role="status">{copy.loading}</p>
+          ) : stats.isError ? (
+            <div role="status">
+              {copy.unavailable}{" "}
+              <button onClick={() => stats.refetch()}>{copy.retry}</button>
+            </div>
+          ) : (
+            <p lang="en">
+              Index statistics:{" "}
+              <strong>
+                {stats.data.totalDocuments.toLocaleString(language)}
+              </strong>{" "}
+              documents;{" "}
+              <strong>
+                {stats.data.jurisdictions.toLocaleString(language)}
+              </strong>{" "}
+              jurisdictions.
+            </p>
+          )}
+          <p lang="en">
+            Index totals are not the number of charge records currently
+            available through the API. Publication checks can withhold records;
+            use the list response’s meta.total for its filtered total.
           </p>
-
-          <p className="text-sm text-muted-foreground mb-6">
-            The current <code className="bg-muted px-1 rounded">/charges</code> dataset contains 7,155 curated or synthesized entries across 57 jurisdiction codes. Verify important details against official sources.
-          </p>
-          
-          <div className="flex flex-wrap gap-4">
-            <Button asChild>
-              <a href="/api/v1/openapi.json" target="_blank">
-                <FileText className="h-4 w-4 mr-2" />
-                OpenAPI Spec
+        </div>
+        {language !== "en" && (
+          <p className="api-reference-language">{copy.english}</p>
+        )}
+        <div className="api-reference-layout">
+          <nav aria-label={copy.sections}>
+            {[...groups, { id: "api-use", title: copy.usage }].map((group) => (
+              <a
+                key={group.id}
+                href={`#${group.id}`}
+                onClick={(event) => {
+                  event.preventDefault();
+                  jump(group.id);
+                }}
+              >
+                {group.title}
               </a>
-            </Button>
-            <Button variant="outline" asChild>
-              <a href="/api/v1/schemas" target="_blank">
-                <Code className="h-4 w-4 mr-2" />
-                JSON Schemas
-              </a>
-            </Button>
-            <Button variant="outline" asChild>
-              <a href="/widgets">
-                <Zap className="h-4 w-4 mr-2" />
-                Embeddable Widgets
-              </a>
-            </Button>
-            <Button variant="outline" asChild>
-              <a href="https://github.com/publicdefenderai-ai/OpenDefender" target="_blank" rel="noopener noreferrer">
-                <ExternalLink className="h-4 w-4 mr-2" />
-                GitHub Repository
-              </a>
-            </Button>
+            ))}
+            <a href="/data-sources">{copy.sources}</a>
+          </nav>
+          <div>
+            {groups.map((group) => (
+              <section
+                key={group.id}
+                id={group.id}
+                tabIndex={-1}
+                className="api-reference-group"
+              >
+                <h2>{group.title}</h2>
+                <p lang="en">{group.description}</p>
+                {endpoints
+                  .filter((endpoint) => endpoint.tag === group.tag)
+                  .map((endpoint) => (
+                    <EndpointReference
+                      key={endpoint.path}
+                      endpoint={endpoint}
+                      origin={origin}
+                      copy={copy}
+                      language={language}
+                    />
+                  ))}
+              </section>
+            ))}
           </div>
         </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-          <Card>
-            <CardContent className="pt-6">
-              <div className="flex items-center gap-3">
-                <div className="p-2 rounded-lg bg-blue-100 dark:bg-blue-900">
-                  <Database className="h-5 w-5 text-blue-600 dark:text-blue-300" />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold">{stats?.totalDocuments?.toLocaleString() || '7,462'}</div>
-                  <div className="text-sm text-muted-foreground">Total Documents</div>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-          
-          <Card>
-            <CardContent className="pt-6">
-              <div className="flex items-center gap-3">
-                <div className="p-2 rounded-lg bg-green-100 dark:bg-green-900">
-                  <Globe className="h-5 w-5 text-green-600 dark:text-green-300" />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold">{stats?.jurisdictions || 57}</div>
-                  <div className="text-sm text-muted-foreground">Jurisdictions</div>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-          
-          <Card>
-            <CardContent className="pt-6">
-              <div className="flex items-center gap-3">
-                <div className="p-2 rounded-lg bg-purple-100 dark:bg-purple-900">
-                  <Zap className="h-5 w-5 text-purple-600 dark:text-purple-300" />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold">60/min</div>
-                  <div className="text-sm text-muted-foreground">Rate Limit</div>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </div>
-
-        <Card className="mb-8 border-amber-200 bg-amber-50/50 dark:border-amber-800 dark:bg-amber-950/20">
-          <CardContent className="pt-6">
-            <div className="flex gap-3">
-              <BrandShieldIcon size={20} />
-              <div>
-                <h3 className="font-semibold text-amber-800 dark:text-amber-200 mb-1">Security & Fair Use</h3>
-                <ul className="text-sm text-amber-700 dark:text-amber-300 space-y-1">
-                  <li>• All endpoints are <strong>read-only</strong> (GET requests only)</li>
-                  <li>• No authentication required for public data</li>
-                  <li>• Rate limited to 60 requests per minute per IP</li>
-                  <li>• CORS enabled for cross-origin requests</li>
-                  <li>• AI-powered guidance is NOT available via API (direct site access only)</li>
-                </ul>
-              </div>
+        <section id="api-use" tabIndex={-1} className="api-reference-usage">
+          <h2>{copy.usage}</h2>
+          <div lang="en">
+            <h3>Security & fair use</h3>
+            <ul>
+              <li>
+                Public endpoints are read-only GET requests. No authentication
+                is required for public data.
+              </li>
+              <li>
+                All v1 endpoints share a limit of 60 requests per minute per IP.
+                A rate-limited request returns HTTP 429.
+              </li>
+              <li>CORS supports cross-origin requests.</li>
+              <li>
+                AI-powered guidance is not available through this public API; it
+                is available through the site’s tools.
+              </li>
+            </ul>
+            <p>
+              Records may be curated or synthesized. Verify important legal
+              details against official sources. Coverage and publication status
+              can change.
+            </p>
+            <h3>Attribution</h3>
+            <p>
+              When using this data in your applications, please include
+              attribution:
+            </p>
+            <div className="api-reference-attribution">
+              Data provided by{" "}
+              <a href="https://opendefender.net">OpenDefender</a>
             </div>
-          </CardContent>
-        </Card>
-
-        <Tabs defaultValue="search" className="mb-8">
-          <TabsList className="grid w-full grid-cols-3">
-            <TabsTrigger value="search" className="flex items-center gap-2">
-              <Search className="h-4 w-4" />
-              Search
-            </TabsTrigger>
-            <TabsTrigger value="data" className="flex items-center gap-2">
-              <Database className="h-4 w-4" />
-              Data
-            </TabsTrigger>
-            <TabsTrigger value="export" className="flex items-center gap-2">
-              <Download className="h-4 w-4" />
-              Export
-            </TabsTrigger>
-          </TabsList>
-          
-          <TabsContent value="search" className="mt-6">
-            <h2 className="text-xl font-semibold mb-4">Search Endpoints</h2>
-            <p className="text-muted-foreground mb-6">
-              Full-text search with legal synonym expansion. Searching "lawyer" also finds "attorney", "counsel", etc.
-            </p>
-            {searchEndpoints.map((endpoint, i) => (
-              <EndpointCard key={i} endpoint={endpoint} />
-            ))}
-          </TabsContent>
-          
-          <TabsContent value="data" className="mt-6">
-            <h2 className="text-xl font-semibold mb-4">Data Endpoints</h2>
-            <p className="text-muted-foreground mb-6">
-              Access structured legal data including criminal charges, diversion programs, legal glossary, and expungement rules.
-            </p>
-            {dataEndpoints.map((endpoint, i) => (
-              <EndpointCard key={i} endpoint={endpoint} />
-            ))}
-          </TabsContent>
-          
-          <TabsContent value="export" className="mt-6">
-            <h2 className="text-xl font-semibold mb-4">Export Endpoints</h2>
-            <p className="text-muted-foreground mb-6">
-              Bulk download datasets in JSON or CSV format for data analysis and integration.
-            </p>
-            {exportEndpoints.map((endpoint, i) => (
-              <EndpointCard key={i} endpoint={endpoint} />
-            ))}
-          </TabsContent>
-        </Tabs>
-
-        <Card className="mb-8">
-          <CardHeader>
-            <CardTitle>Quick Start</CardTitle>
-            <CardDescription>Get started with the API in seconds</CardDescription>
-          </CardHeader>
-          <CardContent>
-            <div className="space-y-4">
-              <div>
-                <h4 className="font-semibold text-sm mb-2">1. Search for legal content</h4>
-                <div className="bg-slate-900 text-slate-100 rounded-lg p-3">
-                  <code className="text-sm">curl "https://opendefender.ai/api/v1/search?q=DUI&lang=en"</code>
-                </div>
-              </div>
-              
-              <div>
-                <h4 className="font-semibold text-sm mb-2">2. Get charges for a state</h4>
-                <div className="bg-slate-900 text-slate-100 rounded-lg p-3">
-                  <code className="text-sm">curl "https://opendefender.ai/api/v1/charges?jurisdiction=CA&limit=10"</code>
-                </div>
-              </div>
-              
-              <div>
-                <h4 className="font-semibold text-sm mb-2">3. Export data as CSV</h4>
-                <div className="bg-slate-900 text-slate-100 rounded-lg p-3">
-                  <code className="text-sm">curl "https://opendefender.ai/api/v1/export/charges?format=csv" -o charges.csv</code>
-                </div>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
-
-        <Card>
-          <CardHeader>
-            <CardTitle>Attribution</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <p className="text-muted-foreground mb-4">
-              When using this data in your applications, please include attribution:
-            </p>
-            <div className="bg-muted rounded-lg p-4 border-l-4 border-primary">
-              <p className="text-sm font-medium">
-                Data provided by <a href="https://opendefender.ai" className="text-primary hover:underline">OpenDefender</a>
-              </p>
-            </div>
-          </CardContent>
-        </Card>
+          </div>
+        </section>
+        <section className="api-reference-more">
+          <h2>{copy.more}</h2>
+          <div>
+            <section>
+              <h3 lang="en">Get charges for a state</h3>
+              <RequestExample
+                text={`curl "${origin}/api/v1/charges?jurisdiction=CA&limit=10"`}
+                copy={copy}
+              />
+            </section>
+            <section>
+              <h3 lang="en">Export charges as CSV</h3>
+              <RequestExample
+                text={`curl "${origin}/api/v1/export/charges?format=csv" -o charges.csv`}
+                copy={copy}
+              />
+            </section>
+          </div>
+        </section>
+        <nav className="api-reference-links" aria-label={copy.related}>
+          <a href="/tech-docs">{copy.guide}</a>
+          <a href="/widgets">{copy.widgets}</a>
+          <a
+            href="https://github.com/publicdefenderai-ai/OpenDefender"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {copy.github}
+            <span className="sr-only"> ({copy.newTab})</span>
+          </a>
+        </nav>
       </div>
-      
       <Footer />
-    </div>
+    </>
   );
 }
