@@ -1,0 +1,35 @@
+{
+  "status": "official_excerpts_not_complete_document_acquisition",
+  "accessedOn": "2026-11-30",
+  "normalization": "Line wrapping collapsed; superscript footnote markers excluded. No full PDF hash claimed.",
+  "instructions": [
+    {
+      "subdivision": "(b)",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(b).pdf",
+      "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 1987",
+      "text": "A person KNOWINGLY enters [remains] unlawfully in a building, which is utilized as an elementary or secondary school, in violation of conspicuously posted rules or regulations governing entry and use thereof, when that person is aware that he or she is entering [remaining] in such building without license or privilege to do so, and in violation of such rules or regulations.",
+      "excerptSha256": "505a3d3ae57d7591f3145d314abd9f2f65e0518035c67c7b4cb1f3715c4ebb02"
+    },
+    {
+      "subdivision": "(c)",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(c).pdf",
+      "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 1987",
+      "text": "A person KNOWINGLY enters [remains] unlawfully in a building [or upon real property] which is located within a city with a population in excess of one million and is utilized as an elementary or secondary school, in violation of a personally communicated request to leave the premises from a principal, custodian, or other person in charge thereof, when that person is aware that he or she is entering [remaining] in such building [or upon such real property] without license or privilege to do so and in violation of such a request to leave.",
+      "excerptSha256": "66f15013db1ecc785b74e365aaee57621e4908919bc8ecae020520abd7223abe"
+    },
+    {
+      "subdivision": "(d)",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(d).pdf",
+      "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 1987",
+      "text": "A person KNOWINGLY enters [remains] unlawfully in a building [or upon real property], which is located outside of a city with a population in excess of one million and is utilized as an elementary or secondary school, in violation of a personally communicated request to leave the premises from a principal, custodian, school board member or trustee, or other person in charge thereof, when that person is aware that he or she is entering [remaining] in such building [or upon such real property] without license or privilege to do so and in violation of such a request to leave.",
+      "excerptSha256": "bb630472e779eed1325b5b904a996d0c3ed7c0c34a66ca2619884d8397f50936"
+    }
+  ],
+  "campInstruction": {
+    "indexUrl": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-140",
+    "indexLabel": "Children's Overnight Camp and Summer Day Camp",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(b)_2.pdf",
+    "status": "official_index_link_confirmed_content_not_acquired",
+    "failure": "Browser fetch cache miss; direct request HTTP403. No camp instruction text or document hash claimed."
+  }
+}
