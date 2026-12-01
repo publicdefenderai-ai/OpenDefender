@@ -1,0 +1,10 @@
+{
+  "case": "Nix v. State, No. 11-19-00404-CR (Tex. App.—Eastland Nov. 12, 2021), memorandum opinion",
+  "url": "https://law.justia.com/cases/texas/eleventh-court-of-appeals/2021/11-19-00404-cr.html",
+  "sourceKind": "Court opinion reproduced by Justia; mirror, not official court host",
+  "extraction": "Selected opinion passages from browser text extraction, including footnote2; citations between passages omitted. Not a full downloaded document. Direct HTTP acquisition returned403.",
+  "retrievedAt": "2026-12-01T06:48:31.050347+00:00",
+  "text": "To prove the offense of escape, as provided by Section 38.06(a)(1) of the Texas Penal Code, the State must show that a person (1) escaped (2) from custody (3) after having been arrested for, lawfully detained for, charged with, or convicted of an offense.\n\nIn Medford and Warner, as in Appellant’s case, the core issue was whether a person is in custody by being under arrest. See Warner, 257 S.W.3d at 247. That is not always the case; a person can also be in custody under the escape statute while “lawfully detained for,” “charged with,” or “convicted of an offense”; while “in custody pursuant to a lawful order of a court”; while “detained in a secure detention facility”; or while “in the custody of a juvenile probation officer.”",
+  "textSha256": "aa9afdb9a81b040ebfcf7baeac41b40df54aa3f8118506d38955d7b4421e8a3a",
+  "scope": "Fact-specific reversal for failure to prove custody under the arrest theory charged. Not a rule that every escape theory requires a completed arrest; not a new blanket defense based on unlawful custody."
+}

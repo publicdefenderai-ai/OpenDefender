@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "tx-pc-38-06-ordinary",
+    "name": "Escape: ordinary",
+    "officialTitle": "ESCAPE.",
+    "category": "misdemeanor",
+    "code": "38.06(a)",
+    "citation": "Tex. Penal Code § 38.06(a)",
+    "conduct": "Escaping from actual custody while under arrest for, LAWFULLY detained for, charged with or convicted of an offense; in custody pursuant to a LAWFUL court order; detained in a Family Code §51.02 secure detention facility; or in a juvenile probation officer’s custody for violating an order imposed under Family Code §52.01. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. Section 38.06 does not expressly state a mental element; the default culpability requirements of §§6.02(b)-(c) and 6.03 remain applicable, rather than treating departure as automatic strict liability. This ordinary choice applies only if NONE of the felony predicates in (c), (d) or (e) is established. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Grade under §38.06(b). The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "52.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-06-felony-custody",
+    "name": "Escape: felony custody",
+    "officialTitle": "ESCAPE.",
+    "category": "felony",
+    "code": "38.06(a)",
+    "citation": "Tex. Penal Code § 38.06(a)",
+    "conduct": "Escaping from actual custody while under arrest for, LAWFULLY detained for, charged with or convicted of an offense; in custody pursuant to a LAWFUL court order; detained in a Family Code §51.02 secure detention facility; or in a juvenile probation officer’s custody for violating an order imposed under Family Code §52.01. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. Section 38.06 does not expressly state a mental element; the default culpability requirements of §§6.02(b)-(c) and 6.03 remain applicable, rather than treating departure as automatic strict liability. The actor is UNDER ARREST FOR, CHARGED WITH OR CONVICTED OF A FELONY. A felony allegation alone is not substituted for one of these specified statuses. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.06(c)(1). The F3 predicate does not displace the higher injury/weapon grades when their facts are established. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "52.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-06-secure-or-law-enforcement",
+    "name": "Escape: secure or law enforcement",
+    "officialTitle": "ESCAPE.",
+    "category": "felony",
+    "code": "38.06(a)",
+    "citation": "Tex. Penal Code § 38.06(a)",
+    "conduct": "Escaping from actual custody while under arrest for, LAWFULLY detained for, charged with or convicted of an offense; in custody pursuant to a LAWFUL court order; detained in a Family Code §51.02 secure detention facility; or in a juvenile probation officer’s custody for violating an order imposed under Family Code §52.01. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. Section 38.06 does not expressly state a mental element; the default culpability requirements of §§6.02(b)-(c) and 6.03 remain applicable, rather than treating departure as automatic strict liability. The actor is CONFINED OR LAWFULLY DETAINED IN A SECURE CORRECTIONAL FACILITY OR LAW ENFORCEMENT FACILITY. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.06(c)(2). The F3 predicate does not displace the higher injury/weapon grades when their facts are established. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "52.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-06-tjjd",
+    "name": "Escape: tjjd",
+    "officialTitle": "ESCAPE.",
+    "category": "felony",
+    "code": "38.06(a)",
+    "citation": "Tex. Penal Code § 38.06(a)",
+    "conduct": "Escaping from actual custody while under arrest for, LAWFULLY detained for, charged with or convicted of an offense; in custody pursuant to a LAWFUL court order; detained in a Family Code §51.02 secure detention facility; or in a juvenile probation officer’s custody for violating an order imposed under Family Code §52.01. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. Section 38.06 does not expressly state a mental element; the default culpability requirements of §§6.02(b)-(c) and 6.03 remain applicable, rather than treating departure as automatic strict liability. The actor is COMMITTED TO OR LAWFULLY DETAINED IN a Family Code-defined SECURE CORRECTIONAL FACILITY, OTHER THAN A HALFWAY HOUSE, operated by or under contract with TJJD. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.06(c)(3). The F3 predicate does not displace the higher injury/weapon grades when their facts are established. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(c)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "52.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-06-bodily-injury",
+    "name": "Escape: bodily injury",
+    "officialTitle": "ESCAPE.",
+    "category": "felony",
+    "code": "38.06(a)",
+    "citation": "Tex. Penal Code § 38.06(a)",
+    "conduct": "Escaping from actual custody while under arrest for, LAWFULLY detained for, charged with or convicted of an offense; in custody pursuant to a LAWFUL court order; detained in a Family Code §51.02 secure detention facility; or in a juvenile probation officer’s custody for violating an order imposed under Family Code §52.01. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. Section 38.06 does not expressly state a mental element; the default culpability requirements of §§6.02(b)-(c) and 6.03 remain applicable, rather than treating departure as automatic strict liability. The actor CAUSES BODILY INJURY TO EFFECT THE ESCAPE. Injury merely coinciding with departure is not the statutory nexus. Serious injury or use/threat of a deadly weapon invokes (e) instead. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.06(d). The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "52.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-06-serious-injury",
+    "name": "Escape: serious injury",
+    "officialTitle": "ESCAPE.",
+    "category": "felony",
+    "code": "38.06(a)",
+    "citation": "Tex. Penal Code § 38.06(a)",
+    "conduct": "Escaping from actual custody while under arrest for, LAWFULLY detained for, charged with or convicted of an offense; in custody pursuant to a LAWFUL court order; detained in a Family Code §51.02 secure detention facility; or in a juvenile probation officer’s custody for violating an order imposed under Family Code §52.01. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. Section 38.06 does not expressly state a mental element; the default culpability requirements of §§6.02(b)-(c) and 6.03 remain applicable, rather than treating departure as automatic strict liability. The actor CAUSES SERIOUS BODILY INJURY TO EFFECT THE ESCAPE. The §1.07 serious-injury definition, not any minor injury, must be established. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. Grade under §38.06(e)(1). The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "52.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-06-deadly-weapon",
+    "name": "Escape: deadly weapon",
+    "officialTitle": "ESCAPE.",
+    "category": "felony",
+    "code": "38.06(a)",
+    "citation": "Tex. Penal Code § 38.06(a)",
+    "conduct": "Escaping from actual custody while under arrest for, LAWFULLY detained for, charged with or convicted of an offense; in custody pursuant to a LAWFUL court order; detained in a Family Code §51.02 secure detention facility; or in a juvenile probation officer’s custody for violating an order imposed under Family Code §52.01. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. Section 38.06 does not expressly state a mental element; the default culpability requirements of §§6.02(b)-(c) and 6.03 remain applicable, rather than treating departure as automatic strict liability. The actor USES OR THREATENS TO USE A DEADLY WEAPON TO EFFECT THE ESCAPE. Mere weapon possession is not this use/threat predicate. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. Grade under §38.06(e)(2). The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.06",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "52.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-employee-ordinary",
+    "name": "Employee facilitating escape: ordinary",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "misdemeanor",
+    "code": "38.07(a)",
+    "citation": "Tex. Penal Code § 38.07(a)",
+    "conduct": "An OFFICIAL OR EMPLOYEE OF A CORRECTIONAL FACILITY KNOWINGLY permits or facilitates the escape of a person in custody. The actor’s qualifying employment/official status and knowledge are required. No felony condition under (d) or (e) is established. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Grade under §38.07(c). The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  This choice does not substitute for the separate §38.07(b) civil/juvenile facilitation offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-employee-felony-custody",
+    "name": "Employee facilitating escape: felony custody",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(a)",
+    "citation": "Tex. Penal Code § 38.07(a)",
+    "conduct": "An OFFICIAL OR EMPLOYEE OF A CORRECTIONAL FACILITY KNOWINGLY permits or facilitates the escape of a person in custody. The actor’s qualifying employment/official status and knowledge are required. The PERSON IN CUSTODY was under arrest for, charged with or convicted of a felony. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.07(d)(1). An independently established (e) weapon or secure-postconviction condition takes the higher F2 grade. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  This choice does not substitute for the separate §38.07(b) civil/juvenile facilitation offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-employee-nonsecure-felony-confinement",
+    "name": "Employee facilitating escape: nonsecure felony confinement",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(a)",
+    "citation": "Tex. Penal Code § 38.07(a)",
+    "conduct": "An OFFICIAL OR EMPLOYEE OF A CORRECTIONAL FACILITY KNOWINGLY permits or facilitates the escape of a person in custody. The actor’s qualifying employment/official status and knowledge are required. The PERSON IN CUSTODY was confined in a correctional facility OTHER THAN A SECURE correctional facility AFTER CONVICTION OF A FELONY. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.07(d)(2). An independently established (e) weapon or secure-postconviction condition takes the higher F2 grade. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  This choice does not substitute for the separate §38.07(b) civil/juvenile facilitation offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-employee-weapon",
+    "name": "Employee facilitating escape: weapon",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(a)",
+    "citation": "Tex. Penal Code § 38.07(a)",
+    "conduct": "An OFFICIAL OR EMPLOYEE OF A CORRECTIONAL FACILITY KNOWINGLY permits or facilitates the escape of a person in custody. The actor’s qualifying employment/official status and knowledge are required. Either the ACTOR OR THE PERSON IN CUSTODY used or threatened to use a deadly weapon TO EFFECT THE ESCAPE. Mere possession is insufficient for this condition. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.07(e)(1). The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  This choice does not substitute for the separate §38.07(b) civil/juvenile facilitation offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-employee-secure-felony-confinement",
+    "name": "Employee facilitating escape: secure felony confinement",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(a)",
+    "citation": "Tex. Penal Code § 38.07(a)",
+    "conduct": "An OFFICIAL OR EMPLOYEE OF A CORRECTIONAL FACILITY KNOWINGLY permits or facilitates the escape of a person in custody. The actor’s qualifying employment/official status and knowledge are required. The PERSON IN CUSTODY was confined in a SECURE correctional facility AFTER CONVICTION OF A FELONY. Pretrial felony custody alone is not this postconviction predicate. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established; flight from a mere attempted arrest is not automatically escape. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. Section 38.08 says unlawful custody is not a defense to §§38.06 and 38.07. That rule does not remove the actual-custody requirement or an expressly required lawful-detention/lawful-order predicate in the chosen branch. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.07(e)(2). The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  This choice does not substitute for the separate §38.07(b) civil/juvenile facilitation offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-09-introduce-ordinary",
+    "name": "Escape implements: introduce ordinary",
+    "officialTitle": "IMPLEMENTS FOR ESCAPE.",
+    "category": "felony",
+    "code": "38.09(a)",
+    "citation": "Tex. Penal Code § 38.09(a)",
+    "conduct": "WITH INTENT TO FACILITATE ESCAPE, the actor introduces into a correctional facility anything that may be useful for escape, without a deadly weapon. Usefulness of an ordinary object alone does not establish the required escape intent. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established when relying on the person-in-custody recipient alternative. Introduction into a correctional facility and provision to an inmate are separate statutory alternatives. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Section 38.09(b) grades the offense F3 ordinarily and F2 when a DEADLY WEAPON was introduced or provided. Actual use or threatened use is not required by this implement provision, unlike the weapon enhancements for actual/facilitated escape. A completed escape is not stated as an element. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Section 38.08 is expressly limited to §§38.06 and 38.07; no automatic extension to §38.09 is asserted. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-09-introduce-deadly-weapon",
+    "name": "Escape implements: introduce deadly weapon",
+    "officialTitle": "IMPLEMENTS FOR ESCAPE.",
+    "category": "felony",
+    "code": "38.09(a)",
+    "citation": "Tex. Penal Code § 38.09(a)",
+    "conduct": "WITH INTENT TO FACILITATE ESCAPE, the actor introduces into a correctional facility a deadly weapon as defined by §1.07. Usefulness of an ordinary object alone does not establish the required escape intent. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established when relying on the person-in-custody recipient alternative. Introduction into a correctional facility and provision to an inmate are separate statutory alternatives. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Section 38.09(b) grades the offense F3 ordinarily and F2 when a DEADLY WEAPON was introduced or provided. Actual use or threatened use is not required by this implement provision, unlike the weapon enhancements for actual/facilitated escape. A completed escape is not stated as an element. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Section 38.08 is expressly limited to §§38.06 and 38.07; no automatic extension to §38.09 is asserted. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-09-provide-ordinary",
+    "name": "Escape implements: provide ordinary",
+    "officialTitle": "IMPLEMENTS FOR ESCAPE.",
+    "category": "felony",
+    "code": "38.09(a)",
+    "citation": "Tex. Penal Code § 38.09(a)",
+    "conduct": "WITH INTENT TO FACILITATE ESCAPE, the actor provides to a person in custody OR an inmate anything that may be useful for escape, without a deadly weapon. Usefulness of an ordinary object alone does not establish the required escape intent. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established when relying on the person-in-custody recipient alternative. Introduction into a correctional facility and provision to an inmate are separate statutory alternatives. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Section 38.09(b) grades the offense F3 ordinarily and F2 when a DEADLY WEAPON was introduced or provided. Actual use or threatened use is not required by this implement provision, unlike the weapon enhancements for actual/facilitated escape. A completed escape is not stated as an element. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Section 38.08 is expressly limited to §§38.06 and 38.07; no automatic extension to §38.09 is asserted. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-09-provide-deadly-weapon",
+    "name": "Escape implements: provide deadly weapon",
+    "officialTitle": "IMPLEMENTS FOR ESCAPE.",
+    "category": "felony",
+    "code": "38.09(a)",
+    "citation": "Tex. Penal Code § 38.09(a)",
+    "conduct": "WITH INTENT TO FACILITATE ESCAPE, the actor provides to a person in custody OR an inmate a deadly weapon as defined by §1.07. Usefulness of an ordinary object alone does not establish the required escape intent. Custody under §38.01(1) requires arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or restraint by an agent/employee of a federally operated or contracted facility confining people arrested for, charged with or convicted of criminal offenses. Escape includes unauthorized departure or failure to return after limited/specific-purpose leave or an intermittent sentence. It EXCLUDES ordinary community-supervision/parole condition violations, except conditions imposing confinement in a SECURE correctional facility. Actual custody must be established when relying on the person-in-custody recipient alternative. Introduction into a correctional facility and provision to an inmate are separate statutory alternatives. For §§38.07 and 38.09, correctional facility includes places designated by law to confine persons arrested for, charged with or convicted of criminal offenses, including municipal/county jails, TDCJ facilities, TDCJ-contract community corrections facilities, and community corrections facilities operated by community supervision/corrections departments; it also includes the Family Code §51.02 secure correctional and secure detention facilities. The juvenile definitions depend on the facility’s purpose and construction/fixtures designed to physically restrict movement, not a label alone. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Section 38.09(b) grades the offense F3 ordinarily and F2 when a DEADLY WEAPON was introduced or provided. Actual use or threatened use is not required by this implement provision, unlike the weapon enhancements for actual/facilitated escape. A completed escape is not stated as an element. The underlying escape offenses predate the retained amendments. H.B.2884 added the specified juvenile custody/facility provisions effective September 1, 2007, with its §45 any-element-on-or-after conduct transition. S.B.844 added lawful-detention language to §38.06 effective September 1, 2011, preserving earlier law if any offense element occurred before that date. H.B.1549 updated the agency reference to Texas Juvenile Justice Department effective September 1, 2015. Earlier conduct requires the applicable earlier text and commencement provisions.  Section 38.08 is expressly limited to §§38.06 and 38.07; no automatic extension to §38.09 is asserted. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.09",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
