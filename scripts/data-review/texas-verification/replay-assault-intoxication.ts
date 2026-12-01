@@ -1,3 +1,5 @@
+import propertyInterferenceRows from "../../../shared/texas-property-interference.json";
+import propertyInterferenceEvidence from "../output/texas-property-interference-evidence.json";
 import arsonRows from "../../../shared/texas-arson-damage.json";
 import arsonEvidence from "../output/texas-arson-damage-evidence.json";
 import inhalantRows from "../../../shared/texas-drug-test-inhalants.json";
@@ -92,6 +94,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["property-interference", { rows: propertyInterferenceRows, evidence: Object.entries(propertyInterferenceEvidence) }],
   ["arson-damage", { rows: arsonRows, evidence: Object.entries(arsonEvidence) }],
   ["drug-test-inhalants", { rows: inhalantRows, evidence: Object.entries(inhalantEvidence) }],
   ["protective-order-followups", { rows: orderRows, evidence: Object.entries(orderEvidence) }],

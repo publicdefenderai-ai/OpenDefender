@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(682);
+  expect(charges).toHaveLength(693);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -332,5 +332,16 @@ test("Texas arson and reckless damage preserve branch-specific grades and except
  expect(charges.find(c=>c.id==="tx-pc-28-02-open-land")?.description).toContain("EXCEPTS controlled burning");
  expect(charges.find(c=>c.id==="tx-pc-28-02-reckless-injury")?.maxPenalty).toMatch(/^State jail felony/);
  expect(charges.find(c=>c.id==="tx-pc-28-04-reckless-damage")?.maxPenalty).toMatch(/^Class C misdemeanor/);
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+});
+
+test("Texas graffiti and electrical infrastructure preserve exact loss and outage gates",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-property-interference.json","utf8"));expect(batch).toHaveLength(11);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-28-08-750-2500")?.maxPenalty).toMatch(/^Class A/);
+ expect(charges.find(c=>c.id==="tx-pc-28-08-protected-place")?.maxPenalty).toMatch(/^State jail/);
+ expect(charges.find(c=>c.id==="tx-pc-28-09-specified-method")?.description).toContain("AT LEAST TWO HOURS OR");
+ expect(charges.find(c=>c.id==="tx-pc-28-09-specified-method")?.description).toContain("completed offense still requires the extended outage");
+ expect(charges.find(c=>c.id==="tx-pc-28-08-protected-place")?.description).toContain("at least $750 but less than $30,000");
  expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
 });

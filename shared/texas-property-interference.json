@@ -1,0 +1,1304 @@
+[
+  {
+    "id": "tx-pc-28-08-under-100",
+    "name": "Graffiti: less than $100",
+    "officialTitle": "GRAFFITI.",
+    "category": "misdemeanor",
+    "code": "28.08(a)",
+    "citation": "Tex. Penal Code § 28.08(a)",
+    "conduct": "Without the owner’s effective consent, INTENTIONALLY OR KNOWINGLY making markings, inscriptions, slogans, drawings or paintings on the owner’s TANGIBLE property with PAINT, an INDELIBLE MARKER, or an ETCHING/ENGRAVING DEVICE, under §28.08(a)(1)–(3). An indelible marker must use paint or ink formulated to be harder to erase, wash out or remove than ordinary paint/ink. An etching/engraving device makes an impression or delineation regardless of the manufacturer’s intended use. Marking property by some other means is not automatically this specific offense. This choice covers pecuniary loss of less than $100. This is the ordinary loss branch, subject to the protected-location rule. Section (d) supplies SJ grading only when BOTH the marking is on a school, institution of higher education, place of worship/human burial, public monument, or community center providing medical/social/educational programs, AND loss is at least $750 but less than $30,000. School means private or public elementary/secondary school; higher education uses §481.134’s public/private technical institute, junior college, senior college, university, medical/dental unit or other agency of higher education under Education Code §61.003 definition. Section (c) permits treating markings on multiple items/owners as one offense and aggregating loss only when pursuant to ONE SCHEME or CONTINUING COURSE OF CONDUCT. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500; no jail term is authorized by that ordinary classification. H.B.1396’s current value bands and protected-location amount range took effect September 1, 2015; an offense with any element before that date remains governed by earlier law. The graffiti offense itself predates that amendment. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years; possible fine up to $10,000) only upon a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country in violation of federal law by concealing, harboring or shielding a person from detection. Immigration status alone does not establish that conduct. The enhancement took effect February 6, 2024, with earlier law retained if any offense element predates it; cumulative enhancement stacking is not presumed. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.134",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-08-100-750",
+    "name": "Graffiti: $100 to less than $750",
+    "officialTitle": "GRAFFITI.",
+    "category": "misdemeanor",
+    "code": "28.08(a)",
+    "citation": "Tex. Penal Code § 28.08(a)",
+    "conduct": "Without the owner’s effective consent, INTENTIONALLY OR KNOWINGLY making markings, inscriptions, slogans, drawings or paintings on the owner’s TANGIBLE property with PAINT, an INDELIBLE MARKER, or an ETCHING/ENGRAVING DEVICE, under §28.08(a)(1)–(3). An indelible marker must use paint or ink formulated to be harder to erase, wash out or remove than ordinary paint/ink. An etching/engraving device makes an impression or delineation regardless of the manufacturer’s intended use. Marking property by some other means is not automatically this specific offense. This choice covers pecuniary loss of $100 to less than $750. This is the ordinary loss branch, subject to the protected-location rule. Section (d) supplies SJ grading only when BOTH the marking is on a school, institution of higher education, place of worship/human burial, public monument, or community center providing medical/social/educational programs, AND loss is at least $750 but less than $30,000. School means private or public elementary/secondary school; higher education uses §481.134’s public/private technical institute, junior college, senior college, university, medical/dental unit or other agency of higher education under Education Code §61.003 definition. Section (c) permits treating markings on multiple items/owners as one offense and aggregating loss only when pursuant to ONE SCHEME or CONTINUING COURSE OF CONDUCT. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. H.B.1396’s current value bands and protected-location amount range took effect September 1, 2015; an offense with any element before that date remains governed by earlier law. The graffiti offense itself predates that amendment. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years; possible fine up to $10,000) only upon a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country in violation of federal law by concealing, harboring or shielding a person from detection. Immigration status alone does not establish that conduct. The enhancement took effect February 6, 2024, with earlier law retained if any offense element predates it; cumulative enhancement stacking is not presumed. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.134",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-08-750-2500",
+    "name": "Graffiti: $750 to less than $2,500",
+    "officialTitle": "GRAFFITI.",
+    "category": "misdemeanor",
+    "code": "28.08(a)",
+    "citation": "Tex. Penal Code § 28.08(a)",
+    "conduct": "Without the owner’s effective consent, INTENTIONALLY OR KNOWINGLY making markings, inscriptions, slogans, drawings or paintings on the owner’s TANGIBLE property with PAINT, an INDELIBLE MARKER, or an ETCHING/ENGRAVING DEVICE, under §28.08(a)(1)–(3). An indelible marker must use paint or ink formulated to be harder to erase, wash out or remove than ordinary paint/ink. An etching/engraving device makes an impression or delineation regardless of the manufacturer’s intended use. Marking property by some other means is not automatically this specific offense. This choice covers pecuniary loss of $750 to less than $2,500. This is the ordinary loss branch, subject to the protected-location rule. Section (d) supplies SJ grading only when BOTH the marking is on a school, institution of higher education, place of worship/human burial, public monument, or community center providing medical/social/educational programs, AND loss is at least $750 but less than $30,000. School means private or public elementary/secondary school; higher education uses §481.134’s public/private technical institute, junior college, senior college, university, medical/dental unit or other agency of higher education under Education Code §61.003 definition. Section (c) permits treating markings on multiple items/owners as one offense and aggregating loss only when pursuant to ONE SCHEME or CONTINUING COURSE OF CONDUCT. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. H.B.1396’s current value bands and protected-location amount range took effect September 1, 2015; an offense with any element before that date remains governed by earlier law. The graffiti offense itself predates that amendment. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years; possible fine up to $10,000) only upon a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country in violation of federal law by concealing, harboring or shielding a person from detection. Immigration status alone does not establish that conduct. The enhancement took effect February 6, 2024, with earlier law retained if any offense element predates it; cumulative enhancement stacking is not presumed. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(b)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.134",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-08-2500-30000",
+    "name": "Graffiti: $2,500 to less than $30,000",
+    "officialTitle": "GRAFFITI.",
+    "category": "felony",
+    "code": "28.08(a)",
+    "citation": "Tex. Penal Code § 28.08(a)",
+    "conduct": "Without the owner’s effective consent, INTENTIONALLY OR KNOWINGLY making markings, inscriptions, slogans, drawings or paintings on the owner’s TANGIBLE property with PAINT, an INDELIBLE MARKER, or an ETCHING/ENGRAVING DEVICE, under §28.08(a)(1)–(3). An indelible marker must use paint or ink formulated to be harder to erase, wash out or remove than ordinary paint/ink. An etching/engraving device makes an impression or delineation regardless of the manufacturer’s intended use. Marking property by some other means is not automatically this specific offense. This choice covers pecuniary loss of $2,500 to less than $30,000. This is the ordinary loss branch, subject to the protected-location rule. Section (d) supplies SJ grading only when BOTH the marking is on a school, institution of higher education, place of worship/human burial, public monument, or community center providing medical/social/educational programs, AND loss is at least $750 but less than $30,000. School means private or public elementary/secondary school; higher education uses §481.134’s public/private technical institute, junior college, senior college, university, medical/dental unit or other agency of higher education under Education Code §61.003 definition. Section (c) permits treating markings on multiple items/owners as one offense and aggregating loss only when pursuant to ONE SCHEME or CONTINUING COURSE OF CONDUCT. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. H.B.1396’s current value bands and protected-location amount range took effect September 1, 2015; an offense with any element before that date remains governed by earlier law. The graffiti offense itself predates that amendment. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years; possible fine up to $10,000) only upon a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country in violation of federal law by concealing, harboring or shielding a person from detection. Immigration status alone does not establish that conduct. The enhancement took effect February 6, 2024, with earlier law retained if any offense element predates it; cumulative enhancement stacking is not presumed. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(b)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.134",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-08-30000-150000",
+    "name": "Graffiti: $30,000 to less than $150,000",
+    "officialTitle": "GRAFFITI.",
+    "category": "felony",
+    "code": "28.08(a)",
+    "citation": "Tex. Penal Code § 28.08(a)",
+    "conduct": "Without the owner’s effective consent, INTENTIONALLY OR KNOWINGLY making markings, inscriptions, slogans, drawings or paintings on the owner’s TANGIBLE property with PAINT, an INDELIBLE MARKER, or an ETCHING/ENGRAVING DEVICE, under §28.08(a)(1)–(3). An indelible marker must use paint or ink formulated to be harder to erase, wash out or remove than ordinary paint/ink. An etching/engraving device makes an impression or delineation regardless of the manufacturer’s intended use. Marking property by some other means is not automatically this specific offense. This choice covers pecuniary loss of $30,000 to less than $150,000. This is the ordinary loss branch, subject to the protected-location rule. Section (d) supplies SJ grading only when BOTH the marking is on a school, institution of higher education, place of worship/human burial, public monument, or community center providing medical/social/educational programs, AND loss is at least $750 but less than $30,000. School means private or public elementary/secondary school; higher education uses §481.134’s public/private technical institute, junior college, senior college, university, medical/dental unit or other agency of higher education under Education Code §61.003 definition. Section (c) permits treating markings on multiple items/owners as one offense and aggregating loss only when pursuant to ONE SCHEME or CONTINUING COURSE OF CONDUCT. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. H.B.1396’s current value bands and protected-location amount range took effect September 1, 2015; an offense with any element before that date remains governed by earlier law. The graffiti offense itself predates that amendment. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(b)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.134",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-08-150000-300000",
+    "name": "Graffiti: $150,000 to less than $300,000",
+    "officialTitle": "GRAFFITI.",
+    "category": "felony",
+    "code": "28.08(a)",
+    "citation": "Tex. Penal Code § 28.08(a)",
+    "conduct": "Without the owner’s effective consent, INTENTIONALLY OR KNOWINGLY making markings, inscriptions, slogans, drawings or paintings on the owner’s TANGIBLE property with PAINT, an INDELIBLE MARKER, or an ETCHING/ENGRAVING DEVICE, under §28.08(a)(1)–(3). An indelible marker must use paint or ink formulated to be harder to erase, wash out or remove than ordinary paint/ink. An etching/engraving device makes an impression or delineation regardless of the manufacturer’s intended use. Marking property by some other means is not automatically this specific offense. This choice covers pecuniary loss of $150,000 to less than $300,000. This is the ordinary loss branch, subject to the protected-location rule. Section (d) supplies SJ grading only when BOTH the marking is on a school, institution of higher education, place of worship/human burial, public monument, or community center providing medical/social/educational programs, AND loss is at least $750 but less than $30,000. School means private or public elementary/secondary school; higher education uses §481.134’s public/private technical institute, junior college, senior college, university, medical/dental unit or other agency of higher education under Education Code §61.003 definition. Section (c) permits treating markings on multiple items/owners as one offense and aggregating loss only when pursuant to ONE SCHEME or CONTINUING COURSE OF CONDUCT. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. H.B.1396’s current value bands and protected-location amount range took effect September 1, 2015; an offense with any element before that date remains governed by earlier law. The graffiti offense itself predates that amendment. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(b)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.134",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-08-300000-plus",
+    "name": "Graffiti: $300,000 or more",
+    "officialTitle": "GRAFFITI.",
+    "category": "felony",
+    "code": "28.08(a)",
+    "citation": "Tex. Penal Code § 28.08(a)",
+    "conduct": "Without the owner’s effective consent, INTENTIONALLY OR KNOWINGLY making markings, inscriptions, slogans, drawings or paintings on the owner’s TANGIBLE property with PAINT, an INDELIBLE MARKER, or an ETCHING/ENGRAVING DEVICE, under §28.08(a)(1)–(3). An indelible marker must use paint or ink formulated to be harder to erase, wash out or remove than ordinary paint/ink. An etching/engraving device makes an impression or delineation regardless of the manufacturer’s intended use. Marking property by some other means is not automatically this specific offense. This choice covers pecuniary loss of $300,000 or more. This is the ordinary loss branch, subject to the protected-location rule. Section (d) supplies SJ grading only when BOTH the marking is on a school, institution of higher education, place of worship/human burial, public monument, or community center providing medical/social/educational programs, AND loss is at least $750 but less than $30,000. School means private or public elementary/secondary school; higher education uses §481.134’s public/private technical institute, junior college, senior college, university, medical/dental unit or other agency of higher education under Education Code §61.003 definition. Section (c) permits treating markings on multiple items/owners as one offense and aggregating loss only when pursuant to ONE SCHEME or CONTINUING COURSE OF CONDUCT. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. H.B.1396’s current value bands and protected-location amount range took effect September 1, 2015; an offense with any element before that date remains governed by earlier law. The graffiti offense itself predates that amendment. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(b)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.134",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-08-protected-place",
+    "name": "Graffiti: $750 to less than $30,000 at a qualifying protected location",
+    "officialTitle": "GRAFFITI.",
+    "category": "felony",
+    "code": "28.08(a)",
+    "citation": "Tex. Penal Code § 28.08(a)",
+    "conduct": "Without the owner’s effective consent, INTENTIONALLY OR KNOWINGLY making markings, inscriptions, slogans, drawings or paintings on the owner’s TANGIBLE property with PAINT, an INDELIBLE MARKER, or an ETCHING/ENGRAVING DEVICE, under §28.08(a)(1)–(3). An indelible marker must use paint or ink formulated to be harder to erase, wash out or remove than ordinary paint/ink. An etching/engraving device makes an impression or delineation regardless of the manufacturer’s intended use. Marking property by some other means is not automatically this specific offense. This choice covers pecuniary loss of $750 to less than $30,000 at a qualifying protected location. The protected-location conditions in (d) must both be established. Section (d) supplies SJ grading only when BOTH the marking is on a school, institution of higher education, place of worship/human burial, public monument, or community center providing medical/social/educational programs, AND loss is at least $750 but less than $30,000. School means private or public elementary/secondary school; higher education uses §481.134’s public/private technical institute, junior college, senior college, university, medical/dental unit or other agency of higher education under Education Code §61.003 definition. Section (c) permits treating markings on multiple items/owners as one offense and aggregating loss only when pursuant to ONE SCHEME or CONTINUING COURSE OF CONDUCT. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. H.B.1396’s current value bands and protected-location amount range took effect September 1, 2015; an offense with any element before that date remains governed by earlier law. The graffiti offense itself predates that amendment. Section 28.10 increases misdemeanor/SJ punishment to the F3 range (2–10 years; possible fine up to $10,000) only upon a trial finding of commission in the course of §20.05(a)(2): knowingly encouraging or inducing entry or continued presence in this country in violation of federal law by concealing, harboring or shielding a person from detection. Immigration status alone does not establish that conduct. The enhancement took effect February 6, 2024, with earlier law retained if any offense element predates it; cumulative enhancement stacking is not presumed. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.08",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "481.134",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "28.10",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-09-ordinary",
+    "name": "Electrical infrastructure damage: ordinary branch",
+    "officialTitle": "DAMAGING CRITICAL INFRASTRUCTURE FACILITY.",
+    "category": "felony",
+    "code": "28.09(b)",
+    "citation": "Tex. Penal Code § 28.09(b)",
+    "conduct": "WITHOUT the effective consent of the owner OR operator, intentionally or knowingly damaging, destroying, vandalizing or impairing the function of a qualifying ELECTRICAL facility, and AS A RESULT causing an extended power outage. The facility must be an electrical power generating facility, substation, switching station, electrical control center, or electrical transmission/distribution facility—not every object described generally as critical infrastructure. The outage must last AT LEAST TWO HOURS OR affect AT LEAST 1,000 RETAIL METERS; either threshold suffices, and a shorter outage can qualify if it meets the meter threshold. Mere attempted damage or impairment without that resulting outage does not establish this completed offense. This ordinary F2 choice applies when neither §28.09(c)(1) nor (2) establishes F1 grading. For the method branch: cyber attack means an attempt to damage, disrupt or gain unauthorized access to a computer, network or system, but the completed offense still requires the resulting outage. Drone includes an unmanned aircraft, watercraft, ground vehicle or robotic device controlled remotely by a human OR operating autonomously through software/programming, under Code of Criminal Procedure art.2B.0253(a)(1). Firearm and explosive weapon use the respective §46.01 and §28.03 definitions; a generic tool is not automatically one of them. Section (d) permits prosecution under this section, another applicable law, or both; other offenses retain their own elements. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. S.B.947 created §28.09 effective September 1, 2023, prospectively with earlier law retained if any element predates that date. H.B.1620’s September 1, 2025 update changes the drone cross-reference from former art.2.33 to art.2B.0253; it does not create a new 2025 damage offense. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(g)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2B.0253",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-09-damage-100000",
+    "name": "Electrical infrastructure damage: damage of $100,000 or more",
+    "officialTitle": "DAMAGING CRITICAL INFRASTRUCTURE FACILITY.",
+    "category": "felony",
+    "code": "28.09(b)",
+    "citation": "Tex. Penal Code § 28.09(b)",
+    "conduct": "WITHOUT the effective consent of the owner OR operator, intentionally or knowingly damaging, destroying, vandalizing or impairing the function of a qualifying ELECTRICAL facility, and AS A RESULT causing an extended power outage. The facility must be an electrical power generating facility, substation, switching station, electrical control center, or electrical transmission/distribution facility—not every object described generally as critical infrastructure. The outage must last AT LEAST TWO HOURS OR affect AT LEAST 1,000 RETAIL METERS; either threshold suffices, and a shorter outage can qualify if it meets the meter threshold. Mere attempted damage or impairment without that resulting outage does not establish this completed offense. This F1 choice additionally requires pecuniary damage to the facility of $100,000 OR MORE. The extended-outage requirement still applies; the dollar threshold does not replace it. For the method branch: cyber attack means an attempt to damage, disrupt or gain unauthorized access to a computer, network or system, but the completed offense still requires the resulting outage. Drone includes an unmanned aircraft, watercraft, ground vehicle or robotic device controlled remotely by a human OR operating autonomously through software/programming, under Code of Criminal Procedure art.2B.0253(a)(1). Firearm and explosive weapon use the respective §46.01 and §28.03 definitions; a generic tool is not automatically one of them. Section (d) permits prosecution under this section, another applicable law, or both; other offenses retain their own elements. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. S.B.947 created §28.09 effective September 1, 2023, prospectively with earlier law retained if any element predates that date. H.B.1620’s September 1, 2025 update changes the drone cross-reference from former art.2.33 to art.2B.0253; it does not create a new 2025 damage offense. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(g)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2B.0253",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-09-specified-method",
+    "name": "Electrical infrastructure damage: specified weapon, drone or cyber method",
+    "officialTitle": "DAMAGING CRITICAL INFRASTRUCTURE FACILITY.",
+    "category": "felony",
+    "code": "28.09(b)",
+    "citation": "Tex. Penal Code § 28.09(b)",
+    "conduct": "WITHOUT the effective consent of the owner OR operator, intentionally or knowingly damaging, destroying, vandalizing or impairing the function of a qualifying ELECTRICAL facility, and AS A RESULT causing an extended power outage. The facility must be an electrical power generating facility, substation, switching station, electrical control center, or electrical transmission/distribution facility—not every object described generally as critical infrastructure. The outage must last AT LEAST TWO HOURS OR affect AT LEAST 1,000 RETAIL METERS; either threshold suffices, and a shorter outage can qualify if it meets the meter threshold. Mere attempted damage or impairment without that resulting outage does not establish this completed offense. This F1 choice additionally requires use of a FIREARM, DRONE, CYBER ATTACK or EXPLOSIVE WEAPON in commission. It has no $100,000 minimum, but the completed offense still requires the extended outage. These alternatives may overlap the damage-threshold branch and are not represented as automatically cumulative separate offenses. For the method branch: cyber attack means an attempt to damage, disrupt or gain unauthorized access to a computer, network or system, but the completed offense still requires the resulting outage. Drone includes an unmanned aircraft, watercraft, ground vehicle or robotic device controlled remotely by a human OR operating autonomously through software/programming, under Code of Criminal Procedure art.2B.0253(a)(1). Firearm and explosive weapon use the respective §46.01 and §28.03 definitions; a generic tool is not automatically one of them. Section (d) permits prosecution under this section, another applicable law, or both; other offenses retain their own elements. Pecuniary loss uses §28.06: destruction ordinarily uses market value at the time/place or reasonable replacement cost when market value cannot be ascertained; damage uses reasonable-time repair/restoration cost. Documents and proven consideration/legal interests have the specified special rules. If loss cannot be ascertained by (a)–(c), (d) deems it greater than $750 but less than $2,500; it is not assumed to be zero.  The definitions of owner and effective consent in §1.07 govern. Under §28.05, an actor’s own property interest is not a defense when another person also has an interest that the actor is not entitled to infringe. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. S.B.947 created §28.09 effective September 1, 2023, prospectively with earlier law retained if any element predates that date. H.B.1620’s September 1, 2025 update changes the drone cross-reference from former art.2.33 to art.2B.0253; it does not create a new 2025 damage offense. Other repeat-offender or special punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.09",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(g)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2B.0253",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
