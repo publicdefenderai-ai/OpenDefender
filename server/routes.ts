@@ -1,3 +1,5 @@
+import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
+import { ExpiringMap } from "./utils/expiring-map";
 import { answeredBoolean } from "../shared/guidance-answers";
 import { parseChargePagination, paginateCharges } from "./charge-pagination";
 import type { Express, Request, Response, NextFunction } from "express";
@@ -100,12 +102,12 @@ export async function registerRoutes(
   // ============================================================================
   // SECURITY: Guidance Session Ownership Map
   // Maps case sessionId → express session ID to enforce ownership on retrieval.
-  // In-memory only — consistent with the 24-hour ephemeral architecture.
+  // In-memory only, bounded by the six-hour private-record lifetime.
   // Cases created before a server restart lose their binding and are accessible
   // only by UUID knowledge (compensating control: rate limiting + 128-bit entropy).
   // Full DB-backed binding is tracked in: docs/security-controls.md
   // ============================================================================
-  const guidanceSessionOwners = new Map<string, string>();
+  const guidanceSessionOwners = new ExpiringMap<string, string>();
 
   // ============================================================================
   // SECURITY: Rate Limiters
@@ -168,7 +170,7 @@ export async function registerRoutes(
 
   // Daily rate limiter for AI endpoints (20 requests per day per IP)
   const aiDailyLimiter = rateLimit({
-    windowMs: 24 * 60 * 60 * 1000, // 24 hours
+    windowMs: 24 * 60 * 60 * 1000, // Daily abuse-control counter; separate from case retention
     max: 20, // 20 AI requests per day per IP
     message: {
       success: false,
@@ -210,18 +212,7 @@ export async function registerRoutes(
   });
 
   // Rate limiter for document chat (30 messages per 15 min per IP)
-  const docChatRateLimiter = rateLimit({
-    windowMs: 15 * 60 * 1000,
-    max: 30,
-    message: {
-      success: false,
-      error: 'Too many document questions from this IP. Please wait 15 minutes before asking more.',
-    },
-    standardHeaders: true,
-    legacyHeaders: false,
-    skip: (req) => process.env.NODE_ENV === 'development',
-    validate: { trustProxy: false, xForwardedForHeader: false },
-  });
+
 
   // Rate limiter for anonymous guidance flags (10 per hour per IP)
   const flagRateLimiter = rateLimit({
@@ -1886,7 +1877,7 @@ export async function registerRoutes(
           : typeof req.body.charges === 'string' 
             ? [req.body.charges] 
             : req.body.charges,
-        expiresAt: new Date(Date.now() + 24 * 60 * 60 * 1000), // 24 hours from now
+        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS), // Six hours from now
       };
       
       const validatedData = insertLegalCaseSchema.parse(transformedData);
@@ -1930,7 +1921,7 @@ export async function registerRoutes(
         guidance,
       });
 
-      // Ownership binding, in memory only — intentional: no session persistence.
+      // Ownership binding, in memory only; intentional: no session persistence.
       // If the process restarts, the binding is gone and retrieval falls back to
       // UUID-as-token security (see GET handler below). Users are warned before
       // navigating away from unsaved guidance and offered an export, so losing
@@ -1992,7 +1983,7 @@ export async function registerRoutes(
           : typeof req.body.charges === 'string'
             ? [req.body.charges]
             : req.body.charges,
-        expiresAt: new Date(Date.now() + 24 * 60 * 60 * 1000),
+        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS),
       };
 
       const validatedData = insertLegalCaseSchema.parse(transformedData);
@@ -2127,7 +2118,7 @@ export async function registerRoutes(
           : typeof req.body.charges === 'string'
             ? [req.body.charges]
             : req.body.charges,
-        expiresAt: new Date(Date.now() + 24 * 60 * 60 * 1000),
+        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS),
       };
 
       const validatedData = insertLegalCaseSchema.parse(transformedData);
@@ -2238,7 +2229,7 @@ export async function registerRoutes(
       // the check is skipped entirely (fail-safe fallback to UUID-as-token security).
       const recordedOwner = guidanceSessionOwners.get(sessionId);
       if (recordedOwner && req.sessionID && req.sessionID !== recordedOwner) {
-        opsLog('security', `Guidance session ownership mismatch (in-memory): ${sessionId.slice(0, 8)}…`);
+        opsLog('security', 'Guidance session ownership mismatch');
         return res.status(403).json({ success: false, code: 'SESSION_EXPIRED', error: 'Your session has expired.' });
       }
 
@@ -2380,7 +2371,7 @@ export async function registerRoutes(
         userAgent: req.headers['user-agent'] || null,
       });
       
-      opsLog('privacy', `Consent recorded: ${consentType} v${consentVersion} - ${granted ? 'granted' : 'denied'}`);
+      opsLog('privacy', 'Consent recorded');
       
       res.json({ success: true, recorded: true });
     } catch (error) {
@@ -3613,81 +3604,10 @@ export async function registerRoutes(
     }
   );
 
-  // ============================================================================
-  // DOCUMENT Q&A — Conversational follow-up on summarized documents
-  // ============================================================================
-
-  /**
-   * Document Q&A endpoint.
-   * The client holds the PII-redacted extracted text in session state and sends
-   * it back with each question. Nothing is stored server-side.
-   *
-   * Abuse protections:
-   * - requireServiceBudget: daily dollar cap (same pool as summarizer)
-   * - aiRateLimiter: 10 req / 15 min per IP (shared with other AI endpoints)
-   * - aiDailyLimiter: 20 AI requests / day per IP (shared budget)
-   * - docChatRateLimiter: 30 chat messages / 15 min per IP (chat-specific)
-   * - Hard limits on question length (600 chars) and history turns (8 pairs)
-   * - extractedText server-side cap at 80k chars regardless of what client sends
-   * - Input sanitized via z.string().max() + server-side trim
-   */
-  app.post(
-    '/api/document-summary/chat',
-    // 10 KB matches the shared Claude prompt-smuggling boundary for chat context.
-    aiBodySizeLimit(TEN_KB),
-    requireServiceBudget('document-summarizer'),
-    aiRateLimiter,
-    aiDailyLimiter,
-    docChatRateLimiter,
-    requireCaptcha,  // H-3: prevent automated abuse of this general-purpose AI text endpoint
-    async (req: Request, res: Response) => {
-      try {
-        const bodySchema = z.object({
-          question: z.string().min(1).max(600),
-          extractedText: z.string().min(50).max(85_000),
-          conversationHistory: z.array(
-            z.object({
-              role: z.enum(['user', 'assistant']),
-              content: z.string().max(4000),
-            })
-          ).max(16),
-          documentType: z.string().max(50).default('general'),
-          language: z.enum(['en', 'es', 'zh']).default('en'),
-        });
-
-        const parseResult = bodySchema.safeParse(req.body);
-        if (!parseResult.success) {
-          return res.status(400).json({
-            success: false,
-            error: 'Invalid request: ' + parseResult.error.issues.map(i => i.message).join(', '),
-          });
-        }
-
-        const { question, extractedText: rawExtractedText, conversationHistory, documentType, language } = parseResult.data;
-
-        // H-3: Re-redact client-supplied extractedText before passing to AI.
-        // The client may not have sent back what the server returned — re-redacting
-        // server-side ensures PII cannot reach Claude via a crafted request.
-        const extractedText = redactDocumentPII(rawExtractedText);
-
-        const { answerDocumentQuestion } = await import('./services/document-summarizer');
-
-        const result = await answerDocumentQuestion({
-          extractedText,
-          question,
-          conversationHistory,
-          documentType,
-          language,
-        });
-
-        res.json({ success: true, ...result });
-      } catch (error) {
-        errLog('[DocumentQA] Error:', error);
-        const message = error instanceof Error ? error.message : 'Failed to answer question';
-        res.status(500).json({ success: false, error: message });
-      }
-    }
-  );
+  // Retired: the summarizer accepts documents and fixed summary types only.
+  app.post('/api/document-summary/chat', (_req, res) => {
+    res.status(410).json({ success: false, error: 'Document follow-up questions are no longer available.' });
+  });
 
   // ============================================================================
   // GUIDANCE FLAGS — Anonymous quality feedback (zero PII stored)

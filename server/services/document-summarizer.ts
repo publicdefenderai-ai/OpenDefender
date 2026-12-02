@@ -1,3 +1,5 @@
+import { ExpiringMap } from "../utils/expiring-map";
+import { redactText } from "./pii-redactor";
 /**
  * Document Summarization Service
  *
@@ -46,9 +48,6 @@ const SUPPORTED_TYPES = {
   'application/pdf': { ext: 'pdf', maxSize: 10 * 1024 * 1024 }, // 10MB
   'application/vnd.openxmlformats-officedocument.wordprocessingml.document': { ext: 'docx', maxSize: 10 * 1024 * 1024 },
   'text/plain': { ext: 'txt', maxSize: 1 * 1024 * 1024 }, // 1MB
-  'image/png': { ext: 'png', maxSize: MAX_VISION_IMAGE_BYTES },
-  'image/jpeg': { ext: 'jpg', maxSize: MAX_VISION_IMAGE_BYTES },
-  'image/webp': { ext: 'webp', maxSize: MAX_VISION_IMAGE_BYTES },
 };
 
 // Raw extraction is bounded before redaction; final prompt content is bounded
@@ -97,7 +96,7 @@ function documentTextPrefix(filename: string): string {
 }
 
 export function buildBoundedDocumentTextContent(redactedText: string, filename: string): Anthropic.Messages.TextBlockParam[] {
-  const promptFilename = truncateUtf8(filename, MAX_PROMPT_FILENAME_BYTES);
+  const promptFilename = 'uploaded-document';
   const prefix = documentTextPrefix(promptFilename);
   const availableTextBytes = MAX_CLAUDE_USER_CONTENT_BYTES - textBytes(prefix);
   if (availableTextBytes < 1) {
@@ -114,15 +113,7 @@ export function buildBoundedVisionContent(
   mimeType: 'image/png' | 'image/jpeg' | 'image/webp' | 'image/gif',
   filename: string,
 ): Anthropic.Messages.ContentBlockParam[] {
-  const promptFilename = truncateUtf8(filename, MAX_PROMPT_FILENAME_BYTES);
-  const base64Data = file.toString('base64');
-  const text = `Please analyze this document image and provide a summary. The file is named "${promptFilename}". Extract all visible text and provide the structured analysis.`;
-  const content: Anthropic.Messages.ContentBlockParam[] = [
-    { type: 'image', source: { type: 'base64', media_type: mimeType, data: base64Data } },
-    { type: 'text', text },
-  ];
-  assertClaudeContentBudget(content);
-  return content;
+  throw new Error('Image uploads are temporarily unavailable pending local text extraction and redaction.');
 }
 
 export interface DocumentSummaryRequest {
@@ -187,7 +178,7 @@ export function validateFile(mimeType: string, size: number): SummaryError | nul
   if (!typeConfig) {
     return {
       code: 'UNSUPPORTED_TYPE',
-      message: `Unsupported file type: ${mimeType}. Supported types: PDF, DOCX, TXT, PNG, JPEG, WebP`
+      message: `Unsupported file type: ${mimeType}. Supported types: text-based PDF, DOCX, TXT. Image uploads are temporarily unavailable.`
     };
   }
 
@@ -260,40 +251,7 @@ async function extractText(file: Buffer, mimeType: string): Promise<{ text: stri
  *   in its output (defendant, plaintiff, judge, etc.), not by name.
  */
 export function redactDocumentPII(text: string): string {
-  let redacted = text;
-
-  // SSN (xxx-xx-xxxx and variants)
-  redacted = redacted.replace(/\b\d{3}[-.]?\d{2}[-.]?\d{4}\b/g, '[SSN REDACTED]');
-
-  // Phone numbers (US formats)
-  redacted = redacted.replace(/\b(\+?1[-.]?)?\(?\d{3}\)?[-.]?\d{3}[-.]?\d{4}\b/g, '[PHONE REDACTED]');
-
-  // Email addresses
-  redacted = redacted.replace(/\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b/g, '[EMAIL REDACTED]');
-
-  // Credit card numbers (13-16 digit groups with optional separators)
-  redacted = redacted.replace(/\b(?:\d{4}[-. ]?){3}\d{4}\b/g, '[CARD REDACTED]');
-
-  // Driver's license (1-2 alpha + 6-8 digits — basic cross-state pattern)
-  redacted = redacted.replace(/\b[A-Z]{1,2}\d{6,8}\b/gi, '[DL# REDACTED]');
-
-  // Street addresses — number + street name + street type
-  redacted = redacted.replace(
-    /\b\d{1,5}\s+(?:[A-Za-z0-9]+\s){1,4}(?:Street|St|Avenue|Ave|Boulevard|Blvd|Road|Rd|Lane|Ln|Drive|Dr|Court|Ct|Place|Pl|Way|Circle|Cir|Highway|Hwy|Parkway|Pkwy)\b\.?/gi,
-    '[ADDRESS REDACTED]'
-  );
-
-  // ZIP codes following city/state — only when preceded by a 2-letter state code
-  // (avoids false positives on case numbers and statute citations)
-  redacted = redacted.replace(/\b([A-Z]{2})\s+(\d{5}(?:-\d{4})?)\b/g, '$1 [ZIP REDACTED]');
-
-  // Dates of birth — labeled patterns (high precision, avoids redacting court dates)
-  redacted = redacted.replace(
-    /\b(?:Date\s+of\s+Birth|DOB|D\.O\.B\.?)\s*:?\s*\d{1,2}[\/\-]\d{1,2}[\/\-]\d{2,4}\b/gi,
-    '[DOB REDACTED]'
-  );
-
-  return redacted;
+  return redactText(text);
 }
 
 /**
@@ -467,7 +425,7 @@ export async function summarizeDocument(request: DocumentSummaryRequest): Promis
       recommendedActions: parsed.recommendedActions || [],
       documentType: parsed.documentType || 'Unknown Document Type',
       pageCount,
-      extractedText: redactedText || undefined,
+
       usageMetrics: {
         inputTokens: message.usage.input_tokens,
         outputTokens: message.usage.output_tokens,
@@ -516,140 +474,7 @@ export async function answerDocumentQuestion(params: {
   documentType: string;
   language: 'en' | 'es' | 'zh';
 }): Promise<DocumentQAResponse> {
-  if (!anthropic) {
-    throw new Error('Document Q&A service is not configured');
-  }
-
-  const { extractedText, question, conversationHistory, documentType, language } = params;
-
-  // Sanitize and bound all inputs
-  const sanitizedQuestion = question.slice(0, MAX_QA_QUESTION_LENGTH).trim();
-  if (!sanitizedQuestion) {
-    throw new Error('Question cannot be empty');
-  }
-
-  // Keep only the most recent N turns to stay within context budget
-  const limitedHistory = conversationHistory.slice(-(MAX_QA_HISTORY_TURNS * 2));
-
-  const langLabel = language === 'es' ? 'Spanish' : language === 'zh' ? 'Simplified Chinese (简体中文)' : 'English';
-  const safeDocumentType = truncateUtf8(documentType, 50);
-  const messages: Anthropic.Messages.MessageParam[] = [
-    ...limitedHistory,
-    { role: 'user', content: sanitizedQuestion },
-  ];
-
-  const systemPromptWithoutDocument = `You are a legal document assistant helping a user understand their document. The document content is provided below.
-
-DOCUMENT TYPE: ${safeDocumentType}
-RESPONSE LANGUAGE: ${langLabel}
-
-DOCUMENT TEXT:
-
-Your role:
-- Answer questions about THIS specific document only, using the text above as your sole source
-- When quoting the document, use the exact words from it; do not paraphrase quotes
-- Use plain language (6th–8th grade reading level) in your answers
-- Be clear about what the document says versus general legal information
-- If the answer is not in the document, say so directly
-- NEVER provide legal advice, predict outcomes, or recommend specific courses of action
-- Always recommend consulting a licensed attorney for legal decisions
-
-Respond in JSON format only:
-{
-  "answer": "your plain-language answer here",
-  "citations": [
-    { "quote": "exact text from the document", "context": "brief explanation of why this is relevant" }
-  ]
-}
-
-If there are no relevant quotable passages, return an empty citations array.`;
-  const messageBytes = messages.reduce(
-    (bytes, item) => bytes + (typeof item.content === 'string' ? textBytes(item.content) : 0),
-    0,
-  );
-  const remainingDocumentBytes = MAX_CLAUDE_USER_CONTENT_BYTES - textBytes(systemPromptWithoutDocument) - messageBytes;
-  const truncatedText = truncateUtf8(redactDocumentPII(extractedText), Math.max(0, remainingDocumentBytes));
-  if (!truncatedText || truncatedText.trim().length < 50) {
-    throw new Error('Document text is too short to answer questions within the 10 KB AI prompt limit.');
-  }
-
-  const systemPrompt = `You are a legal document assistant helping a user understand their document. The document content is provided below.
-
-DOCUMENT TYPE: ${safeDocumentType}
-RESPONSE LANGUAGE: ${langLabel}
-
-DOCUMENT TEXT:
-${truncatedText}
-
-Your role:
-- Answer questions about THIS specific document only, using the text above as your sole source
-- When quoting the document, use the exact words from it; do not paraphrase quotes
-- Use plain language (6th–8th grade reading level) in your answers
-- Be clear about what the document says versus general legal information
-- If the answer is not in the document, say so directly
-- NEVER provide legal advice, predict outcomes, or recommend specific courses of action
-- Always recommend consulting a licensed attorney for legal decisions
-
-Respond in JSON format only:
-{
-  "answer": "your plain-language answer here",
-  "citations": [
-    { "quote": "exact text from the document", "context": "brief explanation of why this is relevant" }
-  ]
-}
-
-If there are no relevant quotable passages, return an empty citations array.`;
-  if (textBytes(systemPrompt) + messageBytes > MAX_CLAUDE_USER_CONTENT_BYTES) {
-    throw new Error('Document Q&A content exceeds the 10 KB AI prompt limit.');
-  }
-
-  devLog('doc-qa', `Q&A question (${sanitizedQuestion.length} chars), history turns: ${limitedHistory.length / 2}`);
-
-  const message = await anthropic.messages.create({
-    model: CLAUDE_MODEL,
-    max_tokens: 1024,
-    temperature: 0.1,
-    system: [{ type: 'text' as const, text: systemPrompt, cache_control: { type: 'ephemeral' as const } }],
-    messages,
-  });
-
-  const textContent = message.content.find(b => b.type === 'text');
-  if (!textContent || textContent.type !== 'text') {
-    throw new Error('No response received from AI');
-  }
-
-  // Parse structured JSON response
-  let parsed: DocumentQAResponse;
-  try {
-    const responseText = textContent.text;
-    const markdownMatch = responseText.match(/```(?:json)?\s*([\s\S]*?)\s*```/);
-    let jsonText: string;
-    if (markdownMatch) {
-      jsonText = markdownMatch[1].trim();
-    } else {
-      const jsonStart = responseText.indexOf('{');
-      const jsonEnd = responseText.lastIndexOf('}');
-      jsonText = jsonStart !== -1 && jsonEnd > jsonStart
-        ? responseText.slice(jsonStart, jsonEnd + 1)
-        : responseText;
-    }
-    const raw = JSON.parse(jsonText);
-    parsed = {
-      answer: typeof raw.answer === 'string' ? raw.answer : textContent.text,
-      citations: Array.isArray(raw.citations) ? raw.citations : [],
-    };
-  } catch {
-    parsed = { answer: textContent.text, citations: [] };
-  }
-
-  // Record cost (awaited — unawaited drops cost on crash)
-  const inputCost = (message.usage.input_tokens / 1_000_000) * 3.0;
-  const outputCost = (message.usage.output_tokens / 1_000_000) * 15.0;
-  await recordAICost(inputCost + outputCost, 'document-summarizer');
-
-  opsLog('doc-qa', `Answered: tokens=${message.usage.input_tokens}+${message.usage.output_tokens}`);
-
-  return parsed;
+  throw new Error('Document follow-up questions are no longer available.');
 }
 
 /**
@@ -677,7 +502,7 @@ const BATCH_CACHE_READ_PER_MTOKEN = 0.15;   // vs $0.30 standard
 
 /**
  * In-memory registry of submitted batch jobs.
- * Stores only metadata (filenames, page counts) — not document content.
+ * Stores temporary metadata, not document content; bindings expire after six hours.
  * Anthropic stores batch results for 29 days, so results are retrievable
  * by batch ID even after a server restart (filenames will be unavailable).
  */
@@ -688,15 +513,10 @@ interface BatchJobMetadata {
   resultsRecorded: boolean;
 }
 
-const batchRegistry = new Map<string, BatchJobMetadata>();
+const batchRegistry = new ExpiringMap<string, BatchJobMetadata>();
 
 // Purge registry entries older than 25 hours every 30 minutes
-setInterval(() => {
-  const cutoff = Date.now() - 25 * 60 * 60 * 1000;
-  for (const [id, job] of Array.from(batchRegistry.entries())) {
-    if (job.createdAt < cutoff) batchRegistry.delete(id);
-  }
-}, 30 * 60 * 1000);
+
 
 export interface BatchDocumentItem {
   file: Buffer;
@@ -800,7 +620,7 @@ export async function createSummaryBatch(documents: BatchDocumentItem[]): Promis
       }
     }
 
-    filenames.push(filename);
+    filenames.push(`Document ${i + 1}`);
     pageCounts.push(pageCount);
 
     batchRequests.push({
@@ -831,7 +651,7 @@ export async function createSummaryBatch(documents: BatchDocumentItem[]): Promis
   });
 
   devLog('batch-summarizer', `Created batch ${batch.id} with ${documents.length} documents`);
-  opsLog('batch-summarizer', `Batch submitted: id=${batch.id}, docs=${documents.length}`);
+  opsLog('batch-summarizer', `Batch submitted: docs=${documents.length}`);
 
   return {
     batchId: batch.id,
@@ -938,7 +758,7 @@ export async function getSummaryBatchStatus(batchId: string): Promise<BatchStatu
   if (metadata && !metadata.resultsRecorded && totalCost > 0) {
     recordAICost(totalCost, 'document-summarizer');
     metadata.resultsRecorded = true;
-    opsLog('batch-summarizer', `Batch ${batchId} complete: $${totalCost.toFixed(4)} (batch pricing, ~50% saving vs sync)`);
+    opsLog('batch-summarizer', `Batch complete: $${totalCost.toFixed(4)}`);
   }
 
   const results = Array.from(resultMap.values()).sort((a, b) => a.index - b.index);

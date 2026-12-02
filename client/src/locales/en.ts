@@ -5558,7 +5558,7 @@ export default {
       },
       "supportedFiles": {
         "title": "What You Can Upload",
-        "description": "We support PDF, DOCX, TXT, PNG, and JPEG files within the limits shown in the upload tool. Remove unnecessary personal information before uploading."
+        "description": "We support text-based PDF, DOCX and TXT files within the limits shown in the upload tool. Image uploads are temporarily unavailable. Remove unnecessary personal information before uploading."
       },
       "tool": {
         "title": "Document Summarizer",
@@ -5581,7 +5581,7 @@ export default {
         "dropHere": "Drop your file here",
         "release": "Release to upload",
         "clickOrDrag": "Click to upload or drag and drop",
-        "fileTypes": "PDF, DOCX, TXT, or images (PNG, JPEG) up to 10 MB",
+        "fileTypes": "Text-based PDF or DOCX up to 10 MB; TXT up to 1 MB. Image uploads are temporarily unavailable.",
         "documentType": "Document Type (helps improve summary accuracy)",
         "documentTypes": {
           "contract": "Contract/Agreement",

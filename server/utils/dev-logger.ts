@@ -37,10 +37,8 @@ export function opsLog(category: string, message: string): void {
 /**
  * Error logging - always logs, critical for debugging
  */
-export function errLog(message: string, error?: unknown): void {
-  if (error) {
-    console.error(`[ERROR] ${message}`, error);
-  } else {
-    console.error(`[ERROR] ${message}`);
-  }
+export function errLog(message: string, _error?: unknown): void {
+  // Error messages, stacks and SDK bodies may contain prompts or generated text.
+  // Callers supply a static operation label; the exception itself is never logged.
+  console.error(`[ERROR] ${message}`);
 }

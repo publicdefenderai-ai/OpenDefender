@@ -119,6 +119,7 @@ for (const language of ['en', 'es', 'zh']) for (const theme of ['light', 'dark']
     await setup(page, language, theme);
     await page.setViewportSize({ width: 320, height: 844 });
     await page.addInitScript(() => sessionStorage.setItem('open-defender:case-guidance-recovery', JSON.stringify({
+    expiresAt: Date.now() + 6 * 60 * 60 * 1000,
       pendingGuidanceData: { jurisdiction: 'OR', charges: [], chargesUnknown: true, caseStage: 'pretrial', custodyStatus: 'released', hasAttorney: false, guidanceMode: 'ai' },
       guidanceTimedOut: true, guidanceRecoveryError: false, guidanceRecoveryOffline: false, reviewingTimedOutAnswers: false,
     })));
