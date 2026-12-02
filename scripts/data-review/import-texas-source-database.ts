@@ -1,3 +1,4 @@
+import { selectTexasEnactmentDocument } from "../../server/data/texas-enactment-document";
 import { compactTexasManifest } from "../../server/data/texas-manifest-format";
 /**
  * Import and verify the complete Texas catalog against the Texas Legislative
@@ -180,7 +181,7 @@ export async function main(): Promise<void> {
         sourceUrl,
         importedAt,
       );
-      if (document) documents.push(document);
+      if (document) documents.push(reference.enactment === undefined ? document : selectTexasEnactmentDocument(document, reference.enactment));
     }
     const record = buildTexasManifestRecord(
       charge,

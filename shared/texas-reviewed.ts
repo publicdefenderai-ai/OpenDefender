@@ -1,3 +1,4 @@
+import { texasEnactmentReader, type TexasEnactmentIdentity } from "./texas-enactment-identity";
 import commitmentCustody from "./texas-commitment-custody.json";
 import escapeCustody from "./texas-escape-custody.json";
 import organizedRetail from "./texas-organized-retail.json";
@@ -46,7 +47,9 @@ export { texasDwiUrl as texasReviewedUrl } from "./texas-dwi";
 
 const labels: Record<string, string> = { ED: "Educ.", BC: "Bus. & Com.", LG: "Loc. Gov’t", PW: "Parks & Wild.", CP: "Civ. Prac. & Rem.", TX: "Tax", FI: "Fin.", UT: "Util.", OC: "Occ.", GV: "Gov’t", IN: "Ins.", HS: "Health & Safety", HR: "Hum. Res.", PE: "Penal", TN: "Transp.", FA: "Fam.", AL: "Alco. Bev." };
 
-export function texasReviewedCitation(ref: { code: string; section: string; subdivision?: string | null }) {
+export function texasReviewedCitation(ref: { code: string; section: string; subdivision?: string | null; enactment?: TexasEnactmentIdentity }) {
+  const reader = texasEnactmentReader(ref);
+  if (reader) return `${reader.label}; subdivision ${ref.subdivision ?? "whole section"}`;
   if (ref.code === "CR") return `Tex. Code Crim. Proc. art. ${ref.section}${ref.subdivision ?? ""}`;
   if (!labels[ref.code]) throw new Error(`Unsupported reviewed Texas code ${ref.code}`);
   return `Tex. ${labels[ref.code]} Code § ${ref.section}${ref.subdivision ?? ""}`;
