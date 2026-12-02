@@ -2,7 +2,9 @@
 
 This tool consolidates the merged New York research packets into **one read-only acquisition/comparison step**. It does not make New York content publication-ready, replace the API-only runtime authority path, renew receipts or change eligibility. The runtime placeholder holds and all legal-source holds remain unchanged.
 
-At base `6fcc85d72c97803d0e70e45cb70a0dbf72f12720`, the dry inventory replays **seven packets**, containing **101 research mappings and 35 held applications**, against **83 unique statutory keys**. There are 83 retained text versions and no same-key content conflicts at this revision. These are research counts, not live choices or 101 distinct statutory offenses. Publication-ready count is always zero for this prerequisite tool.
+The current dry inventory replays **nine research packets: 115 mappings, 13 consequence statements and 35 recorded held applications**, against **92 unique statutory keys**. It also replays the property ownership dependency profile and five qualification profiles. There are 92 retained versions and no same-key content conflicts in this revision. These are research counts, not live choices or 115 distinct offenses. Publication-ready count remains zero.
+
+The five qualification profiles carry exact informational copy (including claim-of-right and optional intent-inference limits), the narrow 2019 misdemeanor imprisonment chronology, and all three merged property/trespass instruction packets. Each qualification attaches to its existing ID and section with its subdivision/application intact. Three supplemental qualification holds, two camp applications and the railroad-purpose gloss, are displayed separately from the original 35 recorded held applications. Neither set is erased or represented as three new charges. Registration's 13 consequence statements are identified as supplied research; application review and product integration remain pending.
 
 ## What it does
 
@@ -23,7 +25,7 @@ node scripts/data-review/new-york-readiness/review.mjs --inventory
 
 This prints a derived inventory. There is no manually maintained frozen count file to update for each batch. Future research packets must expose the existing replay contract; malformed or mismatched artifacts stop the inventory.
 
-The pending property-hold follow-up (#311) is **not included** at this base. After that PR is reviewed and merged, discovery will include its exact packet and additional source keys. Its prior-hold disposition links are displayed alongside the original frozen holds rather than erasing history. `heldApplications` counts recorded hold applications, not distinct charges or an automatically reduced unresolved total; inspect the follow-up dispositions to distinguish later research work. A temporary check using the actual #311 folder produced eight packets, 115 mappings, 85 unique keys and four linked prior-hold follow-ups; that folder was removed afterward and is not bundled into this PR. Before acquisition, pin that chosen revision and review the newly derived scope. Do not combine evidence from different revisions under the old inventory hash.
+The property-hold follow-up is included by discovery. Its prior-hold dispositions remain displayed alongside the original frozen holds rather than erasing history. `heldApplications` counts recorded applications, not distinct charges or an automatically reduced unresolved total. Source versions and original acquisition times are reused unchanged. Before acquisition, pin the chosen revision and review its derived scope; an older comparison inventory hash does not cover newly integrated qualification artifacts.
 
 ## Candidate acquisition in an approved environment
 
@@ -48,11 +50,11 @@ An API match only addresses the source-comparison step. Each row remains blocked
 Specific remaining issues must stay visible:
 
 - Specialized assault dependencies and statutory defenses; institutional sexual-consent applications; contempt speech/jury-procedure limits; religious-corporation qualification; and the duplicate-number property/persistent-offender question.
-- Sexual-misconduct consequences: retained **Correction Law 168-A(2)(a)(i) explicitly includes 130.20 convictions and attempts**. The inventory binds that retained definition as evidence for an unresolved registration prerequisite. It does not decide duration, risk classification, duties, exemptions or historical applicability. A successful API comparison cannot remove this requirement.
-- First-pass directive `urgentActions` still need supported informational wording before product publication. No instruction to take a particular legal action is approved by a matching statute hash.
+- Sexual-misconduct consequences: retained **Correction Law 168-A(2)(a)(i) explicitly includes 130.20 convictions and attempts**. The inventory binds that retained definition as evidence for an unresolved registration prerequisite. The separate registration packet supplies bounded duration, risk, duty and exemption research; its stated limits, historical applicability and product integration still require review. A successful API comparison cannot remove this requirement.
+- First-pass informational replacement copy is now replayed and attached, including the qualified claim-of-right defense and optional intent inference. Language review and replacing the complete runtime `urgentActions` arrays remain pending. No instruction to take a particular legal action is approved by a matching statute hash.
 - The three New York placeholder identities remain withheld; no automatic substitution, identity approval or full-state accuracy claim follows from this tool.
 
-The practical next milestone is a **bounded first publication scope** with these prerequisites resolved and unsupported branches expressly excluded. Completing the selected benchmark's section coverage is not a reason to expand indefinitely or to mark all subdivisions ready.
+The next milestone is completing the applicable prerequisites and product integration for each reviewed family. A partial release does not remove any remaining state scope; unsupported branches and unresolved applications remain explicitly tracked.
 
 ## Replit handoff after this PR is approved
 
@@ -68,7 +70,7 @@ npm run check
 node scripts/data-review/new-york-readiness/review.mjs --inventory
 ```
 
-15 focused fixture tests passed; TypeScript exited 0 and the dry inventory completed without API access. Fixture tests cover deduplication, conflicting retained versions, whitespace-only comparison, exact API identities, credential redaction/echo rejection, response limits, directory/symlink boundaries, no-key handling and no completed artifacts on failure. Fixtures do not establish actual API access or live production accuracy.
+Original collector validation: 15 focused fixture tests passed; TypeScript exited 0 and the dry inventory completed without API access. Fixture tests cover deduplication, conflicting retained versions, whitespace-only comparison, exact API identities, credential redaction/echo rejection, response limits, directory/symlink boundaries, no-key handling and no completed artifacts on failure. Fixtures do not establish actual API access or live production accuracy.
 
 ## Bounded first-publication prerequisite view
 
@@ -79,21 +81,30 @@ node scripts/data-review/new-york-readiness/review.mjs --first-publication-inven
 node scripts/data-review/new-york-readiness/review.mjs --collect-first-publication /tmp/ny-first-candidate-UNIQUE
 ```
 
-At base `af46cd06b0e4554b792a019e381196a32729dc75`, this view compares **16 unique statutory keys for four existing identities**. It retains every text version and occurrence of those keys from the full research inventory; conflicts are not hidden by choosing the first-pass version. The broader packet list remains provenance context, not four-identity publication coverage. Publication-ready count remains zero. No actual API collection was performed locally.
+The bounded view compares **17 unique statutory keys for four existing identities**, including the ownership definition added in the prerequisite branch. It retains every text version and occurrence of those keys from the full research inventory; conflicts are not hidden by choosing the first-pass version. The broader packet list remains provenance context, not four-identity publication coverage. Publication-ready count remains zero. No actual API collection was performed locally.
 
-| Identity | Proposed bounded integration scope | Still excluded or unresolved |
+| Identity | Research supplied | Still unresolved |
 |---|---|---|
 | `ny-petit-larceny` | §155.25 with applicable definitions and judicially qualified claim of right | Theory-specific application/instructions, higher-degree selection, applicable chronology and common integration requirements |
 | `ny-criminal-possession-of-stolen-property` | §165.40 knowledge and either intent, with optional §165.55(1) intent inference | Other presumptions, higher-degree selection, applicable chronology and common integration requirements |
-| `ny-vandalism` | §145.00(1), (3), (4) | (2); the existing broad parent candidate must not be installed wholesale |
-| `ny-trespass-after-warning` | §140.10(a) | (b)–(g); broad parent must not be installed wholesale; citation/identity reconciliation still required |
+| `ny-vandalism` | §145.00(1)–(4), including abandoned-building certification qualification | Applicable chronology, certification facts, translation review and product integration; parent cannot be installed wholesale |
+| `ny-trespass-after-warning` | §140.10(a)–(g) with distinct school, camp, housing and railroad applications | Camp instruction/regulatory applicability, railroad-purpose gloss, chronology, identity/citation reconciliation and product integration |
 
-This is an integration proposal, not permission to narrow a live charge silently or reuse a saved legacy selection. Product scope, labels, precise explanations and reselection behavior must be reviewed together. PR332 and PR334 have merged into main, but their evidence is not incorporated into this bounded view. When run on a revision containing their paths, this view reports them as present but unincorporated until explicitly reviewed into the bounded scope. Their absence on this PR’s earlier base is reported separately; neither presence nor merge status clears a hold. The separate unresolved railroad gloss and camp instruction/regulation questions cannot disappear through file discovery.
+This is research accounting, not product scope approval, permission to narrow a live charge silently, or authorization to reuse a saved legacy selection. Product labels, precise explanations and reselection behavior must be reviewed together. PR332 and PR334 are now actually replayed and incorporated into both full and bounded accounting. Their camp and railroad qualifications remain held; merge status does not clear them. Original packet requirements remain as historical scoped context alongside the newer qualifications, not as a claim that later work never happened.
 
-The bounded view's `holds` array contains no separate held-alternative rows; excluded subdivisions and unresolved publication prerequisites are expressly retained in each record and the prerequisite block. This does not remove any existing hold. The 2019 chronology establishes the imprisonment amendment chain, not all offense or dependency dates. Source API equality does not establish legal applicability, translation quality, or live availability.
+The bounded view's `holds` array contains no separate held-alternative rows; subdivision qualifications and unresolved publication prerequisites are expressly retained in records, `qualificationHolds` and the prerequisite block. This does not remove any existing hold. The 2019 chronology establishes the imprisonment amendment chain, not all offense or dependency dates. Source API equality does not establish legal applicability, translation quality, or live availability.
 
 ### Exact next handoff
 
 After review, pin the approved commit and run `--first-publication-inventory`. If an already approved Senate API environment exists, run `--collect-first-publication` once to a new external directory and return its three files with exact inventory hash, exit code and actual differences. The existing collector's credential redaction, source identity checks, output restrictions, timeouts and no-retry policy apply unchanged. Do not repeat the full-state acquisition merely to answer this four-identity question. If access is unavailable, report that single blocker without seeking credentials in chat or changing production settings.
 
 Once the comparison is reviewed, the next work is a separate, bounded product-integration draft with language review and selector, restored-screen, print and PDF tests. No importer, receipt issuance, activation, database operation or publication is authorized by these commands. Neither draft research availability nor successful API comparison is a live restoration count.
+
+
+## Qualification integration validation and delivery
+
+This integration is stacked on the property ownership prerequisite (#341); that dependency must merge first. It introduces no new statutory acquisitions, offense records, runtime content or receipt changes. Five existing qualification packets are replayed and their exact artifact hashes recorded. Every referenced retained statute version and excerpt span must match the full comparison sources. The full inventory remains the default; the four-ID view is only an optional acquisition checkpoint and does not define completed statewide scope.
+
+Preparation began December 1, 2026 Pacific. Review-ready time is recorded by the draft PR; subsequent review, integration and live dates are not yet known. Reuse: all 92 distinct source versions already exist in the parent inventory; five previously prepared qualification profiles are integrated without reacquisition. No new independent offense mapping is claimed.
+
+Validation for this integration: 35 tests across four files passed; typecheck passed. Both full and bounded offline inventories completed. Tests independently enumerate all four mischief and seven trespass subdivisions, retain the separate camp applications and railroad hold, preserve the qualified burden/inference language and narrow chronology, and reject missing or replaced statute versions and shifted evidence spans. No API key or live source comparison was used, and no browser or production verification is claimed.
