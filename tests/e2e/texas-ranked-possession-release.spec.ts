@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(717);
+  expect(charges).toHaveLength(775);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -353,5 +353,35 @@ test("Texas railroad scopes retain exact injury, loss and labor-right boundaries
  expect(charges.find(c=>c.id==="tx-pc-28-07-projectile-injury")?.maxPenalty).toMatch(/^Third-degree/);
  expect(charges.find(c=>c.id==="tx-pc-28-07-obstruct-100-750")?.maxPenalty).toMatch(/^Class B/);
  expect(charges.find(c=>c.id==="tx-pc-28-07-derail-300000-plus")?.description).toContain("MOVES ON TRACKS");
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+});
+
+test("Texas theft instruments retain intended-grade and coin-machine boundaries",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-theft-instruments.json","utf8"));expect(batch).toHaveLength(18);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-16-01-possess-intended-sj")?.maxPenalty).toMatch(/^Class A/);
+ expect(charges.find(c=>c.id==="tx-pc-16-01-sell")?.maxPenalty).toMatch(/^State jail/);
+ expect(charges.find(c=>c.id==="tx-pc-31-15-possess")?.description).toContain("WITH INTENT TO USE THE INSTRUMENT TO COMMIT THEFT");
+ expect(charges.find(c=>c.id==="tx-pc-30-03-coin-machine")?.maxPenalty).toContain("minimum confinement to 180 days");
+ expect(charges.some(c=>c.id==="tx-pc-16-01-possess-intended-c")).toBe(false);
+});
+
+test("Texas organized retail scopes retain concert, repetition, value and presumption boundaries",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-organized-retail.json","utf8"));expect(batch).toHaveLength(24);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-31-16-concert-under100")?.maxPenalty).toMatch(/^Class B/);
+ expect(charges.find(c=>c.id==="tx-pc-31-16-repeated-150000-plus")?.maxPenalty).toMatch(/^First-degree/);
+ expect(charges.find(c=>c.id==="tx-pc-31-16-benefit-750-2500")?.description).toContain("COMMITTED BY ANOTHER PERSON");
+ expect(charges.find(c=>c.id==="tx-pc-31-16-overwhelm-100-750")?.description).toContain("permits, but does not require");
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+});
+
+test("Texas escape scopes distinguish actual custody, facilitation and implements",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-escape-custody.json","utf8"));expect(batch).toHaveLength(16);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-38-06-ordinary")?.maxPenalty).toMatch(/^Class A/);
+ expect(charges.find(c=>c.id==="tx-pc-38-07-employee-secure-felony-confinement")?.description).toContain("AFTER CONVICTION OF A FELONY");
+ expect(charges.find(c=>c.id==="tx-pc-38-09-provide-deadly-weapon")?.description).toContain("person in custody OR an inmate");
+ expect(charges.find(c=>c.id==="tx-pc-38-09-introduce-ordinary")?.description).toContain("Introduction into a correctional facility and provision to an inmate are separate");
  expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
 });

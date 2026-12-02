@@ -1,0 +1,88 @@
+[
+  {
+    "section": "145.00(2)",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(2).pdf",
+    "accessedAt": "2026-12-01T06:07:10Z",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "rawDocumentSha256": null,
+    "normalization": "PDF line breaks joined; footnote markers and page furniture excluded. Excerpts only, not complete document acquisition; printed applicability dates are not independently verified chronology.",
+    "excerpts": [
+      {
+        "id": "certification",
+        "page": 1,
+        "text": "ABANDONED BUILDING means a dwelling, which has been certified by the municipality as being abandoned.",
+        "excerptSha256": "bbea489691ebd5c2af8c7df8f0848dae68890e573539bf2595f828ef0f1ef124"
+      },
+      {
+        "id": "destruction",
+        "page": 1,
+        "text": "DESTRUCTION OF AN ABANDONED BUILDING occurs when a person intentionally removes or damages any fixture or part of the structure of an abandoned building.",
+        "excerptSha256": "98be73313b24a598cf0d6d578668d6f79274cdfd0b6b642d2c0a75f6a6788438"
+      },
+      {
+        "id": "intent",
+        "page": 1,
+        "text": "Intent means conscious objective or purpose. Thus a person INTENTIONALLY participates in the destruction of an abandoned building when his or her conscious objective or purpose is to participate in the destruction of an abandoned building.",
+        "excerptSha256": "69b2638ddca18120dc112cbc7aa21ef18ed6ab0ce63d0ff0845fff8aa0657eb0"
+      }
+    ]
+  },
+  {
+    "section": "140.10(e)",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(e).pdf",
+    "accessedAt": "2026-12-01T06:07:10Z",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "rawDocumentSha256": null,
+    "normalization": "PDF line breaks joined; footnote markers and page furniture excluded. Excerpts only, not complete document acquisition; printed applicability dates are not independently verified chronology.",
+    "excerpts": [
+      {
+        "id": "knowledge",
+        "page": 2,
+        "text": "A person KNOWINGLY enters [remains] unlawfully in a building, which is used as a public housing project, in violation of conspicuously posted rules or regulations governing entry and use thereof, when that person is aware that he or she is entering [remaining] in such building without license or privilege to do so and in violation of such rules or regulations.",
+        "excerptSha256": "8bc35a91e948f059f38708e23da5050abcf713898a4e0ecae072a53d5c9933b9"
+      }
+    ]
+  },
+  {
+    "section": "140.10(f)",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(f).pdf",
+    "accessedAt": "2026-12-01T06:07:10Z",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "rawDocumentSha256": null,
+    "normalization": "PDF line breaks joined; footnote markers and page furniture excluded. Excerpts only, not complete document acquisition; printed applicability dates are not independently verified chronology.",
+    "excerpts": [
+      {
+        "id": "request",
+        "page": 1,
+        "text": "Under our law, a person is guilty of Criminal Trespass in the Third Degree when that person knowingly enters [remains] unlawfully in a building, which is used as a public housing project, and when that person does so in violation of a personally communicated request to leave the premises from a housing police officer or other person in charge thereof.",
+        "excerptSha256": "536ca000dbf5c4e99e2728306f1c15cb5a731f0d14c70c2776aec40486d94263"
+      }
+    ]
+  },
+  {
+    "section": "140.10(g)",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(g).pdf",
+    "accessedAt": "2026-12-01T06:07:10Z",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "rawDocumentSha256": null,
+    "normalization": "PDF line breaks joined; footnote markers and page furniture excluded. Excerpts only, not complete document acquisition; printed applicability dates are not independently verified chronology.",
+    "excerpts": [
+      {
+        "id": "zone",
+        "page": 1,
+        "text": "Under our law, a person is guilty of Criminal Trespass in the Third Degree when that person knowingly enters [or remains] unlawfully upon real property, where the property consists of a right-of-way or yard of a railroad or rapid transit railroad which has been designated and conspicuously posted as a no-trespass railroad zone.",
+        "excerptSha256": "b8c4e4a6aee7dd977e7955933ce61ddc773fdca56c615a196467266cb6ee1f6c"
+      },
+      {
+        "id": "unresolved-gloss",
+        "page": "1–2",
+        "text": "Under our law, a person enters [remains on] real property without license or privilege, when such person does so without permission from someone authorized to issue such permission, or without a legitimate reason or a purpose relating to the operation of the railroad or rapid transit railroad.",
+        "excerptSha256": "e0a8a0a51d175a66f84ab9b837bde90614ad8c9ffa9aa7b01c45781fc4179359"
+      }
+    ]
+  }
+]

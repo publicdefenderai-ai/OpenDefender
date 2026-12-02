@@ -69,3 +69,31 @@ node scripts/data-review/new-york-readiness/review.mjs --inventory
 ```
 
 15 focused fixture tests passed; TypeScript exited 0 and the dry inventory completed without API access. Fixture tests cover deduplication, conflicting retained versions, whitespace-only comparison, exact API identities, credential redaction/echo rejection, response limits, directory/symlink boundaries, no-key handling and no completed artifacts on failure. Fixtures do not establish actual API access or live production accuracy.
+
+## Bounded first-publication prerequisite view
+
+The same collector now supports a four-identity view. It replays the first-pass candidate, informational-copy qualifications, misdemeanor imprisonment chronology and merged mischief/trespass instructions before generating an inventory. Each evidence/copy/enactment/instruction artifact and replay module has its actual file hash recorded. Presence or successful replay does not clear legal review.
+
+```
+node scripts/data-review/new-york-readiness/review.mjs --first-publication-inventory
+node scripts/data-review/new-york-readiness/review.mjs --collect-first-publication /tmp/ny-first-candidate-UNIQUE
+```
+
+At base `af46cd06b0e4554b792a019e381196a32729dc75`, this view compares **16 unique statutory keys for four existing identities**. It retains every text version and occurrence of those keys from the full research inventory; conflicts are not hidden by choosing the first-pass version. The broader packet list remains provenance context, not four-identity publication coverage. Publication-ready count remains zero. No actual API collection was performed locally.
+
+| Identity | Proposed bounded integration scope | Still excluded or unresolved |
+|---|---|---|
+| `ny-petit-larceny` | §155.25 with applicable definitions and judicially qualified claim of right | Theory-specific application/instructions, higher-degree selection, applicable chronology and common integration requirements |
+| `ny-criminal-possession-of-stolen-property` | §165.40 knowledge and either intent, with optional §165.55(1) intent inference | Other presumptions, higher-degree selection, applicable chronology and common integration requirements |
+| `ny-vandalism` | §145.00(1), (3), (4) | (2); the existing broad parent candidate must not be installed wholesale |
+| `ny-trespass-after-warning` | §140.10(a) | (b)–(g); broad parent must not be installed wholesale; citation/identity reconciliation still required |
+
+This is an integration proposal, not permission to narrow a live charge silently or reuse a saved legacy selection. Product scope, labels, precise explanations and reselection behavior must be reviewed together. PR332 and PR334 have merged into main, but their evidence is not incorporated into this bounded view. When run on a revision containing their paths, this view reports them as present but unincorporated until explicitly reviewed into the bounded scope. Their absence on this PR’s earlier base is reported separately; neither presence nor merge status clears a hold. The separate unresolved railroad gloss and camp instruction/regulation questions cannot disappear through file discovery.
+
+The bounded view's `holds` array contains no separate held-alternative rows; excluded subdivisions and unresolved publication prerequisites are expressly retained in each record and the prerequisite block. This does not remove any existing hold. The 2019 chronology establishes the imprisonment amendment chain, not all offense or dependency dates. Source API equality does not establish legal applicability, translation quality, or live availability.
+
+### Exact next handoff
+
+After review, pin the approved commit and run `--first-publication-inventory`. If an already approved Senate API environment exists, run `--collect-first-publication` once to a new external directory and return its three files with exact inventory hash, exit code and actual differences. The existing collector's credential redaction, source identity checks, output restrictions, timeouts and no-retry policy apply unchanged. Do not repeat the full-state acquisition merely to answer this four-identity question. If access is unavailable, report that single blocker without seeking credentials in chat or changing production settings.
+
+Once the comparison is reviewed, the next work is a separate, bounded product-integration draft with language review and selector, restored-screen, print and PDF tests. No importer, receipt issuance, activation, database operation or publication is authorized by these commands. Neither draft research availability nor successful API comparison is a live restoration count.

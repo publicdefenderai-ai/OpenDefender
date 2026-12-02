@@ -1,0 +1,2330 @@
+[
+  {
+    "id": "tx-pc-31-16-concert-under100",
+    "name": "Organized retail theft: concerted appropriation, less than $100",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.16(a)(1)",
+    "citation": "Tex. Penal Code § 31.16(a)(1)",
+    "conduct": "Acting in concert with ONE OR MORE OTHER PERSONS, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Section 31.16(d)(1) applies when TOTAL VALUE of property involved is less than $100. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-concert-100-750",
+    "name": "Organized retail theft: concerted appropriation, $100 to less than $750",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.16(a)(1)",
+    "citation": "Tex. Penal Code § 31.16(a)(1)",
+    "conduct": "Acting in concert with ONE OR MORE OTHER PERSONS, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Section 31.16(d)(2) applies when TOTAL VALUE of property involved is $100 to less than $750. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-concert-750-2500",
+    "name": "Organized retail theft: concerted appropriation, $750 to less than $2,500",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(1)",
+    "citation": "Tex. Penal Code § 31.16(a)(1)",
+    "conduct": "Acting in concert with ONE OR MORE OTHER PERSONS, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 31.16(d)(3) applies when TOTAL VALUE of property involved is $750 to less than $2,500. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-concert-2500-30000",
+    "name": "Organized retail theft: concerted appropriation, $2,500 to less than $30,000",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(1)",
+    "citation": "Tex. Penal Code § 31.16(a)(1)",
+    "conduct": "Acting in concert with ONE OR MORE OTHER PERSONS, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Section 31.16(d)(4) applies when TOTAL VALUE of property involved is $2,500 to less than $30,000. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-concert-30000-150000",
+    "name": "Organized retail theft: concerted appropriation, $30,000 to less than $150,000",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(1)",
+    "citation": "Tex. Penal Code § 31.16(a)(1)",
+    "conduct": "Acting in concert with ONE OR MORE OTHER PERSONS, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Section 31.16(d)(5) applies when TOTAL VALUE of property involved is $30,000 to less than $150,000. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-concert-150000-plus",
+    "name": "Organized retail theft: concerted appropriation, $150,000 or more",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(1)",
+    "citation": "Tex. Penal Code § 31.16(a)(1)",
+    "conduct": "Acting in concert with ONE OR MORE OTHER PERSONS, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. Section 31.16(d)(6) applies when TOTAL VALUE of property involved is $150,000 or more. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-repeated-under100",
+    "name": "Organized retail theft: repeated appropriation within 180 days, less than $100",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.16(a)(2)",
+    "citation": "Tex. Penal Code § 31.16(a)(2)",
+    "conduct": "On TWO OR MORE OCCASIONS WITHIN A 180-DAY PERIOD, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. This branch does not itself require concerted action with another person. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Section 31.16(d)(1) applies when TOTAL VALUE of property involved is less than $100. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-repeated-100-750",
+    "name": "Organized retail theft: repeated appropriation within 180 days, $100 to less than $750",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.16(a)(2)",
+    "citation": "Tex. Penal Code § 31.16(a)(2)",
+    "conduct": "On TWO OR MORE OCCASIONS WITHIN A 180-DAY PERIOD, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. This branch does not itself require concerted action with another person. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Section 31.16(d)(2) applies when TOTAL VALUE of property involved is $100 to less than $750. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-repeated-750-2500",
+    "name": "Organized retail theft: repeated appropriation within 180 days, $750 to less than $2,500",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(2)",
+    "citation": "Tex. Penal Code § 31.16(a)(2)",
+    "conduct": "On TWO OR MORE OCCASIONS WITHIN A 180-DAY PERIOD, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. This branch does not itself require concerted action with another person. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 31.16(d)(3) applies when TOTAL VALUE of property involved is $750 to less than $2,500. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-repeated-2500-30000",
+    "name": "Organized retail theft: repeated appropriation within 180 days, $2,500 to less than $30,000",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(2)",
+    "citation": "Tex. Penal Code § 31.16(a)(2)",
+    "conduct": "On TWO OR MORE OCCASIONS WITHIN A 180-DAY PERIOD, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. This branch does not itself require concerted action with another person. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Section 31.16(d)(4) applies when TOTAL VALUE of property involved is $2,500 to less than $30,000. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-repeated-30000-150000",
+    "name": "Organized retail theft: repeated appropriation within 180 days, $30,000 to less than $150,000",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(2)",
+    "citation": "Tex. Penal Code § 31.16(a)(2)",
+    "conduct": "On TWO OR MORE OCCASIONS WITHIN A 180-DAY PERIOD, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. This branch does not itself require concerted action with another person. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Section 31.16(d)(5) applies when TOTAL VALUE of property involved is $30,000 to less than $150,000. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-repeated-150000-plus",
+    "name": "Organized retail theft: repeated appropriation within 180 days, $150,000 or more",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(2)",
+    "citation": "Tex. Penal Code § 31.16(a)(2)",
+    "conduct": "On TWO OR MORE OCCASIONS WITHIN A 180-DAY PERIOD, unlawfully appropriating retail merchandise, money or other property FROM A MERCHANT with INTENT TO DEPRIVE that merchant of the property. This branch does not itself require concerted action with another person. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. Section 31.16(d)(6) applies when TOTAL VALUE of property involved is $150,000 or more. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-benefit-under100",
+    "name": "Organized retail theft: knowing benefit from another’s offense, less than $100",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.16(a)(3)",
+    "citation": "Tex. Penal Code § 31.16(a)(3)",
+    "conduct": "KNOWINGLY obtaining a benefit from conduct constituting an (a)(1) or (a)(2) offense COMMITTED BY ANOTHER PERSON. The qualifying underlying conduct must be established; a benefit alone does not prove it. Benefit has the §1.07 meaning, including a reasonably regarded economic gain or advantage and specified benefit to another person in whose welfare the beneficiary is interested. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Section 31.16(d)(1) applies when TOTAL VALUE of property involved is less than $100. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-benefit-100-750",
+    "name": "Organized retail theft: knowing benefit from another’s offense, $100 to less than $750",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.16(a)(3)",
+    "citation": "Tex. Penal Code § 31.16(a)(3)",
+    "conduct": "KNOWINGLY obtaining a benefit from conduct constituting an (a)(1) or (a)(2) offense COMMITTED BY ANOTHER PERSON. The qualifying underlying conduct must be established; a benefit alone does not prove it. Benefit has the §1.07 meaning, including a reasonably regarded economic gain or advantage and specified benefit to another person in whose welfare the beneficiary is interested. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Section 31.16(d)(2) applies when TOTAL VALUE of property involved is $100 to less than $750. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-benefit-750-2500",
+    "name": "Organized retail theft: knowing benefit from another’s offense, $750 to less than $2,500",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(3)",
+    "citation": "Tex. Penal Code § 31.16(a)(3)",
+    "conduct": "KNOWINGLY obtaining a benefit from conduct constituting an (a)(1) or (a)(2) offense COMMITTED BY ANOTHER PERSON. The qualifying underlying conduct must be established; a benefit alone does not prove it. Benefit has the §1.07 meaning, including a reasonably regarded economic gain or advantage and specified benefit to another person in whose welfare the beneficiary is interested. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 31.16(d)(3) applies when TOTAL VALUE of property involved is $750 to less than $2,500. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-benefit-2500-30000",
+    "name": "Organized retail theft: knowing benefit from another’s offense, $2,500 to less than $30,000",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(3)",
+    "citation": "Tex. Penal Code § 31.16(a)(3)",
+    "conduct": "KNOWINGLY obtaining a benefit from conduct constituting an (a)(1) or (a)(2) offense COMMITTED BY ANOTHER PERSON. The qualifying underlying conduct must be established; a benefit alone does not prove it. Benefit has the §1.07 meaning, including a reasonably regarded economic gain or advantage and specified benefit to another person in whose welfare the beneficiary is interested. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Section 31.16(d)(4) applies when TOTAL VALUE of property involved is $2,500 to less than $30,000. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-benefit-30000-150000",
+    "name": "Organized retail theft: knowing benefit from another’s offense, $30,000 to less than $150,000",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(3)",
+    "citation": "Tex. Penal Code § 31.16(a)(3)",
+    "conduct": "KNOWINGLY obtaining a benefit from conduct constituting an (a)(1) or (a)(2) offense COMMITTED BY ANOTHER PERSON. The qualifying underlying conduct must be established; a benefit alone does not prove it. Benefit has the §1.07 meaning, including a reasonably regarded economic gain or advantage and specified benefit to another person in whose welfare the beneficiary is interested. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Section 31.16(d)(5) applies when TOTAL VALUE of property involved is $30,000 to less than $150,000. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-benefit-150000-plus",
+    "name": "Organized retail theft: knowing benefit from another’s offense, $150,000 or more",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(3)",
+    "citation": "Tex. Penal Code § 31.16(a)(3)",
+    "conduct": "KNOWINGLY obtaining a benefit from conduct constituting an (a)(1) or (a)(2) offense COMMITTED BY ANOTHER PERSON. The qualifying underlying conduct must be established; a benefit alone does not prove it. Benefit has the §1.07 meaning, including a reasonably regarded economic gain or advantage and specified benefit to another person in whose welfare the beneficiary is interested. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. Section 31.16(d)(6) applies when TOTAL VALUE of property involved is $150,000 or more. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-overwhelm-under100",
+    "name": "Organized retail theft: concerted overwhelming of security, less than $100",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.16(a)(4)",
+    "citation": "Tex. Penal Code § 31.16(a)(4)",
+    "conduct": "KNOWINGLY acting in concert with ONE OR MORE OTHER PERSONS to OVERWHELM THE SECURITY RESPONSE of a merchant or peace officer, FOR THE PURPOSE of committing an (a)(1) or (a)(2) offense OR avoiding detection or apprehension for that offense. Mere presence in a crowd is insufficient to state these required knowledge, concert and purpose conditions. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Section 31.16(d)(1) applies when TOTAL VALUE of property involved is less than $100. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-overwhelm-100-750",
+    "name": "Organized retail theft: concerted overwhelming of security, $100 to less than $750",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.16(a)(4)",
+    "citation": "Tex. Penal Code § 31.16(a)(4)",
+    "conduct": "KNOWINGLY acting in concert with ONE OR MORE OTHER PERSONS to OVERWHELM THE SECURITY RESPONSE of a merchant or peace officer, FOR THE PURPOSE of committing an (a)(1) or (a)(2) offense OR avoiding detection or apprehension for that offense. Mere presence in a crowd is insufficient to state these required knowledge, concert and purpose conditions. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Section 31.16(d)(2) applies when TOTAL VALUE of property involved is $100 to less than $750. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-overwhelm-750-2500",
+    "name": "Organized retail theft: concerted overwhelming of security, $750 to less than $2,500",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(4)",
+    "citation": "Tex. Penal Code § 31.16(a)(4)",
+    "conduct": "KNOWINGLY acting in concert with ONE OR MORE OTHER PERSONS to OVERWHELM THE SECURITY RESPONSE of a merchant or peace officer, FOR THE PURPOSE of committing an (a)(1) or (a)(2) offense OR avoiding detection or apprehension for that offense. Mere presence in a crowd is insufficient to state these required knowledge, concert and purpose conditions. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 31.16(d)(3) applies when TOTAL VALUE of property involved is $750 to less than $2,500. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-overwhelm-2500-30000",
+    "name": "Organized retail theft: concerted overwhelming of security, $2,500 to less than $30,000",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(4)",
+    "citation": "Tex. Penal Code § 31.16(a)(4)",
+    "conduct": "KNOWINGLY acting in concert with ONE OR MORE OTHER PERSONS to OVERWHELM THE SECURITY RESPONSE of a merchant or peace officer, FOR THE PURPOSE of committing an (a)(1) or (a)(2) offense OR avoiding detection or apprehension for that offense. Mere presence in a crowd is insufficient to state these required knowledge, concert and purpose conditions. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Section 31.16(d)(4) applies when TOTAL VALUE of property involved is $2,500 to less than $30,000. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-overwhelm-30000-150000",
+    "name": "Organized retail theft: concerted overwhelming of security, $30,000 to less than $150,000",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(4)",
+    "citation": "Tex. Penal Code § 31.16(a)(4)",
+    "conduct": "KNOWINGLY acting in concert with ONE OR MORE OTHER PERSONS to OVERWHELM THE SECURITY RESPONSE of a merchant or peace officer, FOR THE PURPOSE of committing an (a)(1) or (a)(2) offense OR avoiding detection or apprehension for that offense. Mere presence in a crowd is insufficient to state these required knowledge, concert and purpose conditions. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Section 31.16(d)(5) applies when TOTAL VALUE of property involved is $30,000 to less than $150,000. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-16-overwhelm-150000-plus",
+    "name": "Organized retail theft: concerted overwhelming of security, $150,000 or more",
+    "officialTitle": "ORGANIZED RETAIL THEFT.",
+    "category": "felony",
+    "code": "31.16(a)(4)",
+    "citation": "Tex. Penal Code § 31.16(a)(4)",
+    "conduct": "KNOWINGLY acting in concert with ONE OR MORE OTHER PERSONS to OVERWHELM THE SECURITY RESPONSE of a merchant or peace officer, FOR THE PURPOSE of committing an (a)(1) or (a)(2) offense OR avoiding detection or apprehension for that offense. Mere presence in a crowd is insufficient to state these required knowledge, concert and purpose conditions. A merchant means a business that sells items to the public, under the merchant definition added by S.B. 1300 to §31.01(15), not the separately enacted critical-infrastructure definition with the same number. Retail merchandise includes tangible personal property displayed, held, stored or offered for sale by a merchant, including gift cards. Unlawful appropriation is determined under §31.03(b) and (c); the definitions of appropriate, deprive and effective consent remain applicable. Altering/removing a label, UPC, price tag or retail theft detector, or transferring merchandise into other packaging, supports the statutory intent presumption for retail merchandise, not automatic guilt. Section 2.05 requires the predicate facts beyond a reasonable doubt and permits, but does not require, the jury to infer the presumed element; all other elements still require proof beyond a reasonable doubt. Another participant need not have been identified, apprehended, charged or convicted. Section 31.16(c) limits defenses based on law-enforcement deception, an undercover operation or an offered opportunity; its solicitation clause is limited to conduct that encourages a predisposed person but would not encourage an unpredisposed person. This is not a statement that every form of inducement defeats an entrapment defense. ",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. Section 31.16(d)(6) applies when TOTAL VALUE of property involved is $150,000 or more. For stolen retail merchandise, §31.08(a-1) uses the merchant’s stated, posted or advertised sales price INCLUDING applicable sales tax at the time of the offense, or the stated/posted/advertised rental price INCLUDING tax plus replacement cost within a reasonable time. Other property follows the applicable §31.08 criteria. If value cannot reasonably be ascertained under the statutory criteria, (c) assigns $750 to less than $2,500. Proven consideration or legal interest is deducted under (d). The offense grade depends on total property value involved, not merely the actor’s benefit. For Subchapter D, Chapter 12 punishment enhancement, §31.16(e) treats an adjudication of guilt OR a guilty/no-contest plea in return for deferred adjudication as a conviction, regardless of sentence, probation or later discharge. This is a purpose-limited enhancement rule, not a statement that deferred adjudication is a conviction for every purpose. Enhancement still requires the applicable prior-offense conditions. These conduct branches and grading bands reflect S.B. 1300 effective September 1, 2025. If ANY offense element occurred before that date, its transition preserves the earlier law; the rewritten branches cannot be applied merely because a case is charged later.  Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(d)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.16",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.09",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
