@@ -1,3 +1,5 @@
+import commitmentCustodyRows from "../../../shared/texas-commitment-custody.json";
+import commitmentCustodyEvidence from "../output/texas-commitment-custody-evidence.json";
 import escapeCustodyRows from "../../../shared/texas-escape-custody.json";
 import escapeCustodyEvidence from "../output/texas-escape-custody-evidence.json";
 import organizedRetailRows from "../../../shared/texas-organized-retail.json";
@@ -102,6 +104,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["commitment-custody", { rows: commitmentCustodyRows, evidence: Object.entries(commitmentCustodyEvidence) }],
   ["escape-custody", { rows: escapeCustodyRows, evidence: Object.entries(escapeCustodyEvidence) }],
   ["organized-retail", { rows: organizedRetailRows, evidence: Object.entries(organizedRetailEvidence) }],
   ["theft-instruments", { rows: theftInstrumentRows, evidence: Object.entries(theftInstrumentEvidence) }],

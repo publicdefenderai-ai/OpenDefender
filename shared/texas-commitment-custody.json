@@ -1,0 +1,2870 @@
+[
+  {
+    "id": "tx-pc-38-07-juvenile-ordinary",
+    "name": "Facilitating escape from juvenile custody: ordinary",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "misdemeanor",
+    "code": "38.07(b)(1)",
+    "citation": "Tex. Penal Code § 38.07(b)(1)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to an ALLEGATION OR ADJUDICATION OF DELINQUENCY, not merely conduct indicating a need for supervision or a family’s concern. The actual allegation/adjudication and custody must be shown. Under §51.13(a), juvenile adjudication ordinarily is not a criminal conviction; specific punishment-use exceptions do not automatically make it the separate felony arrest, charge or conviction predicate of §38.07(d)/(e). No §38.07(d) or (e) felony condition is established. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Grade under §38.07(c). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "54.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-juvenile-felony-status",
+    "name": "Facilitating escape from juvenile custody: felony status",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(1)",
+    "citation": "Tex. Penal Code § 38.07(b)(1)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to an ALLEGATION OR ADJUDICATION OF DELINQUENCY, not merely conduct indicating a need for supervision or a family’s concern. The actual allegation/adjudication and custody must be shown. Under §51.13(a), juvenile adjudication ordinarily is not a criminal conviction; specific punishment-use exceptions do not automatically make it the separate felony arrest, charge or conviction predicate of §38.07(d)/(e). SEPARATELY, the person in custody was UNDER ARREST FOR, CHARGED WITH OR CONVICTED OF A FELONY. This predicate cannot be inferred from juvenile adjudication or civil commitment alone. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.07(d)(1). A qualifying (e) weapon or secure-postconviction finding gives the higher F2 grade instead. The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "54.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-juvenile-nonsecure-postconviction",
+    "name": "Facilitating escape from juvenile custody: nonsecure postconviction",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(1)",
+    "citation": "Tex. Penal Code § 38.07(b)(1)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to an ALLEGATION OR ADJUDICATION OF DELINQUENCY, not merely conduct indicating a need for supervision or a family’s concern. The actual allegation/adjudication and custody must be shown. Under §51.13(a), juvenile adjudication ordinarily is not a criminal conviction; specific punishment-use exceptions do not automatically make it the separate felony arrest, charge or conviction predicate of §38.07(d)/(e). SEPARATELY, the person in custody was CONFINED IN A CORRECTIONAL FACILITY OTHER THAN A SECURE CORRECTIONAL FACILITY AFTER CONVICTION OF A FELONY. Civil commitment or juvenile adjudication alone does not establish that criminal conviction or facility condition. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.07(d)(2). A qualifying (e) weapon or secure-postconviction finding gives the higher F2 grade instead. The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "54.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-juvenile-weapon",
+    "name": "Facilitating escape from juvenile custody: weapon",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(1)",
+    "citation": "Tex. Penal Code § 38.07(b)(1)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to an ALLEGATION OR ADJUDICATION OF DELINQUENCY, not merely conduct indicating a need for supervision or a family’s concern. The actual allegation/adjudication and custody must be shown. Under §51.13(a), juvenile adjudication ordinarily is not a criminal conviction; specific punishment-use exceptions do not automatically make it the separate felony arrest, charge or conviction predicate of §38.07(d)/(e). The actor OR person in custody USED OR THREATENED TO USE A DEADLY WEAPON TO EFFECT THE ESCAPE. Possession alone is not this use/threat predicate. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.07(e)(1). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "54.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-juvenile-secure-postconviction",
+    "name": "Facilitating escape from juvenile custody: secure postconviction",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(1)",
+    "citation": "Tex. Penal Code § 38.07(b)(1)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to an ALLEGATION OR ADJUDICATION OF DELINQUENCY, not merely conduct indicating a need for supervision or a family’s concern. The actual allegation/adjudication and custody must be shown. Under §51.13(a), juvenile adjudication ordinarily is not a criminal conviction; specific punishment-use exceptions do not automatically make it the separate felony arrest, charge or conviction predicate of §38.07(d)/(e). SEPARATELY, the person in custody was CONFINED IN A SECURE CORRECTIONAL FACILITY AFTER CONVICTION OF A FELONY. A treatment order or juvenile adjudication alone does not establish those independent criminal-conviction and facility facts. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.07(e)(2). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "54.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-mental-ordinary",
+    "name": "Facilitating escape from mental custody: ordinary",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "misdemeanor",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR MENTAL ILLNESS UNDER SUBTITLE C, TITLE 7, HEALTH AND SAFETY CODE. A diagnosis, voluntary admission, application for services or missed outpatient appointment alone is not the required commitment plus custody. Court-ordered inpatient and outpatient treatment have distinct statutory procedures; an outpatient order does not automatically establish physical custody. No §38.07(d) or (e) felony condition is established. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Grade under §38.07(c). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.034",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.035",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.0345",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-mental-felony-status",
+    "name": "Facilitating escape from mental custody: felony status",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR MENTAL ILLNESS UNDER SUBTITLE C, TITLE 7, HEALTH AND SAFETY CODE. A diagnosis, voluntary admission, application for services or missed outpatient appointment alone is not the required commitment plus custody. Court-ordered inpatient and outpatient treatment have distinct statutory procedures; an outpatient order does not automatically establish physical custody. SEPARATELY, the person in custody was UNDER ARREST FOR, CHARGED WITH OR CONVICTED OF A FELONY. This predicate cannot be inferred from juvenile adjudication or civil commitment alone. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.07(d)(1). A qualifying (e) weapon or secure-postconviction finding gives the higher F2 grade instead. The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.034",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.035",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.0345",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-mental-nonsecure-postconviction",
+    "name": "Facilitating escape from mental custody: nonsecure postconviction",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR MENTAL ILLNESS UNDER SUBTITLE C, TITLE 7, HEALTH AND SAFETY CODE. A diagnosis, voluntary admission, application for services or missed outpatient appointment alone is not the required commitment plus custody. Court-ordered inpatient and outpatient treatment have distinct statutory procedures; an outpatient order does not automatically establish physical custody. SEPARATELY, the person in custody was CONFINED IN A CORRECTIONAL FACILITY OTHER THAN A SECURE CORRECTIONAL FACILITY AFTER CONVICTION OF A FELONY. Civil commitment or juvenile adjudication alone does not establish that criminal conviction or facility condition. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.07(d)(2). A qualifying (e) weapon or secure-postconviction finding gives the higher F2 grade instead. The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.034",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.035",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.0345",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-mental-weapon",
+    "name": "Facilitating escape from mental custody: weapon",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR MENTAL ILLNESS UNDER SUBTITLE C, TITLE 7, HEALTH AND SAFETY CODE. A diagnosis, voluntary admission, application for services or missed outpatient appointment alone is not the required commitment plus custody. Court-ordered inpatient and outpatient treatment have distinct statutory procedures; an outpatient order does not automatically establish physical custody. The actor OR person in custody USED OR THREATENED TO USE A DEADLY WEAPON TO EFFECT THE ESCAPE. Possession alone is not this use/threat predicate. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.07(e)(1). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.034",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.035",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.0345",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-mental-secure-postconviction",
+    "name": "Facilitating escape from mental custody: secure postconviction",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR MENTAL ILLNESS UNDER SUBTITLE C, TITLE 7, HEALTH AND SAFETY CODE. A diagnosis, voluntary admission, application for services or missed outpatient appointment alone is not the required commitment plus custody. Court-ordered inpatient and outpatient treatment have distinct statutory procedures; an outpatient order does not automatically establish physical custody. SEPARATELY, the person in custody was CONFINED IN A SECURE CORRECTIONAL FACILITY AFTER CONVICTION OF A FELONY. A treatment order or juvenile adjudication alone does not establish those independent criminal-conviction and facility facts. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.07(e)(2). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.034",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.035",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "574.0345",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-chemical-ordinary",
+    "name": "Facilitating escape from chemical custody: ordinary",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "misdemeanor",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR CHEMICAL DEPENDENCY UNDER HEALTH AND SAFETY CODE CHAPTER 462. Voluntary treatment, an application, chemical dependency alone or a missed outpatient visit does not establish commitment plus custody. Chapter 462 provides court-ordered inpatient/outpatient treatment and modification procedures; the actual custodial basis must be established, not inferred from participation in treatment. No §38.07(d) or (e) felony condition is established. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Grade under §38.07(c). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.061",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.067",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.069",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.072",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-chemical-felony-status",
+    "name": "Facilitating escape from chemical custody: felony status",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR CHEMICAL DEPENDENCY UNDER HEALTH AND SAFETY CODE CHAPTER 462. Voluntary treatment, an application, chemical dependency alone or a missed outpatient visit does not establish commitment plus custody. Chapter 462 provides court-ordered inpatient/outpatient treatment and modification procedures; the actual custodial basis must be established, not inferred from participation in treatment. SEPARATELY, the person in custody was UNDER ARREST FOR, CHARGED WITH OR CONVICTED OF A FELONY. This predicate cannot be inferred from juvenile adjudication or civil commitment alone. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.07(d)(1). A qualifying (e) weapon or secure-postconviction finding gives the higher F2 grade instead. The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.061",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.067",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.069",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.072",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-chemical-nonsecure-postconviction",
+    "name": "Facilitating escape from chemical custody: nonsecure postconviction",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR CHEMICAL DEPENDENCY UNDER HEALTH AND SAFETY CODE CHAPTER 462. Voluntary treatment, an application, chemical dependency alone or a missed outpatient visit does not establish commitment plus custody. Chapter 462 provides court-ordered inpatient/outpatient treatment and modification procedures; the actual custodial basis must be established, not inferred from participation in treatment. SEPARATELY, the person in custody was CONFINED IN A CORRECTIONAL FACILITY OTHER THAN A SECURE CORRECTIONAL FACILITY AFTER CONVICTION OF A FELONY. Civil commitment or juvenile adjudication alone does not establish that criminal conviction or facility condition. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Grade under §38.07(d)(2). A qualifying (e) weapon or secure-postconviction finding gives the higher F2 grade instead. The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.061",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.067",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.069",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.072",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-chemical-weapon",
+    "name": "Facilitating escape from chemical custody: weapon",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR CHEMICAL DEPENDENCY UNDER HEALTH AND SAFETY CODE CHAPTER 462. Voluntary treatment, an application, chemical dependency alone or a missed outpatient visit does not establish commitment plus custody. Chapter 462 provides court-ordered inpatient/outpatient treatment and modification procedures; the actual custodial basis must be established, not inferred from participation in treatment. The actor OR person in custody USED OR THREATENED TO USE A DEADLY WEAPON TO EFFECT THE ESCAPE. Possession alone is not this use/threat predicate. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.07(e)(1). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.061",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.067",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.069",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.072",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-07-chemical-secure-postconviction",
+    "name": "Facilitating escape from chemical custody: secure postconviction",
+    "officialTitle": "PERMITTING OR FACILITATING ESCAPE.",
+    "category": "felony",
+    "code": "38.07(b)(2)",
+    "citation": "Tex. Penal Code § 38.07(b)(2)",
+    "conduct": "KNOWINGLY causing or facilitating the escape of another person. The custody is pursuant to INVOLUNTARY COMMITMENT FOR CHEMICAL DEPENDENCY UNDER HEALTH AND SAFETY CODE CHAPTER 462. Voluntary treatment, an application, chemical dependency alone or a missed outpatient visit does not establish commitment plus custody. Chapter 462 provides court-ordered inpatient/outpatient treatment and modification procedures; the actual custodial basis must be established, not inferred from participation in treatment. SEPARATELY, the person in custody was CONFINED IN A SECURE CORRECTIONAL FACILITY AFTER CONVICTION OF A FELONY. A treatment order or juvenile adjudication alone does not establish those independent criminal-conviction and facility facts. Actual custody and escape under §38.01 must be established. Custody includes arrest by a peace officer, restraint by a public servant pursuant to a Texas or other U.S. state court order, or specified federal criminal-facility restraint. Escape includes unauthorized departure or failure to return after specified temporary leave, but excludes ordinary community-supervision/parole violations except conditions imposing secure correctional confinement. Section 38.08 makes unlawfulness of custody no defense to §38.07; it does not dispense with the actual custody or the selected juvenile/commitment basis. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Unlike §38.07(a), this branch DOES NOT REQUIRE the actor to be a facility official or employee.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Grade under §38.07(e)(2). The additional felony-status conditions are not presumed from the base custody ground. The conduct offense predates the 2007 amendment adding the juvenile-facility definition; H.B.2884 §§39,45,47 bind that amendment and its September 1, 2007 commencement. Earlier conduct requires the applicable earlier law. The dates of separately amended treatment definitions do not create a new §38.07 offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.07",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.08",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.061",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.067",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.069",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.072",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-113-fail-report",
+    "name": "Unauthorized absence: fail report",
+    "officialTitle": "UNAUTHORIZED ABSENCE FROM COMMUNITY CORRECTIONS FACILITY, COUNTY CORRECTIONAL CENTER, OR ASSIGNMENT SITE.",
+    "category": "felony",
+    "code": "38.113(a)",
+    "citation": "Tex. Penal Code § 38.113(a)",
+    "conduct": "ALL THREE §38.113(a) conditions are required: (1) the person is SENTENCED TO, or REQUIRED AS A CONDITION OF COMMUNITY SUPERVISION OR CORRECTIONAL PROGRAMMING TO SUBMIT TO, a period of DETENTION OR TREATMENT IN A COMMUNITY CORRECTIONS FACILITY OR COUNTY CORRECTIONAL CENTER; (2) the person FAILS TO REPORT TO the facility, center or COMMUNITY SERVICE ASSIGNMENT SITE as directed by the court, supervising community supervision/corrections department, or director of the facility/center in which the person is detained or treated, as appropriate; AND (3) that failure/departure is WITHOUT THE APPROVAL of the relevant court, supervising department or facility/center director. Missing a generic probation meeting or community-service obligation alone is not enough without the (a)(1) detention/treatment condition. Section 6.02 supplies default culpability rather than automatic strict liability. Government Code §509.001 and Local Government Code §351.181 provide facility context; a program’s name alone does not establish the required facility and placement.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Fixed state jail felony under §38.113(b), not the §38.06 escape ladder. Retained statutory history identifies September 1, 1994 enactment and September 1, 1995 amendment; earlier conduct requires its applicable version. No current amendment is represented as creating this older offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.113",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.113",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "509.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "351.181",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-113-leave",
+    "name": "Unauthorized absence: leave",
+    "officialTitle": "UNAUTHORIZED ABSENCE FROM COMMUNITY CORRECTIONS FACILITY, COUNTY CORRECTIONAL CENTER, OR ASSIGNMENT SITE.",
+    "category": "felony",
+    "code": "38.113(a)",
+    "citation": "Tex. Penal Code § 38.113(a)",
+    "conduct": "ALL THREE §38.113(a) conditions are required: (1) the person is SENTENCED TO, or REQUIRED AS A CONDITION OF COMMUNITY SUPERVISION OR CORRECTIONAL PROGRAMMING TO SUBMIT TO, a period of DETENTION OR TREATMENT IN A COMMUNITY CORRECTIONS FACILITY OR COUNTY CORRECTIONAL CENTER; (2) the person LEAVES the facility, center or COMMUNITY SERVICE ASSIGNMENT SITE as directed by the court, supervising community supervision/corrections department, or director of the facility/center in which the person is detained or treated, as appropriate; AND (3) that failure/departure is WITHOUT THE APPROVAL of the relevant court, supervising department or facility/center director. Missing a generic probation meeting or community-service obligation alone is not enough without the (a)(1) detention/treatment condition. Section 6.02 supplies default culpability rather than automatic strict liability. Government Code §509.001 and Local Government Code §351.181 provide facility context; a program’s name alone does not establish the required facility and placement.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Fixed state jail felony under §38.113(b), not the §38.06 escape ladder. Retained statutory history identifies September 1, 1994 enactment and September 1, 1995 amendment; earlier conduct requires its applicable version. No current amendment is represented as creating this older offense. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.113",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.113",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "509.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "351.181",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-114-provide-ordinary",
+    "name": "General correctional contraband: provide",
+    "officialTitle": "CONTRABAND IN CORRECTIONAL FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.114(a)(1)",
+    "citation": "Tex. Penal Code § 38.114(a)(1)",
+    "conduct": "PROVIDES contraband to an INMATE of a correctional facility. Contraband here means an item NOT PROVIDED OR AUTHORIZED by the facility operator, OR an item that was provided/authorized but ALTERED TO ACCOMMODATE A USE OTHER THAN ITS ORIGINAL INTENDED USE. It EXCLUDES ITEMS SPECIFICALLY PROHIBITED BY §38.11; those items cannot simply be routed to this lower general-contraband grade. The applicable authorization and item identity must be established. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Section 6.02 default culpability applies; unauthorized presence of an item alone is not presented as strict liability. The actor is not shown to be a facility employee or volunteer for the higher Class B grade.",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, with no jail term authorized by that ordinary classification. Grade under §38.114(c). H.B.549 §2 created this offense effective June 17, 2005, as established by the official enactment history and its immediate-effect clause/votes. H.B.2884 §42 added the juvenile-facility definition effective September 1, 2007, with its §45 transition. Earlier conduct requires the applicable earlier version. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-114-provide-employee-volunteer",
+    "name": "General correctional contraband: provide by employee/volunteer",
+    "officialTitle": "CONTRABAND IN CORRECTIONAL FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.114(a)(1)",
+    "citation": "Tex. Penal Code § 38.114(a)(1)",
+    "conduct": "PROVIDES contraband to an INMATE of a correctional facility. Contraband here means an item NOT PROVIDED OR AUTHORIZED by the facility operator, OR an item that was provided/authorized but ALTERED TO ACCOMMODATE A USE OTHER THAN ITS ORIGINAL INTENDED USE. It EXCLUDES ITEMS SPECIFICALLY PROHIBITED BY §38.11; those items cannot simply be routed to this lower general-contraband grade. The applicable authorization and item identity must be established. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Section 6.02 default culpability applies; unauthorized presence of an item alone is not presented as strict liability. The offense is committed BY AN EMPLOYEE OR VOLUNTEER of the correctional facility. That status is required for this Class B branch.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Grade under §38.114(c). H.B.549 §2 created this offense effective June 17, 2005, as established by the official enactment history and its immediate-effect clause/votes. H.B.2884 §42 added the juvenile-facility definition effective September 1, 2007, with its §45 transition. Earlier conduct requires the applicable earlier version. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-114-introduce-ordinary",
+    "name": "General correctional contraband: introduce",
+    "officialTitle": "CONTRABAND IN CORRECTIONAL FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.114(a)(2)",
+    "citation": "Tex. Penal Code § 38.114(a)(2)",
+    "conduct": "otherwise INTRODUCES contraband INTO a correctional facility. Contraband here means an item NOT PROVIDED OR AUTHORIZED by the facility operator, OR an item that was provided/authorized but ALTERED TO ACCOMMODATE A USE OTHER THAN ITS ORIGINAL INTENDED USE. It EXCLUDES ITEMS SPECIFICALLY PROHIBITED BY §38.11; those items cannot simply be routed to this lower general-contraband grade. The applicable authorization and item identity must be established. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Section 6.02 default culpability applies; unauthorized presence of an item alone is not presented as strict liability. The actor is not shown to be a facility employee or volunteer for the higher Class B grade.",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, with no jail term authorized by that ordinary classification. Grade under §38.114(c). H.B.549 §2 created this offense effective June 17, 2005, as established by the official enactment history and its immediate-effect clause/votes. H.B.2884 §42 added the juvenile-facility definition effective September 1, 2007, with its §45 transition. Earlier conduct requires the applicable earlier version. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-114-introduce-employee-volunteer",
+    "name": "General correctional contraband: introduce by employee/volunteer",
+    "officialTitle": "CONTRABAND IN CORRECTIONAL FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.114(a)(2)",
+    "citation": "Tex. Penal Code § 38.114(a)(2)",
+    "conduct": "otherwise INTRODUCES contraband INTO a correctional facility. Contraband here means an item NOT PROVIDED OR AUTHORIZED by the facility operator, OR an item that was provided/authorized but ALTERED TO ACCOMMODATE A USE OTHER THAN ITS ORIGINAL INTENDED USE. It EXCLUDES ITEMS SPECIFICALLY PROHIBITED BY §38.11; those items cannot simply be routed to this lower general-contraband grade. The applicable authorization and item identity must be established. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Section 6.02 default culpability applies; unauthorized presence of an item alone is not presented as strict liability. The offense is committed BY AN EMPLOYEE OR VOLUNTEER of the correctional facility. That status is required for this Class B branch.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Grade under §38.114(c). H.B.549 §2 created this offense effective June 17, 2005, as established by the official enactment history and its immediate-effect clause/votes. H.B.2884 §42 added the juvenile-facility definition effective September 1, 2007, with its §45 transition. Earlier conduct requires the applicable earlier version. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-114-possess-ordinary",
+    "name": "General correctional contraband: possess",
+    "officialTitle": "CONTRABAND IN CORRECTIONAL FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.114(a)(3)",
+    "citation": "Tex. Penal Code § 38.114(a)(3)",
+    "conduct": "POSSESSES contraband WHILE CONFINED IN a correctional facility. Contraband here means an item NOT PROVIDED OR AUTHORIZED by the facility operator, OR an item that was provided/authorized but ALTERED TO ACCOMMODATE A USE OTHER THAN ITS ORIGINAL INTENDED USE. It EXCLUDES ITEMS SPECIFICALLY PROHIBITED BY §38.11; those items cannot simply be routed to this lower general-contraband grade. The applicable authorization and item identity must be established. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Section 6.02 default culpability applies; unauthorized presence of an item alone is not presented as strict liability. The actor is not shown to be a facility employee or volunteer for the higher Class B grade.",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, with no jail term authorized by that ordinary classification. Grade under §38.114(c). H.B.549 §2 created this offense effective June 17, 2005, as established by the official enactment history and its immediate-effect clause/votes. H.B.2884 §42 added the juvenile-facility definition effective September 1, 2007, with its §45 transition. Earlier conduct requires the applicable earlier version. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-114-possess-employee-volunteer",
+    "name": "General correctional contraband: possess by employee/volunteer",
+    "officialTitle": "CONTRABAND IN CORRECTIONAL FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.114(a)(3)",
+    "citation": "Tex. Penal Code § 38.114(a)(3)",
+    "conduct": "POSSESSES contraband WHILE CONFINED IN a correctional facility. Contraband here means an item NOT PROVIDED OR AUTHORIZED by the facility operator, OR an item that was provided/authorized but ALTERED TO ACCOMMODATE A USE OTHER THAN ITS ORIGINAL INTENDED USE. It EXCLUDES ITEMS SPECIFICALLY PROHIBITED BY §38.11; those items cannot simply be routed to this lower general-contraband grade. The applicable authorization and item identity must be established. For §38.07(f) and §38.114(d), correctional facility includes a place designated by law for criminal confinement, including municipal/county jail, a TDCJ confinement facility, a confinement facility operated under contract with ANY DIVISION of TDCJ, and a community corrections facility operated by a community supervision and corrections department. It also includes Family Code §51.02 secure correctional/detention facilities. A hospital or outpatient program is not automatically such a correctional facility. Section 6.02 default culpability applies; unauthorized presence of an item alone is not presented as strict liability. The offense is committed BY AN EMPLOYEE OR VOLUNTEER of the correctional facility. That status is required for this Class B branch.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Grade under §38.114(c). H.B.549 §2 created this offense effective June 17, 2005, as established by the official enactment history and its immediate-effect clause/votes. H.B.2884 §42 added the juvenile-facility definition effective September 1, 2007, with its §45 transition. Earlier conduct requires the applicable earlier version. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.114",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-overflight-ordinary",
+    "name": "Facility drone overflight: ordinary",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.115(b)(1)",
+    "citation": "Tex. Penal Code § 38.115(b)(1)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor OPERATES an unmanned aircraft OVER a correctional/detention facility while it is NOT HIGHER THAN 400 FEET ABOVE GROUND LEVEL. Exactly 400 feet is included; this is not a height-above-roof measurement. No prior-conviction or contraband-delivery enhancement is established. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Grade under §38.115(d). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-overflight-prior",
+    "name": "Facility drone overflight: prior",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.115(b)(1)",
+    "citation": "Tex. Penal Code § 38.115(b)(1)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor OPERATES an unmanned aircraft OVER a correctional/detention facility while it is NOT HIGHER THAN 400 FEET ABOVE GROUND LEVEL. Exactly 400 feet is included; this is not a height-above-roof measurement. The actor has PREVIOUSLY BEEN CONVICTED UNDER THIS SECTION; a generic prior drone offense is not substituted. No qualifying contraband finding is established. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Grade under §38.115(d)(1). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-overflight-contraband-person",
+    "name": "Facility drone overflight: contraband person",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "felony",
+    "code": "38.115(b)(1)",
+    "citation": "Tex. Penal Code § 38.115(b)(1)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor OPERATES an unmanned aircraft OVER a correctional/detention facility while it is NOT HIGHER THAN 400 FEET ABOVE GROUND LEVEL. Exactly 400 feet is included; this is not a height-above-roof measurement. DURING THE OFFENSE the actor USED THE AIRCRAFT TO PROVIDE CONTRABAND TO A PERSON IN CUSTODY of the facility. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Grade under §38.115(d)(2)(A). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(2)(A)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-overflight-contraband-facility",
+    "name": "Facility drone overflight: contraband facility",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "felony",
+    "code": "38.115(b)(1)",
+    "citation": "Tex. Penal Code § 38.115(b)(1)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor OPERATES an unmanned aircraft OVER a correctional/detention facility while it is NOT HIGHER THAN 400 FEET ABOVE GROUND LEVEL. Exactly 400 feet is included; this is not a height-above-roof measurement. DURING THE OFFENSE the actor USED THE AIRCRAFT TO OTHERWISE INTRODUCE CONTRABAND INTO the facility. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Grade under §38.115(d)(2)(B). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(2)(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-contact-ordinary",
+    "name": "Facility drone contact: ordinary",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.115(b)(2)",
+    "citation": "Tex. Penal Code § 38.115(b)(2)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor ALLOWS an unmanned aircraft to MAKE CONTACT WITH the facility, INCLUDING A PERSON OR OBJECT on the premises of or within it. This branch does not import the overflight branch’s 400-foot limit. No prior-conviction or contraband-delivery enhancement is established. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Grade under §38.115(d). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-contact-prior",
+    "name": "Facility drone contact: prior",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.115(b)(2)",
+    "citation": "Tex. Penal Code § 38.115(b)(2)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor ALLOWS an unmanned aircraft to MAKE CONTACT WITH the facility, INCLUDING A PERSON OR OBJECT on the premises of or within it. This branch does not import the overflight branch’s 400-foot limit. The actor has PREVIOUSLY BEEN CONVICTED UNDER THIS SECTION; a generic prior drone offense is not substituted. No qualifying contraband finding is established. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Grade under §38.115(d)(1). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-contact-contraband-person",
+    "name": "Facility drone contact: contraband person",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "felony",
+    "code": "38.115(b)(2)",
+    "citation": "Tex. Penal Code § 38.115(b)(2)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor ALLOWS an unmanned aircraft to MAKE CONTACT WITH the facility, INCLUDING A PERSON OR OBJECT on the premises of or within it. This branch does not import the overflight branch’s 400-foot limit. DURING THE OFFENSE the actor USED THE AIRCRAFT TO PROVIDE CONTRABAND TO A PERSON IN CUSTODY of the facility. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Grade under §38.115(d)(2)(A). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(2)(A)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-contact-contraband-facility",
+    "name": "Facility drone contact: contraband facility",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "felony",
+    "code": "38.115(b)(2)",
+    "citation": "Tex. Penal Code § 38.115(b)(2)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor ALLOWS an unmanned aircraft to MAKE CONTACT WITH the facility, INCLUDING A PERSON OR OBJECT on the premises of or within it. This branch does not import the overflight branch’s 400-foot limit. DURING THE OFFENSE the actor USED THE AIRCRAFT TO OTHERWISE INTRODUCE CONTRABAND INTO the facility. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Grade under §38.115(d)(2)(B). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(2)(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-interference-ordinary",
+    "name": "Facility drone interference: ordinary",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.115(b)(3)",
+    "citation": "Tex. Penal Code § 38.115(b)(3)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor ALLOWS an unmanned aircraft to come CLOSE ENOUGH TO INTERFERE WITH OPERATIONS OR CAUSE A DISTURBANCE TO the facility. Mere unspecified proximity is not that interference/disturbance condition; the separate overflight height limit is not imported. No prior-conviction or contraband-delivery enhancement is established. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Grade under §38.115(d). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-interference-prior",
+    "name": "Facility drone interference: prior",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "misdemeanor",
+    "code": "38.115(b)(3)",
+    "citation": "Tex. Penal Code § 38.115(b)(3)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor ALLOWS an unmanned aircraft to come CLOSE ENOUGH TO INTERFERE WITH OPERATIONS OR CAUSE A DISTURBANCE TO the facility. Mere unspecified proximity is not that interference/disturbance condition; the separate overflight height limit is not imported. The actor has PREVIOUSLY BEEN CONVICTED UNDER THIS SECTION; a generic prior drone offense is not substituted. No qualifying contraband finding is established. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Grade under §38.115(d)(1). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-interference-contraband-person",
+    "name": "Facility drone interference: contraband person",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "felony",
+    "code": "38.115(b)(3)",
+    "citation": "Tex. Penal Code § 38.115(b)(3)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor ALLOWS an unmanned aircraft to come CLOSE ENOUGH TO INTERFERE WITH OPERATIONS OR CAUSE A DISTURBANCE TO the facility. Mere unspecified proximity is not that interference/disturbance condition; the separate overflight height limit is not imported. DURING THE OFFENSE the actor USED THE AIRCRAFT TO PROVIDE CONTRABAND TO A PERSON IN CUSTODY of the facility. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Grade under §38.115(d)(2)(A). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(2)(A)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-38-115-interference-contraband-facility",
+    "name": "Facility drone interference: contraband facility",
+    "officialTitle": "OPERATION OF UNMANNED AIRCRAFT OVER CORRECTIONAL FACILITY OR DETENTION FACILITY.",
+    "category": "felony",
+    "code": "38.115(b)(3)",
+    "citation": "Tex. Penal Code § 38.115(b)(3)",
+    "conduct": "INTENTIONALLY OR KNOWINGLY, the actor ALLOWS an unmanned aircraft to come CLOSE ENOUGH TO INTERFERE WITH OPERATIONS OR CAUSE A DISTURBANCE TO the facility. Mere unspecified proximity is not that interference/disturbance condition; the separate overflight height limit is not imported. DURING THE OFFENSE the actor USED THE AIRCRAFT TO OTHERWISE INTRODUCE CONTRABAND INTO the facility. Section 38.115 has its OWN facility definition: TDCJ-operated/contract confinement facility, municipal/county jail, Federal Bureau of Prisons-operated/contract confinement facility, or Family Code-defined secure juvenile correctional/detention facility; separately, an ICE-operated/contract facility for detaining aliens and placing them in removal proceedings. No inference about a person’s immigration status is required. Under §38.115(c), the offense DOES NOT APPLY to qualifying conduct by the federal/state/local governmental entity, a person contracted with or acting under its direction/on its behalf, a person with the facility owner/operator’s PRIOR WRITTEN CONSENT, law enforcement, or a person contracted with or acting under law-enforcement direction/on its behalf. The actual exception must be established; generic drone ownership or flight permission is not automatically prior written facility consent. Contraband for THIS section means an item NOT PROVIDED OR AUTHORIZED by the facility operator. This definition does not incorporate §38.114’s altered-item alternative or exclusion of §38.11 items.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Grade under §38.115(d)(2)(B). H.B.3075 §§1 and 6 created this Penal Code offense effective September 1, 2023. Its §5 transition specifically addresses the separate Government Code §423.0045 amendment, not this newly enacted Penal Code section; these are not treated as the same offense. This choice does not apply the new offense to pre-commencement conduct. The state-jail contraband findings require use of the aircraft DURING the offense, not an unrelated item or transaction. No cumulative enhancement is presumed. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(d)(2)(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.115",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
