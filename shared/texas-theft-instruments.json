@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "tx-pc-16-01-possess-intended-capital",
+    "name": "Criminal instrument/security device: intended capital felony",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(1)",
+    "citation": "Tex. Penal Code § 16.01(a)(1)",
+    "conduct": "Possessing a qualifying criminal instrument or mechanical security device WITH INTENT TO USE IT IN COMMISSION OF AN OFFENSE. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. This choice additionally requires a specifically established intended offense classified as a capital felony. Its identity, statutory elements and category must be established; a vague unlawful purpose or this menu label is not proof of the intended offense. A completed underlying offense is not stated as an element of this possession branch. The separate manufacturing/supply branch in (a)(2) is not graded by this lower-category rule.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000. Section 16.01(c) places this possession offense ONE CATEGORY BELOW the established intended capital felony, using the categories in §§12.03–12.04. This is the instrument offense’s ordinary range, not the underlying offense’s sentence. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-possess-intended-f1",
+    "name": "Criminal instrument/security device: intended first-degree felony",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(1)",
+    "citation": "Tex. Penal Code § 16.01(a)(1)",
+    "conduct": "Possessing a qualifying criminal instrument or mechanical security device WITH INTENT TO USE IT IN COMMISSION OF AN OFFENSE. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. This choice additionally requires a specifically established intended offense classified as a first-degree felony. Its identity, statutory elements and category must be established; a vague unlawful purpose or this menu label is not proof of the intended offense. A completed underlying offense is not stated as an element of this possession branch. The separate manufacturing/supply branch in (a)(2) is not graded by this lower-category rule.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000. Section 16.01(c) places this possession offense ONE CATEGORY BELOW the established intended first-degree felony, using the categories in §§12.03–12.04. This is the instrument offense’s ordinary range, not the underlying offense’s sentence. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-possess-intended-f2",
+    "name": "Criminal instrument/security device: intended second-degree felony",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(1)",
+    "citation": "Tex. Penal Code § 16.01(a)(1)",
+    "conduct": "Possessing a qualifying criminal instrument or mechanical security device WITH INTENT TO USE IT IN COMMISSION OF AN OFFENSE. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. This choice additionally requires a specifically established intended offense classified as a second-degree felony. Its identity, statutory elements and category must be established; a vague unlawful purpose or this menu label is not proof of the intended offense. A completed underlying offense is not stated as an element of this possession branch. The separate manufacturing/supply branch in (a)(2) is not graded by this lower-category rule.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000. Section 16.01(c) places this possession offense ONE CATEGORY BELOW the established intended second-degree felony, using the categories in §§12.03–12.04. This is the instrument offense’s ordinary range, not the underlying offense’s sentence. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-possess-intended-f3",
+    "name": "Criminal instrument/security device: intended third-degree felony",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(1)",
+    "citation": "Tex. Penal Code § 16.01(a)(1)",
+    "conduct": "Possessing a qualifying criminal instrument or mechanical security device WITH INTENT TO USE IT IN COMMISSION OF AN OFFENSE. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. This choice additionally requires a specifically established intended offense classified as a third-degree felony. Its identity, statutory elements and category must be established; a vague unlawful purpose or this menu label is not proof of the intended offense. A completed underlying offense is not stated as an element of this possession branch. The separate manufacturing/supply branch in (a)(2) is not graded by this lower-category rule.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 16.01(c) places this possession offense ONE CATEGORY BELOW the established intended third-degree felony, using the categories in §§12.03–12.04. This is the instrument offense’s ordinary range, not the underlying offense’s sentence. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-possess-intended-sj",
+    "name": "Criminal instrument/security device: intended state jail felony",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "misdemeanor",
+    "code": "16.01(a)(1)",
+    "citation": "Tex. Penal Code § 16.01(a)(1)",
+    "conduct": "Possessing a qualifying criminal instrument or mechanical security device WITH INTENT TO USE IT IN COMMISSION OF AN OFFENSE. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. This choice additionally requires a specifically established intended offense classified as a state jail felony. Its identity, statutory elements and category must be established; a vague unlawful purpose or this menu label is not proof of the intended offense. A completed underlying offense is not stated as an element of this possession branch. The separate manufacturing/supply branch in (a)(2) is not graded by this lower-category rule.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Section 16.01(c) places this possession offense ONE CATEGORY BELOW the established intended state jail felony, using the categories in §§12.03–12.04. This is the instrument offense’s ordinary range, not the underlying offense’s sentence. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-possess-intended-a",
+    "name": "Criminal instrument/security device: intended Class A misdemeanor",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "misdemeanor",
+    "code": "16.01(a)(1)",
+    "citation": "Tex. Penal Code § 16.01(a)(1)",
+    "conduct": "Possessing a qualifying criminal instrument or mechanical security device WITH INTENT TO USE IT IN COMMISSION OF AN OFFENSE. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. This choice additionally requires a specifically established intended offense classified as a Class A misdemeanor. Its identity, statutory elements and category must be established; a vague unlawful purpose or this menu label is not proof of the intended offense. A completed underlying offense is not stated as an element of this possession branch. The separate manufacturing/supply branch in (a)(2) is not graded by this lower-category rule.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Section 16.01(c) places this possession offense ONE CATEGORY BELOW the established intended Class A misdemeanor, using the categories in §§12.03–12.04. This is the instrument offense’s ordinary range, not the underlying offense’s sentence. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-possess-intended-b",
+    "name": "Criminal instrument/security device: intended Class B misdemeanor",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "misdemeanor",
+    "code": "16.01(a)(1)",
+    "citation": "Tex. Penal Code § 16.01(a)(1)",
+    "conduct": "Possessing a qualifying criminal instrument or mechanical security device WITH INTENT TO USE IT IN COMMISSION OF AN OFFENSE. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. This choice additionally requires a specifically established intended offense classified as a Class B misdemeanor. Its identity, statutory elements and category must be established; a vague unlawful purpose or this menu label is not proof of the intended offense. A completed underlying offense is not stated as an element of this possession branch. The separate manufacturing/supply branch in (a)(2) is not graded by this lower-category rule.",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500, with no jail term authorized by that ordinary classification. Section 16.01(c) places this possession offense ONE CATEGORY BELOW the established intended Class B misdemeanor, using the categories in §§12.03–12.04. This is the instrument offense’s ordinary range, not the underlying offense’s sentence. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-manufacture",
+    "name": "Criminal instrument/security device: manufacturing",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(2)",
+    "citation": "Tex. Penal Code § 16.01(a)(2)",
+    "conduct": "WITH KNOWLEDGE OF ITS CHARACTER and WITH INTENT to use the instrument/device, or aid or permit another to use it, IN COMMISSION OF AN OFFENSE, manufacturing the qualifying instrument or device. Both knowledge and the specified criminal intent are required; mere lawful commerce or service does not suffice. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 16.01(c) fixes the (a)(2) grade as state jail felony; it does NOT apply the (a)(1) one-category-below rule to this branch. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-adapt",
+    "name": "Criminal instrument/security device: adapting",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(2)",
+    "citation": "Tex. Penal Code § 16.01(a)(2)",
+    "conduct": "WITH KNOWLEDGE OF ITS CHARACTER and WITH INTENT to use the instrument/device, or aid or permit another to use it, IN COMMISSION OF AN OFFENSE, adapting the qualifying instrument or device. Both knowledge and the specified criminal intent are required; mere lawful commerce or service does not suffice. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 16.01(c) fixes the (a)(2) grade as state jail felony; it does NOT apply the (a)(1) one-category-below rule to this branch. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-sell",
+    "name": "Criminal instrument/security device: selling",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(2)",
+    "citation": "Tex. Penal Code § 16.01(a)(2)",
+    "conduct": "WITH KNOWLEDGE OF ITS CHARACTER and WITH INTENT to use the instrument/device, or aid or permit another to use it, IN COMMISSION OF AN OFFENSE, selling the qualifying instrument or device. Both knowledge and the specified criminal intent are required; mere lawful commerce or service does not suffice. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 16.01(c) fixes the (a)(2) grade as state jail felony; it does NOT apply the (a)(1) one-category-below rule to this branch. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-install",
+    "name": "Criminal instrument/security device: installing",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(2)",
+    "citation": "Tex. Penal Code § 16.01(a)(2)",
+    "conduct": "WITH KNOWLEDGE OF ITS CHARACTER and WITH INTENT to use the instrument/device, or aid or permit another to use it, IN COMMISSION OF AN OFFENSE, installing the qualifying instrument or device. Both knowledge and the specified criminal intent are required; mere lawful commerce or service does not suffice. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 16.01(c) fixes the (a)(2) grade as state jail felony; it does NOT apply the (a)(1) one-category-below rule to this branch. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-16-01-set-up",
+    "name": "Criminal instrument/security device: setting up",
+    "officialTitle": "UNLAWFUL USE OF CRIMINAL INSTRUMENT OR MECHANICAL SECURITY DEVICE.",
+    "category": "felony",
+    "code": "16.01(a)(2)",
+    "citation": "Tex. Penal Code § 16.01(a)(2)",
+    "conduct": "WITH KNOWLEDGE OF ITS CHARACTER and WITH INTENT to use the instrument/device, or aid or permit another to use it, IN COMMISSION OF AN OFFENSE, setting up the qualifying instrument or device. Both knowledge and the specified criminal intent are required; mere lawful commerce or service does not suffice. A CRIMINAL INSTRUMENT must be specially designed, made or adapted for use in an offense AND its possession, manufacture or sale must NOT OTHERWISE BE AN OFFENSE. Intent alone does not turn any ordinary object into that defined instrument. A MECHANICAL SECURITY DEVICE is a separate alternative: designed or manufactured for a locksmith to serve a customer seeking entry to a structure, vehicle or other property. Such a device need not itself be specially adapted to crime, but the offense-specific criminal intent remains required; lawful locksmith work or possession alone is not criminalized. ",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and a possible fine up to $10,000. Section 16.01(c) fixes the (a)(2) grade as state jail felony; it does NOT apply the (a)(1) one-category-below rule to this branch. H.B.2577 added the mechanical-security-device alternative effective September 1, 2011. Its any-element transition preserves earlier law for earlier conduct; the criminal-instrument offense and lower-category rule predate that amendment. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "16.01",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-15-possess",
+    "name": "Retail-theft shielding/deactivation instrument: possessing",
+    "officialTitle": "POSSESSION, MANUFACTURE, OR DISTRIBUTION OF CERTAIN INSTRUMENTS USED TO COMMIT RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.15(b)(1)",
+    "citation": "Tex. Penal Code § 31.15(b)(1)",
+    "conduct": "WITH INTENT TO USE THE INSTRUMENT TO COMMIT THEFT, possessing a shielding or deactivation instrument. A shielding/deactivation instrument under §31.01(13) is an item/tool designed, made or adapted to prevent detection of stolen merchandise by a retail theft detector. It includes a metal/foil-lined shopping bag and an item used to remove a security tag affixed to retail merchandise. A retail theft detector is an electrical, mechanical, electronic or magnetic shoplifting-prevention/detection device, including an essential component. The definition does not eliminate the separate THEFT INTENT; a lawful bag, tool or transaction is not automatically an offense. Retail merchandise under (11) includes tangible property displayed, held, stored or offered for sale by a merchant and gift cards. Theft under §31.03 requires unlawful appropriation with intent to deprive, with the §31.01 definitions governing. A completed theft or successful detector bypass is not stated as an element of this instrument branch; intent to commit theft remains necessary.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Class A applies under §31.15(c), not a merchandise-value ladder. H.B.2482 relocated the definitions to §31.01 and repealed former §31.15(a) effective September 1, 2011, with earlier law retained if any offense element predates that date. The conduct offense itself predates that relocation. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-15-manufacture",
+    "name": "Retail-theft shielding/deactivation instrument: knowingly manufacturing",
+    "officialTitle": "POSSESSION, MANUFACTURE, OR DISTRIBUTION OF CERTAIN INSTRUMENTS USED TO COMMIT RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.15(b)(2)",
+    "citation": "Tex. Penal Code § 31.15(b)(2)",
+    "conduct": "WITH INTENT TO USE THE INSTRUMENT TO COMMIT THEFT, knowingly manufacturing a shielding or deactivation instrument. A shielding/deactivation instrument under §31.01(13) is an item/tool designed, made or adapted to prevent detection of stolen merchandise by a retail theft detector. It includes a metal/foil-lined shopping bag and an item used to remove a security tag affixed to retail merchandise. A retail theft detector is an electrical, mechanical, electronic or magnetic shoplifting-prevention/detection device, including an essential component. The definition does not eliminate the separate THEFT INTENT; a lawful bag, tool or transaction is not automatically an offense. Retail merchandise under (11) includes tangible property displayed, held, stored or offered for sale by a merchant and gift cards. Theft under §31.03 requires unlawful appropriation with intent to deprive, with the §31.01 definitions governing. A completed theft or successful detector bypass is not stated as an element of this instrument branch; intent to commit theft remains necessary.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Class A applies under §31.15(c), not a merchandise-value ladder. H.B.2482 relocated the definitions to §31.01 and repealed former §31.15(a) effective September 1, 2011, with earlier law retained if any offense element predates that date. The conduct offense itself predates that relocation. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-15-sell",
+    "name": "Retail-theft shielding/deactivation instrument: knowingly selling",
+    "officialTitle": "POSSESSION, MANUFACTURE, OR DISTRIBUTION OF CERTAIN INSTRUMENTS USED TO COMMIT RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.15(b)(2)",
+    "citation": "Tex. Penal Code § 31.15(b)(2)",
+    "conduct": "WITH INTENT TO USE THE INSTRUMENT TO COMMIT THEFT, knowingly selling a shielding or deactivation instrument. A shielding/deactivation instrument under §31.01(13) is an item/tool designed, made or adapted to prevent detection of stolen merchandise by a retail theft detector. It includes a metal/foil-lined shopping bag and an item used to remove a security tag affixed to retail merchandise. A retail theft detector is an electrical, mechanical, electronic or magnetic shoplifting-prevention/detection device, including an essential component. The definition does not eliminate the separate THEFT INTENT; a lawful bag, tool or transaction is not automatically an offense. Retail merchandise under (11) includes tangible property displayed, held, stored or offered for sale by a merchant and gift cards. Theft under §31.03 requires unlawful appropriation with intent to deprive, with the §31.01 definitions governing. A completed theft or successful detector bypass is not stated as an element of this instrument branch; intent to commit theft remains necessary.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Class A applies under §31.15(c), not a merchandise-value ladder. H.B.2482 relocated the definitions to §31.01 and repealed former §31.15(a) effective September 1, 2011, with earlier law retained if any offense element predates that date. The conduct offense itself predates that relocation. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-15-offer",
+    "name": "Retail-theft shielding/deactivation instrument: knowingly offering for sale",
+    "officialTitle": "POSSESSION, MANUFACTURE, OR DISTRIBUTION OF CERTAIN INSTRUMENTS USED TO COMMIT RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.15(b)(2)",
+    "citation": "Tex. Penal Code § 31.15(b)(2)",
+    "conduct": "WITH INTENT TO USE THE INSTRUMENT TO COMMIT THEFT, knowingly offering for sale a shielding or deactivation instrument. A shielding/deactivation instrument under §31.01(13) is an item/tool designed, made or adapted to prevent detection of stolen merchandise by a retail theft detector. It includes a metal/foil-lined shopping bag and an item used to remove a security tag affixed to retail merchandise. A retail theft detector is an electrical, mechanical, electronic or magnetic shoplifting-prevention/detection device, including an essential component. The definition does not eliminate the separate THEFT INTENT; a lawful bag, tool or transaction is not automatically an offense. Retail merchandise under (11) includes tangible property displayed, held, stored or offered for sale by a merchant and gift cards. Theft under §31.03 requires unlawful appropriation with intent to deprive, with the §31.01 definitions governing. A completed theft or successful detector bypass is not stated as an element of this instrument branch; intent to commit theft remains necessary.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Class A applies under §31.15(c), not a merchandise-value ladder. H.B.2482 relocated the definitions to §31.01 and repealed former §31.15(a) effective September 1, 2011, with earlier law retained if any offense element predates that date. The conduct offense itself predates that relocation. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-15-distribute",
+    "name": "Retail-theft shielding/deactivation instrument: knowingly otherwise distributing",
+    "officialTitle": "POSSESSION, MANUFACTURE, OR DISTRIBUTION OF CERTAIN INSTRUMENTS USED TO COMMIT RETAIL THEFT.",
+    "category": "misdemeanor",
+    "code": "31.15(b)(2)",
+    "citation": "Tex. Penal Code § 31.15(b)(2)",
+    "conduct": "WITH INTENT TO USE THE INSTRUMENT TO COMMIT THEFT, knowingly otherwise distributing a shielding or deactivation instrument. A shielding/deactivation instrument under §31.01(13) is an item/tool designed, made or adapted to prevent detection of stolen merchandise by a retail theft detector. It includes a metal/foil-lined shopping bag and an item used to remove a security tag affixed to retail merchandise. A retail theft detector is an electrical, mechanical, electronic or magnetic shoplifting-prevention/detection device, including an essential component. The definition does not eliminate the separate THEFT INTENT; a lawful bag, tool or transaction is not automatically an offense. Retail merchandise under (11) includes tangible property displayed, held, stored or offered for sale by a merchant and gift cards. Theft under §31.03 requires unlawful appropriation with intent to deprive, with the §31.01 definitions governing. A completed theft or successful detector bypass is not stated as an element of this instrument branch; intent to commit theft remains necessary.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Class A applies under §31.15(c), not a merchandise-value ladder. H.B.2482 relocated the definitions to §31.01 and repealed former §31.15(a) effective September 1, 2011, with earlier law retained if any offense element predates that date. The conduct offense itself predates that relocation. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.15",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-30-03-coin-machine",
+    "name": "Burglary of coin-operated or coin collection equipment",
+    "officialTitle": "BURGLARY OF COIN-OPERATED OR COIN COLLECTION MACHINES.",
+    "category": "misdemeanor",
+    "code": "30.03(a)",
+    "citation": "Tex. Penal Code § 30.03(a)",
+    "conduct": "WITHOUT the owner’s effective consent, BREAKING OR ENTERING a coin-operated machine, coin collection machine, or other coin-operated/coin-collection receptacle, contrivance, apparatus or equipment used to provide LAWFUL amusement, goods, services, other valuable things or telecommunications, WITH INTENT TO OBTAIN PROPERTY OR SERVICES. Entry includes every kind of entry except one with effective owner consent under (b). The machine/collection limitation must be established; not every electronic payment device automatically qualifies. Actual acquisition of property/services is not stated as a completed-offense requirement, but the specific intent is required. This provision does not import vehicle burglary’s separate repeat-offense ladder.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Ordinarily Class A under §30.03(c). Under §12.50(a), (b)(8), (c) and (e), a qualifying disaster-declared or emergency-evacuation area AT THE TIME of the offense raises the Class A minimum confinement to 180 days; it does not automatically reclassify the offense as a felony. The maximum remains one year, with possible fine up to $4,000, absent another independently applicable rule. No disaster finding or cumulative stacking is presumed. The underlying coin-machine offense predates the currently retained 2024/2025 amendments to the general disaster provision; those amendments are not its creation date. Earlier conduct requires the governing earlier law. Other applicable punishment findings require their own facts and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.03",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.03",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]

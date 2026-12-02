@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(717);
+  expect(charges).toHaveLength(735);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -354,4 +354,14 @@ test("Texas railroad scopes retain exact injury, loss and labor-right boundaries
  expect(charges.find(c=>c.id==="tx-pc-28-07-obstruct-100-750")?.maxPenalty).toMatch(/^Class B/);
  expect(charges.find(c=>c.id==="tx-pc-28-07-derail-300000-plus")?.description).toContain("MOVES ON TRACKS");
  expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+});
+
+test("Texas theft instruments retain intended-grade and coin-machine boundaries",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-theft-instruments.json","utf8"));expect(batch).toHaveLength(18);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-16-01-possess-intended-sj")?.maxPenalty).toMatch(/^Class A/);
+ expect(charges.find(c=>c.id==="tx-pc-16-01-sell")?.maxPenalty).toMatch(/^State jail/);
+ expect(charges.find(c=>c.id==="tx-pc-31-15-possess")?.description).toContain("WITH INTENT TO USE THE INSTRUMENT TO COMMIT THEFT");
+ expect(charges.find(c=>c.id==="tx-pc-30-03-coin-machine")?.maxPenalty).toContain("minimum confinement to 180 days");
+ expect(charges.some(c=>c.id==="tx-pc-16-01-possess-intended-c")).toBe(false);
 });

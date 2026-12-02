@@ -1,3 +1,5 @@
+import theftInstrumentRows from "../../../shared/texas-theft-instruments.json";
+import theftInstrumentEvidence from "../output/texas-theft-instruments-evidence.json";
 import railroadRows from "../../../shared/texas-railroad-interference.json";
 import railroadEvidence from "../output/texas-railroad-interference-evidence.json";
 import propertyInterferenceRows from "../../../shared/texas-property-interference.json";
@@ -96,6 +98,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["theft-instruments", { rows: theftInstrumentRows, evidence: Object.entries(theftInstrumentEvidence) }],
   ["railroad-interference", { rows: railroadRows, evidence: Object.entries(railroadEvidence) }],
   ["property-interference", { rows: propertyInterferenceRows, evidence: Object.entries(propertyInterferenceEvidence) }],
   ["arson-damage", { rows: arsonRows, evidence: Object.entries(arsonEvidence) }],
