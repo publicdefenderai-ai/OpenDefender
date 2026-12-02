@@ -60,3 +60,8 @@ it("binds differing2007 and2011 transitions and2015 agency nomenclature",()=>{
  expect(bills[0].spans.find(s=>s.section==="2")!.text).toContain("any element of the offense was committed before");expect(bills[1].spans.find(s=>s.section==="45")!.text).toContain("any element of the violation occurs on or after");expect(bills[2].spans.find(s=>s.section==="143")!.text).toContain("Texas Juvenile Justice Department");expect(bills[2].spans.find(s=>s.section==="151")!.text).toContain("September 1, 2015");
  for(const r of rows){expect(r.conduct).not.toContain("—");expect(r.penalty).not.toContain("—");expect(r.penalty).not.toContain("new 2025");}
 });
+
+it("keeps the full contracted-confinement definition distinct from community corrections",()=>{
+ expect(evidence["PE:1.07"].text).toContain("(C) a confinement facility operated under contract with any division of the Texas Department of Criminal Justice");
+ for(const r of rows.slice(7)){expect(r.conduct).toContain("confinement facilities operated under contract with any division of the Texas Department of Criminal Justice");expect(r.conduct).toContain("community corrections facilities operated by community supervision/corrections departments");expect(r.conduct).not.toContain("TDCJ-contract community corrections");}
+});
