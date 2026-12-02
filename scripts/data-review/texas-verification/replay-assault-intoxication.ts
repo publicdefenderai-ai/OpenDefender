@@ -1,3 +1,5 @@
+import vulnerableFinancialRows from "../../../shared/texas-vulnerable-financial.json";
+import vulnerableFinancialEvidence from "../output/texas-vulnerable-financial-evidence.json";
 import mailKeyRows from "../../../shared/texas-mail-key.json";
 import mailKeyEvidence from "../output/texas-mail-key-evidence.json";
 import { texasEvidenceKey } from "../../../shared/texas-enactment-identity";
@@ -107,6 +109,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["vulnerable-financial", {rows:vulnerableFinancialRows,evidence:Object.entries(vulnerableFinancialEvidence)}],
   ["mail-key", { rows: mailKeyRows, evidence: Object.entries(mailKeyEvidence) }],
   ["commitment-custody", { rows: commitmentCustodyRows, evidence: Object.entries(commitmentCustodyEvidence) }],
   ["escape-custody", { rows: escapeCustodyRows, evidence: Object.entries(escapeCustodyEvidence) }],
