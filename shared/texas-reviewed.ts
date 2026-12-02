@@ -1,3 +1,4 @@
+import mailKey from "./texas-mail-key.json";
 import { texasEnactmentReader, type TexasEnactmentIdentity } from "./texas-enactment-identity";
 import commitmentCustody from "./texas-commitment-custody.json";
 import escapeCustody from "./texas-escape-custody.json";
@@ -56,6 +57,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...mailKey,
   ...theftInstruments,
   ...organizedRetail,
   ...escapeCustody,

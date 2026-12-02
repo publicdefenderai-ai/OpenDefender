@@ -10,10 +10,12 @@ describe("committed Texas deployment seed", () => {
     expect(manifest.source).toBe(
       "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",
     );
-    expect(manifest.catalogRecords).toHaveLength(889);
-    expect(seed.selectableChargeIds).toHaveLength(810);
+    expect(manifest.catalogRecords).toHaveLength(891);
+    expect(seed.selectableChargeIds).toHaveLength(812);
     expect(seed.sources.every((source) =>
-      source.canonicalUrl.startsWith("https://tcss.legis.texas.gov/resources/"),
+      source.sourceKey === "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3"
+        ? source.canonicalUrl === "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm"
+        : source.canonicalUrl.startsWith("https://tcss.legis.texas.gov/resources/"),
     )).toBe(true);
     expect(seed.snapshots.every((snapshot) =>
       snapshot.metadata.attorneyReview === "pending",

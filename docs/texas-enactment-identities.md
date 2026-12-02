@@ -23,3 +23,5 @@ This prerequisite does not add the full sentencing/definition content package or
 Focused tests exercise discriminator validation, independent full/selected hashes, immutable original source retention, source/provision/seed rebuilding, enrolled reader labels, sibling/unspecified identity rejection, unchanged generic behavior and continued candidate holds. Existing candidate replay checks the selected body against the separately retained enrolled bill. Required batch consistency, typecheck, production build, compact-manifest checks and isolated existing Texas browser scenarios verify integration. The scope is a prerequisite, not a claim that new choices are live.
 
 This draft stacks explicitly on PR 342. Merge 342 first, then retarget this draft to main. Its 35 custody choices are inherited, not added by the enactment prerequisite. Pre-handoff integration preserved both source registries and both import sets.
+
+The subsequent [mail-key content package](texas-mail-key.md) adds only the two exact reviewed mail-key IDs using this contract. The historical candidate and acquisition evidence remain unchanged; the other same-number statutes are not cleared.
