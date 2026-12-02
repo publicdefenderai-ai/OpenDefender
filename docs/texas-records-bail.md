@@ -89,6 +89,6 @@ No import, receipt issuance/renewal, activation, production operation or publica
 
 ## Next research scope
 
-The remaining Class C disorderly-conduct branches in §42.01(a)(1)–(6) and (10)–(12) are queued for the next Texas review. They are not added by this batch.
+The subsequent [disorderly-conduct review](texas-disorderly-class-c.md) covers the supported Class C branches. The §42.01(a)(4) abuse/threat application and generic `tx-disorderly-conduct` identity remain held. Current §42.01 ends at (a)(11); there is no (a)(12). These later records were not part of this records/bail batch.
 
 Pagination follow-up: all three Texas browser specs share the same snapshot-bound catalog helper. Every page must carry a valid unchanged snapshot and total; duplicate IDs, premature termination and offset drift fail. Original charge, grading, instruction and withholding assertions remain. The focused coverage and records/bail suites passed 12/12 after the inherited 77-held coverage correction; typecheck and production build passed.

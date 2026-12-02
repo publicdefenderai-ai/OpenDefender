@@ -3577,7 +3577,7 @@ export default {
       },
       "statusLapse": {
         "title": "¿Qué Pasa Si Su Estatus Expira?",
-        "dontPanic": "No Entre en Pánico",
+        "dontPanic": "Qué significa la pérdida de estatus",
         "dontPanicText": "Un estatus expirado no significa deportación inmediata. Consulte con un abogado de inmigración inmediatamente para entender sus opciones.",
         "gatherDocs": "Reúna Documentos",
         "gatherDocsText": "Recopile todos sus documentos de inmigración, prueba de presencia continua y cualquier correspondencia de USCIS. Estos serán cruciales para cualquier remedio.",
