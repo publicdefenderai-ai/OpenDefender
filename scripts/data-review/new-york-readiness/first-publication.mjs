@@ -1,0 +1,57 @@
+/** Bounded view of the existing collector. This is not a publication decision. */
+import fs from 'node:fs';
+import path from 'node:path';
+import {pathToFileURL,fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../..');
+const digest=s=>createHash('sha256').update(s).digest('hex');
+export const firstIds=['ny-petit-larceny','ny-criminal-possession-of-stolen-property','ny-vandalism','ny-trespass-after-warning'];
+const artifactSpecs=[
+ ['new-york-first-pass','candidate-review.json',['candidate-sources.json','overlay-baseline.json','baseline.json']],
+ ['new-york-informational-copy','candidate-copy.json',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
+ ['new-york-misdemeanor-chronology','candidate-chronology.json',['enactments.json']],
+ ['new-york-mischief-trespass-instructions','candidate-instructions.json',['instruction-excerpts.json']]
+];
+async function replayArtifacts(){
+ const artifacts=[];const packets={};
+ for(const [folder,file,extra]of artifactSpecs){
+  const dir=path.join(root,'scripts/data-review',folder),raw=fs.readFileSync(path.join(dir,file),'utf8');
+  const module=await import(pathToFileURL(path.join(dir,'review.mjs')).href),packet=JSON.parse(raw);
+  if(JSON.stringify(module.build())!==JSON.stringify(packet))throw Error('First-publication prerequisite replay mismatch');
+  packets[folder]=packet;
+  for(const f of [file,...extra,'review.mjs']){const relative=`scripts/data-review/${folder}/${f}`;artifacts.push({path:relative,sha256:digest(fs.readFileSync(path.join(root,relative))),status:'replayed_research_not_legal_clearance'});}
+ }
+ return {artifacts,packets};
+}
+export async function firstPublication(research){
+ const {artifacts,packets}=await replayArtifacts();
+ const first=packets['new-york-first-pass'].records;
+ if(first.length!==4||first.some((r,i)=>r.id!==firstIds[i]))throw Error('Unexpected first-pass identity scope');
+ const needed=new Set(first.flatMap(r=>r.bindings.map(b=>b.sourceKey)));
+ // Knowledge definition used by the merged instruction packet is not in all parent bindings.
+ needed.add('ny:PEN:15.05');
+ const sources=research.sources.filter(s=>needed.has(s.sourceKey));
+ if(sources.length!==needed.size)throw Error('Missing bounded comparison dependency');
+ for(const s of sources){if(s.sourceKey!==`ny:${s.lawId}:${s.section}`||!s.versions.length)throw Error('Invalid bounded identity');for(const v of s.versions)if(digest(v.text)!==v.contentSha256)throw Error('Bounded source hash mismatch');}
+ const instructionRecords=packets['new-york-mischief-trespass-instructions'].records;
+ for(const r of instructionRecords){const b=r.mentalStateEvidence,s=sources.find(s=>s.sourceKey===b.sourceKey);if(!s?.versions.some(v=>v.contentSha256===b.contentSha256))throw Error('Instruction dependency missing from retained versions');}
+ for(const r of first)for(const b of r.bindings){const s=sources.find(s=>s.sourceKey===b.sourceKey);if(!s.versions.some(v=>v.contentSha256===b.contentSha256))throw Error('Parent binding missing from retained versions');}
+ const byId=new Map(research.inventory.records.filter(r=>r.packet==='new-york-first-pass').map(r=>[r.id,r]));
+ const scopes={
+  'ny-petit-larceny':{proposedScope:'155.25 with applicable155.05 theories and judicially qualified155.15; no value ceiling invented',unresolved:['Theory-specific instruction/application review beyond the claim-of-right qualification; higher-degree selection boundaries']},
+  'ny-criminal-possession-of-stolen-property':{proposedScope:'165.40 knowing possession and either statutory intent;165.55(1) optional intent inference only',unresolved:['Other165.55 presumptions excluded; applicable offense/dependency chronology and higher-degree selection boundaries']},
+  'ny-vandalism':{proposedScope:'145.00(1),(3),(4) only for a later bounded product proposal',unresolved:['145.00(2) excluded pending separate abandoned-building qualification review/integration; parent candidate currently covers1–4 and cannot be installed wholesale']},
+  'ny-trespass-after-warning':{proposedScope:'140.10(a) only for a later bounded product proposal',unresolved:['140.10(b)–(g) excluded pending separate school/camp/housing/railroad qualification review/integration; parent candidate currently coversa–g and cannot be installed wholesale','Exact citation correction140.05→140.10 remains candidate-only; generic warning does not establish subsection(a)']}
+ };
+ const records=firstIds.map(id=>{
+  const r=byId.get(id);if(!r)throw Error('Missing first-pass inventory row');
+  return {...r,...scopes[id],evidenceStatus:'research_supplied_not_publication_clearance',publicationReady:false,remainingRequirements:['API_source_comparison','offense_date_and_amendment_application','judicial_and_CJI_limits','exact_legacy_identity_and_citation_reconciliation','informational_content_and_translations','selector_saved_guidance_print_export_tests','explicit_bounded_product_scope_and_owner_review','existing_holds_preserved_no_automatic_ID_substitution']};
+ });
+ const pending=[
+  {pr:332,scope:'145.00(2);140.10(e)–(g)',path:'scripts/data-review/new-york-property-remaining-instructions/candidate-instructions.json'},
+  {pr:334,scope:'140.10(b)–(d) school/camp applications',path:'scripts/data-review/new-york-school-camp-instructions/candidate-instructions.json'}
+ ].map(x=>({...x,status:fs.existsSync(path.join(root,x.path))?'present_but_not_incorporated_requires_explicit_scope_review':'not_in_this_revision_not_incorporated',clearsHold:false}));
+ const selectedSources=sources.map(({versions,...s})=>({...s,retainedConflict:versions.length>1||versions.some(v=>v.officialTitles.length>1),versions:versions.map(({text,...v})=>v)}));
+ const inventory={...research.inventory,registrationPrerequisite:{status:'outside_this_four_identity_scope'},scope:'first_four_identity_prerequisite_comparison_only',parentResearchInventorySha256:digest(JSON.stringify(research.inventory)),counts:{inheritedContextPackets:research.inventory.packets.length,recordMappings:4,heldApplications:0,uniqueStatuteKeys:sources.length,retainedTextVersions:sources.reduce((n,s)=>n+s.versions.length,0),conflictingKeys:sources.filter(s=>s.versions.length>1||s.versions.some(v=>v.officialTitles.length>1)).length,publicationReady:0},records,holds:[],sources:selectedSources,firstPublicationPrerequisites:{artifacts,pending,scopeLimits:'The empty holds array means this collector view has no separate held-alternative rows; excluded subdivisions and all outstanding publication requirements remain in records. No hold is removed. All retained versions/occurrences for selected keys are compared, including conflicts.',completedResearch:['Informational copy candidate and supported claim-of-right/stolen-property qualifications','2019 imprisonment-amendment chain; not every offense/dependency chronology','145.00(1),(3),(4) and140.10(a) instruction excerpts'],nextSteps:['Run this bounded API comparison in an already approved credential environment; return all three artifacts with their inventory hash','Review actual source differences once; an equal comparison does not approve dates or content','Prepare separate product integration for the expressly bounded scopes, complete language review and selector/saved-guidance/print/PDF tests','Only separately approved release and production reconciliation may change availability']}};
+ return {inventory,sources};
+}
