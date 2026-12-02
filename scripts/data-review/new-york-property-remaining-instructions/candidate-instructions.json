@@ -1,0 +1,311 @@
+{
+  "status": "candidate_instructions_no_publication_or_activation",
+  "instructionPackageSha256": "d46e5f8314e402acd29e95fa3c5d909227811d35698991e7a33532a83613bc43",
+  "records": [
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(2)",
+      "status": "instruction_qualification_only",
+      "content": {
+        "en": {
+          "text": "Section 145.00(2) concerns intentional participation in destruction of a dwelling certified as abandoned under RPAPL §1971, not merely a vacant or neglected building. Under §1971-a, destruction includes intentional removal or damage of a fixture or structural part; demolition of the entire building is not required. Absence of a right or departmental/owner permission, and absence of reasonable grounds to believe in that right or permission, remain required. Certification and the underlying statutory process cannot be assumed from appearance alone.",
+          "translationDraft": false
+        },
+        "es": {
+          "text": "El §145.00(2) se refiere a participar intencionalmente en la destrucción de una vivienda certificada como abandonada conforme al §1971 de la RPAPL, no simplemente un edificio vacío o descuidado. Según el §1971-a, la destrucción incluye retirar o dañar intencionalmente un elemento fijo o una parte de la estructura; no exige demoler todo el edificio. Siguen siendo necesarias la ausencia de un derecho o permiso del departamento o del propietario y la ausencia de motivos razonables para creer que existe ese derecho o permiso. La certificación y su procedimiento legal no pueden presumirse solo por la apariencia.",
+          "translationDraft": true
+        },
+        "zh": {
+          "text": "§145.00(2)涉及故意参与毁坏依RPAPL §1971被认证为废弃的住宅，而非仅仅空置或失修的建筑。根据§1971-a，毁坏包括故意移除或损坏固定装置或结构的一部分；不要求拆毁整栋建筑。仍须不存在相关权利或主管部门、所有人的许可，也不存在合理理由相信有此权利或许可。不能仅凭外观推定已完成认证及其法定程序。",
+          "translationDraft": true
+        }
+      },
+      "statutoryLead": "§ 145.00 Criminal mischief in the fourth degree.\n\nA person is guilty of criminal mischief in the fourth degree when,\nhaving no right to do so nor any reasonable ground to believe that he or\nshe has such right, he or she:\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "retrievedAt": "2026-11-20T22:47:21.858566+00:00",
+        "start": 279,
+        "end": 469,
+        "text": "2. Intentionally participates in the destruction of an abandoned\nbuilding as defined in section one thousand nine hundred seventy-one-a\nof the real property actions and proceedings law; or\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:RPA:1971",
+          "sourceUrl": "https://www.nysenate.gov/legislation/laws/RPA/1971",
+          "section": "1971",
+          "officialTitle": "Certification of abandonment",
+          "text": "§ 1971. Certification of abandonment. 1. The department may make a\nfinding that a dwelling is abandoned if:\n\n(a) In the case of an occupied dwelling, the owner has failed for a\nperiod of at least three consecutive months either to collect rent or to\ninstitute summary proceedings for nonpayment of rent, and the department\nfinds that the dwelling has become a danger to life, health or safety as\na result of the owner's failure to assume his responsibility for its\ncondition. Such failure may be shown by such facts as an owner's failure\nto provide services including, but not limited to, the failure to make\nrepairs, supply janitorial service, purchase fuel or other needed\nsupplies, or pay utility bills. The appointment of an administrator\npursuant to article seven-A of this chapter shall not prevent the\ndepartment from making a finding that a dwelling is abandoned; or\n\n(b) In the case of a vacant dwelling, it is not sealed or continuously\nguarded as required by law or it was sealed or is continuously guarded\nby a person other than the owner, a mortgagee, lienor or agent thereof,\nand either of the following facts exists:\n\n(i) A vacate order of the department or other governmental agency\ncurrently prohibits occupancy of the dwelling; or\n\n(ii) The tax on such premises has been due and unpaid for a period of\nat least one year; or\n\n(c) In the case of a building for which an administrator has been\nappointed pursuant to article seven-A of this chapter.\n\n(i) no motion for the termination of the judgment entered pursuant to\narticle seven-A of this chapter has been granted by the appointing\ncourt;\n\n(ii) no mortgagee or lienor has commenced foreclosure proceedings; and\n\n(iii) at least six months have passed since the granting of a judgment\nappointing an administrator pursuant to article seven-A of this chapter.\n\n2. When the department finds that a dwelling is abandoned within the\nmeaning of this article, it shall make and file among its records a\ncertification containing such finding and the facts on which it is\nbased. Further, it shall immediately affix to the dwelling in a\nprominent and conspicuous location, a notice that the building has been\nfound to be an abandoned building and that it is a crime to take, remove\nor otherwise damage any fixture or part of the building structure.",
+          "contentSha256": "94a0d064f9bdf9d77f16a21be3400f6e483424c40e49b9e7ea26898eee30370e",
+          "pageSha256": "dd66fc52bd8d4504a75b12349d833db219e0be1d2de7e6dc0a2767b8f00f683e",
+          "retrievedAt": "2026-11-20T22:53:48.624239+00:00",
+          "effectiveDateStart": null,
+          "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+          "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+        },
+        {
+          "sourceKey": "ny:RPA:1971-A",
+          "sourceUrl": "https://www.nysenate.gov/legislation/laws/RPA/1971-A",
+          "section": "1971-A",
+          "officialTitle": "Destruction of abandoned dwellings",
+          "text": "§ 1971-a. Destruction of abandoned dwellings. \"Destruction of an\nabandoned dwelling\" occurs when a person, having no right to do so or\npermission of the department or the owner to take, remove or otherwise\ndamage the fixtures or the structure of the building, nor any reasonable\nground to believe that he has such right or permission, intentionally\nremoves or damages any fixture or part of the structure of a building\nwhich has been certified as abandoned in accordance with the provisions\nof section nineteen hundred seventy-one of this chapter.",
+          "contentSha256": "8577cf5b0e091056a3d666f4c94c5c3424148cade34ed5a2cd26666c3a235a05",
+          "pageSha256": "0a3a894af7dd35e3d03c01ef4f6acbe6511580535abe5a6c3f386c00eb08af36",
+          "retrievedAt": "2026-11-20T22:48:48.090288+00:00",
+          "effectiveDateStart": null,
+          "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+          "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+        }
+      ],
+      "instructionEvidence": {
+        "section": "145.00(2)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(2).pdf",
+        "accessedAt": "2026-12-01T06:07:10Z",
+        "acquisitionMethod": "official_web_reader_excerpt_only",
+        "rawDocumentRetained": false,
+        "rawDocumentSha256": null,
+        "normalization": "PDF line breaks joined; footnote markers and page furniture excluded. Excerpts only, not complete document acquisition; printed applicability dates are not independently verified chronology.",
+        "excerpts": [
+          {
+            "id": "certification",
+            "page": 1,
+            "text": "ABANDONED BUILDING means a dwelling, which has been certified by the municipality as being abandoned.",
+            "excerptSha256": "bbea489691ebd5c2af8c7df8f0848dae68890e573539bf2595f828ef0f1ef124"
+          },
+          {
+            "id": "destruction",
+            "page": 1,
+            "text": "DESTRUCTION OF AN ABANDONED BUILDING occurs when a person intentionally removes or damages any fixture or part of the structure of an abandoned building.",
+            "excerptSha256": "98be73313b24a598cf0d6d578668d6f79274cdfd0b6b642d2c0a75f6a6788438"
+          },
+          {
+            "id": "intent",
+            "page": 1,
+            "text": "Intent means conscious objective or purpose. Thus a person INTENTIONALLY participates in the destruction of an abandoned building when his or her conscious objective or purpose is to participate in the destruction of an abandoned building.",
+            "excerptSha256": "69b2638ddca18120dc112cbc7aa21ef18ed6ab0ce63d0ff0845fff8aa0657eb0"
+          }
+        ]
+      },
+      "incorporatedExcerptIds": [
+        "certification",
+        "destruction",
+        "intent"
+      ]
+    },
+    {
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(e)",
+      "status": "instruction_qualification_only",
+      "content": {
+        "en": {
+          "text": "Section 140.10(e) requires a building used as a public housing project, knowing unlawful entry or remaining, and violation of conspicuously posted rules or regulations governing entry and use. The instruction requires awareness of the absence of license or privilege and of the rule violation. Being a nonresident or the mere presence of a sign does not replace the other elements. Public-access and valid-permission circumstances must still be considered under §140.00(5).",
+          "translationDraft": false
+        },
+        "es": {
+          "text": "El §140.10(e) requiere un edificio utilizado como vivienda pública, entrada o permanencia ilícita a sabiendas y violación de reglas o reglamentos de acceso y uso publicados de forma visible. La instrucción exige conocimiento de la falta de licencia o autorización y de la infracción de las reglas. No ser residente o la mera existencia de un aviso no sustituye los demás elementos. Deben considerarse las circunstancias de acceso público y permiso válido conforme al §140.00(5).",
+          "translationDraft": true
+        },
+        "zh": {
+          "text": "§140.10(e)要求建筑用作公共住房项目、明知而非法进入或逗留，并违反显著张贴的出入及使用规则。指示要求行为人知道自己没有许可或授权，并知道其违反规则。非住户身份或仅有告示不能代替其他要件。仍须根据§140.00(5)考虑公众开放及有效许可的情况。",
+          "translationDraft": true
+        }
+      },
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 1302,
+        "end": 1456,
+        "text": "(e) where the building is used as a public housing project in\nviolation of conspicuously posted rules or regulations governing entry\nand use thereof; or\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:PEN:140.00",
+          "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/140.00",
+          "section": "140.00",
+          "officialTitle": "Criminal trespass and burglary; definitions of terms",
+          "text": "§ 140.00 Criminal trespass and burglary; definitions of terms.\n\nThe following definitions are applicable to this article:\n\n1. \"Premises\" includes the term \"building,\" as defined herein, and any\nreal property.\n\n2. \"Building,\" in addition to its ordinary meaning, includes any\nstructure, vehicle or watercraft used for overnight lodging of persons,\nor used by persons for carrying on business therein, or used as an\nelementary or secondary school, or an inclosed motor truck, or an\ninclosed motor truck trailer. Where a building consists of two or more\nunits separately secured or occupied, each unit shall be deemed both a\nseparate building in itself and a part of the main building.\n\n3. \"Dwelling\" means a building which is usually occupied by a person\nlodging therein at night.\n\n4. \"Night\" means the period between thirty minutes after sunset and\nthirty minutes before sunrise.\n\n5. \"Enter or remain unlawfully.\" A person \"enters or remains\nunlawfully\" in or upon premises when he is not licensed or privileged to\ndo so. A person who, regardless of his intent, enters or remains in or\nupon premises which are at the time open to the public does so with\nlicense and privilege unless he defies a lawful order not to enter or\nremain, personally communicated to him by the owner of such premises or\nother authorized person. A license or privilege to enter or remain in a\nbuilding which is only partly open to the public is not a license or\nprivilege to enter or remain in that part of the building which is not\nopen to the public. A person who enters or remains upon unimproved and\napparently unused land, which is neither fenced nor otherwise enclosed\nin a manner designed to exclude intruders, does so with license and\nprivilege unless notice against trespass is personally communicated to\nhim by the owner of such land or other authorized person, or unless such\nnotice is given by posting in a conspicuous manner. A person who enters\nor remains in or about a school building without written permission from\nsomeone authorized to issue such permission or without a legitimate\nreason which includes a relationship involving custody of or\nresponsibility for a pupil or student enrolled in the school or without\nlegitimate business or a purpose relating to the operation of the school\ndoes so without license and privilege.",
+          "contentSha256": "c7cd579ded50b32cd28c39123e520b89acac12d5686a550988560284011efd37",
+          "pageSha256": "51a4d7148312a500ddcd95de9ff0ad079683ea31c927f2570fedab60e5189484",
+          "retrievedAt": "2026-11-20T22:47:37.833497+00:00",
+          "effectiveDateStart": null,
+          "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+          "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+        }
+      ],
+      "instructionEvidence": {
+        "section": "140.10(e)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(e).pdf",
+        "accessedAt": "2026-12-01T06:07:10Z",
+        "acquisitionMethod": "official_web_reader_excerpt_only",
+        "rawDocumentRetained": false,
+        "rawDocumentSha256": null,
+        "normalization": "PDF line breaks joined; footnote markers and page furniture excluded. Excerpts only, not complete document acquisition; printed applicability dates are not independently verified chronology.",
+        "excerpts": [
+          {
+            "id": "knowledge",
+            "page": 2,
+            "text": "A person KNOWINGLY enters [remains] unlawfully in a building, which is used as a public housing project, in violation of conspicuously posted rules or regulations governing entry and use thereof, when that person is aware that he or she is entering [remaining] in such building without license or privilege to do so and in violation of such rules or regulations.",
+            "excerptSha256": "8bc35a91e948f059f38708e23da5050abcf713898a4e0ecae072a53d5c9933b9"
+          }
+        ]
+      },
+      "incorporatedExcerptIds": [
+        "knowledge"
+      ]
+    },
+    {
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(f)",
+      "status": "instruction_qualification_only",
+      "content": {
+        "en": {
+          "text": "Section 140.10(f) requires knowing unlawful entry or remaining in a building used as a public housing project in violation of a personally communicated request to leave from a housing police officer or another person in charge. This is distinct from the posted-rule branch in (e): a sign alone does not establish the personally communicated request. A request by a person whose authority is not established does not by itself establish this requirement. Absence of license or privilege remains an element.",
+          "translationDraft": false
+        },
+        "es": {
+          "text": "El §140.10(f) requiere entrar o permanecer ilícitamente a sabiendas en un edificio de vivienda pública, infringiendo una solicitud de salir comunicada personalmente por un agente de policía de vivienda u otra persona a cargo. Es distinto de la modalidad de reglas publicadas del inciso (e): un aviso por sí solo no acredita una solicitud comunicada personalmente. Una petición de una persona cuya autoridad no se ha establecido no acredita por sí sola este requisito. La ausencia de licencia o autorización sigue siendo un elemento.",
+          "translationDraft": true
+        },
+        "zh": {
+          "text": "§140.10(f)要求明知而非法进入或逗留于公共住房建筑，并违反住房警员或其他负责人亲自传达的离开要求。这不同于(e)款的张贴规则分支：仅有告示不能证明亲自传达的要求。尚未确立其权限者提出的请求，本身不能证明符合这一要求。没有许可或授权仍是要件。",
+          "translationDraft": true
+        }
+      },
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 1456,
+        "end": 1654,
+        "text": "(f) where a building is used as a public housing project in violation\nof a personally communicated request to leave the premises from a\nhousing police officer or other person in charge thereof; or\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:PEN:140.00",
+          "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/140.00",
+          "section": "140.00",
+          "officialTitle": "Criminal trespass and burglary; definitions of terms",
+          "text": "§ 140.00 Criminal trespass and burglary; definitions of terms.\n\nThe following definitions are applicable to this article:\n\n1. \"Premises\" includes the term \"building,\" as defined herein, and any\nreal property.\n\n2. \"Building,\" in addition to its ordinary meaning, includes any\nstructure, vehicle or watercraft used for overnight lodging of persons,\nor used by persons for carrying on business therein, or used as an\nelementary or secondary school, or an inclosed motor truck, or an\ninclosed motor truck trailer. Where a building consists of two or more\nunits separately secured or occupied, each unit shall be deemed both a\nseparate building in itself and a part of the main building.\n\n3. \"Dwelling\" means a building which is usually occupied by a person\nlodging therein at night.\n\n4. \"Night\" means the period between thirty minutes after sunset and\nthirty minutes before sunrise.\n\n5. \"Enter or remain unlawfully.\" A person \"enters or remains\nunlawfully\" in or upon premises when he is not licensed or privileged to\ndo so. A person who, regardless of his intent, enters or remains in or\nupon premises which are at the time open to the public does so with\nlicense and privilege unless he defies a lawful order not to enter or\nremain, personally communicated to him by the owner of such premises or\nother authorized person. A license or privilege to enter or remain in a\nbuilding which is only partly open to the public is not a license or\nprivilege to enter or remain in that part of the building which is not\nopen to the public. A person who enters or remains upon unimproved and\napparently unused land, which is neither fenced nor otherwise enclosed\nin a manner designed to exclude intruders, does so with license and\nprivilege unless notice against trespass is personally communicated to\nhim by the owner of such land or other authorized person, or unless such\nnotice is given by posting in a conspicuous manner. A person who enters\nor remains in or about a school building without written permission from\nsomeone authorized to issue such permission or without a legitimate\nreason which includes a relationship involving custody of or\nresponsibility for a pupil or student enrolled in the school or without\nlegitimate business or a purpose relating to the operation of the school\ndoes so without license and privilege.",
+          "contentSha256": "c7cd579ded50b32cd28c39123e520b89acac12d5686a550988560284011efd37",
+          "pageSha256": "51a4d7148312a500ddcd95de9ff0ad079683ea31c927f2570fedab60e5189484",
+          "retrievedAt": "2026-11-20T22:47:37.833497+00:00",
+          "effectiveDateStart": null,
+          "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+          "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+        }
+      ],
+      "instructionEvidence": {
+        "section": "140.10(f)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(f).pdf",
+        "accessedAt": "2026-12-01T06:07:10Z",
+        "acquisitionMethod": "official_web_reader_excerpt_only",
+        "rawDocumentRetained": false,
+        "rawDocumentSha256": null,
+        "normalization": "PDF line breaks joined; footnote markers and page furniture excluded. Excerpts only, not complete document acquisition; printed applicability dates are not independently verified chronology.",
+        "excerpts": [
+          {
+            "id": "request",
+            "page": 1,
+            "text": "Under our law, a person is guilty of Criminal Trespass in the Third Degree when that person knowingly enters [remains] unlawfully in a building, which is used as a public housing project, and when that person does so in violation of a personally communicated request to leave the premises from a housing police officer or other person in charge thereof.",
+            "excerptSha256": "536ca000dbf5c4e99e2728306f1c15cb5a731f0d14c70c2776aec40486d94263"
+          }
+        ]
+      },
+      "incorporatedExcerptIds": [
+        "request"
+      ]
+    },
+    {
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(g)",
+      "status": "partial_candidate_instruction_gloss_held",
+      "content": {
+        "en": {
+          "text": "Section 140.10(g) concerns a railroad or rapid-transit right-of-way or yard designated and conspicuously posted as a no-trespass railroad zone, together with knowing unlawful entry or remaining. Mere proximity to tracks does not establish that location and posting. The candidate retains the statutory absence-of-license-or-privilege requirement.",
+          "translationDraft": false
+        },
+        "es": {
+          "text": "El §140.10(g) se refiere a una franja de vía o un patio ferroviario o de transporte rápido, designado y señalizado de forma visible como zona ferroviaria de acceso prohibido, junto con entrada o permanencia ilícita a sabiendas. La mera cercanía a las vías no acredita esa ubicación ni señalización. El candidato conserva el requisito legal de ausencia de licencia o autorización.",
+          "translationDraft": true
+        },
+        "zh": {
+          "text": "§140.10(g)涉及铁路或快速轨道交通的路权用地或车场，须被指定并显著标示为禁止进入的铁路区域，同时存在明知而非法进入或逗留。仅仅靠近轨道不能证明符合该地点及标示要求。候选文本保留没有许可或授权的法定要求。",
+          "translationDraft": true
+        }
+      },
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 1654,
+        "end": 1836,
+        "text": "(g) where the property consists of a right-of-way or yard of a\nrailroad or rapid transit railroad which has been designated and\nconspicuously posted as a no-trespass railroad zone.\n\n"
+      },
+      "dependencies": [
+        {
+          "sourceKey": "ny:PEN:140.00",
+          "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/140.00",
+          "section": "140.00",
+          "officialTitle": "Criminal trespass and burglary; definitions of terms",
+          "text": "§ 140.00 Criminal trespass and burglary; definitions of terms.\n\nThe following definitions are applicable to this article:\n\n1. \"Premises\" includes the term \"building,\" as defined herein, and any\nreal property.\n\n2. \"Building,\" in addition to its ordinary meaning, includes any\nstructure, vehicle or watercraft used for overnight lodging of persons,\nor used by persons for carrying on business therein, or used as an\nelementary or secondary school, or an inclosed motor truck, or an\ninclosed motor truck trailer. Where a building consists of two or more\nunits separately secured or occupied, each unit shall be deemed both a\nseparate building in itself and a part of the main building.\n\n3. \"Dwelling\" means a building which is usually occupied by a person\nlodging therein at night.\n\n4. \"Night\" means the period between thirty minutes after sunset and\nthirty minutes before sunrise.\n\n5. \"Enter or remain unlawfully.\" A person \"enters or remains\nunlawfully\" in or upon premises when he is not licensed or privileged to\ndo so. A person who, regardless of his intent, enters or remains in or\nupon premises which are at the time open to the public does so with\nlicense and privilege unless he defies a lawful order not to enter or\nremain, personally communicated to him by the owner of such premises or\nother authorized person. A license or privilege to enter or remain in a\nbuilding which is only partly open to the public is not a license or\nprivilege to enter or remain in that part of the building which is not\nopen to the public. A person who enters or remains upon unimproved and\napparently unused land, which is neither fenced nor otherwise enclosed\nin a manner designed to exclude intruders, does so with license and\nprivilege unless notice against trespass is personally communicated to\nhim by the owner of such land or other authorized person, or unless such\nnotice is given by posting in a conspicuous manner. A person who enters\nor remains in or about a school building without written permission from\nsomeone authorized to issue such permission or without a legitimate\nreason which includes a relationship involving custody of or\nresponsibility for a pupil or student enrolled in the school or without\nlegitimate business or a purpose relating to the operation of the school\ndoes so without license and privilege.",
+          "contentSha256": "c7cd579ded50b32cd28c39123e520b89acac12d5686a550988560284011efd37",
+          "pageSha256": "51a4d7148312a500ddcd95de9ff0ad079683ea31c927f2570fedab60e5189484",
+          "retrievedAt": "2026-11-20T22:47:37.833497+00:00",
+          "effectiveDateStart": null,
+          "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+          "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+        }
+      ],
+      "instructionEvidence": {
+        "section": "140.10(g)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(g).pdf",
+        "accessedAt": "2026-12-01T06:07:10Z",
+        "acquisitionMethod": "official_web_reader_excerpt_only",
+        "rawDocumentRetained": false,
+        "rawDocumentSha256": null,
+        "normalization": "PDF line breaks joined; footnote markers and page furniture excluded. Excerpts only, not complete document acquisition; printed applicability dates are not independently verified chronology.",
+        "excerpts": [
+          {
+            "id": "zone",
+            "page": 1,
+            "text": "Under our law, a person is guilty of Criminal Trespass in the Third Degree when that person knowingly enters [or remains] unlawfully upon real property, where the property consists of a right-of-way or yard of a railroad or rapid transit railroad which has been designated and conspicuously posted as a no-trespass railroad zone.",
+            "excerptSha256": "b8c4e4a6aee7dd977e7955933ce61ddc773fdca56c615a196467266cb6ee1f6c"
+          },
+          {
+            "id": "unresolved-gloss",
+            "page": "1–2",
+            "text": "Under our law, a person enters [remains on] real property without license or privilege, when such person does so without permission from someone authorized to issue such permission, or without a legitimate reason or a purpose relating to the operation of the railroad or rapid transit railroad.",
+            "excerptSha256": "e0a8a0a51d175a66f84ab9b837bde90614ad8c9ffa9aa7b01c45781fc4179359"
+          }
+        ]
+      },
+      "incorporatedExcerptIds": [
+        "zone"
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "id": "railroad-purpose-gloss",
+      "scope": "140.10(g)",
+      "status": "unresolved_source_discrepancy_no_publication",
+      "excerptId": "unresolved-gloss",
+      "reason": "CJI cites140.00(5) for a railroad-purpose passage; the retained and current official statute contains special school language, not this railroad passage. No conclusion that either source is invalid; independent reconciliation required."
+    }
+  ],
+  "remainingRequirements": [
+    "Complete raw CJI packaging and applicable chronology",
+    "School/camp140.10(b)-(d) not covered",
+    "API comparison, exact identities/citations and product integration",
+    "Resolve railroad-purpose gloss before clearing140.10(g)",
+    "Draft translations and existing runtime holds remain"
+  ]
+}
