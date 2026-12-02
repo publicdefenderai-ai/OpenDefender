@@ -44,8 +44,10 @@ import { texasDwiHashes } from "@shared/texas-dwi";
 import { TEXAS_DWI_SNAPSHOT_HASHES } from "./texas-dwi-snapshot-hashes";
 
 export const texasReviewedTextHashes: Readonly<Record<string, string>> = {
+  "PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554",
   ...texasDwiHashes, ...Object.fromEntries(Object.entries({ ...evidence, ...possession, ...theft, ...propertyAccess, ...arrest, ...closeout, ...carry, ...loss, ...burglary, ...weights, ...delivery, ...family, ...justice, ...road, ...fraud, ...protectedAssault, ...robbery, ...threats, ...prohibited, ...intoxicationHarm, ...childSexual, ...communications, ...animals, ...protectiveFirearms, ...indecentContact, ...commerce, ...publicPeace, ...recordsBail, ...deadlyFluid, ...disorderlyClassC, ...serviceForgery, ...roadwayDuties, ...supervisionObstruction, ...mailIdentity, ...orderFollowups, ...drugTestInhalants, ...arsonDamage, ...propertyInterference, ...railroadInterference, ...theftInstruments, ...organizedRetail, ...escapeCustody }).map(([key, doc]) => [key, doc.textSha256])),
 };
 export const texasReviewedSnapshotHashes: Readonly<Record<string, string>> = {
+  "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3": "d6e05cfdca387229d80ea2fa4a78778874020ec91e30be4705689cc36470d9be",
   ...TEXAS_DWI_SNAPSHOT_HASHES, ...Object.fromEntries(Object.entries({ ...evidence, ...possession, ...theft, ...propertyAccess, ...arrest, ...closeout, ...carry, ...loss, ...burglary, ...weights, ...delivery, ...family, ...justice, ...road, ...fraud, ...protectedAssault, ...robbery, ...threats, ...prohibited, ...intoxicationHarm, ...childSexual, ...communications, ...animals, ...protectiveFirearms, ...indecentContact, ...commerce, ...publicPeace, ...recordsBail, ...deadlyFluid, ...disorderlyClassC, ...serviceForgery, ...roadwayDuties, ...supervisionObstruction, ...mailIdentity, ...orderFollowups, ...drugTestInhalants, ...arsonDamage, ...propertyInterference, ...railroadInterference, ...theftInstruments, ...organizedRetail, ...escapeCustody }).map(([key, doc]) => [`tx:${key}`, doc.snapshotHash])),
 };
