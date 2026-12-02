@@ -1,0 +1,192 @@
+{
+  "status": "candidate_only_no_publication_or_activation",
+  "instructionPackageSha256": "78be91affd37080286e81827f16695895a87e93fb9310fe9e541e3040925350a",
+  "records": [
+    {
+      "scope": "school-posted",
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(b)",
+      "status": "instruction_qualification_only",
+      "summary": "The school application of §140.10(b) concerns a building used as an elementary or secondary school and conspicuously posted entry/use rules. The instruction requires awareness both of lacking license or privilege and of violating those rules. Mere presence, a generic warning, or a rule violation without the required knowledge does not replace these elements.",
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 282,
+        "end": 671,
+        "text": "(b) where the building is utilized as an elementary or secondary\nschool or a children's overnight camp as defined in section one thousand\nthree hundred ninety-two of the public health law or a summer day camp\nas defined in section one thousand three hundred ninety-two of the\npublic health law in violation of conspicuously posted rules or\nregulations governing entry and use thereof; or\n\n"
+      },
+      "instructionEvidence": {
+        "subdivision": "(b)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(b).pdf",
+        "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 1987",
+        "text": "A person KNOWINGLY enters [remains] unlawfully in a building, which is utilized as an elementary or secondary school, in violation of conspicuously posted rules or regulations governing entry and use thereof, when that person is aware that he or she is entering [remaining] in such building without license or privilege to do so, and in violation of such rules or regulations.",
+        "excerptSha256": "505a3d3ae57d7591f3145d314abd9f2f65e0518035c67c7b4cb1f3715c4ebb02"
+      },
+      "campDefinition": null,
+      "publicationReady": false
+    },
+    {
+      "scope": "school-city-request",
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(c)",
+      "status": "instruction_qualification_only",
+      "summary": "Section 140.10(c) concerns a school building or real property within a city whose population exceeds one million. It requires a personally communicated request to leave by a principal, custodian or other person in charge, and awareness of both the lack of license or privilege and violation of that request. Posted rules alone do not establish this branch.",
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 671,
+        "end": 968,
+        "text": "(c) located within a city with a population in excess of one million\nand where the building or real property is utilized as an elementary or\nsecondary school in violation of a personally communicated request to\nleave the premises from a principal, custodian or other person in charge\nthereof; or\n\n"
+      },
+      "instructionEvidence": {
+        "subdivision": "(c)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(c).pdf",
+        "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 1987",
+        "text": "A person KNOWINGLY enters [remains] unlawfully in a building [or upon real property] which is located within a city with a population in excess of one million and is utilized as an elementary or secondary school, in violation of a personally communicated request to leave the premises from a principal, custodian, or other person in charge thereof, when that person is aware that he or she is entering [remaining] in such building [or upon such real property] without license or privilege to do so and in violation of such a request to leave.",
+        "excerptSha256": "66f15013db1ecc785b74e365aaee57621e4908919bc8ecae020520abd7223abe"
+      },
+      "campDefinition": null,
+      "publicationReady": false
+    },
+    {
+      "scope": "school-outside-city-request",
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(d)",
+      "status": "instruction_qualification_only",
+      "summary": "Section 140.10(d) concerns a school building or real property outside a city whose population exceeds one million. Its personal-request list expressly includes a school board member or trustee, as well as a principal, custodian or other person in charge. Awareness of the lack of license or privilege and violation of that request remains required.",
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 968,
+        "end": 1302,
+        "text": "(d) located outside of a city with a population in excess of one\nmillion and where the building or real property is utilized as an\nelementary or secondary school in violation of a personally communicated\nrequest to leave the premises from a principal, custodian, school board\nmember or trustee, or other person in charge thereof; or\n\n"
+      },
+      "instructionEvidence": {
+        "subdivision": "(d)",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(d).pdf",
+        "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 1987",
+        "text": "A person KNOWINGLY enters [remains] unlawfully in a building [or upon real property], which is located outside of a city with a population in excess of one million and is utilized as an elementary or secondary school, in violation of a personally communicated request to leave the premises from a principal, custodian, school board member or trustee, or other person in charge thereof, when that person is aware that he or she is entering [remaining] in such building [or upon such real property] without license or privilege to do so and in violation of such a request to leave.",
+        "excerptSha256": "bb630472e779eed1325b5b904a996d0c3ed7c0c34a66ca2619884d8397f50936"
+      },
+      "campDefinition": null,
+      "publicationReady": false
+    },
+    {
+      "scope": "overnight-camp-posted",
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(b)",
+      "status": "camp_instruction_and_regulation_hold",
+      "summary": "The overnight-camp application of §140.10(b) requires the specified building use and conspicuously posted entry/use rules, together with knowing unlawful entry or remaining. PBH §1392(1) defines the camp by supervised organized activities for persons under eighteen and provision for overnight occupancy, subject to the commissioner’s exception power. The definition of the overall camp property does not remove the offense branch’s building requirement. Camp-specific instruction and regulatory applicability remain held.",
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 282,
+        "end": 671,
+        "text": "(b) where the building is utilized as an elementary or secondary\nschool or a children's overnight camp as defined in section one thousand\nthree hundred ninety-two of the public health law or a summer day camp\nas defined in section one thousand three hundred ninety-two of the\npublic health law in violation of conspicuously posted rules or\nregulations governing entry and use thereof; or\n\n"
+      },
+      "instructionEvidence": null,
+      "campDefinition": {
+        "sourceKey": "ny:PBH:1392",
+        "subdivision": "(1)"
+      },
+      "publicationReady": false
+    },
+    {
+      "scope": "day-camp-posted",
+      "id": "ny-trespass-after-warning",
+      "section": "140.10",
+      "subdivision": "(b)",
+      "status": "camp_instruction_and_regulation_hold",
+      "summary": "The summer-day-camp application of §140.10(b) retains the building and conspicuously posted-rule requirements. PBH §1392(2) specifies scheduled use between June 1 and September 15 by children under sixteen, supervised organized activities involving nonpassive recreation with significant injury risk as defined by departmental rules, less than twenty-four hours per day, and no overnight provision. Regulatory definitions and exception powers remain material; not every summer activity is a qualifying camp. The separately defined traveling camp is not silently substituted. Camp-specific instruction and regulatory applicability remain held.",
+      "statutoryLead": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n",
+      "statutoryEvidence": {
+        "sourceKey": "ny:PEN:140.10",
+        "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+        "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+        "start": 282,
+        "end": 671,
+        "text": "(b) where the building is utilized as an elementary or secondary\nschool or a children's overnight camp as defined in section one thousand\nthree hundred ninety-two of the public health law or a summer day camp\nas defined in section one thousand three hundred ninety-two of the\npublic health law in violation of conspicuously posted rules or\nregulations governing entry and use thereof; or\n\n"
+      },
+      "instructionEvidence": null,
+      "campDefinition": {
+        "sourceKey": "ny:PBH:1392",
+        "subdivision": "(2)"
+      },
+      "publicationReady": false
+    }
+  ],
+  "dependencies": [
+    {
+      "sourceKey": "ny:PEN:140.10",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/140.10",
+      "section": "140.10",
+      "officialTitle": "Criminal trespass in the third degree",
+      "text": "§ 140.10 Criminal trespass in the third degree.\n\nA person is guilty of criminal trespass in the third degree when he\nknowingly enters or remains unlawfully in a building or upon real\nproperty\n\n(a) which is fenced or otherwise enclosed in a manner designed to\nexclude intruders; or\n\n(b) where the building is utilized as an elementary or secondary\nschool or a children's overnight camp as defined in section one thousand\nthree hundred ninety-two of the public health law or a summer day camp\nas defined in section one thousand three hundred ninety-two of the\npublic health law in violation of conspicuously posted rules or\nregulations governing entry and use thereof; or\n\n(c) located within a city with a population in excess of one million\nand where the building or real property is utilized as an elementary or\nsecondary school in violation of a personally communicated request to\nleave the premises from a principal, custodian or other person in charge\nthereof; or\n\n(d) located outside of a city with a population in excess of one\nmillion and where the building or real property is utilized as an\nelementary or secondary school in violation of a personally communicated\nrequest to leave the premises from a principal, custodian, school board\nmember or trustee, or other person in charge thereof; or\n\n(e) where the building is used as a public housing project in\nviolation of conspicuously posted rules or regulations governing entry\nand use thereof; or\n\n(f) where a building is used as a public housing project in violation\nof a personally communicated request to leave the premises from a\nhousing police officer or other person in charge thereof; or\n\n(g) where the property consists of a right-of-way or yard of a\nrailroad or rapid transit railroad which has been designated and\nconspicuously posted as a no-trespass railroad zone.\n\nCriminal trespass in the third degree is a class B misdemeanor.",
+      "contentSha256": "28d5b89296324f1cb0e1a13a5031ee4ad72c51684cba3ac335a8f7a5f4ec1467",
+      "pageSha256": "f4e5973027ee3cb110661eb1620183f907813628d7b309552b0d337da9e9bf3a",
+      "retrievedAt": "2026-11-20T22:47:17.024488+00:00",
+      "effectiveDateStart": null,
+      "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+      "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+    },
+    {
+      "sourceKey": "ny:PEN:140.00",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/140.00",
+      "section": "140.00",
+      "officialTitle": "Criminal trespass and burglary; definitions of terms",
+      "text": "§ 140.00 Criminal trespass and burglary; definitions of terms.\n\nThe following definitions are applicable to this article:\n\n1. \"Premises\" includes the term \"building,\" as defined herein, and any\nreal property.\n\n2. \"Building,\" in addition to its ordinary meaning, includes any\nstructure, vehicle or watercraft used for overnight lodging of persons,\nor used by persons for carrying on business therein, or used as an\nelementary or secondary school, or an inclosed motor truck, or an\ninclosed motor truck trailer. Where a building consists of two or more\nunits separately secured or occupied, each unit shall be deemed both a\nseparate building in itself and a part of the main building.\n\n3. \"Dwelling\" means a building which is usually occupied by a person\nlodging therein at night.\n\n4. \"Night\" means the period between thirty minutes after sunset and\nthirty minutes before sunrise.\n\n5. \"Enter or remain unlawfully.\" A person \"enters or remains\nunlawfully\" in or upon premises when he is not licensed or privileged to\ndo so. A person who, regardless of his intent, enters or remains in or\nupon premises which are at the time open to the public does so with\nlicense and privilege unless he defies a lawful order not to enter or\nremain, personally communicated to him by the owner of such premises or\nother authorized person. A license or privilege to enter or remain in a\nbuilding which is only partly open to the public is not a license or\nprivilege to enter or remain in that part of the building which is not\nopen to the public. A person who enters or remains upon unimproved and\napparently unused land, which is neither fenced nor otherwise enclosed\nin a manner designed to exclude intruders, does so with license and\nprivilege unless notice against trespass is personally communicated to\nhim by the owner of such land or other authorized person, or unless such\nnotice is given by posting in a conspicuous manner. A person who enters\nor remains in or about a school building without written permission from\nsomeone authorized to issue such permission or without a legitimate\nreason which includes a relationship involving custody of or\nresponsibility for a pupil or student enrolled in the school or without\nlegitimate business or a purpose relating to the operation of the school\ndoes so without license and privilege.",
+      "contentSha256": "c7cd579ded50b32cd28c39123e520b89acac12d5686a550988560284011efd37",
+      "pageSha256": "51a4d7148312a500ddcd95de9ff0ad079683ea31c927f2570fedab60e5189484",
+      "retrievedAt": "2026-11-20T22:47:37.833497+00:00",
+      "effectiveDateStart": null,
+      "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+      "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+    },
+    {
+      "sourceKey": "ny:PBH:1392",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/PBH/1392",
+      "section": "1392",
+      "officialTitle": "Definitions",
+      "text": "§ 1392. Definitions. As used in this article:\n\n1. \"Children's overnight camp\" shall mean a property consisting of a\ntract of land and any tents, vehicles, buildings or other structures\nthat may be pertinent to its use, any part of which may be occupied by\npersons under eighteen years of age under general supervision for the\npurpose of outdoor or indoor organized activities and on which\nprovisions are made for overnight occupancy of children. The\ncommissioner shall have the power to except by rule from this article\nand the sanitary code a place or facility that is not within the intent\nof this definition.\n\n2. \"Summer day camp\" shall mean a property consisting of a tract of\nland and any tents, vehicles, buildings or other structures that may be\npertinent to its use, any part of which may be occupied on a scheduled\nbasis at any time between June first and September fifteenth in any year\nby children under sixteen years of age under general supervision, for\nthe purpose of indoor or outdoor organized group activities, involving\nnonpassive recreational activities with significant risk of injury, as\nsuch activities are defined by the department in rules and regulations,\nfor a period of less than twenty-four hours on any day the property is\nso occupied, and on which no provisions are made for overnight occupancy\nby such children. The commissioner shall have the power to except by\nrule from this article and the sanitary code a place, facility or\nactivity that is not within the intent of this definition.\n\n3. \"Traveling summer day camp\" shall mean a summer day camp which\nregularly operates in the period between May fifteenth and September\nfifteenth and which regularly transports children under the age of\nsixteen on a regular schedule to a facility, site, or property,\nincluding any tract of land, beach, park, stadium, building, tents or\nother structures pertinent to its use and primarily for the purposes of\norganized group activity. The commissioner shall have the power to\nexcept by rule from this article and the sanitary code a place, facility\nor activity that is not within the intent of this definition.\n\n4. \"Officer\" shall mean the commissioner, the health commissioner of a\ncity with a population of over fifty thousand, the health commissioner\nof a county or part-county health district, the state district health\nofficer, in whose jurisdiction a children's overnight camp, summer day\ncamp, or the primary inclement weather facility of the children's\ntraveling summer day camp is located, or if there be no such facility\nthen the state district health officer in whose jurisdiction the central\noffice is located, any county health director having all the powers and\nduties prescribed in  section three hundred fifty-two of this chapter,\nthe state district sanitary engineer or a grade one public health\nadministrator qualified and appointed pursuant to part  eleven of the\nsanitary code and serving as primary administrator of all health\nprograms in a county or part-county health district.",
+      "contentSha256": "f857900c1706f99c23f8e6d094aacdce05f9941b5b2afa60001772e55a49f104",
+      "pageSha256": "e6689a475daadf7b1ce676423cb3fd2fb401b71a4b4ea0076e7ecfdf62c9ff2c",
+      "retrievedAt": "2026-11-20T22:48:49.306142+00:00",
+      "effectiveDateStart": null,
+      "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+      "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+    },
+    {
+      "sourceKey": "ny:PEN:15.05",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/15.05",
+      "section": "15.05",
+      "officialTitle": "Culpability; definitions of culpable mental states",
+      "text": "§ 15.05 Culpability; definitions of culpable mental states.\n\nThe following definitions are applicable to this chapter:\n\n1. \"Intentionally.\" A person acts intentionally with respect to a\nresult or to conduct described by a statute defining an offense when his\nconscious objective is to cause such result or to engage in such\nconduct.\n\n2. \"Knowingly.\" A person acts knowingly with respect to conduct or to\na circumstance described by a statute defining an offense when he is\naware that his conduct is of such nature or that such circumstance\nexists.\n\n3. \"Recklessly.\" A person acts recklessly with respect to a result or\nto a circumstance described by a statute defining an offense when he is\naware of and consciously disregards a substantial and unjustifiable risk\nthat such result will occur or that such circumstance exists. The risk\nmust be of such nature and degree that disregard thereof constitutes a\ngross deviation from the standard of conduct that a reasonable person\nwould observe in the situation.  A person who creates such a risk but is\nunaware thereof solely by reason of voluntary intoxication also acts\nrecklessly with respect thereto.\n\n4. \"Criminal negligence.\" A person acts with criminal negligence with\nrespect to a result or to a circumstance described by a statute defining\nan offense when he fails to perceive a substantial and unjustifiable\nrisk that such result will occur or that such circumstance exists. The\nrisk must be of such nature and degree that the failure to perceive it\nconstitutes a gross deviation from the standard of care that a\nreasonable person would observe in the situation.",
+      "contentSha256": "d46131dd4d8df91c1dc2a4d60afdde2b975f31d75d583acd7ba527e73fc624a0",
+      "pageSha256": "aa0212ff803e7af2e892055b7377be4d15b3c480e1720586906beafe6dbc2fc1",
+      "retrievedAt": "2026-11-21T07:37:16.625191+00:00",
+      "effectiveDateStart": null,
+      "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+      "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+    }
+  ],
+  "licenseQualification": "PEN §140.00(5) governs license or privilege, including lawful personal orders for public premises and school permission/legitimate-purpose qualifications. No blanket requirement to produce identification or written permission is inferred for every school visitor. School-specific wording is not automatically applied to camps.",
+  "remainingRequirements": [
+    "Complete CJI acquisition; camp instruction text and regulatory definitions/exceptions",
+    "Independent enacted chronology for each branch and applicable conduct date; printed CJI dates are not enactment proof",
+    "API comparison and exact identity/citation integration",
+    "Language and product review; this packet is English research, not translated published content",
+    "All runtime holds and prior separate qualification holds remain unchanged"
+  ]
+}
