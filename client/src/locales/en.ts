@@ -3575,7 +3575,7 @@ export default {
       },
       "statusLapse": {
         "title": "What If Your Status Lapses?",
-        "dontPanic": "Don't Panic",
+        "dontPanic": "Understanding a Status Lapse",
         "dontPanicText": "A lapsed status doesn't mean immediate deportation. Consult with an immigration attorney immediately to understand your options.",
         "gatherDocs": "Gather Documents",
         "gatherDocsText": "Collect all your immigration documents, proof of continuous presence, and any correspondence from USCIS. These will be crucial for any remedy.",

@@ -3576,7 +3576,7 @@ export default {
       },
       "statusLapse": {
         "title": "如果您的身份失效了怎么办？",
-        "dontPanic": "不要慌张",
+        "dontPanic": "了解身份失效",
         "dontPanicText": "身份失效并不意味着会立即被驱逐。请立即咨询移民律师，了解您的选择。",
         "gatherDocs": "收集文件",
         "gatherDocsText": "收集您所有的移民文件、持续居留证明以及 USCIS 的任何通信。这些对于任何补救措施都至关重要。",
