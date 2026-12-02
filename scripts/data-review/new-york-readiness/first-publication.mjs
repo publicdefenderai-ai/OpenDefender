@@ -30,11 +30,14 @@ export async function firstPublication(research){
  const needed=new Set(first.flatMap(r=>r.bindings.map(b=>b.sourceKey)));
  // Knowledge definition used by the merged instruction packet is not in all parent bindings.
  needed.add('ny:PEN:15.05');
+ needed.add('ny:PEN:145.13');
  const sources=research.sources.filter(s=>needed.has(s.sourceKey));
  if(sources.length!==needed.size)throw Error('Missing bounded comparison dependency');
  for(const s of sources){if(s.sourceKey!==`ny:${s.lawId}:${s.section}`||!s.versions.length)throw Error('Invalid bounded identity');for(const v of s.versions)if(digest(v.text)!==v.contentSha256)throw Error('Bounded source hash mismatch');}
  const instructionRecords=packets['new-york-mischief-trespass-instructions'].records;
  for(const r of instructionRecords){const b=r.mentalStateEvidence,s=sources.find(s=>s.sourceKey===b.sourceKey);if(!s?.versions.some(v=>v.contentSha256===b.contentSha256))throw Error('Instruction dependency missing from retained versions');}
+ const ownership=research.inventory.dependencyProfiles?.find(p=>p.name==='new-york-property-ownership');
+ if(!ownership||!sources.find(s=>s.sourceKey==='ny:PEN:145.13')?.versions.some(v=>v.contentSha256===ownership.definitionHash))throw Error('Ownership dependency missing');
  for(const r of first)for(const b of r.bindings){const s=sources.find(s=>s.sourceKey===b.sourceKey);if(!s.versions.some(v=>v.contentSha256===b.contentSha256))throw Error('Parent binding missing from retained versions');}
  const byId=new Map(research.inventory.records.filter(r=>r.packet==='new-york-first-pass').map(r=>[r.id,r]));
  const scopes={
