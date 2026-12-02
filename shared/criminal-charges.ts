@@ -95028,5 +95028,5 @@ export function getSelectableCharges(): CriminalCharge[] {
 
 // Reviewed property-damage branches retain their exact offense identities.
 for (const group of ["Property Crimes", "Theft & Property"]) {
-  chargeCategories[group] = Array.from(new Set([...(chargeCategories[group] ?? []), ...texasReviewedRecords.filter(row => ["16.01", "28.02", "28.04", "28.07", "28.08", "28.09", "30.03", "31.15"].includes(row.references[0].section)).map(row => row.id)]));
+  chargeCategories[group] = Array.from(new Set([...(chargeCategories[group] ?? []), ...texasReviewedRecords.filter(row => ["16.01", "28.02", "28.04", "28.07", "28.08", "28.09", "30.03", "31.15", "31.16"].includes(row.references[0].section)).map(row => row.id)]));
 }

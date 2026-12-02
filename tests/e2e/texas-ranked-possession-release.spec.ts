@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(735);
+  expect(charges).toHaveLength(759);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -364,4 +364,14 @@ test("Texas theft instruments retain intended-grade and coin-machine boundaries"
  expect(charges.find(c=>c.id==="tx-pc-31-15-possess")?.description).toContain("WITH INTENT TO USE THE INSTRUMENT TO COMMIT THEFT");
  expect(charges.find(c=>c.id==="tx-pc-30-03-coin-machine")?.maxPenalty).toContain("minimum confinement to 180 days");
  expect(charges.some(c=>c.id==="tx-pc-16-01-possess-intended-c")).toBe(false);
+});
+
+test("Texas organized retail scopes retain concert, repetition, value and presumption boundaries",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-organized-retail.json","utf8"));expect(batch).toHaveLength(24);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-31-16-concert-under100")?.maxPenalty).toMatch(/^Class B/);
+ expect(charges.find(c=>c.id==="tx-pc-31-16-repeated-150000-plus")?.maxPenalty).toMatch(/^First-degree/);
+ expect(charges.find(c=>c.id==="tx-pc-31-16-benefit-750-2500")?.description).toContain("COMMITTED BY ANOTHER PERSON");
+ expect(charges.find(c=>c.id==="tx-pc-31-16-overwhelm-100-750")?.description).toContain("permits, but does not require");
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
 });
