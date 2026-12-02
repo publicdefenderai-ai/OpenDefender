@@ -1,0 +1,15 @@
+[
+  {
+    "sourceKey": "ny:PEN:145.13",
+    "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/145.13",
+    "section": "145.13",
+    "officialTitle": "Definitions",
+    "text": "\u00a7 145.13 Definitions.\n\nFor the purposes of sections 145.00, 145.05, 145.10 and 145.12 of this\narticle:\n\n\"Property of another\" shall include all property in which another\nperson has an ownership interest, whether or not a person who damages\nsuch property, or any other person, may also have an interest in such\nproperty.",
+    "contentSha256": "9c9796d26388b82accb4974a5479f790bfdf7cc7767e1368e37e1ad194d90284",
+    "pageSha256": "1e2cb306b4c235b6da7b660b89ad5361e25cf049201f0dc540c4a1f6d2c81d70",
+    "retrievedAt": "2026-12-02T05:05:48.187496+00:00",
+    "effectiveDateStart": null,
+    "versionStatus": "current_human_page_separate_enactment_binding",
+    "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+  }
+]
