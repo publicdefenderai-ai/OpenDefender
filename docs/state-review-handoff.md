@@ -1,5 +1,7 @@
 # State review and handoff checklist
 
+Apply the [delivery protocol](state-review-delivery.md) alongside this checklist: preserve full scope, complete related families together, reuse exact evidence, and keep one owned work list. A partial release never retires remaining state scope.
+
 Use this checklist at the start of a state lane, before freezing a publication package, and at a bounded first-launch handoff. A milestone does not establish exhaustive statewide coverage.
 
 1. **Reconcile identities first.** Record each existing ID, statutory citation, disposition and known hold. Reconcile all open and abandoned review PRs by substantive record changes, not their titles or receipt status. Document remaining IDs and genuine omissions separately from aliases and intentionally retired records.
