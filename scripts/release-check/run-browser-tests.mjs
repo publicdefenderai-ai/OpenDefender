@@ -101,6 +101,7 @@ const testProcess = spawn(
     "tests/e2e/immigration-locator-design.spec.ts",
     "tests/e2e/data-sources-design.spec.ts",
     "tests/e2e/developer-design.spec.ts",
+    "tests/e2e/widgets-design.spec.ts",
     "tests/e2e/friends-family-design.spec.ts",
   "tests/e2e/support-hub-design.spec.ts",
   "tests/e2e/employment-design.spec.ts",

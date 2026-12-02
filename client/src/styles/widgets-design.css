@@ -1,0 +1,51 @@
+.widgets-page { max-width:1160px; margin:auto; padding:48px 5% 72px; color:var(--foreground); }
+.widgets-hero { max-width:780px; margin-bottom:36px; }
+.widgets-kicker { color:var(--muted-foreground); font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; }
+.widgets-hero h1 { font-size:clamp(2.2rem,5vw,3.7rem); line-height:1.1; letter-spacing:-.04em; font-weight:500; margin:22px 0; }
+.widgets-hero h1 span { display:block; color:var(--primary); }
+.widgets-hero > p:not(.widgets-kicker) { font-size:1.05rem; line-height:1.8; color:var(--muted-foreground); }
+.widgets-hero .widgets-language-note { font-size:.875rem; margin-top:12px; }
+.widgets-page .widgets-tabs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); width:100%; height:auto; padding:0; border-block:1px solid var(--border); border-radius:0; background:transparent; margin-bottom:32px; }
+.widgets-tabs [role=tab] { min-height:76px; border-radius:0; border-bottom:3px solid transparent; font-size:1.15rem; padding:16px 8px; white-space:normal; }
+.widgets-tabs [role=tab][data-state=active] { background:var(--muted); border-bottom-color:var(--primary); color:var(--foreground); box-shadow:none; }
+.widgets-tabs [role=tab]:hover { background:var(--muted); }
+.widgets-tabs [role=tab]:focus-visible { outline:2px solid var(--ring); outline-offset:-4px; }
+.widgets-workspace { display:grid; grid-template-columns:280px minmax(0,1fr); gap:32px 48px; }
+.widgets-workspace > * { min-width:0; }
+.widgets-page .widgets-panel, .widgets-page .widgets-code, .widgets-page .widgets-instructions { border:0; border-radius:0; background:transparent; box-shadow:none; transition:none; }
+.widgets-panel > div { padding:0; }
+.widgets-panel > div:first-child { margin-bottom:22px; }
+.widgets-panel h2, .widgets-code h2, .widgets-instructions h2 { font-size:1.45rem; font-weight:500; line-height:1.3; letter-spacing:-.025em; }
+.widgets-panel [class*="text-muted"] { line-height:1.75; }
+.widgets-panel label { display:block; margin-bottom:8px; }
+.widgets-panel button[role=combobox] { min-height:44px; font-size:1rem; }
+.widgets-panel > div > .grid { grid-template-columns:minmax(0,1fr); gap:18px; }
+.widgets-workspace > .widgets-panel:nth-child(2) { background:var(--muted); padding:28px; }
+.widgets-workspace > .widgets-panel:nth-child(2) > div:last-child > div { width:100%; max-width:420px; margin:auto; }
+.widgets-code { grid-column:1/-1; border-top:1px solid var(--border)!important; padding-top:26px; }
+.widgets-code-heading { display:flex; flex-direction:row; align-items:start; justify-content:space-between; gap:24px; padding:0 0 16px; }
+.widgets-copy { max-width:320px; text-align:right; }
+.widgets-copy button { min-height:44px; }
+.widgets-copy p { font-size:.8rem; line-height:1.5; margin-top:6px; }
+.widgets-code > div:last-child { padding:0; }
+.widgets-code-text { white-space:pre-wrap; overflow-wrap:anywhere; background:var(--muted); color:var(--foreground); padding:24px; font-size:.85rem; line-height:1.7; }
+.widgets-code-text:focus-visible { outline:2px solid var(--ring); outline-offset:3px; }
+.widgets-instructions { margin-top:44px; padding-top:28px; border-top:1px solid var(--border)!important; }
+.widgets-instructions > div { padding:0; }
+.widgets-instructions > div:first-child { margin-bottom:20px; }
+.widgets-instructions p { line-height:1.8; }
+.widgets-instructions h3 { font-size:1rem; }
+@media(max-width:750px) {
+ .widgets-page { padding:32px 6% 48px; }
+ .widgets-workspace { grid-template-columns:minmax(0,1fr); gap:24px; }
+ .widgets-tabs [role=tab] { font-size:1rem; min-height:64px; gap:6px; }
+ .widgets-tabs svg, .widgets-tabs img { display:none; }
+ .widgets-workspace > .widgets-panel:nth-child(2) { padding:16px; }
+ .widgets-code-heading { flex-direction:column; gap:12px; }
+ .widgets-copy { text-align:left; }
+ .widgets-code-text { padding:16px; }
+}
+@media print { .widgets-tabs, .widgets-copy { display:none!important; } .widgets-workspace { display:block; } .widgets-panel, .widgets-code { margin-bottom:20px; } }
+
+.widgets-related { display:flex; flex-wrap:wrap; gap:16px 28px; border-top:1px solid var(--border); margin-top:36px; padding-top:24px; }
+.widgets-related a { color:var(--primary); display:inline-flex; align-items:center; min-height:44px; text-decoration:underline; text-underline-offset:4px; }
