@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(775);
+  expect(charges).toHaveLength(810);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -383,5 +383,15 @@ test("Texas escape scopes distinguish actual custody, facilitation and implement
  expect(charges.find(c=>c.id==="tx-pc-38-07-employee-secure-felony-confinement")?.description).toContain("AFTER CONVICTION OF A FELONY");
  expect(charges.find(c=>c.id==="tx-pc-38-09-provide-deadly-weapon")?.description).toContain("person in custody OR an inmate");
  expect(charges.find(c=>c.id==="tx-pc-38-09-introduce-ordinary")?.description).toContain("Introduction into a correctional facility and provision to an inmate are separate");
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+});
+
+test("Texas commitment and remaining custody scopes retain independent predicates and exceptions",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-commitment-custody.json","utf8"));expect(batch).toHaveLength(35);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-38-07-juvenile-felony-status")?.description).toContain("SEPARATELY");
+ expect(charges.find(c=>c.id==="tx-pc-38-113-fail-report")?.description).toContain("ALL THREE");
+ expect(charges.find(c=>c.id==="tx-pc-38-114-provide-ordinary")?.description).toContain("EXCLUDES ITEMS SPECIFICALLY PROHIBITED BY §38.11");
+ expect(charges.find(c=>c.id==="tx-pc-38-115-overflight-ordinary")?.description).toContain("Exactly 400 feet is included");
  expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
 });

@@ -14,10 +14,12 @@ The seed rebuilds and verifies the projection, source key, citation and content 
 
 ## Preservation and remaining review
 
-The committed compact manifest is byte-identical. On main `ad2c35c9fc3a1abe422b8f59b5d90ed2ac588b23`, independently serialized seeds before and after this change have SHA-256 `acccf5e9c6df60a7026c446716a9402a88d280e040fb21edad7e9f3f64ee0bd3`: 854 configured records, 775 offline eligible IDs, 355 sources and 9,918 snapshot/link entries. All 79 holds and both absent mail-key candidate IDs remain unchanged. These are local seed results, not production verification.
+The committed compact manifest is byte-identical. On PR 342 head `554e78da0664286f1fdf1ff97cb1c2f6202e8204`, independently serialized seeds before and after this change have SHA-256 `b93fc5d4378d3c8614d641f51e408cc43e1b0a74dc4ee40f2b7bd2e2502313bd`: 889 configured records, 810 offline eligible IDs, 371 sources and 10,326 snapshot/link entries. All 79 holds and both absent mail-key candidate IDs remain unchanged. These are local seed results, not production verification.
 
 This prerequisite does not add the full sentencing/definition content package or decide its eligibility. A subsequent reviewed content change can use this identity path, with exact new IDs and ordinary/repeat predicates, without a schema migration or generic-source alias. Any production evidence comparison and scoped import remain separate. No receipts, acquisition refresh, database operations, publication or activation are included.
 
 ## Verification
 
 Focused tests exercise discriminator validation, independent full/selected hashes, immutable original source retention, source/provision/seed rebuilding, enrolled reader labels, sibling/unspecified identity rejection, unchanged generic behavior and continued candidate holds. Existing candidate replay checks the selected body against the separately retained enrolled bill. Required batch consistency, typecheck, production build, compact-manifest checks and isolated existing Texas browser scenarios verify integration. The scope is a prerequisite, not a claim that new choices are live.
+
+This draft stacks explicitly on PR 342. Merge 342 first, then retarget this draft to main. Its 35 custody choices are inherited, not added by the enactment prerequisite. Pre-handoff integration preserved both source registries and both import sets.

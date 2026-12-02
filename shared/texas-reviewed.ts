@@ -1,4 +1,5 @@
 import { texasEnactmentReader, type TexasEnactmentIdentity } from "./texas-enactment-identity";
+import commitmentCustody from "./texas-commitment-custody.json";
 import escapeCustody from "./texas-escape-custody.json";
 import organizedRetail from "./texas-organized-retail.json";
 import theftInstruments from "./texas-theft-instruments.json";
@@ -58,6 +59,7 @@ export const texasReviewedRecords = [
   ...theftInstruments,
   ...organizedRetail,
   ...escapeCustody,
+  ...commitmentCustody,
   ...railroadInterference,
   ...propertyInterference,
   ...arsonDamage,
