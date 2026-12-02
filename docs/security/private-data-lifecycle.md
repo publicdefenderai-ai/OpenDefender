@@ -12,7 +12,7 @@ Text documents, letter generation, mitigation polishing and attorney AI sections
 
 Document follow-up questions are removed from the UI; the old HTTP endpoint returns 410 without AI processing, and the internal service rejects calls. Full extracted document text is no longer returned merely to support follow-up questions. Summary/download functionality remains. Letter and mitigation free-text fields remain available.
 
-Original-image transmission still needs a decision between disabling image uploads and implementing local extraction before redaction. This draft does not claim that the image path is fixed.
+Image uploads are temporarily disabled in the file picker, supported-type list and server validation for both single and batch requests. The vision-content builder also refuses direct calls. Text-based PDF, DOCX and TXT extraction remains supported. Image support requires tested local extraction and redaction before it can return.
 
 ## Application retention
 

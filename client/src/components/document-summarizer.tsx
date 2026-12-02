@@ -86,8 +86,6 @@ const SUPPORTED_TYPES = [
   { ext: 'PDF', mime: 'application/pdf', maxSize: '10MB' },
   { ext: 'DOCX', mime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', maxSize: '10MB' },
   { ext: 'TXT', mime: 'text/plain', maxSize: '1MB' },
-  { ext: 'PNG', mime: 'image/png', maxSize: '5MB' },
-  { ext: 'JPEG', mime: 'image/jpeg', maxSize: '5MB' },
 ];
 
 const DOCUMENT_TYPES = [
@@ -478,7 +476,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                   id="summary-document-file"
                   ref={fileInputRef}
                   type="file"
-                  accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"
+                  accept=".pdf,.docx,.txt"
                   onChange={handleFileSelect}
                   className="sr-only"
                   aria-label={t('privacyPolicy.documentSummarizer.tool.clickOrDrag')}

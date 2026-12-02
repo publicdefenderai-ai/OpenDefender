@@ -16,5 +16,11 @@ export class ExpiringMap<K, V> extends Map<K, V> {
   clear(): void { this.deadlines.clear(); super.clear(); }
   sweep(): void { for (const [key, deadline] of this.deadlines) if (deadline <= Date.now()) this.delete(key); }
   entries(): MapIterator<[K, V]> { this.sweep(); return super.entries(); }
+  keys(): MapIterator<K> { this.sweep(); return super.keys(); }
+  values(): MapIterator<V> { this.sweep(); return super.values(); }
+  [Symbol.iterator](): MapIterator<[K, V]> { return this.entries(); }
+  forEach(callback: (value: V, key: K, map: Map<K, V>) => void, thisArg?: any): void {
+    this.sweep(); super.forEach(callback, thisArg);
+  }
   close(): void { clearInterval(this.timer); this.clear(); }
 }

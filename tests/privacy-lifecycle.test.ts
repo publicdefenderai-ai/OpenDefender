@@ -48,6 +48,13 @@ describe('private data lifecycle', () => {
   await vi.advanceTimersByTimeAsync(PRIVATE_RECORD_TTL_MS+PRIVATE_CLEANUP_INTERVAL_MS);
   expect(map.size).toBe(0);map.close();
  });
+ it('all iteration methods withhold expired bindings before the scheduled sweep',()=>{
+  const map=new ExpiringMap<string,string>(1000);map.set('private-session','private-owner');
+  vi.setSystemTime(Date.now()+1000);
+  expect([...map.values()]).toEqual([]);expect([...map.keys()]).toEqual([]);
+  map.set('second','private');vi.setSystemTime(Date.now()+1000);expect([...map]).toEqual([]);
+  map.set('third','private');vi.setSystemTime(Date.now()+1000);const visit=vi.fn();map.forEach(visit);expect(visit).not.toHaveBeenCalled();map.close();
+ });
  it('session touches do not extend the original six-hour deadline',async()=>{
   const sessions=createPrivateSessionStore();
   const value={cookie:{maxAge:PRIVATE_RECORD_TTL_MS}} as any;

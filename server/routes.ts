@@ -102,7 +102,7 @@ export async function registerRoutes(
   // ============================================================================
   // SECURITY: Guidance Session Ownership Map
   // Maps case sessionId → express session ID to enforce ownership on retrieval.
-  // In-memory only — bounded by the six-hour private-record lifetime.
+  // In-memory only, bounded by the six-hour private-record lifetime.
   // Cases created before a server restart lose their binding and are accessible
   // only by UUID knowledge (compensating control: rate limiting + 128-bit entropy).
   // Full DB-backed binding is tracked in: docs/security-controls.md
@@ -1921,7 +1921,7 @@ export async function registerRoutes(
         guidance,
       });
 
-      // Ownership binding, in memory only — intentional: no session persistence.
+      // Ownership binding, in memory only; intentional: no session persistence.
       // If the process restarts, the binding is gone and retrieval falls back to
       // UUID-as-token security (see GET handler below). Users are warned before
       // navigating away from unsaved guidance and offered an export, so losing

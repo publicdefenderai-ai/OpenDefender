@@ -43,6 +43,7 @@ for (const language of ['en', 'es', 'zh']) for (const theme of ['light', 'dark']
     await page.getByTestId('summary-consent-continue').click();
     await expect(page.getByTestId('summary-submit')).toBeDisabled();
     const input = page.locator('input[type=file]');
+    await expect(input).toHaveAttribute('accept', '.pdf,.docx,.txt');
     await input.focus();
     await expect(input).toBeFocused();
     await expect(page.locator('.summary-upload')).toHaveCSS('outline-width', '2px');

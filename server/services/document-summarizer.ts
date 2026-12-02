@@ -48,9 +48,6 @@ const SUPPORTED_TYPES = {
   'application/pdf': { ext: 'pdf', maxSize: 10 * 1024 * 1024 }, // 10MB
   'application/vnd.openxmlformats-officedocument.wordprocessingml.document': { ext: 'docx', maxSize: 10 * 1024 * 1024 },
   'text/plain': { ext: 'txt', maxSize: 1 * 1024 * 1024 }, // 1MB
-  'image/png': { ext: 'png', maxSize: MAX_VISION_IMAGE_BYTES },
-  'image/jpeg': { ext: 'jpg', maxSize: MAX_VISION_IMAGE_BYTES },
-  'image/webp': { ext: 'webp', maxSize: MAX_VISION_IMAGE_BYTES },
 };
 
 // Raw extraction is bounded before redaction; final prompt content is bounded
@@ -116,15 +113,7 @@ export function buildBoundedVisionContent(
   mimeType: 'image/png' | 'image/jpeg' | 'image/webp' | 'image/gif',
   filename: string,
 ): Anthropic.Messages.ContentBlockParam[] {
-  const promptFilename = 'uploaded-document';
-  const base64Data = file.toString('base64');
-  const text = `Please analyze this document image and provide a summary. The file is named "${promptFilename}". Extract all visible text and provide the structured analysis.`;
-  const content: Anthropic.Messages.ContentBlockParam[] = [
-    { type: 'image', source: { type: 'base64', media_type: mimeType, data: base64Data } },
-    { type: 'text', text },
-  ];
-  assertClaudeContentBudget(content);
-  return content;
+  throw new Error('Image uploads are temporarily unavailable pending local text extraction and redaction.');
 }
 
 export interface DocumentSummaryRequest {
@@ -189,7 +178,7 @@ export function validateFile(mimeType: string, size: number): SummaryError | nul
   if (!typeConfig) {
     return {
       code: 'UNSUPPORTED_TYPE',
-      message: `Unsupported file type: ${mimeType}. Supported types: PDF, DOCX, TXT, PNG, JPEG, WebP`
+      message: `Unsupported file type: ${mimeType}. Supported types: text-based PDF, DOCX, TXT. Image uploads are temporarily unavailable.`
     };
   }
 

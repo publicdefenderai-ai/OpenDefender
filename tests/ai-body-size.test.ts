@@ -62,10 +62,10 @@ describe('aiBodySizeLimit', () => {
     expect(text.length).toBeLessThan('界'.repeat(4_000).length);
   });
 
-  it('rejects vision files that would exceed the shared Claude input budget after base64 encoding', () => {
+  it('rejects image uploads even when checking the former vision size limit', () => {
     const error = validateFile('image/png', MAX_VISION_IMAGE_BYTES + 1);
 
-    expect(error?.code).toBe('FILE_TOO_LARGE');
+    expect(error?.code).toBe('UNSUPPORTED_TYPE');
   });
 
   it('truncates after PII redaction so expanded markers cannot exceed Claude’s prompt budget', () => {
@@ -77,18 +77,10 @@ describe('aiBodySizeLimit', () => {
     expect(claudeContentBytes(content)).toBeLessThanOrEqual(MAX_CLAUDE_USER_CONTENT_BYTES);
   });
 
-  it('measures base64 image data and prompt text together before Claude receives vision content', () => {
-    const content = buildBoundedVisionContent(
-      Buffer.alloc(MAX_VISION_IMAGE_BYTES),
-      'image/png',
-      'evidence.png',
-    );
-
-    expect(claudeContentBytes(content)).toBeLessThanOrEqual(MAX_CLAUDE_USER_CONTENT_BYTES);
-    expect(() => buildBoundedVisionContent(
-      Buffer.alloc(MAX_VISION_IMAGE_BYTES + 512),
-      'image/png',
-      'evidence.png',
-    )).toThrow(/10 KB AI prompt limit/i);
+  it('refuses direct vision construction before raw image bytes can reach a provider', () => {
+    for (const size of [1, MAX_VISION_IMAGE_BYTES, MAX_VISION_IMAGE_BYTES + 512]) {
+      expect(() => buildBoundedVisionContent(Buffer.alloc(size), 'image/png', 'evidence.png'))
+        .toThrow('Image uploads are temporarily unavailable');
+    }
   });
 });

@@ -217,7 +217,7 @@ function detectNamesWithNLP(text: string): Array<{ text: string; start: number; 
 const ADDITIONAL_PII_PATTERNS = {
   ADDRESS: /\b\d{1,5}\s+[A-Za-z0-9\s,.-]+(?:Street|St|Avenue|Ave|Road|Rd|Boulevard|Blvd|Lane|Ln|Drive|Dr|Court|Ct|Circle|Cir|Way|Place|Pl|Parkway|Pkwy|Apartment|Apt|Suite|Ste|Unit|#)\b(?:\s*(?:Apt|Apartment|Suite|Ste|Unit|#)?\s*[A-Za-z0-9-]*)?/gi,
   
-  DRIVERS_LICENSE: /\b(?:DL|ID|LIC|LICENSE)[:\s-]?[A-Z0-9]{5,15}\b/gi,
+  DRIVERS_LICENSE: /\b(?:DL|ID|LIC|LICENSE)\b\s*[:#-]?\s*(?=[A-Z0-9]*\d)[A-Z0-9]{5,15}\b/gi,
   
   PASSPORT: /\b(?:PASSPORT|PP)[:\s#-]?[A-Z0-9]{6,12}\b/gi,
   
@@ -240,7 +240,8 @@ export function redactText(text: string | undefined): string {
   // Explicit labels cover identifiers that English NLP cannot reliably recognize.
   // Keep court dates and citations intact; birth dates require a birth-date label.
   text = text
-    .replace(/((?:my name is|client name|full name|name|me llamo|mi nombre es|nombre completo|nombre)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
+    .replace(/(\b(?:my name is|client name|full name|me llamo|mi nombre es|nombre completo)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
+    .replace(/(^[ \t]*(?:name|nombre)\s*:[ \t]*)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/gimu, '$1[REDACTED_NAME]')
     .replace(/((?:姓名|名字|我叫)\s*[:：]?\s*)[\p{Script=Han}·]{2,8}/gu, '$1[REDACTED_NAME]')
     .replace(/((?:fecha de nacimiento|出生日期)\s*[:：]?\s*)[0-9年月日/ .-]{6,20}/giu, '$1[REDACTED_DOB]');
 
@@ -276,8 +277,7 @@ export function redactText(text: string | undefined): string {
   redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.ACCOUNT_NUMBER, '[REDACTED_ACCOUNT]');
   redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.DOB, '[REDACTED_DOB]');
   
-  redacted = redacted.replace(/\b[A-Z]{1,2}\d{6,8}\b/gi, '[REDACTED_ID]');
-  redacted = redacted.replace(/\b([A-Z]{2})\s+(\d{5}(?:-\d{4})?)\b/g, '$1 [REDACTED_ZIP]');
+  redacted = redacted.replace(/(\b(?:ZIP(?: code)?|postal code|código postal)\s*:?\s*)\d{5}(?:-\d{4})?\b/gi, '$1[REDACTED_ZIP]');
 
   // Restore institutional titles
   institutionalTitlePlaceholders.forEach((original, placeholder) => {
