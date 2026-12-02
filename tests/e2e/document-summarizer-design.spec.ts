@@ -42,8 +42,9 @@ for (const language of ['en', 'es', 'zh']) for (const theme of ['light', 'dark']
     await page.getByRole('checkbox').check();
     await page.getByTestId('summary-consent-continue').click();
     await expect(page.getByTestId('summary-submit')).toBeDisabled();
+    await expect(page.getByTestId('summary-image-text-note')).toBeVisible();
     const input = page.locator('input[type=file]');
-    await expect(input).toHaveAttribute('accept', '.pdf,.docx,.txt');
+    await expect(input).toHaveAttribute('accept', '.pdf,.docx,.txt,.png,.jpg,.jpeg,.webp');
     await input.focus();
     await expect(input).toBeFocused();
     await expect(page.locator('.summary-upload')).toHaveCSS('outline-width', '2px');
@@ -105,4 +106,21 @@ test('summary keeps upload, result warnings and download without free-form quest
   }).map(el => el.textContent));
   expect(clipped).toEqual([]);
   await page.screenshot({ path: testInfo.outputPath('summary-mobile-dark.png'), fullPage: true });
+});
+
+
+test('image upload accepts WebP and rejects files above their format limits', async ({ page }) => {
+  await setup(page);
+  await page.goto('/document-summarizer');
+  await page.getByRole('checkbox').check();
+  await page.getByTestId('summary-consent-continue').click();
+  const input = page.locator('input[type=file]');
+  await input.setInputFiles({ name: 'oversized.png', mimeType: 'image/png', buffer: Buffer.alloc(5 * 1024 * 1024 + 1) });
+  await expect(page.getByRole('alert')).toContainText('Maximum size is 5MB');
+  await expect(page.getByTestId('summary-submit')).toBeDisabled();
+  await input.setInputFiles({ name: 'oversized.txt', mimeType: 'text/plain', buffer: Buffer.alloc(1024 * 1024 + 1) });
+  await expect(page.getByRole('alert')).toContainText('Maximum size is 1MB');
+  await input.setInputFiles({ name: 'fictional.webp', mimeType: 'image/webp', buffer: Buffer.from('synthetic upload-selection fixture') });
+  await expect(page.getByTestId('summary-submit')).toBeEnabled();
+  await expect(page.locator('.summary-upload')).toContainText('fictional.webp');
 });

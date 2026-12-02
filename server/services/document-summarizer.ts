@@ -1,3 +1,4 @@
+import { extractImageText } from "./document-image-text";
 import { ExpiringMap } from "../utils/expiring-map";
 import { redactText } from "./pii-redactor";
 /**
@@ -36,18 +37,17 @@ const anthropic = apiKey ? new Anthropic({
 }) : null;
 
 export const MAX_CLAUDE_USER_CONTENT_BYTES = MAX_AI_PROMPT_BYTES;
-const MAX_PROMPT_FILENAME_BYTES = 128;
-// Images are base64-encoded before Claude receives them. This conservative
-// source limit leaves room for the encoded bytes and the final prompt text.
-export const MAX_VISION_IMAGE_BYTES = Math.floor(
-  (MAX_CLAUDE_USER_CONTENT_BYTES - 512) * 3 / 4,
-);
+// Local image decoding is bounded separately from the final text prompt.
+export const MAX_DOCUMENT_IMAGE_BYTES = 5 * 1024 * 1024;
 
 // Supported file types and their max sizes
 const SUPPORTED_TYPES = {
   'application/pdf': { ext: 'pdf', maxSize: 10 * 1024 * 1024 }, // 10MB
   'application/vnd.openxmlformats-officedocument.wordprocessingml.document': { ext: 'docx', maxSize: 10 * 1024 * 1024 },
   'text/plain': { ext: 'txt', maxSize: 1 * 1024 * 1024 }, // 1MB
+  'image/png': { ext: 'png', maxSize: MAX_DOCUMENT_IMAGE_BYTES },
+  'image/jpeg': { ext: 'jpg', maxSize: MAX_DOCUMENT_IMAGE_BYTES },
+  'image/webp': { ext: 'webp', maxSize: MAX_DOCUMENT_IMAGE_BYTES },
 };
 
 // Raw extraction is bounded before redaction; final prompt content is bounded
@@ -106,14 +106,6 @@ export function buildBoundedDocumentTextContent(redactedText: string, filename: 
   const content = [{ type: 'text' as const, text: `${prefix}${truncateUtf8(redactedText, availableTextBytes)}` }];
   assertClaudeContentBudget(content);
   return content;
-}
-
-export function buildBoundedVisionContent(
-  file: Buffer,
-  mimeType: 'image/png' | 'image/jpeg' | 'image/webp' | 'image/gif',
-  filename: string,
-): Anthropic.Messages.ContentBlockParam[] {
-  throw new Error('Image uploads are temporarily unavailable pending local text extraction and redaction.');
 }
 
 export interface DocumentSummaryRequest {
@@ -178,7 +170,7 @@ export function validateFile(mimeType: string, size: number): SummaryError | nul
   if (!typeConfig) {
     return {
       code: 'UNSUPPORTED_TYPE',
-      message: `Unsupported file type: ${mimeType}. Supported types: text-based PDF, DOCX, TXT. Image uploads are temporarily unavailable.`
+      message: `Unsupported file type: ${mimeType}. Supported types: text-based PDF, DOCX, TXT, PNG, JPEG, WebP.`
     };
   }
 
@@ -220,36 +212,22 @@ async function extractText(file: Buffer, mimeType: string): Promise<{ text: stri
         };
       }
 
-      // Images will be handled via Claude's vision capability
+      // Image text is extracted locally. Original bytes never enter provider content.
       case 'image/png':
       case 'image/jpeg':
       case 'image/webp':
-        return { text: '' }; // Text will be extracted by Claude vision
+        return { text: truncateUtf8(await extractImageText(file), MAX_CLAUDE_DOCUMENT_TEXT_BYTES) };
 
       default:
         throw new Error(`Unsupported mime type: ${mimeType}`);
     }
   } catch (error) {
-    devLog('summarizer', 'Text extraction failed', error);
-    throw new Error(`Failed to extract text from document: ${error instanceof Error ? error.message : 'Unknown error'}`);
+    errLog('Document text extraction failed');
+    throw new Error('Could not read this document locally. Try a clear image or a document with selectable text.');
   }
 }
 
-/**
- * Basic PII redaction for document text
- * Note: This is a simplified version - the full PII redactor handles more cases
- */
-/**
- * Tiered PII redaction for document uploads.
- *
- * Strategy:
- *   Tier 1 (regex — high confidence, redact): SSN, phone, email, credit card,
- *     street addresses, dates of birth, driver's license numbers.
- *   Names are intentionally NOT redacted here — they are structural information
- *   in legal documents that users need preserved in their summary. Instead, the
- *   summarizer system prompt instructs Claude to refer to parties by role only
- *   in its output (defendant, plaintiff, judge, etc.), not by name.
- */
+/** Shared local identifier redaction for extracted document text. */
 export function redactDocumentPII(text: string): string {
   return redactText(text);
 }
@@ -317,7 +295,7 @@ export async function summarizeDocument(request: DocumentSummaryRequest): Promis
 
   const { file, mimeType, filename, language = 'en', summaryType = 'general' } = request;
 
-  devLog('summarizer', `Processing ${filename} (${mimeType}, ${file.length} bytes)`);
+  devLog('summarizer', 'Processing uploaded document');
 
   // Validate file
   const validationError = validateFile(mimeType, file.length);
@@ -325,7 +303,7 @@ export async function summarizeDocument(request: DocumentSummaryRequest): Promis
     throw new Error(validationError.message);
   }
 
-  // Extract text (or prepare for vision)
+  // Extract locally before the shared redaction boundary.
   const { text, pageCount } = await extractText(file, mimeType);
 
   // Redact PII from extracted text
@@ -333,25 +311,15 @@ export async function summarizeDocument(request: DocumentSummaryRequest): Promis
 
   const systemPrompt = buildSystemPrompt(language, summaryType);
 
-  // Pre-flight cost check for text-based documents (images use vision pricing, not char-based)
-  if (!mimeType.startsWith('image/') && !isRequestCostAcceptable(systemPrompt.length + redactedText.length)) {
+  // Every document now reaches the provider as redacted text.
+  if (!isRequestCostAcceptable(systemPrompt.length + redactedText.length)) {
     throw new Error('Document content is too large to process. Please use a shorter document or select specific pages.');
   }
 
-  // Build the message content based on file type
-  let messageContent: Anthropic.Messages.ContentBlockParam[];
-
-  if (mimeType.startsWith('image/')) {
-    const mediaType = mimeType as 'image/png' | 'image/jpeg' | 'image/webp' | 'image/gif';
-    messageContent = buildBoundedVisionContent(file, mediaType, filename);
-  } else {
-    // Text-based document
-    if (!redactedText || redactedText.trim().length < 50) {
-      throw new Error('Could not extract sufficient text from the document. The file may be empty, corrupted, or contain only images.');
-    }
-
-    messageContent = buildBoundedDocumentTextContent(redactedText, filename);
+  if (!redactedText || redactedText.trim().length < 50) {
+    throw new Error('Could not extract sufficient text from the document. Try a clearer image or a document with selectable text.');
   }
+  const messageContent = buildBoundedDocumentTextContent(redactedText, filename);
 
   try {
     devLog('summarizer', 'Calling Claude API...');
@@ -565,13 +533,6 @@ async function prepareDocumentContent(
   const { text, pageCount } = await extractText(file, mimeType);
   const redactedText = text ? redactDocumentPII(text) : '';
 
-  if (mimeType.startsWith('image/')) {
-    const mediaType = mimeType as 'image/png' | 'image/jpeg' | 'image/webp' | 'image/gif';
-    return {
-      messageContent: buildBoundedVisionContent(file, mediaType, filename),
-    };
-  }
-
   if (!redactedText || redactedText.trim().length < 50) {
     throw new Error(`Document "${filename}": Could not extract sufficient text. The file may be empty or corrupted.`);
   }
@@ -613,11 +574,9 @@ export async function createSummaryBatch(documents: BatchDocumentItem[]): Promis
     const systemPrompt = buildSystemPrompt(language, summaryType);
     const { messageContent, pageCount } = await prepareDocumentContent(file, mimeType, filename);
 
-    if (!mimeType.startsWith('image/')) {
-      const textBlock = messageContent[0] as Anthropic.Messages.TextBlockParam;
-      if (!isRequestCostAcceptable(systemPrompt.length + textBlock.text.length)) {
-        throw new Error(`Document "${filename}" is too large to process. Please use a shorter document.`);
-      }
+    const textBlock = messageContent[0] as Anthropic.Messages.TextBlockParam;
+    if (!isRequestCostAcceptable(systemPrompt.length + textBlock.text.length)) {
+      throw new Error('Document is too large to process. Please use a shorter document.');
     }
 
     filenames.push(`Document ${i + 1}`);

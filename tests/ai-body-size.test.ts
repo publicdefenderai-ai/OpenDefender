@@ -7,11 +7,10 @@ vi.mock('../server/db', async () =>
 import { aiBodySizeLimit, TEN_KB } from '../server/middleware/ai-body-size';
 import {
   buildBoundedDocumentTextContent,
-  buildBoundedVisionContent,
   claudeContentBytes,
   MAX_CLAUDE_USER_CONTENT_BYTES,
   MAX_CLAUDE_DOCUMENT_TEXT_BYTES,
-  MAX_VISION_IMAGE_BYTES,
+  MAX_DOCUMENT_IMAGE_BYTES,
   redactDocumentPII,
   truncateUtf8,
   validateFile,
@@ -62,10 +61,10 @@ describe('aiBodySizeLimit', () => {
     expect(text.length).toBeLessThan('界'.repeat(4_000).length);
   });
 
-  it('rejects image uploads even when checking the former vision size limit', () => {
-    const error = validateFile('image/png', MAX_VISION_IMAGE_BYTES + 1);
+  it('rejects image files above the local processing limit', () => {
+    const error = validateFile('image/png', MAX_DOCUMENT_IMAGE_BYTES + 1);
 
-    expect(error?.code).toBe('UNSUPPORTED_TYPE');
+    expect(error?.code).toBe('FILE_TOO_LARGE');
   });
 
   it('truncates after PII redaction so expanded markers cannot exceed Claude’s prompt budget', () => {
@@ -77,10 +76,4 @@ describe('aiBodySizeLimit', () => {
     expect(claudeContentBytes(content)).toBeLessThanOrEqual(MAX_CLAUDE_USER_CONTENT_BYTES);
   });
 
-  it('refuses direct vision construction before raw image bytes can reach a provider', () => {
-    for (const size of [1, MAX_VISION_IMAGE_BYTES, MAX_VISION_IMAGE_BYTES + 512]) {
-      expect(() => buildBoundedVisionContent(Buffer.alloc(size), 'image/png', 'evidence.png'))
-        .toThrow('Image uploads are temporarily unavailable');
-    }
-  });
 });

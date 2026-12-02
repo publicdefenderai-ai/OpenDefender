@@ -5560,7 +5560,7 @@ export default {
       },
       "supportedFiles": {
         "title": "可上传的文件",
-        "description": "支持上传工具所示限制内的含文本 PDF、DOCX 和 TXT 文件。图片上传暂不可用。上传前请删除不必要的个人信息。"
+        "description": "支持上传工具所示限制内的含文本 PDF、DOCX、TXT 文件以及清晰的印刷文字图片。上传前请删除不必要的个人信息。"
       },
       "tool": {
         "title": "文件摘要工具",
@@ -5583,7 +5583,8 @@ export default {
         "dropHere": "将文件拖放到这里",
         "release": "松开以上传",
         "clickOrDrag": "点击上传，或拖放文件",
-        "fileTypes": "含文本 PDF 或 DOCX 最大 10 MB；TXT 最大 1 MB。图片上传暂不可用。",
+        "fileTypes": "PDF/DOCX 最大 10 MB；TXT 最大 1 MB；PNG、JPEG 或 WebP 最大 5 MB。",
+        "imageTextNote": "图片会先转换为文字再生成摘要。请使用清晰的印刷文字图片。手写内容、图表和版式可能无法识别；请将摘要与原件核对。",
         "documentType": "文件类型（有助于提高摘要准确度）",
         "documentTypes": {
           "contract": "合同/协议",

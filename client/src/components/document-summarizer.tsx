@@ -86,6 +86,9 @@ const SUPPORTED_TYPES = [
   { ext: 'PDF', mime: 'application/pdf', maxSize: '10MB' },
   { ext: 'DOCX', mime: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', maxSize: '10MB' },
   { ext: 'TXT', mime: 'text/plain', maxSize: '1MB' },
+  { ext: 'PNG', mime: 'image/png', maxSize: '5MB' },
+  { ext: 'JPEG', mime: 'image/jpeg', maxSize: '5MB' },
+  { ext: 'WebP', mime: 'image/webp', maxSize: '5MB' },
 ];
 
 const DOCUMENT_TYPES = [
@@ -136,9 +139,10 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
         return;
       }
 
-      // Validate file size (10MB max)
-      if (file.size > 10 * 1024 * 1024) {
-        setError('File is too large. Maximum size is 10MB.');
+      // Match the server's per-format limits.
+      const limitMB = file.type.startsWith('image/') ? 5 : file.type === 'text/plain' ? 1 : 10;
+      if (file.size > limitMB * 1024 * 1024) {
+        setError(`File is too large. Maximum size is ${limitMB}MB.`);
         return;
       }
 
@@ -160,8 +164,9 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
         setError(`Unsupported file type. Please upload: ${SUPPORTED_TYPES.map(t => t.ext).join(', ')}`);
         return;
       }
-      if (file.size > 10 * 1024 * 1024) {
-        setError('File is too large. Maximum size is 10MB.');
+      const limitMB = file.type.startsWith('image/') ? 5 : file.type === 'text/plain' ? 1 : 10;
+      if (file.size > limitMB * 1024 * 1024) {
+        setError(`File is too large. Maximum size is ${limitMB}MB.`);
         return;
       }
       setSelectedFile(file);
@@ -461,6 +466,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                 </Alert>
               )}
 
+              <p className="text-sm text-muted-foreground" data-testid="summary-image-text-note">{t('privacyPolicy.documentSummarizer.tool.imageTextNote')}</p>
               {/* File Drop Zone */}
               <div
                 onClick={(event) => {
@@ -476,7 +482,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                   id="summary-document-file"
                   ref={fileInputRef}
                   type="file"
-                  accept=".pdf,.docx,.txt"
+                  accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"
                   onChange={handleFileSelect}
                   className="sr-only"
                   aria-label={t('privacyPolicy.documentSummarizer.tool.clickOrDrag')}
