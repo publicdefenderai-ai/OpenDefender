@@ -5491,7 +5491,7 @@ export default {
     "hero": {
       "title": "Privacy Policy",
       "subtitle": "We are committed to protecting your privacy. This policy explains how we handle your information.",
-      "lastUpdated": "Last Updated: August 2026"
+      "lastUpdated": "Last Updated: December 3, 2026"
     },
     "notice": {
       "title": "Privacy-First Platform:",
@@ -5501,7 +5501,7 @@ export default {
       "title": "Our Privacy Principles",
       "noPersonalData": {
         "title": "Data Minimization",
-        "description": "Public guidance does not require a name, email address, or phone number. A 24-hour session cookie is issued for security and record ownership. Case inputs are held in temporary server memory and generally expire within 24 hours or on service restart. Avoid entering identifying details in free-text fields."
+        "description": "Public guidance does not require a name, email address, or phone number. We use an essential six-hour session cookie for security and record ownership. Case records are held in temporary server memory and expire after about six hours, or sooner on service restart."
       },
       "anonymizedData": {
         "title": "Anonymized Data Only",
@@ -5519,38 +5519,38 @@ export default {
     },
     "caseData": {
       "title": "How We Handle Case Roadmap and AI Tool Data",
-      "summary": "The Case Roadmap, guided case support tool, Document Summarizer, and the civil emergency triage step all use temporary server memory only. No data from these tools is written to a persistent database. Here is exactly what happens:",
+      "summary": "How information is handled depends on the tool. Some tools keep your answers in your browser; AI-assisted tools send information for processing. The distinctions below explain what leaves your device.",
       "memoryOnly": {
         "title": "What is stored — and what is not",
-        "description": "Your inputs may include jurisdiction, charge type, case stage, custody status, selected concerns, free-text details, uploaded document text, and generated guidance. These records are held in server memory rather than a persistent case database. Do not enter names, contact details, case numbers, or other unnecessary sensitive information."
+        "description": "Case inputs and generated guidance are held in temporary server memory rather than a persistent public case database. AI features process the fields or document text needed for the request. Automated redaction is an additional safeguard and may miss sensitive details."
       },
       "piiRedaction": {
         "title": "Additional safeguard: automated redaction before AI processing",
         "description": "Before AI processing, we attempt to redact common identifiers such as phone numbers, email addresses, and Social Security numbers. Automated redaction may miss sensitive details, so it is a safeguard, not a guarantee. AI inputs are processed by Anthropic."
       },
       "autoDelete": {
-        "title": "24-hour memory expiration",
-        "description": "Case and feedback records held in memory generally expire within 24 hours, and a server restart can clear them earlier. Guidance may be cached in memory for about 15 minutes. Some consent, audit, security, and operational metadata may remain in memory until restart or in provider logs under provider retention practices."
+        "title": "Short-lived case records",
+        "description": "Case, feedback and associated consent records expire from OpenDefender server memory after about six hours. A service restart can clear them sooner. Guidance may be cached for about 15 minutes. Infrastructure logs and AI-provider records have separate retention practices."
       },
       "serverRestart": {
-        "title": "Tools that store nothing at all",
-        "description": "Several tools make no server calls at all: the Record Clearance Eligibility Screener, the Collateral Consequences Screener, and the Public Defender Intake Checklist. All three run entirely in your browser; the advocate tools generate downloadable .docx files locally on your device, and no data is transmitted to our servers. The Mitigation Memo Builder's core form and .docx export work the same way, but it also offers an optional 'AI Polish' step that does send your entered fields to our server for one-time AI processing (see External Data Sources below). All other static pages on the site (rights guides, support resources, court date guides, immigration guides) are similarly passive."
+        "title": "Forms and tools that work in your browser",
+        "description": "The record-clearance and collateral-consequences screeners process answers in your browser. Our caregiver-form selector links to official documents without collecting your family’s form answers. Intake materials, support-page letter editors, and the Mitigation Memo Builder’s core form and export do not send their contents for AI processing. Optional Mitigation AI Polish and the AI Letter Generator do send entered information for processing. Ordinary website requests, essential cookies and technical logs still apply."
       }
     },
     "documentSummarizer": {
       "title": "Document Summarizer Privacy",
-      "summary": "The Document Summarizer sends extracted document text to Anthropic for summaries and question answering. The safeguards and limits below apply.",
+      "summary": "The Document Summarizer sends extracted document text to Anthropic for summaries. The safeguards and limits below apply.",
       "noStorage": {
         "title": "Temporary document processing",
         "description": "Uploaded document bytes and extracted text are processed in temporary server memory rather than saved to a persistent document database. A service restart may clear them earlier."
       },
       "aiProcessing": {
         "title": "AI processing by Anthropic",
-        "description": "Document text and questions are sent to Anthropic to generate summaries and answers. We attempt to redact common identifiers, but automated redaction can miss sensitive details. Under Anthropic's standard commercial API terms, API inputs and outputs may be retained for up to 30 days."
+        "description": "Document text is sent to Anthropic to generate summaries. Automated redaction may miss sensitive details. Anthropic generally deletes API inputs and outputs within 30 days, with exceptions for safety and legal requirements."
       },
       "summaryNotStored": {
-        "title": "Your copy remains under your control",
-        "description": "OpenDefender does not create a permanent document or summary library. Copies you download, print, or save remain on your device or with services you choose."
+        "title": "Downloaded and shared copies",
+        "description": "OpenDefender does not maintain a permanent public document or summary library. Downloaded files, printed copies, clipboard contents and copies you share are separate from our temporary records. Clearing OpenDefender records does not delete those copies. This also applies to letters, intake materials and mitigation documents."
       },
       "security": {
         "title": "Security and consent",
@@ -5606,14 +5606,14 @@ export default {
       }
     },
     "noDataTools": {
-      "title": "Tools That Collect No Data",
-      "description": "The Record Clearance Eligibility Screener, the Collateral Consequences Screener, and the Public Defender Intake Checklist make no server calls at any point. The screeners run entirely in your browser as decision trees; the intake checklist generates a downloadable .docx file locally on your device. No information is submitted, transmitted, or stored electronically when using any of these tools. The Mitigation Memo Builder's core form works the same way, but its optional 'AI Polish' step does send your entered fields to our server; see 'How We Handle Case Roadmap and AI Tool Data' above."
+      "title": "Browser-based tools",
+      "description": "The record-clearance and collateral-consequences screeners process answers in your browser. Intake materials and the Mitigation Memo Builder’s core form and export do not send their contents for AI processing. Optional AI Polish sends entered information for processing. Downloaded copies remain on your device; ordinary website requests and technical logs still apply."
     },
     "technical": {
       "title": "Technical Details",
       "sessions": {
         "title": "Session Data and Cookies",
-        "description": "OpenDefender issues every visitor an essential od.sid session cookie, normally valid for 24 hours, for security and record ownership. We do not use advertising cookies or cross-site tracking pixels. Public case records are held in server memory rather than a permanent case database."
+        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels."
       },
       "logs": {
         "title": "Server Logs",
@@ -5623,7 +5623,7 @@ export default {
         "title": "External Data Sources",
         "description": "Our platform accesses public legal databases and services to provide you with information:",
         "services": {
-          "anthropic": "Anthropic Claude Sonnet 4.6 — used in the Case Roadmap and chat guidance, Document Summarizer and document Q&A, Letter Generator, attorney drafting and summarization, and optional AI Polish. Where available, OpenDefender uses automated redaction before AI processing to remove common identifiers. It can miss sensitive information, so do not submit unnecessary personal or confidential details. Under Anthropic's standard commercial API terms, inputs may be retained for up to 30 days for safety and operational purposes and are not used for model training by default. See ",
+          "anthropic": "Anthropic Claude Sonnet 4.6 — used for case guidance, document summaries, the AI Letter Generator, attorney drafting and summarization, and optional Mitigation AI Polish. Automated redaction before AI processing may miss sensitive details. API inputs and outputs are generally deleted within 30 days, with exceptions for safety and legal requirements, and are not used for model training by default. See ",
           "anthropicTermsLink": "Anthropic’s commercial API terms",
           "anthropicTermsSuffix": " for more details about their data retention.",
           "govInfo": "GovInfo.gov API - for federal criminal statutes (Title 18 USC)",
@@ -5648,9 +5648,9 @@ export default {
       "title": "Your Privacy Rights",
       "description": "OpenDefender minimizes data and does not maintain user accounts for public guidance. The following practices apply:",
       "list": {
-        "noDataStored": "No permanent public case database; case and feedback records generally expire from server memory within 24 hours",
+        "noDataStored": "No permanent public case database; case and feedback records expire from server memory after about six hours",
         "sessionControl": "Closing the browser does not immediately erase server records; expiry or service restart clears temporary case records",
-        "noTracking": "No advertising cookies or cross-site tracking; an essential 24-hour session cookie is used"
+        "noTracking": "No advertising cookies or cross-site tracking; an essential six-hour session cookie is used"
       }
     },
     "changes": {

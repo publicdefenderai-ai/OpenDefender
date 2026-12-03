@@ -25,3 +25,7 @@ Typecheck and production build pass. Focused unit and locale-parity checks: 15 p
 ## Release summary
 
 This corrects substantive execution and duration information, not just presentation. The earlier Illinois generator specified one witness and notarization instead of the short-term guardianship statute’s two-witness requirement; the earlier New York generator specified two witnesses and a six-month limit. The new resources remove those incorrect requirements. Replacement of the generator does not validate documents previously generated: their execution and suitability require individual review.
+
+## Optional external guided forms (December 3, 2026)
+
+The five government-issued forms and their reference guidance remain the primary choices. A secondary link below the selector opens [Court Forms Online’s family catalog](https://courtformsonline.org/family), which lists guided interviews by state, including California and Texas and states outside this selector. The link opens the explanatory catalog rather than an interview, includes a localized new-tab cue, and carries no case or family answers. No form service is embedded. The general third-party-links disclosure appears once in the Privacy Policy; no resource-specific privacy notice is added here. The catalog listing does not establish an individual interview’s legal suitability or current intake requirements.

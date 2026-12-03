@@ -1,4 +1,5 @@
 import {test,expect} from '@playwright/test';
+import {caregiverResourceCopy} from '../../client/src/locales/caregiver-resources-design';
 import {officialCaregiverForms as official} from '../../shared/templates/official-caregiver-forms';
 for(const language of ['en','es','zh'] as const)for(const theme of ['light','dark'])test(`Government caregiver forms: ${language}/${theme}`,async({page},info)=>{
  await page.addInitScript(({language,theme})=>{localStorage.setItem('i18nextLng',language);localStorage.setItem('public-defender-theme',theme);},{language,theme});
@@ -20,6 +21,18 @@ for(const language of ['en','es','zh'] as const)for(const theme of ['light','dar
    await expect(tool.getByRole('button',{name:/Generate and Print|Generar e Imprimir/})).toHaveCount(0);
    expect(await tool.evaluate(r=>[...r.querySelectorAll('button,p,li,a')].filter(e=>{const b=e.getBoundingClientRect();return b.width>0&&(b.left< -1||b.right>innerWidth+1)}).map(e=>e.textContent))).toEqual([]);
   }
+  const alternatives=tool.getByTestId('caregiver-other-options');
+  await expect(alternatives).toHaveAttribute('lang',language);
+  await expect(alternatives).toContainText(caregiverResourceCopy[language].description);
+  const outside=alternatives.getByRole('link',{name:`${caregiverResourceCopy[language].link} ${caregiverResourceCopy[language].newTab}`});
+  await expect(outside).toHaveAttribute('href','https://courtformsonline.org/family');
+  await expect(outside).toHaveAttribute('rel','noopener noreferrer');
+  await expect(outside).toHaveAttribute('target','_blank');
+  expect(await tool.evaluate(r => {
+   const primary = r.querySelector('[data-testid="official-caregiver-form"]')!;
+   const secondary = r.querySelector('[data-testid="caregiver-other-options"]')!;
+   return Boolean(primary.compareDocumentPosition(secondary) & Node.DOCUMENT_POSITION_FOLLOWING);
+  })).toBe(true);
   await tool.screenshot({path:info.outputPath(`illinois-${width}.png`)});
  }
 });

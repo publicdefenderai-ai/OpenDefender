@@ -5493,7 +5493,7 @@ export default {
     "hero": {
       "title": "Política de Privacidad",
       "subtitle": "Estamos comprometidos a proteger su privacidad. Esta política explica cómo manejamos su información.",
-      "lastUpdated": "Última actualización: Agosto 2026"
+      "lastUpdated": "Última actualización: 3 de diciembre de 2026"
     },
     "notice": {
       "title": "Plataforma que prioriza la privacidad:",
@@ -5503,7 +5503,7 @@ export default {
       "title": "Nuestros Principios de Privacidad",
       "noPersonalData": {
         "title": "Minimización de Datos",
-        "description": "La orientación pública no exige nombre, correo ni teléfono. Se emite una cookie de sesión de 24 horas por seguridad y control de registros. Los datos del caso se guardan en memoria temporal y suelen caducar en 24 horas o al reiniciar. Evite datos identificatorios en campos de texto."
+        "description": "La orientación pública no requiere nombre, correo electrónico ni teléfono. Usamos una cookie de sesión esencial de seis horas para la seguridad y la titularidad de los registros. Los registros del caso permanecen en la memoria temporal del servidor y caducan después de unas seis horas, o antes si se reinicia el servicio."
       },
       "anonymizedData": {
         "title": "Solo Datos Anonimizados",
@@ -5521,38 +5521,38 @@ export default {
     },
     "caseData": {
       "title": "Cómo Manejamos los Datos de la Hoja de Ruta del Caso y las Herramientas de IA",
-      "summary": "La Hoja de Ruta del Caso, el Chat de IA, el Resumidor de Documentos y el paso de triaje de emergencias civiles utilizan solo memoria temporal del servidor. Ningún dato de estas herramientas se escribe en una base de datos persistente. Esto es exactamente lo que sucede:",
+      "summary": "El tratamiento de la información depende de la herramienta. Algunas mantienen sus respuestas en el navegador; las herramientas con IA envían información para procesarla. A continuación se explica qué sale de su dispositivo.",
       "memoryOnly": {
         "title": "Qué se almacena — y qué no",
-        "description": "Sus datos pueden incluir jurisdicción, cargo, etapa, custodia, preocupaciones, texto libre, texto de documentos y orientación generada. Se guardan en memoria del servidor, no en una base permanente. No ingrese nombres, contactos, números de caso u otros datos sensibles innecesarios."
+        "description": "Los datos del caso y la orientación generada permanecen en la memoria temporal del servidor, no en una base de datos permanente de casos públicos. Las funciones de IA procesan los campos o el texto del documento necesarios para la solicitud. La ocultación automática de identificadores es una protección adicional y puede omitir detalles sensibles."
       },
       "piiRedaction": {
         "title": "Medida adicional: redacción automática antes del procesamiento de IA",
         "description": "Antes del procesamiento con IA, intentamos ocultar identificadores comunes como teléfonos, correos y números de Seguro Social. La redacción automática puede omitir datos sensibles; es una protección, no una garantía. Anthropic procesa las entradas de IA."
       },
       "autoDelete": {
-        "title": "Caducidad de memoria en 24 horas",
-        "description": "Los registros de caso y comentarios suelen caducar de la memoria en 24 horas; un reinicio puede borrarlos antes. La orientación puede quedar en caché unos 15 minutos. Algunos metadatos de consentimiento, auditoría, seguridad y operación pueden permanecer hasta el reinicio o en registros de proveedores."
+        "title": "Registros de casos de corta duración",
+        "description": "Los registros de casos, comentarios y consentimientos asociados caducan en la memoria del servidor de OpenDefender después de unas seis horas. Un reinicio puede eliminarlos antes. La orientación puede mantenerse en caché unos 15 minutos. Los registros de infraestructura y de proveedores de IA tienen prácticas de conservación distintas."
       },
       "serverRestart": {
-        "title": "Herramientas que no almacenan nada",
-        "description": "Varias herramientas no realizan ninguna llamada al servidor en absoluto: el Evaluador de Elegibilidad para Eliminación de Antecedentes, el Evaluador de Consecuencias Colaterales y la Lista de Verificación de Ingreso del Defensor Público. Las tres funcionan completamente en su navegador; las herramientas para defensores generan archivos .docx descargables localmente en su dispositivo, y no se transmiten datos a nuestros servidores. El formulario principal del Constructor de Memorandos de Mitigación y su exportación a .docx funcionan de la misma manera, pero también ofrece un paso opcional de 'Pulido con IA' que sí envía los campos que usted ingresó a nuestro servidor para un procesamiento de IA único (consulte Fuentes de Datos Externas más abajo). Todas las demás páginas estáticas del sitio (guías de derechos, recursos de apoyo, guías de fechas de tribunal, guías de inmigración) son igualmente pasivas."
+        "title": "Formularios y herramientas que funcionan en su navegador",
+        "description": "Las herramientas de evaluación de eliminación de antecedentes y consecuencias colaterales procesan las respuestas en su navegador. Nuestro selector de formularios para cuidadores enlaza a documentos oficiales sin recopilar las respuestas del formulario de su familia. Los materiales de admisión, los editores de cartas de las páginas de apoyo y el formulario básico y la exportación del Generador de Memorandos de Mitigación no envían su contenido para procesamiento con IA. El Pulido con IA opcional y el Generador de Cartas con IA sí envían la información ingresada para procesarla. Siguen aplicándose las solicitudes habituales del sitio, las cookies esenciales y los registros técnicos."
       }
     },
     "documentSummarizer": {
       "title": "Privacidad del Resumidor de Documentos",
-      "summary": "El Resumidor envía a Anthropic el texto extraído para generar resúmenes y respuestas. Se aplican las siguientes protecciones y límites.",
+      "summary": "El Resumidor envía a Anthropic el texto extraído para generar resúmenes. Se aplican las siguientes protecciones y límites.",
       "noStorage": {
         "title": "Procesamiento temporal de documentos",
         "description": "Los bytes y el texto extraído se procesan en memoria temporal del servidor, no en una base permanente de documentos. Un reinicio puede eliminarlos antes."
       },
       "aiProcessing": {
         "title": "Procesamiento de IA por Anthropic",
-        "description": "El texto y las preguntas se envían a Anthropic para generar resúmenes y respuestas. Intentamos ocultar identificadores comunes, pero la redacción automática puede omitir datos sensibles. Bajo los términos estándar de Anthropic, los datos de API pueden conservarse hasta 30 días."
+        "description": "El texto del documento se envía a Anthropic para generar resúmenes. La ocultación automática puede omitir detalles sensibles. Anthropic generalmente elimina las entradas y salidas de la API dentro de 30 días, con excepciones por motivos de seguridad y requisitos legales."
       },
       "summaryNotStored": {
-        "title": "Su copia queda bajo su control",
-        "description": "OpenDefender no crea una biblioteca permanente de documentos o resúmenes. Las copias que descargue, imprima o guarde permanecen en su dispositivo o en servicios que usted elija."
+        "title": "Copias descargadas y compartidas",
+        "description": "OpenDefender no mantiene una biblioteca pública permanente de documentos o resúmenes. Los archivos descargados, las copias impresas, el contenido del portapapeles y las copias compartidas son independientes de nuestros registros temporales. Eliminar los registros de OpenDefender no elimina esas copias. Esto también se aplica a cartas, materiales de admisión y documentos de mitigación."
       },
       "security": {
         "title": "Seguridad y consentimiento",
@@ -5608,14 +5608,14 @@ export default {
       }
     },
     "noDataTools": {
-      "title": "Herramientas Que No Recopilan Datos",
-      "description": "El Evaluador de Elegibilidad para Eliminación de Antecedentes, el Evaluador de Consecuencias Colaterales y la Lista de Verificación de Ingreso del Defensor Público no realizan ninguna llamada al servidor en ningún momento. Los evaluadores funcionan completamente en su navegador como árboles de decisión; la lista de verificación de ingreso genera un archivo .docx descargable localmente en su dispositivo. No se envía, transmite ni almacena ninguna información electrónicamente al usar ninguna de estas herramientas. El formulario principal del Constructor de Memorandos de Mitigación funciona de la misma manera, pero su paso opcional de 'Pulido con IA' sí envía los campos que usted ingresó a nuestro servidor; consulte 'Cómo Manejamos los Datos de la Hoja de Ruta del Caso y las Herramientas de IA' más arriba."
+      "title": "Herramientas que funcionan en el navegador",
+      "description": "Las herramientas de evaluación de eliminación de antecedentes y consecuencias colaterales procesan las respuestas en su navegador. Los materiales de admisión y el formulario básico y la exportación del Generador de Memorandos de Mitigación no envían su contenido para procesamiento con IA. El Pulido con IA opcional envía la información ingresada para procesarla. Las copias descargadas permanecen en su dispositivo; siguen aplicándose las solicitudes habituales del sitio y los registros técnicos."
     },
     "technical": {
       "title": "Detalles Técnicos",
       "sessions": {
         "title": "Datos de Sesión y Cookies",
-        "description": "OpenDefender emite a cada visitante una cookie esencial od.sid, normalmente válida por 24 horas, para seguridad y control de registros. No usamos cookies publicitarias ni píxeles de seguimiento entre sitios. Los casos públicos se guardan en memoria, no en una base permanente."
+        "description": "OpenDefender usa una cookie de sesión esencial, od.sid, normalmente válida durante seis horas, para la seguridad y la titularidad de los registros. El almacenamiento del navegador también recuerda ajustes como idioma y tema, y algunos límites de uso de herramientas. No usamos cookies publicitarias ni píxeles de seguimiento entre sitios."
       },
       "logs": {
         "title": "Registros del Servidor",
@@ -5625,7 +5625,7 @@ export default {
         "title": "Fuentes de Datos Externas",
         "description": "Nuestra plataforma accede a bases de datos y servicios legales públicos para proporcionarle información:",
         "services": {
-          "anthropic": "Anthropic Claude Sonnet 4.6 — usado en la Hoja de Ruta y chat, resumen y preguntas de documentos, cartas, redacción y resumen para abogados, y Pulido con IA. Cuando está disponible, OpenDefender usa redacción automática antes del procesamiento por IA para eliminar identificadores comunes. Puede omitir información sensible; no envíe datos personales o confidenciales innecesarios. Bajo los términos comerciales estándar de Anthropic, las entradas pueden retenerse hasta 30 días por operación y seguridad y no se usan para entrenar por defecto. Consulte ",
+          "anthropic": "Anthropic Claude Sonnet 4.6 — se usa para orientación sobre casos, resúmenes de documentos, el Generador de Cartas con IA, redacción y resúmenes para abogados, y Pulido con IA opcional. La ocultación automática antes del procesamiento con IA puede omitir detalles sensibles. Las entradas y salidas de la API generalmente se eliminan dentro de 30 días, con excepciones por motivos de seguridad y requisitos legales, y no se usan para entrenar modelos de forma predeterminada. Consulte ",
           "anthropicTermsLink": "las condiciones comerciales de Anthropic",
           "anthropicTermsSuffix": " para obtener más información sobre su retención de datos.",
           "govInfo": "API de GovInfo.gov - para estatutos penales federales (Título 18 USC)",
@@ -5650,9 +5650,9 @@ export default {
       "title": "Sus Derechos de Privacidad",
       "description": "OpenDefender minimiza los datos y no mantiene cuentas para la orientación pública. Se aplican estas prácticas:",
       "list": {
-        "noDataStored": "No hay una base permanente de casos; los registros de caso y comentarios suelen caducar en 24 horas",
+        "noDataStored": "Sin base permanente de casos públicos; los registros de casos y comentarios caducan en la memoria del servidor después de unas seis horas",
         "sessionControl": "Cerrar el navegador no borra inmediatamente registros del servidor; la caducidad o el reinicio los elimina",
-        "noTracking": "Sin publicidad ni seguimiento entre sitios; se usa una cookie esencial de 24 horas"
+        "noTracking": "Sin cookies publicitarias ni seguimiento entre sitios; se usa una cookie de sesión esencial de seis horas"
       }
     },
     "changes": {
