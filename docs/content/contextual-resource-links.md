@@ -7,7 +7,7 @@ Checked December 3, 2026 against main `1379d00e31be482268058d181fdd5f4c17745281`
 | Surface | Previously rendered | Change |
 | --- | --- | --- |
 | Immigration hub | Working Immigration Advocates directory link in the locator section | Preserved; no duplicate directory entry added |
-| Raids Toolkit | ILRC `/red-cards` link under external resources; a separate Printable Materials “Red Cards” link went to our generic rights page | One official ILRC resource block in Printable Materials, with canonical language-selection page and locale-specific PDF |
+| Raids Toolkit | ILRC `/red-cards` link under external resources; a separate Printable Materials “Red Cards” link went to our generic rights page | Official ILRC downloads and a separately labeled OpenDefender adaptations link in Printable Materials; the internal link lands directly on the card generator |
 | Immigration Know Your Rights | Three locally rendered/printed adaptations, credited to ILRC; no direct original-download link beside the generator | Official downloads plus an explicit adaptation distinction; all local card bodies, encounter explanations and printing preserved |
 | Find an Attorney | Organization names and general search suggestions, without the directory destination | Direct nonprofit directory link in affordable help; search scope and intake/representation limits |
 | After Deportation | IAN homepage | Existing organization slot now names and links the actual directory, with service limits |
@@ -29,3 +29,9 @@ The centralized `CONTEXTUAL_RESOURCE_LINKS` registry is exported by `data-source
 ## Verification boundaries
 
 Browser checks cover link destinations, per-locale PDF selection, attribution distinction, new-tab behavior, keyboard activation and 320px/1280px layout in both themes. Existing immigration/card-print and record-clearance specs check preservation of substantive content and decision behavior. Only the intentional resource-label/destination changes amend preservation fixtures. External pages were inspected separately; automated UI tests mock external navigation and do not submit searches or forms to providers.
+
+## Follow-up verification
+
+The directory deep link was opened in a normal in-app browser on December 3, 2026. It rendered the National Immigration Legal Services Directory heading, nonprofit/free-or-low-cost description, ZIP and detention-facility controls, and state-search links without an authentication or access-control challenge. This verifies the destination page, not individual listings, intake availability, or every search operation.
+
+The toolkit retains both official ILRC downloads and an internal link labeled as OpenDefender adaptations, targeting `#rights-cards`. The shared-registry unit check and browser navigation checks cover both destinations. Restoration of Rights labels use colons in all three languages.

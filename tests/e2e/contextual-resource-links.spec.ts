@@ -41,6 +41,25 @@ for (const language of ['en','es','zh'] as const) for (const theme of ['light','
         expect(overflow).toEqual([]);
       }
       await block.screenshot({path:info.outputPath(`${resource}-${route.split('/').at(-1)}.png`)});
+      if (route.endsWith('raids-toolkit')) {
+        const adapted = page.getByTestId('link-opendefender-adapted-cards');
+        await expect(adapted).toHaveText(contextualResourcesCopy[language].adaptedCards);
+        await expect(adapted).toHaveAttribute('lang', language);
+        await expect(adapted).toHaveAttribute('href', '/immigration-guidance/know-your-rights#rights-cards');
+        await expect(adapted).not.toHaveAttribute('target', '_blank');
+        for (const width of [1280, 320]) {
+          await page.setViewportSize({ width, height: 900 });
+          const bounds = (await adapted.boundingBox())!;
+          expect(bounds.x).toBeGreaterThanOrEqual(0);
+          expect(bounds.x + bounds.width).toBeLessThanOrEqual(width);
+          expect(bounds.height).toBeGreaterThanOrEqual(44);
+        }
+        await adapted.focus();
+        await page.keyboard.press('Enter');
+        await expect(page).toHaveURL(/\/immigration-guidance\/know-your-rights#rights-cards$/);
+        await expect(page.locator('#rights-cards')).toBeInViewport();
+        await expect(page.getByTestId('resource-redCards')).toContainText(contextualResourcesCopy[language].adaptation);
+      }
     }
     // No real provider request: verify keyboard navigation opens the intended publisher URL.
     await page.route('https://ccresourcecenter.org/**',route=>route.fulfill({body:'Publisher destination',contentType:'text/html'}));

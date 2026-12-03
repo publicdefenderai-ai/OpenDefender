@@ -1,3 +1,4 @@
+import { contextualResourcesCopy } from '@/locales/contextual-resources-design';
 import { ContextualResource } from '@/components/resources/contextual-resource';
 import { NILC_ASSISTANCE_URL, nilcAssistanceCopy } from '@/components/immigration/nilc-assistance';
 import {
@@ -161,6 +162,14 @@ export default function RaidsToolkit() {
                 <CardContent className="space-y-3">
                   <ContextualResource resource="redCards" />
                   <a
+                    href="/immigration-guidance/know-your-rights#rights-cards"
+                    lang={locale}
+                    className="flex min-h-11 items-center text-sm text-primary underline underline-offset-4"
+                    data-testid="link-opendefender-adapted-cards"
+                  >
+                    {contextualResourcesCopy[locale].adaptedCards}
+                  </a>
+                  <a
                     href="/immigration-guidance/family-planning"
                     className="block text-sm text-primary hover:underline"
                   >
@@ -183,7 +192,6 @@ export default function RaidsToolkit() {
                   </h3>
                 </CardHeader>
                 <CardContent className="space-y-3">
-
                   <a
                     href="https://www.nilc.org/issues/immigration-enforcement/"
                     target="_blank"

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import * as fs from "fs";
 import * as path from "path";
+import { CONTEXTUAL_RESOURCE_LINKS } from "../client/src/lib/contextual-resource-links";
 
 const ROOT = path.resolve(__dirname, "..");
 const read = (relativePath: string) =>
@@ -45,6 +46,12 @@ describe("immigration help link targets", () => {
       expect(raidsSource).toContain(phoneNumber);
     }
     expect(raidsSource).not.toContain('213-639-3900');
+    expect(CONTEXTUAL_RESOURCE_LINKS.redCards).toBe('https://www.ilrc.org/redcards');
+    expect(raidsSource).toContain('<ContextualResource resource="redCards" />');
+    const resourceSource = read('client/src/components/resources/contextual-resource.tsx');
+    expect(resourceSource).toContain("import { CONTEXTUAL_RESOURCE_LINKS as links } from '@/lib/contextual-resource-links'");
+    expect(resourceSource).toContain('link(links[resource], title');
+    expect(raidsSource).toContain('href="/immigration-guidance/know-your-rights#rights-cards"');
     expect(raidsSource).toContain('href={NILC_ASSISTANCE_URL}');
     expect(detainedSource).toContain('href="tel:18883514024"');
     expect(detainedSource).toContain('href="tel:3126601370"');
@@ -61,7 +68,6 @@ describe("immigration help link targets", () => {
     expect(detainedSource).toContain('target="_blank"');
     expect(detainedSource).toContain('rel="noopener noreferrer"');
     for (const url of [
-      "https://www.ilrc.org/red-cards",
       "https://www.nilc.org/issues/immigration-enforcement/",
       "https://www.aclu.org/know-your-rights/immigrants-rights",
     ]) {
