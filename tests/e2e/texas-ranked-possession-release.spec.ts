@@ -400,6 +400,6 @@ test("Texas mail-key choices use distinct ordinary and same-enactment repeat sco
  for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
  expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-ordinary")?.maxPenalty).toContain("2–10 years");
  expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-repeat")?.maxPenalty).toContain("2–20 years");
- expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-repeat")?.description).toContain("THIS mail-key enactment");
+ expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-repeat")?.description).toContain("prior offense’s actual statutory identity");
  expect(charges.filter(c=>c.code?.startsWith("32.56")).map(c=>c.id).sort()).toEqual(batch.map((r:{id:string})=>r.id).sort());
 });

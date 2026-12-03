@@ -40,6 +40,6 @@ export function checkTexasMailKeyCandidate(packet: typeof candidate = candidate)
   if (!bill.spans.find(s => s.section === "4")!.text.includes("any element") || !bill.spans.find(s => s.section === "5")!.text.includes(EXPECTED_ENACTMENT.effectiveDate)) throw new Error("Transition evidence missing");
   if (packet.status !== "research_only_not_eligible") throw new Error("Historical candidate status changed");
   // This retained research artifact remains immutable; later catalog publication is verified separately.
-  return { scopes: packet.scopes.length, enactedTextSha256: extracted.sha256, catalogAdditions: 0 };
+  return { scopes: packet.scopes.length, enactedTextSha256: extracted.sha256, artifactScope: "historical_research_only", currentCatalogAssessed: false };
 }
 if (process.argv[1]?.endsWith("check-texas-mail-key-candidate.ts")) console.log(JSON.stringify(checkTexasMailKeyCandidate()));
