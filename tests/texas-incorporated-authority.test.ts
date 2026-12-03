@@ -26,10 +26,19 @@ it('scopes linked eligibility/provenance/retirement and metadata review queries 
 it('returns exact enacted primary citations and incorporated definition provenance',async()=>{
  for(const id of ids){const row=records.find(r=>r.chargeId===id)!;fixture.links=row.provisions.map(p=>({...p,sourceKey:p.sourceKey,chargeId:id}));
  const result=await getAuthorityChargeProvenance('TX',id);expect(result?.citation).toBe(row.provisions[0].citation);expect(result?.sources).toHaveLength(row.provisions.length);}
- const q=new PgDialect().sqlToQuery(authoritySourceScope('TX'));expect(q.params).toEqual(['TX','US','tx:incorporated:USC47:153','tx:incorporated:USC47:230']);
+ const q=new PgDialect().sqlToQuery(authoritySourceScope('TX'));expect(q.params).toEqual(['TX','US','tx:incorporated:USC47:153','tx:incorporated:USC47:230','tx:incorporated:USC10:1044','tx:incorporated:USC10:1044a','tx:incorporated:USC10:1044b','tx:incorporated:USC10:1044d','tx:incorporated:USC10:801']);
 });
 
 it('uses the narrow scope in the actual pending-review query',async()=>{
  fixture.links=[];fixture.queries=[];expect(await getPendingAuthoritySourceSnapshots('TX')).toEqual([]);
  const q=new PgDialect().sqlToQuery(fixture.queries[0]);expect(q.params).toEqual(expect.arrayContaining(['TX','US','tx:incorporated:USC47:153','tx:incorporated:USC47:230',...texasFederalConsumerIds]));expect(q.sql).toContain("->>'chargeId'");
+});
+
+it('enforces Title 10 dependencies through actual eligibility and provenance without cross-family substitution',async()=>{
+ const id='tx-pc-32-45-misapplication-under-100',row=loadTexasAuthorityManifest().catalogRecords.find(r=>r.chargeId===id)!;
+ const own=row.provisions.map(p=>({chargeId:id,sourceKey:p.sourceKey,supportRole:p.supportRole,citation:p.citation,subdivision:p.subdivision,contentHash:p.contentHash}));
+ fixture.metadata={selectableChargeIds:[id],catalogRecords:[row]};fixture.links=own;
+ expect(await getCurrentAuthoritySelectableChargeIds('TX')).toEqual(new Set([id]));
+ const key='tx:incorporated:USC10:1044b';for(const patch of [{sourceKey:'tx:incorporated:USC47:230'},{chargeId:ids[3]},{sourceKey:'us:usc:10:1044b'},{contentHash:'wrong'}]){fixture.links=own.map(l=>l.sourceKey===key?{...l,...patch}:l);expect(await getCurrentAuthoritySelectableChargeIds('TX')).toEqual(new Set());}
+ fixture.links=row.provisions.map(p=>({...p,chargeId:id}));const result=await getAuthorityChargeProvenance('TX',id);expect(result?.sources).toHaveLength(row.provisions.length);expect(result?.citation).toBe(row.provisions[0].citation);
 });

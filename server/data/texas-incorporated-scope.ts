@@ -1,20 +1,24 @@
 import { and, eq, inArray, or, sql, type SQL } from 'drizzle-orm';
 import { statuteSourceSnapshots, statuteSources, statuteChargeLinks } from '@shared/schema';
 import rows from '../../shared/texas-media-phishing.json';
+import fiduciaryRows from '../../shared/texas-fiduciary-property.json';
 import { texasReviewedSourceKey } from '../../shared/texas-incorporated-sources';
-/** Only this reviewed family may consume these two federal definitions. */
+/** Each dependency admits only its independently reviewed consuming family. */
 export const texasFederalConsumerIds = rows.map(row=>row.id);
-export const texasFederalDependencies = ['153','230'].map(section=>({key:texasReviewedSourceKey({code:'USC47',section}),section:`USC47/${section}`}));
+export const texasFederalDependencies = [
+ ...['153','230'].map(section=>({key:texasReviewedSourceKey({code:'USC47',section}),section:`USC47/${section}`,consumerIds:texasFederalConsumerIds})),
+ ...['1044','1044a','1044b','1044d','801'].map(section=>({key:texasReviewedSourceKey({code:'USC10',section}),section:`USC10/${section}`,consumerIds:fiduciaryRows.filter(row=>row.code==='32.45(b)').map(row=>row.id)})),
+];
 export function isTexasFederalBinding(chargeId:string, sourceKey:string) {
- return texasFederalConsumerIds.includes(chargeId) && texasFederalDependencies.some(d=>d.key===sourceKey);
+ return texasFederalDependencies.some(d=>d.key===sourceKey && d.consumerIds.includes(chargeId));
 }
 /** TX-owned imported dependencies retain US origin; unrelated US records never enter Texas review. */
 export function authoritySnapshotScope(jurisdiction:string, linked=false): SQL {
  const ordinary=eq(statuteSourceSnapshots.jurisdiction,jurisdiction);
  if(jurisdiction!=='TX')return ordinary;
- const consumer=linked ? inArray(statuteChargeLinks.chargeId,texasFederalConsumerIds) : inArray(sql<string>`${statuteSourceSnapshots.metadata}->>'chargeId'`,texasFederalConsumerIds);
- return or(ordinary,and(eq(statuteSourceSnapshots.jurisdiction,'US'),consumer,
+ return or(ordinary,and(eq(statuteSourceSnapshots.jurisdiction,'US'),
    or(...texasFederalDependencies.map(d=>and(eq(statuteSourceSnapshots.section,d.section),
+     linked ? inArray(statuteChargeLinks.chargeId,d.consumerIds) : inArray(sql<string>`${statuteSourceSnapshots.metadata}->>'chargeId'`,d.consumerIds),
      sql`exists (select 1 from ${statuteSources} where ${statuteSources.id} = ${statuteSourceSnapshots.sourceId} and ${statuteSources.sourceKey} = ${d.key})`)))))!;
 }
 

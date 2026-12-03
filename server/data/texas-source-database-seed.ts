@@ -42,6 +42,8 @@ export interface TexasSourceDocument {
 }
 
 const CODE_MAP: Array<[string, string]> = [
+  ["Est. Code", "ES"],
+  ["Estates Code", "ES"],
   ["Bus. & Com. Code", "BC"],
   ["Business & Commerce Code", "BC"],
   ["Loc. Gov’t Code", "LG"],
@@ -77,6 +79,7 @@ const CODE_MAP: Array<[string, string]> = [
 ];
 
 const CODE_PREFIX: Record<string, string> = {
+  ES: "Tex. Est. Code",
   BC: "Tex. Bus. & Com. Code",
   LG: "Tex. Loc. Gov’t Code",
   FI: "Tex. Fin. Code",
@@ -209,7 +212,7 @@ export function provisionFromDocument(
 ): AuthorityProvisionSeed {
   if (reference.code === "PE" && reference.section === "32.56" && reference.enactment === undefined) throw new Error("Repeated Texas section requires an explicit enactment");
   const incorporated = texasIncorporatedSource(reference);
-  if (incorporated || document.incorporatedEvidence !== undefined || reference.code === "USC47") {
+  if (incorporated || document.incorporatedEvidence !== undefined || reference.code.startsWith("USC")) {
     if (texasEvidenceKey(reference) !== texasEvidenceKey(document)) throw new Error("Incorporated reference mismatch");
     validateTexasIncorporatedDocument(document);
   } else if (reference.enactment !== undefined || document.enactment !== undefined || document.enactmentEvidence !== undefined) {
@@ -294,7 +297,7 @@ export function buildTexasManifestRecord(
   if (documents.length !== references.length || documents.some((doc, index) => {
     const ref = references[index];
     if (ref.code === "PE" && ref.section === "32.56" && ref.enactment === undefined) return true;
-    if (texasIncorporatedSource(ref) || doc.incorporatedEvidence !== undefined || ref.code === "USC47") {
+    if (texasIncorporatedSource(ref) || doc.incorporatedEvidence !== undefined || ref.code.startsWith("USC")) {
       try {
         if (!reviewed || texasEvidenceKey(ref) !== texasEvidenceKey(doc)) return true;
         validateTexasIncorporatedDocument(doc);
@@ -407,7 +410,7 @@ export function buildTexasSourceDatabaseSeed(
       throw new Error("Legacy Texas manufacture or delivery identity requires exact reselection");
     }
     const reviewed = texasReviewedById.get(record.chargeId);
-    if (record.provisions.some(p => p.sourceKey.includes(":enactment:") || p.metadata.enactment !== undefined || p.metadata.enactmentEvidence !== undefined || p.metadata.incorporatedEvidence !== undefined || p.lawId === "USC47") && (!reviewed || !criminalCharges.some(c => c.id === record.chargeId))) throw new Error("Enactment source does not authorize an unreviewed Texas catalog identity");
+    if (record.provisions.some(p => p.sourceKey.includes(":enactment:") || p.metadata.enactment !== undefined || p.metadata.enactmentEvidence !== undefined || p.metadata.incorporatedEvidence !== undefined || p.lawId.startsWith("USC")) && (!reviewed || !criminalCharges.some(c => c.id === record.chargeId))) throw new Error("Enactment source does not authorize an unreviewed Texas catalog identity");
     if (!reviewed || !["retain", "exact_alias_rename"].includes(record.disposition)) continue;
     const charge = criminalCharges.find(row => row.id === record.chargeId);
     const documents = record.provisions.map(p => ({
@@ -432,7 +435,7 @@ export function buildTexasSourceDatabaseSeed(
     if (record.disposition !== "retain" && record.disposition !== "exact_alias_rename") continue;
     for (const provision of record.provisions) {
       const incorporated = texasIncorporatedSource({code: provision.lawId, section: provision.section, enactment: provision.metadata.enactment as TexasEnactmentIdentity | undefined});
-      if (incorporated || provision.metadata.incorporatedEvidence !== undefined || provision.lawId === "USC47") {
+      if (incorporated || provision.metadata.incorporatedEvidence !== undefined || provision.lawId.startsWith("USC")) {
         const document = {code: provision.lawId, section: provision.section, title: provision.officialTitle, text: provision.content ?? "", sourceUrl: provision.sourceUrl, retrievedAt: provision.retrievedAt ?? new Date(NaN), effectiveDateStart: provision.effectiveDateStart, enactment: provision.metadata.enactment as TexasEnactmentIdentity | undefined, incorporatedEvidence: provision.metadata.incorporatedEvidence as TexasIncorporatedEvidence};
         validateTexasIncorporatedDocument(document);
         if (provision.sourceKey !== buildTexasSourceKey(document.code,document.section,document.enactment) || provision.citation !== texasIncorporatedCitation(document) || provision.contentHash !== referenceHash(document.text)) throw new Error("Incorporated seed identity mismatch");
