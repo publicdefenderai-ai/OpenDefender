@@ -8,7 +8,7 @@ import { texasReviewedRecords } from "../shared/texas-reviewed";
 
 describe("enactment-specific mail-key research", () => {
  it("replays enacted conduct and grading without adding eligible records", () => {
-  expect(checkTexasMailKeyCandidate()).toMatchObject({scopes:2,catalogAdditions:0});
+  expect(checkTexasMailKeyCandidate()).toMatchObject({scopes:2,artifactScope:"historical_research_only",currentCatalogAssessed:false});
   expect(candidate.scopes.map(r=>r.degree)).toEqual(["F3","F2"]);
   expect(candidate.scopes.every(r=>r.conductSubdivision==="(b)"&&r.gradingSubdivision==="(c)")).toBe(true);
   expect(candidate.scopes[1].condition).toContain("under this section");

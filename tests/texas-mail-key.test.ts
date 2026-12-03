@@ -46,6 +46,6 @@ it("covers all methods and intent alternatives without importing sibling or mail
 });
 it("keeps separate ordinary and same-enactment prior grades, ordinary ranges and dated applicability",()=>{
  expect(rows[0].penalty).toContain('2–10 years');expect(rows[1].penalty).toContain('2–20 years');
- expect(rows[0].conduct).toContain('prior-conviction condition is not established');expect(rows[1].conduct).toContain('shown at trial');expect(rows[1].conduct).toContain('THIS mail-key enactment');
+ expect(rows[0].conduct).toContain('prior-conviction condition is not established');expect(rows[1].conduct).toContain('shown at trial');expect(rows[1].conduct).toContain('prior offense’s actual statutory identity');expect(rows[1].conduct).toContain('different number alone as disqualifying');expect(rows[1].conduct).not.toContain('does not establish that predicate');
  for(const r of rows){expect(r.penalty).toContain('up to $10,000');expect(r.penalty).toContain('September 1, 2025');expect(r.penalty).toContain('any offense element');expect(r.penalty).toContain('not applied retroactively');expect(r.penalty).toContain('not presumed or automatically stacked');}
 });
