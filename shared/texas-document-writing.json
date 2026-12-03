@@ -1,0 +1,1862 @@
+[
+  {
+    "id": "tx-pc-32-46-document-under-100",
+    "name": "Fraudulent document execution: less than $100",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "misdemeanor",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is less than $100. This is the ordinary grade; the separate elderly/state Medicaid increase requires the findings in §32.46(c-1).",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-under-100-elderly-medicaid",
+    "name": "Fraudulent document execution: less than $100 (elderly/Medicaid increase)",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "misdemeanor",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is less than $100. Trial evidence must establish that the offense was committed against a person 65 years old or older, or involved the state Medicaid program. This is not a finding of incapacity merely from age and does not include Medicare or arbitrary private insurance. Section 32.46(c-1) raises the prescribed punishment one category for (b)(1)–(6) and (c), but not (b)(7); the presence of both qualifying facts does not itself authorize two increases.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-100-749",
+    "name": "Fraudulent document execution: $100 or more but less than $750",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "misdemeanor",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $100 or more but less than $750. This is the ordinary grade; the separate elderly/state Medicaid increase requires the findings in §32.46(c-1).",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-100-749-elderly-medicaid",
+    "name": "Fraudulent document execution: $100 or more but less than $750 (elderly/Medicaid increase)",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "misdemeanor",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $100 or more but less than $750. Trial evidence must establish that the offense was committed against a person 65 years old or older, or involved the state Medicaid program. This is not a finding of incapacity merely from age and does not include Medicare or arbitrary private insurance. Section 32.46(c-1) raises the prescribed punishment one category for (b)(1)–(6) and (c), but not (b)(7); the presence of both qualifying facts does not itself authorize two increases.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-750-2499",
+    "name": "Fraudulent document execution: $750 or more but less than $2,500",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "misdemeanor",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $750 or more but less than $2,500. This is the ordinary grade; the separate elderly/state Medicaid increase requires the findings in §32.46(c-1).",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-750-2499-elderly-medicaid",
+    "name": "Fraudulent document execution: $750 or more but less than $2,500 (elderly/Medicaid increase)",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $750 or more but less than $2,500. Trial evidence must establish that the offense was committed against a person 65 years old or older, or involved the state Medicaid program. This is not a finding of incapacity merely from age and does not include Medicare or arbitrary private insurance. Section 32.46(c-1) raises the prescribed punishment one category for (b)(1)–(6) and (c), but not (b)(7); the presence of both qualifying facts does not itself authorize two increases.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-2500-29999",
+    "name": "Fraudulent document execution: $2,500 or more but less than $30,000",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $2,500 or more but less than $30,000. This is the ordinary grade; the separate elderly/state Medicaid increase requires the findings in §32.46(c-1).",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-2500-29999-elderly-medicaid",
+    "name": "Fraudulent document execution: $2,500 or more but less than $30,000 (elderly/Medicaid increase)",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $2,500 or more but less than $30,000. Trial evidence must establish that the offense was committed against a person 65 years old or older, or involved the state Medicaid program. This is not a finding of incapacity merely from age and does not include Medicare or arbitrary private insurance. Section 32.46(c-1) raises the prescribed punishment one category for (b)(1)–(6) and (c), but not (b)(7); the presence of both qualifying facts does not itself authorize two increases.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-30000-149999",
+    "name": "Fraudulent document execution: $30,000 or more but less than $150,000",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $30,000 or more but less than $150,000. This is the ordinary grade; the separate elderly/state Medicaid increase requires the findings in §32.46(c-1).",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-30000-149999-elderly-medicaid",
+    "name": "Fraudulent document execution: $30,000 or more but less than $150,000 (elderly/Medicaid increase)",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $30,000 or more but less than $150,000. Trial evidence must establish that the offense was committed against a person 65 years old or older, or involved the state Medicaid program. This is not a finding of incapacity merely from age and does not include Medicare or arbitrary private insurance. Section 32.46(c-1) raises the prescribed punishment one category for (b)(1)–(6) and (c), but not (b)(7); the presence of both qualifying facts does not itself authorize two increases.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years imprisonment and an optional fine up to $10,000. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-150000-299999",
+    "name": "Fraudulent document execution: $150,000 or more but less than $300,000",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $150,000 or more but less than $300,000. This is the ordinary grade; the separate elderly/state Medicaid increase requires the findings in §32.46(c-1).",
+    "penalty": "Second-degree felony: ordinarily 2–20 years imprisonment and an optional fine up to $10,000. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-150000-299999-elderly-medicaid",
+    "name": "Fraudulent document execution: $150,000 or more but less than $300,000 (elderly/Medicaid increase)",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $150,000 or more but less than $300,000. Trial evidence must establish that the offense was committed against a person 65 years old or older, or involved the state Medicaid program. This is not a finding of incapacity merely from age and does not include Medicare or arbitrary private insurance. Section 32.46(c-1) raises the prescribed punishment one category for (b)(1)–(6) and (c), but not (b)(7); the presence of both qualifying facts does not itself authorize two increases.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-document-300000-plus",
+    "name": "Fraudulent document execution: $300,000 or more",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(1)",
+    "citation": "Tex. Penal Code §32.46(a)(1)",
+    "conduct": "With intent to defraud or harm any person, causing another person, without that person’s effective consent, to sign or execute a document affecting property, service or the pecuniary interest of any person. Document includes electronically stored information retrievable in readable or perceivable form. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The value is that of the property, service or pecuniary interest affected, not an assumed filing fee. Chapter 32 property and service definitions and value rules apply: market value at the time and place, replacement value where appropriate, special debt/document valuation, and the deemed range of $750 or more but less than $2,500 only when value cannot reasonably be ascertained under the statutory criteria. The actor may prove a qualifying consideration or legal-interest deduction by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not unrelated transactions. For this scope the affected value is $300,000 or more. Section 32.46(c-1) excludes this (b)(7) first-degree tier from its increase.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(b)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-purported-court",
+    "name": "Fraudulent filing of purported judicial process",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(2)",
+    "citation": "Tex. Penal Code §32.46(a)(2)",
+    "conduct": "With intent to defraud or harm any person, causing a public servant, without the public servant’s effective consent, to file or record a purported judgment or document purporting to memorialize or evidence an act, order, directive or process of a purported court or judicial entity not expressly created or established under the Texas or United States constitution or laws, or a purported judicial officer of such a purported court or entity. An erroneous filing in a real court alone does not establish this fictitious-authority predicate. Public servant includes the persons and governmental functions specified in §1.07(a)(41), including a person performing a governmental function under a claim of right although not legally qualified. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The separate elderly/state Medicaid increase requires the findings in §32.46(c-1).",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-46-purported-court-elderly-medicaid",
+    "name": "Fraudulent filing of purported judicial process (elderly/Medicaid increase)",
+    "officialTitle": "FRAUDULENT SECURING OF DOCUMENT EXECUTION.",
+    "category": "felony",
+    "code": "32.46(a)(2)",
+    "citation": "Tex. Penal Code §32.46(a)(2)",
+    "conduct": "With intent to defraud or harm any person, causing a public servant, without the public servant’s effective consent, to file or record a purported judgment or document purporting to memorialize or evidence an act, order, directive or process of a purported court or judicial entity not expressly created or established under the Texas or United States constitution or laws, or a purported judicial officer of such a purported court or entity. An erroneous filing in a real court alone does not establish this fictitious-authority predicate. Public servant includes the persons and governmental functions specified in §1.07(a)(41), including a person performing a governmental function under a claim of right although not legally qualified. Effective consent includes consent by a person legally authorized to act for the owner. It is ineffective if induced by deception or coercion, or given by a person whom the actor knows cannot make reasonable property dispositions because of youth, mental disease or defect or intoxication, or whom the actor knows has diminished capacity for informed and rational property decisions because of advanced age. Advanced age alone does not establish incapacity. The incorporated deception definition includes a false impression of law or fact likely to affect transactional judgment that the actor does not believe true, failure to correct such a false impression previously created or confirmed that the actor does not now believe true, preventing acquisition of information likely to affect transactional judgment, specified nondisclosure of an impediment to enjoyment of property, a promise likely to affect transactional judgment that the actor does not intend or knows will not be performed. Failure to perform a promise alone is not sufficient proof of the required intent or knowledge. Coercion includes the threats specified in §1.07(a)(9); harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Trial evidence must establish that the offense was committed against a person 65 years old or older, or involved the state Medicaid program. This is not a finding of incapacity merely from age and does not include Medicare or arbitrary private insurance. Section 32.46(c-1) raises the prescribed punishment one category for (b)(1)–(6) and (c), but not (b)(7); the presence of both qualifying facts does not itself authorize two increases.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000. The current lack-of-effective-consent formulation applies under S.B. 109 §§1–3, 8–9 effective September 1, 2021; if any offense element occurred before that date, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2021 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(c-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.46",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-writing-ordinary",
+    "name": "Fraudulent impairment of writing: ordinary non-price-tag scope",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "misdemeanor",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Both ordinary conditions must hold: the writing was not attached to tangible property to indicate its sale price, and the actor did not act for the purpose of obtaining that property for a lesser price indicated by a separate writing. This excludes the special writings in (d). If only one of the ordinary or price-tag conditions is met, this choice does not automatically assign the Class A grade.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-writing-will",
+    "name": "Fraudulent impairment of will or codicil",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "felony",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. This special-writing scope requires a will or codicil of another, whether the maker is alive or dead and whether or not it has been admitted to probate.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-writing-recordable",
+    "name": "Fraudulent impairment of recordable instrument",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "felony",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. This special-writing scope requires a deed, mortgage, deed of trust, security instrument, security agreement or other writing for which law provides public recording or filing, whether or not acknowledged.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-price-under-100",
+    "name": "Fraudulent price writing: difference less than $100",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "misdemeanor",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. At the offense time the writing was attached to tangible property to indicate its sale price, and the actor impaired that writing for the purpose of obtaining the property for a lesser price indicated by a separate writing. Both conditions are required. The price difference between the impaired writing and the lesser price in the other writing is less than $100. This is the price difference, not the whole property value; a Chapter 32 deemed-value fallback does not automatically establish this difference. No automatic ordinary grade is assigned when only one price-tag condition holds.",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-price-100-749",
+    "name": "Fraudulent price writing: difference $100 or more but less than $750",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "misdemeanor",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. At the offense time the writing was attached to tangible property to indicate its sale price, and the actor impaired that writing for the purpose of obtaining the property for a lesser price indicated by a separate writing. Both conditions are required. The price difference between the impaired writing and the lesser price in the other writing is $100 or more but less than $750. This is the price difference, not the whole property value; a Chapter 32 deemed-value fallback does not automatically establish this difference. No automatic ordinary grade is assigned when only one price-tag condition holds.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-price-750-2499",
+    "name": "Fraudulent price writing: difference $750 or more but less than $2,500",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "misdemeanor",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. At the offense time the writing was attached to tangible property to indicate its sale price, and the actor impaired that writing for the purpose of obtaining the property for a lesser price indicated by a separate writing. Both conditions are required. The price difference between the impaired writing and the lesser price in the other writing is $750 or more but less than $2,500. This is the price difference, not the whole property value; a Chapter 32 deemed-value fallback does not automatically establish this difference. No automatic ordinary grade is assigned when only one price-tag condition holds.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-price-2500-29999",
+    "name": "Fraudulent price writing: difference $2,500 or more but less than $30,000",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "felony",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. At the offense time the writing was attached to tangible property to indicate its sale price, and the actor impaired that writing for the purpose of obtaining the property for a lesser price indicated by a separate writing. Both conditions are required. The price difference between the impaired writing and the lesser price in the other writing is $2,500 or more but less than $30,000. This is the price difference, not the whole property value; a Chapter 32 deemed-value fallback does not automatically establish this difference. No automatic ordinary grade is assigned when only one price-tag condition holds.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-price-30000-149999",
+    "name": "Fraudulent price writing: difference $30,000 or more but less than $150,000",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "felony",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. At the offense time the writing was attached to tangible property to indicate its sale price, and the actor impaired that writing for the purpose of obtaining the property for a lesser price indicated by a separate writing. Both conditions are required. The price difference between the impaired writing and the lesser price in the other writing is $30,000 or more but less than $150,000. This is the price difference, not the whole property value; a Chapter 32 deemed-value fallback does not automatically establish this difference. No automatic ordinary grade is assigned when only one price-tag condition holds.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-price-150000-299999",
+    "name": "Fraudulent price writing: difference $150,000 or more but less than $300,000",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "felony",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. At the offense time the writing was attached to tangible property to indicate its sale price, and the actor impaired that writing for the purpose of obtaining the property for a lesser price indicated by a separate writing. Both conditions are required. The price difference between the impaired writing and the lesser price in the other writing is $150,000 or more but less than $300,000. This is the price difference, not the whole property value; a Chapter 32 deemed-value fallback does not automatically establish this difference. No automatic ordinary grade is assigned when only one price-tag condition holds.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years imprisonment and an optional fine up to $10,000. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-47-price-300000-plus",
+    "name": "Fraudulent price writing: difference $300,000 or more",
+    "officialTitle": "FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING.",
+    "category": "felony",
+    "code": "32.47(a)",
+    "citation": "Tex. Penal Code §32.47(a)",
+    "conduct": "With intent to defraud or harm another, destroying, removing, concealing, altering, substituting or otherwise impairing the verity, legibility or availability of a writing other than a governmental record. Writing includes printing or other recording, money, coins, tokens, stamps, seals, credit cards, badges, trademarks, symbols of value/right/privilege/identification, and universal product codes, labels, price tags or other markings. The governmental-record exclusion applies to every scope, including an instrument eligible for public recording. Chapter 32 supplies no express definition of governmental record and does not expressly incorporate Chapter 37’s chapter-limited definition. These choices do not resolve disputed governmental-record status; that boundary must be established rather than inferred from a document label. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. At the offense time the writing was attached to tangible property to indicate its sale price, and the actor impaired that writing for the purpose of obtaining the property for a lesser price indicated by a separate writing. Both conditions are required. The price difference between the impaired writing and the lesser price in the other writing is $300,000 or more. This is the price difference, not the whole property value; a Chapter 32 deemed-value fallback does not automatically establish this difference. No automatic ordinary grade is assigned when only one price-tag condition holds.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. The current ordinary/price-tag grading conditions apply under H.B. 427 §§1–3 effective September 1, 2019; if any offense element occurred earlier, the applicable earlier law governs. This was an amendment to an existing offense, not a new 2019 offense. Other enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.47",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
