@@ -68,6 +68,11 @@ const counselAttachment = {
   es: { formal: 'cuando se inicia el proceso penal formal, no por el solo hecho del arresto', appearance: 'se informa de la acusación y se restringe la libertad', custody: 'estas protecciones no dependen de que se hayan presentado cargos formales', old: 'derecho a un abogado aplica desde el momento del arresto' },
   zh: { formal: '在正式刑事程序开始时生效，而非仅因被捕就生效', appearance: '被告知指控且人身自由受到限制', custody: '这些保障不以正式提出指控为前提', old: '律师权利从被捕那一刻起即适用' },
 };
+const restoredCounsel = {
+  en: { tx: 'Article 15.17 magistration', appointed: 'court-appointed counsel in qualifying criminal cases', practical: 'A clear request for a lawyer during custodial questioning requires questioning to stop', booking: 'Miranda warnings are generally required before custodial interrogation, including before booking', stale: 'Miranda warnings are not required at this stage' },
+  es: { tx: 'magistrado del artículo 15.17', appointed: 'uno designado por el tribunal en los casos penales que cumplan los requisitos', practical: 'Una solicitud clara de un abogado durante un interrogatorio bajo custodia exige que el interrogatorio se detenga', booking: 'se requieren advertencias Miranda antes del interrogatorio bajo custodia, incluso antes del fichaje', stale: 'Las advertencias de Miranda no son obligatorias en esta etapa' },
+  zh: { tx: '第15.17条规定的首次治安法官听证', appointed: '在符合条件的刑事案件中可以获得法院指定的律师', practical: '在羁押讯问中明确要求律师后，讯问必须停止', booking: '羁押讯问前通常必须告知米兰达权利，包括登记入监之前', stale: '此阶段不需要Miranda警告' },
+};
 for (const [language, copy] of Object.entries(counselAttachment)) {
   test(`counsel attachment distinction reaches arrest note, rights and urgent chat: ${language}`, async ({ page }) => {
     await page.addInitScript(language => localStorage.setItem('i18nextLng', language), language);
@@ -79,10 +84,19 @@ for (const [language, copy] of Object.entries(counselAttachment)) {
     await page.emulateMedia({ media: 'print' });
     await expect(main.getByText(new RegExp(copy.formal))).toBeVisible();
     await page.emulateMedia({ media: 'screen' });
+    const restored = restoredCounsel[language as keyof typeof restoredCounsel];
+    const locale = { en, es, zh }[language as 'en' | 'es' | 'zh'].translation;
+    await expect(main).toContainText(restored.booking);
+    await expect(main).not.toContainText(restored.stale);
+    // The legacy deep-dive accordion is hidden in the current design. Check its
+    // retained locale text without claiming it is visible or forcing it open.
+    expect(locale.first24Hours.accordion.counselStateTX).toContain(restored.tx);
+    expect(locale.first24Hours.accordion.counselFifthBody).toContain(restored.appointed);
     await page.goto('/rights-info');
     await page.getByTestId('tab-arrest').click();
     await expect(main).toContainText(copy.formal);
     await expect(main).toContainText(copy.custody);
+    await expect(main).toContainText(restored.practical);
     await expect(main).not.toContainText(copy.old);
     await page.goto('/chat');
     await page.getByTestId('quick-reply-urgent-yes').click();
@@ -90,6 +104,8 @@ for (const [language, copy] of Object.entries(counselAttachment)) {
     await expect(log).toContainText(copy.formal);
     await expect(log).toContainText(copy.appearance);
     await expect(log).toContainText(copy.custody);
+    await expect(log).toContainText(restored.appointed);
+    await expect(log).toContainText(restored.practical);
     await expect(log).not.toContainText(copy.old);
   });
 }
