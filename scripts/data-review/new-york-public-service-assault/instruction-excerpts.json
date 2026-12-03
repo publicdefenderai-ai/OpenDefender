@@ -1,0 +1,22 @@
+[
+  {
+    "scope": "11-a",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120-05(11-a).pdf",
+    "retrievedAt": "2026-12-03T06:02:02.268118+00:00",
+    "printedApplicableDate": "2012-11-01",
+    "rawDocumentRetained": false,
+    "text": "This statute defines two alternative theories of liability for causing physical injury to an employee of a local social services district. Each theory is distinguished by the type of work the employee is engaged in at the time the physical injury is caused and the corresponding culpable mental state.",
+    "acquisition": "Official web-reader excerpt; full PDF bytes not retained; no independent legal clearance.",
+    "textSha256": "4900cbf65cd720ad586ac99c0fd93dbdf0625044ece75e4969a66f1be01a6cab"
+  },
+  {
+    "scope": "3-b",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120-05(3-b).pdf",
+    "retrievedAt": "2026-12-03T06:02:02.268365+00:00",
+    "printedApplicableDate": "2014-09-03",
+    "rawDocumentRetained": false,
+    "text": "with intent to prevent an employee of the New York city housing authority from performing his or her lawful duties while located on housing project grounds, real property, or a building owned, managed, or operated by such authority",
+    "acquisition": "Official web-reader excerpt; full PDF bytes not retained; no independent legal clearance.",
+    "textSha256": "d28781c03d131b3b029b33199640d81494eca6ef02f94fd16a6597b0a3871fa8"
+  }
+]
