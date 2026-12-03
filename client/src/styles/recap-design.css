@@ -1,0 +1,52 @@
+.recap-page { max-width:1160px; margin:auto; padding:52px 5% 65px; color:var(--foreground); }
+.recap-hero { max-width:780px; }
+.recap-page .recap-kicker { font-size:.75rem; letter-spacing:.1em; text-transform:uppercase; }
+.recap-hero h1 { font-size:clamp(2.25rem,5vw,3.75rem); line-height:1.1; letter-spacing:-.04em; font-weight:500; margin:22px 0; max-width:650px; }
+.recap-page .recap-hero > p:last-child { font-size:1.125rem; max-width:650px; }
+.recap-page h2 { font-size:1.75rem; font-weight:500; letter-spacing:-.025em; line-height:1.3; margin:0 0 20px; }
+.recap-page h3 { font-size:1.2rem; font-weight:500; margin:0 0 10px; line-height:1.4; }
+.recap-page p, .recap-page li { font-size:.95rem; line-height:1.85; color:var(--muted-foreground); }
+.recap-page p + p { margin-top:16px; }
+.recap-page a { color:var(--primary); }
+.recap-page a:hover { text-decoration:underline; text-underline-offset:4px; }
+.recap-page a:focus-visible, .recap-page summary:focus-visible { outline:2px solid var(--ring); outline-offset:4px; }
+.recap-process { margin:40px 0; background:var(--muted); padding:30px; }
+.recap-process ol { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:26px; list-style:none; padding:0; counter-reset:steps; }
+.recap-process li { overflow-wrap:anywhere; counter-increment:steps; border-top:1px solid var(--border); padding-top:18px; }
+.recap-process li::before { content:'0' counter(steps); display:block; color:var(--primary); margin-bottom:12px; font-size:.85rem; }
+.recap-about, .recap-install { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.5fr); gap:55px; padding:16px 0 36px; }
+.recap-page .recap-credit { color:var(--primary); font-weight:500; }
+.recap-notice { border-block:1px solid var(--border); padding:24px 0; margin:15px 0 38px; }
+.recap-notice summary { display:flex; align-items:center; justify-content:space-between; gap:18px; list-style:none; font-size:1.15rem; min-height:44px; cursor:pointer; }
+.recap-notice summary::-webkit-details-marker { display:none; }
+.recap-notice summary + p { margin-top:18px; }
+.recap-notice strong { color:var(--foreground); }
+.recap-notice ul { list-style:disc; padding-left:22px; margin-top:12px; }
+.recap-toggle { position:relative; width:18px; height:18px; flex-shrink:0; }
+.recap-toggle::before, .recap-toggle::after { content:''; position:absolute; background:var(--primary); width:12px; height:2px; top:8px; left:3px; }
+.recap-toggle::after { transform:rotate(90deg); }
+.recap-notice[open] .recap-toggle::after { display:none; }
+.recap-browser { display:flex; justify-content:space-between; align-items:center; gap:20px; border-bottom:1px solid var(--border); padding:21px 0; }
+.recap-browser:first-child { padding-top:0; }
+.recap-browser > div { min-width:0; }
+.recap-browser p { font-size:.85rem; }
+.recap-browser a { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; max-width:55%; padding:10px 16px; border:1px solid var(--border); border-radius:4px; font-size:.875rem; line-height:1.5; text-align:center; }
+.recap-browser a svg, .recap-learn svg { flex-shrink:0; }
+.recap-browser a:hover { background:var(--primary); color:var(--primary-foreground); text-decoration:none; }
+.recap-benefits { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 45px; }
+.recap-benefits > div { padding-top:20px; border-top:1px solid var(--border); }
+.recap-learn { margin-top:45px; border-top:1px solid var(--border); padding-top:25px; }
+.recap-learn nav { display:flex; flex-wrap:wrap; gap:16px 30px; }
+.recap-learn a { display:inline-flex; align-items:center; gap:8px; min-height:44px; text-decoration:underline; text-underline-offset:4px; }
+@media(max-width:700px) {
+ .recap-page { padding:32px 6% 45px; }
+ .recap-process { padding:22px; }
+ .recap-process ol { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+ .recap-about, .recap-install { grid-template-columns:minmax(0,1fr); gap:18px; }
+ .recap-benefits { grid-template-columns:minmax(0,1fr); }
+ .recap-browser { flex-direction:column; align-items:stretch; gap:12px; }
+ .recap-browser a { max-width:none; align-self:flex-start; }
+}
+@media print { .recap-page { padding:0; } .recap-process, .recap-about, .recap-install, .recap-benefits { break-inside:avoid; } }
+
+@media(max-width:380px) { .recap-process ol { grid-template-columns:minmax(0,1fr); } }
