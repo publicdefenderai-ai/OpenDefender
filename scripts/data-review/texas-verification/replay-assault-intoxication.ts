@@ -1,3 +1,5 @@
+import fiduciaryPropertyRows from "../../../shared/texas-fiduciary-property.json";
+import fiduciaryPropertyEvidence from "../output/texas-fiduciary-property-evidence.json";
 import mediaPhishingRows from "../../../shared/texas-media-phishing.json";
 import mediaPhishingEvidence from "../output/texas-media-phishing-evidence.json";
 import realPropertyRows from "../../../shared/texas-real-property.json";
@@ -117,6 +119,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["fiduciary-property", {rows:fiduciaryPropertyRows,evidence:Object.entries(fiduciaryPropertyEvidence)}],
   ["media-phishing", {rows:mediaPhishingRows,evidence:Object.entries(mediaPhishingEvidence)}],
   ["real-property", {rows:realPropertyRows,evidence:Object.entries(realPropertyEvidence)}],
   ["gift-card", {rows:giftCardRows,evidence:Object.entries(giftCardEvidence)}],

@@ -96,6 +96,11 @@ describe("Texas enactment identities", () => {
     const seed=buildTexasSourceDatabaseSeed(manifest);
     expect(seed.selectableChargeIds).toContain(packet.scopes[0].id);
     for (const record of manifest.catalogRecords.filter(r=>!packet.scopes.some(s=>s.id===r.chargeId) && !giftCardRows.some(s=>s.id===r.chargeId) && !realPropertyRows.some(s=>s.id===r.chargeId) && !mediaRows.some(s=>s.id===r.chargeId))) for (const p of record.provisions) {
+      if (p.lawId === "USC10") {
+        expect(["1044", "1044a", "1044b", "1044d", "801"]).toContain(p.section);
+        expect(p.sourceKey).toBe(`tx:incorporated:USC10:${p.section}`);
+        continue;
+      }
       expect(p.sourceKey).toBe(`tx:${p.lawId}:${p.section}`);
       expect(buildTexasSourceKey(p.lawId,p.section)).toBe(p.sourceKey);
       expect(p.metadata.enactment).toBeUndefined();

@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(877);
+  expect(charges).toHaveLength(892);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -445,4 +445,14 @@ test("Texas media and phishing use exact enacted identities and incorporated fed
  expect(charges.find(c=>c.id==="tx-pc-32-56-phishing-150000-plus")?.description).toContain("requires the person to provide the information");
  expect(charges.find(c=>c.id==="tx-pc-32-56-phishing-150000-plus")?.maxPenalty).toContain("5–99 years or life");
  for(const row of batch)expect(row.conduct).toContain("for content provided by another person");
+});
+
+
+test("Texas commercial bribery and fiduciary property scopes keep exact roles and elderly grades", async ({request}) => {
+ const charges=await allTexasCharges(request);const rows=JSON.parse(readFileSync("shared/texas-fiduciary-property.json","utf8"));
+ expect(rows).toHaveLength(15);for(const row of rows)expect(charges.find(c=>c.id===row.id)).toMatchObject({id:row.id,name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+ expect(charges.find(c=>c.id==="tx-pc-32-43-commercial-bribery-giver").description).toContain("not strict liability");
+ expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100").maxPenalty).toMatch(/^Class C/);
+ expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100-elderly").maxPenalty).toMatch(/^Class B/);
+ expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100").description).toContain("military power of attorney");
 });

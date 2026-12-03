@@ -170,7 +170,7 @@ export async function main(): Promise<void> {
 
   // A pinned edition alone cannot establish currentness for a later acquisition.
   let olrcRelease:OlrcReleaseEvidence | undefined;
-  if ([...cache.keys()].some(key=>key.startsWith("usc47-"))) {
+  if ([...cache.keys()].some(key=>key.startsWith("usc47-") || key.startsWith("usc10-"))) {
     const release = await fetchChapter(OLRC_CURRENT_RELEASE_URL);
     if (!("error" in release)) {
       try { olrcRelease=extractOlrcReleaseEvidence(release.html,new Date()); } catch { /* Exact federal dependencies remain withheld. */ }
