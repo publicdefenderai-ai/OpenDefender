@@ -1,4 +1,5 @@
-// Text fragments from the published Right to Counsel article before its design refresh.
+// Published content preservation, with explicit counsel-attachment and timing corrections.
+// See docs/content/counsel-attachment-copy.md for the public authorities.
 export default [
   "You're detained but not formally arrested",
   "Police stop you on the street, tell you not to leave, and begin questioning — but haven't said you're under arrest.",
@@ -24,12 +25,11 @@ export default [
   "— you must be both (1) in custody and (2) being questioned. Both conditions must be present.",
   "A reasonable person in your situation would not feel free to end the encounter and leave. This is an objective test. It doesn't matter what you personally felt or what police told you.",
   "Being forced to say things that hurt your own case. The Miranda warning is how police are required to tell you about this right before they start questioning you in custody.",
-  "Once formal criminal proceedings begin — meaning after arrest",
-  "the filing of formal charges (indictment, information, or arraignment). Not before.",
+  "When formal criminal proceedings begin, including an initial judicial appearance where the accusation is explained and liberty is restricted. This can occur before indictment or formal arraignment; arrest alone is not the trigger.",
   "Once this right kicks in, police and government agents cannot try to get statements from you about those charges without your lawyer present, even if they use an informant to do it.",
   "Your right to an attorney at every important step of your case: arraignment, preliminary hearings, plea bargaining, sentencing, and trial.",
   "Gideon v. Wainwright (1963) · Brewer v. Williams (1977)",
-  "Between arrest and formal charges, only the 5th Amendment applies. You have the right to remain silent and to refuse questioning, but the 6th Amendment's broader protections haven't begun yet. This is why invoking your right to counsel immediately upon arrest is essential.",
+  "Miranda safeguards concern custodial questioning. The Sixth Amendment right concerns formal criminal proceedings and can attach at an initial judicial appearance before indictment or formal arraignment. Arrest and booking labels alone do not determine which protections apply. Attachment does not mean a lawyer is immediately present. Appointment must occur in time for adequate representation at critical stages.",
   "Detention, Custody, and Arrest — They're Not the Same",
   "Police interactions exist on a spectrum. Where you fall on that spectrum determines what rights are triggered. Many people believe their rights only begin when they are \"under arrest.\" This is a dangerous misunderstanding.",
   "Police approach you and ask questions. You are free to leave. You have not been told to stop.",

@@ -10,6 +10,12 @@ export interface TexasEnactmentIdentity {
 export const TEXAS_MAIL_KEY_ENACTMENT: TexasEnactmentIdentity = {
   year: 2025, legislature: 89, session: "R.S.", chapter: 814, bill: "S.B. 1281", section: 3,
 };
+export const TEXAS_GIFT_CARD_ENACTMENT: TexasEnactmentIdentity = {
+  year: 2025, legislature: 89, session: "R.S.", chapter: 19, bill: "S.B. 1809", section: 1,
+};
+export const TEXAS_REAL_PROPERTY_ENACTMENT: TexasEnactmentIdentity = {
+  year: 2025, legislature: 89, session: "R.S.", chapter: 817, bill: "S.B. 1333", section: 2,
+};
 export function texasEnactmentToken(value: TexasEnactmentIdentity): string {
   if (!value || typeof value !== "object" || Array.isArray(value) ||
       Object.keys(value).sort().join(",") !== "bill,chapter,legislature,section,session,year" ||
@@ -29,10 +35,14 @@ export function texasEvidenceKey(ref: { code: string; section: string; enactment
 export function texasEnactmentReader(ref: { code: string; section: string; enactment?: TexasEnactmentIdentity }) {
   if (ref.enactment === undefined) return undefined;
   const token = texasEnactmentToken(ref.enactment);
-  if (ref.code !== "PE" || ref.section !== "32.56" || token !== texasEnactmentToken(TEXAS_MAIL_KEY_ENACTMENT)) {
-    throw new Error("Unreviewed Texas enactment reader");
-  }
-  // TCSS repeats #32.56 four times. The enrolled bill uniquely identifies this enactment.
-  return { url: "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm",
-    label: `Tex. Penal Code § 32.56 (${texasEnactmentCitation(ref.enactment)}; enrolled bill §3)` };
+  if (ref.code !== "PE" || ref.section !== "32.56") throw new Error("Unreviewed Texas enactment reader");
+  const selected = [
+    { identity: TEXAS_MAIL_KEY_ENACTMENT, bill: "SB01281", section: 3 },
+    { identity: TEXAS_GIFT_CARD_ENACTMENT, bill: "SB01809", section: 1 },
+    { identity: TEXAS_REAL_PROPERTY_ENACTMENT, bill: "SB01333", section: 2 },
+  ].find(item => texasEnactmentToken(item.identity) === token);
+  if (!selected) throw new Error("Unreviewed Texas enactment reader");
+  // The enrolled bill uniquely identifies the selected enactment; generic #32.56 does not.
+  return { url: `https://capitol.texas.gov/tlodocs/89R/billtext/html/${selected.bill}F.htm`,
+    label: `Tex. Penal Code § 32.56 (${texasEnactmentCitation(ref.enactment)}; enrolled bill §${selected.section})` };
 }
