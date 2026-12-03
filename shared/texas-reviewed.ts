@@ -1,3 +1,4 @@
+import realProperty from "./texas-real-property.json";
 import giftCard from "./texas-gift-card.json";
 import documentWriting from "./texas-document-writing.json";
 import vulnerableFinancial from "./texas-vulnerable-financial.json";
@@ -60,6 +61,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...realProperty,
   ...giftCard,
   ...documentWriting,
   ...vulnerableFinancial,

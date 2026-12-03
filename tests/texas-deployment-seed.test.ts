@@ -10,14 +10,16 @@ describe("committed Texas deployment seed", () => {
     expect(manifest.source).toBe(
       "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",
     );
-    expect(manifest.catalogRecords).toHaveLength(941);
-    expect(seed.selectableChargeIds).toHaveLength(862);
+    expect(manifest.catalogRecords).toHaveLength(944);
+    expect(seed.selectableChargeIds).toHaveLength(865);
     expect(seed.sources.every((source) =>
       source.sourceKey === "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3"
         ? source.canonicalUrl === "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm"
         : source.sourceKey === "tx:PE:32.56:enactment:2025-89-rs-ch19-sb1809-s1"
           ? source.canonicalUrl === "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01809F.htm"
-          : source.canonicalUrl.startsWith("https://tcss.legis.texas.gov/resources/"),
+          : source.sourceKey === "tx:PE:32.56:enactment:2025-89-rs-ch817-sb1333-s2"
+            ? source.canonicalUrl === "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01333F.htm"
+            : source.canonicalUrl.startsWith("https://tcss.legis.texas.gov/resources/"),
     )).toBe(true);
     expect(seed.snapshots.every((snapshot) =>
       snapshot.metadata.attorneyReview === "pending",

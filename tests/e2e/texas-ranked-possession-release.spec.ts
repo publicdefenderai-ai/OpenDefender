@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(862);
+  expect(charges).toHaveLength(865);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -427,5 +427,13 @@ test("Texas gift-card scopes keep enactment identity, item counts and presumptio
  expect(charges.find(c=>c.id==="tx-pc-32-56-gift-use-5-9")?.description).toContain("with knowledge");
  expect(charges.find(c=>c.id==="tx-pc-32-56-gift-tamper-under-5")?.description).toContain("packaging alone is not automatically");
  expect(charges.find(c=>c.id==="tx-pc-32-56-gift-display-50-plus")?.maxPenalty).toContain("5–99 years or life");
- expect(charges.filter(c=>c.code?.startsWith("32.56")).map(c=>c.id).sort()).toEqual([...batch.map((r:{id:string})=>r.id),"tx-pc-32-56-mail-key-ordinary","tx-pc-32-56-mail-key-repeat"].sort());
+ expect(charges.filter(c=>c.code?.startsWith("32.56")).map(c=>c.id).sort()).toEqual([...batch.map((r:{id:string})=>r.id),"tx-pc-32-56-mail-key-ordinary","tx-pc-32-56-mail-key-repeat","tx-pc-32-56-false-property-instrument"].sort());
+});
+
+test("Texas real-property instruments and transactions keep distinct scope and exception",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-real-property.json","utf8"));expect(batch).toHaveLength(3);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-32-56-false-property-instrument")?.maxPenalty).toContain("Class A misdemeanor");
+ expect(charges.find(c=>c.id==="tx-pc-32-57-advertise")?.maxPenalty).toContain("5–99 years or life");
+ expect(charges.find(c=>c.id==="tx-pc-32-57-transaction")?.description).toContain("prosecution must negate the exception");
 });

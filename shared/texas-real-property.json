@@ -1,0 +1,176 @@
+[
+  {
+    "id": "tx-pc-32-56-false-property-instrument",
+    "name": "False real-property instrument presented to enter or remain",
+    "officialTitle": "FALSE, FRAUDULENT, OR FICTITIOUS DOCUMENT CONVEYING REAL PROPERTY INTEREST.",
+    "category": "misdemeanor",
+    "code": "32.56(a)",
+    "citation": "Tex. Penal Code §32.56(a), Acts 2025 ch. 817 (S.B. 1333), §2",
+    "conduct": "With intent to enter or remain on real property, knowingly presenting to another person a false, fraudulent or fictitious document purporting to be a lease agreement, deed or other instrument conveying real property or an interest in real property. Both the required knowledge and the intent to enter or remain must be established; an ordinary disagreement about title or tenancy alone is not enough. This section concerns real property, not only residential property. This is the Acts 2025 chapter 817 enactment, not the other offenses bearing the same §32.56 number.",
+    "penalty": "Class A misdemeanor under (b): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. Subsection (c) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. S.B. 1333 §§2 and 5 create this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §4 any-element transition expressly concerns amended §28.03, not these new Chapter 32 offenses. The separate Property Code removal procedure is not itself a conviction or substitute for the criminal elements. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 817,
+          "bill": "S.B. 1333",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 817,
+          "bill": "S.B. 1333",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 817,
+          "bill": "S.B. 1333",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-57-advertise",
+    "name": "Knowingly listing residential property without title or authority",
+    "officialTitle": "FRAUDULENT SALE, RENTAL, OR LEASE OF RESIDENTIAL REAL PROPERTY.",
+    "category": "felony",
+    "code": "32.57(a)(1)",
+    "citation": "Tex. Penal Code §32.57(a)(1)",
+    "conduct": "Knowingly listing or advertising residential real property for sale, rent or lease while knowing that the person offering to sell, rent or lease it lacks legal title or authority to do so. The knowledge of the offering person’s lack of title or authority is independently required. The property must be residential; ordinary advertising alone does not establish this offense. The professional-role exception in subsection (d) is expressly limited to (a)(2), not this listing/advertising branch.",
+    "penalty": "First-degree felony under (b): ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000 under §12.32. The statute supplies this grade without a monetary-value threshold. Subsection (c) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. S.B. 1333 §§2 and 5 create this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §4 any-element transition expressly concerns amended §28.03, not these new Chapter 32 offenses. The separate Property Code removal procedure is not itself a conviction or substitute for the criminal elements. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.57",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.57",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.57",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-57-transaction",
+    "name": "Knowingly selling, renting or leasing residential property without title or authority",
+    "officialTitle": "FRAUDULENT SALE, RENTAL, OR LEASE OF RESIDENTIAL REAL PROPERTY.",
+    "category": "felony",
+    "code": "32.57(a)(2)",
+    "citation": "Tex. Penal Code §32.57(a)(2)",
+    "conduct": "Knowingly selling, renting or leasing to another person residential real property to which the actor lacks legal title or authority to sell, rent or lease. The knowledge requirement applies to the prohibited conduct and circumstances under §6.03(b); a disputed transaction alone does not establish it. Under subsection (d), an exception applies only when both conditions hold: participation as a lender, title company, broker or agent licensed under Occupations Code Chapter 1101, or an employee or agent of one of those persons or entities; and lack of knowledge that another transaction participant lacked legal title or authority to sell, rent or lease. Role alone does not establish the exception. Where subsection (d) requires a licensed broker or agent, Chapter 1101’s license-holder and sales-agent provisions support that condition; being casually called an agent is not proof of licensed status. This does not add a personal license requirement to the separately listed lender, title-company or employee/agent alternatives. The exception is limited to this (a)(2) branch. Under Penal Code §2.02, the prosecution must negate the exception in the charging accusation and prove beyond a reasonable doubt that the defendant or conduct falls outside it; this is not a defendant-burden affirmative defense.",
+    "penalty": "First-degree felony under (b): ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000 under §12.32. The statute supplies this grade without a monetary-value threshold. Subsection (c) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. S.B. 1333 §§2 and 5 create this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §4 any-element transition expressly concerns amended §28.03, not these new Chapter 32 offenses. The separate Property Code removal procedure is not itself a conviction or substitute for the criminal elements. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.57",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.57",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.57",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1101.002",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1101.002",
+        "subdivision": "(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1101.351",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  }
+]
