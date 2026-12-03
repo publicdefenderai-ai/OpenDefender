@@ -1,3 +1,6 @@
+import mailKeyRows from "../../../shared/texas-mail-key.json";
+import mailKeyEvidence from "../output/texas-mail-key-evidence.json";
+import { texasEvidenceKey } from "../../../shared/texas-enactment-identity";
 import commitmentCustodyRows from "../../../shared/texas-commitment-custody.json";
 import commitmentCustodyEvidence from "../output/texas-commitment-custody-evidence.json";
 import escapeCustodyRows from "../../../shared/texas-escape-custody.json";
@@ -104,6 +107,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["mail-key", { rows: mailKeyRows, evidence: Object.entries(mailKeyEvidence) }],
   ["commitment-custody", { rows: commitmentCustodyRows, evidence: Object.entries(commitmentCustodyEvidence) }],
   ["escape-custody", { rows: escapeCustodyRows, evidence: Object.entries(escapeCustodyEvidence) }],
   ["organized-retail", { rows: organizedRetailRows, evidence: Object.entries(organizedRetailEvidence) }],
@@ -157,7 +161,7 @@ const generatedAt = new Date(Math.max(...[...sources.values()].map(doc => Date.p
 const records = rows.map(row => {
   const charge = criminalCharges.find(c => c.id === row.id)!;
   const docs = row.references.map(ref => {
-    const document = sources.get(`${ref.code}:${ref.section}`)!;
+    const document = sources.get(texasEvidenceKey(ref))!;
     return { ...document, retrievedAt: new Date(document.retrievedAt) };
   });
   const record = buildTexasManifestRecord(charge, docs, generatedAt);

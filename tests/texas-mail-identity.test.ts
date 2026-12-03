@@ -15,7 +15,7 @@ const row=(id:string)=>rows.find(r=>r.id===`tx-pc-${id}`)!;
 it("counts 23 scopes without publishing the colliding mail-key section",()=>{
  expect(rows).toHaveLength(23);expect(new Set(rows.map(r=>r.id)).size).toBe(23);expect(rows.filter(r=>r.category==="misdemeanor")).toHaveLength(5);expect(rows.filter(r=>r.category==="felony")).toHaveLength(18);
  expect(rows.filter(r=>r.references[0].section==="31.20")).toHaveLength(20);expect(rows.filter(r=>r.references[0].section==="31.11")).toHaveLength(3);expect(rows.some(r=>r.references[0].section==="32.56")).toBe(false);
- expect(getChargeById("tx-pc-32-56-mail-key-ordinary")).toBeUndefined();expect(getChargeById("tx-pc-32-56-mail-key-repeat")).toBeUndefined();
+ expect(rows.some(r=>r.id.startsWith("tx-pc-32-56-"))).toBe(false); // Separate enactment-aware batch now supplies mail-key choices.
  expect(priorities.rows.map(r=>r.rank)).toEqual([137,179]);expect(priorities.rows.reduce((n,r)=>n+r.adult,0)).toBe(897);
 });
 it("distinguishes ordinary addressees, identifying-information addressees and instrument counts",()=>{

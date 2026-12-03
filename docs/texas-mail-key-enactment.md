@@ -33,3 +33,5 @@ The original extraction package did not change these application layers. The sub
 The compact manifest and every published Texas record remain unchanged. Baseline counts are 728 configured, 649 eligible and 79 withheld; the candidate rows add zero. Existing public-source coverage limitations are unchanged.
 
 Validation: 40 targeted tests passed; 39 batch-consistency checks passed; typecheck, production build, compact-manifest check, candidate replay, and isolated bundled readiness passed. The non-writing public coverage report exited 1 for the existing Georgia/Pennsylvania coverage limitations, with no loader exception. Browser tests were not rerun because application code and published data are unchanged.
+
+The subsequent [mail-key content package](texas-mail-key.md) adds only the two exact reviewed mail-key IDs using this contract. The historical candidate and acquisition evidence remain unchanged; the other same-number statutes are not cleared.
