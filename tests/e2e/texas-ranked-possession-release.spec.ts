@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(812);
+  expect(charges).toHaveLength(821);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -402,4 +402,12 @@ test("Texas mail-key choices use distinct ordinary and same-enactment repeat sco
  expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-repeat")?.maxPenalty).toContain("2–20 years");
  expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-repeat")?.description).toContain("prior offense’s actual statutory identity");
  expect(charges.filter(c=>c.code?.startsWith("32.56")).map(c=>c.id).sort()).toEqual(batch.map((r:{id:string})=>r.id).sort());
+});
+test("Texas vulnerable-person exploitation and financial abuse keep definition and value limits",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-vulnerable-financial.json","utf8"));expect(batch).toHaveLength(9);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-32-53-exploitation-child")?.description).toContain("14 years");
+ expect(charges.find(c=>c.id==="tx-pc-32-53-exploitation-disabled")?.maxPenalty).toContain("shall run concurrently");
+ expect(charges.find(c=>c.id==="tx-pc-32-55-financial-abuse-under-100")?.description).toContain("may, but need not");
+ expect(charges.find(c=>c.id==="tx-pc-32-55-financial-abuse-150000-plus")?.maxPenalty).toContain("5–99 years or life");
 });

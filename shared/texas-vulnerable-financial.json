@@ -1,0 +1,722 @@
+[
+  {
+    "id": "tx-pc-32-53-exploitation-child",
+    "name": "Exploitation of a child",
+    "officialTitle": "EXPLOITATION OF CHILD, ELDERLY INDIVIDUAL, OR DISABLED INDIVIDUAL.",
+    "category": "felony",
+    "code": "32.53(b)",
+    "citation": "Tex. Penal Code §32.53(b)",
+    "conduct": "Intentionally, knowingly or recklessly causing exploitation of a child. Here, child means a person 14 years old or younger. Exploitation requires illegal or improper use of the person or the person’s resources for monetary or personal benefit, profit or gain. Benefit includes anything reasonably regarded as economic gain or advantage, including benefit to another person in whose welfare the beneficiary is interested. A disagreement or poor outcome alone does not establish the required culpability and exploitation elements.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000 under §12.34. The offense became effective September 1, 2011 under S.B.688 §§7,13; earlier conduct requires the applicable earlier law. Under §32.53(d), prosecution under this and another Penal Code section may proceed under either or both; §3.04 does not apply to such a jointly prosecuted criminal episode, and sentences assessed for convictions under both sections shall run concurrently. This conditional concurrency rule is not a general exemption from punishment or an automatic rule for unrelated episodes.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(a)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "3.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-53-exploitation-elderly",
+    "name": "Exploitation of an elderly individual",
+    "officialTitle": "EXPLOITATION OF CHILD, ELDERLY INDIVIDUAL, OR DISABLED INDIVIDUAL.",
+    "category": "felony",
+    "code": "32.53(b)",
+    "citation": "Tex. Penal Code §32.53(b)",
+    "conduct": "Intentionally, knowingly or recklessly causing exploitation of an elderly individual. Here, elderly individual means a person 65 years old or older. Exploitation requires illegal or improper use of the person or the person’s resources for monetary or personal benefit, profit or gain. Benefit includes anything reasonably regarded as economic gain or advantage, including benefit to another person in whose welfare the beneficiary is interested. A disagreement or poor outcome alone does not establish the required culpability and exploitation elements.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000 under §12.34. The offense became effective September 1, 2011 under S.B.688 §§7,13; earlier conduct requires the applicable earlier law. Under §32.53(d), prosecution under this and another Penal Code section may proceed under either or both; §3.04 does not apply to such a jointly prosecuted criminal episode, and sentences assessed for convictions under both sections shall run concurrently. This conditional concurrency rule is not a general exemption from punishment or an automatic rule for unrelated episodes.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(a)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "3.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-53-exploitation-disabled",
+    "name": "Exploitation of a disabled individual",
+    "officialTitle": "EXPLOITATION OF CHILD, ELDERLY INDIVIDUAL, OR DISABLED INDIVIDUAL.",
+    "category": "felony",
+    "code": "32.53(b)",
+    "citation": "Tex. Penal Code §32.53(b)",
+    "conduct": "Intentionally, knowingly or recklessly causing exploitation of a disabled individual. Here, disabled individual means a person with one of the specifically defined conditions in §22.04(c)(3)(A), or a person otherwise substantially unable, because of age or physical or mental disease, defect or injury, to protect themself from harm or provide food, shelter or medical care for themself. The listed conditions are autism spectrum disorder, developmental disability, intellectual disability, severe emotional disturbance, traumatic brain injury and mental illness, each under its expressly incorporated definition; a diagnostic label is not substituted for that definition. Exploitation requires illegal or improper use of the person or the person’s resources for monetary or personal benefit, profit or gain. Benefit includes anything reasonably regarded as economic gain or advantage, including benefit to another person in whose welfare the beneficiary is interested. A disagreement or poor outcome alone does not establish the required culpability and exploitation elements.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000 under §12.34. The offense became effective September 1, 2011 under S.B.688 §§7,13; earlier conduct requires the applicable earlier law. Under §32.53(d), prosecution under this and another Penal Code section may proceed under either or both; §3.04 does not apply to such a jointly prosecuted criminal episode, and sentences assessed for convictions under both sections shall run concurrently. This conditional concurrency rule is not a general exemption from punishment or an automatic rule for unrelated episodes. The disability definitions describe the retained current versions, not an assertion that every listed definition existed in 2011; earlier conduct requires its applicable definition versions.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(a)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.53",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "3.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-55-financial-abuse-under-100",
+    "name": "Financial abuse of elderly individual: less than $100",
+    "officialTitle": "FINANCIAL ABUSE OF ELDERLY INDIVIDUAL.",
+    "category": "misdemeanor",
+    "code": "32.55(c)",
+    "citation": "Tex. Penal Code §32.55(c)",
+    "conduct": "Knowingly engaging in financial abuse of a person 65 years old or older. Financial abuse is wrongful taking, appropriation, obtaining, retention or use of, or assisting in such wrongful conduct involving, another person’s money or property by any means, including undue influence. It includes financial exploitation but does not universally require a confidence/trust relationship. The financial-exploitation alternative does require that relationship: parent, spouse, adult child or other blood/marriage relative; joint tenant or tenant in common; legal/fiduciary relationship; financial planner or investment professional providing services; or paid/unpaid caregiver. It includes unauthorized asset-taking or account transfers, fiduciary breach resulting in unauthorized appropriation/sale/transfer, and knowing or intentional failure effectively to use income/assets for required support and maintenance. Family status or access to a joint account alone does not establish wrongfulness. Under §32.55(f), a paid or unpaid caregiver’s transfer, appropriation or use is rebuttably presumed wrongful only if trial evidence shows the actor knew or should have known that, at the offense time, the elderly person had been diagnosed with dementia, Alzheimer’s disease or a related disorder. This is not a presumption for every relative or every transaction. Section 2.05 preserves the prosecution’s burden: the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about predicate facts means the presumption fails. Other elements remain to be proved. The property value for this scope is less than $100. Chapter 32 property/value rules apply, including market value at the time/place, statutory document rules and deemed value of $750 or more but less than $2,500 when value cannot reasonably be ascertained, and deduction for consideration or legal interest proved by the actor by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary addition of unrelated transactions.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. The offense began September 1, 2021 under H.B.1156 §§1–2. The caregiver presumption was added effective September 1, 2023 by S.B.576 §§3,5–6 and does not apply if any offense element occurred earlier; the underlying offense was not newly created in 2023. Section 32.55(e) permits prosecution under this and another Penal Code section, but does not itself impose the mandatory-concurrency rule found in §32.53(d). Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-55-financial-abuse-100-749",
+    "name": "Financial abuse of elderly individual: $100 or more but less than $750",
+    "officialTitle": "FINANCIAL ABUSE OF ELDERLY INDIVIDUAL.",
+    "category": "misdemeanor",
+    "code": "32.55(c)",
+    "citation": "Tex. Penal Code §32.55(c)",
+    "conduct": "Knowingly engaging in financial abuse of a person 65 years old or older. Financial abuse is wrongful taking, appropriation, obtaining, retention or use of, or assisting in such wrongful conduct involving, another person’s money or property by any means, including undue influence. It includes financial exploitation but does not universally require a confidence/trust relationship. The financial-exploitation alternative does require that relationship: parent, spouse, adult child or other blood/marriage relative; joint tenant or tenant in common; legal/fiduciary relationship; financial planner or investment professional providing services; or paid/unpaid caregiver. It includes unauthorized asset-taking or account transfers, fiduciary breach resulting in unauthorized appropriation/sale/transfer, and knowing or intentional failure effectively to use income/assets for required support and maintenance. Family status or access to a joint account alone does not establish wrongfulness. Under §32.55(f), a paid or unpaid caregiver’s transfer, appropriation or use is rebuttably presumed wrongful only if trial evidence shows the actor knew or should have known that, at the offense time, the elderly person had been diagnosed with dementia, Alzheimer’s disease or a related disorder. This is not a presumption for every relative or every transaction. Section 2.05 preserves the prosecution’s burden: the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about predicate facts means the presumption fails. Other elements remain to be proved. The property value for this scope is $100 or more but less than $750. Chapter 32 property/value rules apply, including market value at the time/place, statutory document rules and deemed value of $750 or more but less than $2,500 when value cannot reasonably be ascertained, and deduction for consideration or legal interest proved by the actor by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary addition of unrelated transactions.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. The offense began September 1, 2021 under H.B.1156 §§1–2. The caregiver presumption was added effective September 1, 2023 by S.B.576 §§3,5–6 and does not apply if any offense element occurred earlier; the underlying offense was not newly created in 2023. Section 32.55(e) permits prosecution under this and another Penal Code section, but does not itself impose the mandatory-concurrency rule found in §32.53(d). Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-55-financial-abuse-750-2499",
+    "name": "Financial abuse of elderly individual: $750 or more but less than $2,500",
+    "officialTitle": "FINANCIAL ABUSE OF ELDERLY INDIVIDUAL.",
+    "category": "felony",
+    "code": "32.55(c)",
+    "citation": "Tex. Penal Code §32.55(c)",
+    "conduct": "Knowingly engaging in financial abuse of a person 65 years old or older. Financial abuse is wrongful taking, appropriation, obtaining, retention or use of, or assisting in such wrongful conduct involving, another person’s money or property by any means, including undue influence. It includes financial exploitation but does not universally require a confidence/trust relationship. The financial-exploitation alternative does require that relationship: parent, spouse, adult child or other blood/marriage relative; joint tenant or tenant in common; legal/fiduciary relationship; financial planner or investment professional providing services; or paid/unpaid caregiver. It includes unauthorized asset-taking or account transfers, fiduciary breach resulting in unauthorized appropriation/sale/transfer, and knowing or intentional failure effectively to use income/assets for required support and maintenance. Family status or access to a joint account alone does not establish wrongfulness. Under §32.55(f), a paid or unpaid caregiver’s transfer, appropriation or use is rebuttably presumed wrongful only if trial evidence shows the actor knew or should have known that, at the offense time, the elderly person had been diagnosed with dementia, Alzheimer’s disease or a related disorder. This is not a presumption for every relative or every transaction. Section 2.05 preserves the prosecution’s burden: the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about predicate facts means the presumption fails. Other elements remain to be proved. The property value for this scope is $750 or more but less than $2,500. Chapter 32 property/value rules apply, including market value at the time/place, statutory document rules and deemed value of $750 or more but less than $2,500 when value cannot reasonably be ascertained, and deduction for consideration or legal interest proved by the actor by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary addition of unrelated transactions.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. The offense began September 1, 2021 under H.B.1156 §§1–2. The caregiver presumption was added effective September 1, 2023 by S.B.576 §§3,5–6 and does not apply if any offense element occurred earlier; the underlying offense was not newly created in 2023. Section 32.55(e) permits prosecution under this and another Penal Code section, but does not itself impose the mandatory-concurrency rule found in §32.53(d). Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(d)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-55-financial-abuse-2500-29999",
+    "name": "Financial abuse of elderly individual: $2,500 or more but less than $30,000",
+    "officialTitle": "FINANCIAL ABUSE OF ELDERLY INDIVIDUAL.",
+    "category": "felony",
+    "code": "32.55(c)",
+    "citation": "Tex. Penal Code §32.55(c)",
+    "conduct": "Knowingly engaging in financial abuse of a person 65 years old or older. Financial abuse is wrongful taking, appropriation, obtaining, retention or use of, or assisting in such wrongful conduct involving, another person’s money or property by any means, including undue influence. It includes financial exploitation but does not universally require a confidence/trust relationship. The financial-exploitation alternative does require that relationship: parent, spouse, adult child or other blood/marriage relative; joint tenant or tenant in common; legal/fiduciary relationship; financial planner or investment professional providing services; or paid/unpaid caregiver. It includes unauthorized asset-taking or account transfers, fiduciary breach resulting in unauthorized appropriation/sale/transfer, and knowing or intentional failure effectively to use income/assets for required support and maintenance. Family status or access to a joint account alone does not establish wrongfulness. Under §32.55(f), a paid or unpaid caregiver’s transfer, appropriation or use is rebuttably presumed wrongful only if trial evidence shows the actor knew or should have known that, at the offense time, the elderly person had been diagnosed with dementia, Alzheimer’s disease or a related disorder. This is not a presumption for every relative or every transaction. Section 2.05 preserves the prosecution’s burden: the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about predicate facts means the presumption fails. Other elements remain to be proved. The property value for this scope is $2,500 or more but less than $30,000. Chapter 32 property/value rules apply, including market value at the time/place, statutory document rules and deemed value of $750 or more but less than $2,500 when value cannot reasonably be ascertained, and deduction for consideration or legal interest proved by the actor by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary addition of unrelated transactions.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000. The offense began September 1, 2021 under H.B.1156 §§1–2. The caregiver presumption was added effective September 1, 2023 by S.B.576 §§3,5–6 and does not apply if any offense element occurred earlier; the underlying offense was not newly created in 2023. Section 32.55(e) permits prosecution under this and another Penal Code section, but does not itself impose the mandatory-concurrency rule found in §32.53(d). Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(d)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-55-financial-abuse-30000-149999",
+    "name": "Financial abuse of elderly individual: $30,000 or more but less than $150,000",
+    "officialTitle": "FINANCIAL ABUSE OF ELDERLY INDIVIDUAL.",
+    "category": "felony",
+    "code": "32.55(c)",
+    "citation": "Tex. Penal Code §32.55(c)",
+    "conduct": "Knowingly engaging in financial abuse of a person 65 years old or older. Financial abuse is wrongful taking, appropriation, obtaining, retention or use of, or assisting in such wrongful conduct involving, another person’s money or property by any means, including undue influence. It includes financial exploitation but does not universally require a confidence/trust relationship. The financial-exploitation alternative does require that relationship: parent, spouse, adult child or other blood/marriage relative; joint tenant or tenant in common; legal/fiduciary relationship; financial planner or investment professional providing services; or paid/unpaid caregiver. It includes unauthorized asset-taking or account transfers, fiduciary breach resulting in unauthorized appropriation/sale/transfer, and knowing or intentional failure effectively to use income/assets for required support and maintenance. Family status or access to a joint account alone does not establish wrongfulness. Under §32.55(f), a paid or unpaid caregiver’s transfer, appropriation or use is rebuttably presumed wrongful only if trial evidence shows the actor knew or should have known that, at the offense time, the elderly person had been diagnosed with dementia, Alzheimer’s disease or a related disorder. This is not a presumption for every relative or every transaction. Section 2.05 preserves the prosecution’s burden: the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about predicate facts means the presumption fails. Other elements remain to be proved. The property value for this scope is $30,000 or more but less than $150,000. Chapter 32 property/value rules apply, including market value at the time/place, statutory document rules and deemed value of $750 or more but less than $2,500 when value cannot reasonably be ascertained, and deduction for consideration or legal interest proved by the actor by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary addition of unrelated transactions.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years imprisonment and an optional fine up to $10,000. The offense began September 1, 2021 under H.B.1156 §§1–2. The caregiver presumption was added effective September 1, 2023 by S.B.576 §§3,5–6 and does not apply if any offense element occurred earlier; the underlying offense was not newly created in 2023. Section 32.55(e) permits prosecution under this and another Penal Code section, but does not itself impose the mandatory-concurrency rule found in §32.53(d). Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(d)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-55-financial-abuse-150000-plus",
+    "name": "Financial abuse of elderly individual: $150,000 or more",
+    "officialTitle": "FINANCIAL ABUSE OF ELDERLY INDIVIDUAL.",
+    "category": "felony",
+    "code": "32.55(c)",
+    "citation": "Tex. Penal Code §32.55(c)",
+    "conduct": "Knowingly engaging in financial abuse of a person 65 years old or older. Financial abuse is wrongful taking, appropriation, obtaining, retention or use of, or assisting in such wrongful conduct involving, another person’s money or property by any means, including undue influence. It includes financial exploitation but does not universally require a confidence/trust relationship. The financial-exploitation alternative does require that relationship: parent, spouse, adult child or other blood/marriage relative; joint tenant or tenant in common; legal/fiduciary relationship; financial planner or investment professional providing services; or paid/unpaid caregiver. It includes unauthorized asset-taking or account transfers, fiduciary breach resulting in unauthorized appropriation/sale/transfer, and knowing or intentional failure effectively to use income/assets for required support and maintenance. Family status or access to a joint account alone does not establish wrongfulness. Under §32.55(f), a paid or unpaid caregiver’s transfer, appropriation or use is rebuttably presumed wrongful only if trial evidence shows the actor knew or should have known that, at the offense time, the elderly person had been diagnosed with dementia, Alzheimer’s disease or a related disorder. This is not a presumption for every relative or every transaction. Section 2.05 preserves the prosecution’s burden: the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about predicate facts means the presumption fails. Other elements remain to be proved. The property value for this scope is $150,000 or more. Chapter 32 property/value rules apply, including market value at the time/place, statutory document rules and deemed value of $750 or more but less than $2,500 when value cannot reasonably be ascertained, and deduction for consideration or legal interest proved by the actor by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary addition of unrelated transactions.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. The offense began September 1, 2021 under H.B.1156 §§1–2. The caregiver presumption was added effective September 1, 2023 by S.B.576 §§3,5–6 and does not apply if any offense element occurred earlier; the underlying offense was not newly created in 2023. Section 32.55(e) permits prosecution under this and another Penal Code section, but does not itself impose the mandatory-concurrency rule found in §32.53(d). Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(d)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]

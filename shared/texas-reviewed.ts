@@ -1,3 +1,4 @@
+import vulnerableFinancial from "./texas-vulnerable-financial.json";
 import mailKey from "./texas-mail-key.json";
 import { texasEnactmentReader, type TexasEnactmentIdentity } from "./texas-enactment-identity";
 import commitmentCustody from "./texas-commitment-custody.json";
@@ -57,6 +58,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...vulnerableFinancial,
   ...mailKey,
   ...theftInstruments,
   ...organizedRetail,

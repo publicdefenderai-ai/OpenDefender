@@ -32,11 +32,11 @@ it("replays both exact enactment records and requires new exact saved IDs",()=>{
 });
 it("preserves every preceding record, metadata and all79 catalog holds",()=>{
  const m=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'))) as any;
- const prior={...m,catalogRecords:m.catalogRecords.filter((r:any)=>!rows.some(x=>x.id===r.chargeId))};
+ const prior={...m,catalogRecords:m.catalogRecords.slice(0,889)};
  expect(prior.catalogRecords).toHaveLength(889);
  expect(new Set(prior.catalogRecords.map((r:any)=>r.chargeId)).size).toBe(889);
  expect(createHash('sha256').update(JSON.stringify(prior)).digest('hex')).toBe('5ccbb6412f1a3d4bbdfd56fb11e671a2cc20a3021409374161e6262a25e392c9');
- const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toHaveLength(812);expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);
+ const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toHaveLength(821);expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);
  expect(seed.sources.filter(s=>s.sourceKey==='tx:PE:32.56')).toHaveLength(0);
  expect(seed.sources.filter(s=>s.sourceKey.includes('32.56:enactment:'))).toHaveLength(1);
 });
