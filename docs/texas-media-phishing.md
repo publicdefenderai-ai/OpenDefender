@@ -12,7 +12,7 @@ The ordinary TCSS §32.56 page retains four different same-number enactments. Th
 
 Fourteen unique supporting documents are used: ten previously retained documents are reused byte-for-byte, plus the selected criminal enactment, the enrolled civil definition and two federal definitions. The two federal sources are official OLRC 47 U.S.C. §§153 and 230, at release point Public Law 119-149, November 23, 2026. Their effective dates remain null; current-through dates are not represented as Texas effective dates. The complete statutory bodies include §153(50), (53) and (59), and §230(f)(2) through (4).
 
-The importer separately fetches `https://uscode.house.gov/download.html`. The live index must identify the pinned current release both overall and for Title 47. Its normalized text, hash, original HTML hash, URL and acquisition check time are retained with the dependency. Missing, changed or stale index evidence withholds these new records. A later fetch of only the fixed-edition section URL cannot establish renewed currentness. A different current release requires a reviewed source-package update; this change does not automatically approve new text.
+The importer fetches `https://uscode.house.gov/download.html` before retrieving federal sections, selects their official edition URLs from that index, and checks the index again after acquisition. The overall release, Title 47 entry and section current-through statement must agree. A newer release can be accepted only when the complete normalized statutory body still matches its independently reviewed hash. Missing, ambiguous, stale, regressed or inconsistent edition evidence, a release rollover during acquisition, and changed statutory text withhold the affected records. The actual checked edition, URL, date and index evidence flow into the new manifest and seed provenance; original retained research evidence remains unchanged. This does not approve changed statutory text, renew a receipt or authorize an import.
 
 ## Runtime boundary
 
@@ -35,3 +35,5 @@ This branch is stacked on the real-property batch, PR 357. Merge that reviewed p
 - The three existing Texas release browser specs, including the new twelve-choice check and complete pagination.
 
 The runtime query tests use isolated mocked database results and compiled SQL predicates; they are not a production or PostgreSQL integration run. No assertions, retries, timeout increases or skipped scenarios are introduced to conceal failures.
+
+The OLRC regression fixtures simulate a later release and cover unchanged-text acceptance, changed-body rejection, stale and inconsistent editions, index rollover, unavailable final index, current-edition fetch URLs and provenance reconstruction. These are isolated tests; the federal-scope database queries still require a real PostgreSQL check before the next production import.
