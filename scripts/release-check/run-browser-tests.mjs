@@ -84,6 +84,7 @@ const testProcess = spawn(
     "tests/e2e/immigration-bond-design.spec.ts",
     "tests/e2e/immigration-attorney-design.spec.ts",
     "tests/e2e/immigration-toolkit-design.spec.ts",
+    "tests/e2e/contextual-resource-links.spec.ts",
 
     "tests/e2e/immigration-family-design.spec.ts",
     "tests/e2e/daca-tps-design.spec.ts",

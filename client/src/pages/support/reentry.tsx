@@ -1,3 +1,4 @@
+import { ContextualResource } from '@/components/resources/contextual-resource';
 import { NrrcResources } from "@/components/nrrc-resources";
 import { useTranslation } from "react-i18next";
 import { Compass } from "lucide-react";
@@ -118,6 +119,7 @@ function CustomSections() {
         />
       </div>
 
+      <ContextualResource resource="restoration" />
       <Alert className="border-border bg-muted/50">
         <AlertDescription className="text-muted-foreground text-sm">
           {t(`${ns}.footnote`)}
