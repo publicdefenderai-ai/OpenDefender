@@ -1,3 +1,5 @@
+import { contextualResourcesCopy } from '@/locales/contextual-resources-design';
+import { ContextualResource } from '@/components/resources/contextual-resource';
 import { NILC_ASSISTANCE_URL, nilcAssistanceCopy } from '@/components/immigration/nilc-assistance';
 import {
   AlertTriangle,
@@ -158,11 +160,14 @@ export default function RaidsToolkit() {
                   </h3>
                 </CardHeader>
                 <CardContent className="space-y-3">
+                  <ContextualResource resource="redCards" />
                   <a
-                    href="/immigration-guidance/know-your-rights"
-                    className="block text-sm text-primary hover:underline"
+                    href="/immigration-guidance/know-your-rights#rights-cards"
+                    lang={locale}
+                    className="flex min-h-11 items-center text-sm text-primary underline underline-offset-4"
+                    data-testid="link-opendefender-adapted-cards"
                   >
-                    {lang === 'es' ? '→ Tarjetas Rojas (Conozca Sus Derechos)' : '→ Red Cards (Know Your Rights)'}
+                    {contextualResourcesCopy[locale].adaptedCards}
                   </a>
                   <a
                     href="/immigration-guidance/family-planning"
@@ -187,15 +192,6 @@ export default function RaidsToolkit() {
                   </h3>
                 </CardHeader>
                 <CardContent className="space-y-3">
-                  <a
-                    href="https://www.ilrc.org/red-cards"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-1 text-sm text-primary hover:underline"
-                    data-testid="link-ilrc-red-cards"
-                  >
-                    ILRC Red Cards <ExternalLink className="h-3 w-3" />
-                  </a>
                   <a
                     href="https://www.nilc.org/issues/immigration-enforcement/"
                     target="_blank"

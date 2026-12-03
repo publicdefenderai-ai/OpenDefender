@@ -1,3 +1,4 @@
+import { ContextualResource } from '@/components/resources/contextual-resource';
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "wouter";
@@ -40,6 +41,7 @@ export default function RecordExpungement() {
         <section id="help" className="scroll-mt-24 border-t pt-6">
           <h2 className="text-2xl">{copy.help}</h2>
           <div className="my-4 flex flex-wrap gap-5 text-primary underline"><Link href="/legal-aid">{copy.legal}</Link><Link href="/support/reputation">{copy.reputation}</Link><Link href={screener}>{copy.start}</Link></div>
+          <ContextualResource resource="restoration" />
           <p className="text-sm text-muted-foreground">{copy.note}</p>
         </section>
       </div>
