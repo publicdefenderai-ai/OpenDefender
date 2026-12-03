@@ -12,7 +12,7 @@ async function main(): Promise<void> {
     console.log(JSON.stringify({
       jurisdiction: "TX",
       mode: "dry-run",
-      sourcePolicy: "official_texas_legislative_council_tcss_manifest",
+      sourcePolicy: seed.sourcePolicy,
       manifestRecords: manifest.catalogRecords.length,
       sources: seed.sources.length,
       snapshots: seed.snapshots.length,

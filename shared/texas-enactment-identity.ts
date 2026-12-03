@@ -16,6 +16,9 @@ export const TEXAS_GIFT_CARD_ENACTMENT: TexasEnactmentIdentity = {
 export const TEXAS_REAL_PROPERTY_ENACTMENT: TexasEnactmentIdentity = {
   year: 2025, legislature: 89, session: "R.S.", chapter: 817, bill: "S.B. 1333", section: 2,
 };
+export const TEXAS_MEDIA_ENACTMENT: TexasEnactmentIdentity = {
+  year:2025, legislature:89, session:"R.S.", chapter:1154, bill:"S.B. 2373", section:2,
+};
 export function texasEnactmentToken(value: TexasEnactmentIdentity): string {
   if (!value || typeof value !== "object" || Array.isArray(value) ||
       Object.keys(value).sort().join(",") !== "bill,chapter,legislature,section,session,year" ||
@@ -40,6 +43,7 @@ export function texasEnactmentReader(ref: { code: string; section: string; enact
     { identity: TEXAS_MAIL_KEY_ENACTMENT, bill: "SB01281", section: 3 },
     { identity: TEXAS_GIFT_CARD_ENACTMENT, bill: "SB01809", section: 1 },
     { identity: TEXAS_REAL_PROPERTY_ENACTMENT, bill: "SB01333", section: 2 },
+    { identity: TEXAS_MEDIA_ENACTMENT, bill: "SB02373", section: 2 },
   ].find(item => texasEnactmentToken(item.identity) === token);
   if (!selected) throw new Error("Unreviewed Texas enactment reader");
   // The enrolled bill uniquely identifies the selected enactment; generic #32.56 does not.

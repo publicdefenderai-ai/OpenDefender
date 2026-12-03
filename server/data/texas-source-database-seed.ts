@@ -1,3 +1,6 @@
+import { parseOlrcCurrentThrough } from "./texas-incorporated-document";
+import { texasIncorporatedSource, texasIncorporatedCitation, texasReviewedSourceKey } from "../../shared/texas-incorporated-sources";
+import { validateTexasIncorporatedDocument, type TexasIncorporatedEvidence } from "./texas-incorporated-document";
 import { texasEvidenceKey, texasEnactmentReader, type TexasEnactmentIdentity } from "../../shared/texas-enactment-identity";
 import { validateTexasEnactmentDocument, type TexasEnactmentEvidence } from "./texas-enactment-document";
 import { texasHeldHinderingId, texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasReviewedById, texasReviewedUrl } from "@shared/texas-reviewed";
@@ -21,11 +24,12 @@ export const TEXAS_SOURCE_BASE = "https://tcss.legis.texas.gov/resources";
 export interface TexasAuthorityManifest {
   jurisdiction: "TX";
   generatedAt: Date;
-  source: "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)";
+  source: "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)" | "Official Texas statutes and enrolled Acts; incorporated U.S. Code definitions from OLRC";
   catalogRecords: AuthorityCatalogRecord[];
 }
 
 export interface TexasSourceDocument {
+  incorporatedEvidence?: TexasIncorporatedEvidence;
   enactment?: TexasEnactmentIdentity;
   enactmentEvidence?: TexasEnactmentEvidence;
   code: string;
@@ -189,7 +193,7 @@ export function parseTexasCitation(citation: string): Array<{
 }
 
 export function buildTexasSourceKey(code: string, section: string, enactment?: TexasEnactmentIdentity): string {
-  return `tx:${texasEvidenceKey({ code, section, enactment })}`;
+  return texasReviewedSourceKey({code,section,enactment});
 }
 
 export function buildTexasSourceUrl(code: string, chapter: string, section: string): string {
@@ -204,12 +208,16 @@ export function provisionFromDocument(
   importedAt: Date,
 ): AuthorityProvisionSeed {
   if (reference.code === "PE" && reference.section === "32.56" && reference.enactment === undefined) throw new Error("Repeated Texas section requires an explicit enactment");
-  if (reference.enactment !== undefined || document.enactment !== undefined || document.enactmentEvidence !== undefined) {
+  const incorporated = texasIncorporatedSource(reference);
+  if (incorporated || document.incorporatedEvidence !== undefined || reference.code === "USC47") {
+    if (texasEvidenceKey(reference) !== texasEvidenceKey(document)) throw new Error("Incorporated reference mismatch");
+    validateTexasIncorporatedDocument(document);
+  } else if (reference.enactment !== undefined || document.enactment !== undefined || document.enactmentEvidence !== undefined) {
     if (reference.enactment === undefined || texasEvidenceKey(reference) !== texasEvidenceKey(document)) throw new Error("Texas enactment reference mismatch");
     validateTexasEnactmentDocument(document);
   }
   const sourceKey = buildTexasSourceKey(reference.code, reference.section, reference.enactment);
-  const citation = texasEnactmentReader(reference)?.label ?? (reference.code === "CR" ? `Tex. Code Crim. Proc. art. ${reference.section}` : `${CODE_PREFIX[reference.code] ?? `Tex. ${reference.code} Code`} § ${reference.section}`);
+  const citation = texasIncorporatedCitation(reference) ?? texasEnactmentReader(reference)?.label ?? (reference.code === "CR" ? `Tex. Code Crim. Proc. art. ${reference.section}` : `${CODE_PREFIX[reference.code] ?? `Tex. ${reference.code} Code`} § ${reference.section}`);
   const contentHash = referenceHash(document.text);
   return {
     sourceKey,
@@ -228,14 +236,15 @@ export function provisionFromDocument(
     subdivision: reference.subdivision,
     metadata: {
       ...(document.enactment === undefined ? {} : { enactment: document.enactment, enactmentEvidence: document.enactmentEvidence }),
+      ...(document.incorporatedEvidence === undefined ? {} : { incorporatedEvidence: document.incorporatedEvidence }),
       chargeId: charge.id,
       catalogLabel: charge.name,
       catalogCode: charge.code,
       catalogClassification: charge.category,
-      elements: { basis: "verbatim_official_text", source: "tcss_html" },
-      grading: { basis: "verbatim_official_text", source: "tcss_html" },
-      penalty: { basis: "verbatim_official_text", source: "tcss_html" },
-      currentnessEvidence: { effectiveDateStart: document.effectiveDateStart },
+      elements: { basis: "verbatim_official_text", source: incorporated ? (incorporated.jurisdiction === "US" ? "olrc_html" : "enrolled_bill_html") : "tcss_html" },
+      grading: { basis: "verbatim_official_text", source: incorporated ? (incorporated.jurisdiction === "US" ? "olrc_html" : "enrolled_bill_html") : "tcss_html" },
+      penalty: { basis: "verbatim_official_text", source: incorporated ? (incorporated.jurisdiction === "US" ? "olrc_html" : "enrolled_bill_html") : "tcss_html" },
+      currentnessEvidence: incorporated?.jurisdiction === "US" ? { currentThrough: document.incorporatedEvidence!.currentThrough, currentThroughDate: parseOlrcCurrentThrough(document.incorporatedEvidence!.currentThrough!).date } : { effectiveDateStart: document.effectiveDateStart },
       attorneyReview: "pending",
       fingerprint: referenceHash({
         sourceKey,
@@ -285,6 +294,13 @@ export function buildTexasManifestRecord(
   if (documents.length !== references.length || documents.some((doc, index) => {
     const ref = references[index];
     if (ref.code === "PE" && ref.section === "32.56" && ref.enactment === undefined) return true;
+    if (texasIncorporatedSource(ref) || doc.incorporatedEvidence !== undefined || ref.code === "USC47") {
+      try {
+        if (!reviewed || texasEvidenceKey(ref) !== texasEvidenceKey(doc)) return true;
+        validateTexasIncorporatedDocument(doc);
+        return createHash("sha256").update(doc.text).digest("hex") !== texasReviewedTextHashes[texasEvidenceKey(ref)];
+      } catch { return true; }
+    }
     if (ref.enactment !== undefined || doc.enactment !== undefined || doc.enactmentEvidence !== undefined) {
       try {
         if (ref.enactment === undefined || texasEvidenceKey(ref) !== texasEvidenceKey(doc)) return true;
@@ -391,12 +407,13 @@ export function buildTexasSourceDatabaseSeed(
       throw new Error("Legacy Texas manufacture or delivery identity requires exact reselection");
     }
     const reviewed = texasReviewedById.get(record.chargeId);
-    if (record.provisions.some(p => p.sourceKey.includes(":enactment:") || p.metadata.enactment !== undefined || p.metadata.enactmentEvidence !== undefined) && (!reviewed || !criminalCharges.some(c => c.id === record.chargeId))) throw new Error("Enactment source does not authorize an unreviewed Texas catalog identity");
+    if (record.provisions.some(p => p.sourceKey.includes(":enactment:") || p.metadata.enactment !== undefined || p.metadata.enactmentEvidence !== undefined || p.metadata.incorporatedEvidence !== undefined || p.lawId === "USC47") && (!reviewed || !criminalCharges.some(c => c.id === record.chargeId))) throw new Error("Enactment source does not authorize an unreviewed Texas catalog identity");
     if (!reviewed || !["retain", "exact_alias_rename"].includes(record.disposition)) continue;
     const charge = criminalCharges.find(row => row.id === record.chargeId);
     const documents = record.provisions.map(p => ({
       code: p.lawId, section: p.section, title: p.officialTitle, text: p.content ?? "",
       sourceUrl: p.sourceUrl, retrievedAt: p.retrievedAt ?? new Date(NaN), effectiveDateStart: p.effectiveDateStart,
+      ...(p.metadata.incorporatedEvidence === undefined ? {} : { incorporatedEvidence: p.metadata.incorporatedEvidence as TexasIncorporatedEvidence }),
       ...(p.metadata.enactment === undefined ? {} : { enactment: p.metadata.enactment as TexasEnactmentIdentity, enactmentEvidence: p.metadata.enactmentEvidence as TexasEnactmentEvidence }),
     }));
     const rebuilt = charge && buildTexasManifestRecord(charge, documents, manifest.generatedAt);
@@ -404,7 +421,7 @@ export function buildTexasSourceDatabaseSeed(
       const supplied = record.provisions[i];
       return p.sourceKey !== supplied.sourceKey || p.contentHash !== supplied.contentHash ||
         p.supportRole !== supplied.supportRole || p.subdivision !== supplied.subdivision ||
-        p.citation !== supplied.citation || supplied.hashBasis !== "source_content" || supplied.effectiveDateEnd !== null;
+        p.citation !== supplied.citation || (p.metadata.incorporatedEvidence !== undefined && (JSON.stringify(p.metadata.currentnessEvidence) !== JSON.stringify(supplied.metadata.currentnessEvidence) || JSON.stringify(p.metadata.incorporatedEvidence) !== JSON.stringify(supplied.metadata.incorporatedEvidence) || ["elements","grading","penalty"].some(field=>JSON.stringify(p.metadata[field]) !== JSON.stringify(supplied.metadata[field])))) || supplied.hashBasis !== "source_content" || supplied.effectiveDateEnd !== null;
     })) throw new Error(`Incomplete or unreviewed Texas evidence for ${record.chargeId}`);
   }
   const sources = new Map<string, AuthoritySourceSeed>();
@@ -414,7 +431,12 @@ export function buildTexasSourceDatabaseSeed(
     if (record.chargeId === texasHeldHinderingId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas hindering identity requires exact reselection");
     if (record.disposition !== "retain" && record.disposition !== "exact_alias_rename") continue;
     for (const provision of record.provisions) {
-      if (provision.sourceKey.includes(":enactment:") || provision.metadata.enactment !== undefined || provision.metadata.enactmentEvidence !== undefined) {
+      const incorporated = texasIncorporatedSource({code: provision.lawId, section: provision.section, enactment: provision.metadata.enactment as TexasEnactmentIdentity | undefined});
+      if (incorporated || provision.metadata.incorporatedEvidence !== undefined || provision.lawId === "USC47") {
+        const document = {code: provision.lawId, section: provision.section, title: provision.officialTitle, text: provision.content ?? "", sourceUrl: provision.sourceUrl, retrievedAt: provision.retrievedAt ?? new Date(NaN), effectiveDateStart: provision.effectiveDateStart, enactment: provision.metadata.enactment as TexasEnactmentIdentity | undefined, incorporatedEvidence: provision.metadata.incorporatedEvidence as TexasIncorporatedEvidence};
+        validateTexasIncorporatedDocument(document);
+        if (provision.sourceKey !== buildTexasSourceKey(document.code,document.section,document.enactment) || provision.citation !== texasIncorporatedCitation(document) || provision.contentHash !== referenceHash(document.text)) throw new Error("Incorporated seed identity mismatch");
+      } else if (provision.sourceKey.includes(":enactment:") || provision.metadata.enactment !== undefined || provision.metadata.enactmentEvidence !== undefined) {
         const document = { code: provision.lawId, section: provision.section, title: provision.officialTitle, text: provision.content ?? "", sourceUrl: provision.sourceUrl, retrievedAt: provision.retrievedAt ?? new Date(NaN), effectiveDateStart: provision.effectiveDateStart, enactment: provision.metadata.enactment as TexasEnactmentIdentity, enactmentEvidence: provision.metadata.enactmentEvidence as TexasEnactmentEvidence };
         validateTexasEnactmentDocument(document);
         if (provision.sourceKey !== buildTexasSourceKey(document.code, document.section, document.enactment) || provision.citation !== texasEnactmentReader(document)!.label || provision.contentHash !== referenceHash(document.text)) throw new Error("Texas enactment seed identity mismatch");
@@ -422,8 +444,8 @@ export function buildTexasSourceDatabaseSeed(
       if (!sources.has(provision.sourceKey)) {
         sources.set(provision.sourceKey, {
           sourceKey: provision.sourceKey,
-          jurisdiction: "TX",
-          publisher: "Texas Legislative Council TCSS",
+          jurisdiction: incorporated?.jurisdiction ?? "TX",
+          publisher: incorporated?.publisher ?? "Texas Legislative Council TCSS",
           sourceType: "statute",
           canonicalUrl: provision.sourceUrl,
           apiIdentifier: provision.metadata.enactment === undefined ? `${provision.lawId}/${provision.section}` : provision.sourceKey,
@@ -433,7 +455,8 @@ export function buildTexasSourceDatabaseSeed(
           lastRetrievedAt: provision.retrievedAt,
           lastCheckedAt: provision.retrievedAt,
           metadata: {
-            source: "Texas Legislative Council TCSS static HTML",
+            source: incorporated?.publisher ?? "Texas Legislative Council TCSS static HTML",
+            ...(incorporated ? { incorporatedSource: incorporated.key, currentThrough: (provision.metadata.incorporatedEvidence as TexasIncorporatedEvidence).currentThrough } : {}),
             code: provision.lawId,
             section: provision.section,
             ...(provision.metadata.enactment === undefined ? {} : { enactment: provision.metadata.enactment }),
@@ -443,7 +466,7 @@ export function buildTexasSourceDatabaseSeed(
       }
       snapshots.push({
         sourceKey: provision.sourceKey,
-        jurisdiction: "TX",
+        jurisdiction: incorporated?.jurisdiction ?? "TX",
         citation: provision.citation,
         section: `${provision.lawId}/${provision.section}`,
         officialTitle: provision.officialTitle,
@@ -471,7 +494,7 @@ export function buildTexasSourceDatabaseSeed(
   }
   return {
     jurisdiction: "TX",
-    sourcePolicy: TEXAS_SOURCE_POLICY,
+    sourcePolicy: [...sources.values()].some(s => s.jurisdiction === "US") ? "official_texas_statutes_with_incorporated_olrc_definitions" : TEXAS_SOURCE_POLICY,
     sources: [...sources.values()],
     snapshots,
     links,
