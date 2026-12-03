@@ -38,7 +38,7 @@ it("preserves every preceding record, metadata and all79 catalog holds",()=>{
  expect(createHash('sha256').update(JSON.stringify(prior)).digest('hex')).toBe('5ccbb6412f1a3d4bbdfd56fb11e671a2cc20a3021409374161e6262a25e392c9');
  const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);
  expect(seed.sources.filter(s=>s.sourceKey==='tx:PE:32.56')).toHaveLength(0);
- expect(seed.sources.filter(s=>s.sourceKey.includes('32.56:enactment:'))).toHaveLength(1);
+ expect(seed.sources.filter(s=>s.sourceKey==='tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3')).toHaveLength(1);
 });
 it("covers all methods and intent alternatives without importing sibling or mail-theft presumptions",()=>{
  expect(rows.map(r=>r.id)).toEqual(packet.scopes.map(r=>r.id));
