@@ -423632,6 +423632,846 @@
         }
       ],
       "apiStatus": "verified"
+    },
+    {
+      "chargeId": "tx-pc-32-56-mail-key-ordinary",
+      "catalogLabel": "Mail receptacle key or lock: ordinary",
+      "catalogCode": "32.56(b)",
+      "catalogCategory": "felony",
+      "disposition": "exact_alias_rename",
+      "dispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping.",
+      "canonicalTitle": "UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK.",
+      "provisions": [
+        {
+          "sourceKey": "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3",
+          "lawId": "PE",
+          "section": "32.56",
+          "citation": "Tex. Penal Code § 32.56 (Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3; enrolled bill §3)",
+          "officialTitle": "UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK.",
+          "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm",
+          "contentRef": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554",
+          "contentHash": "d6e05cfdca387229d80ea2fa4a78778874020ec91e30be4705689cc36470d9be",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-28T21:12:36.447Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "offense",
+          "subdivision": "(b)",
+          "metadata": {
+            "enactment": {
+              "year": 2025,
+              "legislature": 89,
+              "session": "R.S.",
+              "chapter": 814,
+              "bill": "S.B. 1281",
+              "section": 3
+            },
+            "enactmentEvidence": {
+              "fullText": "Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION. (a) In this section: (1) \"Cardholder\" means a person to whom a physical or virtual gift card is given or any person who purchased the gift card. (2) \"Card issuer\" means any person that issues a gift card or the agent of that person with respect to the card. (3) \"Counterfeit gift card\" means a gift card that: (A) purports on the front or back of the card to have been issued by an issuer that did not issue the card; (B) has been altered to contain a digital imprint other than that which was placed on the card by the issuer; (C) contains a digital imprint with account or other information differing from that which is printed or embossed on the card by the issuer; or (D) has been altered to change the account or other information, including an image or code, on the front or back of the card from that which was printed or embossed on the card by the issuer. (4) \"Digital imprint\" means the digital data placed on a gift card's magnetic strip or chip. (5) \"Gift card\" means a card, code, or device that is issued to a consumer on a prepaid basis in a specified amount and redeemable upon presentation for the purchase of goods or services and that is either activated or inactivated. (6) \"Gift card redemption information\" means information unique to each gift card that allows the cardholder to access, transfer, or spend funds on the gift card. (7) \"Gift card seller\" means a merchant engaged in the business of selling gift cards to consumers. (b) A person commits an offense if the person, with the intent to harm or defraud another: (1) acquires or retains possession of a gift card, a digital imprint, or gift card redemption information without the consent of the cardholder, card issuer, or gift card seller; (2) alters or tampers with a gift card or gift card packaging; (3) possesses, transports, uses, or attempts to use a gift card, a digital imprint, or gift card redemption information to obtain goods, services, or anything else of value with knowledge that the gift card is a counterfeit gift card or that the gift card, digital imprint, or gift card redemption information has been obtained in violation of Subdivision (1); or (4) transports an unactivated gift card into a retail location that sells gift cards and places or attempts to place the gift card on a gift card rack, kiosk, or other display in a manner that would entice the public to purchase the gift card. (c) If an actor possesses three or more gift cards, counterfeit gift cards, or digital imprints or the gift card redemption information obtained from three or more gift cards, a rebuttable presumption exists that the actor possesses each item without the consent of the cardholder, card issuer, or gift card seller. (d) The presumption established under Subsection (c) does not apply to a business or other commercial entity or a governmental agency that is engaged in a business activity or governmental function that does not violate a penal law of this state. (e) An offense under this section is: (1) a state jail felony if the actor engaged in conduct described by Subsection (b) with respect to fewer than five unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (2) a felony of the third degree if the actor engaged in conduct described by Subsection (b) with respect to 5 or more but fewer than 10 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (3) a felony of the second degree if the actor engaged in conduct described by Subsection (b) with respect to 10 or more but fewer than 50 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; or (4) a felony of the first degree if the actor engaged in conduct described by Subsection (b) with respect to 50 or more unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards. (f) If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK. (a) In this section: (1) \"Mail\" has the meaning assigned by Section 31.20. (2) \"Postal service\" means: (A) the United States Postal Service or a contractor of the United States Postal Service; or (B) any commercial courier that delivers mail. (b) A person commits an offense if, with the intent to harm or defraud another or to deprive another of that person's property, the person obtains, possesses, duplicates, transfers, or uses a key or lock adopted by a postal service for any box or other authorized receptacle for the deposit or delivery of mail. (c) An offense under this section is a felony of the third degree, except that the offense is a felony of the second degree if it is shown on the trial of the offense that the actor has been previously convicted of an offense under this section. Added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FALSE, FRAUDULENT, OR FICTITIOUS DOCUMENT CONVEYING REAL PROPERTY INTEREST. (a) A person commits an offense if, with intent to enter or remain on real property, the person knowingly presents to another person a false, fraudulent, or fictitious document purporting to be a lease agreement, deed, or other instrument conveying real property or an interest in real property. (b) An offense under this section is a Class A misdemeanor. (c) If conduct that constitutes an offense under this section also constitutes an offense under another law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. Sec. 32.56. FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING. (a) In this section: (1) \"Artificially generated media\" has the meaning assigned by Section 100B.001, Civil Practice and Remedies Code. (2) \"Financial abuse\" has the meaning assigned by Section 32.55. (b) A person commits an offense if the person knowingly engages in financial abuse: (1) through the use of artificially generated media disseminated to another person; or (2) by deceiving or manipulating another person into providing personal, financial, or identifying information through e-mail, electronic communication, or other digital means. (c) An offense under this section is: (1) a Class B misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is less than $100; (2) a Class A misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is $100 or more but less than $750; (3) a state jail felony if the value of the property taken, appropriated, obtained, retained, or used is $750 or more but less than $2,500; (4) a felony of the third degree if the value of the property taken, appropriated, obtained, retained, or used is $2,500 or more but less than $30,000; (5) a felony of the second degree if the value of the property taken, appropriated, obtained, retained, or used is $30,000 or more but less than $150,000; and (6) a felony of the first degree if the value of the property taken, appropriated, obtained, retained, or used is $150,000 or more. (d) This section does not apply, for content provided by another person, to: (1) the provider of an interactive computer service, as defined by 47 U.S.C. Section 230(f); (2) a telecommunications service, as defined by 47 U.S.C. Section 153; or (3) a radio or television station licensed by the Federal Communications Commission. Added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, eff. September 1, 2025.",
+              "fullTextSha256": "a020c7002719ab80b9e50b8580d4e84ee0b2d2892491f1f8badba3351cc2a7a0",
+              "fullSourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.56",
+              "start": 5227,
+              "end": 6095,
+              "selectedTextSha256": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554"
+            },
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c09563157d5e63b3b39a43c262e2565a14fce50327479568b4745d38a1486237",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3",
+          "lawId": "PE",
+          "section": "32.56",
+          "citation": "Tex. Penal Code § 32.56 (Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3; enrolled bill §3)",
+          "officialTitle": "UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK.",
+          "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm",
+          "contentRef": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554",
+          "contentHash": "d6e05cfdca387229d80ea2fa4a78778874020ec91e30be4705689cc36470d9be",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-28T21:12:36.447Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(c)",
+          "metadata": {
+            "enactment": {
+              "year": 2025,
+              "legislature": 89,
+              "session": "R.S.",
+              "chapter": 814,
+              "bill": "S.B. 1281",
+              "section": 3
+            },
+            "enactmentEvidence": {
+              "fullText": "Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION. (a) In this section: (1) \"Cardholder\" means a person to whom a physical or virtual gift card is given or any person who purchased the gift card. (2) \"Card issuer\" means any person that issues a gift card or the agent of that person with respect to the card. (3) \"Counterfeit gift card\" means a gift card that: (A) purports on the front or back of the card to have been issued by an issuer that did not issue the card; (B) has been altered to contain a digital imprint other than that which was placed on the card by the issuer; (C) contains a digital imprint with account or other information differing from that which is printed or embossed on the card by the issuer; or (D) has been altered to change the account or other information, including an image or code, on the front or back of the card from that which was printed or embossed on the card by the issuer. (4) \"Digital imprint\" means the digital data placed on a gift card's magnetic strip or chip. (5) \"Gift card\" means a card, code, or device that is issued to a consumer on a prepaid basis in a specified amount and redeemable upon presentation for the purchase of goods or services and that is either activated or inactivated. (6) \"Gift card redemption information\" means information unique to each gift card that allows the cardholder to access, transfer, or spend funds on the gift card. (7) \"Gift card seller\" means a merchant engaged in the business of selling gift cards to consumers. (b) A person commits an offense if the person, with the intent to harm or defraud another: (1) acquires or retains possession of a gift card, a digital imprint, or gift card redemption information without the consent of the cardholder, card issuer, or gift card seller; (2) alters or tampers with a gift card or gift card packaging; (3) possesses, transports, uses, or attempts to use a gift card, a digital imprint, or gift card redemption information to obtain goods, services, or anything else of value with knowledge that the gift card is a counterfeit gift card or that the gift card, digital imprint, or gift card redemption information has been obtained in violation of Subdivision (1); or (4) transports an unactivated gift card into a retail location that sells gift cards and places or attempts to place the gift card on a gift card rack, kiosk, or other display in a manner that would entice the public to purchase the gift card. (c) If an actor possesses three or more gift cards, counterfeit gift cards, or digital imprints or the gift card redemption information obtained from three or more gift cards, a rebuttable presumption exists that the actor possesses each item without the consent of the cardholder, card issuer, or gift card seller. (d) The presumption established under Subsection (c) does not apply to a business or other commercial entity or a governmental agency that is engaged in a business activity or governmental function that does not violate a penal law of this state. (e) An offense under this section is: (1) a state jail felony if the actor engaged in conduct described by Subsection (b) with respect to fewer than five unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (2) a felony of the third degree if the actor engaged in conduct described by Subsection (b) with respect to 5 or more but fewer than 10 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (3) a felony of the second degree if the actor engaged in conduct described by Subsection (b) with respect to 10 or more but fewer than 50 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; or (4) a felony of the first degree if the actor engaged in conduct described by Subsection (b) with respect to 50 or more unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards. (f) If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK. (a) In this section: (1) \"Mail\" has the meaning assigned by Section 31.20. (2) \"Postal service\" means: (A) the United States Postal Service or a contractor of the United States Postal Service; or (B) any commercial courier that delivers mail. (b) A person commits an offense if, with the intent to harm or defraud another or to deprive another of that person's property, the person obtains, possesses, duplicates, transfers, or uses a key or lock adopted by a postal service for any box or other authorized receptacle for the deposit or delivery of mail. (c) An offense under this section is a felony of the third degree, except that the offense is a felony of the second degree if it is shown on the trial of the offense that the actor has been previously convicted of an offense under this section. Added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FALSE, FRAUDULENT, OR FICTITIOUS DOCUMENT CONVEYING REAL PROPERTY INTEREST. (a) A person commits an offense if, with intent to enter or remain on real property, the person knowingly presents to another person a false, fraudulent, or fictitious document purporting to be a lease agreement, deed, or other instrument conveying real property or an interest in real property. (b) An offense under this section is a Class A misdemeanor. (c) If conduct that constitutes an offense under this section also constitutes an offense under another law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. Sec. 32.56. FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING. (a) In this section: (1) \"Artificially generated media\" has the meaning assigned by Section 100B.001, Civil Practice and Remedies Code. (2) \"Financial abuse\" has the meaning assigned by Section 32.55. (b) A person commits an offense if the person knowingly engages in financial abuse: (1) through the use of artificially generated media disseminated to another person; or (2) by deceiving or manipulating another person into providing personal, financial, or identifying information through e-mail, electronic communication, or other digital means. (c) An offense under this section is: (1) a Class B misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is less than $100; (2) a Class A misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is $100 or more but less than $750; (3) a state jail felony if the value of the property taken, appropriated, obtained, retained, or used is $750 or more but less than $2,500; (4) a felony of the third degree if the value of the property taken, appropriated, obtained, retained, or used is $2,500 or more but less than $30,000; (5) a felony of the second degree if the value of the property taken, appropriated, obtained, retained, or used is $30,000 or more but less than $150,000; and (6) a felony of the first degree if the value of the property taken, appropriated, obtained, retained, or used is $150,000 or more. (d) This section does not apply, for content provided by another person, to: (1) the provider of an interactive computer service, as defined by 47 U.S.C. Section 230(f); (2) a telecommunications service, as defined by 47 U.S.C. Section 153; or (3) a radio or television station licensed by the Federal Communications Commission. Added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, eff. September 1, 2025.",
+              "fullTextSha256": "a020c7002719ab80b9e50b8580d4e84ee0b2d2892491f1f8badba3351cc2a7a0",
+              "fullSourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.56",
+              "start": 5227,
+              "end": 6095,
+              "selectedTextSha256": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554"
+            },
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c09563157d5e63b3b39a43c262e2565a14fce50327479568b4745d38a1486237",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3",
+          "lawId": "PE",
+          "section": "32.56",
+          "citation": "Tex. Penal Code § 32.56 (Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3; enrolled bill §3)",
+          "officialTitle": "UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK.",
+          "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm",
+          "contentRef": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554",
+          "contentHash": "d6e05cfdca387229d80ea2fa4a78778874020ec91e30be4705689cc36470d9be",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-28T21:12:36.447Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)",
+          "metadata": {
+            "enactment": {
+              "year": 2025,
+              "legislature": 89,
+              "session": "R.S.",
+              "chapter": 814,
+              "bill": "S.B. 1281",
+              "section": 3
+            },
+            "enactmentEvidence": {
+              "fullText": "Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION. (a) In this section: (1) \"Cardholder\" means a person to whom a physical or virtual gift card is given or any person who purchased the gift card. (2) \"Card issuer\" means any person that issues a gift card or the agent of that person with respect to the card. (3) \"Counterfeit gift card\" means a gift card that: (A) purports on the front or back of the card to have been issued by an issuer that did not issue the card; (B) has been altered to contain a digital imprint other than that which was placed on the card by the issuer; (C) contains a digital imprint with account or other information differing from that which is printed or embossed on the card by the issuer; or (D) has been altered to change the account or other information, including an image or code, on the front or back of the card from that which was printed or embossed on the card by the issuer. (4) \"Digital imprint\" means the digital data placed on a gift card's magnetic strip or chip. (5) \"Gift card\" means a card, code, or device that is issued to a consumer on a prepaid basis in a specified amount and redeemable upon presentation for the purchase of goods or services and that is either activated or inactivated. (6) \"Gift card redemption information\" means information unique to each gift card that allows the cardholder to access, transfer, or spend funds on the gift card. (7) \"Gift card seller\" means a merchant engaged in the business of selling gift cards to consumers. (b) A person commits an offense if the person, with the intent to harm or defraud another: (1) acquires or retains possession of a gift card, a digital imprint, or gift card redemption information without the consent of the cardholder, card issuer, or gift card seller; (2) alters or tampers with a gift card or gift card packaging; (3) possesses, transports, uses, or attempts to use a gift card, a digital imprint, or gift card redemption information to obtain goods, services, or anything else of value with knowledge that the gift card is a counterfeit gift card or that the gift card, digital imprint, or gift card redemption information has been obtained in violation of Subdivision (1); or (4) transports an unactivated gift card into a retail location that sells gift cards and places or attempts to place the gift card on a gift card rack, kiosk, or other display in a manner that would entice the public to purchase the gift card. (c) If an actor possesses three or more gift cards, counterfeit gift cards, or digital imprints or the gift card redemption information obtained from three or more gift cards, a rebuttable presumption exists that the actor possesses each item without the consent of the cardholder, card issuer, or gift card seller. (d) The presumption established under Subsection (c) does not apply to a business or other commercial entity or a governmental agency that is engaged in a business activity or governmental function that does not violate a penal law of this state. (e) An offense under this section is: (1) a state jail felony if the actor engaged in conduct described by Subsection (b) with respect to fewer than five unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (2) a felony of the third degree if the actor engaged in conduct described by Subsection (b) with respect to 5 or more but fewer than 10 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (3) a felony of the second degree if the actor engaged in conduct described by Subsection (b) with respect to 10 or more but fewer than 50 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; or (4) a felony of the first degree if the actor engaged in conduct described by Subsection (b) with respect to 50 or more unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards. (f) If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK. (a) In this section: (1) \"Mail\" has the meaning assigned by Section 31.20. (2) \"Postal service\" means: (A) the United States Postal Service or a contractor of the United States Postal Service; or (B) any commercial courier that delivers mail. (b) A person commits an offense if, with the intent to harm or defraud another or to deprive another of that person's property, the person obtains, possesses, duplicates, transfers, or uses a key or lock adopted by a postal service for any box or other authorized receptacle for the deposit or delivery of mail. (c) An offense under this section is a felony of the third degree, except that the offense is a felony of the second degree if it is shown on the trial of the offense that the actor has been previously convicted of an offense under this section. Added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FALSE, FRAUDULENT, OR FICTITIOUS DOCUMENT CONVEYING REAL PROPERTY INTEREST. (a) A person commits an offense if, with intent to enter or remain on real property, the person knowingly presents to another person a false, fraudulent, or fictitious document purporting to be a lease agreement, deed, or other instrument conveying real property or an interest in real property. (b) An offense under this section is a Class A misdemeanor. (c) If conduct that constitutes an offense under this section also constitutes an offense under another law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. Sec. 32.56. FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING. (a) In this section: (1) \"Artificially generated media\" has the meaning assigned by Section 100B.001, Civil Practice and Remedies Code. (2) \"Financial abuse\" has the meaning assigned by Section 32.55. (b) A person commits an offense if the person knowingly engages in financial abuse: (1) through the use of artificially generated media disseminated to another person; or (2) by deceiving or manipulating another person into providing personal, financial, or identifying information through e-mail, electronic communication, or other digital means. (c) An offense under this section is: (1) a Class B misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is less than $100; (2) a Class A misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is $100 or more but less than $750; (3) a state jail felony if the value of the property taken, appropriated, obtained, retained, or used is $750 or more but less than $2,500; (4) a felony of the third degree if the value of the property taken, appropriated, obtained, retained, or used is $2,500 or more but less than $30,000; (5) a felony of the second degree if the value of the property taken, appropriated, obtained, retained, or used is $30,000 or more but less than $150,000; and (6) a felony of the first degree if the value of the property taken, appropriated, obtained, retained, or used is $150,000 or more. (d) This section does not apply, for content provided by another person, to: (1) the provider of an interactive computer service, as defined by 47 U.S.C. Section 230(f); (2) a telecommunications service, as defined by 47 U.S.C. Section 153; or (3) a radio or television station licensed by the Federal Communications Commission. Added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, eff. September 1, 2025.",
+              "fullTextSha256": "a020c7002719ab80b9e50b8580d4e84ee0b2d2892491f1f8badba3351cc2a7a0",
+              "fullSourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.56",
+              "start": 5227,
+              "end": 6095,
+              "selectedTextSha256": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554"
+            },
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c09563157d5e63b3b39a43c262e2565a14fce50327479568b4745d38a1486237",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:31.20",
+          "lawId": "PE",
+          "section": "31.20",
+          "citation": "Tex. Penal Code § 31.20",
+          "officialTitle": "MAIL THEFT.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.20",
+          "contentRef": "6652bc83a954d425a7f64efc9d18c0c05ac754176a1f6ea5223b4a50b08692dc",
+          "contentHash": "b989799a4495296dddcc9e0021204c250a431feef6ec15dd0a0f4cd9aaabea3e",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-28T16:50:05.401Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)(3)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "178767b5e41a29ef4d821684fd129258d4d8464c4819aa4f44cf6de83909da62",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:32.01",
+          "lawId": "PE",
+          "section": "32.01",
+          "citation": "Tex. Penal Code § 32.01",
+          "officialTitle": "DEFINITIONS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.01",
+          "contentRef": "dfc9677301f7bc1a005297cc299a56f2e24d62b404e2d0419934e80d090be834",
+          "contentHash": "475e6ea145c56d90ef0e95e4f805c7a72ae182dd46ba40a8ade28256440edb4d",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-17T19:39:53.270Z",
+          "effectiveDateStart": "September 1, 1994",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(2)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1994"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "d190ccfb7e6a1d266d3fcd1ce8a173357f27d062440c329cf1598cabe14db6b0",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:6.03",
+          "lawId": "PE",
+          "section": "6.03",
+          "citation": "Tex. Penal Code § 6.03",
+          "officialTitle": "DEFINITIONS OF CULPABLE MENTAL STATES.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.03",
+          "contentRef": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+          "contentHash": "119d6c690f13cd91823c013718c6d37a42d4ec5ac6f2cea23ec27fb57e445a79",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T06:29:05.837Z",
+          "effectiveDateStart": "September 1, 1994",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1994"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "049eba8c3f41c382c87c1f52ef99e4651ba06ed1c3de143641149b5368648b69",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:1.07",
+          "lawId": "PE",
+          "section": "1.07",
+          "citation": "Tex. Penal Code § 1.07",
+          "officialTitle": "DEFINITIONS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+          "contentRef": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+          "contentHash": "2aa9be85a9fd432ed5e775259fbe3501824dbaaacc1408de1d4f067bdca0c1d1",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T06:29:05.205Z",
+          "effectiveDateStart": "January 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)(25)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "January 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "a1665b89c5420bc0ed5b24f1a9cb1eeabe227c3fe61241828364c7e4afa577e4",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:1.07",
+          "lawId": "PE",
+          "section": "1.07",
+          "citation": "Tex. Penal Code § 1.07",
+          "officialTitle": "DEFINITIONS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+          "contentRef": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+          "contentHash": "2aa9be85a9fd432ed5e775259fbe3501824dbaaacc1408de1d4f067bdca0c1d1",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T06:29:05.205Z",
+          "effectiveDateStart": "January 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)(39)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "January 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "a1665b89c5420bc0ed5b24f1a9cb1eeabe227c3fe61241828364c7e4afa577e4",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:12.34",
+          "lawId": "PE",
+          "section": "12.34",
+          "citation": "Tex. Penal Code § 12.34",
+          "officialTitle": "THIRD DEGREE FELONY PUNISHMENT.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.34",
+          "contentRef": "89b416ee03ce94492a136fad127b94a3a9df33b69958383ffe40e87f707f9dee",
+          "contentHash": "7c842e178170bf3846088cba1bb0911a3b78ad857be64b411a9141ed031fc879",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T06:29:06.547Z",
+          "effectiveDateStart": "September 1, 2009",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": null,
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-ordinary",
+            "catalogLabel": "Mail receptacle key or lock: ordinary",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2009"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "bf08cec564036de34be806d6e5fbd3ea496050dfe91ad5cbe6c36b89ad2290b5",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        }
+      ],
+      "apiStatus": "verified"
+    },
+    {
+      "chargeId": "tx-pc-32-56-mail-key-repeat",
+      "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+      "catalogCode": "32.56(b)",
+      "catalogCategory": "felony",
+      "disposition": "exact_alias_rename",
+      "dispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping.",
+      "canonicalTitle": "UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK.",
+      "provisions": [
+        {
+          "sourceKey": "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3",
+          "lawId": "PE",
+          "section": "32.56",
+          "citation": "Tex. Penal Code § 32.56 (Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3; enrolled bill §3)",
+          "officialTitle": "UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK.",
+          "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm",
+          "contentRef": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554",
+          "contentHash": "d6e05cfdca387229d80ea2fa4a78778874020ec91e30be4705689cc36470d9be",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-28T21:12:36.447Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "offense",
+          "subdivision": "(b)",
+          "metadata": {
+            "enactment": {
+              "year": 2025,
+              "legislature": 89,
+              "session": "R.S.",
+              "chapter": 814,
+              "bill": "S.B. 1281",
+              "section": 3
+            },
+            "enactmentEvidence": {
+              "fullText": "Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION. (a) In this section: (1) \"Cardholder\" means a person to whom a physical or virtual gift card is given or any person who purchased the gift card. (2) \"Card issuer\" means any person that issues a gift card or the agent of that person with respect to the card. (3) \"Counterfeit gift card\" means a gift card that: (A) purports on the front or back of the card to have been issued by an issuer that did not issue the card; (B) has been altered to contain a digital imprint other than that which was placed on the card by the issuer; (C) contains a digital imprint with account or other information differing from that which is printed or embossed on the card by the issuer; or (D) has been altered to change the account or other information, including an image or code, on the front or back of the card from that which was printed or embossed on the card by the issuer. (4) \"Digital imprint\" means the digital data placed on a gift card's magnetic strip or chip. (5) \"Gift card\" means a card, code, or device that is issued to a consumer on a prepaid basis in a specified amount and redeemable upon presentation for the purchase of goods or services and that is either activated or inactivated. (6) \"Gift card redemption information\" means information unique to each gift card that allows the cardholder to access, transfer, or spend funds on the gift card. (7) \"Gift card seller\" means a merchant engaged in the business of selling gift cards to consumers. (b) A person commits an offense if the person, with the intent to harm or defraud another: (1) acquires or retains possession of a gift card, a digital imprint, or gift card redemption information without the consent of the cardholder, card issuer, or gift card seller; (2) alters or tampers with a gift card or gift card packaging; (3) possesses, transports, uses, or attempts to use a gift card, a digital imprint, or gift card redemption information to obtain goods, services, or anything else of value with knowledge that the gift card is a counterfeit gift card or that the gift card, digital imprint, or gift card redemption information has been obtained in violation of Subdivision (1); or (4) transports an unactivated gift card into a retail location that sells gift cards and places or attempts to place the gift card on a gift card rack, kiosk, or other display in a manner that would entice the public to purchase the gift card. (c) If an actor possesses three or more gift cards, counterfeit gift cards, or digital imprints or the gift card redemption information obtained from three or more gift cards, a rebuttable presumption exists that the actor possesses each item without the consent of the cardholder, card issuer, or gift card seller. (d) The presumption established under Subsection (c) does not apply to a business or other commercial entity or a governmental agency that is engaged in a business activity or governmental function that does not violate a penal law of this state. (e) An offense under this section is: (1) a state jail felony if the actor engaged in conduct described by Subsection (b) with respect to fewer than five unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (2) a felony of the third degree if the actor engaged in conduct described by Subsection (b) with respect to 5 or more but fewer than 10 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (3) a felony of the second degree if the actor engaged in conduct described by Subsection (b) with respect to 10 or more but fewer than 50 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; or (4) a felony of the first degree if the actor engaged in conduct described by Subsection (b) with respect to 50 or more unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards. (f) If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK. (a) In this section: (1) \"Mail\" has the meaning assigned by Section 31.20. (2) \"Postal service\" means: (A) the United States Postal Service or a contractor of the United States Postal Service; or (B) any commercial courier that delivers mail. (b) A person commits an offense if, with the intent to harm or defraud another or to deprive another of that person's property, the person obtains, possesses, duplicates, transfers, or uses a key or lock adopted by a postal service for any box or other authorized receptacle for the deposit or delivery of mail. (c) An offense under this section is a felony of the third degree, except that the offense is a felony of the second degree if it is shown on the trial of the offense that the actor has been previously convicted of an offense under this section. Added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FALSE, FRAUDULENT, OR FICTITIOUS DOCUMENT CONVEYING REAL PROPERTY INTEREST. (a) A person commits an offense if, with intent to enter or remain on real property, the person knowingly presents to another person a false, fraudulent, or fictitious document purporting to be a lease agreement, deed, or other instrument conveying real property or an interest in real property. (b) An offense under this section is a Class A misdemeanor. (c) If conduct that constitutes an offense under this section also constitutes an offense under another law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. Sec. 32.56. FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING. (a) In this section: (1) \"Artificially generated media\" has the meaning assigned by Section 100B.001, Civil Practice and Remedies Code. (2) \"Financial abuse\" has the meaning assigned by Section 32.55. (b) A person commits an offense if the person knowingly engages in financial abuse: (1) through the use of artificially generated media disseminated to another person; or (2) by deceiving or manipulating another person into providing personal, financial, or identifying information through e-mail, electronic communication, or other digital means. (c) An offense under this section is: (1) a Class B misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is less than $100; (2) a Class A misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is $100 or more but less than $750; (3) a state jail felony if the value of the property taken, appropriated, obtained, retained, or used is $750 or more but less than $2,500; (4) a felony of the third degree if the value of the property taken, appropriated, obtained, retained, or used is $2,500 or more but less than $30,000; (5) a felony of the second degree if the value of the property taken, appropriated, obtained, retained, or used is $30,000 or more but less than $150,000; and (6) a felony of the first degree if the value of the property taken, appropriated, obtained, retained, or used is $150,000 or more. (d) This section does not apply, for content provided by another person, to: (1) the provider of an interactive computer service, as defined by 47 U.S.C. Section 230(f); (2) a telecommunications service, as defined by 47 U.S.C. Section 153; or (3) a radio or television station licensed by the Federal Communications Commission. Added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, eff. September 1, 2025.",
+              "fullTextSha256": "a020c7002719ab80b9e50b8580d4e84ee0b2d2892491f1f8badba3351cc2a7a0",
+              "fullSourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.56",
+              "start": 5227,
+              "end": 6095,
+              "selectedTextSha256": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554"
+            },
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c09563157d5e63b3b39a43c262e2565a14fce50327479568b4745d38a1486237",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3",
+          "lawId": "PE",
+          "section": "32.56",
+          "citation": "Tex. Penal Code § 32.56 (Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3; enrolled bill §3)",
+          "officialTitle": "UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK.",
+          "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm",
+          "contentRef": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554",
+          "contentHash": "d6e05cfdca387229d80ea2fa4a78778874020ec91e30be4705689cc36470d9be",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-28T21:12:36.447Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(c)",
+          "metadata": {
+            "enactment": {
+              "year": 2025,
+              "legislature": 89,
+              "session": "R.S.",
+              "chapter": 814,
+              "bill": "S.B. 1281",
+              "section": 3
+            },
+            "enactmentEvidence": {
+              "fullText": "Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION. (a) In this section: (1) \"Cardholder\" means a person to whom a physical or virtual gift card is given or any person who purchased the gift card. (2) \"Card issuer\" means any person that issues a gift card or the agent of that person with respect to the card. (3) \"Counterfeit gift card\" means a gift card that: (A) purports on the front or back of the card to have been issued by an issuer that did not issue the card; (B) has been altered to contain a digital imprint other than that which was placed on the card by the issuer; (C) contains a digital imprint with account or other information differing from that which is printed or embossed on the card by the issuer; or (D) has been altered to change the account or other information, including an image or code, on the front or back of the card from that which was printed or embossed on the card by the issuer. (4) \"Digital imprint\" means the digital data placed on a gift card's magnetic strip or chip. (5) \"Gift card\" means a card, code, or device that is issued to a consumer on a prepaid basis in a specified amount and redeemable upon presentation for the purchase of goods or services and that is either activated or inactivated. (6) \"Gift card redemption information\" means information unique to each gift card that allows the cardholder to access, transfer, or spend funds on the gift card. (7) \"Gift card seller\" means a merchant engaged in the business of selling gift cards to consumers. (b) A person commits an offense if the person, with the intent to harm or defraud another: (1) acquires or retains possession of a gift card, a digital imprint, or gift card redemption information without the consent of the cardholder, card issuer, or gift card seller; (2) alters or tampers with a gift card or gift card packaging; (3) possesses, transports, uses, or attempts to use a gift card, a digital imprint, or gift card redemption information to obtain goods, services, or anything else of value with knowledge that the gift card is a counterfeit gift card or that the gift card, digital imprint, or gift card redemption information has been obtained in violation of Subdivision (1); or (4) transports an unactivated gift card into a retail location that sells gift cards and places or attempts to place the gift card on a gift card rack, kiosk, or other display in a manner that would entice the public to purchase the gift card. (c) If an actor possesses three or more gift cards, counterfeit gift cards, or digital imprints or the gift card redemption information obtained from three or more gift cards, a rebuttable presumption exists that the actor possesses each item without the consent of the cardholder, card issuer, or gift card seller. (d) The presumption established under Subsection (c) does not apply to a business or other commercial entity or a governmental agency that is engaged in a business activity or governmental function that does not violate a penal law of this state. (e) An offense under this section is: (1) a state jail felony if the actor engaged in conduct described by Subsection (b) with respect to fewer than five unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (2) a felony of the third degree if the actor engaged in conduct described by Subsection (b) with respect to 5 or more but fewer than 10 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (3) a felony of the second degree if the actor engaged in conduct described by Subsection (b) with respect to 10 or more but fewer than 50 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; or (4) a felony of the first degree if the actor engaged in conduct described by Subsection (b) with respect to 50 or more unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards. (f) If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK. (a) In this section: (1) \"Mail\" has the meaning assigned by Section 31.20. (2) \"Postal service\" means: (A) the United States Postal Service or a contractor of the United States Postal Service; or (B) any commercial courier that delivers mail. (b) A person commits an offense if, with the intent to harm or defraud another or to deprive another of that person's property, the person obtains, possesses, duplicates, transfers, or uses a key or lock adopted by a postal service for any box or other authorized receptacle for the deposit or delivery of mail. (c) An offense under this section is a felony of the third degree, except that the offense is a felony of the second degree if it is shown on the trial of the offense that the actor has been previously convicted of an offense under this section. Added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FALSE, FRAUDULENT, OR FICTITIOUS DOCUMENT CONVEYING REAL PROPERTY INTEREST. (a) A person commits an offense if, with intent to enter or remain on real property, the person knowingly presents to another person a false, fraudulent, or fictitious document purporting to be a lease agreement, deed, or other instrument conveying real property or an interest in real property. (b) An offense under this section is a Class A misdemeanor. (c) If conduct that constitutes an offense under this section also constitutes an offense under another law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. Sec. 32.56. FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING. (a) In this section: (1) \"Artificially generated media\" has the meaning assigned by Section 100B.001, Civil Practice and Remedies Code. (2) \"Financial abuse\" has the meaning assigned by Section 32.55. (b) A person commits an offense if the person knowingly engages in financial abuse: (1) through the use of artificially generated media disseminated to another person; or (2) by deceiving or manipulating another person into providing personal, financial, or identifying information through e-mail, electronic communication, or other digital means. (c) An offense under this section is: (1) a Class B misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is less than $100; (2) a Class A misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is $100 or more but less than $750; (3) a state jail felony if the value of the property taken, appropriated, obtained, retained, or used is $750 or more but less than $2,500; (4) a felony of the third degree if the value of the property taken, appropriated, obtained, retained, or used is $2,500 or more but less than $30,000; (5) a felony of the second degree if the value of the property taken, appropriated, obtained, retained, or used is $30,000 or more but less than $150,000; and (6) a felony of the first degree if the value of the property taken, appropriated, obtained, retained, or used is $150,000 or more. (d) This section does not apply, for content provided by another person, to: (1) the provider of an interactive computer service, as defined by 47 U.S.C. Section 230(f); (2) a telecommunications service, as defined by 47 U.S.C. Section 153; or (3) a radio or television station licensed by the Federal Communications Commission. Added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, eff. September 1, 2025.",
+              "fullTextSha256": "a020c7002719ab80b9e50b8580d4e84ee0b2d2892491f1f8badba3351cc2a7a0",
+              "fullSourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.56",
+              "start": 5227,
+              "end": 6095,
+              "selectedTextSha256": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554"
+            },
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c09563157d5e63b3b39a43c262e2565a14fce50327479568b4745d38a1486237",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3",
+          "lawId": "PE",
+          "section": "32.56",
+          "citation": "Tex. Penal Code § 32.56 (Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3; enrolled bill §3)",
+          "officialTitle": "UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK.",
+          "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm",
+          "contentRef": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554",
+          "contentHash": "d6e05cfdca387229d80ea2fa4a78778874020ec91e30be4705689cc36470d9be",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-28T21:12:36.447Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)",
+          "metadata": {
+            "enactment": {
+              "year": 2025,
+              "legislature": 89,
+              "session": "R.S.",
+              "chapter": 814,
+              "bill": "S.B. 1281",
+              "section": 3
+            },
+            "enactmentEvidence": {
+              "fullText": "Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION. (a) In this section: (1) \"Cardholder\" means a person to whom a physical or virtual gift card is given or any person who purchased the gift card. (2) \"Card issuer\" means any person that issues a gift card or the agent of that person with respect to the card. (3) \"Counterfeit gift card\" means a gift card that: (A) purports on the front or back of the card to have been issued by an issuer that did not issue the card; (B) has been altered to contain a digital imprint other than that which was placed on the card by the issuer; (C) contains a digital imprint with account or other information differing from that which is printed or embossed on the card by the issuer; or (D) has been altered to change the account or other information, including an image or code, on the front or back of the card from that which was printed or embossed on the card by the issuer. (4) \"Digital imprint\" means the digital data placed on a gift card's magnetic strip or chip. (5) \"Gift card\" means a card, code, or device that is issued to a consumer on a prepaid basis in a specified amount and redeemable upon presentation for the purchase of goods or services and that is either activated or inactivated. (6) \"Gift card redemption information\" means information unique to each gift card that allows the cardholder to access, transfer, or spend funds on the gift card. (7) \"Gift card seller\" means a merchant engaged in the business of selling gift cards to consumers. (b) A person commits an offense if the person, with the intent to harm or defraud another: (1) acquires or retains possession of a gift card, a digital imprint, or gift card redemption information without the consent of the cardholder, card issuer, or gift card seller; (2) alters or tampers with a gift card or gift card packaging; (3) possesses, transports, uses, or attempts to use a gift card, a digital imprint, or gift card redemption information to obtain goods, services, or anything else of value with knowledge that the gift card is a counterfeit gift card or that the gift card, digital imprint, or gift card redemption information has been obtained in violation of Subdivision (1); or (4) transports an unactivated gift card into a retail location that sells gift cards and places or attempts to place the gift card on a gift card rack, kiosk, or other display in a manner that would entice the public to purchase the gift card. (c) If an actor possesses three or more gift cards, counterfeit gift cards, or digital imprints or the gift card redemption information obtained from three or more gift cards, a rebuttable presumption exists that the actor possesses each item without the consent of the cardholder, card issuer, or gift card seller. (d) The presumption established under Subsection (c) does not apply to a business or other commercial entity or a governmental agency that is engaged in a business activity or governmental function that does not violate a penal law of this state. (e) An offense under this section is: (1) a state jail felony if the actor engaged in conduct described by Subsection (b) with respect to fewer than five unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (2) a felony of the third degree if the actor engaged in conduct described by Subsection (b) with respect to 5 or more but fewer than 10 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; (3) a felony of the second degree if the actor engaged in conduct described by Subsection (b) with respect to 10 or more but fewer than 50 unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards; or (4) a felony of the first degree if the actor engaged in conduct described by Subsection (b) with respect to 50 or more unactivated gift cards, counterfeit gift cards, or digital imprints or gift card redemption information of gift cards. (f) If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK. (a) In this section: (1) \"Mail\" has the meaning assigned by Section 31.20. (2) \"Postal service\" means: (A) the United States Postal Service or a contractor of the United States Postal Service; or (B) any commercial courier that delivers mail. (b) A person commits an offense if, with the intent to harm or defraud another or to deprive another of that person's property, the person obtains, possesses, duplicates, transfers, or uses a key or lock adopted by a postal service for any box or other authorized receptacle for the deposit or delivery of mail. (c) An offense under this section is a felony of the third degree, except that the offense is a felony of the second degree if it is shown on the trial of the offense that the actor has been previously convicted of an offense under this section. Added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, see other Sec. 32.56. Sec. 32.56. FALSE, FRAUDULENT, OR FICTITIOUS DOCUMENT CONVEYING REAL PROPERTY INTEREST. (a) A person commits an offense if, with intent to enter or remain on real property, the person knowingly presents to another person a false, fraudulent, or fictitious document purporting to be a lease agreement, deed, or other instrument conveying real property or an interest in real property. (b) An offense under this section is a Class A misdemeanor. (c) If conduct that constitutes an offense under this section also constitutes an offense under another law, the actor may be prosecuted under this section, the other law, or both. Added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, eff. September 1, 2025. Text of section as added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2 For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 19 (S.B. 1809), Sec. 1, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 814 (S.B. 1281), Sec. 3, see other Sec. 32.56. For text of section as added by Acts 2025, 89th Leg., R.S., Ch. 817 (S.B. 1333), Sec. 2, see other Sec. 32.56. Sec. 32.56. FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING. (a) In this section: (1) \"Artificially generated media\" has the meaning assigned by Section 100B.001, Civil Practice and Remedies Code. (2) \"Financial abuse\" has the meaning assigned by Section 32.55. (b) A person commits an offense if the person knowingly engages in financial abuse: (1) through the use of artificially generated media disseminated to another person; or (2) by deceiving or manipulating another person into providing personal, financial, or identifying information through e-mail, electronic communication, or other digital means. (c) An offense under this section is: (1) a Class B misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is less than $100; (2) a Class A misdemeanor if the value of the property taken, appropriated, obtained, retained, or used is $100 or more but less than $750; (3) a state jail felony if the value of the property taken, appropriated, obtained, retained, or used is $750 or more but less than $2,500; (4) a felony of the third degree if the value of the property taken, appropriated, obtained, retained, or used is $2,500 or more but less than $30,000; (5) a felony of the second degree if the value of the property taken, appropriated, obtained, retained, or used is $30,000 or more but less than $150,000; and (6) a felony of the first degree if the value of the property taken, appropriated, obtained, retained, or used is $150,000 or more. (d) This section does not apply, for content provided by another person, to: (1) the provider of an interactive computer service, as defined by 47 U.S.C. Section 230(f); (2) a telecommunications service, as defined by 47 U.S.C. Section 153; or (3) a radio or television station licensed by the Federal Communications Commission. Added by Acts 2025, 89th Leg., R.S., Ch. 1154 (S.B. 2373), Sec. 2, eff. September 1, 2025.",
+              "fullTextSha256": "a020c7002719ab80b9e50b8580d4e84ee0b2d2892491f1f8badba3351cc2a7a0",
+              "fullSourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.56",
+              "start": 5227,
+              "end": 6095,
+              "selectedTextSha256": "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554"
+            },
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c09563157d5e63b3b39a43c262e2565a14fce50327479568b4745d38a1486237",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:31.20",
+          "lawId": "PE",
+          "section": "31.20",
+          "citation": "Tex. Penal Code § 31.20",
+          "officialTitle": "MAIL THEFT.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.20",
+          "contentRef": "6652bc83a954d425a7f64efc9d18c0c05ac754176a1f6ea5223b4a50b08692dc",
+          "contentHash": "b989799a4495296dddcc9e0021204c250a431feef6ec15dd0a0f4cd9aaabea3e",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-28T16:50:05.401Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)(3)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "178767b5e41a29ef4d821684fd129258d4d8464c4819aa4f44cf6de83909da62",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:32.01",
+          "lawId": "PE",
+          "section": "32.01",
+          "citation": "Tex. Penal Code § 32.01",
+          "officialTitle": "DEFINITIONS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.01",
+          "contentRef": "dfc9677301f7bc1a005297cc299a56f2e24d62b404e2d0419934e80d090be834",
+          "contentHash": "475e6ea145c56d90ef0e95e4f805c7a72ae182dd46ba40a8ade28256440edb4d",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-17T19:39:53.270Z",
+          "effectiveDateStart": "September 1, 1994",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(2)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1994"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "d190ccfb7e6a1d266d3fcd1ce8a173357f27d062440c329cf1598cabe14db6b0",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:6.03",
+          "lawId": "PE",
+          "section": "6.03",
+          "citation": "Tex. Penal Code § 6.03",
+          "officialTitle": "DEFINITIONS OF CULPABLE MENTAL STATES.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.03",
+          "contentRef": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+          "contentHash": "119d6c690f13cd91823c013718c6d37a42d4ec5ac6f2cea23ec27fb57e445a79",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T06:29:05.837Z",
+          "effectiveDateStart": "September 1, 1994",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1994"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "049eba8c3f41c382c87c1f52ef99e4651ba06ed1c3de143641149b5368648b69",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:1.07",
+          "lawId": "PE",
+          "section": "1.07",
+          "citation": "Tex. Penal Code § 1.07",
+          "officialTitle": "DEFINITIONS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+          "contentRef": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+          "contentHash": "2aa9be85a9fd432ed5e775259fbe3501824dbaaacc1408de1d4f067bdca0c1d1",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T06:29:05.205Z",
+          "effectiveDateStart": "January 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)(25)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "January 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "a1665b89c5420bc0ed5b24f1a9cb1eeabe227c3fe61241828364c7e4afa577e4",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:1.07",
+          "lawId": "PE",
+          "section": "1.07",
+          "citation": "Tex. Penal Code § 1.07",
+          "officialTitle": "DEFINITIONS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+          "contentRef": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+          "contentHash": "2aa9be85a9fd432ed5e775259fbe3501824dbaaacc1408de1d4f067bdca0c1d1",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T06:29:05.205Z",
+          "effectiveDateStart": "January 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)(39)",
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "January 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "a1665b89c5420bc0ed5b24f1a9cb1eeabe227c3fe61241828364c7e4afa577e4",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:12.33",
+          "lawId": "PE",
+          "section": "12.33",
+          "citation": "Tex. Penal Code § 12.33",
+          "officialTitle": "SECOND DEGREE FELONY PUNISHMENT.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.33",
+          "contentRef": "90f9a341c0ce34fc3ffdcf97b4b8b8d42173b742b366a41e43a463a0ef43d826",
+          "contentHash": "13d861718f4c41c034bc2e1aeb20b84ccd367970d5dfea9ccfd26cf6fbe62205",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-18T16:45:27.874Z",
+          "effectiveDateStart": "September 1, 2009",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": null,
+          "metadata": {
+            "chargeId": "tx-pc-32-56-mail-key-repeat",
+            "catalogLabel": "Mail receptacle key or lock: prior same-enactment conviction",
+            "catalogCode": "32.56(b)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2009"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "b5119e246fed1ff546ef37f3a2205425af6e8bc393073298047916320e08a8eb",
+            "manifestImportedAt": "2026-11-28T21:12:36.447Z"
+          }
+        }
+      ],
+      "apiStatus": "verified"
     }
   ],
   "format": "texas-content-v1",
@@ -423738,6 +424578,7 @@
     "3fadd5f002fdafff076c999b28c36abe3648dbf4e99b540fdc2a67242600d5aa": "Sec. 38.04. EVADING ARREST OR DETENTION. (a) A person commits an offense if he intentionally flees from a person he knows is a peace officer or federal special investigator attempting lawfully to arrest or detain him. Text of subsection as amended by Acts 2011, 82nd Leg., R.S., Ch. 839 (H.B. 3423), Sec. 4, and Ch. 391 (S.B. 496), Sec. 1 (b) An offense under this section is a Class A misdemeanor, except that the offense is: (1) a state jail felony if: (A) the actor has been previously convicted under this section; or (B) the actor uses a vehicle or watercraft while the actor is in flight and the actor has not been previously convicted under this section; (2) a felony of the third degree if: (A) the actor uses a vehicle or watercraft while the actor is in flight and the actor has been previously convicted under this section; or (B) another suffers serious bodily injury as a direct result of an attempt by the officer or investigator from whom the actor is fleeing to apprehend the actor while the actor is in flight; or (3) a felony of the second degree if another suffers death as a direct result of an attempt by the officer or investigator from whom the actor is fleeing to apprehend the actor while the actor is in flight. Text of subsection as amended by Acts 2011, 82nd Leg., R.S., Ch. 920 (S.B. 1416), Sec. 3 (b) An offense under this section is a Class A misdemeanor, except that the offense is: (1) a state jail felony if the actor has been previously convicted under this section; (2) a felony of the third degree if: (A) the actor uses a vehicle while the actor is in flight; (B) another suffers serious bodily injury as a direct result of an attempt by the officer from whom the actor is fleeing to apprehend the actor while the actor is in flight; or (C) the actor uses a tire deflation device against the officer while the actor is in flight; or (3) a felony of the second degree if: (A) another suffers death as a direct result of an attempt by the officer from whom the actor is fleeing to apprehend the actor while the actor is in flight; or (B) another suffers serious bodily injury as a direct result of the actor's use of a tire deflation device while the actor is in flight. (b-1) Notwithstanding Subsection (b), an offense under this section is a felony of the third degree if it is shown on the trial of the offense that the actor committed the offense in the course of committing an offense under Section 20.05(a)(2). (c) In this section: (1) \"Vehicle\" has the meaning assigned by Section 541.201, Transportation Code. (2) \"Tire deflation device\" has the meaning assigned by Section 46.01. (3) \"Watercraft\" has the meaning assigned by Section 49.01. (d) A person who is subject to prosecution under both this section and another law may be prosecuted under either or both this section and the other law. Acts 1973, 63rd Leg., p. 883, ch. 399, Sec. 1, eff. Jan. 1, 1974. Amended by Acts 1987, 70th Leg., ch. 504, Sec. 1, eff. Sept. 1, 1987. Acts 1989, 71st Leg., ch. 126, Sec. 1, eff. Sept. 1, 1989; Acts 1993, 73rd Leg., ch. 900, Sec. 1.01, eff. Sept. 1, 1994; Acts 1995, 74th Leg., ch. 708, Sec. 1, eff. Sept. 1, 1995; Acts 1997, 75th Leg., ch. 165, Sec. 30.240, eff. Sept. 1, 1997; Acts 2001, 77th Leg., ch. 1334, Sec. 3, eff. Sept. 1, 2001; Acts 2001, 77th Leg., ch. 1480, Sec. 1, eff. Sept. 1, 2001. Amended by: Acts 2009, 81st Leg., R.S., Ch. 1400 (H.B. 221), Sec. 4, eff. September 1, 2009. Acts 2011, 82nd Leg., R.S., Ch. 391 (S.B. 496), Sec. 1, eff. September 1, 2011. Acts 2011, 82nd Leg., R.S., Ch. 839 (H.B. 3423), Sec. 4, eff. September 1, 2011. Acts 2011, 82nd Leg., R.S., Ch. 920 (S.B. 1416), Sec. 3, eff. September 1, 2011. Acts 2013, 83rd Leg., R.S., Ch. 161 (S.B. 1093), Sec. 22.001(38), eff. September 1, 2013. Acts 2023, 88th Leg., 3rd C.S., Ch. 2 (S.B. 4), Sec. 11, eff. February 6, 2024.",
     "4097fdb47ce5ea3dbbea990304263d3539e39fb4fa0eb7991b511e638fc5759e": "Sec. 202.002. LITIGATION AND OPEN RECORDS REQUESTS. (a) Regardless of any other provision of this subtitle or rules adopted under it, a local government record the subject matter of which is known by the custodian to be in litigation may not be destroyed until the litigation is settled. (b) Regardless of any other provision of this subtitle or rules adopted under it, a local government record subject to a request under Chapter 552, Government Code, may not be destroyed until the request is resolved. Added by Acts 1989, 71st Leg., ch. 1248, Sec. 1, eff. Sept. 1, 1989. Amended by Acts 1995, 74th Leg., ch. 76, Sec. 5.95(90), eff. Sept. 1, 1995.",
     "40a3471e13ada9f7bbfc0f629a748a7444568626184fb67675dc5099ace2e65b": "Art. 42.014. FINDING THAT OFFENSE WAS COMMITTED BECAUSE OF BIAS OR PREJUDICE. (a) In the trial of an offense under Title 5, Penal Code, or Section 28.02, 28.03, 28.08, or 42.0601, Penal Code, the judge shall make an affirmative finding of fact and enter the affirmative finding in the judgment of the case if at the guilt or innocence phase of the trial, the judge or the jury, whichever is the trier of fact, determines beyond a reasonable doubt that the defendant intentionally selected the person against whom the offense was committed, or intentionally selected the person's property that was damaged or affected as a result of the offense, because of the defendant's bias or prejudice against a group identified by race, color, disability, religion, national origin or ancestry, age, gender, or sexual preference or by status as a peace officer or judge. (b) The sentencing judge may, as a condition of punishment, require attendance in an educational program to further tolerance and acceptance of others. (c) In this article, \"sexual preference\" has the following meaning only: a preference for heterosexuality, homosexuality, or bisexuality. Added by Acts 1993, 73rd Leg., ch. 987, Sec. 5, eff. Sept. 1, 1993. Amended by Acts 1995, 74th Leg., ch. 318, Sec. 50, eff. Sept. 1, 1995; Acts 2001, 77th Leg., ch. 85, Sec. 1.02, eff. Sept. 1, 2001. Amended by: Acts 2017, 85th Leg., R.S., Ch. 440 (H.B. 2908), Sec. 1, eff. September 1, 2017. Acts 2021, 87th Leg., R.S., Ch. 945 (S.B. 1056), Sec. 3, eff. September 1, 2021.",
+    "4133b92730e6ca5800b46638abbb2a56d134fce0bce28a9de23fc2a952f2f554": "Sec. 32.56. UNLAWFUL CONDUCT INVOLVING MAIL RECEPTACLE KEY OR LOCK. (a) In this section: (1) \"Mail\" has the meaning assigned by Section 31.20. (2) \"Postal service\" means: (A) the United States Postal Service or a contractor of the United States Postal Service; or (B) any commercial courier that delivers mail. (b) A person commits an offense if, with the intent to harm or defraud another or to deprive another of that person's property, the person obtains, possesses, duplicates, transfers, or uses a key or lock adopted by a postal service for any box or other authorized receptacle for the deposit or delivery of mail. (c) An offense under this section is a felony of the third degree, except that the offense is a felony of the second degree if it is shown on the trial of the offense that the actor has been previously convicted of an offense under this section.",
     "414fda5f42580b2044e7ba0eede6bbf4117933655ec12ec0d558f1c858ca19a9": "Art. 7B.006. WARNING ON PROTECTIVE ORDER. (a) Each protective order issued under this subchapter, including a temporary ex parte order, must contain the following prominently displayed statements in boldfaced type, in capital letters, or underlined: \"A PERSON WHO VIOLATES THIS ORDER MAY BE PUNISHED FOR CONTEMPT OF COURT BY A FINE OF AS MUCH AS $500 OR BY CONFINEMENT IN JAIL FOR AS LONG AS SIX MONTHS, OR BOTH.\" \"NO PERSON, INCLUDING A PERSON WHO IS PROTECTED BY THIS ORDER, MAY GIVE PERMISSION TO ANYONE TO IGNORE OR VIOLATE ANY PROVISION OF THIS ORDER. DURING THE TIME IN WHICH THIS ORDER IS VALID, EVERY PROVISION OF THIS ORDER IS IN FULL FORCE AND EFFECT UNLESS A COURT CHANGES THE ORDER.\" \"IT IS UNLAWFUL FOR ANY PERSON, OTHER THAN A PEACE OFFICER, AS DEFINED BY SECTION 1.07, PENAL CODE, ACTIVELY ENGAGED IN EMPLOYMENT AS A SWORN, FULL-TIME PAID EMPLOYEE OF A STATE AGENCY OR POLITICAL SUBDIVISION, WHO IS SUBJECT TO A PROTECTIVE ORDER TO POSSESS A FIREARM OR AMMUNITION.\" (b) Each protective order issued under this subchapter, except for a temporary ex parte order, must contain the following prominently displayed statement in boldfaced type, in capital letters, or underlined: \"A VIOLATION OF THIS ORDER BY COMMISSION OF AN ACT PROHIBITED BY THE ORDER MAY BE PUNISHABLE BY A FINE OF AS MUCH AS $4,000 OR BY CONFINEMENT IN JAIL FOR AS LONG AS ONE YEAR, OR BOTH. AN ACT THAT RESULTS IN A SEPARATE OFFENSE MAY BE PROSECUTED AS A SEPARATE OFFENSE IN ADDITION TO A VIOLATION OF THIS ORDER.\" Added by Acts 2019, 86th Leg., R.S., Ch. 469 (H.B. 4173), Sec. 1.02, eff. January 1, 2021.",
     "41a5a05f03b008fea03d702a3ef58f51c63b5d8377e9bde8d040c542b4941b31": "Sec. 129A.001. DEFINITION. In this chapter, \"cyberbullying\" has the meaning assigned by Section 37.0832(a), Education Code. Added by Acts 2017, 85th Leg., R.S., Ch. 522 (S.B. 179), Sec. 11, eff. September 1, 2017.",
     "41b0dce7867417c86cba78b80c2f4c70bfd7dd2577b07023f8b96aea6eb3030d": "Sec. 30.03. BURGLARY OF COIN-OPERATED OR COIN COLLECTION MACHINES. (a) A person commits an offense if, without the effective consent of the owner, he breaks or enters into any coin-operated machine, coin collection machine, or other coin-operated or coin collection receptacle, contrivance, apparatus, or equipment used for the purpose of providing lawful amusement, sales of goods, services, or other valuable things, or telecommunications with intent to obtain property or services. (b) For purposes of this section, \"entry\" includes every kind of entry except one made with the effective consent of the owner. (c) An offense under this section is a Class A misdemeanor. Acts 1973, 63rd Leg., p. 883, ch. 399, Sec. 1, eff. Jan. 1, 1974. Amended by Acts 1987, 70th Leg., ch. 62, Sec. 1, eff. Sept. 1, 1987; Acts 1993, 73rd Leg., ch. 900, Sec. 1.01, eff. Sept. 1, 1994.",

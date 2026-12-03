@@ -2,7 +2,7 @@
 export interface TexasEnactmentIdentity {
   year: number;
   legislature: number;
-  session: "R.S.";
+  session: string;
   chapter: number;
   bill: string;
   section: number;

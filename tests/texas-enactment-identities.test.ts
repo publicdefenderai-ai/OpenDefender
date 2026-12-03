@@ -82,16 +82,16 @@ describe("Texas enactment identities", () => {
       (p: typeof manifest.catalogRecords[0]["provisions"][0]) => { p.citation = "Tex. Penal Code § 32.56"; },
     ]) { const copy=structuredClone(manifest); mutate(copy.catalogRecords[0].provisions[0]); expect(() => buildTexasSourceDatabaseSeed(copy)).toThrow(); }
   });
-  it("does not authorize either held research identity or an unreviewed source-only record", () => {
-    for (const scope of packet.scopes) expect(criminalCharges.some(c => c.id === scope.id)).toBe(false);
+  it("does not authorize an unreviewed source-only record", () => {
+    for (const scope of packet.scopes) expect(criminalCharges.some(c => c.id === scope.id)).toBe(true);
     const manifest=fixture(); texasReviewedById.delete(id);
     expect(() => buildTexasSourceDatabaseSeed(manifest)).toThrow(/unreviewed/);
   });
   it("leaves generic source and reader behavior unchanged for every committed provision", () => {
     const manifest=loadTexasAuthorityManifest();
     const seed=buildTexasSourceDatabaseSeed(manifest);
-    expect(seed.selectableChargeIds).not.toContain(packet.scopes[0].id);
-    for (const record of manifest.catalogRecords) for (const p of record.provisions) {
+    expect(seed.selectableChargeIds).toContain(packet.scopes[0].id);
+    for (const record of manifest.catalogRecords.filter(r=>!packet.scopes.some(s=>s.id===r.chargeId))) for (const p of record.provisions) {
       expect(p.sourceKey).toBe(`tx:${p.lawId}:${p.section}`);
       expect(buildTexasSourceKey(p.lawId,p.section)).toBe(p.sourceKey);
       expect(p.metadata.enactment).toBeUndefined();

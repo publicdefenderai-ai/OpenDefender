@@ -126,9 +126,9 @@ All four mischief subdivisions and seven trespass subdivisions remain represente
 
 This is preparation for a later tested product integration. API comparison, applicable dates, remaining judicial/application questions, language review, exact reselection behavior and all actual selector/saved-screen/print/PDF paths remain required. The full inventory now contains 118 mappings, 13 consequence statements and 35 recorded held applications; the preview's four records are not a revised statewide target.
 
-Preparation began December2,2026 Pacific on main `e06b8d1797417497f38e8e3ae2f00bf47eab08cd`. At the original preview revision, 92 statutory versions and merged qualification artifacts were reused without reacquisition. No new offense mappings or resolved legal holds are claimed. Ready-for-review is recorded by the draft PR; integration and live verification have not occurred.
+Preparation began December 2, 2026 Pacific on main `e06b8d1797417497f38e8e3ae2f00bf47eab08cd`. At the original preview revision, 92 statutory versions and merged qualification artifacts were reused without reacquisition. No new offense mappings or resolved legal holds are claimed. Ready-for-review is recorded by the draft PR; integration and live verification have not occurred.
 
-Preview verification:19 focused tests across three files passed; typecheck passed. Applicable chronology statements are included as exact text/evidence, not merely statement IDs, and appear in the HTML with fallback labels where untranslated. Tests also require nonempty text in every language, retain every subdivision and hold, reject changed citations and injected imperative arrays, and escape HTML content. No live browser route, production source comparison, receipt or database operation was exercised.
+Preview verification: 19 focused tests across three files passed; typecheck passed. Applicable chronology statements are included as exact text/evidence, not merely statement IDs, and appear in the HTML with fallback labels where untranslated. Tests also require nonempty text in every language, retain every subdivision and hold, reject changed citations and injected imperative arrays, and escape HTML content. No live browser route, production source comparison, receipt or database operation was exercised.
 
 
 ## Healthcare-assault follow-ups
