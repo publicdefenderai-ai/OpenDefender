@@ -30,4 +30,4 @@ npm run check
 
 The focused tests independently assert the grade matrix, source hashes/spans, prior-record digest, military alternative, source-origin metadata, per-key consumer restrictions and fail-closed tamper behavior. Authority eligibility/provenance tests execute the service using mocked query results and inspect scoped SQL; they are not disposable-PostgreSQL integration evidence. Browser checks use the complete paginated fixture catalog and preserve exact saved identity requirements.
 
-This package does not run an import, change production, activate or renew a receipt, or publish a release. It is stacked on PR 360; merge that prerequisite before retargeting this draft to main.
+This package does not run an import, change production, activate or renew a receipt, or publish a release. It includes the pending PR 360 prerequisite and targets main to exclude already merged work from the displayed diff. Merge PR 360 first; the separate new content commit contains only this 15-scope family and its dependencies.
