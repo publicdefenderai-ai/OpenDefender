@@ -220,7 +220,7 @@ export default function RightToCounsel() {
                   <CardContent className="space-y-3 text-sm">
                     <div>
                       <p className="font-semibold text-foreground mb-1">When it applies:</p>
-                      <p className="text-muted-foreground">Once formal criminal proceedings begin — meaning after arrest <strong>and</strong> the filing of formal charges (indictment, information, or arraignment). Not before.</p>
+                      <p className="text-muted-foreground">When formal criminal proceedings begin, including an initial judicial appearance where the accusation is explained and liberty is restricted. This can occur before indictment or formal arraignment; arrest alone is not the trigger.</p>
                     </div>
                     <div>
                       <p className="font-semibold text-foreground mb-1">What "kicks in" means:</p>
@@ -241,7 +241,7 @@ export default function RightToCounsel() {
               <Alert className="border-slate-300 dark:border-slate-700">
                 <AlertTriangle className="h-4 w-4" />
                 <AlertDescription className="text-sm">
-                  <strong>The critical gap:</strong> Between arrest and formal charges, only the 5th Amendment applies. You have the right to remain silent and to refuse questioning, but the 6th Amendment's broader protections haven't begun yet. This is why invoking your right to counsel immediately upon arrest is essential.
+                  <strong>Different protections:</strong> Miranda safeguards concern custodial questioning. The Sixth Amendment right concerns formal criminal proceedings and can attach at an initial judicial appearance before indictment or formal arraignment. Arrest and booking labels alone do not determine which protections apply. Attachment does not mean a lawyer is immediately present. Appointment must occur in time for adequate representation at critical stages.
                 </AlertDescription>
               </Alert>
             </SectionPanel>
