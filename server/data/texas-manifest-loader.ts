@@ -21,7 +21,7 @@ export function loadTexasAuthorityManifest(
   };
   if (
     raw.jurisdiction !== "TX" ||
-    raw.source !== "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)" ||
+    (raw.source !== "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)" && raw.source !== "Official Texas statutes and enrolled Acts; incorporated U.S. Code definitions from OLRC") ||
     !Array.isArray(raw.catalogRecords)
   ) {
     throw new Error("The committed Texas manifest has an invalid authority header");

@@ -1,0 +1,60 @@
+[
+  {
+    "code": "USC47",
+    "section": "230",
+    "title": "Protection for private blocking and screening of offensive material",
+    "sourceUrl": "https://uscode.house.gov/us/usc/119-149/t47/s230/",
+    "effectiveDateStart": null,
+    "textSha256": "da15416366cc70c58d16330f9a40623d8ca5d76874fe64009992682107c10d52",
+    "key": "usc47-230",
+    "jurisdiction": "US",
+    "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "currentThrough": "Public Law 119-149 (November 23, 2026)",
+    "currentThroughDate": "2026-11-23",
+    "enactment": null,
+    "fullTextSha256": null,
+    "start": null,
+    "end": null
+  },
+  {
+    "code": "USC47",
+    "section": "153",
+    "title": "Definitions",
+    "sourceUrl": "https://uscode.house.gov/us/usc/119-149/t47/s153/",
+    "effectiveDateStart": null,
+    "textSha256": "f515b13a5ebac48187235db29d23468171b39c09655c17043e1877b228de4212",
+    "key": "usc47-153",
+    "jurisdiction": "US",
+    "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "currentThrough": "Public Law 119-149 (November 23, 2026)",
+    "currentThroughDate": "2026-11-23",
+    "enactment": null,
+    "fullTextSha256": null,
+    "start": null,
+    "end": null
+  },
+  {
+    "code": "CP",
+    "section": "100B.001",
+    "title": "DEFINITIONS.",
+    "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02373F.htm",
+    "effectiveDateStart": "September 1, 2025",
+    "textSha256": "0b424dff408ca9f93911e30ea089961862e02277dda204d82bcd73579f54649e",
+    "key": "sb2373-definitions",
+    "jurisdiction": "TX",
+    "publisher": "Texas Legislature",
+    "currentThrough": null,
+    "currentThroughDate": null,
+    "enactment": {
+      "year": 2025,
+      "legislature": 89,
+      "session": "R.S.",
+      "chapter": 1154,
+      "bill": "S.B. 2373",
+      "section": 1
+    },
+    "fullTextSha256": "be4106580877901e72f8a9f2f3a410f93408b4332c6e976e5fe44094eac257e8",
+    "start": 547,
+    "end": 1335
+  }
+]

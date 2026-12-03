@@ -25,7 +25,7 @@ it('replays every method and grade, rejects changed evidence and requires exact 
 });
 it('preserves all 900 prior records, metadata and 79 holds exactly',()=>{
  const m=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'))) as any;
- const prior={...m,catalogRecords:m.catalogRecords.slice(0,900)};
+ const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.slice(0,900)};
  expect(prior.catalogRecords).toHaveLength(900);expect(new Set(prior.catalogRecords.map((r:any)=>r.chargeId)).size).toBe(900);
  expect(hash(JSON.stringify(prior))).toBe('b48bc68f83509ce71ba6724d33b44c86e89613bd133f928d965587abb1bc40fe');
  const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);

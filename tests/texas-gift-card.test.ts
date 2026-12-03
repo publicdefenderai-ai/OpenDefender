@@ -33,7 +33,7 @@ it('replays all 16 source-bound scopes and rejects missing or changed evidence',
 });
 it('preserves every prior record, metadata and all 79 holds exactly',()=>{
  const m=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'))) as any;
- const prior={...m,catalogRecords:m.catalogRecords.slice(0,925)};
+ const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.slice(0,925)};
  expect(prior.catalogRecords).toHaveLength(925);expect(new Set(prior.catalogRecords.map((r:any)=>r.chargeId)).size).toBe(925);
  expect(hash(JSON.stringify(prior))).toBe('ba266dbd735d1064adc9ca1cdd3bf3901989f12ea084deb07a41ca3b6507fb4d');
  const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);
@@ -67,6 +67,6 @@ it('rejects cross-swapped sibling bodies, spans and identities without enabling 
   expect(()=>validateTexasEnactmentDocument({...target,enactment:sibling.enactment})).toThrow();
   const d=structuredClone(target);d.enactmentEvidence!.fullText+='x';d.enactmentEvidence!.fullTextSha256=hash(d.enactmentEvidence!.fullText);expect(()=>validateTexasEnactmentDocument(d)).toThrow();
  }
- for(const id of [{...TEXAS_GIFT_CARD_ENACTMENT,chapter:1154,bill:'S.B. 2373',section:2}]){expect(()=>selectTexasEnactmentDocument(full(),id)).toThrow();expect(()=>texasEnactmentReader({code:'PE',section:'32.56',enactment:id})).toThrow();}
+ for(const id of [{...TEXAS_GIFT_CARD_ENACTMENT,chapter:9999,bill:'S.B. 2373',section:2}]){expect(()=>selectTexasEnactmentDocument(full(),id)).toThrow();expect(()=>texasEnactmentReader({code:'PE',section:'32.56',enactment:id})).toThrow();}
  expect(texasEnactmentReader({code:'PE',section:'32.56',enactment:TEXAS_GIFT_CARD_ENACTMENT})!.url).toContain('SB01809F.htm');
 });

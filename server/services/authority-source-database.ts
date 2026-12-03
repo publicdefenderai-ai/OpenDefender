@@ -1,3 +1,6 @@
+import { texasEnactmentReader } from "../../shared/texas-enactment-identity";
+import { authoritySnapshotScope, authoritySourceScope, isTexasFederalBinding } from "../data/texas-incorporated-scope";
+import { texasReviewedSourceKey, texasIncorporatedCitation } from "../../shared/texas-incorporated-sources";
 import { texasHeldDeliveryIds, texasHeldCarryId, texasReviewedById, texasReviewedRecords, texasReviewedCitation } from "@shared/texas-reviewed";
 import { texasReviewedSnapshotHashes } from "../data/texas-reviewed-hashes";
 import { OHIO_ODOMETER_FRAUD_SOURCES, isOhioOdometerFraudSourceFresh } from "../data/ohio-odometer-fraud-source";
@@ -505,8 +508,8 @@ export async function getCurrentAuthoritySelectableChargeIds(
       const required = expected.get(row.id);
       if (!required) continue;
       for (const ref of row.references) {
-        required.add(linkKey(row.id, `tx:${ref.code}:${ref.section}`, ref.supportRole,
-          texasReviewedCitation({ ...ref, subdivision: null }), ref.subdivision));
+        required.add(linkKey(row.id, texasReviewedSourceKey(ref), ref.supportRole,
+          texasIncorporatedCitation(ref) ?? texasEnactmentReader(ref)?.label ?? texasReviewedCitation({ ...ref, subdivision: null }), ref.subdivision));
       }
     }
   }
@@ -549,11 +552,12 @@ export async function getCurrentAuthoritySelectableChargeIds(
     .innerJoin(statuteSources, eq(statuteSourceSnapshots.sourceId, statuteSources.id))
     .where(and(
       eq(statuteChargeLinks.isCurrent, true),
-      eq(statuteSourceSnapshots.jurisdiction, jurisdiction),
+      authoritySnapshotScope(jurisdiction, true),
       eq(statuteSourceSnapshots.status, "current"),
     ));
   const actual = new Map<string, Set<string>>();
   for (const link of currentLinks) {
+    if (link.sourceKey.startsWith("tx:incorporated:") && (jurisdiction !== "TX" || !isTexasFederalBinding(link.chargeId,link.sourceKey))) continue;
     if (jurisdiction === "TX" && texasReviewedById.has(link.chargeId)
         && link.contentHash !== texasReviewedSnapshotHashes[link.sourceKey]) continue;
     const values = actual.get(link.chargeId) ?? new Set<string>();
@@ -858,7 +862,7 @@ export async function seedAuthoritySourceDatabase(
           .innerJoin(statuteSources, eq(statuteSourceSnapshots.sourceId, statuteSources.id))
           .where(and(
             eq(statuteChargeLinks.isCurrent, true),
-            eq(statuteSourceSnapshots.jurisdiction, seed.jurisdiction),
+            authoritySnapshotScope(seed.jurisdiction, true),
             inArray(statuteChargeLinks.chargeId, manifestChargeIds),
           ));
         const staleIds = existing.filter((link) => !desiredLinks.has(
@@ -940,19 +944,19 @@ export async function getAuthoritySourceDatabaseStatus(jurisdiction: string) {
   const [sourceCount, snapshotCount, currentSnapshotCount, pendingReviewCount, linkedChargeCount, lastRun] =
     await Promise.all([
       db.select({ count: sql<number>`count(*)` }).from(statuteSources)
-        .where(eq(statuteSources.jurisdiction, jurisdiction)),
+        .where(authoritySourceScope(jurisdiction)),
       db.select({ count: sql<number>`count(*)` }).from(statuteSourceSnapshots)
-        .where(eq(statuteSourceSnapshots.jurisdiction, jurisdiction)),
+        .where(authoritySnapshotScope(jurisdiction)),
       db.select({ count: sql<number>`count(*)` }).from(statuteSourceSnapshots)
-        .where(and(eq(statuteSourceSnapshots.jurisdiction, jurisdiction),
+        .where(and(authoritySnapshotScope(jurisdiction),
           eq(statuteSourceSnapshots.status, "current"))),
       db.select({ count: sql<number>`count(*)` }).from(statuteSourceSnapshots)
-        .where(and(eq(statuteSourceSnapshots.jurisdiction, jurisdiction),
+        .where(and(authoritySnapshotScope(jurisdiction),
           eq(statuteSourceSnapshots.requiresReview, true))),
       db.select({ count: sql<number>`count(distinct ${statuteChargeLinks.chargeId})` })
         .from(statuteChargeLinks)
         .innerJoin(statuteSourceSnapshots, eq(statuteChargeLinks.snapshotId, statuteSourceSnapshots.id))
-        .where(and(eq(statuteSourceSnapshots.jurisdiction, jurisdiction),
+        .where(and(authoritySnapshotScope(jurisdiction, true),
           eq(statuteChargeLinks.isCurrent, true))),
       db.select({
         id: statuteIngestionRuns.id,
@@ -1019,7 +1023,7 @@ export async function getPendingAuthoritySourceSnapshots(
   }).from(statuteSourceSnapshots)
     .innerJoin(statuteSources, eq(statuteSourceSnapshots.sourceId, statuteSources.id))
     .where(and(
-      eq(statuteSourceSnapshots.jurisdiction, jurisdiction),
+      authoritySnapshotScope(jurisdiction),
       eq(statuteSourceSnapshots.status, "pending_review"),
       eq(statuteSourceSnapshots.requiresReview, true),
     ))
@@ -1044,7 +1048,7 @@ export async function getPendingAuthoritySourceSnapshots(
       effectiveDateEnd: statuteSourceSnapshots.effectiveDateEnd,
       status: statuteSourceSnapshots.status,
     }).from(statuteSourceSnapshots).where(and(
-      eq(statuteSourceSnapshots.jurisdiction, jurisdiction),
+      authoritySnapshotScope(jurisdiction),
       inArray(statuteSourceSnapshots.id, predecessorIds),
     ));
   const predecessorById = new Map(predecessors.map((predecessor) => [predecessor.id, predecessor]));
@@ -1136,7 +1140,7 @@ export async function reviewAuthoritySourceSnapshot(
       .innerJoin(statuteSources, eq(statuteSourceSnapshots.sourceId, statuteSources.id))
       .where(and(
         eq(statuteSourceSnapshots.id, input.snapshotId),
-        eq(statuteSourceSnapshots.jurisdiction, input.jurisdiction),
+        authoritySnapshotScope(input.jurisdiction),
       )).limit(1);
 
     if (!pending) {
@@ -1392,7 +1396,7 @@ export async function getAuthorityChargeProvenance(
     .where(and(
       eq(statuteChargeLinks.chargeId, chargeId),
       eq(statuteChargeLinks.isCurrent, true),
-      eq(statuteSourceSnapshots.jurisdiction, jurisdiction),
+      authoritySnapshotScope(jurisdiction, true),
       eq(statuteSourceSnapshots.status, "current"),
     ));
   // SQL row order does not identify the offense: definitions also have the
@@ -1400,7 +1404,7 @@ export async function getAuthorityChargeProvenance(
   const expectedCitation = jurisdiction === "OH"
     ? OHIO_CHAPTER_2903_PILOT_CHARGES.find(charge => charge.id === chargeId)?.statuteCitations?.[0]
     : jurisdiction === "TX" && texasReviewedById.has(chargeId)
-      ? texasReviewedCitation({ ...texasReviewedById.get(chargeId)!.references[0], subdivision: null }) : undefined;
+      ? (()=> { const ref=texasReviewedById.get(chargeId)!.references[0]; return texasIncorporatedCitation(ref) ?? texasEnactmentReader(ref)?.label ?? texasReviewedCitation({ ...ref, subdivision: null }); })() : undefined;
   const primary = selectPrimaryAuthoritySource(rows, expectedCitation);
   if (!primary) return null;
   return {

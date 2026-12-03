@@ -1,3 +1,5 @@
+import mediaPhishing from "./texas-media-phishing.json";
+import { texasIncorporatedCitation } from "./texas-incorporated-sources";
 import realProperty from "./texas-real-property.json";
 import giftCard from "./texas-gift-card.json";
 import documentWriting from "./texas-document-writing.json";
@@ -53,6 +55,8 @@ export { texasDwiUrl as texasReviewedUrl } from "./texas-dwi";
 const labels: Record<string, string> = { ED: "Educ.", BC: "Bus. & Com.", LG: "Loc. Gov’t", PW: "Parks & Wild.", CP: "Civ. Prac. & Rem.", TX: "Tax", FI: "Fin.", UT: "Util.", OC: "Occ.", GV: "Gov’t", IN: "Ins.", HS: "Health & Safety", HR: "Hum. Res.", PE: "Penal", TN: "Transp.", FA: "Fam.", AL: "Alco. Bev." };
 
 export function texasReviewedCitation(ref: { code: string; section: string; subdivision?: string | null; enactment?: TexasEnactmentIdentity }) {
+  const incorporated = texasIncorporatedCitation(ref);
+  if (incorporated) return `${incorporated}${ref.subdivision ?? ""}`;
   const reader = texasEnactmentReader(ref);
   if (reader) return `${reader.label}; subdivision ${ref.subdivision ?? "whole section"}`;
   if (ref.code === "CR") return `Tex. Code Crim. Proc. art. ${ref.section}${ref.subdivision ?? ""}`;
@@ -61,6 +65,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...mediaPhishing,
   ...realProperty,
   ...giftCard,
   ...documentWriting,
