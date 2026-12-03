@@ -12,7 +12,7 @@ export const hash=t=>createHash('sha256').update(t).digest('hex');
 export const normalize=t=>t.replace(/\s+/gu,' ').trim();
 const keys=['heldAlternatives','heldApplications'];
 const maxBytes=2_000_000;
-function identity(sourceKey){const m=/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT|EDN|MHY|SOS|PBG|CVP):([0-9]+(?:\.[0-9]+|-[A-Z]+)?)$/.exec(sourceKey);if(!m)throw Error('Unsupported exact NY statute identity');return {lawId:m[1],section:m[2]};}
+function identity(sourceKey){const m=/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT|EDN|MHY|SOS|PBG|CVP|GMU):([0-9]+(?:\.[0-9]+|-[A-Z]+)?)$/.exec(sourceKey);if(!m)throw Error('Unsupported exact NY statute identity');return {lawId:m[1],section:m[2]};}
 export function makeInventory(packets){
  const bySource=new Map(),records=[],consequences=[],holds=[],addresses=[];
  for(const {name,packet,sources,packetHash,sourcesHash}of packets){
