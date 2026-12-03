@@ -108,3 +108,24 @@ This integration is stacked on the property ownership prerequisite (#341); that 
 Preparation began December 1, 2026 Pacific. Review-ready time is recorded by the draft PR; subsequent review, integration and live dates are not yet known. Reuse: all 92 distinct source versions already exist in the parent inventory; five previously prepared qualification profiles are integrated without reacquisition. No new independent offense mapping is claimed.
 
 Validation for this integration: 35 tests across four files passed; typecheck passed. Both full and bounded offline inventories completed. Tests independently enumerate all four mischief and seven trespass subdivisions, retain the separate camp applications and railroad hold, preserve the qualified burden/inference language and narrow chronology, and reject missing or replaced statute versions and shifted evidence spans. No API key or live source comparison was used, and no browser or production verification is claimed.
+
+## Withheld property presentation rehearsal
+
+The candidate-only compiler assembles the four existing property identities into concrete presentation fields rather than another readiness summary. It replays the full collector and original first-pass candidate, then combines exact proposed citations, conduct and ordinary penalty text, informational replacements, subdivision-specific instruction qualifications, ownership qualifications, and unchanged holds. It has no runtime import, database access or receipt writer.
+
+```sh
+node scripts/data-review/new-york-property-preview/review.mjs --json > /tmp/ny-property-preview.json
+node scripts/data-review/new-york-property-preview/review.mjs --html > /tmp/ny-property-preview.html
+```
+
+Both modes write only standard output. The HTML is a local research preview, not a site route; every identity is expressly withheld from runtime use. `validate(packet)` rejects any deviation from freshly replayed candidate inputs. A rendered preview or successful validation is not publication approval, source freshness or API verification.
+
+Each language has a title, conduct, ordinary penalty, replacement informational items and separate subdivision/ownership qualifications. Missing translations are honestly marked English fallbacks; existing Spanish/Chinese candidate translations remain drafts. School/camp text is not represented as translated merely because surrounding copy is translated. The preview never imports legacy `urgentActions`, never appends candidate text to them, and proposes §140.10 for the trespass identity without activating that correction or affirming any saved selection.
+
+All four mischief subdivisions and seven trespass subdivisions remain represented. The two camp applications stay distinct from school applications and retain their instruction/regulatory holds. The railroad-purpose gloss remains held. The ownership definition does not remove the separate no-right/reasonable-ground requirements. Ordinary penalties are not a determination of special sentencing, including the unresolved duplicate-number deed prior-conviction application. Nothing removes that issue from statewide scope.
+
+This is preparation for a later tested product integration. API comparison, applicable dates, remaining judicial/application questions, language review, exact reselection behavior and all actual selector/saved-screen/print/PDF paths remain required. The full inventory still contains 115 mappings, 13 consequence statements and 35 recorded held applications; the preview's four records are not a revised statewide target.
+
+Preparation began December 2, 2026 Pacific on main `e06b8d1797417497f38e8e3ae2f00bf47eab08cd`. Existing 92 statutory versions and merged qualification artifacts are reused without reacquisition. No new offense mappings or resolved legal holds are claimed. Ready-for-review is recorded by the draft PR; integration and live verification have not occurred.
+
+Preview verification: 19 focused tests across three files passed; typecheck passed. Applicable chronology statements are included as exact text/evidence, not merely statement IDs, and appear in the HTML with fallback labels where untranslated. Tests also require nonempty text in every language, retain every subdivision and hold, reject changed citations and injected imperative arrays, and escape HTML content. No live browser route, production source comparison, receipt or database operation was exercised.
