@@ -1,3 +1,4 @@
+import { parseOlrcCurrentThrough } from "./texas-incorporated-document";
 import { texasIncorporatedSource, texasIncorporatedCitation, texasReviewedSourceKey } from "../../shared/texas-incorporated-sources";
 import { validateTexasIncorporatedDocument, type TexasIncorporatedEvidence } from "./texas-incorporated-document";
 import { texasEvidenceKey, texasEnactmentReader, type TexasEnactmentIdentity } from "../../shared/texas-enactment-identity";
@@ -246,7 +247,7 @@ export function provisionFromDocument(
       elements: { basis: "verbatim_official_text", source: incorporated ? (incorporated.jurisdiction === "US" ? "olrc_html" : "enrolled_bill_html") : "tcss_html" },
       grading: { basis: "verbatim_official_text", source: incorporated ? (incorporated.jurisdiction === "US" ? "olrc_html" : "enrolled_bill_html") : "tcss_html" },
       penalty: { basis: "verbatim_official_text", source: incorporated ? (incorporated.jurisdiction === "US" ? "olrc_html" : "enrolled_bill_html") : "tcss_html" },
-      currentnessEvidence: incorporated?.jurisdiction === "US" ? { currentThrough: incorporated.currentThrough, currentThroughDate: incorporated.currentThroughDate } : { effectiveDateStart: document.effectiveDateStart },
+      currentnessEvidence: incorporated?.jurisdiction === "US" ? { currentThrough: document.incorporatedEvidence!.currentThrough, currentThroughDate: parseOlrcCurrentThrough(document.incorporatedEvidence!.currentThrough!).date } : { effectiveDateStart: document.effectiveDateStart },
       attorneyReview: "pending",
       fingerprint: referenceHash({
         sourceKey,
@@ -458,7 +459,7 @@ export function buildTexasSourceDatabaseSeed(
           lastCheckedAt: provision.retrievedAt,
           metadata: {
             source: incorporated?.publisher ?? "Texas Legislative Council TCSS static HTML",
-            ...(incorporated ? { incorporatedSource: incorporated.key, currentThrough: incorporated.currentThrough } : {}),
+            ...(incorporated ? { incorporatedSource: incorporated.key, currentThrough: (provision.metadata.incorporatedEvidence as TexasIncorporatedEvidence).currentThrough } : {}),
             code: provision.lawId,
             section: provision.section,
             ...(provision.metadata.enactment === undefined ? {} : { enactment: provision.metadata.enactment }),
