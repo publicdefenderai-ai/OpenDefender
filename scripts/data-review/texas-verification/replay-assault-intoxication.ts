@@ -1,3 +1,5 @@
+import documentWritingRows from "../../../shared/texas-document-writing.json";
+import documentWritingEvidence from "../output/texas-document-writing-evidence.json";
 import vulnerableFinancialRows from "../../../shared/texas-vulnerable-financial.json";
 import vulnerableFinancialEvidence from "../output/texas-vulnerable-financial-evidence.json";
 import mailKeyRows from "../../../shared/texas-mail-key.json";
@@ -109,6 +111,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["document-writing", {rows:documentWritingRows,evidence:Object.entries(documentWritingEvidence)}],
   ["vulnerable-financial", {rows:vulnerableFinancialRows,evidence:Object.entries(vulnerableFinancialEvidence)}],
   ["mail-key", { rows: mailKeyRows, evidence: Object.entries(mailKeyEvidence) }],
   ["commitment-custody", { rows: commitmentCustodyRows, evidence: Object.entries(commitmentCustodyEvidence) }],
