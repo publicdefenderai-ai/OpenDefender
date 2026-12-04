@@ -21,16 +21,21 @@ describe('NY civic-worker applications',()=>{
   for(const r of build().records.filter((r:any)=>r.workerRole==='school-crossing-guard')){expect(r.bindings.find((b:any)=>b.role==='exact_role_and_cross_reference').text.replace(/\s+/g,' ')).toContain('appointed pursuant to section two hundred eight-a');expect(r.bindings.find((b:any)=>b.role==='appointment_and_funding_dependency').sourceKey).toBe('ny:GMU:208-A');expect(r.roleQualification).toContain('county police department or police district');expect(r.roleQualification).toContain('charged Penal Law label is school crossing guard');expect(r.roleQualification).toContain('does not make the guard its employee');expect(r.roleQualification).toContain('requires an increase');}
  });
  it('pins actual enacted versions and dates instead of CJI leads or earlier drafts',()=>{
-  const p=build();expect(p.enactments.map((a:any)=>[a.bill,a.chapter,a.signedDate,a.effectiveDate])).toEqual([['2013-s4160a','259','2013-07-31','2014-01-27'],['2013-s122b','196','2014-08-04','2014-11-01'],['2017-s367b','214','2018-08-24','2018-08-24']]);
+  const p=build();expect(p.enactments.map((a:any)=>[a.bill,a.chapter,a.signedDate,a.effectiveDate])).toEqual([['2013-s4160a','259','2013-07-31','2014-01-27'],['2013-s122b','196','2014-08-04','2014-11-01'],['2017-s367b','214','2018-08-24','2018-08-24'],['2007-a6011d','45','2008-04-23','2008-07-22']]);
   expect(p.enactments[0].text).toMatch(/one hundred eightieth day/);expect(p.enactments[1].text).toMatch(/first of November/);expect(p.enactments[2].text).toContain('take effect immediately');
-  expect(p.records.filter((r:any)=>!r.chronology.initial.effectiveDate).map((r:any)=>[r.scope,r.workerRole])).toEqual(['3','11'].flatMap(scope=>roles.slice(2).map(role=>[scope,role])));
+  expect(p.records.filter((r:any)=>!r.chronology.initial.effectiveDate)).toEqual([]);
+  const newlyBound=p.records.filter((r:any)=>r.chronology.initial.enactmentKey==='ny:enactment:2008:45');expect(newlyBound.map((r:any)=>[r.scope,r.workerRole])).toEqual(['3','11'].flatMap(scope=>roles.slice(2).map(role=>[scope,role])));
+  for(const r of newlyBound){expect(r.chronology.initial.effectiveDate).toBe('2008-07-22');const b=r.chronology.initialEnactmentBinding;expect(b.scope).toBe(r.scope);expect(b.text.replace(/\s+/g,' ')).toContain(r.roleLabel);expect(p.enactments[3].text.slice(b.start,b.end)).toBe(b.text);}
+  expect(p.enactments[3].text).toMatch(/ninetieth day/);expect(p.enactments[3].signatureRowHtml).toContain('04/23/2008');expect(p.enactments[3].signatureRowHtml).toContain('signed chap.45');expect(new Date(Date.parse('2008-04-23T00:00:00Z')+90*86400000).toISOString().slice(0,10)).toBe('2008-07-22');
   for(const r of p.records.filter((r:any)=>r.workerRole==='school-crossing-guard')){expect(r.chronology.initial.effectiveDate).toBe('2014-11-01');expect(r.chronology.appointmentAmendment.effectiveDate).toBe('2018-08-24');}
  });
  it('rejects coordinated evidence changes, altered dates and removed application qualifications',()=>{
   for(const key of ['ny:GMU:208-A','ny:PEN:120.05','ny:CPL:1.20']){const s=read('candidate-sources.json'),x=s.find((x:any)=>x.sourceKey===key);x.text+=' altered';x.contentSha256=hash(x.text);expect(()=>build(s)).toThrow();}
-  for(let i=0;i<3;i++){const a=read('enactments.json');a[i].text+=' altered';a[i].contentSha256=hash(a[i].text);expect(()=>build(undefined,a)).toThrow('commencement');const b=read('enactments.json');b[i].effectiveDate='2026-12-03';expect(()=>build(undefined,b)).toThrow('commencement');}
+  for(let i=0;i<4;i++){const a=read('enactments.json');a[i].text+=' altered';a[i].contentSha256=hash(a[i].text);expect(()=>build(undefined,a)).toThrow('commencement');const b=read('enactments.json');b[i].effectiveDate='2026-12-03';expect(()=>build(undefined,b)).toThrow('commencement');}
   for(const bill of ['2013-s122','2013-s122a']){const a=read('enactments.json');a[1].bill=bill;expect(()=>build(undefined,a)).toThrow('commencement');}
   const wrongSigning=read('enactments.json');wrongSigning[2].signatureRowHtml=wrongSigning[2].signatureRowHtml.replace('signed chap.214','signed chap.196');wrongSigning[2].signatureRowSha256=hash(wrongSigning[2].signatureRowHtml);expect(()=>build(undefined,wrongSigning)).toThrow('commencement');
+  const wrongOldVersion=read('enactments.json');wrongOldVersion[3].bill='2007-a6011c';expect(()=>build(undefined,wrongOldVersion)).toThrow('commencement');
+  const wrongRole=build();wrongRole.records.find((r:any)=>r.workerRole==='city-marshal').chronology.initialEnactmentBinding.scope='11';expect(()=>validate(wrongRole)).toThrow('candidate changed');
   for(const field of ['roleQualification','summary','instruction','bindings']){const p=build();delete p.records[1][field];expect(()=>validate(p)).toThrow('candidate changed');}
  });
  it('adds one exact GMU identity while preserving all prior holds and partial follow-ups',async()=>{

@@ -16,13 +16,13 @@ For city marshals and traffic-enforcement roles, the exact statutory role, actua
 
 ## Evidence and dates
 
-Sixteen statutory sources are reused unchanged. GMU 208-a is newly acquired from its official Senate page; the collector accepts its exact law code rather than confusing it with another law's section 208-a. Three enacted texts are retained from final bill versions, excluding earlier drafts and memoranda:
+Sixteen statutory sources are reused unchanged. GMU 208-a is newly acquired from its official Senate page; the collector accepts its exact law code rather than confusing it with another law's section 208-a. Four enacted texts are retained from final bill versions, excluding earlier drafts and memoranda:
 
 - 2013 chapter 259, S4160A: signed July 31, 2013; the 180th day is January 27, 2014. Both prosecutor applications bind this initial role amendment.
 - 2014 chapter 196, S122B: signed August 4, 2014; the first November is November 1, 2014. Both school-crossing-guard applications bind it.
 - 2018 chapter 214, S367B: signed August 24, 2018 and effective immediately. This is the funding/appointment-context amendment, not the offense's commencement. Final enacted text and its signing row identify the chapter and date.
 
-The six marshal/traffic applications retain missing primary initial-enactment holds. The CJI's July 22, 2008 chapter 45 date is recorded only as a research lead; bounded official Senate/Assembly retrieval did not provide retainable primary enactment/signing evidence. No third-party version or committee summary substitutes. The current sources and three acts do not supply every historical definition or sentencing version.
+The six marshal/traffic applications now bind final A6011-D, 2008 chapter 45, directly retained from the official Assembly page. Its signing action is April 23, 2008 and section 2 specifies the ninetieth day, July 22, 2008. Each of the three roles independently binds the enacted text for its own subdivision. The direct HTML retrieval succeeded where the earlier web-reader attempt did not. This resolves the initial-enactment acquisition gap, not actual role/duty facts or every intervening historical definition and sentencing version. No third-party text or CJI date substitutes for the retained enacted text and signing row.
 
 Existing official-reader instruction excerpts are reused with their original acquisition metadata: the fact-specific lawful-duty qualification for subdivision 3 and the distinction between transit and other public employees' assigned duties for subdivision 11. Full PDF packaging remains incomplete. Police-specific examples are not generalized into rules for these civic roles.
 
@@ -32,4 +32,4 @@ The full collector now contains 15 packets, 163 research mappings, 13 consequenc
 
 This closes the unmapped current-source civic-role pairs at the research stage. The remaining related role families are police/peace officers, firefighters, sanitation workers/enforcement agents and utility employees, each with separate definitions and duty/application questions. Existing API comparison and language/product integration remain delivery prerequisites; unchanged source acquisition need not be repeated merely because publication has not occurred.
 
-Preparation began December 3, 2026; draft creation records ready-for-review time. Sixteen statutory sources and two instruction excerpts are reused unchanged; one statutory source and three enacted sources are newly retained. Git timestamps are not active work-hour measurements.
+Preparation began December 3, 2026; draft creation records ready-for-review time. Sixteen statutory sources and two instruction excerpts are reused unchanged; one statutory source and three enacted sources were newly retained in the original packet. A fourth enacted source was retained December 4, 2026 for the six initial-commencement follow-ups. Git timestamps are not active work-hour measurements.
