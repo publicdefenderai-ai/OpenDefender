@@ -1,6 +1,6 @@
 # New York civic-worker assault applications
 
-Candidate-only follow-up for ten applications within Penal Law §120.05(3)/(11): prosecutors, school crossing guards, city marshals, traffic-enforcement officers and traffic-enforcement agents, each separately mapped in both subdivisions. This is stacked on PR 359, with main `1379d00e31be482268058d181fdd5f4c17745281` merged into this new branch to inherit the reviewed EMS grammar correction. PR 359's head is unchanged.
+Candidate-only follow-up for ten applications within Penal Law §120.05(3)/(11): prosecutors, school crossing guards, city marshals, traffic-enforcement officers and traffic-enforcement agents, each separately mapped in both subdivisions. PR 359 is merged. This packet now targets main and includes `222b9f915a8dc2be411b67edc99fdaf1e982d922`, preserving the reviewed transit and EMS wording corrections. No pending parent PR is required.
 
 ## Independent applicability
 
