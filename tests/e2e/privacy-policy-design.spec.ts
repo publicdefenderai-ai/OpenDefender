@@ -21,6 +21,10 @@ for (const language of ["en", "es", "zh"] as const) {
       const policy = { en, es, zh }[language].translation.privacyPolicy;
       const supplement = privacySupplementCopy[language];
       const documentCopy = policy.documentSummarizer;
+      const freeTextTerms = {en:'chat messages and other free-text input',es:'mensajes de chat y otros textos ingresados libremente',zh:'聊天消息和其他自由输入的文字'};
+      expect(supplement.inventory.rows[0][1]).toContain(freeTextTerms[language]);
+      await expect(article).toContainText(policy.caseData.memoryOnly.description);
+
       const published = [policy.hero, policy.principles, policy.caseData, documentCopy.title,
         documentCopy.summary, documentCopy.noStorage, documentCopy.summaryNotStored, documentCopy.aiProcessing,
         documentCopy.supportedFiles, policy.technical, policy.rights, policy.changes, policy.contact, supplement];

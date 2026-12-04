@@ -18,3 +18,10 @@ This change aligns the Privacy Policy with the six-hour private-record/session c
 - [Court Forms Online family catalog](https://courtformsonline.org/family): state-specific guided-form options. The secondary link does not transmit form answers or imply nationwide coverage.
 
 Reviewed against these published pages on December 3, 2026. Local validation establishes the branch’s behavior, not the production backend revision or provider-account configuration. Confirm the deployed revision separately before representing these changes as live.
+
+
+## Free-text disclosure correction
+
+The English, Spanish and Chinese inventory explicitly includes chat messages and other free-text input. The policy explains that those fields can contain identifying or sensitive case details and that automated redaction may miss them. Three newly introduced provider-description em dashes were replaced with colons. Retention behavior, provider integration and backend settings are unchanged.
+
+Validation on the corrected branch: typecheck and production build passed; 240 locale tests and all six privacy-page browser scenarios passed. Browser checks cover all three languages, both themes, desktop and narrow widths, and print visibility. The initial browser invocation did not start because the required synthetic admin-token fixture was absent; the completed run supplied that local-only fixture. The corrected branch merges cleanly with current main. This is not production verification.

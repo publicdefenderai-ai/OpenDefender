@@ -31,7 +31,7 @@ export const privacySupplementCopy = {
       subtitle: "What each AI-assisted feature sends and how long processing records may remain",
       headers: ["Feature", "Data sent for AI processing", "OpenDefender retention and limits"],
       rows: [
-        ["Case Roadmap and Chat", "Selected jurisdiction, charges, stage and concerns; common identifiers are redacted where detected", "Temporary case records expire after about six hours; guidance cache about 15 minutes"],
+        ["Case Roadmap and Chat", "Selected jurisdiction, charges, stage and concerns, plus chat messages and other free-text input; common identifiers are redacted where detected", "Temporary case records expire after about six hours; guidance cache about 15 minutes"],
         ["Document Summarizer", "Extracted document text; automated redaction may miss sensitive content", "No permanent public document library; temporary server processing"],
         ["Letter Generator", "Form fields needed to draft the requested letter; automated redaction may miss sensitive content", "No permanent public letter database; temporary processing"],
         ["Mitigation AI Polish", "Populated mitigation fields; common identifiers are redacted where detected", "Core form and export stay in the browser; optional AI Polish sends fields for processing"],
@@ -74,7 +74,7 @@ export const privacySupplementCopy = {
       subtitle: "Qué envía cada función asistida por IA y cuánto tiempo pueden permanecer los registros",
       headers: ["Función", "Datos enviados para procesamiento de IA", "Retención y límites de OpenDefender"],
       rows: [
-        ["Hoja de Ruta y Chat", "Jurisdicción, cargos, etapa y preocupaciones seleccionados; se ocultan identificadores comunes cuando se detectan", "Los registros temporales del caso caducan después de unas seis horas; caché de orientación de unos 15 minutos"],
+        ["Hoja de Ruta y Chat", "Jurisdicción, cargos, etapa y preocupaciones seleccionados, además de mensajes de chat y otros textos ingresados libremente; se ocultan identificadores comunes cuando se detectan", "Los registros temporales del caso caducan después de unas seis horas; caché de orientación de unos 15 minutos"],
         ["Resumidor de Documentos", "Texto extraído del documento; la ocultación automática puede omitir contenido sensible", "Sin biblioteca pública permanente de documentos; procesamiento temporal en el servidor"],
         ["Generador de Cartas", "Campos necesarios para redactar la carta; la ocultación automática puede omitir contenido sensible", "Sin base pública permanente de cartas; procesamiento temporal"],
         ["Pulido con IA de Mitigación", "Campos de mitigación completados; se ocultan identificadores comunes cuando se detectan", "El formulario básico y la exportación permanecen en el navegador; el Pulido con IA opcional envía campos para procesarlos"],
@@ -117,7 +117,7 @@ export const privacySupplementCopy = {
       subtitle: "各 AI 辅助功能发送哪些数据，以及处理记录可能保留多久",
       headers: ["功能", "发送用于 AI 处理的数据", "OpenDefender 的保留期限与限制"],
       rows: [
-        ["案件路线图与聊天", "所选司法辖区、指控、阶段和关注事项；检测到的常见身份信息会被遮盖", "临时案件记录约六小时后失效；指导缓存约15分钟"],
+        ["案件路线图与聊天", "所选司法辖区、指控、阶段和关注事项，以及聊天消息和其他自由输入的文字；检测到的常见身份信息会被遮盖", "临时案件记录约六小时后失效；指导缓存约15分钟"],
         ["文件摘要", "提取的文件文字；自动遮盖可能遗漏敏感内容", "不设永久的公共文件库；在服务器上临时处理"],
         ["信函生成", "起草所需信函的表单字段；自动遮盖可能遗漏敏感内容", "不设永久的公共信函数据库；临时处理"],
         ["减轻情节 AI 润色", "已填写的减轻情节字段；检测到的常见身份信息会被遮盖", "基本表单和导出在浏览器中进行；可选 AI 润色会发送字段进行处理"],

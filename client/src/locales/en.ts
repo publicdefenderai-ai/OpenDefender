@@ -5522,7 +5522,7 @@ export default {
       "summary": "How information is handled depends on the tool. Some tools keep your answers in your browser; AI-assisted tools send information for processing. The distinctions below explain what leaves your device.",
       "memoryOnly": {
         "title": "What is stored — and what is not",
-        "description": "Case inputs and generated guidance are held in temporary server memory rather than a persistent public case database. AI features process the fields or document text needed for the request. Automated redaction is an additional safeguard and may miss sensitive details."
+        "description": "Case inputs and generated guidance are held in temporary server memory rather than a persistent public case database. AI features process the fields or document text needed for the request. Free-text fields and chat messages can contain identifying or sensitive case details. Automated redaction is an additional safeguard and may miss those details."
       },
       "piiRedaction": {
         "title": "Additional safeguard: automated redaction before AI processing",
@@ -5623,7 +5623,7 @@ export default {
         "title": "External Data Sources",
         "description": "Our platform accesses public legal databases and services to provide you with information:",
         "services": {
-          "anthropic": "Anthropic Claude Sonnet 4.6 — used for case guidance, document summaries, the AI Letter Generator, attorney drafting and summarization, and optional Mitigation AI Polish. Automated redaction before AI processing may miss sensitive details. API inputs and outputs are generally deleted within 30 days, with exceptions for safety and legal requirements, and are not used for model training by default. See ",
+          "anthropic": "Anthropic Claude Sonnet 4.6: used for case guidance, document summaries, the AI Letter Generator, attorney drafting and summarization, and optional Mitigation AI Polish. Automated redaction before AI processing may miss sensitive details. API inputs and outputs are generally deleted within 30 days, with exceptions for safety and legal requirements, and are not used for model training by default. See ",
           "anthropicTermsLink": "Anthropic’s commercial API terms",
           "anthropicTermsSuffix": " for more details about their data retention.",
           "govInfo": "GovInfo.gov API - for federal criminal statutes (Title 18 USC)",

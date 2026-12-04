@@ -5524,7 +5524,7 @@ export default {
       "summary": "El tratamiento de la información depende de la herramienta. Algunas mantienen sus respuestas en el navegador; las herramientas con IA envían información para procesarla. A continuación se explica qué sale de su dispositivo.",
       "memoryOnly": {
         "title": "Qué se almacena — y qué no",
-        "description": "Los datos del caso y la orientación generada permanecen en la memoria temporal del servidor, no en una base de datos permanente de casos públicos. Las funciones de IA procesan los campos o el texto del documento necesarios para la solicitud. La ocultación automática de identificadores es una protección adicional y puede omitir detalles sensibles."
+        "description": "Los campos de texto libre y los mensajes de chat pueden contener datos que identifican a una persona o detalles sensibles del caso. Los datos del caso y la orientación generada permanecen en la memoria temporal del servidor, no en una base de datos permanente de casos públicos. Las funciones de IA procesan los campos o el texto del documento necesarios para la solicitud. La ocultación automática de identificadores es una protección adicional y puede omitir detalles sensibles."
       },
       "piiRedaction": {
         "title": "Medida adicional: redacción automática antes del procesamiento de IA",
@@ -5625,7 +5625,7 @@ export default {
         "title": "Fuentes de Datos Externas",
         "description": "Nuestra plataforma accede a bases de datos y servicios legales públicos para proporcionarle información:",
         "services": {
-          "anthropic": "Anthropic Claude Sonnet 4.6 — se usa para orientación sobre casos, resúmenes de documentos, el Generador de Cartas con IA, redacción y resúmenes para abogados, y Pulido con IA opcional. La ocultación automática antes del procesamiento con IA puede omitir detalles sensibles. Las entradas y salidas de la API generalmente se eliminan dentro de 30 días, con excepciones por motivos de seguridad y requisitos legales, y no se usan para entrenar modelos de forma predeterminada. Consulte ",
+          "anthropic": "Anthropic Claude Sonnet 4.6: se usa para orientación sobre casos, resúmenes de documentos, el Generador de Cartas con IA, redacción y resúmenes para abogados, y Pulido con IA opcional. La ocultación automática antes del procesamiento con IA puede omitir detalles sensibles. Las entradas y salidas de la API generalmente se eliminan dentro de 30 días, con excepciones por motivos de seguridad y requisitos legales, y no se usan para entrenar modelos de forma predeterminada. Consulte ",
           "anthropicTermsLink": "las condiciones comerciales de Anthropic",
           "anthropicTermsSuffix": " para obtener más información sobre su retención de datos.",
           "govInfo": "API de GovInfo.gov - para estatutos penales federales (Título 18 USC)",
