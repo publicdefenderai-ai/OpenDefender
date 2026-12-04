@@ -1,0 +1,3350 @@
+[
+  {
+    "id": "tx-pc-32-33-hinder-under-100",
+    "name": "Hindering secured creditor: property less than $100",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "misdemeanor",
+    "code": "32.33(b)",
+    "citation": "Tex. Penal Code §32.33(b)",
+    "conduct": "A person who signed a security agreement creating a security interest, or a mortgage or deed of trust creating a lien, with intent to hinder enforcement of that interest or lien destroys, removes, conceals, encumbers or otherwise harms or reduces the value of the property. A security interest is an interest in personal property or fixtures securing payment or performance of an obligation. Here, remove means transporting without the secured party’s effective consent from the state in which the property was located when the interest or lien attached; merely moving it within Texas does not by itself satisfy that defined removal alternative. Other charged conduct remains separate. Under (c), intent is presumed when part of the secured debt was due and the actor failed to pay that part and, if the secured party demanded possession, failed to deliver it. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. This scope requires the affected property’s value, not merely the unpaid debt or amount of damage, to be less than $100. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class C misdemeanor under (d)(1): ordinarily a fine up to $500. The Class C repeat rule in §12.43(c) is limited to §§42.01 and 49.02 and does not apply here. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(d)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-proceeds-under-100",
+    "name": "Secured-property disposition or accounting: proceeds less than $100",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "misdemeanor",
+    "code": "32.33(e)",
+    "citation": "Tex. Penal Code §32.33(e)",
+    "conduct": "A debtor under a security agreement who has no right to sell or dispose of the secured property, or must account to the secured party for proceeds of a permitted disposition, sells or otherwise disposes of the property or fails to account as required, with intent to appropriate the proceeds or value. Appropriation under §31.01(4) means bringing about a transfer or purported transfer of title or another nonpossessory property interest, or acquiring or otherwise exercising control over property other than real property. Under (e), intent to appropriate proceeds is presumed if they are not delivered or accounted for before the 11th day after a lawful demand for the proceeds or account. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grading amount is money or goods obtained as proceeds, not the original collateral’s entire value or the outstanding debt: proceeds must have a value of less than $100. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class C misdemeanor under (e)(1): ordinarily a fine up to $500. The Class C repeat rule in §12.43(c) is limited to §§42.01 and 49.02 and does not apply here. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-hinder-100-749",
+    "name": "Hindering secured creditor: property $100 or more but less than $750",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "misdemeanor",
+    "code": "32.33(b)",
+    "citation": "Tex. Penal Code §32.33(b)",
+    "conduct": "A person who signed a security agreement creating a security interest, or a mortgage or deed of trust creating a lien, with intent to hinder enforcement of that interest or lien destroys, removes, conceals, encumbers or otherwise harms or reduces the value of the property. A security interest is an interest in personal property or fixtures securing payment or performance of an obligation. Here, remove means transporting without the secured party’s effective consent from the state in which the property was located when the interest or lien attached; merely moving it within Texas does not by itself satisfy that defined removal alternative. Other charged conduct remains separate. Under (c), intent is presumed when part of the secured debt was due and the actor failed to pay that part and, if the secured party demanded possession, failed to deliver it. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. This scope requires the affected property’s value, not merely the unpaid debt or amount of damage, to be $100 or more but less than $750. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class B misdemeanor under (d)(2): ordinarily up to 180 days in jail, a fine up to $2,000, or both. A separately established qualifying prior conviction under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(d)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-proceeds-100-749",
+    "name": "Secured-property disposition or accounting: proceeds $100 or more but less than $750",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "misdemeanor",
+    "code": "32.33(e)",
+    "citation": "Tex. Penal Code §32.33(e)",
+    "conduct": "A debtor under a security agreement who has no right to sell or dispose of the secured property, or must account to the secured party for proceeds of a permitted disposition, sells or otherwise disposes of the property or fails to account as required, with intent to appropriate the proceeds or value. Appropriation under §31.01(4) means bringing about a transfer or purported transfer of title or another nonpossessory property interest, or acquiring or otherwise exercising control over property other than real property. Under (e), intent to appropriate proceeds is presumed if they are not delivered or accounted for before the 11th day after a lawful demand for the proceeds or account. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grading amount is money or goods obtained as proceeds, not the original collateral’s entire value or the outstanding debt: proceeds must have a value of $100 or more but less than $750. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class B misdemeanor under (e)(2): ordinarily up to 180 days in jail, a fine up to $2,000, or both. A separately established qualifying prior conviction under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-hinder-750-2499",
+    "name": "Hindering secured creditor: property $750 or more but less than $2,500",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "misdemeanor",
+    "code": "32.33(b)",
+    "citation": "Tex. Penal Code §32.33(b)",
+    "conduct": "A person who signed a security agreement creating a security interest, or a mortgage or deed of trust creating a lien, with intent to hinder enforcement of that interest or lien destroys, removes, conceals, encumbers or otherwise harms or reduces the value of the property. A security interest is an interest in personal property or fixtures securing payment or performance of an obligation. Here, remove means transporting without the secured party’s effective consent from the state in which the property was located when the interest or lien attached; merely moving it within Texas does not by itself satisfy that defined removal alternative. Other charged conduct remains separate. Under (c), intent is presumed when part of the secured debt was due and the actor failed to pay that part and, if the secured party demanded possession, failed to deliver it. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. This scope requires the affected property’s value, not merely the unpaid debt or amount of damage, to be $750 or more but less than $2,500. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class A misdemeanor under (d)(3): ordinarily up to one year in jail, a fine up to $4,000, or both. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(d)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-proceeds-750-2499",
+    "name": "Secured-property disposition or accounting: proceeds $750 or more but less than $2,500",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "misdemeanor",
+    "code": "32.33(e)",
+    "citation": "Tex. Penal Code §32.33(e)",
+    "conduct": "A debtor under a security agreement who has no right to sell or dispose of the secured property, or must account to the secured party for proceeds of a permitted disposition, sells or otherwise disposes of the property or fails to account as required, with intent to appropriate the proceeds or value. Appropriation under §31.01(4) means bringing about a transfer or purported transfer of title or another nonpossessory property interest, or acquiring or otherwise exercising control over property other than real property. Under (e), intent to appropriate proceeds is presumed if they are not delivered or accounted for before the 11th day after a lawful demand for the proceeds or account. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grading amount is money or goods obtained as proceeds, not the original collateral’s entire value or the outstanding debt: proceeds must have a value of $750 or more but less than $2,500. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class A misdemeanor under (e)(3): ordinarily up to one year in jail, a fine up to $4,000, or both. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-hinder-2500-29999",
+    "name": "Hindering secured creditor: property $2,500 or more but less than $30,000",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "felony",
+    "code": "32.33(b)",
+    "citation": "Tex. Penal Code §32.33(b)",
+    "conduct": "A person who signed a security agreement creating a security interest, or a mortgage or deed of trust creating a lien, with intent to hinder enforcement of that interest or lien destroys, removes, conceals, encumbers or otherwise harms or reduces the value of the property. A security interest is an interest in personal property or fixtures securing payment or performance of an obligation. Here, remove means transporting without the secured party’s effective consent from the state in which the property was located when the interest or lien attached; merely moving it within Texas does not by itself satisfy that defined removal alternative. Other charged conduct remains separate. Under (c), intent is presumed when part of the secured debt was due and the actor failed to pay that part and, if the secured party demanded possession, failed to deliver it. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. This scope requires the affected property’s value, not merely the unpaid debt or amount of damage, to be $2,500 or more but less than $30,000. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "State jail felony under (d)(4): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding can change punishment; it is not presumed. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(d)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-proceeds-2500-29999",
+    "name": "Secured-property disposition or accounting: proceeds $2,500 or more but less than $30,000",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "felony",
+    "code": "32.33(e)",
+    "citation": "Tex. Penal Code §32.33(e)",
+    "conduct": "A debtor under a security agreement who has no right to sell or dispose of the secured property, or must account to the secured party for proceeds of a permitted disposition, sells or otherwise disposes of the property or fails to account as required, with intent to appropriate the proceeds or value. Appropriation under §31.01(4) means bringing about a transfer or purported transfer of title or another nonpossessory property interest, or acquiring or otherwise exercising control over property other than real property. Under (e), intent to appropriate proceeds is presumed if they are not delivered or accounted for before the 11th day after a lawful demand for the proceeds or account. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grading amount is money or goods obtained as proceeds, not the original collateral’s entire value or the outstanding debt: proceeds must have a value of $2,500 or more but less than $30,000. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "State jail felony under (e)(4): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding can change punishment; it is not presumed. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-hinder-30000-149999",
+    "name": "Hindering secured creditor: property $30,000 or more but less than $150,000",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "felony",
+    "code": "32.33(b)",
+    "citation": "Tex. Penal Code §32.33(b)",
+    "conduct": "A person who signed a security agreement creating a security interest, or a mortgage or deed of trust creating a lien, with intent to hinder enforcement of that interest or lien destroys, removes, conceals, encumbers or otherwise harms or reduces the value of the property. A security interest is an interest in personal property or fixtures securing payment or performance of an obligation. Here, remove means transporting without the secured party’s effective consent from the state in which the property was located when the interest or lien attached; merely moving it within Texas does not by itself satisfy that defined removal alternative. Other charged conduct remains separate. Under (c), intent is presumed when part of the secured debt was due and the actor failed to pay that part and, if the secured party demanded possession, failed to deliver it. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. This scope requires the affected property’s value, not merely the unpaid debt or amount of damage, to be $30,000 or more but less than $150,000. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Third-degree felony under (d)(5): ordinarily two to 10 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(d)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-proceeds-30000-149999",
+    "name": "Secured-property disposition or accounting: proceeds $30,000 or more but less than $150,000",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "felony",
+    "code": "32.33(e)",
+    "citation": "Tex. Penal Code §32.33(e)",
+    "conduct": "A debtor under a security agreement who has no right to sell or dispose of the secured property, or must account to the secured party for proceeds of a permitted disposition, sells or otherwise disposes of the property or fails to account as required, with intent to appropriate the proceeds or value. Appropriation under §31.01(4) means bringing about a transfer or purported transfer of title or another nonpossessory property interest, or acquiring or otherwise exercising control over property other than real property. Under (e), intent to appropriate proceeds is presumed if they are not delivered or accounted for before the 11th day after a lawful demand for the proceeds or account. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grading amount is money or goods obtained as proceeds, not the original collateral’s entire value or the outstanding debt: proceeds must have a value of $30,000 or more but less than $150,000. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Third-degree felony under (e)(5): ordinarily two to 10 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-hinder-150000-299999",
+    "name": "Hindering secured creditor: property $150,000 or more but less than $300,000",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "felony",
+    "code": "32.33(b)",
+    "citation": "Tex. Penal Code §32.33(b)",
+    "conduct": "A person who signed a security agreement creating a security interest, or a mortgage or deed of trust creating a lien, with intent to hinder enforcement of that interest or lien destroys, removes, conceals, encumbers or otherwise harms or reduces the value of the property. A security interest is an interest in personal property or fixtures securing payment or performance of an obligation. Here, remove means transporting without the secured party’s effective consent from the state in which the property was located when the interest or lien attached; merely moving it within Texas does not by itself satisfy that defined removal alternative. Other charged conduct remains separate. Under (c), intent is presumed when part of the secured debt was due and the actor failed to pay that part and, if the secured party demanded possession, failed to deliver it. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. This scope requires the affected property’s value, not merely the unpaid debt or amount of damage, to be $150,000 or more but less than $300,000. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Second-degree felony under (d)(6): ordinarily two to 20 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(d)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-proceeds-150000-299999",
+    "name": "Secured-property disposition or accounting: proceeds $150,000 or more but less than $300,000",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "felony",
+    "code": "32.33(e)",
+    "citation": "Tex. Penal Code §32.33(e)",
+    "conduct": "A debtor under a security agreement who has no right to sell or dispose of the secured property, or must account to the secured party for proceeds of a permitted disposition, sells or otherwise disposes of the property or fails to account as required, with intent to appropriate the proceeds or value. Appropriation under §31.01(4) means bringing about a transfer or purported transfer of title or another nonpossessory property interest, or acquiring or otherwise exercising control over property other than real property. Under (e), intent to appropriate proceeds is presumed if they are not delivered or accounted for before the 11th day after a lawful demand for the proceeds or account. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grading amount is money or goods obtained as proceeds, not the original collateral’s entire value or the outstanding debt: proceeds must have a value of $150,000 or more but less than $300,000. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Second-degree felony under (e)(6): ordinarily two to 20 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-hinder-300000-plus",
+    "name": "Hindering secured creditor: property $300,000 or more",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "felony",
+    "code": "32.33(b)",
+    "citation": "Tex. Penal Code §32.33(b)",
+    "conduct": "A person who signed a security agreement creating a security interest, or a mortgage or deed of trust creating a lien, with intent to hinder enforcement of that interest or lien destroys, removes, conceals, encumbers or otherwise harms or reduces the value of the property. A security interest is an interest in personal property or fixtures securing payment or performance of an obligation. Here, remove means transporting without the secured party’s effective consent from the state in which the property was located when the interest or lien attached; merely moving it within Texas does not by itself satisfy that defined removal alternative. Other charged conduct remains separate. Under (c), intent is presumed when part of the secured debt was due and the actor failed to pay that part and, if the secured party demanded possession, failed to deliver it. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. This scope requires the affected property’s value, not merely the unpaid debt or amount of damage, to be $300,000 or more. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "First-degree felony under (d)(7): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(d)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-33-proceeds-300000-plus",
+    "name": "Secured-property disposition or accounting: proceeds $300,000 or more",
+    "officialTitle": "HINDERING SECURED CREDITORS.",
+    "category": "felony",
+    "code": "32.33(e)",
+    "citation": "Tex. Penal Code §32.33(e)",
+    "conduct": "A debtor under a security agreement who has no right to sell or dispose of the secured property, or must account to the secured party for proceeds of a permitted disposition, sells or otherwise disposes of the property or fails to account as required, with intent to appropriate the proceeds or value. Appropriation under §31.01(4) means bringing about a transfer or purported transfer of title or another nonpossessory property interest, or acquiring or otherwise exercising control over property other than real property. Under (e), intent to appropriate proceeds is presumed if they are not delivered or accounted for before the 11th day after a lawful demand for the proceeds or account. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grading amount is money or goods obtained as proceeds, not the original collateral’s entire value or the outstanding debt: proceeds must have a value of $300,000 or more. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "First-degree felony under (e)(7): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(e)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.33",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-1-under-30000",
+    "name": "Fraudulent motor-vehicle unauthorized transfer: under $30,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(1)",
+    "citation": "Tex. Penal Code §32.34(b)(1)",
+    "conduct": "Knowing the vehicle is subject to a security interest, lease or lien, transferring it to a third party without first obtaining written authorization from the secured creditor, lessor or lienholder. Under (d), payment or satisfaction in full of the entire secured or owed indebtedness no later than the 30th day after transfer is a defense to this branch only. Under §2.03, sufficient supporting evidence submits a defense to the jury, where reasonable doubt requires acquittal. Under (e), the owner’s breach of the security, lease or lien contract is not a defense to this branch. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, less than $30,000, not merely the unpaid debt or a commission. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "State jail felony under (f)(1): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding can change punishment; it is not presumed. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-1-30000-149999",
+    "name": "Fraudulent motor-vehicle unauthorized transfer: $30,000 or more but less than $150,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(1)",
+    "citation": "Tex. Penal Code §32.34(b)(1)",
+    "conduct": "Knowing the vehicle is subject to a security interest, lease or lien, transferring it to a third party without first obtaining written authorization from the secured creditor, lessor or lienholder. Under (d), payment or satisfaction in full of the entire secured or owed indebtedness no later than the 30th day after transfer is a defense to this branch only. Under §2.03, sufficient supporting evidence submits a defense to the jury, where reasonable doubt requires acquittal. Under (e), the owner’s breach of the security, lease or lien contract is not a defense to this branch. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $30,000 or more but less than $150,000, not merely the unpaid debt or a commission. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Third-degree felony under (f)(2): ordinarily two to 10 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-1-150000-299999",
+    "name": "Fraudulent motor-vehicle unauthorized transfer: $150,000 or more but less than $300,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(1)",
+    "citation": "Tex. Penal Code §32.34(b)(1)",
+    "conduct": "Knowing the vehicle is subject to a security interest, lease or lien, transferring it to a third party without first obtaining written authorization from the secured creditor, lessor or lienholder. Under (d), payment or satisfaction in full of the entire secured or owed indebtedness no later than the 30th day after transfer is a defense to this branch only. Under §2.03, sufficient supporting evidence submits a defense to the jury, where reasonable doubt requires acquittal. Under (e), the owner’s breach of the security, lease or lien contract is not a defense to this branch. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $150,000 or more but less than $300,000, not merely the unpaid debt or a commission. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Second-degree felony under (f)(3): ordinarily two to 20 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-1-300000-plus",
+    "name": "Fraudulent motor-vehicle unauthorized transfer: $300,000 or more",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(1)",
+    "citation": "Tex. Penal Code §32.34(b)(1)",
+    "conduct": "Knowing the vehicle is subject to a security interest, lease or lien, transferring it to a third party without first obtaining written authorization from the secured creditor, lessor or lienholder. Under (d), payment or satisfaction in full of the entire secured or owed indebtedness no later than the 30th day after transfer is a defense to this branch only. Under §2.03, sufficient supporting evidence submits a defense to the jury, where reasonable doubt requires acquittal. Under (e), the owner’s breach of the security, lease or lien contract is not a defense to this branch. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $300,000 or more, not merely the unpaid debt or a commission. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "First-degree felony under (f)(4): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-2-under-30000",
+    "name": "Fraudulent motor-vehicle transfer harming owner: under $30,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(2)",
+    "citation": "Tex. Penal Code §32.34(b)(2)",
+    "conduct": "With intent to defraud or harm the vehicle’s owner, transferring it to a third party. Under (c), failure to take reasonable steps to determine the third party’s financial ability to pay permits a presumption of that intent for this branch only. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, less than $30,000, not merely the unpaid debt or a commission. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "State jail felony under (f)(1): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding can change punishment; it is not presumed. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-2-30000-149999",
+    "name": "Fraudulent motor-vehicle transfer harming owner: $30,000 or more but less than $150,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(2)",
+    "citation": "Tex. Penal Code §32.34(b)(2)",
+    "conduct": "With intent to defraud or harm the vehicle’s owner, transferring it to a third party. Under (c), failure to take reasonable steps to determine the third party’s financial ability to pay permits a presumption of that intent for this branch only. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $30,000 or more but less than $150,000, not merely the unpaid debt or a commission. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Third-degree felony under (f)(2): ordinarily two to 10 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-2-150000-299999",
+    "name": "Fraudulent motor-vehicle transfer harming owner: $150,000 or more but less than $300,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(2)",
+    "citation": "Tex. Penal Code §32.34(b)(2)",
+    "conduct": "With intent to defraud or harm the vehicle’s owner, transferring it to a third party. Under (c), failure to take reasonable steps to determine the third party’s financial ability to pay permits a presumption of that intent for this branch only. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $150,000 or more but less than $300,000, not merely the unpaid debt or a commission. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Second-degree felony under (f)(3): ordinarily two to 20 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-2-300000-plus",
+    "name": "Fraudulent motor-vehicle transfer harming owner: $300,000 or more",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(2)",
+    "citation": "Tex. Penal Code §32.34(b)(2)",
+    "conduct": "With intent to defraud or harm the vehicle’s owner, transferring it to a third party. Under (c), failure to take reasonable steps to determine the third party’s financial ability to pay permits a presumption of that intent for this branch only. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $300,000 or more, not merely the unpaid debt or a commission. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "First-degree felony under (f)(4): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-3-under-30000",
+    "name": "Fraudulent motor-vehicle other disposal harming owner: under $30,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(3)",
+    "citation": "Tex. Penal Code §32.34(b)(3)",
+    "conduct": "With intent to defraud or harm the vehicle’s owner, disposing of it other than by transfer to a third party. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, less than $30,000, not merely the unpaid debt or a commission. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "State jail felony under (f)(1): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding can change punishment; it is not presumed. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-3-30000-149999",
+    "name": "Fraudulent motor-vehicle other disposal harming owner: $30,000 or more but less than $150,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(3)",
+    "citation": "Tex. Penal Code §32.34(b)(3)",
+    "conduct": "With intent to defraud or harm the vehicle’s owner, disposing of it other than by transfer to a third party. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $30,000 or more but less than $150,000, not merely the unpaid debt or a commission. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Third-degree felony under (f)(2): ordinarily two to 10 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-3-150000-299999",
+    "name": "Fraudulent motor-vehicle other disposal harming owner: $150,000 or more but less than $300,000",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(3)",
+    "citation": "Tex. Penal Code §32.34(b)(3)",
+    "conduct": "With intent to defraud or harm the vehicle’s owner, disposing of it other than by transfer to a third party. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $150,000 or more but less than $300,000, not merely the unpaid debt or a commission. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Second-degree felony under (f)(3): ordinarily two to 20 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-branch-3-300000-plus",
+    "name": "Fraudulent motor-vehicle other disposal harming owner: $300,000 or more",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "felony",
+    "code": "32.34(b)(3)",
+    "citation": "Tex. Penal Code §32.34(b)(3)",
+    "conduct": "With intent to defraud or harm the vehicle’s owner, disposing of it other than by transfer to a third party. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The grading amount is the motor vehicle’s value, $300,000 or more, not merely the unpaid debt or a commission. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Under §32.02, property value ordinarily means fair market value at the time and place of the offense, or replacement cost within a reasonable time if fair market value cannot be ascertained. Special valuation applies to documents representing debt or affecting valuable legal rights. If value cannot reasonably be ascertained under those rules, it is deemed $750 or more but less than $2,500, not exactly $750. Section 32.02(d) addresses property or service stolen: consideration given or a legal interest proved by a preponderance of the evidence is deducted when that statutory condition applies. A debtor’s interest in collateral is not automatically a deduction in every secured-property prosecution. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "First-degree felony under (f)(4): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(f)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-34-location",
+    "name": "Fraudulent motor-vehicle arrangement: failure to disclose location",
+    "officialTitle": "FRAUDULENT TRANSFER OF A MOTOR VEHICLE.",
+    "category": "misdemeanor",
+    "code": "32.34(b)(4)",
+    "citation": "Tex. Penal Code §32.34(b)(4)",
+    "conduct": "Failing to disclose the vehicle’s location when requested by its owner, secured creditor, lessor or lienholder. The actor must acquire, accept possession of or exercise control over another’s motor vehicle under an oral or written agreement to arrange transfer to a third party. A third party is neither the actor nor the vehicle’s owner. Transfer means transferring possession by sale, lease, sublease, lease assignment or another property transfer, whether or not another right also transfers. A motor vehicle is a device that transports or draws persons or property on a highway, excluding devices used exclusively on stationary rails or tracks. A lease grants use and possession for consideration, with or without an option to buy. A security interest secures an obligation in personal property or fixtures. The subsection has no express mental-state phrase. Section 6.02 supplies a culpable mental state unless the offense plainly dispenses with one; intentional, knowing or reckless culpability under §6.03 is required here, rather than strict liability or mere ordinary negligence. The value of the vehicle does not turn this location-disclosure branch into a felony. The payment defense and contract-breach limitation in (d) and (e) address (b)(1), while the intent presumption in (c) addresses (b)(2); none substitutes for the elements of this branch. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class A misdemeanor under (g): ordinarily up to one year in jail, a fine up to $4,000, or both. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. This location-disclosure offense and its Class A grade predate the 2015 amendments, which changed the value bands for (b)(1)–(3), not (g). Earlier conduct requires its applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(b)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.34",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-vendor-under-100",
+    "name": "Credit-card record laundering: vendor, less than $100",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "misdemeanor",
+    "code": "32.35(b)",
+    "citation": "Tex. Penal Code §32.35(b)",
+    "conduct": "An authorized vendor, with intent to defraud the creditor or cardholder, presents to a creditor for payment a credit-card transaction record of a sale not made by that vendor or its agent. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, less than $100, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class C misdemeanor under (e)(1): ordinarily a fine up to $500. The Class C repeat rule in §12.43(c) is limited to §§42.01 and 49.02 and does not apply here. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-vendor-100-749",
+    "name": "Credit-card record laundering: vendor, $100 or more but less than $750",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "misdemeanor",
+    "code": "32.35(b)",
+    "citation": "Tex. Penal Code §32.35(b)",
+    "conduct": "An authorized vendor, with intent to defraud the creditor or cardholder, presents to a creditor for payment a credit-card transaction record of a sale not made by that vendor or its agent. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $100 or more but less than $750, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class B misdemeanor under (e)(2): ordinarily up to 180 days in jail, a fine up to $2,000, or both. A separately established qualifying prior conviction under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-vendor-750-2499",
+    "name": "Credit-card record laundering: vendor, $750 or more but less than $2,500",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "misdemeanor",
+    "code": "32.35(b)",
+    "citation": "Tex. Penal Code §32.35(b)",
+    "conduct": "An authorized vendor, with intent to defraud the creditor or cardholder, presents to a creditor for payment a credit-card transaction record of a sale not made by that vendor or its agent. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $750 or more but less than $2,500, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class A misdemeanor under (e)(3): ordinarily up to one year in jail, a fine up to $4,000, or both. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-vendor-2500-29999",
+    "name": "Credit-card record laundering: vendor, $2,500 or more but less than $30,000",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "felony",
+    "code": "32.35(b)",
+    "citation": "Tex. Penal Code §32.35(b)",
+    "conduct": "An authorized vendor, with intent to defraud the creditor or cardholder, presents to a creditor for payment a credit-card transaction record of a sale not made by that vendor or its agent. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $2,500 or more but less than $30,000, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "State jail felony under (e)(4): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding can change punishment; it is not presumed. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-vendor-30000-149999",
+    "name": "Credit-card record laundering: vendor, $30,000 or more but less than $150,000",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "felony",
+    "code": "32.35(b)",
+    "citation": "Tex. Penal Code §32.35(b)",
+    "conduct": "An authorized vendor, with intent to defraud the creditor or cardholder, presents to a creditor for payment a credit-card transaction record of a sale not made by that vendor or its agent. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $30,000 or more but less than $150,000, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Third-degree felony under (e)(5): ordinarily two to 10 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-vendor-150000-299999",
+    "name": "Credit-card record laundering: vendor, $150,000 or more but less than $300,000",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "felony",
+    "code": "32.35(b)",
+    "citation": "Tex. Penal Code §32.35(b)",
+    "conduct": "An authorized vendor, with intent to defraud the creditor or cardholder, presents to a creditor for payment a credit-card transaction record of a sale not made by that vendor or its agent. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $150,000 or more but less than $300,000, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Second-degree felony under (e)(6): ordinarily two to 20 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-vendor-300000-plus",
+    "name": "Credit-card record laundering: vendor, $300,000 or more",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "felony",
+    "code": "32.35(b)",
+    "citation": "Tex. Penal Code §32.35(b)",
+    "conduct": "An authorized vendor, with intent to defraud the creditor or cardholder, presents to a creditor for payment a credit-card transaction record of a sale not made by that vendor or its agent. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $300,000 or more, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "First-degree felony under (e)(7): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-arranger-under-100",
+    "name": "Credit-card record laundering: unauthorized arranger, less than $100",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "misdemeanor",
+    "code": "32.35(c)",
+    "citation": "Tex. Penal Code §32.35(c)",
+    "conduct": "Without the creditor’s authorization, employing, soliciting or otherwise causing an authorized vendor or its agent to present to a creditor for payment a credit-card transaction record of a sale not made by the vendor or its agent. The subsection has no express mental-state phrase. Section 6.02 supplies a culpable mental state unless the offense plainly dispenses with one; intentional, knowing or reckless culpability under §6.03 is required here, rather than strict liability or mere ordinary negligence. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, less than $100, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class C misdemeanor under (e)(1): ordinarily a fine up to $500. The Class C repeat rule in §12.43(c) is limited to §§42.01 and 49.02 and does not apply here. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-arranger-100-749",
+    "name": "Credit-card record laundering: unauthorized arranger, $100 or more but less than $750",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "misdemeanor",
+    "code": "32.35(c)",
+    "citation": "Tex. Penal Code §32.35(c)",
+    "conduct": "Without the creditor’s authorization, employing, soliciting or otherwise causing an authorized vendor or its agent to present to a creditor for payment a credit-card transaction record of a sale not made by the vendor or its agent. The subsection has no express mental-state phrase. Section 6.02 supplies a culpable mental state unless the offense plainly dispenses with one; intentional, knowing or reckless culpability under §6.03 is required here, rather than strict liability or mere ordinary negligence. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $100 or more but less than $750, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class B misdemeanor under (e)(2): ordinarily up to 180 days in jail, a fine up to $2,000, or both. A separately established qualifying prior conviction under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-arranger-750-2499",
+    "name": "Credit-card record laundering: unauthorized arranger, $750 or more but less than $2,500",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "misdemeanor",
+    "code": "32.35(c)",
+    "citation": "Tex. Penal Code §32.35(c)",
+    "conduct": "Without the creditor’s authorization, employing, soliciting or otherwise causing an authorized vendor or its agent to present to a creditor for payment a credit-card transaction record of a sale not made by the vendor or its agent. The subsection has no express mental-state phrase. Section 6.02 supplies a culpable mental state unless the offense plainly dispenses with one; intentional, knowing or reckless culpability under §6.03 is required here, rather than strict liability or mere ordinary negligence. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $750 or more but less than $2,500, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Class A misdemeanor under (e)(3): ordinarily up to one year in jail, a fine up to $4,000, or both. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-arranger-2500-29999",
+    "name": "Credit-card record laundering: unauthorized arranger, $2,500 or more but less than $30,000",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "felony",
+    "code": "32.35(c)",
+    "citation": "Tex. Penal Code §32.35(c)",
+    "conduct": "Without the creditor’s authorization, employing, soliciting or otherwise causing an authorized vendor or its agent to present to a creditor for payment a credit-card transaction record of a sale not made by the vendor or its agent. The subsection has no express mental-state phrase. Section 6.02 supplies a culpable mental state unless the offense plainly dispenses with one; intentional, knowing or reckless culpability under §6.03 is required here, rather than strict liability or mere ordinary negligence. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $2,500 or more but less than $30,000, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "State jail felony under (e)(4): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding can change punishment; it is not presumed. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-arranger-30000-149999",
+    "name": "Credit-card record laundering: unauthorized arranger, $30,000 or more but less than $150,000",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "felony",
+    "code": "32.35(c)",
+    "citation": "Tex. Penal Code §32.35(c)",
+    "conduct": "Without the creditor’s authorization, employing, soliciting or otherwise causing an authorized vendor or its agent to present to a creditor for payment a credit-card transaction record of a sale not made by the vendor or its agent. The subsection has no express mental-state phrase. Section 6.02 supplies a culpable mental state unless the offense plainly dispenses with one; intentional, knowing or reckless culpability under §6.03 is required here, rather than strict liability or mere ordinary negligence. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $30,000 or more but less than $150,000, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Third-degree felony under (e)(5): ordinarily two to 10 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-arranger-150000-299999",
+    "name": "Credit-card record laundering: unauthorized arranger, $150,000 or more but less than $300,000",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "felony",
+    "code": "32.35(c)",
+    "citation": "Tex. Penal Code §32.35(c)",
+    "conduct": "Without the creditor’s authorization, employing, soliciting or otherwise causing an authorized vendor or its agent to present to a creditor for payment a credit-card transaction record of a sale not made by the vendor or its agent. The subsection has no express mental-state phrase. Section 6.02 supplies a culpable mental state unless the offense plainly dispenses with one; intentional, knowing or reckless culpability under §6.03 is required here, rather than strict liability or mere ordinary negligence. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $150,000 or more but less than $300,000, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "Second-degree felony under (e)(6): ordinarily two to 20 years in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-35-arranger-300000-plus",
+    "name": "Credit-card record laundering: unauthorized arranger, $300,000 or more",
+    "officialTitle": "CREDIT CARD TRANSACTION RECORD LAUNDERING.",
+    "category": "felony",
+    "code": "32.35(c)",
+    "citation": "Tex. Penal Code §32.35(c)",
+    "conduct": "Without the creditor’s authorization, employing, soliciting or otherwise causing an authorized vendor or its agent to present to a creditor for payment a credit-card transaction record of a sale not made by the vendor or its agent. The subsection has no express mental-state phrase. Section 6.02 supplies a culpable mental state unless the offense plainly dispenses with one; intentional, knowing or reckless culpability under §6.03 is required here, rather than strict liability or mere ordinary negligence. An agent is a person authorized to act for another, including an employee. An authorized vendor is creditor-authorized to furnish property, services or value on presentation of a card by a cardholder. A cardholder is the named person to whom or for whose benefit the card issued, including that person’s agents. A credit card includes a card, plate, coupon, book, number or other device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device is not physically produced. A creditor is a Chapter 342 Finance Code licensee, bank, savings and loan association, credit union or other regulated financial institution that extends credit through a card and authorizes others to honor it. A Chapter 342 license must actually be held for the licensee alternative; it is not presumed merely from lending. The other listed financial-institution alternatives remain separate. Section 342.051 supplies the licensing requirement and its exemptions, not a requirement that every listed bank hold that license. Under (d), a person is presumed not to be the vendor’s agent if that person pays or offers to pay the vendor a fee in connection with the vendor’s presentation of the record. This is a rebuttable presumption, not automatic guilt: under §2.05(a), the jury must find the predicate facts beyond reasonable doubt before it may, but need not, find the presumed fact; the other elements still must be proved. The grade uses the amount of the record of sale, $300,000 or more, not a fee, commission or automatically the property’s market value. A fee is a predicate for the specified evidentiary presumption, not a required element of every offense. Section 32.03 permits aggregation when amounts are obtained in violation of Chapter 32 under one scheme or continuing course of conduct, from the same or several sources; separate transactions or these catalog choices are not automatically separate punishments or automatically aggregated.",
+    "penalty": "First-degree felony under (e)(7): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. These offenses predate the 2015 value-band amendments. H.B. 1396 §§17–19, 30 and 31 apply the revised bands to offenses committed on or after September 1, 2015; an offense with any element occurring before then remains governed by the prior law. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(e)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.35",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FI",
+        "section": "342.051",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  }
+]
