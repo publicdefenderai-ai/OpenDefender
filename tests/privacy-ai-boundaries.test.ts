@@ -79,3 +79,25 @@ it('removes the observed spaced name before both synchronous and batch provider 
   const serialized=JSON.stringify(request);expect(serialized).toContain('[REDACTED_NAME]');expect(serialized.replace(/\s/g,'')).not.toContain('张小明');expect(serialized).toContain('18 U.S.C. § 1343');expect(serialized).toContain('42 U.S.C. § 2000e-2');
  }
 });
+
+const chineseNameLineBreaks = ['姓名:\n张小明','姓名\n张小明','姓名：\r\n张 小 明','姓名 是\n张小明','姓名\n是 张 小 明','姓 名： 是\r\n 张\t小\t明','我 叫\n张小明','名字\r张小明'];
+it.each(chineseNameLineBreaks)('redacts a name separated from its label or connector by one line break: %s',input=>{
+ const result=redactText(input);expect(result).toContain('[REDACTED_NAME]');expect(result.replace(/\s/g,'')).not.toContain('张小明');
+});
+it('redacts an adjacent birth date before name matching can consume its label',()=>{
+ const result=redactText('姓名:张小明出生日期:1990年5月1日');
+ expect(result).toContain('[REDACTED_NAME]');expect(result).toContain('[REDACTED_DOB]');expect(result).not.toMatch(/张小明|1990|5月1/);
+});
+it('does not join unrelated paragraphs after an empty name label',()=>{
+ const input='姓名:\n\n法律引用：18 U.S.C. § 1343\n开庭日期：2030年12月10日';
+ expect(redactText(input)).toBe(input);
+});
+it.each(chineseNameLineBreaks)('removes multiline names at both actual provider boundaries: %s',async input=>{
+ const document={file:Buffer.from(input+'\n出生日期:1990年5月1日\n开庭日期:2030年12月10日\n18 U.S.C. § 1343; PC 12022; CR1234567'),mimeType:'text/plain',filename:'synthetic-form.txt',language:'zh' as const};
+ mocks.batchCreate.mockResolvedValue({id:'synthetic-batch',created_at:'2030-01-01'});
+ await summarizeDocument(document);await createSummaryBatch([document]);
+ for(const request of [mocks.create.mock.calls.at(-1)?.[0],mocks.batchCreate.mock.calls.at(-1)?.[0]]){
+  const payload=JSON.stringify(request);expect(payload).toContain('[REDACTED_NAME]');expect(payload).toContain('[REDACTED_DOB]');expect(payload.replace(/\s/g,'')).not.toContain('张小明');expect(payload).not.toContain('1990');
+  for(const retained of ['2030年12月10日','18 U.S.C. § 1343','PC 12022','CR1234567'])expect(payload).toContain(retained);
+ }
+});

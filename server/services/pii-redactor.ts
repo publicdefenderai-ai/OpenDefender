@@ -231,6 +231,18 @@ const ADDITIONAL_PII_PATTERNS = {
   INSTITUTIONAL_TITLES: /\b(?:Attorney\s+General|Chief\s+Justice|Chief\s+Judge|District\s+Attorney|Public\s+Defender|State\s+Attorney|Solicitor\s+General|State\s+of\s+[A-Z][a-z]+|(?:City|County|State)\s+(?:Attorney'?s?|Prosecutor'?s?)\s+Office|Office\s+of\s+the\s+[A-Z][a-z]+|Department\s+of\s+[A-Z][a-z]+)\b/gi,
 };
 
+// OCR may place a name on the next line of a form. Permit one line break
+// before or after 是, without joining separate paragraphs or changing other text.
+const NAME_HORIZONTAL_SPACE = String.raw`[^\S\r\n\u2028\u2029]*`;
+const NAME_LINE_BREAK = String.raw`(?:\r\n|[\r\n\u2028\u2029])`;
+const CHINESE_NAME_LABEL = `(?:姓${NAME_HORIZONTAL_SPACE}名|名${NAME_HORIZONTAL_SPACE}字|我${NAME_HORIZONTAL_SPACE}叫)`;
+const CHINESE_NAME_CONNECTOR = `(?:是${NAME_HORIZONTAL_SPACE}(?:${NAME_LINE_BREAK}${NAME_HORIZONTAL_SPACE})?|(?:${NAME_LINE_BREAK}${NAME_HORIZONTAL_SPACE})?(?:是${NAME_HORIZONTAL_SPACE})?)`;
+const CHINESE_LABELLED_NAME = new RegExp(
+  `(${CHINESE_NAME_LABEL}${NAME_HORIZONTAL_SPACE}[:：]?${NAME_HORIZONTAL_SPACE}${CHINESE_NAME_CONNECTOR})` +
+  String.raw`\p{Script=Han}(?:${NAME_HORIZONTAL_SPACE}[\p{Script=Han}·]){1,7}`,
+  'gu',
+);
+
 /**
  * Redact text using NLP-based detection, @redactpii/node, and custom patterns
  */
@@ -241,11 +253,12 @@ export function redactText(text: string | undefined): string {
   // Keep court dates and citations intact; birth dates require a birth-date label.
   // Chinese OCR can space the label, connector and individual name characters.
   // Match only the labelled name span; never remove spaces from the whole document.
+  // Remove labelled birth dates first; a nearby name match must not hide their label.
   text = text
+    .replace(/((?:fecha de nacimiento|出生日期)\s*[:：]?\s*)[0-9年月日/ .-]{6,20}/giu, '$1[REDACTED_DOB]')
     .replace(/(\b(?:my name is|client name|full name|me llamo|mi nombre es|nombre completo)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
     .replace(/(^[ \t]*(?:name|nombre)\s*:[ \t]*)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/gimu, '$1[REDACTED_NAME]')
-    .replace(/((?:姓[^\S\r\n]*名|名[^\S\r\n]*字|我[^\S\r\n]*叫)[^\S\r\n]*[:：]?[^\S\r\n]*(?:是[^\S\r\n]*)?)[\p{Script=Han}](?:[^\S\r\n]*[\p{Script=Han}·]){1,7}/gu, '$1[REDACTED_NAME]')
-    .replace(/((?:fecha de nacimiento|出生日期)\s*[:：]?\s*)[0-9年月日/ .-]{6,20}/giu, '$1[REDACTED_DOB]');
+    .replace(CHINESE_LABELLED_NAME, '$1[REDACTED_NAME]');
 
   // First pass: Use @redactpii/node for standard PII (email, SSN, phone, credit card)
   let redacted = redactor.redact(text);
