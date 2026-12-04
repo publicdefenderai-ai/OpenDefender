@@ -20,10 +20,21 @@ These local checks do not replace Linux verification. Replit should clean-instal
 
 No publication, production data operation, receipt change or external provider request is authorized by this work. Pattern-based redaction is not complete anonymization and does not create privilege. Image uploads remain pending review and the updated Linux check.
 
-## Multiline labelled-name regression correction
+## First multiline labelled-name regression correction (superseded below)
 
 The shared correction now accepts one line break between the Chinese name label and value, or before/after the optional 是 connector. Horizontal OCR spacing remains supported; blank paragraphs are not joined. Birth-date replacement runs before name replacement so an adjacent name cannot consume the birth-date label before its value is removed.
 
 Before the correction, the added regression checks produced 17 failures. After it, PR365 passes all 38 shared privacy-boundary tests and typecheck. This OCR branch passes typecheck/build and all 52 focused image/privacy/process/model checks, including synchronous and batch request inspection for eight multiline variants. The lockfile, models, worker and synthetic image files are unchanged from the preceding validated revision; clean-install and packaged-worker evidence above is retained, not counted as a new run.
 
 This is bounded labelled-name matching, not general Chinese named-entity detection. Multiple names in a list and romanized names following Chinese labels remain known pattern limitations. The updated exact PR head still needs the isolated Replit Linux check before OCR merge or rollout.
+
+
+## Linux form-layout correction
+
+The Linux assessment of 470695f06cd45a725f0fbb0e8634a617fe548642 passed clean installation, production build, packaging, original language fixtures, citations, concurrency and model-failure handling, but eight additional synthetic Chinese form layouts failed privacy checks. OCR inserted blank lines between labels and values, spaces inside the birth-date label, and one bracket in a numeric date. The earlier one-line-break correction was insufficient.
+
+All eight exact Linux text outputs and images are now retained as synthetic fixtures. The shared redactor accepts blank lines only before a complete short name-shaped field on the next nonempty line; it does not skip intervening text or normalize the document. Separate field labels and longer narrative are not treated as name prefixes by that rule. Labelled date matching accepts intra-label spacing and date punctuation observed in OCR, and still runs before names. Hearing dates and legal references are preserved. This does not establish general name recognition, complete anonymization or privilege. Existing list-name and romanized-name limitations remain.
+
+The eight retained text failures reproduced before the change. The corrected shared branch passes 49 privacy-boundary tests and typecheck. The OCR branch passes 71 focused image/privacy/process/model checks, typecheck and production build. A separate run of all 18 image cases against the packaged production worker also passes; those are repeated cases, not additional distinct coverage. Both synchronous and batch SDK payloads are intercepted, with no real provider transmission.
+
+The lockfile, worker, models and limits are unchanged from the Linux-assessed revision. That revision's clean-install and memory results remain evidence for that revision, not a new Linux run. Replit should verify the new exact head and rerun its bounded privacy/image checks. Nothing is merged or published, and no production data or receipts change.

@@ -45,6 +45,20 @@ describe('real local image extraction before provider calls', () => {
       expect(serialized).not.toContain('"type":"image"');expect(serialized).not.toContain(file.toString('base64'));
     }
   },120_000);
+  for (let i=0;i<8;i++) it(`redacts names and birth dates in the retained Linux layout ${i} through real OCR`, async()=>{
+    const file=readFileSync(`tests/fixtures/ocr/zh-split-${i}.png`);
+    const extracted=await extractImageText(file);
+    expect(extracted.replace(/\s/g,'')).toContain('张小明');expect(extracted).toContain('1990');
+    const document={file,mimeType:'image/png',filename:'synthetic-layout.png',language:'zh' as const};
+    await summarizeDocument(document);await createSummaryBatch([document]);
+    for(const request of [mocks.create.mock.calls.at(-1)?.[0],mocks.batch.mock.calls.at(-1)?.[0]]){
+      const payload=JSON.stringify(request);
+      expect(payload).toContain('[REDACTED_NAME]');expect(payload).toContain('[REDACTED_DOB]');
+      expect(payload.replace(/\s/g,'')).not.toContain('张小明');expect(payload).not.toContain('1990');
+      expect(payload).toContain('2030');expect(payload).toContain('1343');expect(payload).toContain('2000e-2');
+      expect(payload).not.toContain('"type":"image"');expect(payload).not.toContain(file.toString('base64'));
+    }
+  },120_000);
   it('preserves literal section symbols through actual OCR and redaction',async()=>{
     const file=readFileSync('tests/fixtures/ocr/citations.png');
     await summarizeDocument({file,mimeType:'image/png',filename:'citations.png'});
