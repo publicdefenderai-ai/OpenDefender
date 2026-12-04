@@ -1974,7 +1974,7 @@ export default {
           "provider": {
             "label": "致医疗服务提供者——通知临时护理变化",
             "subject": "Subject: Temporary Change in Caregiver Contact — [Dependent's Full Name]",
-            "body": "Dear [Doctor's Name / Provider / Care Coordinator],\n\nI am writing to let you know that I will be temporarily less available to serve as the primary caregiver and contact for [Dependent's Full Name] (Date of Birth: [DOB]).\n\nEffective [date], the temporary primary contact for [Dependent's Name]'s care will be:\n\nName: [Caregiver's Full Name]\nRelationship: [e.g., sibling, adult child, family friend]\nPhone: [Caregiver's phone]\nEmail: [Caregiver's email]\n\n[Caregiver's Name] is authorized to:\n• Attend appointments with [Dependent's Name]\n• Receive medical information and updates\n• Make routine care decisions on [Dependent's Name]'s behalf\n\nI remain reachable at [your phone / email] for anything that requires my direct involvement. Please update your records accordingly. If a signed authorization form is required, please send it to me at [your email] and I will return it promptly.\n\nThank you for the care you provide to [Dependent's Name].\n\nSincerely,\n[Your Name]\n[Your Phone]\n[Your Email]"
+            "body": "尊敬的[医生姓名 / 医疗服务提供者 / 护理协调员]：\n\n我暂时无法像以往一样担任[被照护者全名]（出生日期：[日期]）的照护者和联系人。\n\n拟自[日期]起安排以下后备联系人：\n姓名：[照护者全名]\n关系：[关系]\n电话：[照护者电话]\n电子邮箱：[照护者邮箱]\n\n请说明贵机构更新照护联系人、允许他人陪同就诊以及向后备照护者分享医疗信息的程序。请告知需要哪些表格或已有文件，以及应由谁同意或签字。\n\n也请说明，如需由他人同意治疗，还需要哪些单独的权限或文件。本信本身不授权查阅病历，也不授予任何人作出医疗决定的权力。\n\n您可以通过[您的电话 / 邮箱]与我联系，协调这些安排。\n\n感谢您的帮助。\n\n此致\n[您的姓名]\n[您的电话]\n[您的邮箱]"
           }
         },
         "callScripts": {
@@ -2000,6 +2000,18 @@ export default {
         }
       },
       "resources": {
+        "hipaaSharing": {
+          "name": "HHS：与家人和朋友分享信息",
+          "description": "说明医疗机构何时可以分享与照护有关的信息，包括某些无需书面授权的情形。"
+        },
+        "healthRepresentatives": {
+          "name": "HHS：个人代表",
+          "description": "说明医疗决定权和州法律如何影响代表获取医疗信息的权限。"
+        },
+        "medicareDisclosure": {
+          "name": "Medicare：医疗信息披露授权（CMS-10106）",
+          "description": "允许 Medicare 向指定人员分享个人医疗信息的官方表格。该表格不赋予治疗决定权。"
+        },
         "eldercareLocator": {
           "description": "免费的全国性服务，将照顾者与当地老龄服务区域机构连接，提供家庭护理、送餐计划、交通、成人日间服务和照顾者支持。"
         },
@@ -2026,7 +2038,7 @@ export default {
         },
         "q2": {
           "question": "我需要告诉护理提供者我的法律状况吗？",
-          "answer": "不需要。护理提供者——医生、家庭健康助理、日间项目协调员——不需要了解你的法律状况。他们需要的是实际更新：临时联系人是谁，谁被授权接收信息和做出决定，以及护理例行是否有任何变化。一封简短、实际的信件或电话就足够了。"
+          "answer": "照护情况更新可以说明您的时间安排、拟定的后备联系人及照护日常安排的变化。更新本身不会授予获取医疗信息或同意治疗的权限。患者或有权代理患者的人可能需要填写医疗机构的表格。HIPAA 也允许在患者同意或不反对时，或患者不在场或无法表示同意、且医疗机构判断分享符合患者利益时，向家人或朋友分享部分与照护有关的信息。医疗决定权是另一回事，取决于州法律以及适用的医疗代理、监护或未成年人照护授权。Medicare 的信息披露授权仅涉及 Medicare 的信息，不赋予治疗决定权。"
         },
         "q3": {
           "question": "如果我的被赡养人领取的福利由我管理怎么办？",

@@ -1972,7 +1972,7 @@ export default {
           "provider": {
             "label": "Letter to Healthcare Provider — Notifying of Temporary Care Change",
             "subject": "Subject: Temporary Change in Caregiver Contact — [Dependent's Full Name]",
-            "body": "Dear [Doctor's Name / Provider / Care Coordinator],\n\nI am writing to let you know that I will be temporarily less available to serve as the primary caregiver and contact for [Dependent's Full Name] (Date of Birth: [DOB]).\n\nEffective [date], the temporary primary contact for [Dependent's Name]'s care will be:\n\nName: [Caregiver's Full Name]\nRelationship: [e.g., sibling, adult child, family friend]\nPhone: [Caregiver's phone]\nEmail: [Caregiver's email]\n\n[Caregiver's Name] is authorized to:\n• Attend appointments with [Dependent's Name]\n• Receive medical information and updates\n• Make routine care decisions on [Dependent's Name]'s behalf\n\nI remain reachable at [your phone / email] for anything that requires my direct involvement. Please update your records accordingly. If a signed authorization form is required, please send it to me at [your email] and I will return it promptly.\n\nThank you for the care you provide to [Dependent's Name].\n\nSincerely,\n[Your Name]\n[Your Phone]\n[Your Email]"
+            "body": "Dear [Doctor's Name / Provider / Care Coordinator],\n\nI will be temporarily less available as a caregiver and contact for [Dependent's Full Name] (Date of Birth: [DOB]).\n\nProposed backup contact from [date]:\nName: [Caregiver's Full Name]\nRelationship: [relationship]\nPhone: [Caregiver's phone]\nEmail: [Caregiver's email]\n\nPlease explain your process for updating care contacts, allowing someone to attend appointments, and sharing health information with a backup caregiver. Please identify any forms or existing documents you need, and who must consent or sign.\n\nPlease also explain what separate authority or documentation would be needed for someone to consent to treatment. This letter does not itself authorize access to medical records or give anyone authority to make health care decisions.\n\nI can be reached at [your phone / email] to coordinate these arrangements.\n\nThank you for your help.\n\nSincerely,\n[Your Name]\n[Your Phone]\n[Your Email]"
           }
         },
         "callScripts": {
@@ -1998,6 +1998,18 @@ export default {
         }
       },
       "resources": {
+        "hipaaSharing": {
+          "name": "HHS: sharing information with family and friends",
+          "description": "Explains when providers may share care-related information, including sharing without a written authorization in some circumstances."
+        },
+        "healthRepresentatives": {
+          "name": "HHS: personal representatives",
+          "description": "Explains how health care decision authority and state law affect a representative’s access to health information."
+        },
+        "medicareDisclosure": {
+          "name": "Medicare: authorization to disclose health information (CMS-10106)",
+          "description": "Official form for allowing Medicare to share personal health information with a named person. It does not grant treatment decision-making authority."
+        },
         "eldercareLocator": {
           "description": "Free national service connecting caregivers with local Area Agencies on Aging, which offer home care, meal programs, transportation, adult day services, and caregiver support."
         },
@@ -2024,7 +2036,7 @@ export default {
         },
         "q2": {
           "question": "Do I need to tell care providers about my legal situation?",
-          "answer": "No. Care providers — doctors, home health aides, day program coordinators — don't need to know your legal situation. What they need is a practical update: who the temporary contact person is, who is authorized to receive information and make decisions, and whether anything about the care routine is changing. A brief, factual letter or call is all that's required."
+          "answer": "A care update can focus on availability, a proposed backup contact and changes to the care routine. It does not itself grant access to health information or authority to consent to treatment. The patient or an authorized representative may need to complete the provider's forms. HIPAA also permits some care-related sharing with family or friends when the patient agrees or does not object, or when a provider judges sharing to be in an unavailable or incapacitated patient's best interest. Decision-making authority is separate and depends on state law and any applicable health care proxy, guardianship or minor-caregiver authorization. Medicare's disclosure authorization concerns information from Medicare, not treatment decisions."
         },
         "q3": {
           "question": "What if my dependent gets benefits I manage for them?",
