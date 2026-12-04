@@ -119,3 +119,8 @@ it.each(['法律引用：18 U.S.C. § 1343','开庭日期：2030年12月10日','
  const input='姓名:\n\n'+context;
  expect(redactText(input)).toBe(input);
 });
+
+it('handles many CRLF blank lines without reinterpreting CRLF as two competing separators',()=>{
+ const input='\u59d3\u540d:'+ '\r\n'.repeat(300) + '18 U.S.C. \u00a7 1343';
+ expect(redactText(input)).toBe(input);
+});

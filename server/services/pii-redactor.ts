@@ -234,7 +234,7 @@ const ADDITIONAL_PII_PATTERNS = {
 // OCR can insert spaces within labels and blank lines between form fields.
 // Match labelled spans only; never normalize whitespace across a document.
 const NAME_HORIZONTAL_SPACE = String.raw`[^\S\r\n\u2028\u2029]*`;
-const NAME_LINE_BREAK = String.raw`(?:\r\n|[\r\n\u2028\u2029])`;
+const NAME_LINE_BREAK = String.raw`(?:\r\n|\r(?!\n)|[\n\u2028\u2029])`;
 const CHINESE_NAME_LABEL = `(?:姓${NAME_HORIZONTAL_SPACE}名|名${NAME_HORIZONTAL_SPACE}字|我${NAME_HORIZONTAL_SPACE}叫)`;
 const CHINESE_BIRTH_DATE_LABEL = `出${NAME_HORIZONTAL_SPACE}生${NAME_HORIZONTAL_SPACE}日${NAME_HORIZONTAL_SPACE}期`;
 const CHINESE_NAME_VALUE = String.raw`\p{Script=Han}(?:${NAME_HORIZONTAL_SPACE}[\p{Script=Han}·]){1,7}`;
