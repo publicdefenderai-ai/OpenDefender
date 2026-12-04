@@ -19,3 +19,11 @@ Validation on macOS, Node 24.13.0:
 These local checks do not replace Linux verification. Replit should clean-install and build the new exact PR head, then rerun the bounded OCR assessment with its fictional fixtures, intercepted single/batch provider payloads, citation checks, concurrency/recovery, model failures and Linux memory observation. The earlier Linux measurements remain evidence for the earlier candidate only. No full application or production-capacity claim is made.
 
 No publication, production data operation, receipt change or external provider request is authorized by this work. Pattern-based redaction is not complete anonymization and does not create privilege. Image uploads remain pending review and the updated Linux check.
+
+## Multiline labelled-name regression correction
+
+The shared correction now accepts one line break between the Chinese name label and value, or before/after the optional 是 connector. Horizontal OCR spacing remains supported; blank paragraphs are not joined. Birth-date replacement runs before name replacement so an adjacent name cannot consume the birth-date label before its value is removed.
+
+Before the correction, the added regression checks produced 17 failures. After it, PR365 passes all 38 shared privacy-boundary tests and typecheck. This OCR branch passes typecheck/build and all 52 focused image/privacy/process/model checks, including synchronous and batch request inspection for eight multiline variants. The lockfile, models, worker and synthetic image files are unchanged from the preceding validated revision; clean-install and packaged-worker evidence above is retained, not counted as a new run.
+
+This is bounded labelled-name matching, not general Chinese named-entity detection. Multiple names in a list and romanized names following Chinese labels remain known pattern limitations. The updated exact PR head still needs the isolated Replit Linux check before OCR merge or rollout.
