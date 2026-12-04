@@ -1,3 +1,4 @@
+import mediaRows from "../shared/texas-media-phishing.json";
 import realPropertyRows from "../shared/texas-real-property.json";
 import giftCardRows from "../shared/texas-gift-card.json";
 import { afterEach, describe, expect, it } from "vitest";
@@ -36,7 +37,7 @@ describe("Texas enactment identities", () => {
       expect(() => texasReviewedUrl({ ...ref, enactment: bad as never })).toThrow();
     }
     expect(texasReviewedUrl({ ...ref, enactment: sibling })).toContain("SB01809F.htm");
-    expect(() => texasReviewedUrl({ ...ref, enactment: { ...identity, chapter: 1154, bill: "S.B. 2373", section: 2 } })).toThrow();
+    expect(() => texasReviewedUrl({ ...ref, enactment: { ...identity, chapter: 9999, bill: "S.B. 2373", section: 2 } })).toThrow();
   });
   it("retains all four versions while selecting the exact bill body and reader", () => {
     const doc = selected(); validateTexasEnactmentDocument(doc);
@@ -94,7 +95,12 @@ describe("Texas enactment identities", () => {
     const manifest=loadTexasAuthorityManifest();
     const seed=buildTexasSourceDatabaseSeed(manifest);
     expect(seed.selectableChargeIds).toContain(packet.scopes[0].id);
-    for (const record of manifest.catalogRecords.filter(r=>!packet.scopes.some(s=>s.id===r.chargeId) && !giftCardRows.some(s=>s.id===r.chargeId) && !realPropertyRows.some(s=>s.id===r.chargeId))) for (const p of record.provisions) {
+    for (const record of manifest.catalogRecords.filter(r=>!packet.scopes.some(s=>s.id===r.chargeId) && !giftCardRows.some(s=>s.id===r.chargeId) && !realPropertyRows.some(s=>s.id===r.chargeId) && !mediaRows.some(s=>s.id===r.chargeId))) for (const p of record.provisions) {
+      if (p.lawId === "USC10") {
+        expect(["1044", "1044a", "1044b", "1044d", "801"]).toContain(p.section);
+        expect(p.sourceKey).toBe(`tx:incorporated:USC10:${p.section}`);
+        continue;
+      }
       expect(p.sourceKey).toBe(`tx:${p.lawId}:${p.section}`);
       expect(buildTexasSourceKey(p.lawId,p.section)).toBe(p.sourceKey);
       expect(p.metadata.enactment).toBeUndefined();

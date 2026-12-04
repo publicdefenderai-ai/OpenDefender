@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "tx-pc-32-56-media-under-100",
+    "name": "Financial abuse through artificially generated media: less than $100",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "misdemeanor",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse through use of artificially generated media disseminated to another person under (b)(1). The incorporated S.B. 2373 version of Civil Practice and Remedies Code §100B.001 defines the media as an image, audio file, video file, radio broadcast, written text or other media created or modified using artificial intelligence or other computer software with intent to deceive. Artificial intelligence is a machine-based system that, for explicit or implicit objectives, makes predictions, recommendations or decisions influencing real or virtual environments. Use of AI alone, without the required financial abuse, dissemination and applicable mental states, is not this offense. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "Class B misdemeanor under (c)(1) when the value of the property taken, appropriated, obtained, retained or used is less than $100: ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-media-100-749",
+    "name": "Financial abuse through artificially generated media: $100 or more but less than $750",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "misdemeanor",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse through use of artificially generated media disseminated to another person under (b)(1). The incorporated S.B. 2373 version of Civil Practice and Remedies Code §100B.001 defines the media as an image, audio file, video file, radio broadcast, written text or other media created or modified using artificial intelligence or other computer software with intent to deceive. Artificial intelligence is a machine-based system that, for explicit or implicit objectives, makes predictions, recommendations or decisions influencing real or virtual environments. Use of AI alone, without the required financial abuse, dissemination and applicable mental states, is not this offense. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "Class A misdemeanor under (c)(2) when the value of the property taken, appropriated, obtained, retained or used is $100 or more but less than $750: ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-media-750-2499",
+    "name": "Financial abuse through artificially generated media: $750 or more but less than $2,500",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "felony",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse through use of artificially generated media disseminated to another person under (b)(1). The incorporated S.B. 2373 version of Civil Practice and Remedies Code §100B.001 defines the media as an image, audio file, video file, radio broadcast, written text or other media created or modified using artificial intelligence or other computer software with intent to deceive. Artificial intelligence is a machine-based system that, for explicit or implicit objectives, makes predictions, recommendations or decisions influencing real or virtual environments. Use of AI alone, without the required financial abuse, dissemination and applicable mental states, is not this offense. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "State jail felony under (c)(3) when the value of the property taken, appropriated, obtained, retained or used is $750 or more but less than $2,500: ordinarily 180 days to two years in a state jail and an optional fine up to $10,000 under §12.35. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(3)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-media-2500-29999",
+    "name": "Financial abuse through artificially generated media: $2,500 or more but less than $30,000",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "felony",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse through use of artificially generated media disseminated to another person under (b)(1). The incorporated S.B. 2373 version of Civil Practice and Remedies Code §100B.001 defines the media as an image, audio file, video file, radio broadcast, written text or other media created or modified using artificial intelligence or other computer software with intent to deceive. Artificial intelligence is a machine-based system that, for explicit or implicit objectives, makes predictions, recommendations or decisions influencing real or virtual environments. Use of AI alone, without the required financial abuse, dissemination and applicable mental states, is not this offense. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "Third-degree felony under (c)(4) when the value of the property taken, appropriated, obtained, retained or used is $2,500 or more but less than $30,000: ordinarily 2–10 years in prison and an optional fine up to $10,000 under §12.34. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-media-30000-149999",
+    "name": "Financial abuse through artificially generated media: $30,000 or more but less than $150,000",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "felony",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse through use of artificially generated media disseminated to another person under (b)(1). The incorporated S.B. 2373 version of Civil Practice and Remedies Code §100B.001 defines the media as an image, audio file, video file, radio broadcast, written text or other media created or modified using artificial intelligence or other computer software with intent to deceive. Artificial intelligence is a machine-based system that, for explicit or implicit objectives, makes predictions, recommendations or decisions influencing real or virtual environments. Use of AI alone, without the required financial abuse, dissemination and applicable mental states, is not this offense. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "Second-degree felony under (c)(5) when the value of the property taken, appropriated, obtained, retained or used is $30,000 or more but less than $150,000: ordinarily 2–20 years in prison and an optional fine up to $10,000 under §12.33. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(5)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-media-150000-plus",
+    "name": "Financial abuse through artificially generated media: $150,000 or more",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "felony",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse through use of artificially generated media disseminated to another person under (b)(1). The incorporated S.B. 2373 version of Civil Practice and Remedies Code §100B.001 defines the media as an image, audio file, video file, radio broadcast, written text or other media created or modified using artificial intelligence or other computer software with intent to deceive. Artificial intelligence is a machine-based system that, for explicit or implicit objectives, makes predictions, recommendations or decisions influencing real or virtual environments. Use of AI alone, without the required financial abuse, dissemination and applicable mental states, is not this offense. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "First-degree felony under (c)(6) when the value of the property taken, appropriated, obtained, retained or used is $150,000 or more: ordinarily 5–99 years or life in prison and an optional fine up to $10,000 under §12.32. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(6)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-phishing-under-100",
+    "name": "Financial abuse through phishing: less than $100",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "misdemeanor",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse by deceiving or manipulating another person into providing personal, financial or identifying information through email, electronic communication or other digital means under (b)(2). This criminal subdivision requires the person to provide the information; the separate civil definition of a phishing communication as an attempt does not replace that requirement. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "Class B misdemeanor under (c)(1) when the value of the property taken, appropriated, obtained, retained or used is less than $100: ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-phishing-100-749",
+    "name": "Financial abuse through phishing: $100 or more but less than $750",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "misdemeanor",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse by deceiving or manipulating another person into providing personal, financial or identifying information through email, electronic communication or other digital means under (b)(2). This criminal subdivision requires the person to provide the information; the separate civil definition of a phishing communication as an attempt does not replace that requirement. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "Class A misdemeanor under (c)(2) when the value of the property taken, appropriated, obtained, retained or used is $100 or more but less than $750: ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-phishing-750-2499",
+    "name": "Financial abuse through phishing: $750 or more but less than $2,500",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "felony",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse by deceiving or manipulating another person into providing personal, financial or identifying information through email, electronic communication or other digital means under (b)(2). This criminal subdivision requires the person to provide the information; the separate civil definition of a phishing communication as an attempt does not replace that requirement. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "State jail felony under (c)(3) when the value of the property taken, appropriated, obtained, retained or used is $750 or more but less than $2,500: ordinarily 180 days to two years in a state jail and an optional fine up to $10,000 under §12.35. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(3)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-phishing-2500-29999",
+    "name": "Financial abuse through phishing: $2,500 or more but less than $30,000",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "felony",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse by deceiving or manipulating another person into providing personal, financial or identifying information through email, electronic communication or other digital means under (b)(2). This criminal subdivision requires the person to provide the information; the separate civil definition of a phishing communication as an attempt does not replace that requirement. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "Third-degree felony under (c)(4) when the value of the property taken, appropriated, obtained, retained or used is $2,500 or more but less than $30,000: ordinarily 2–10 years in prison and an optional fine up to $10,000 under §12.34. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-phishing-30000-149999",
+    "name": "Financial abuse through phishing: $30,000 or more but less than $150,000",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "felony",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse by deceiving or manipulating another person into providing personal, financial or identifying information through email, electronic communication or other digital means under (b)(2). This criminal subdivision requires the person to provide the information; the separate civil definition of a phishing communication as an attempt does not replace that requirement. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "Second-degree felony under (c)(5) when the value of the property taken, appropriated, obtained, retained or used is $30,000 or more but less than $150,000: ordinarily 2–20 years in prison and an optional fine up to $10,000 under §12.33. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(5)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-phishing-150000-plus",
+    "name": "Financial abuse through phishing: $150,000 or more",
+    "officialTitle": "FINANCIAL ABUSE USING ARTIFICIALLY GENERATED MEDIA OR PHISHING.",
+    "category": "felony",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 1154 (S.B. 2373), §2",
+    "conduct": "Knowingly engaging in financial abuse by deceiving or manipulating another person into providing personal, financial or identifying information through email, electronic communication or other digital means under (b)(2). This criminal subdivision requires the person to provide the information; the separate civil definition of a phishing communication as an attempt does not replace that requirement. Financial abuse has the definition incorporated from §32.55: wrongful taking, appropriation, obtaining, retention or use of another person’s money or property by any means, including through undue influence, or assisting such conduct. It includes financial exploitation through a relationship of confidence or trust, but that relationship is not required for every alternative. This record does not assume the separate elderly-victim offense condition or automatically apply the caregiver presumption. Under (d), this offense does not apply, for content provided by another person, to a provider of an interactive computer service defined in 47 U.S.C. §230(f), a telecommunications service defined in 47 U.S.C. §153, or an FCC-licensed radio or television station. That content condition is not blanket immunity for a provider’s own content.",
+    "penalty": "First-degree felony under (c)(6) when the value of the property taken, appropriated, obtained, retained or used is $150,000 or more: ordinarily 5–99 years or life in prison and an optional fine up to $10,000 under §12.32. Section 32.02 uses fair market value at the time and place of the offense, or replacement cost within a reasonable time if that value cannot be ascertained; documents without a readily ascertainable market value use the special debt or economic-loss rules in (b). Subsection (c) deems a value of $750 or more but less than $2,500 when value cannot reasonably be ascertained under (a) and (b). Under (d), consideration or a legal interest proved by the actor by a preponderance of the evidence is deducted as prescribed. Value and the applicable conduct must be established; no grade is inferred solely from a message or image. S.B. 2373 §§2 and 4 created this offense effective September 1, 2025; earlier conduct is not made this new offense retroactively. The Act’s §3 transition applies to the civil action under §100B.002, not this criminal offense. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)(6)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 2
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.55",
+        "subdivision": "(a)(2)-(3),(b)-(c),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "USC47",
+        "section": "230",
+        "subdivision": "(f)(2),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC47",
+        "section": "153",
+        "subdivision": "(50),(53)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "100B.001",
+        "subdivision": "(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 1154,
+          "bill": "S.B. 2373",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  }
+]

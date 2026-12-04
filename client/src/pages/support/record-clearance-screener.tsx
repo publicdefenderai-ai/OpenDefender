@@ -1,3 +1,4 @@
+import { ContextualResource } from '@/components/resources/contextual-resource';
 import { stateCourtWebsites } from "@shared/state-court-websites";
 import { type Ref, useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -312,6 +313,7 @@ export default function RecordClearanceScreener() {
         <h1>{t("screener.title")}</h1>
         <p className="clearance-intro">{t("screener.subtitle")}</p>
         <Link href="/support/reputation" className="clearance-return">{t("screener.backToReputation")}</Link>
+        <ContextualResource resource="restoration" />
         <section className="clearance-work">
           {!showResult ? (
             <>

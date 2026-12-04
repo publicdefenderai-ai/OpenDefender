@@ -1,3 +1,5 @@
+import { texasIncorporatedSource } from "../../shared/texas-incorporated-sources";
+import { extractTexasIncorporatedDocument, extractOlrcReleaseEvidence, texasIncorporatedFetchUrl, OLRC_CURRENT_RELEASE_URL, type OlrcReleaseEvidence } from "../../server/data/texas-incorporated-document";
 import { selectTexasEnactmentDocument } from "../../server/data/texas-enactment-document";
 import { compactTexasManifest } from "../../server/data/texas-manifest-format";
 /**
@@ -144,14 +146,27 @@ export async function main(): Promise<void> {
   const errors = new Map<string, string>();
   let requests = 0;
 
+  // Choose federal URLs from a fresh official index, never from a pinned historical edition.
+  let olrcRelease: OlrcReleaseEvidence | undefined;
+  const needsOlrc = txCharges.some(charge => texasReferencesForCharge(charge).some(ref => texasIncorporatedSource(ref)?.jurisdiction === "US"));
+  if (needsOlrc) {
+    const result = await fetchChapter(OLRC_CURRENT_RELEASE_URL);
+    if (!("error" in result)) {
+      try { olrcRelease = extractOlrcReleaseEvidence(result.html, new Date()); } catch { /* Federal dependencies remain withheld. */ }
+    }
+  }
+
   for (const charge of txCharges) {
     const references = texasReferencesForCharge(charge);
     for (const reference of references) {
       const chapter = reference.section.split(".")[0];
-      const chapterKey = `${reference.code}.${chapter}`;
+      const incorporated = texasIncorporatedSource(reference);
+      const chapterKey = incorporated?.key ?? `${reference.code}.${chapter}`;
       if (cache.has(chapterKey)) continue;
       if (requests > 0) await sleep(RATE_LIMIT_MS);
-      const chapterUrl = `${TCSS_BASE}/${reference.code}/htm/${reference.code}.${chapter}.htm`;
+      let chapterUrl: string;
+      try { chapterUrl = incorporated ? texasIncorporatedFetchUrl(reference, olrcRelease, importedAt) : `${TCSS_BASE}/${reference.code}/htm/${reference.code}.${chapter}.htm`; }
+      catch { cache.set(chapterKey, null); errors.set(chapterKey, "Missing verified OLRC current edition"); continue; }
       const result = await fetchChapter(chapterUrl);
       requests++;
       if ("error" in result) {
@@ -165,15 +180,29 @@ export async function main(): Promise<void> {
     }
   }
 
+  // Recheck after acquisition. A release rolling over during the run will fail
+  // each affected document's edition/header comparison instead of accepting stale text.
+  if (needsOlrc) {
+    olrcRelease = undefined;
+    const result = await fetchChapter(OLRC_CURRENT_RELEASE_URL);
+    if (!("error" in result)) {
+      try { olrcRelease = extractOlrcReleaseEvidence(result.html, new Date()); } catch { /* Federal dependencies remain withheld. */ }
+    }
+  }
   const catalogRecords = txCharges.map((charge) => {
     const references = texasReferencesForCharge(charge);
     const documents: TexasSourceDocument[] = [];
     for (const reference of references) {
       const chapter = reference.section.split(".")[0];
-      const chapterKey = `${reference.code}.${chapter}`;
+      const incorporated = texasIncorporatedSource(reference);
+      const chapterKey = incorporated?.key ?? `${reference.code}.${chapter}`;
       const html = cache.get(chapterKey);
       const sourceUrl = buildTexasSourceUrl(reference.code, chapter, reference.section);
       if (!html) continue;
+      if (incorporated) {
+        try { documents.push(extractTexasIncorporatedDocument(html, reference, importedAt, olrcRelease)); } catch { /* Missing verified dependency withholds the record below. */ }
+        continue;
+      }
       const document = extractDocument(
         html,
         reference.code,
@@ -187,7 +216,7 @@ export async function main(): Promise<void> {
       charge,
       documents,
       importedAt,
-      references.some((reference) => !cache.get(`${reference.code}.${reference.section.split(".")[0]}`))
+      references.some((reference) => !cache.get(texasIncorporatedSource(reference)?.key ?? `${reference.code}.${reference.section.split(".")[0]}`))
         ? "TCSS could not be retrieved for one or more required provisions."
         : undefined,
     );
@@ -200,7 +229,7 @@ export async function main(): Promise<void> {
   const manifest: TexasAuthorityManifest = {
     jurisdiction: "TX",
     generatedAt: importedAt,
-    source: "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",
+    source: "Official Texas statutes and enrolled Acts; incorporated U.S. Code definitions from OLRC",
     catalogRecords,
   };
   const outputPath = path.join(process.cwd(), "scripts/data-review/output/tx-source-manifest.json");

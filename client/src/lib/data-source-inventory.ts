@@ -78,3 +78,5 @@ export const DATA_SOURCE_CONFIDENCE: Record<DataSourceId, SourceConfidence> = {
   statistics: "secondary",
   ai: "conditional",
 };
+// Contextual publisher links are separate from the underlying legal-data inventory.
+export { CONTEXTUAL_RESOURCE_LINKS } from "./contextual-resource-links";

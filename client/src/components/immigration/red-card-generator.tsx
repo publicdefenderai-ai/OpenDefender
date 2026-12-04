@@ -1,3 +1,4 @@
+import { ContextualResource } from '@/components/resources/contextual-resource';
 import { useState, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -206,6 +207,7 @@ export function RedCardGenerator({ cards }: RedCardGeneratorProps) {
         </CardTitle>
       </CardHeader>
       <CardContent className="space-y-6">
+        <ContextualResource resource="redCards" adaptation />
         {/* Card type selector */}
         <div>
           <label className="text-sm font-medium text-foreground mb-2 block">

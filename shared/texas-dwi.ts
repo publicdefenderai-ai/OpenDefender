@@ -1,3 +1,4 @@
+import { texasIncorporatedSource } from "./texas-incorporated-sources";
 import { texasEnactmentReader, type TexasEnactmentIdentity } from "./texas-enactment-identity";
 import reviewed from "./texas-dwi-reviewed.json";
 
@@ -12,6 +13,9 @@ export function texasDwiCitation(ref: { code: string; section: string; subdivisi
 }
 
 export function texasDwiUrl(ref: { code: string; section: string; enactment?: TexasEnactmentIdentity }) {
+  const incorporated = texasIncorporatedSource(ref);
+  if (incorporated) return incorporated.sourceUrl;
+  if (ref.code.startsWith("USC")) throw new Error("Unreviewed federal dependency");
   const reader = texasEnactmentReader(ref);
   if (reader) return reader.url;
   return `https://tcss.legis.texas.gov/resources/${ref.code}/htm/${ref.code}.${ref.section.split(".")[0]}.htm#${ref.section}`;

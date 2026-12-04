@@ -1,0 +1,2096 @@
+[
+  {
+    "id": "tx-pc-32-43-commercial-bribery-recipient",
+    "name": "Commercial bribery: fiduciary soliciting or accepting a benefit",
+    "officialTitle": "COMMERCIAL BRIBERY.",
+    "category": "felony",
+    "code": "32.43(b)",
+    "citation": "Tex. Penal Code §32.43(b)",
+    "conduct": "Without the beneficiary’s consent, a fiduciary intentionally or knowingly solicits, accepts or agrees to accept a benefit from another on an agreement or understanding that it will influence the fiduciary’s conduct concerning the beneficiary’s affairs. A benefit alone, without that required agreement or understanding, does not establish the offense. For this section, a fiduciary includes an agent or employee; trustee, guardian, custodian, administrator, executor, conservator, receiver or similar fiduciary; lawyer, physician, accountant, appraiser or other professional advisor; or an officer, director, partner, manager or other participant directing a corporation or association. The beneficiary is the person for whom the fiduciary acts. A benefit includes anything reasonably regarded as economic gain or advantage, including a benefit to another person in whose welfare the beneficiary is interested.",
+    "penalty": "State jail felony under (d): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35, absent a separately established §12.35(c) finding. The alternative fine in (e) applies only to an individual fiduciary who gained a benefit through subsection (b): the court may replace the ordinary fine with a fine up to twice that gained benefit, in addition to imprisonment. It does not automatically apply to the giver branch. Business entities are governed separately by §12.51, including its alternative gain-based fine when its requirements are met; entity criminal responsibility must be established under §7.22. The offense predates the 2019 business-entity amendment; that amendment’s applicability is governed by S.B. 1258 §§5–7, effective September 1, 2019. Earlier conduct requires the applicable earlier version. No additional enhancement is presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.43",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.43",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.43",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.51",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "7.21",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.22",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-43-commercial-bribery-giver",
+    "name": "Commercial bribery: offering or conferring a benefit",
+    "officialTitle": "COMMERCIAL BRIBERY.",
+    "category": "felony",
+    "code": "32.43(c)",
+    "citation": "Tex. Penal Code §32.43(c)",
+    "conduct": "Offering, conferring or agreeing to confer a benefit whose acceptance is an offense under subsection (b). The offeror must act with a culpable mental state; this is not strict liability merely because money or another benefit changes hands. The required unlawful acceptance involves a fiduciary, lack of beneficiary consent and an agreement or understanding to influence conduct concerning the beneficiary’s affairs. The offeror’s culpability must concern the fiduciary relationship and prohibited influence, not merely awareness that a payment occurred. Mattox’s no-strict-liability analysis concerned an earlier breach-of-duty version; its historical wording is not an extra element substituted for the current consent-and-influence language. For this section, a fiduciary includes an agent or employee; trustee, guardian, custodian, administrator, executor, conservator, receiver or similar fiduciary; lawyer, physician, accountant, appraiser or other professional advisor; or an officer, director, partner, manager or other participant directing a corporation or association. The beneficiary is the person for whom the fiduciary acts. A benefit includes anything reasonably regarded as economic gain or advantage, including a benefit to another person in whose welfare the beneficiary is interested.",
+    "penalty": "State jail felony under (d): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35, absent a separately established §12.35(c) finding. The alternative fine in (e) applies only to an individual fiduciary who gained a benefit through subsection (b): the court may replace the ordinary fine with a fine up to twice that gained benefit, in addition to imprisonment. It does not automatically apply to the giver branch. Business entities are governed separately by §12.51, including its alternative gain-based fine when its requirements are met; entity criminal responsibility must be established under §7.22. The offense predates the 2019 business-entity amendment; that amendment’s applicability is governed by S.B. 1258 §§5–7, effective September 1, 2019. Earlier conduct requires the applicable earlier version. No additional enhancement is presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.43",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.43",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.43",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.51",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "7.21",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.22",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-under-100",
+    "name": "Fiduciary or financial-institution property misapplication: less than $100",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "misdemeanor",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is less than $100. This is the ordinary value grade, before a separately established elderly-victim enhancement. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500. Subsection (d) can raise only the (c)(1)–(6) grades by one category if its elderly-victim finding is established; the ordinary first-degree grade is excluded. The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-100-749",
+    "name": "Fiduciary or financial-institution property misapplication: $100 or more but less than $750",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "misdemeanor",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $100 or more but less than $750. This is the ordinary value grade, before a separately established elderly-victim enhancement. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Subsection (d) can raise only the (c)(1)–(6) grades by one category if its elderly-victim finding is established; the ordinary first-degree grade is excluded. The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-750-2499",
+    "name": "Fiduciary or financial-institution property misapplication: $750 or more but less than $2,500",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "misdemeanor",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $750 or more but less than $2,500. This is the ordinary value grade, before a separately established elderly-victim enhancement. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Subsection (d) can raise only the (c)(1)–(6) grades by one category if its elderly-victim finding is established; the ordinary first-degree grade is excluded. The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-2500-29999",
+    "name": "Fiduciary or financial-institution property misapplication: $2,500 or more but less than $30,000",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "felony",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $2,500 or more but less than $30,000. This is the ordinary value grade, before a separately established elderly-victim enhancement. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "State jail felony: ordinarily 180 days to two years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. Subsection (d) can raise only the (c)(1)–(6) grades by one category if its elderly-victim finding is established; the ordinary first-degree grade is excluded. The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-30000-149999",
+    "name": "Fiduciary or financial-institution property misapplication: $30,000 or more but less than $150,000",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "felony",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $30,000 or more but less than $150,000. This is the ordinary value grade, before a separately established elderly-victim enhancement. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000. Subsection (d) can raise only the (c)(1)–(6) grades by one category if its elderly-victim finding is established; the ordinary first-degree grade is excluded. The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-150000-299999",
+    "name": "Fiduciary or financial-institution property misapplication: $150,000 or more but less than $300,000",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "felony",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $150,000 or more but less than $300,000. This is the ordinary value grade, before a separately established elderly-victim enhancement. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years imprisonment and an optional fine up to $10,000. Subsection (d) can raise only the (c)(1)–(6) grades by one category if its elderly-victim finding is established; the ordinary first-degree grade is excluded. The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-300000-plus",
+    "name": "Fiduciary or financial-institution property misapplication: $300,000 or more",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "felony",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $300,000 or more. This is the ordinary value grade, before a separately established elderly-victim enhancement. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. Subsection (d) can raise only the (c)(1)–(6) grades by one category if its elderly-victim finding is established; the ordinary first-degree grade is excluded. The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-under-100-elderly",
+    "name": "Fiduciary or financial-institution property misapplication: less than $100 against elderly individual",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "misdemeanor",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is less than $100. This enhanced scope additionally requires it to be shown at trial that the offense was committed against an elderly individual, meaning age 65 or older under §22.04(c)(2). Age alone does not establish misapplication, the required capacity, substantial risk or diminished capacity. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both. Subsection (d) raises the corresponding (c)(1)–(6) category by one when its elderly-victim finding is established; it does not increase the first-degree grade under (c)(7). The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-100-749-elderly",
+    "name": "Fiduciary or financial-institution property misapplication: $100 or more but less than $750 against elderly individual",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "misdemeanor",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $100 or more but less than $750. This enhanced scope additionally requires it to be shown at trial that the offense was committed against an elderly individual, meaning age 65 or older under §22.04(c)(2). Age alone does not establish misapplication, the required capacity, substantial risk or diminished capacity. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both. Subsection (d) raises the corresponding (c)(1)–(6) category by one when its elderly-victim finding is established; it does not increase the first-degree grade under (c)(7). The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-750-2499-elderly",
+    "name": "Fiduciary or financial-institution property misapplication: $750 or more but less than $2,500 against elderly individual",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "felony",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $750 or more but less than $2,500. This enhanced scope additionally requires it to be shown at trial that the offense was committed against an elderly individual, meaning age 65 or older under §22.04(c)(2). Age alone does not establish misapplication, the required capacity, substantial risk or diminished capacity. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "State jail felony: ordinarily 180 days to two years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. Subsection (d) raises the corresponding (c)(1)–(6) category by one when its elderly-victim finding is established; it does not increase the first-degree grade under (c)(7). The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-2500-29999-elderly",
+    "name": "Fiduciary or financial-institution property misapplication: $2,500 or more but less than $30,000 against elderly individual",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "felony",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $2,500 or more but less than $30,000. This enhanced scope additionally requires it to be shown at trial that the offense was committed against an elderly individual, meaning age 65 or older under §22.04(c)(2). Age alone does not establish misapplication, the required capacity, substantial risk or diminished capacity. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years imprisonment and an optional fine up to $10,000. Subsection (d) raises the corresponding (c)(1)–(6) category by one when its elderly-victim finding is established; it does not increase the first-degree grade under (c)(7). The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-30000-149999-elderly",
+    "name": "Fiduciary or financial-institution property misapplication: $30,000 or more but less than $150,000 against elderly individual",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "felony",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $30,000 or more but less than $150,000. This enhanced scope additionally requires it to be shown at trial that the offense was committed against an elderly individual, meaning age 65 or older under §22.04(c)(2). Age alone does not establish misapplication, the required capacity, substantial risk or diminished capacity. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years imprisonment and an optional fine up to $10,000. Subsection (d) raises the corresponding (c)(1)–(6) category by one when its elderly-victim finding is established; it does not increase the first-degree grade under (c)(7). The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-45-misapplication-150000-299999-elderly",
+    "name": "Fiduciary or financial-institution property misapplication: $150,000 or more but less than $300,000 against elderly individual",
+    "officialTitle": "MISAPPLICATION OF FIDUCIARY PROPERTY OR PROPERTY OF FINANCIAL INSTITUTION.",
+    "category": "felony",
+    "code": "32.45(b)",
+    "citation": "Tex. Penal Code §32.45(b)",
+    "conduct": "Intentionally, knowingly or recklessly misapplying property held as a fiduciary, or property of a financial institution, in a manner involving substantial risk of loss to the owner or to a person for whose benefit the property is held. Actual completed loss is not an additional statutory element. Misapply means dealing with property contrary to an agreement under which it is held, or a law prescribing its custody or disposition. Property may be held by the actor as a fiduciary or be property of a financial institution; these are separate statutory alternatives. For this section, fiduciary includes a trustee, guardian, administrator, executor, conservator or receiver; an attorney in fact or agent appointed under a durable power of attorney governed by Estates Code Subtitle P, Title 2; another person acting in a fiduciary capacity, except a commercial bailee unless party to a motor-fuel sales agreement with a distributor or supplier as defined by Tax Code §162.001; and an officer, manager, employee or agent carrying on fiduciary functions for a fiduciary. Motor-fuel distributor and supplier are the specific Tax Code categories, not simply any business called a distributor or supplier. Berry v. State construes the residual fiduciary-capacity category to require a special confidence or trust relationship in which one party is obligated to act primarily for the other’s benefit: an ordinary arm’s-length sale and the purchaser’s subjective trust alone do not establish that category. This does not erase the other expressly listed roles or the financial-institution alternative. Durable-power-of-attorney status must satisfy the applicable Estates Code provisions, including their exclusions, governing-law and out-of-jurisdiction validity rules. A qualifying military power of attorney under 10 U.S.C. §1044b is an alternative under §751.0023(b), and is exempt from state form, substance, formality or recording requirements; its federal status is not lost merely because the prescribed explanatory statement is absent. Section 1044b(b) includes notarization under §1044a or another applicable state or federal law. Section 1044a’s authorized notaries and covered persons, including its §1044 eligibility reference, govern that route; this is not a claim that everyone is entitled to military legal assistance. Financial institution includes a bank, insurance company, credit union, building and loan association, savings and loan association, investment trust, investment company or other organization held out to the public as a place of deposit for funds or medium of savings or collective investment. The property value for this scope is $150,000 or more but less than $300,000. This enhanced scope additionally requires it to be shown at trial that the offense was committed against an elderly individual, meaning age 65 or older under §22.04(c)(2). Age alone does not establish misapplication, the required capacity, substantial risk or diminished capacity. Chapter 32 defines property and value, including fair market value at the offense time and place, replacement cost when appropriate, and the special document rules. If value cannot reasonably be ascertained under §32.02(a) and (b), it is deemed $750 or more but less than $2,500, not an exact $750. Consideration given or a legal interest is deducted if the actor proves it by a preponderance of the evidence. Section 32.03 permits aggregation of amounts obtained under one scheme or continuing course of conduct, not arbitrary combination of unrelated transactions.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. Subsection (d) raises the corresponding (c)(1)–(6) category by one when its elderly-victim finding is established; it does not increase the first-degree grade under (c)(7). The current value bands took effect September 1, 2015 under H.B. 1396 §§21 and 30–31; if an offense element occurred earlier, the applicable earlier law controls. The offense itself predates those bands, and the current durable-power-of-attorney provisions are not represented as having existed unchanged in 2015. Current role and governing-law provisions must be matched to the alleged conduct date. Subsection (e) concerns concurrent Attorney General jurisdiction, with local prosecutor consent, for the state Medicaid program; it does not create a different grade or extend that program reference to every insurer or Medicare. Other punishment enhancements require their own findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(c)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.45",
+        "subdivision": "(d)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "162.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0015",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "751.0024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044a",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044b",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "1044d",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC10",
+        "section": "801",
+        "subdivision": "(13)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]

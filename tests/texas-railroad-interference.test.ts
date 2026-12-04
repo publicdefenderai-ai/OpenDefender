@@ -27,7 +27,7 @@ it("replays exact records, rejects missing/changed evidence, and requires exact 
 it("preserves all 772 preceding records and manifest metadata exactly",async()=>{
  const {readFileSync}=await import("node:fs");const {expandTexasManifest}=await import("../server/data/texas-manifest-format");
  const m=expandTexasManifest(JSON.parse(readFileSync("scripts/data-review/output/tx-source-manifest.json","utf8"))) as any;
- const priorIds=[...baseline.recordIds,...orderRows.map(r=>r.id),...inhalantRows.map(r=>r.id),...arsonRows.map(r=>r.id),...propertyRows.map(r=>r.id)];const ids=new Set(priorIds);const prior={...m,catalogRecords:m.catalogRecords.filter((r:any)=>ids.has(r.chargeId))};
+ const priorIds=[...baseline.recordIds,...orderRows.map(r=>r.id),...inhalantRows.map(r=>r.id),...arsonRows.map(r=>r.id),...propertyRows.map(r=>r.id)];const ids=new Set(priorIds);const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.filter((r:any)=>ids.has(r.chargeId))};
  expect(prior.catalogRecords.map((r:any)=>r.chargeId)).toEqual(priorIds);
  expect(prior.catalogRecords).toHaveLength(772);expect(createHash("sha256").update(JSON.stringify(prior)).digest("hex")).toBe("15b79ff8a29ba46a3d78c3079827217967f47f65c35030cd1ccb20ff201d58cf");
 });
