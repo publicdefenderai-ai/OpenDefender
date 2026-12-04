@@ -94,6 +94,69 @@
       "signatureRowHtml": "<tr class=\"c-bill--actions-table--row\">\n                              <td class=\"c-bill--actions-table-col1\">Nov 20, 2015</td>\n                              <td class=\"c-bill--actions-table-col2\">\n                                                                                                                                                                                                          <span class=\"c-bill--action-line-senate\">signed chap.472</span><br>\n                                                              </td>\n                            </tr>",
       "signatureRowSha256": "459729ffbea2d79b65420412305649e87cd87091136c18b6f93e334cddd5436c",
       "normalization": "Exact final enacted preformatted blocks, tags removed, entities decoded, outside whitespace trimmed. Earlier versions and sponsor memoranda excluded."
+    },
+    {
+      "sourceKey": "ny:enactment:2002:598",
+      "sourceUrl": "https://nyassembly.gov/leg/?bn=A11756&term=2001&Summary=Y&Actions=Y&Text=Y",
+      "retrievedAt": "2026-12-04T22:52:44.397453+00:00",
+      "pageSha256": "f10a47f3d8f8de912c7d9106b91107a3a58e74145594dbac1da97985ec75a303",
+      "bill": "2001-a11756",
+      "chapter": "598",
+      "signedDate": "2002-09-24",
+      "effectiveDate": "2002-11-01",
+      "text": "STATE OF NEW YORK\n        ________________________________________________________________________\n \n                                          11756\n \n                   IN ASSEMBLY\n \n                                      June 17, 2002\n                                       ___________\n \n        Introduced  by  COMMITTEE  ON  RULES  --  (at request of M. of A. Green,\n          Tokasz, Lentol, Weisenberg, Norman, M. Cohen, Stringer, Nolan, Seddio,\n          Colton, Levy,  Lavelle,  Abbate,  Clark,  Cook,  Cymbrowitz,  Farrell,\n          Gordon,  Heastie,  Hooper,  Lafayette,  Markey, Mayersohn, McLaughlin,\n          Millman, Perry, Towns, Wright)  --  read  once  and  referred  to  the\n          Committee on Codes\n \n\n        AN  ACT  to  amend  the  penal  law  and  the public authorities law, in\n          relation to assaults against certain  employees  of  the  metropolitan\n          transportation authority\n \n          The  People of the State of New York, represented in Senate and Assem-\n        bly, do enact as follows:\n \n     1    Section 1. Section 120.05 of the penal law is amended by adding a  new\n     2  subdivision 11 to read as follows:\n     3    11.  With  intent to cause physical injury to a train operator, ticket\n     4  inspector, conductor or bus operator employed  by  any  transit  agency,\n     5  authority  or  company, public or private, whose operation is authorized\n     6  by New York state or any of its political subdivisions, he or she causes\n     7  physical injury to such train operator, ticket inspector,  conductor  or\n\n     8  bus  operator  while such employee is performing an assigned duty on, or\n     9  directly related to, the operation of a train or bus.\n    10    § 2. Section 1266 of the public authorities law is amended by adding a\n    11  new subdivision 18 to read as follows:\n    12    18. The authority shall conduct  a  campaign  of  public  outreach  to\n    13  inform  the  public of the provisions pertaining to assault on employees\n    14  described in subdivision eleven of section  120.05  of  the  penal  law.\n    15  Such  campaign  shall include posting on all public transportation vehi-\n    16  cles, all subway and rail cars, and all subway  and  rail  car  stations\n    17  accessible  to  the  general public and owned or operated by any transit\n    18  agency, authority, or company, public or private, or any of its  subsid-\n\n    19  iaries, in a conspicuous place a sign upon which notice will be provided\n    20  that intent to cause physical injury to any employee described in subdi-\n    21  vision  eleven  of section 120.05 of the penal law is a felony. The sign\n    22  or poster described in this subdivision must have conspicuous  lettering\n    23  in  at  least seventy-two point bold faced type that states the warning,\n \n         EXPLANATION--Matter in italics (underscored) is new; matter in brackets\n                              [ ] is old law to be omitted.\n                                                                   LBD16451-04-2\n\n        A. 11756                            2\n \n     1  except that such sign or poster shall be captioned with the word  \"warn-\n     2  ing\" in at least two inch lettering.\n\n     3    § 3. This act shall take effect immediately; provided that section one\n     4  of this act shall take effect on the first day of November next succeed-\n     5  ing the date on which it shall have become a law.",
+      "contentSha256": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+      "selectedBlockIndices": [
+        0
+      ],
+      "blockHashes": [
+        "0f93578e512e372794ddaa94d18bfbb8fd04d01c09a5727a1e06f7cf458b1c43"
+      ],
+      "signatureRowHtml": "<tr><td style='width:10%; padding-right:0.8em;'>09/24/2002</td><td colspan='50'>signed chap.598</td></tr>",
+      "signatureRowSha256": "3381caf87881f28ec4e4751e8e0c7bad1073685a9eebc899c03f575aa574fbeb",
+      "normalization": "Final enacted bill on the official Assembly page; embedded STYLE removed, tags removed, entities decoded and outside whitespace trimmed. Printed line/page numbers and amendment brackets retained. Exact signing action row retained. Section-specific commencement controls, not publisher revision date or general immediate-effect clause."
+    },
+    {
+      "sourceKey": "ny:enactment:2003:607",
+      "sourceUrl": "https://nyassembly.gov/leg/?bn=S03479&term=2003&Summary=Y&Actions=Y&Text=Y",
+      "retrievedAt": "2026-12-04T22:52:45.050329+00:00",
+      "pageSha256": "efe7e2cfde3db235e089c5d8918ac29db4987dbf24e554449e13a1fd9a93cc6c",
+      "bill": "2003-s3479a",
+      "chapter": "607",
+      "signedDate": "2003-09-30",
+      "effectiveDate": "2003-11-01",
+      "text": "STATE OF NEW YORK\n        ________________________________________________________________________\n \n                                         3479--A\n            Cal. No. 458\n \n                               2003-2004 Regular Sessions\n \n                    IN SENATE\n \n                                     March 27, 2003\n                                       ___________\n \n        Introduced  by  Sens.  VOLKER, GOLDEN, MALTESE, MARCHI, PADAVAN, ROBACH,\n          VELELLA -- read twice and ordered printed,  and  when  printed  to  be\n          committed  to  the  Committee on Codes -- reported favorably from said\n          committee, ordered to first and second  report,  ordered  to  a  third\n\n          reading,  amended  and  ordered  reprinted, retaining its place in the\n          order of third reading\n \n        AN ACT to amend the  penal  law  and  the  public  authorities  law,  in\n          relation  to  assaults  against  certain employees of the metropolitan\n          transportation authority\n \n          The People of the State of New York, represented in Senate and  Assem-\n        bly, do enact as follows:\n \n     1    Section 1. Subdivision 11 of section 120.05 of the penal law, as added\n     2  by chapter 598 of the laws of 2002, is amended to read as follows:\n     3    11.  With  intent to cause physical injury to a train operator, ticket\n     4  inspector, conductor [or], bus operator or station agent employed by any\n     5  transit agency, authority or company, public or private, whose operation\n     6  is authorized by New York state or any of its political subdivisions, he\n\n     7  or she causes physical injury to such train operator, ticket  inspector,\n     8  conductor  [or],  bus  operator  or station agent while such employee is\n     9  performing an assigned duty on, or directly related to, the operation of\n    10  a train or bus.\n    11    § 2. Subdivision 18 of section 1266 of the public authorities law,  as\n    12  added by chapter 598 of the laws of 2002, is amended to read as follows:\n    13    18.  The  authority  shall  conduct  a  campaign of public outreach to\n    14  inform the public of the provisions pertaining to assault  on  employees\n    15  described  in  subdivision  eleven  of  section 120.05 of the penal law.\n    16  [Such campaign shall include posting on all public transportation  vehi-\n    17  cles,  all  subway  and  rail cars, and all subway and rail car stations\n\n    18  accessible to the general public and owned or operated  by  any  transit\n    19  agency,  authority, or company, public or private, or any of its subsid-\n    20  iaries, in a conspicuous place a sign upon which notice will be provided\n\n         EXPLANATION--Matter in italics (underscored) is new; matter in brackets\n                              [ ] is old law to be omitted.\n                                                                   LBD11652-02-3\n\n        S. 3479--A                          2\n\n     1  that intent to cause physical injury to any employee described in subdi-\n     2  vision eleven of section 120.05 of the penal law is a felony.  The  sign\n     3  or  poster described in this subdivision must have conspicuous lettering\n\n     4  in  at  least seventy-two point bold faced type that states the warning,\n     5  except that such sign or poster shall be captioned with the word  \"warn-\n     6  ing\" in at least two inch lettering.]\n     7    § 3. This act shall take effect immediately; provided that section one\n     8  of  this  act shall take effect on the first of November next succeeding\n     9  the date on which it shall have become a law.",
+      "contentSha256": "76bd52fe8fefc97ad21d5481a6f97d7202bd1d317f18e5a921eb9517b5e14276",
+      "selectedBlockIndices": [
+        0
+      ],
+      "blockHashes": [
+        "152c21b53747c5adf4bc3e57cedda89648d9310f99973e6e1774c435e95df00f"
+      ],
+      "signatureRowHtml": "<tr><td style='width:10%; padding-right:0.8em;'>09/30/2003</td><td colspan='50'>SIGNED CHAP.607</td></tr>",
+      "signatureRowSha256": "ef7773623425005fef0e33404b69691323d2ee2c6586b811508b69bb5e7e95ee",
+      "normalization": "Final enacted bill on the official Assembly page; embedded STYLE removed, tags removed, entities decoded and outside whitespace trimmed. Printed line/page numbers and amendment brackets retained. Exact signing action row retained. Section-specific commencement controls, not publisher revision date or general immediate-effect clause."
+    },
+    {
+      "sourceKey": "ny:enactment:2006:100",
+      "sourceUrl": "https://nyassembly.gov/leg/?bn=A08351&term=2005&Summary=Y&Actions=Y&Text=Y",
+      "retrievedAt": "2026-12-04T22:53:40.144980+00:00",
+      "pageSha256": "b244df88fe75b4b18681d42e7d007a196e07d13e1fbfcb8427891f5ca6846ea8",
+      "bill": "2005-a8351",
+      "chapter": "100",
+      "signedDate": "2006-06-13",
+      "effectiveDate": "2006-11-01",
+      "text": "STATE OF NEW YORK\n        ________________________________________________________________________\n \n                                          8351\n \n                               2005-2006 Regular Sessions\n \n                   IN ASSEMBLY\n \n                                      May 18, 2005\n                                       ___________\n \n        Introduced  by  M.  of A. TOKASZ, GREEN -- read once and referred to the\n          Committee on Codes\n \n        AN ACT to amend the penal law, in relation to assaults  against  certain\n          transportation employees\n \n          The  People of the State of New York, represented in Senate and Assem-\n        bly, do enact as follows:\n \n\n     1    Section 1. Subdivision 11 of section  120.05  of  the  penal  law,  as\n     2  amended  by  chapter  607  of  the  laws  of 2003, is amended to read as\n     3  follows:\n     4    11. With intent to cause physical injury to a train  operator,  ticket\n     5  inspector,  conductor,  signalperson,  bus  operator  or  station  agent\n     6  employed by any transit agency, authority or company, public or private,\n     7  whose operation is authorized by New York state or any of its  political\n     8  subdivisions,  he  or she causes physical injury to such train operator,\n     9  ticket inspector, conductor, signalperson, bus operator or station agent\n    10  while such employee is performing  an  assigned  duty  on,  or  directly\n    11  related to, the operation of a train or bus.\n    12    § 2. This act shall take effect on the first of November next succeed-\n    13  ing the date on which it shall have become a law.\n \n \n \n \n \n\n         EXPLANATION--Matter in italics (underscored) is new; matter in brackets\n                              [ ] is old law to be omitted.\n                                                                   LBD11696-01-5",
+      "contentSha256": "fa68e73915599fe7ae472d5c6f49511f71c2aa318da3d50f2ce46e25d2e2b8a0",
+      "selectedBlockIndices": [
+        0
+      ],
+      "blockHashes": [
+        "7382c39271dd036cbf577bb06a0272373331ff461e55c2684348942d057dce27"
+      ],
+      "signatureRowHtml": "<tr><td style='width:10%; padding-right:0.8em;'>06/13/2006</td><td colspan='50'>signed chap.100</td></tr>",
+      "signatureRowSha256": "bb08b08dcf1f2da7c951d014497fe3ea4bff8381fd95fe316c023162ac7f5e20",
+      "normalization": "Final enacted bill on the official Assembly page; embedded STYLE removed, tags removed, entities decoded and outside whitespace trimmed. Printed line/page numbers and amendment brackets retained. Exact signing action row retained. Section-specific commencement controls, not publisher revision date or general immediate-effect clause."
     }
   ],
   "counts": {
@@ -102,7 +165,7 @@
     "reusedSources": 16,
     "newSources": 0,
     "sources": 16,
-    "enactedChapters": 4,
+    "enactedChapters": 7,
     "reusedEnactedChapters": 1,
     "publishedChoices": 0
   },
@@ -124,9 +187,19 @@
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
       "chronology": {
+        "initialEnactmentBinding": {
+          "sourceKey": "ny:enactment:2002:598",
+          "contentSha256": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+          "scope": "11",
+          "start": 1176,
+          "end": 1725,
+          "text": "11.  With  intent to cause physical injury to a train operator, ticket\n     4  inspector, conductor or bus operator employed  by  any  transit  agency,\n     5  authority  or  company, public or private, whose operation is authorized\n     6  by New York state or any of its political subdivisions, he or she causes\n     7  physical injury to such train operator, ticket inspector,  conductor  or\n\n     8  bus  operator  while such employee is performing an assigned duty on, or\n     9  directly related to, the operation of a train or bus.\n    10    "
+        },
         "initial": {
-          "status": "held_missing_initial_enactment",
-          "effectiveDate": null
+          "enactmentKey": "ny:enactment:2002:598",
+          "enactmentHash": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+          "effectiveDate": "2002-11-01",
+          "status": "retained_initial_role_amendment"
         },
         "commuterRailExpansion": {
           "enactmentKey": "ny:enactment:2022:233",
@@ -339,9 +412,19 @@
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
       "chronology": {
+        "initialEnactmentBinding": {
+          "sourceKey": "ny:enactment:2002:598",
+          "contentSha256": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+          "scope": "11",
+          "start": 1176,
+          "end": 1725,
+          "text": "11.  With  intent to cause physical injury to a train operator, ticket\n     4  inspector, conductor or bus operator employed  by  any  transit  agency,\n     5  authority  or  company, public or private, whose operation is authorized\n     6  by New York state or any of its political subdivisions, he or she causes\n     7  physical injury to such train operator, ticket inspector,  conductor  or\n\n     8  bus  operator  while such employee is performing an assigned duty on, or\n     9  directly related to, the operation of a train or bus.\n    10    "
+        },
         "initial": {
-          "status": "held_missing_initial_enactment",
-          "effectiveDate": null
+          "enactmentKey": "ny:enactment:2002:598",
+          "enactmentHash": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+          "effectiveDate": "2002-11-01",
+          "status": "retained_initial_role_amendment"
         },
         "commuterRailExpansion": {
           "enactmentKey": "ny:enactment:2022:233",
@@ -554,9 +637,19 @@
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
       "chronology": {
+        "initialEnactmentBinding": {
+          "sourceKey": "ny:enactment:2002:598",
+          "contentSha256": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+          "scope": "11",
+          "start": 1176,
+          "end": 1725,
+          "text": "11.  With  intent to cause physical injury to a train operator, ticket\n     4  inspector, conductor or bus operator employed  by  any  transit  agency,\n     5  authority  or  company, public or private, whose operation is authorized\n     6  by New York state or any of its political subdivisions, he or she causes\n     7  physical injury to such train operator, ticket inspector,  conductor  or\n\n     8  bus  operator  while such employee is performing an assigned duty on, or\n     9  directly related to, the operation of a train or bus.\n    10    "
+        },
         "initial": {
-          "status": "held_missing_initial_enactment",
-          "effectiveDate": null
+          "enactmentKey": "ny:enactment:2002:598",
+          "enactmentHash": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+          "effectiveDate": "2002-11-01",
+          "status": "retained_initial_role_amendment"
         },
         "commuterRailExpansion": {
           "enactmentKey": "ny:enactment:2022:233",
@@ -769,9 +862,19 @@
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
       "chronology": {
+        "initialEnactmentBinding": {
+          "sourceKey": "ny:enactment:2006:100",
+          "contentSha256": "fa68e73915599fe7ae472d5c6f49511f71c2aa318da3d50f2ce46e25d2e2b8a0",
+          "scope": "11",
+          "start": 884,
+          "end": 1504,
+          "text": "11. With intent to cause physical injury to a train  operator,  ticket\n     5  inspector,  conductor,  signalperson,  bus  operator  or  station  agent\n     6  employed by any transit agency, authority or company, public or private,\n     7  whose operation is authorized by New York state or any of its  political\n     8  subdivisions,  he  or she causes physical injury to such train operator,\n     9  ticket inspector, conductor, signalperson, bus operator or station agent\n    10  while such employee is performing  an  assigned  duty  on,  or  directly\n    11  related to, the operation of a train or bus.\n    12    "
+        },
         "initial": {
-          "status": "held_missing_initial_enactment",
-          "effectiveDate": null
+          "enactmentKey": "ny:enactment:2006:100",
+          "enactmentHash": "fa68e73915599fe7ae472d5c6f49511f71c2aa318da3d50f2ce46e25d2e2b8a0",
+          "effectiveDate": "2006-11-01",
+          "status": "retained_initial_role_amendment"
         },
         "commuterRailExpansion": {
           "enactmentKey": "ny:enactment:2022:233",
@@ -984,9 +1087,19 @@
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
       "chronology": {
+        "initialEnactmentBinding": {
+          "sourceKey": "ny:enactment:2002:598",
+          "contentSha256": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+          "scope": "11",
+          "start": 1176,
+          "end": 1725,
+          "text": "11.  With  intent to cause physical injury to a train operator, ticket\n     4  inspector, conductor or bus operator employed  by  any  transit  agency,\n     5  authority  or  company, public or private, whose operation is authorized\n     6  by New York state or any of its political subdivisions, he or she causes\n     7  physical injury to such train operator, ticket inspector,  conductor  or\n\n     8  bus  operator  while such employee is performing an assigned duty on, or\n     9  directly related to, the operation of a train or bus.\n    10    "
+        },
         "initial": {
-          "status": "held_missing_initial_enactment",
-          "effectiveDate": null
+          "enactmentKey": "ny:enactment:2002:598",
+          "enactmentHash": "2c1f45e3e792bd4f2349963a4f90e76a0b142596fb981d07272c995910da3b88",
+          "effectiveDate": "2002-11-01",
+          "status": "retained_initial_role_amendment"
         },
         "commuterRailExpansion": {
           "enactmentKey": "ny:enactment:2022:233",
@@ -1199,9 +1312,19 @@
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
       "chronology": {
+        "initialEnactmentBinding": {
+          "sourceKey": "ny:enactment:2003:607",
+          "contentSha256": "76bd52fe8fefc97ad21d5481a6f97d7202bd1d317f18e5a921eb9517b5e14276",
+          "scope": "11",
+          "start": 1297,
+          "end": 1889,
+          "text": "11.  With  intent to cause physical injury to a train operator, ticket\n     4  inspector, conductor [or], bus operator or station agent employed by any\n     5  transit agency, authority or company, public or private, whose operation\n     6  is authorized by New York state or any of its political subdivisions, he\n\n     7  or she causes physical injury to such train operator, ticket  inspector,\n     8  conductor  [or],  bus  operator  or station agent while such employee is\n     9  performing an assigned duty on, or directly related to, the operation of\n    10  a train or bus.\n    11    "
+        },
         "initial": {
-          "status": "held_missing_initial_enactment",
-          "effectiveDate": null
+          "enactmentKey": "ny:enactment:2003:607",
+          "enactmentHash": "76bd52fe8fefc97ad21d5481a6f97d7202bd1d317f18e5a921eb9517b5e14276",
+          "effectiveDate": "2003-11-01",
+          "status": "retained_initial_role_amendment"
         },
         "commuterRailExpansion": {
           "enactmentKey": "ny:enactment:2022:233",
@@ -3183,7 +3306,7 @@
   ],
   "publicationPrerequisites": [
     "Official API comparison and actual employer/duty/application verification remain outstanding",
-    "Six older role initial enactments are unretained; historical versions are not globally cleared",
+    "All transit initial role amendments are bound; applicable intervening historical versions remain required",
     "Full CJI packaging, judicial application, translations and runtime integration remain required",
     "All existing statewide holds and remaining public-servant applications remain in scope"
   ]

@@ -157,3 +157,5 @@ Fourteen separately bound role/group applications now supply a further partial f
 ## Civic role applications
 
 Ten paired prosecutor, school-crossing-guard, city-marshal and traffic-enforcement applications now supply further partial research for §120.05(3)/(11). Their intent and duty conditions remain distinct. GMU 208-a is the one newly retained statutory identity; the full inventory has 15 packets, 163 mappings and 108 statutory keys. All 35 original holds remain visible. The six marshal/traffic initial commencements now bind official Assembly A6011-D (2008 chapter 45); actual role/duty and intervening historical-version questions remain separate. See [the civic packet](new-york-civic-workers.md).
+
+The six older transit-role initial commencements now bind official Assembly enactments: four original roles to 2002 chapter 598, station agent to 2003 chapter 607, and signalperson to 2006 chapter 100. This completes initial-role acquisition for the retained transit family without changing mapping counts or clearing intervening historical versions, actual employment/duty questions or publication.
