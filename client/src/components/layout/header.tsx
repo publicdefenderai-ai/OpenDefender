@@ -63,7 +63,7 @@ export function Header() {
   ];
   const language = (id: string) => <label className="design-language" htmlFor={id}><span>{t("design.language")}</span><select id={id} data-testid={id}
     value={(i18n.resolvedLanguage || i18n.language).split("-")[0]} onChange={(event) => i18n.changeLanguage(event.target.value)}>
-    <option value="en">English</option><option value="es">Español</option><option value="zh">中文</option>
+    <option value="en">English</option><option value="es">Español</option><option value="zh">简体中文</option>
   </select></label>;
   return <header className="design-header">
     <div className="design-header-row">

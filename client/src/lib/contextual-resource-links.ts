@@ -1,5 +1,7 @@
 // Publisher destinations checked 2026-12-03. These are external resources, not eligibility data.
 export const CONTEXTUAL_RESOURCE_LINKS = {
+  // Official benefits guidance checked 2026-12-04.
+  ssaReentry: 'https://www.ssa.gov/reentry/benefits.htm',
   redCards: 'https://www.ilrc.org/redcards',
   redCardPdf: {
     en: 'https://www.ilrc.org/sites/default/files/documents/red_card-self_srv-english.pdf',

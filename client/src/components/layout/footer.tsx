@@ -10,7 +10,7 @@ export function Footer() {
         <div className="design-footer-identity"><BrandLogo size="md" />
           <nav aria-label="Social links"><a href="https://github.com/publicdefenderai-ai/OpenDefender" target="_blank" rel="noopener noreferrer" data-testid="link-github">GitHub</a><a href="https://x.com/OpenDefenderAI" target="_blank" rel="noopener noreferrer">X</a></nav>
         </div>
-        <span className="design-footer-languages">English · Español · 中文</span>
+        <span className="design-footer-languages">English · Español · 简体中文</span>
       </div>
       <p>{t("footer.legalDisclaimer")}</p>
       <div className="design-footer-bottom"><span>{t("footer.copyright")}</span>
