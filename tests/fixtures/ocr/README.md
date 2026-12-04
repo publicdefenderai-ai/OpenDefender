@@ -1,0 +1,1 @@
+Synthetic printed OCR regression images from the isolated PR343 Linux assessment. These contain invented names, example.invalid email addresses and fictional identifiers; no client documents. The Chinese fixture reproduces spacing inserted between name characters. Tests inspect intercepted provider payloads and do not call a provider.

@@ -1,4 +1,5 @@
 import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import sharp from 'sharp';
 const mocks = vi.hoisted(() => ({ create: vi.fn(), batch: vi.fn() }));
@@ -29,6 +30,28 @@ beforeEach(() => {
   mocks.batch.mockResolvedValue({ id: 'synthetic-batch', created_at: '2030-01-01' });
 });
 describe('real local image extraction before provider calls', () => {
+  for (const lang of ['en','es','zh'] as const) it(`redacts the retained ${lang} Linux fixture in single and batch payloads`, async()=>{
+    const file=readFileSync(`tests/fixtures/ocr/${lang}.png`);
+    const extracted=await extractImageText(file);
+    const name={en:'Avery Exampleton',es:'Ana Inventada',zh:'张小明'}[lang];
+    expect(extracted.replace(/\s/g,'')).toContain(name.replace(/\s/g,''));
+    const document={file,mimeType:'image/png',filename:'private-filename.png',language:lang};
+    await summarizeDocument(document);await createSummaryBatch([document]);
+    for(const request of [mocks.create.mock.calls.at(-1)?.[0],mocks.batch.mock.calls.at(-1)?.[0]]){
+      const serialized=JSON.stringify(request);
+      expect(serialized.replace(/\s/g,'')).not.toContain(name.replace(/\s/g,''));
+      for(const identifier of ['example.invalid','202-555-0147','123-45-6789','private-filename'])expect(serialized).not.toContain(identifier);
+      expect(serialized).toContain('1343');expect(serialized).toContain('2000e-2');expect(serialized).toContain('2030');
+      expect(serialized).not.toContain('"type":"image"');expect(serialized).not.toContain(file.toString('base64'));
+    }
+  },120_000);
+  it('preserves literal section symbols through actual OCR and redaction',async()=>{
+    const file=readFileSync('tests/fixtures/ocr/citations.png');
+    await summarizeDocument({file,mimeType:'image/png',filename:'citations.png'});
+    const serialized=JSON.stringify(mocks.create.mock.calls.at(-1)?.[0]);
+    expect(serialized).toContain('18 U.S.C. § 1343');expect(serialized).toContain('42 U.S.C. § 2000e-2');
+  },120_000);
+
   for (const format of ['png', 'jpeg', 'webp'] as const) it(`redacts ${format} text and sends no image to the SDK`, async () => {
     const file = await image(format);
     // Confirm the fixture actually contains recognizable identifiers before testing removal.
