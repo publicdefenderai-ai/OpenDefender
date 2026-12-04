@@ -21,10 +21,21 @@ for (const language of ["en", "es", "zh"] as const) {
       const policy = { en, es, zh }[language].translation.privacyPolicy;
       const supplement = privacySupplementCopy[language];
       const documentCopy = policy.documentSummarizer;
+      const freeTextTerms = {en:'chat messages and other free-text input',es:'mensajes de chat y otros textos ingresados libremente',zh:'聊天消息和其他自由输入的文字'};
+      expect(supplement.inventory.rows[0][1]).toContain(freeTextTerms[language]);
+      await expect(article).toContainText(policy.caseData.memoryOnly.description);
+
       const published = [policy.hero, policy.principles, policy.caseData, documentCopy.title,
         documentCopy.summary, documentCopy.noStorage, documentCopy.summaryNotStored, documentCopy.aiProcessing,
         documentCopy.supportedFiles, policy.technical, policy.rights, policy.changes, policy.contact, supplement];
       for (const text of published.flatMap(textFragments)) await expect(article).toContainText(text);
+      await expect(article.locator('summary')).toContainText(policy.reader.contents.replace('{{count}}', '13'));
+      await expect(article.locator('#external-links')).toHaveCount(1);
+      await expect(article).not.toContainText(/24-hour|24 horas|24小时|makes? no server calls/i);
+      await page.emulateMedia({ media: 'print' });
+      await expect(article.getByText(supplement.externalLinks.body, { exact: true })).toBeVisible();
+      await expect(article.getByText(documentCopy.summaryNotStored.description, { exact: true })).toBeVisible();
+      await page.emulateMedia({ media: 'screen' });
       const index = article.getByRole("navigation", { name: policy.reader.index });
       const inventory = article.getByRole("table", { name: supplement.inventory.title });
       await expect(article.locator('a[href="https://www.anthropic.com/legal/commercial-terms"]')).toHaveCount(2);
@@ -33,7 +44,7 @@ for (const language of ["en", "es", "zh"] as const) {
         await article.locator("summary").focus();
         await page.keyboard.press("Enter");
         expect(await index.getByRole("link").allTextContents()).toEqual(await article.getByRole("heading", { level: 2 }).allTextContents());
-        await expect(index.getByRole("link")).toHaveCount(12);
+        await expect(index.getByRole("link")).toHaveCount(13);
         await index.getByRole("link", { name: supplement.inventory.title }).focus();
         await page.keyboard.press("Enter");
         await expect(article.getByRole("heading", { name: supplement.inventory.title })).toBeFocused();

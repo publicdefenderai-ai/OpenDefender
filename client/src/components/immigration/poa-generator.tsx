@@ -1,6 +1,7 @@
 import { officialCaregiverForms } from "../../../../shared/templates/official-caregiver-forms";
 import { translationUnavailableNotice } from '@shared/translation-unavailable-notice';
 import { useState } from 'react';
+import { caregiverResourceCopy } from '@/locales/caregiver-resources-design';
 import { useTranslation } from 'react-i18next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Label } from '@/components/ui/label';
@@ -11,6 +12,8 @@ import { FileText, AlertTriangle } from 'lucide-react';
 export function POAGenerator() {
   const { i18n } = useTranslation();
   const lang = i18n.language?.startsWith('es') ? 'es' : 'en';
+  const resourceLanguage = i18n.language?.startsWith('zh') ? 'zh' : lang;
+  const resourceCopy = caregiverResourceCopy[resourceLanguage];
   const [selectedState, setSelectedState] = useState<string>('');
   const states = Object.keys(officialCaregiverForms);
   const official = officialCaregiverForms[selectedState];
@@ -72,6 +75,19 @@ export function POAGenerator() {
           <a className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4" href={official.url} target="_blank" rel="noopener noreferrer">{lang === 'es' ? `Abrir formulario gubernamental (${official.format})` : `Open government form (${official.format})`}</a>
           <p><a className="underline underline-offset-4" href={official.source} target="_blank" rel="noopener noreferrer">{lang === 'es' ? 'Fuente e instrucciones' : 'Source and instructions'}</a></p>
         </section>}
+        <aside lang={resourceLanguage} className="border-t pt-4 text-sm" data-testid="caregiver-other-options">
+          <h3 className="font-semibold">{resourceCopy.title}</h3>
+          <p className="mt-2 text-muted-foreground">{resourceCopy.description}</p>
+          <a
+            href="https://courtformsonline.org/family"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center gap-1 underline underline-offset-4"
+          >
+            <span>{resourceCopy.link}<span className="sr-only"> {resourceCopy.newTab}</span></span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </aside>
       </CardContent>
     </Card>
   );

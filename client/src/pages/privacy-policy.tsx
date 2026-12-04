@@ -49,70 +49,70 @@ export default function PrivacyPolicy() {
     },
     {
       id: "case-data",
-      title: t('privacyPolicy.caseData.title', 'How We Protect Your Case Information'),
+      title: t('privacyPolicy.caseData.title'),
       body: (
         <>
           <p>
-            {t('privacyPolicy.caseData.summary', 'When you use our legal guidance tool, your case information receives multiple layers of protection. Here\'s exactly what happens to your data:')}
+            {t('privacyPolicy.caseData.summary')}
           </p>
           <h3>
-            {t('privacyPolicy.caseData.memoryOnly.title', 'Memory-Only Storage')}
+            {t('privacyPolicy.caseData.memoryOnly.title')}
           </h3>
           <p>
-            {t('privacyPolicy.caseData.memoryOnly.description', 'Case inputs are held in temporary server memory rather than a persistent case database and generally expire within 24 hours or on service restart.')}
+            {t('privacyPolicy.caseData.memoryOnly.description')}
           </p>
           <h3>
-            {t('privacyPolicy.caseData.piiRedaction.title', 'Automated Redaction Safeguard')}
+            {t('privacyPolicy.caseData.piiRedaction.title')}
           </h3>
           <p>
-            {t('privacyPolicy.caseData.piiRedaction.description', 'Before AI processing, we attempt to redact common identifiers. Automated redaction may miss sensitive details, and AI inputs are processed by Anthropic.')}
+            {t('privacyPolicy.caseData.piiRedaction.description')}
           </p>
           <h3>
-            {t('privacyPolicy.caseData.autoDelete.title', 'Automatic 24-Hour Deletion')}
+            {t('privacyPolicy.caseData.autoDelete.title')}
           </h3>
           <p>
-            {t('privacyPolicy.caseData.autoDelete.description', 'Case and feedback records generally expire from server memory within 24 hours. Some consent, audit, security, and provider records follow separate disclosed retention periods.')}
+            {t('privacyPolicy.caseData.autoDelete.description')}
           </p>
           <h3>
-            {t('privacyPolicy.caseData.serverRestart.title', 'Cleared on Server Restart')}
+            {t('privacyPolicy.caseData.serverRestart.title')}
           </h3>
           <p>
-            {t('privacyPolicy.caseData.serverRestart.description', 'A service restart clears OpenDefender case records held in that process. Provider logs and some operational records can follow separate retention periods.')}
+            {t('privacyPolicy.caseData.serverRestart.description')}
           </p>
         </>
       ),
     },
     {
       id: "document-privacy",
-      title: t('privacyPolicy.documentSummarizer.title', 'Document Summarizer Privacy'),
+      title: t('privacyPolicy.documentSummarizer.title'),
       body: (
         <>
           <p>
-            {t('privacyPolicy.documentSummarizer.summary', 'The Document Summarizer sends extracted document text to Anthropic for summaries and question answering. The safeguards and limits below apply.')}
+            {t('privacyPolicy.documentSummarizer.summary')}
           </p>
           <h3>
-            {t('privacyPolicy.documentSummarizer.noStorage.title', 'Temporary Document Processing')}
+            {t('privacyPolicy.documentSummarizer.noStorage.title')}
           </h3>
           <p>
-            {t('privacyPolicy.documentSummarizer.noStorage.description', 'Uploaded document bytes and extracted text are processed in temporary server memory rather than saved to a persistent document database.')}
+            {t('privacyPolicy.documentSummarizer.noStorage.description')}
           </p>
           <h3>
-            {t('privacyPolicy.documentSummarizer.summaryNotStored.title', 'Your Copy Remains Under Your Control')}
+            {t('privacyPolicy.documentSummarizer.summaryNotStored.title')}
           </h3>
           <p>
-            {t('privacyPolicy.documentSummarizer.summaryNotStored.description', 'OpenDefender does not create a permanent document or summary library. Copies you download, print, or save remain on your device or with services you choose.')}
+            {t('privacyPolicy.documentSummarizer.summaryNotStored.description')}
           </p>
           <h3>
-            {t('privacyPolicy.documentSummarizer.aiProcessing.title', 'AI Processing by Anthropic')}
+            {t('privacyPolicy.documentSummarizer.aiProcessing.title')}
           </h3>
           <p>
-            {t('privacyPolicy.documentSummarizer.aiProcessing.description', 'Document text and questions are sent to Anthropic. Automated redaction may miss sensitive details, and Anthropic may retain API data for up to 30 days under its standard terms.')}
+            {t('privacyPolicy.documentSummarizer.aiProcessing.description')}
           </p>
           <h3>
-            {t('privacyPolicy.documentSummarizer.supportedFiles.title', 'What You Can Upload')}
+            {t('privacyPolicy.documentSummarizer.supportedFiles.title')}
           </h3>
           <p>
-            {t('privacyPolicy.documentSummarizer.supportedFiles.description', 'We support PDF, DOCX, TXT, and image files (PNG, JPEG) up to 10MB. For your privacy, we recommend removing any unnecessary personal information from documents before uploading.')}
+            {t('privacyPolicy.documentSummarizer.supportedFiles.description')}
           </p>
         </>
       ),
@@ -209,6 +209,11 @@ export default function PrivacyPolicy() {
           </p>
         </>
       ),
+    },
+    {
+      id: "external-links",
+      title: copy.externalLinks.title,
+      body: <p>{copy.externalLinks.body}</p>,
     },
     {
       id: "public-api",
