@@ -1,6 +1,8 @@
 import {test,expect} from '@playwright/test';
 import published from '../fixtures/toolkit-published';
 const tools=['contact-kit','docket-lookup','certified-mail','address-guide'];
+const ssiTermination = 'After 12 consecutive months of SSI suspension, eligibility generally terminates and a new application and approval are required';
+const ssaSource = 'https://www.ssa.gov/reentry/benefits.htm';
 for(const language of ['en','es','zh']) for(const theme of ['light','dark']) {
  test(`Family Toolkit retains tools and local state: ${language}/${theme}`,async({page},info)=>{
   await page.addInitScript(({language,theme})=>{localStorage.setItem('i18nextLng',language);localStorage.setItem('public-defender-theme',theme);window.print=()=>{};},{language,theme});
@@ -29,6 +31,16 @@ for(const language of ['en','es','zh']) for(const theme of ['light','dark']) {
     await expect(root.locator('#address-guide button[data-state]')).toHaveCount(5);
     for(const button of await root.locator('#address-guide button[data-state]').all()){await button.focus();await page.keyboard.press('Enter');await expect(button).toHaveAttribute('data-state','open');}
    }
+   if(id==='certified-mail'||id==='address-guide'){
+    const panel=root.locator(`#${id}`);
+    await expect(panel).toContainText(ssiTermination);
+    await expect(panel).not.toContainText('Benefits may be suspended but can be reinstated.');
+    await expect(panel.locator(`a[href="${ssaSource}"]`)).toBeVisible();
+    if(id==='certified-mail'){
+     await expect(panel).toContainText('even before conviction');
+     await expect(panel).toContainText('more than 30 continuous days due to a criminal conviction');
+    }
+   }
    for(const width of [1280,320]){
     await page.setViewportSize({width,height:1000});
     const clipped=await root.locator(`#${id}`).evaluate(r=>[...r.querySelectorAll('h2,p,li,dt,dd,label,input,select,button,a')].filter(el=>{const b=el.getBoundingClientRect();return b.width>0&&(b.left < -1 || b.right > innerWidth+1);}).map(e=>e.textContent));expect(clipped).toEqual([]);
@@ -50,6 +62,11 @@ for(const language of ['en','es','zh']) for(const theme of ['light','dark']) {
    if(id==='contact-kit'){await expect(sheet).toContainText('<img src=x onerror=alert(1)>');await expect(sheet.locator('img')).toHaveCount(0);}
    if(id==='certified-mail'){await expect(sheet.locator('.toolkit-print-item')).toHaveCount(10);await expect(sheet).toContainText('☑ USPS Mail Forwarding');}
    if(id==='address-guide')await expect(sheet.locator('.toolkit-print-item')).toHaveCount(13);
+   if(id==='certified-mail'||id==='address-guide'){
+    await expect(sheet).toContainText(ssiTermination);
+    await expect(sheet).toContainText(ssaSource);
+    await expect(sheet).not.toContainText('Benefits may be suspended but can be reinstated.');
+   }
    if(language==='en'&&theme==='light'){await page.pdf({path:info.outputPath(`${id}.pdf`),format:'Letter',margin:{top:'16mm',bottom:'16mm',left:'16mm',right:'16mm'}});await page.screenshot({path:info.outputPath(`${id}-print.png`)});}
    await page.emulateMedia({media:'screen'});
   }

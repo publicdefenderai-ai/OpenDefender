@@ -1,6 +1,7 @@
 import { useState, useEffect, useId } from "react";
 import { flushSync } from "react-dom";
 import { familyToolkitDesignCopy } from "@/locales/family-toolkit-design";
+import { CONTEXTUAL_RESOURCE_LINKS } from "@/lib/contextual-resource-links";
 import {
   ChevronLeft, Printer, AlertCircle, Phone, MapPin, Scale,
   FileText, Mail, Calendar, User, Hash, Clock, Building2,
@@ -176,7 +177,7 @@ export default function FamilyToolkit() {
   const mailItems = {
     thisWeek: [
       { id: "usps", label: "USPS Mail Forwarding", detail: "The addressee or an authorized representative can request forwarding. USPS may require identification and proof of authority." },
-      { id: "ssa", label: "Social Security Administration", detail: "Notify SSA of the change in circumstances if the person receives SSI, SSDI, or other SSA benefits. Benefits may be suspended but can be reinstated." },
+      { id: "ssa", label: "Social Security Administration", detail: "SSA needs notice of incarceration or release. SSI is not paid for any full calendar month in jail or prison, even before conviction. SSDI is generally suspended for confinement of more than 30 continuous days due to a criminal conviction. After 12 consecutive months of SSI suspension, eligibility generally terminates and a new application and approval are required. A shorter SSI suspension may allow reinstatement if eligibility is reestablished. SSA can confirm which process applies and what release documents are needed." },
       { id: "snap", label: "SNAP/Food Assistance Office", detail: "Notify your local SNAP office. Report changes in household membership. Other eligible household members may continue receiving SNAP; ask how to update the case after release." },
       { id: "bank", label: "Bank or Credit Union", detail: "The account holder or a representative authorized by the bank can update the mailing address. Confirm who may make changes before acting." },
     ],
@@ -206,7 +207,7 @@ export default function FamilyToolkit() {
       category: "Benefits",
       icon: FileText,
       items: [
-        { label: "Social Security (SSA)", url: "https://www.ssa.gov/", timeline: "Immediately", detail: "Call 1-800-772-1213 or visit ssa.gov to report the change. For SSI, report changes promptly and by the tenth day after the end of the month of the change. Ask SSA about release documentation and restarting payments." },
+        { label: "Social Security (SSA)", url: CONTEXTUAL_RESOURCE_LINKS.ssaReentry, timeline: "Immediately", detail: "Call 1-800-772-1213 or contact SSA to report the change. For SSI, report changes promptly and by the tenth day after the end of the month of the change. After 12 consecutive months of SSI suspension, eligibility generally terminates and a new application and approval are required; a shorter suspension may allow reinstatement if eligibility is reestablished. SSDI follows different rules. SSA can confirm the benefit type, status and release documents needed." },
         { label: "SNAP / Food Assistance", url: "https://www.fns.usda.gov/snap/state-directory", timeline: "Immediately", detail: "Contact your state SNAP office. Report household changes. Eligible household members may keep receiving SNAP. Ask whether the returning person should rejoin the household case or apply." },
         { label: "Medicaid", url: "https://www.medicaid.gov/", timeline: "Before or soon after release", detail: "Incarceration alone does not terminate eligibility. Ask your state Medicaid office about enrollment, renewal and restoring services." },
       ],
@@ -280,6 +281,7 @@ export default function FamilyToolkit() {
         {Object.entries(mailItems).map(([group,items])=><div key={group}><h2>{group === 'thisWeek' ? 'This week' : group === 'beforeCourt' ? 'Before the next court date' : 'Ongoing'}</h2>
           {items.map(item=><div className="toolkit-print-item" key={item.id}><h3>{checked[item.id] ? '☑' : '☐'} {item.label}</h3><p>{item.detail}</p></div>)}
         </div>)}
+        <p>SSA: Benefits after incarceration · {CONTEXTUAL_RESOURCE_LINKS.ssaReentry}</p>
       </section>
       <section data-print-sheet="address-guide" hidden={printTarget !== 'address-guide'}>
         <h1>Change-of-Address Guide</h1><p>OpenDefender · opendefender.net · Not legal advice</p>
@@ -505,6 +507,11 @@ export default function FamilyToolkit() {
             ))}
           </div>
 
+          <p className="mt-5 text-sm">
+            <a href={CONTEXTUAL_RESOURCE_LINKS.ssaReentry} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
+              SSA: Benefits after incarceration <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          </p>
           <div className="mt-5">
             <Button onClick={()=>handlePrint("certified-mail")}  variant="outline" className="flex items-center gap-2">
               <Printer className="h-4 w-4" />

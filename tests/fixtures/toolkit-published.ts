@@ -1,4 +1,5 @@
 // Public content and field/destination inventory captured before refresh.
+// SSA reinstatement/termination text and source destination corrected 2026-12-04.
 export default {
   "text": [
     "Contact Info Kit",
@@ -47,9 +48,9 @@ export default {
     "USPS Mail ForwardingThe addressee or an authorized representative can request forwarding. USPS may require identification and proof of authority.",
     "USPS Mail Forwarding",
     "The addressee or an authorized representative can request forwarding. USPS may require identification and proof of authority.",
-    "Social Security AdministrationNotify SSA of the change in circumstances if the person receives SSI, SSDI, or other SSA benefits. Benefits may be suspended but can be reinstated.",
+    "Social Security AdministrationSSA needs notice of incarceration or release. SSI is not paid for any full calendar month in jail or prison, even before conviction. SSDI is generally suspended for confinement of more than 30 continuous days due to a criminal conviction. After 12 consecutive months of SSI suspension, eligibility generally terminates and a new application and approval are required. A shorter SSI suspension may allow reinstatement if eligibility is reestablished. SSA can confirm which process applies and what release documents are needed.",
     "Social Security Administration",
-    "Notify SSA of the change in circumstances if the person receives SSI, SSDI, or other SSA benefits. Benefits may be suspended but can be reinstated.",
+    "SSA needs notice of incarceration or release. SSI is not paid for any full calendar month in jail or prison, even before conviction. SSDI is generally suspended for confinement of more than 30 continuous days due to a criminal conviction. After 12 consecutive months of SSI suspension, eligibility generally terminates and a new application and approval are required. A shorter SSI suspension may allow reinstatement if eligibility is reestablished. SSA can confirm which process applies and what release documents are needed.",
     "SNAP/Food Assistance OfficeNotify your local SNAP office. Report changes in household membership. Other eligible household members may continue receiving SNAP; ask how to update the case after release.",
     "SNAP/Food Assistance Office",
     "Notify your local SNAP office. Report changes in household membership. Other eligible household members may continue receiving SNAP; ask how to update the case after release.",
@@ -84,7 +85,7 @@ export default {
     "Contact your state DMV. Address updates are often possible online or by mail. Bring proof of new address.",
     "Benefits",
     "Social Security (SSA)",
-    "Call 1-800-772-1213 or visit ssa.gov to report the change. For SSI, report changes promptly and by the tenth day after the end of the month of the change. Ask SSA about release documentation and restarting payments.",
+    "Call 1-800-772-1213 or contact SSA to report the change. For SSI, report changes promptly and by the tenth day after the end of the month of the change. After 12 consecutive months of SSI suspension, eligibility generally terminates and a new application and approval are required; a shorter suspension may allow reinstatement if eligibility is reestablished. SSDI follows different rules. SSA can confirm the benefit type, status and release documents needed.",
     "SNAP / Food Assistance",
     "Contact your state SNAP office. Report household changes. Eligible household members may keep receiving SNAP. Ask whether the returning person should rejoin the household case or apply.",
     "Medicaid",
@@ -117,7 +118,7 @@ export default {
     "https://pacer.gov",
     "https://moversguide.usps.com/",
     "https://www.usa.gov/motor-vehicle-services",
-    "https://www.ssa.gov/",
+    "https://www.ssa.gov/reentry/benefits.htm",
     "https://www.fns.usda.gov/snap/state-directory",
     "https://www.medicaid.gov/",
     "https://www.fdic.gov/resources/resolutions/bank-failures/failed-bank-list/",

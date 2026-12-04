@@ -37,6 +37,26 @@ async function expectNoHorizontalOverflow(page: Page, width: number) {
 }
 
 test.describe("intent navigation and accessibility", () => {
+  test("language selectors name Simplified Chinese and retain switching on desktop and mobile", async ({ page }) => {
+    await page.goto("/");
+    for (const [width, id] of [[1280, "desktop"], [320, "mobile"]] as const) {
+      await page.setViewportSize({ width, height: 900 });
+      if (id === "mobile") await page.getByTestId("button-menu").click();
+      const selector = page.getByTestId(`select-language-${id}`);
+      await expect(selector).toBeVisible();
+      await expect(selector.locator('option[value="zh"]')).toHaveText("简体中文");
+      await selector.selectOption({ label: "简体中文" });
+      await expect(selector).toHaveValue("zh");
+      await expect(page.locator("html")).toHaveAttribute("lang", /^zh/);
+      await expect(page.locator(".design-footer-languages")).toContainText("简体中文");
+      const bounds = await selector.boundingBox();
+      expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(width);
+      await selector.selectOption("en");
+      await expect(page.locator("html")).toHaveAttribute("lang", "en");
+      if (id === "mobile") await page.keyboard.press("Escape");
+    }
+  });
+
   test("home path cards have no nested interactive controls", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: /what brings you here/i })).toBeVisible();
