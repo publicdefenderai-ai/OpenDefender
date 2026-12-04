@@ -1,3 +1,4 @@
+import chineseOcrLayouts from './fixtures/privacy/chinese-ocr-layouts.json';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 const mocks=vi.hoisted(()=>({ create:vi.fn(), batchCreate:vi.fn() }));
 vi.hoisted(()=>{ process.env.ANTHROPIC_API_KEY='synthetic-test-key'; });
@@ -100,4 +101,21 @@ it.each(chineseNameLineBreaks)('removes multiline names at both actual provider 
   const payload=JSON.stringify(request);expect(payload).toContain('[REDACTED_NAME]');expect(payload).toContain('[REDACTED_DOB]');expect(payload.replace(/\s/g,'')).not.toContain('张小明');expect(payload).not.toContain('1990');
   for(const retained of ['2030年12月10日','18 U.S.C. § 1343','PC 12022','CR1234567'])expect(payload).toContain(retained);
  }
+});
+
+// Exact synthetic Linux OCR output, including blank lines and a misrecognized date bracket.
+it.each(chineseOcrLayouts)('removes observed OCR name and DOB at both provider boundaries: $id', async ({text}) => {
+ const document={file:Buffer.from(text),mimeType:'text/plain',filename:'synthetic-layout.txt',language:'zh' as const};
+ mocks.batchCreate.mockResolvedValue({id:'synthetic-batch',created_at:'2030-01-01'});
+ await summarizeDocument(document);await createSummaryBatch([document]);
+ for (const request of [mocks.create.mock.calls.at(-1)?.[0],mocks.batchCreate.mock.calls.at(-1)?.[0]]) {
+  const payload=JSON.stringify(request);
+  expect(payload).toContain('[REDACTED_NAME]');expect(payload).toContain('[REDACTED_DOB]');
+  expect(payload.replace(/\s/g,'')).not.toContain('张小明');expect(payload).not.toContain('1990');
+  expect(payload).toContain('2030 年 12 月 10 日');expect(payload).toContain('18 U.S.C. 1343');expect(payload).toContain('42 U.S.C. 2000e-2');
+ }
+});
+it.each(['法律引用：18 U.S.C. § 1343','开庭日期：2030年12月10日','这段文字说明案件的审理过程'])('does not consume a different field or paragraph after an empty name label: %s', context => {
+ const input='姓名:\n\n'+context;
+ expect(redactText(input)).toBe(input);
 });
