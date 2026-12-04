@@ -1,3 +1,4 @@
+import checksBusiness from "./texas-checks-business.json";
 import fiduciaryProperty from "./texas-fiduciary-property.json";
 import mediaPhishing from "./texas-media-phishing.json";
 import { texasIncorporatedCitation } from "./texas-incorporated-sources";
@@ -66,6 +67,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...checksBusiness,
   ...fiduciaryProperty,
   ...mediaPhishing,
   ...realProperty,
@@ -169,11 +171,11 @@ export function isTexasAmbiguousCollision(charge: TexasSavedSelection, jurisdict
     (/^(?:(?:Tex\.\s*)?(?:Transp\.|Transportation) Code\s*)?(?:§\s*)?550\.(?:021|022|024)(?:$|\()/.test(charge.code?.trim() ?? "") || /^hit(?:-| )and(?:-| )run$/i.test(charge.name.trim()));
 }
 
-export const texasHeldFraudIds = new Set(["tx-identity-theft", "tx-credit-card-fraud", "tx-forgery"]);
+export const texasHeldFraudIds = new Set(["tx-identity-theft", "tx-credit-card-fraud", "tx-forgery", "tx-check-fraud"]);
 export function isTexasAmbiguousFraud(charge: TexasSavedSelection, jurisdiction?: string) {
   if (charge.id) return texasHeldFraudIds.has(charge.id);
   return /^(TX|Texas)$/i.test(jurisdiction ?? "") &&
-    (/^(?:(?:Tex\.\s*)?Penal Code\s*)?(?:§\s*)?32\.(?:21|315|31|51)(?:$|\()/.test(charge.code?.trim() ?? "") || /^(?:forgery|identity theft|credit card fraud)$/i.test(charge.name.trim()));
+    (/^(?:(?:Tex\.\s*)?Penal Code\s*)?(?:§\s*)?32\.(?:21|315|31|41|51)(?:$|\()/.test(charge.code?.trim() ?? "") || /^(?:forgery|identity theft|credit card fraud|check fraud)$/i.test(charge.name.trim()));
 }
 
 export const texasHeldOfficerId = "tx-assault-on-peace-officer";

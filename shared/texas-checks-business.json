@@ -1,0 +1,1214 @@
+[
+  {
+    "id": "tx-pc-32-41-bad-check-ordinary",
+    "name": "Bad check or sight order: ordinary scope",
+    "officialTitle": "ISSUANCE OF BAD CHECK OR SIMILAR SIGHT ORDER.",
+    "category": "misdemeanor",
+    "code": "32.41(a)",
+    "citation": "Tex. Penal Code §32.41(a)",
+    "conduct": "Issuing or passing a check or similar sight order for payment of money knowing that, at issuance, the issuer lacks sufficient funds in or on deposit with the bank or other drawee to pay it in full together with all other outstanding checks or orders. Nonpayment alone does not prove the required knowledge. Direct proof of knowledge remains possible. Except for a postdated check or order, §32.41(b) permits a knowledge presumption if the issuer had no account at issuance, or if payment was refused for insufficient funds on presentation within 30 days after issue and the issuer failed to pay the holder in full within 10 days after receiving notice of refusal. The notice may be actual, or written notice meeting all of (c): first-class mail evidenced by an affidavit of service, or registered/certified mail with return receipt requested; the specified issuer address from the check, drawee records or recipient records; and the complete statutory demand statement. Under (d), notice given according to (c) is presumed received no later than five days after it was sent. These are rebuttable evidentiary rules, not automatic guilt or mandatory notice before every prosecution: §2.05(a) requires the predicate facts beyond reasonable doubt before the jury may, but need not, find the presumed fact, and all remaining elements still must be proved. Postdating removes the specified knowledge presumption, not liability established by other evidence. Restitution is permitted under (e), through the prosecutor’s office if that office began collection and processing, otherwise through the court or the qualifying law-enforcement collection route with court approval. Payment is not stated here as automatic dismissal. Under (g), this offense is not a lesser included offense of §31.03 theft or §31.04 theft of service. This scope excludes a check or order for a child-support payment whose obligation is established under a court order. A sight order under §1.07(a)(46-a) is an authorized written or electronic instruction to pay money on demand or at a definite time, including a check, electronic debit or automatic bank draft.",
+    "penalty": "Class C misdemeanor under (f): ordinarily a fine up to $500. The amount of the check does not create a felony grade under this section. The offense predates the 2007 notice/restitution amendments and the 2013 restitution amendment; earlier conduct requires the applicable earlier version. S.B. 548’s notice change uses its any-element offense-date transition; H.B. 485’s law-enforcement restitution route instead applies to warrants executed on or after September 1, 2007. S.B. 821’s 2013 changes use its any-element offense-date transition. The Class C repeat rule in §12.43(c) is limited to §§42.01 and 49.02 and does not apply to this offense.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.41",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.41",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.41",
+        "subdivision": "(b)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.41",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(46-a)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-41-bad-check-child-support",
+    "name": "Bad check or sight order: court-ordered child support",
+    "officialTitle": "ISSUANCE OF BAD CHECK OR SIMILAR SIGHT ORDER.",
+    "category": "misdemeanor",
+    "code": "32.41(a)",
+    "citation": "Tex. Penal Code §32.41(a)",
+    "conduct": "Issuing or passing a check or similar sight order for payment of money knowing that, at issuance, the issuer lacks sufficient funds in or on deposit with the bank or other drawee to pay it in full together with all other outstanding checks or orders. Nonpayment alone does not prove the required knowledge. Direct proof of knowledge remains possible. Except for a postdated check or order, §32.41(b) permits a knowledge presumption if the issuer had no account at issuance, or if payment was refused for insufficient funds on presentation within 30 days after issue and the issuer failed to pay the holder in full within 10 days after receiving notice of refusal. The notice may be actual, or written notice meeting all of (c): first-class mail evidenced by an affidavit of service, or registered/certified mail with return receipt requested; the specified issuer address from the check, drawee records or recipient records; and the complete statutory demand statement. Under (d), notice given according to (c) is presumed received no later than five days after it was sent. These are rebuttable evidentiary rules, not automatic guilt or mandatory notice before every prosecution: §2.05(a) requires the predicate facts beyond reasonable doubt before the jury may, but need not, find the presumed fact, and all remaining elements still must be proved. Postdating removes the specified knowledge presumption, not liability established by other evidence. Restitution is permitted under (e), through the prosecutor’s office if that office began collection and processing, otherwise through the court or the qualifying law-enforcement collection route with court approval. Payment is not stated here as automatic dismissal. Under (g), this offense is not a lesser included offense of §31.03 theft or §31.04 theft of service. The check or order must be for a child-support payment whose obligation is established under a court order; a voluntary payment alone does not establish this higher grade. A sight order under §1.07(a)(46-a) is an authorized written or electronic instruction to pay money on demand or at a definite time, including a check, electronic debit or automatic bank draft.",
+    "penalty": "Class B misdemeanor under (f): ordinarily up to 180 days in jail, a fine up to $2,000, or both. The amount of the check does not create a felony grade under this section. The offense predates the 2007 notice/restitution amendments and the 2013 restitution amendment; earlier conduct requires the applicable earlier version. S.B. 548’s notice change uses its any-element offense-date transition; H.B. 485’s law-enforcement restitution route instead applies to warrants executed on or after September 1, 2007. S.B. 821’s 2013 changes use its any-element offense-date transition. A separately established qualifying prior conviction under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. No prior conviction is presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.41",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.41",
+        "subdivision": "(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.41",
+        "subdivision": "(b)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.41",
+        "subdivision": "(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(46-a)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-false-measure-negligent",
+    "name": "Deceptive business practice: False measure or measuring device (negligent, no prior)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(1)",
+    "citation": "Tex. Penal Code §32.42(b)(1)",
+    "conduct": "With criminal negligence, and with no previous conviction of a deceptive business practice, using, selling or possessing for use or sale a false weight or measure, or another device for falsely determining or recording any quality or quantity. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class C misdemeanor under (c)(1): ordinarily a fine up to $500. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Section 12.43(c) is limited to §§42.01 and 49.02, not this Class C offense. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-false-measure-class-a",
+    "name": "Deceptive business practice: False measure or measuring device (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(1)",
+    "citation": "Tex. Penal Code §32.42(b)(1)",
+    "conduct": "Intentionally, knowingly or recklessly, or with criminal negligence and a previous Class B or Class C conviction under this section, using, selling or possessing for use or sale a false weight or measure, or another device for falsely determining or recording any quality or quantity. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class A misdemeanor under (c)(2): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-short-sale-negligent",
+    "name": "Deceptive business practice: Selling less than represented (negligent, no prior)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(2)",
+    "citation": "Tex. Penal Code §32.42(b)(2)",
+    "conduct": "With criminal negligence, and with no previous conviction of a deceptive business practice, selling less than the represented quantity of property or service. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class C misdemeanor under (c)(1): ordinarily a fine up to $500. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Section 12.43(c) is limited to §§42.01 and 49.02, not this Class C offense. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-short-sale-class-a",
+    "name": "Deceptive business practice: Selling less than represented (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(2)",
+    "citation": "Tex. Penal Code §32.42(b)(2)",
+    "conduct": "Intentionally, knowingly or recklessly, or with criminal negligence and a previous Class B or Class C conviction under this section, selling less than the represented quantity of property or service. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class A misdemeanor under (c)(2): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-excess-purchase-negligent",
+    "name": "Deceptive business practice: Taking excess quantity as measuring buyer (negligent, no prior)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(3)",
+    "citation": "Tex. Penal Code §32.42(b)(3)",
+    "conduct": "With criminal negligence, and with no previous conviction of a deceptive business practice, taking more than the represented quantity of property or service when the actor, as buyer, furnishes the weight or measure. The buyer-furnished measurement condition is required. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class C misdemeanor under (c)(1): ordinarily a fine up to $500. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Section 12.43(c) is limited to §§42.01 and 49.02, not this Class C offense. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-excess-purchase-class-a",
+    "name": "Deceptive business practice: Taking excess quantity as measuring buyer (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(3)",
+    "citation": "Tex. Penal Code §32.42(b)(3)",
+    "conduct": "Intentionally, knowingly or recklessly, or with criminal negligence and a previous Class B or Class C conviction under this section, taking more than the represented quantity of property or service when the actor, as buyer, furnishes the weight or measure. The buyer-furnished measurement condition is required. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class A misdemeanor under (c)(2): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-adulterated-negligent",
+    "name": "Deceptive business practice: Selling adulterated or mislabeled commodity (negligent, no prior)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(4)",
+    "citation": "Tex. Penal Code §32.42(b)(4)",
+    "conduct": "With criminal negligence, and with no previous conviction of a deceptive business practice, selling an adulterated or mislabeled commodity. Adulterated means varying from the composition or quality standard prescribed by law or established commercial usage; mislabeled means varying from the truth or disclosure standard in labeling prescribed by law or established commercial usage. The applicable standard must be identified, not assumed from dissatisfaction with a product. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class C misdemeanor under (c)(1): ordinarily a fine up to $500. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Section 12.43(c) is limited to §§42.01 and 49.02, not this Class C offense. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-adulterated-class-a",
+    "name": "Deceptive business practice: Selling adulterated or mislabeled commodity (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(4)",
+    "citation": "Tex. Penal Code §32.42(b)(4)",
+    "conduct": "Intentionally, knowingly or recklessly, or with criminal negligence and a previous Class B or Class C conviction under this section, selling an adulterated or mislabeled commodity. Adulterated means varying from the composition or quality standard prescribed by law or established commercial usage; mislabeled means varying from the truth or disclosure standard in labeling prescribed by law or established commercial usage. The applicable standard must be identified, not assumed from dissatisfaction with a product. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class A misdemeanor under (c)(2): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-passing-off-negligent",
+    "name": "Deceptive business practice: Passing off property or service as another’s (negligent, no prior)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(5)",
+    "citation": "Tex. Penal Code §32.42(b)(5)",
+    "conduct": "With criminal negligence, and with no previous conviction of a deceptive business practice, passing off property or service as that of another. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class C misdemeanor under (c)(1): ordinarily a fine up to $500. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Section 12.43(c) is limited to §§42.01 and 49.02, not this Class C offense. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(5)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-passing-off-class-a",
+    "name": "Deceptive business practice: Passing off property or service as another’s (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(5)",
+    "citation": "Tex. Penal Code §32.42(b)(5)",
+    "conduct": "Intentionally, knowingly or recklessly, or with criminal negligence and a previous Class B or Class C conviction under this section, passing off property or service as that of another. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class A misdemeanor under (c)(2): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(5)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-not-new-negligent",
+    "name": "Deceptive business practice: Representing used or altered goods as original or new (negligent, no prior)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(6)",
+    "citation": "Tex. Penal Code §32.42(b)(6)",
+    "conduct": "With criminal negligence, and with no previous conviction of a deceptive business practice, representing a commodity as original or new when it is deteriorated, altered, rebuilt, reconditioned, reclaimed, used or secondhand. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class C misdemeanor under (c)(1): ordinarily a fine up to $500. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Section 12.43(c) is limited to §§42.01 and 49.02, not this Class C offense. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(6)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-not-new-class-a",
+    "name": "Deceptive business practice: Representing used or altered goods as original or new (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(6)",
+    "citation": "Tex. Penal Code §32.42(b)(6)",
+    "conduct": "Intentionally, knowingly or recklessly, or with criminal negligence and a previous Class B or Class C conviction under this section, representing a commodity as original or new when it is deteriorated, altered, rebuilt, reconditioned, reclaimed, used or secondhand. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence. The negligence-only case with only a prior Class A conviction is not assigned a fallback grade here: (c)(1) excludes a prior deceptive-practice conviction, while (c)(2) specifies prior Class B or C convictions.",
+    "penalty": "Class A misdemeanor under (c)(2): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(6)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-style-grade-model-class-a",
+    "name": "Deceptive business practice: Misrepresenting style, grade or model (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(7)",
+    "citation": "Tex. Penal Code §32.42(b)(7)",
+    "conduct": "Intentionally, knowingly, recklessly or with criminal negligence, representing a commodity or service as a particular style, grade or model when it is another. Dunham v. State recognizes that representation may occur through words and conduct leading up to and during a transaction; a completed contract does not erase the prior conduct. The required culpability and misrepresentation must still be established. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence.",
+    "penalty": "Class A misdemeanor under (d): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(7)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-advertise-no-sale-class-a",
+    "name": "Deceptive business practice: Advertising with intent not to sell as advertised (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(8)(A)",
+    "citation": "Tex. Penal Code §32.42(b)(8)(A)",
+    "conduct": "Intentionally, knowingly, recklessly or with criminal negligence, advertising property or service with intent not to sell it as advertised. This branch requires that specific intent; the general introductory culpability language does not replace it. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence.",
+    "penalty": "Class A misdemeanor under (d): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(8)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-advertise-demand-class-a",
+    "name": "Deceptive business practice: Advertising without intent to supply expected demand (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(8)(B)",
+    "citation": "Tex. Penal Code §32.42(b)(8)(B)",
+    "conduct": "Intentionally, knowingly, recklessly or with criminal negligence, advertising property or service with intent not to supply reasonably expectable public demand, unless the advertising adequately discloses a time or quantity limit. This branch requires the specific intent and preserves the adequate-disclosure limitation. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence.",
+    "penalty": "Class A misdemeanor under (d): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(8)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-false-price-class-a",
+    "name": "Deceptive business practice: False or misleading price representation (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(9)",
+    "citation": "Tex. Penal Code §32.42(b)(9)",
+    "conduct": "Intentionally, knowingly, recklessly or with criminal negligence, representing the price of property or service falsely or in a way tending to mislead. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence.",
+    "penalty": "Class A misdemeanor under (d): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(9)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-price-reduction-class-a",
+    "name": "Deceptive business practice: Materially false price-reduction statement (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(10)",
+    "citation": "Tex. Penal Code §32.42(b)(10)",
+    "conduct": "Intentionally, knowingly, recklessly or with criminal negligence, making a materially false or misleading statement of fact about the reason for, existence of, or amount of a price or price reduction. Materiality and a statement of fact are required. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence.",
+    "penalty": "Class A misdemeanor under (d): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(10)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-contest-class-a",
+    "name": "Deceptive business practice: Deceptive sales contest (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(11)",
+    "citation": "Tex. Penal Code §32.42(b)(11)",
+    "conduct": "Intentionally, knowingly, recklessly or with criminal negligence, conducting a deceptive sales contest as defined in (a)(5): misrepresenting the chance of winning; failing to make the required disclosures in the prescribed conspicuous retail poster or nonretail participation materials; or manipulating or rigging the contest so prizes go to predetermined persons or retail establishments. The required disclosures are the geographical area or number of outlets, an accurate description of each type of prize, the minimum number and amount of cash prizes, and the minimum number of each other type of prize. A sales contest is not deceptive if total prize value to each retail outlet is in a uniform ratio to the game pieces distributed there. A sales contest is connected to selling a commodity or service, with a prize determined by drawing, guessing, matching or chance, and is not regulated by a federal regulatory agency’s rules. Contest includes sweepstake, puzzle and game of chance; prize includes gift, discount, coupon, certificate, gratuity and other things of value. These limitations do not exempt unrelated deceptive business conduct. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence.",
+    "penalty": "Class A misdemeanor under (d): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(11)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-advertisement-class-a",
+    "name": "Deceptive business practice: Materially false or misleading advertisement (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(12)(A)",
+    "citation": "Tex. Penal Code §32.42(b)(12)(A)",
+    "conduct": "Intentionally, knowingly, recklessly or with criminal negligence, making a materially false or misleading statement in an advertisement for purchase or sale of property or service. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence.",
+    "penalty": "Class A misdemeanor under (d): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(12)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-42-transaction-class-a",
+    "name": "Deceptive business practice: Materially false or misleading transaction statement (Class A scope)",
+    "officialTitle": "DECEPTIVE BUSINESS PRACTICES.",
+    "category": "misdemeanor",
+    "code": "32.42(b)(12)(B)",
+    "citation": "Tex. Penal Code §32.42(b)(12)(B)",
+    "conduct": "Intentionally, knowingly, recklessly or with criminal negligence, making a materially false or misleading statement otherwise in connection with purchase or sale of property or service. The conduct must occur in the course of business, which includes trade, commerce, advertising, selling and buying property or service. A commodity is tangible or intangible personal property. Selling includes offers, advertisements, exposure or keeping for sale, delivery for or after sale, solicitation and offers to buy, and every disposition for value. Chapter 32 supplies the applicable property and service definitions. A product defect or disappointed expectation alone does not establish a criminal practice and its required culpability. Criminal negligence means the actor ought to be aware of a substantial and unjustifiable risk as specified by §6.03(d), constituting a gross deviation from ordinary care in the circumstances viewed from the actor’s standpoint; it is not mere ordinary negligence.",
+    "penalty": "Class A misdemeanor under (d): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. These are not value-based felony grades. Section 12.43(d) gives an applicable offense-specific repeat enhancement priority over the general repeat scheme. Where the general §12.43(a) repeat scheme applies and its prior-conviction finding is established, confinement has a 90-day minimum, while the fine-only alternative remains. No prior conviction or cumulative enhancement is presumed. This offense and its current grading text predate 2025; the codified section records the September 1, 1994 amendment, not creation of a new 2025 offense. Earlier conduct requires the applicable earlier text. The separate subdivision choices identify conduct and grading, not automatically separate punishments: Dunham treats the same-grade practices at issue as alternative manners and means and distinguishes differing punishment grades.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(b)(12)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.42",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]

@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(892);
+  expect(charges).toHaveLength(914);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -455,4 +455,13 @@ test("Texas commercial bribery and fiduciary property scopes keep exact roles an
  expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100").maxPenalty).toMatch(/^Class C/);
  expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100-elderly").maxPenalty).toMatch(/^Class B/);
  expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100").description).toContain("military power of attorney");
+});
+
+test("Texas checks and business practices expose precise misdemeanor branches and retire the legacy felony", async ({request}) => {
+ const charges=await allTexasCharges(request);const rows=JSON.parse(readFileSync("shared/texas-checks-business.json","utf8"));
+ expect(rows).toHaveLength(22);for(const row of rows)expect(charges.find(c=>c.id===row.id)).toMatchObject({id:row.id,name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:'misdemeanor'});
+ expect(charges.some(c=>c.id==='tx-check-fraud')).toBe(false);
+ expect(charges.find(c=>c.id==='tx-pc-32-41-bad-check-ordinary').maxPenalty).toMatch(/^Class C/);
+ expect(charges.find(c=>c.id==='tx-pc-32-41-bad-check-child-support').maxPenalty).toMatch(/^Class B/);
+ expect(charges.find(c=>c.id==='tx-pc-32-42-false-measure-negligent').description).toContain('no previous conviction');
 });
