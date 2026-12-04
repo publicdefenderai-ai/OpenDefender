@@ -94997,6 +94997,7 @@ export function getChargesByJurisdiction(jurisdiction: string): CriminalCharge[]
   const normalizedJurisdiction = jurisdiction.toUpperCase().trim();
   const charges = criminalCharges.filter(charge =>
     charge.jurisdiction === normalizedJurisdiction &&
+    charge.id !== "tx-check-fraud" &&
     !(normalizedJurisdiction === 'NY' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id)) &&
     !(normalizedJurisdiction === 'OH' && OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(charge.id)),
   );
@@ -95019,6 +95020,7 @@ export function getSelectableCharges(): CriminalCharge[] {
   return [
     ...criminalCharges.filter((charge) =>
       charge.jurisdiction !== 'CA' &&
+      charge.id !== "tx-check-fraud" &&
       !(charge.jurisdiction === 'NY' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id)) &&
       !(charge.jurisdiction === 'OH' && OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(charge.id)),
     ).map(withAuthorityDisplayName),
