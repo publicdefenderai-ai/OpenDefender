@@ -1,3 +1,4 @@
+import { ContextualResource } from '@/components/resources/contextual-resource';
 import "./find-attorney.css";
 import {
   AlertTriangle,
@@ -224,6 +225,7 @@ export default function FindAttorney() {
       </section>
 
       <section id="affordable-help" tabIndex={-1} className="immigration-attorney-section">
+        <ContextualResource resource="immigrationDirectory" />
         <div className="min-w-0">
             <Card className="bg-blue-50 border-blue-200 dark:bg-blue-950/30 dark:border-blue-800">
               <CardHeader>

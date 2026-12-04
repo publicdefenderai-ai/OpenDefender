@@ -1,0 +1,1890 @@
+[
+  {
+    "id": "tx-pc-32-56-gift-acquire-under-5",
+    "name": "Gift-card acquisition without consent: fewer than five listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, acquiring or retaining possession of a gift card, digital imprint or gift card redemption information without the consent of the cardholder, card issuer or gift card seller. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern fewer than five unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "State jail felony under (e)(1): ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-acquire-5-9",
+    "name": "Gift-card acquisition without consent: five or more but fewer than ten listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, acquiring or retaining possession of a gift card, digital imprint or gift card redemption information without the consent of the cardholder, card issuer or gift card seller. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern five or more but fewer than ten unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "Third-degree felony under (e)(2): ordinarily 2–10 years imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-acquire-10-49",
+    "name": "Gift-card acquisition without consent: ten or more but fewer than fifty listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, acquiring or retaining possession of a gift card, digital imprint or gift card redemption information without the consent of the cardholder, card issuer or gift card seller. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern ten or more but fewer than fifty unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "Second-degree felony under (e)(3): ordinarily 2–20 years imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-acquire-50-plus",
+    "name": "Gift-card acquisition without consent: fifty or more listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(1)",
+    "citation": "Tex. Penal Code §32.56(b)(1), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, acquiring or retaining possession of a gift card, digital imprint or gift card redemption information without the consent of the cardholder, card issuer or gift card seller. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern fifty or more unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "First-degree felony under (e)(4): ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-tamper-under-5",
+    "name": "Gift-card or packaging tampering: fewer than five listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, altering or tampering with a gift card or gift card packaging. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern fewer than five unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "State jail felony under (e)(1): ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-tamper-5-9",
+    "name": "Gift-card or packaging tampering: five or more but fewer than ten listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, altering or tampering with a gift card or gift card packaging. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern five or more but fewer than ten unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "Third-degree felony under (e)(2): ordinarily 2–10 years imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-tamper-10-49",
+    "name": "Gift-card or packaging tampering: ten or more but fewer than fifty listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, altering or tampering with a gift card or gift card packaging. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern ten or more but fewer than fifty unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "Second-degree felony under (e)(3): ordinarily 2–20 years imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-tamper-50-plus",
+    "name": "Gift-card or packaging tampering: fifty or more listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(2)",
+    "citation": "Tex. Penal Code §32.56(b)(2), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, altering or tampering with a gift card or gift card packaging. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern fifty or more unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "First-degree felony under (e)(4): ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-use-under-5",
+    "name": "Gift-card knowing use or possession: fewer than five listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(3)",
+    "citation": "Tex. Penal Code §32.56(b)(3), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, possessing, transporting, using or attempting to use a gift card, digital imprint or gift card redemption information to obtain goods, services or anything else of value, with knowledge that the card is counterfeit or that the card, imprint or redemption information was obtained in violation of subsection (b)(1). This knowledge is required in addition to the intent to harm or defraud. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern fewer than five unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "State jail felony under (e)(1): ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-use-5-9",
+    "name": "Gift-card knowing use or possession: five or more but fewer than ten listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(3)",
+    "citation": "Tex. Penal Code §32.56(b)(3), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, possessing, transporting, using or attempting to use a gift card, digital imprint or gift card redemption information to obtain goods, services or anything else of value, with knowledge that the card is counterfeit or that the card, imprint or redemption information was obtained in violation of subsection (b)(1). This knowledge is required in addition to the intent to harm or defraud. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern five or more but fewer than ten unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "Third-degree felony under (e)(2): ordinarily 2–10 years imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-use-10-49",
+    "name": "Gift-card knowing use or possession: ten or more but fewer than fifty listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(3)",
+    "citation": "Tex. Penal Code §32.56(b)(3), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, possessing, transporting, using or attempting to use a gift card, digital imprint or gift card redemption information to obtain goods, services or anything else of value, with knowledge that the card is counterfeit or that the card, imprint or redemption information was obtained in violation of subsection (b)(1). This knowledge is required in addition to the intent to harm or defraud. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern ten or more but fewer than fifty unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "Second-degree felony under (e)(3): ordinarily 2–20 years imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-use-50-plus",
+    "name": "Gift-card knowing use or possession: fifty or more listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(3)",
+    "citation": "Tex. Penal Code §32.56(b)(3), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, possessing, transporting, using or attempting to use a gift card, digital imprint or gift card redemption information to obtain goods, services or anything else of value, with knowledge that the card is counterfeit or that the card, imprint or redemption information was obtained in violation of subsection (b)(1). This knowledge is required in addition to the intent to harm or defraud. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern fifty or more unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "First-degree felony under (e)(4): ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-display-under-5",
+    "name": "Unactivated gift card placed for sale: fewer than five listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(4)",
+    "citation": "Tex. Penal Code §32.56(b)(4), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, transporting an unactivated gift card into a retail location that sells gift cards and placing or attempting to place it on a gift-card rack, kiosk or other display in a manner that would entice the public to purchase it. Merely transporting a card without the required placement or attempted placement is not this branch. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern fewer than five unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "State jail felony under (e)(1): ordinarily 180 days–2 years in state jail and an optional fine up to $10,000, absent a separately established §12.35(c) finding. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(4)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-display-5-9",
+    "name": "Unactivated gift card placed for sale: five or more but fewer than ten listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(4)",
+    "citation": "Tex. Penal Code §32.56(b)(4), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, transporting an unactivated gift card into a retail location that sells gift cards and placing or attempting to place it on a gift-card rack, kiosk or other display in a manner that would entice the public to purchase it. Merely transporting a card without the required placement or attempted placement is not this branch. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern five or more but fewer than ten unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "Third-degree felony under (e)(2): ordinarily 2–10 years imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(4)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-display-10-49",
+    "name": "Unactivated gift card placed for sale: ten or more but fewer than fifty listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(4)",
+    "citation": "Tex. Penal Code §32.56(b)(4), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, transporting an unactivated gift card into a retail location that sells gift cards and placing or attempting to place it on a gift-card rack, kiosk or other display in a manner that would entice the public to purchase it. Merely transporting a card without the required placement or attempted placement is not this branch. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern ten or more but fewer than fifty unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "Second-degree felony under (e)(3): ordinarily 2–20 years imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(4)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-56-gift-display-50-plus",
+    "name": "Unactivated gift card placed for sale: fifty or more listed items",
+    "officialTitle": "FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION.",
+    "category": "felony",
+    "code": "32.56(b)(4)",
+    "citation": "Tex. Penal Code §32.56(b)(4), Acts 2025 ch. 19 (S.B. 1809), §1",
+    "conduct": "With intent to harm or defraud another, transporting an unactivated gift card into a retail location that sells gift cards and placing or attempting to place it on a gift-card rack, kiosk or other display in a manner that would entice the public to purchase it. Merely transporting a card without the required placement or attempted placement is not this branch. Gift card means a prepaid card, code or device in a specified amount, redeemable on presentation for goods or services, and includes activated or inactivated cards. Cardholder means a person given a physical or virtual gift card or a person who purchased it; card issuer includes the issuer’s agent; gift card seller means a merchant in the business of selling gift cards to consumers. Digital imprint is digital data on a gift card’s magnetic strip or chip. Redemption information is information unique to a card that allows access, transfer or spending of its funds. Counterfeit gift card includes a card purporting on the front or back to have been issued by an issuer that did not issue the card, an altered digital imprint not placed by the issuer, an imprint with information different from that printed or embossed by the issuer, or altered account or other information (including an image or code) on either side. Section (c) supplies only a rebuttable absence-of-consent presumption when the actor possesses three or more gift cards, counterfeit gift cards or digital imprints, or redemption information obtained from three or more gift cards. It does not presume the required intent, knowledge or other conduct elements. Under §2.05(a), the jury may, but need not, find the presumed fact after the predicate is proved beyond reasonable doubt; reasonable doubt about the predicate prevents the presumption, and other elements remain to be proved. Under (d), this presumption does not apply to a business or other commercial entity or governmental agency engaged in a business activity or governmental function that does not violate Texas penal law. That is a limitation on the presumption, not blanket immunity for businesses. For this grade, the actor’s subsection (b) conduct must concern fifty or more unactivated gift cards, counterfeit gift cards, digital imprints or gift-card redemption information, as listed in (e). The listed grading subjects must actually be established. An activated noncounterfeit card or packaging alone is not automatically treated as one of the listed grading subjects. This scope does not resolve unlisted-subject facts or assume a zero-count fallback, nor count duplicate representations of the same item as separate items without an established basis. Harm includes loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. Possession means actual care, custody, control or management; under §6.01(b), possession is voluntary when the actor knowingly obtains or receives the thing, or is aware of control for sufficient time to terminate it. This is the gift-card enactment, Acts 2025 chapter 19 (S.B. 1809), §1; a shared §32.56 number does not identify the mail-key, real-property or artificial-media enactments as this offense.",
+    "penalty": "First-degree felony under (e)(4): ordinarily 5–99 years or life imprisonment and an optional fine up to $10,000. S.B. 1809 §2 makes this new offense effective September 1, 2025; earlier conduct is not made this offense retroactively. Subsection (f) permits prosecution under this section, another applicable law, or both, but does not itself prescribe automatic cumulative sentences. Other punishment enhancements require their own statutory findings and are not presumed.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(b)(4)",
+        "supportRole": "offense",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(a)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "32.56",
+        "subdivision": "(f)",
+        "supportRole": "grading",
+        "enactment": {
+          "year": 2025,
+          "legislature": 89,
+          "session": "R.S.",
+          "chapter": 19,
+          "bill": "S.B. 1809",
+          "section": 1
+        }
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]

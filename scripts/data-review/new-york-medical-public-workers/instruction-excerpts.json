@@ -1,0 +1,23 @@
+[
+  {
+    "scope": "3",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120-05%283%29.pdf",
+    "retrievedAt": "2026-12-03T16:44:41.903912+00:00",
+    "rawDocumentRetained": false,
+    "text": "The term “lawful duty” is not defined in the Penal Law. If in issue, the term will need to be defined within the context of the facts presented.",
+    "sanitarianText": "See 10 NYCRR §§ 11.110 and 11.111 for the definition and qualifications for “public health sanitarian” if in Issue.",
+    "nycText": "There is no definition of “New York City public health sanitarian”.",
+    "acquisition": "Official web-reader excerpts; complete PDF bytes not retained. Historical date list is a research lead, not independently retained session-law proof.",
+    "textSha256": "99ad17c79d863b75c4931e839d12551aa6f802995f8d39a50757c38f61dff44d"
+  },
+  {
+    "scope": "11",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120-05%2811%29.pdf",
+    "retrievedAt": "2026-12-03T16:44:41.903912+00:00",
+    "rawDocumentRetained": false,
+    "text": "With intent to cause physical injury",
+    "sanitarianText": "See 10 NYCRR §§ 11.110 and 11.111 for the definition and qualifications for “public health sanitarian” if in issue.",
+    "acquisition": "Official web-reader excerpts. Exact assigned-duty predicate is separately bound to the statute; full PDF not retained.",
+    "textSha256": "bc4dd5520fe5330c3e2972e2596e8c7ad33e2b89b429b18c3ef427337d7ba184"
+  }
+]

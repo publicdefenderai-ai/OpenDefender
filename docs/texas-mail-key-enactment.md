@@ -12,7 +12,7 @@ The two research rows share §32.56(b) conduct: intent to harm or defraud anothe
 
 S.B. 1281 §§4–5 establish September 1, 2025 commencement and the earlier-law rule if any offense element predates commencement. The existing enrolled-bill acquisition timestamp and hash are unchanged. The newly acquired TCSS text has its own acquisition time and hashes; it is not a receipt renewal. No claim of current eligibility follows from acquisition.
 
-## Additive publication contract still required
+## Additive publication contract
 
 1. Reviewed references must carry a structured enactment discriminator alongside the real code/section/subdivision. Do not invent a statutory section suffix or infer an enactment from a name.
 2. Source-key construction, pinned hash lookup, manifest replay and seed snapshot identity must preserve that discriminator. Existing `tx:PE:32.56` evidence, if encountered, must remain historical and must not automatically become mail-key evidence. No existing source key is renamed by this PR.
@@ -21,7 +21,7 @@ S.B. 1281 §§4–5 establish September 1, 2025 commencement and the earlier-law
 5. Saved selections require an exact new charge ID. A code-only `32.56` selection must not resolve to any of the four enactments. Add negative tests for sibling enactments and for generic historical source keys.
 6. Before adding catalog rows, verify the complete definition/sentencing dependencies, preserve all previous records and holds, and compare generated seed identities without running an import. Production evidence inspection and any resulting scoped operation remain separate.
 
-The application currently passes section-based identity through all these layers. This PR supplies a tested extraction prerequisite rather than changing only one layer and claiming availability. No schema migration is proposed or shown necessary; an additive discriminator must first be implemented and tested end to end.
+The original extraction package did not change these application layers. The subsequent [enactment identity integration](texas-enactment-identities.md) supplies the explicit document, provision, seed and enrolled-reader path without changing existing identities or adding catalog choices. The complete content/dependency review in item 6 and any production operation remain separate. No schema migration is introduced.
 
 ## Reproduction
 
@@ -33,3 +33,5 @@ The application currently passes section-based identity through all these layers
 The compact manifest and every published Texas record remain unchanged. Baseline counts are 728 configured, 649 eligible and 79 withheld; the candidate rows add zero. Existing public-source coverage limitations are unchanged.
 
 Validation: 40 targeted tests passed; 39 batch-consistency checks passed; typecheck, production build, compact-manifest check, candidate replay, and isolated bundled readiness passed. The non-writing public coverage report exited 1 for the existing Georgia/Pennsylvania coverage limitations, with no loader exception. Browser tests were not rerun because application code and published data are unchanged.
+
+The subsequent [mail-key content package](texas-mail-key.md) adds only the two exact reviewed mail-key IDs using this contract. The historical candidate and acquisition evidence remain unchanged; the other same-number statutes are not cleared.

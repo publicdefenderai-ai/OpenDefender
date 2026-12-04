@@ -1,0 +1,38 @@
+[
+  {
+    "scope": "3-c",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120-05(3-c).pdf",
+    "accessedAt": "2026-12-02T18:01:13.570625+00:00",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "text": "If, whether the complainant is a nurse is in issue, the charge will need to be modified accordingly by inclusion of the appropriate definitions contained in Article VIII of the Education Law.",
+    "excerptSha256": "edd46fbb92ee49caa00e61d07e285783c302eaf5ec54108b2fde8a38219cdb9b",
+    "normalization": "PDF line breaks joined and footnote/page markers excluded; only the stated excerpt retained.",
+    "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 2016",
+    "qualification": "The instruction separately requires intent to prevent the employee from performing a lawful duty; it does not substitute intent to cause injury."
+  },
+  {
+    "scope": "11-c",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120-05(11-c).pdf",
+    "accessedAt": "2026-12-02T18:01:13.570745+00:00",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "text": "The term “lawful duty” is not defined in the Penal Law. If in issue, the term will need to be defined within the context of the facts presented",
+    "excerptSha256": "0f6bfe124a5bcd71422d16a1ed3c19c09bfc4fad07194f6557bff63df33531c5",
+    "normalization": "PDF line breaks joined and footnote/page markers excluded; only the stated excerpt retained.",
+    "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 2016",
+    "qualification": "The instruction separately requires intent to cause physical injury and injury while the employee performs a lawful duty."
+  },
+  {
+    "scope": "13",
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120-05(13).pdf",
+    "accessedAt": "2026-12-02T18:01:13.570749+00:00",
+    "acquisitionMethod": "official_web_reader_excerpt_only",
+    "rawDocumentRetained": false,
+    "text": "The reason the defendant was confined may not be relevant and may be more prejudicial than probative if the defendant is prepared to concede outside the presence of the jury this statutory element for his/her confinement.",
+    "excerptSha256": "fc3cf93ef619441223b061cdfb0a25a4b6f5b2061f0a99eb16483a01288e884a",
+    "normalization": "PDF line breaks joined and footnote/page markers excluded; only the stated excerpt retained.",
+    "printedDateNotEnactmentProof": "Committed on or after Nov. 1, 2016",
+    "qualification": "The statutory secure-facility definition and confinement remain elements; the caveat concerns presentation of the confinement reason, not automatic removal of the element."
+  }
+]

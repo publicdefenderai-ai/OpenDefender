@@ -1,47 +1,56 @@
 import { BrandShieldIcon } from "@/components/brand-logo";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardDescription, CardHeader } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Badge } from "@/components/ui/badge";
+import { widgetsDesignCopy } from "@/locales/widgets-design";
+import "@/styles/widgets-design.css";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Label } from "@/components/ui/label";
 import { Switch } from "@/components/ui/switch";
-import { Copy, Check, Search, BookOpen, Code } from "lucide-react";
+import { Copy, Search, BookOpen } from "lucide-react";
 import { EmbeddableSearch } from "@/components/widgets/embeddable-search";
 import { RightsCard } from "@/components/widgets/rights-card";
 import { GlossaryWidget } from "@/components/widgets/glossary-widget";
 
 function CopyButton({ text }: { text: string }) {
-  const [copied, setCopied] = useState(false);
-  
+  const [status, setStatus] = useState("");
+  const timer = useRef<ReturnType<typeof setTimeout>>();
+  useEffect(() => () => clearTimeout(timer.current), []);
+  useEffect(() => { setStatus(""); clearTimeout(timer.current); }, [text]);
   const handleCopy = async () => {
-    await navigator.clipboard.writeText(text);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+    clearTimeout(timer.current);
+    try {
+      await navigator.clipboard.writeText(text);
+      setStatus("Embed code copied.");
+      timer.current = setTimeout(() => setStatus(""), 2000);
+    } catch {
+      setStatus("Copy unavailable. Select the embed code below and copy it manually.");
+    }
   };
-  
-  return (
+  return <div className="widgets-copy">
     <Button variant="outline" size="sm" onClick={handleCopy}>
-      {copied ? <Check className="h-4 w-4 mr-1" /> : <Copy className="h-4 w-4 mr-1" />}
-      {copied ? "Copied!" : "Copy"}
+      <Copy className="h-4 w-4 mr-1" aria-hidden="true" /> Copy
     </Button>
-  );
+    <p role="status">{status}</p>
+  </div>;
 }
 
 export default function Widgets() {
-  const { t } = useTranslation();
+  const { i18n } = useTranslation();
+  const language = i18n.language.startsWith("es") ? "es" : i18n.language.startsWith("zh") ? "zh" : "en";
+  const copy = widgetsDesignCopy[language];
   const [searchTheme, setSearchTheme] = useState<"light" | "dark">("light");
   const [searchLanguage, setSearchLanguage] = useState<"en" | "es">("en");
   const [searchCompact, setSearchCompact] = useState(false);
-  
+
   const [rightsTheme, setRightsTheme] = useState<"light" | "dark">("light");
   const [rightsLanguage, setRightsLanguage] = useState<"en" | "es">("en");
   const [rightsVariant, setRightsVariant] = useState<"full" | "compact" | "mini">("full");
-  
+
   const [glossaryTheme, setGlossaryTheme] = useState<"light" | "dark">("light");
   const [glossaryLanguage, setGlossaryLanguage] = useState<"en" | "es">("en");
 
@@ -54,7 +63,7 @@ export default function Widgets() {
       compact: searchCompact.toString()
     }).toString();
     return `<!-- OpenDefender Search Widget -->
-<iframe 
+<iframe
   src="${baseUrl}/embed/search?${params}"
   width="400"
   height="300"
@@ -72,7 +81,7 @@ export default function Widgets() {
     }).toString();
     const height = rightsVariant === "mini" ? "60" : rightsVariant === "compact" ? "250" : "450";
     return `<!-- OpenDefender Rights Card -->
-<iframe 
+<iframe
   src="${baseUrl}/embed/rights?${params}"
   width="420"
   height="${height}"
@@ -88,7 +97,7 @@ export default function Widgets() {
       lang: glossaryLanguage
     }).toString();
     return `<!-- OpenDefender Glossary Widget -->
-<iframe 
+<iframe
   src="${baseUrl}/embed/glossary?${params}"
   width="420"
   height="450"
@@ -101,27 +110,17 @@ export default function Widgets() {
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      
-      <div data-skip-content tabIndex={-1} className="container mx-auto px-4 py-8 max-w-6xl">
-        <div className="mb-8">
-          <div className="flex items-center gap-3 mb-4">
-            <div className="p-2 rounded-lg bg-primary/10">
-              <Code className="h-6 w-6 text-primary" />
-            </div>
-            <div>
-              <h1 className="text-3xl font-bold">Embeddable Widgets</h1>
-              <p className="text-muted-foreground">Add legal resources to your website</p>
-            </div>
-          </div>
-          
-          <p className="text-lg text-muted-foreground max-w-3xl">
-            Embed OpenDefender widgets on your website to provide legal resources to your visitors.
-            Customize appearance, language, and more.
-          </p>
-        </div>
+
+      <div data-skip-content tabIndex={-1} lang="en" className="widgets-page">
+        <header className="widgets-hero" lang={language}>
+          <p className="widgets-kicker">{copy.kicker}</p>
+          <h1>{copy.title} <span>{copy.accent}</span></h1>
+          <p>{copy.intro}</p>
+          {language !== "en" && <p className="widgets-language-note">{copy.englishNotice}</p>}
+        </header>
 
         <Tabs defaultValue="search" className="space-y-6">
-          <TabsList className="grid w-full grid-cols-3">
+          <TabsList aria-label="Widget type" className="widgets-tabs">
             <TabsTrigger value="search" className="flex items-center gap-2">
               <Search className="h-4 w-4" />
               Search
@@ -137,10 +136,10 @@ export default function Widgets() {
           </TabsList>
 
           <TabsContent value="search">
-            <div className="grid lg:grid-cols-2 gap-6">
-              <Card>
+            <div className="widgets-workspace">
+              <Card className="widgets-panel">
                 <CardHeader>
-                  <CardTitle>Search Widget</CardTitle>
+                  <h2>Search Widget</h2>
                   <CardDescription>
                     A search bar that lets users find legal resources, charges, and definitions.
                   </CardDescription>
@@ -148,9 +147,9 @@ export default function Widgets() {
                 <CardContent className="space-y-4">
                   <div className="grid grid-cols-2 gap-4">
                     <div>
-                      <Label>Theme</Label>
+                      <Label htmlFor="search-theme">Theme</Label>
                       <Select value={searchTheme} onValueChange={(v: "light" | "dark") => setSearchTheme(v)}>
-                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectTrigger id="search-theme"><SelectValue /></SelectTrigger>
                         <SelectContent>
                           <SelectItem value="light">Light</SelectItem>
                           <SelectItem value="dark">Dark</SelectItem>
@@ -158,9 +157,9 @@ export default function Widgets() {
                       </Select>
                     </div>
                     <div>
-                      <Label>Language</Label>
+                      <Label htmlFor="search-language">Language</Label>
                       <Select value={searchLanguage} onValueChange={(v: "en" | "es") => setSearchLanguage(v)}>
-                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectTrigger id="search-language"><SelectValue /></SelectTrigger>
                         <SelectContent>
                           <SelectItem value="en">English</SelectItem>
                           <SelectItem value="es">Spanish</SelectItem>
@@ -175,30 +174,30 @@ export default function Widgets() {
                 </CardContent>
               </Card>
 
-              <Card>
+              <Card className="widgets-panel">
                 <CardHeader>
-                  <CardTitle>Preview</CardTitle>
+                  <h2>Preview</h2>
                 </CardHeader>
                 <CardContent className={searchTheme === "dark" ? "bg-gray-900 rounded-lg p-4" : ""}>
-                  <EmbeddableSearch 
+                  <div lang={searchLanguage}><EmbeddableSearch
                     baseUrl={baseUrl}
-                    theme={searchTheme} 
+                    theme={searchTheme}
                     language={searchLanguage}
                     compact={searchCompact}
-                  />
+                  /></div>
                 </CardContent>
               </Card>
 
-              <Card className="lg:col-span-2">
-                <CardHeader className="flex flex-row items-center justify-between">
+              <Card className="widgets-code">
+                <CardHeader className="widgets-code-heading">
                   <div>
-                    <CardTitle>Embed Code</CardTitle>
+                    <h2>Embed Code</h2>
                     <CardDescription>Copy this code to embed the search widget</CardDescription>
                   </div>
                   <CopyButton text={generateSearchEmbed()} />
                 </CardHeader>
                 <CardContent>
-                  <pre className="bg-slate-900 text-slate-100 rounded-lg p-4 overflow-x-auto text-sm">
+                  <pre tabIndex={0} aria-label="Embed code" className="widgets-code-text">
                     {generateSearchEmbed()}
                   </pre>
                 </CardContent>
@@ -207,10 +206,10 @@ export default function Widgets() {
           </TabsContent>
 
           <TabsContent value="rights">
-            <div className="grid lg:grid-cols-2 gap-6">
-              <Card>
+            <div className="widgets-workspace">
+              <Card className="widgets-panel">
                 <CardHeader>
-                  <CardTitle>Know Your Rights Card</CardTitle>
+                  <h2>Know Your Rights Card</h2>
                   <CardDescription>
                     An informational card showing essential rights when interacting with law enforcement.
                   </CardDescription>
@@ -218,9 +217,9 @@ export default function Widgets() {
                 <CardContent className="space-y-4">
                   <div className="grid grid-cols-2 gap-4">
                     <div>
-                      <Label>Theme</Label>
+                      <Label htmlFor="rights-theme">Theme</Label>
                       <Select value={rightsTheme} onValueChange={(v: "light" | "dark") => setRightsTheme(v)}>
-                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectTrigger id="rights-theme"><SelectValue /></SelectTrigger>
                         <SelectContent>
                           <SelectItem value="light">Light</SelectItem>
                           <SelectItem value="dark">Dark</SelectItem>
@@ -228,9 +227,9 @@ export default function Widgets() {
                       </Select>
                     </div>
                     <div>
-                      <Label>Language</Label>
+                      <Label htmlFor="rights-language">Language</Label>
                       <Select value={rightsLanguage} onValueChange={(v: "en" | "es") => setRightsLanguage(v)}>
-                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectTrigger id="rights-language"><SelectValue /></SelectTrigger>
                         <SelectContent>
                           <SelectItem value="en">English</SelectItem>
                           <SelectItem value="es">Spanish</SelectItem>
@@ -239,9 +238,9 @@ export default function Widgets() {
                     </div>
                   </div>
                   <div>
-                    <Label>Variant</Label>
+                    <Label htmlFor="rights-variant">Variant</Label>
                     <Select value={rightsVariant} onValueChange={(v: "full" | "compact" | "mini") => setRightsVariant(v)}>
-                      <SelectTrigger><SelectValue /></SelectTrigger>
+                      <SelectTrigger id="rights-variant"><SelectValue /></SelectTrigger>
                       <SelectContent>
                         <SelectItem value="full">Full</SelectItem>
                         <SelectItem value="compact">Compact</SelectItem>
@@ -252,30 +251,30 @@ export default function Widgets() {
                 </CardContent>
               </Card>
 
-              <Card>
+              <Card className="widgets-panel">
                 <CardHeader>
-                  <CardTitle>Preview</CardTitle>
+                  <h2>Preview</h2>
                 </CardHeader>
                 <CardContent className={`flex justify-center ${rightsTheme === "dark" ? "bg-gray-900 rounded-lg p-4" : ""}`}>
-                  <RightsCard 
+                  <div lang={rightsLanguage}><RightsCard
                     baseUrl={baseUrl}
                     theme={rightsTheme}
                     language={rightsLanguage}
                     variant={rightsVariant}
-                  />
+                  /></div>
                 </CardContent>
               </Card>
 
-              <Card className="lg:col-span-2">
-                <CardHeader className="flex flex-row items-center justify-between">
+              <Card className="widgets-code">
+                <CardHeader className="widgets-code-heading">
                   <div>
-                    <CardTitle>Embed Code</CardTitle>
+                    <h2>Embed Code</h2>
                     <CardDescription>Copy this code to embed the rights card</CardDescription>
                   </div>
                   <CopyButton text={generateRightsEmbed()} />
                 </CardHeader>
                 <CardContent>
-                  <pre className="bg-slate-900 text-slate-100 rounded-lg p-4 overflow-x-auto text-sm">
+                  <pre tabIndex={0} aria-label="Embed code" className="widgets-code-text">
                     {generateRightsEmbed()}
                   </pre>
                 </CardContent>
@@ -284,10 +283,10 @@ export default function Widgets() {
           </TabsContent>
 
           <TabsContent value="glossary">
-            <div className="grid lg:grid-cols-2 gap-6">
-              <Card>
+            <div className="widgets-workspace">
+              <Card className="widgets-panel">
                 <CardHeader>
-                  <CardTitle>Legal Glossary Widget</CardTitle>
+                  <h2>Legal Glossary Widget</h2>
                   <CardDescription>
                     An expandable list of legal terms and definitions.
                   </CardDescription>
@@ -295,9 +294,9 @@ export default function Widgets() {
                 <CardContent className="space-y-4">
                   <div className="grid grid-cols-2 gap-4">
                     <div>
-                      <Label>Theme</Label>
+                      <Label htmlFor="glossary-theme">Theme</Label>
                       <Select value={glossaryTheme} onValueChange={(v: "light" | "dark") => setGlossaryTheme(v)}>
-                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectTrigger id="glossary-theme"><SelectValue /></SelectTrigger>
                         <SelectContent>
                           <SelectItem value="light">Light</SelectItem>
                           <SelectItem value="dark">Dark</SelectItem>
@@ -305,9 +304,9 @@ export default function Widgets() {
                       </Select>
                     </div>
                     <div>
-                      <Label>Language</Label>
+                      <Label htmlFor="glossary-language">Language</Label>
                       <Select value={glossaryLanguage} onValueChange={(v: "en" | "es") => setGlossaryLanguage(v)}>
-                        <SelectTrigger><SelectValue /></SelectTrigger>
+                        <SelectTrigger id="glossary-language"><SelectValue /></SelectTrigger>
                         <SelectContent>
                           <SelectItem value="en">English</SelectItem>
                           <SelectItem value="es">Spanish</SelectItem>
@@ -318,29 +317,29 @@ export default function Widgets() {
                 </CardContent>
               </Card>
 
-              <Card>
+              <Card className="widgets-panel">
                 <CardHeader>
-                  <CardTitle>Preview</CardTitle>
+                  <h2>Preview</h2>
                 </CardHeader>
                 <CardContent className={glossaryTheme === "dark" ? "bg-gray-900 rounded-lg p-4" : ""}>
-                  <GlossaryWidget 
+                  <div lang={glossaryLanguage}><GlossaryWidget
                     baseUrl={baseUrl}
                     theme={glossaryTheme}
                     language={glossaryLanguage}
-                  />
+                  /></div>
                 </CardContent>
               </Card>
 
-              <Card className="lg:col-span-2">
-                <CardHeader className="flex flex-row items-center justify-between">
+              <Card className="widgets-code">
+                <CardHeader className="widgets-code-heading">
                   <div>
-                    <CardTitle>Embed Code</CardTitle>
+                    <h2>Embed Code</h2>
                     <CardDescription>Copy this code to embed the glossary widget</CardDescription>
                   </div>
                   <CopyButton text={generateGlossaryEmbed()} />
                 </CardHeader>
                 <CardContent>
-                  <pre className="bg-slate-900 text-slate-100 rounded-lg p-4 overflow-x-auto text-sm">
+                  <pre tabIndex={0} aria-label="Embed code" className="widgets-code-text">
                     {generateGlossaryEmbed()}
                   </pre>
                 </CardContent>
@@ -349,37 +348,37 @@ export default function Widgets() {
           </TabsContent>
         </Tabs>
 
-        <Card className="mt-8">
+        <Card className="widgets-instructions">
           <CardHeader>
-            <CardTitle>Embedding Instructions</CardTitle>
+            <h2>Embedding Instructions</h2>
           </CardHeader>
           <CardContent>
             <div className="space-y-4">
               <p className="text-muted-foreground">
-                All widgets use iframe embedding, which works on any website without JavaScript compatibility issues.
+                All widgets use iframe embedding. Your website must allow iframe embeds and access to the widget URL.
                 Simply copy the embed code for your chosen widget and paste it into your HTML.
               </p>
               <div className="grid md:grid-cols-3 gap-4">
                 <div className="bg-muted rounded-lg p-4">
-                  <h4 className="font-medium mb-2 flex items-center gap-2">
+                  <h3 className="font-medium mb-2 flex items-center gap-2">
                     <Search className="h-4 w-4" /> Search Widget
-                  </h4>
+                  </h3>
                   <p className="text-sm text-muted-foreground">
                     Recommended size: 400x300px. Shows search results with links to full resources.
                   </p>
                 </div>
                 <div className="bg-muted rounded-lg p-4">
-                  <h4 className="font-medium mb-2 flex items-center gap-2">
+                  <h3 className="font-medium mb-2 flex items-center gap-2">
                     <BrandShieldIcon size={16} /> Rights Card
-                  </h4>
+                  </h3>
                   <p className="text-sm text-muted-foreground">
                     Available in full (450px), compact (250px), or mini (60px) heights.
                   </p>
                 </div>
                 <div className="bg-muted rounded-lg p-4">
-                  <h4 className="font-medium mb-2 flex items-center gap-2">
+                  <h3 className="font-medium mb-2 flex items-center gap-2">
                     <BookOpen className="h-4 w-4" /> Glossary
-                  </h4>
+                  </h3>
                   <p className="text-sm text-muted-foreground">
                     Recommended size: 420x450px. Shows expandable legal term definitions.
                   </p>
@@ -388,8 +387,13 @@ export default function Widgets() {
             </div>
           </CardContent>
         </Card>
+        <nav className="widgets-related" aria-label={copy.related} lang={language}>
+          <a href="/api-docs">{copy.api}</a>
+          <a href="/tech-docs">{copy.guide}</a>
+          <a href="https://github.com/publicdefenderai-ai/OpenDefender">{copy.repository}</a>
+        </nav>
       </div>
-      
+
       <Footer />
     </div>
   );

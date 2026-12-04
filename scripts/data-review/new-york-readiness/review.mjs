@@ -4,6 +4,7 @@ import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {createHash} from 'node:crypto';
 import {firstPublication} from './first-publication.mjs';
+import {loadQualifications,attachQualifications} from './qualifications.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url));
 export const repo=path.resolve(here,'../../..');
 const reviewRoot=path.dirname(here);
@@ -11,7 +12,7 @@ export const hash=t=>createHash('sha256').update(t).digest('hex');
 export const normalize=t=>t.replace(/\s+/gu,' ').trim();
 const keys=['heldAlternatives','heldApplications'];
 const maxBytes=2_000_000;
-function identity(sourceKey){const m=/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT):([0-9]+(?:\.[0-9]+|-[A-Z]+)?)$/.exec(sourceKey);if(!m)throw Error('Unsupported exact NY statute identity');return {lawId:m[1],section:m[2]};}
+function identity(sourceKey){const m=/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT|EDN|MHY|SOS|PBG|CVP):([0-9]+(?:\.[0-9]+|-[A-Z]+)?)$/.exec(sourceKey);if(!m)throw Error('Unsupported exact NY statute identity');return {lawId:m[1],section:m[2]};}
 export function makeInventory(packets){
  const bySource=new Map(),records=[],consequences=[],holds=[],addresses=[];
  for(const {name,packet,sources,packetHash,sourcesHash}of packets){
@@ -34,7 +35,16 @@ export function makeInventory(packets){
 export async function loadResearch(){
  const names=fs.readdirSync(reviewRoot,{withFileTypes:true}).filter(d=>d.isDirectory()&&/^new-york-[a-z-]+$/.test(d.name)&&fs.existsSync(path.join(reviewRoot,d.name,'candidate-review.json'))).map(d=>d.name).sort();const packets=[];
  for(const name of names){const directory=path.join(reviewRoot,name);const raw=fs.readFileSync(path.join(directory,'candidate-review.json'),'utf8'),rawSources=fs.readFileSync(path.join(directory,'candidate-sources.json'),'utf8');const packet=JSON.parse(raw);const sources=JSON.parse(rawSources);const module=await import(pathToFileURL(path.join(directory,'review.mjs')).href);if(typeof module.build!=='function'||JSON.stringify(module.build())!==JSON.stringify(packet))throw Error(`Research replay failed for ${name}`);packets.push({name,packet,sources,packetHash:hash(raw),sourcesHash:hash(rawSources)});}
- if(!packets.length)throw Error('No research packets found');return makeInventory(packets);
+ if(!packets.length)throw Error('No research packets found');
+ const directory=path.join(reviewRoot,'new-york-property-ownership');
+ const raw=fs.readFileSync(path.join(directory,'candidate-profile.json'),'utf8'),rawSources=fs.readFileSync(path.join(directory,'candidate-sources.json'),'utf8');
+ const profile=JSON.parse(raw),module=await import(pathToFileURL(path.join(directory,'review.mjs')).href);module.validate(profile);
+ const result=makeInventory([...packets,{name:'new-york-property-ownership',packet:{records:[]},sources:JSON.parse(rawSources),packetHash:hash(raw),sourcesHash:hash(rawSources)}]);
+ result.inventory.packets=result.inventory.packets.filter(p=>p.name!=='new-york-property-ownership');
+ result.inventory.counts.packets=packets.length;result.inventory.counts.dependencyProfiles=1;
+ result.inventory.dependencyProfiles=[{name:'new-york-property-ownership',packetHash:hash(raw),sourcesHash:hash(rawSources),definitionHash:profile.definition.contentSha256,effectiveDate:profile.effectiveDate,status:profile.status,applications:profile.applications,otherStatutoryApplications:profile.otherStatutoryApplications,remainingRequirements:profile.remainingRequirements}];
+ for(const r of result.inventory.records){const applications=profile.applications.filter(a=>a.id===r.id&&a.section===r.section);if(applications.length)r.dependencyResearch={profile:'new-york-property-ownership',status:'research_supplied_review_and_integration_pending',applications:applications.map(a=>a.subdivision)};}
+ return attachQualifications(result,await loadQualifications());
 }
 export function compareDocument(source,document){
  if(source.sourceKey!==document.sourceKey||hash(document.text)!==document.contentSha256)throw Error('Comparison identity/integrity mismatch');

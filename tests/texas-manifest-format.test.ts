@@ -85,13 +85,13 @@ describe("Texas content-only storage encoding", () => {
   it("matches the preconversion baseline IDs, record order, entire manifest and entire seed", () => {
     const raw = stored(); const expanded = expandTexasManifest(raw) as any;
     const baselineIds = new Set(baseline.recordIds);
-    const projected = { ...expanded, catalogRecords: expanded.catalogRecords.filter((r: any) => baselineIds.has(r.chargeId)) };
+    const projected = { ...expanded, source: "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)", catalogRecords: expanded.catalogRecords.filter((r: any) => baselineIds.has(r.chargeId)) };
     expect(projected.catalogRecords.map((r: any) => r.chargeId)).toEqual(baseline.recordIds);
     expect(new Set(projected.catalogRecords.map((r: any) => r.chargeId)).size).toBe(728);
     expect(projected.generatedAt).toBe(baseline.generatedAt);
     expect(hash(projected)).toBe(baseline.expandedJsonSha256);
     const loaded = loadTexasAuthorityManifest();
-    const runtime = { ...loaded, catalogRecords: loaded.catalogRecords.filter(r => baselineIds.has(r.chargeId)) };
+    const runtime = { ...loaded, source: "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)" as const, catalogRecords: loaded.catalogRecords.filter(r => baselineIds.has(r.chargeId)) };
     expect(hash(runtime)).toBe(baseline.runtimeManifestSha256);
     const seed = buildTexasSourceDatabaseSeed(runtime);
     expect(hash(seed)).toBe(baseline.seedSha256);

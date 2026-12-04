@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(775);
+  expect(charges).toHaveLength(892);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -301,7 +301,7 @@ test("Texas supervision and obstruction scopes require exact conduct and status"
 
 test("Texas mail and identifier scopes retain addressee and instrument thresholds",async({request})=>{
  const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-mail-identity.json","utf8"));
- expect(batch).toHaveLength(23);expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ expect(batch).toHaveLength(23);expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
  for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
  expect(charges.find(c=>c.id==="tx-pc-31-20-negotiable-up-to-5")?.maxPenalty).toMatch(/^State jail/);expect(charges.find(c=>c.id==="tx-pc-31-20-negotiable-6-9")?.maxPenalty).toMatch(/^Third-degree/);
  expect(charges.find(c=>c.id==="tx-pc-31-11-reasonable")?.description).toContain("AFFIRMATIVE DEFENSE");
@@ -314,7 +314,7 @@ test("Texas protective-order followups preserve exact predicates and exclude hel
  for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
  expect(charges.find(c=>c.id==="tx-pc-25-072-qualifying-weapon")?.description).toContain("WHILE POSSESSING");
  expect(charges.find(c=>c.id==="tx-pc-25-071-no-contact-ordinary")?.description).toContain("prohibits ANY communication");
- expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
 });
 
 
@@ -323,7 +323,7 @@ test("Texas drug-test and inhalant scopes retain intent, lawful-test and recipie
  for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
  expect(charges.find(c=>c.id==="tx-hsc-481-133-use")?.description).toContain("LAWFULLY ADMINISTERED");
  expect(charges.find(c=>c.id==="tx-hsc-485-033-deliver")?.description).toContain("AT THE TIME");
- expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
 });
 
 test("Texas arson and reckless damage preserve branch-specific grades and exceptions",async({request})=>{
@@ -332,7 +332,7 @@ test("Texas arson and reckless damage preserve branch-specific grades and except
  expect(charges.find(c=>c.id==="tx-pc-28-02-open-land")?.description).toContain("EXCEPTS controlled burning");
  expect(charges.find(c=>c.id==="tx-pc-28-02-reckless-injury")?.maxPenalty).toMatch(/^State jail felony/);
  expect(charges.find(c=>c.id==="tx-pc-28-04-reckless-damage")?.maxPenalty).toMatch(/^Class C misdemeanor/);
- expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
 });
 
 test("Texas graffiti and electrical infrastructure preserve exact loss and outage gates",async({request})=>{
@@ -343,7 +343,7 @@ test("Texas graffiti and electrical infrastructure preserve exact loss and outag
  expect(charges.find(c=>c.id==="tx-pc-28-09-specified-method")?.description).toContain("AT LEAST TWO HOURS OR");
  expect(charges.find(c=>c.id==="tx-pc-28-09-specified-method")?.description).toContain("completed offense still requires the extended outage");
  expect(charges.find(c=>c.id==="tx-pc-28-08-protected-place")?.description).toContain("at least $750 but less than $30,000");
- expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
 });
 
 test("Texas railroad scopes retain exact injury, loss and labor-right boundaries",async({request})=>{
@@ -353,7 +353,7 @@ test("Texas railroad scopes retain exact injury, loss and labor-right boundaries
  expect(charges.find(c=>c.id==="tx-pc-28-07-projectile-injury")?.maxPenalty).toMatch(/^Third-degree/);
  expect(charges.find(c=>c.id==="tx-pc-28-07-obstruct-100-750")?.maxPenalty).toMatch(/^Class B/);
  expect(charges.find(c=>c.id==="tx-pc-28-07-derail-300000-plus")?.description).toContain("MOVES ON TRACKS");
- expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
 });
 
 test("Texas theft instruments retain intended-grade and coin-machine boundaries",async({request})=>{
@@ -373,7 +373,7 @@ test("Texas organized retail scopes retain concert, repetition, value and presum
  expect(charges.find(c=>c.id==="tx-pc-31-16-repeated-150000-plus")?.maxPenalty).toMatch(/^First-degree/);
  expect(charges.find(c=>c.id==="tx-pc-31-16-benefit-750-2500")?.description).toContain("COMMITTED BY ANOTHER PERSON");
  expect(charges.find(c=>c.id==="tx-pc-31-16-overwhelm-100-750")?.description).toContain("permits, but does not require");
- expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
 });
 
 test("Texas escape scopes distinguish actual custody, facilitation and implements",async({request})=>{
@@ -383,5 +383,76 @@ test("Texas escape scopes distinguish actual custody, facilitation and implement
  expect(charges.find(c=>c.id==="tx-pc-38-07-employee-secure-felony-confinement")?.description).toContain("AFTER CONVICTION OF A FELONY");
  expect(charges.find(c=>c.id==="tx-pc-38-09-provide-deadly-weapon")?.description).toContain("person in custody OR an inmate");
  expect(charges.find(c=>c.id==="tx-pc-38-09-introduce-ordinary")?.description).toContain("Introduction into a correctional facility and provision to an inmate are separate");
- expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(false);
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
+});
+
+test("Texas commitment and remaining custody scopes retain independent predicates and exceptions",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-commitment-custody.json","utf8"));expect(batch).toHaveLength(35);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-38-07-juvenile-felony-status")?.description).toContain("SEPARATELY");
+ expect(charges.find(c=>c.id==="tx-pc-38-113-fail-report")?.description).toContain("ALL THREE");
+ expect(charges.find(c=>c.id==="tx-pc-38-114-provide-ordinary")?.description).toContain("EXCLUDES ITEMS SPECIFICALLY PROHIBITED BY §38.11");
+ expect(charges.find(c=>c.id==="tx-pc-38-115-overflight-ordinary")?.description).toContain("Exactly 400 feet is included");
+ expect(charges.some(c=>c.id==="tx-pc-32-56-mail-key-ordinary")).toBe(true);
+});
+test("Texas mail-key choices use distinct ordinary and same-enactment repeat scopes",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-mail-key.json","utf8"));expect(batch).toHaveLength(2);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-ordinary")?.maxPenalty).toContain("2–10 years");
+ expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-repeat")?.maxPenalty).toContain("2–20 years");
+ expect(charges.find(c=>c.id==="tx-pc-32-56-mail-key-repeat")?.description).toContain("prior offense’s actual statutory identity");
+ expect(charges.filter(c=>c.code==="32.56(b)").map(c=>c.id).sort()).toEqual(batch.map((r:{id:string})=>r.id).sort());
+});
+test("Texas vulnerable-person exploitation and financial abuse keep definition and value limits",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-vulnerable-financial.json","utf8"));expect(batch).toHaveLength(9);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-32-53-exploitation-child")?.description).toContain("14 years");
+ expect(charges.find(c=>c.id==="tx-pc-32-53-exploitation-disabled")?.maxPenalty).toContain("shall run concurrently");
+ expect(charges.find(c=>c.id==="tx-pc-32-55-financial-abuse-under-100")?.description).toContain("may, but need not");
+ expect(charges.find(c=>c.id==="tx-pc-32-55-financial-abuse-150000-plus")?.maxPenalty).toContain("5–99 years or life");
+});
+
+test("Texas document execution and writing grades retain consent, price-difference and record limits",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-document-writing.json","utf8"));expect(batch).toHaveLength(25);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-32-46-document-under-100-elderly-medicaid")?.maxPenalty).toContain("Class B misdemeanor");
+ expect(charges.find(c=>c.id==="tx-pc-32-46-purported-court")?.description).toContain("without the public servant’s effective consent");
+ expect(charges.find(c=>c.id==="tx-pc-32-47-price-300000-plus")?.description).toContain("price difference, not the whole property value");
+ expect(charges.find(c=>c.id==="tx-pc-32-47-writing-recordable")?.description).toContain("governmental-record exclusion applies to every scope");
+});
+
+test("Texas gift-card scopes keep enactment identity, item counts and presumption limits",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-gift-card.json","utf8"));expect(batch).toHaveLength(16);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-32-56-gift-use-5-9")?.description).toContain("with knowledge");
+ expect(charges.find(c=>c.id==="tx-pc-32-56-gift-tamper-under-5")?.description).toContain("packaging alone is not automatically");
+ expect(charges.find(c=>c.id==="tx-pc-32-56-gift-display-50-plus")?.maxPenalty).toContain("5–99 years or life");
+ expect(charges.filter(c=>c.code?.startsWith("32.56")).map(c=>c.id).sort()).toEqual([...batch.map((r:{id:string})=>r.id),"tx-pc-32-56-mail-key-ordinary","tx-pc-32-56-mail-key-repeat","tx-pc-32-56-false-property-instrument",...JSON.parse(readFileSync("shared/texas-media-phishing.json","utf8")).map((r:{id:string})=>r.id)].sort());
+});
+
+test("Texas real-property instruments and transactions keep distinct scope and exception",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-real-property.json","utf8"));expect(batch).toHaveLength(3);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-32-56-false-property-instrument")?.maxPenalty).toContain("Class A misdemeanor");
+ expect(charges.find(c=>c.id==="tx-pc-32-57-advertise")?.maxPenalty).toContain("5–99 years or life");
+ expect(charges.find(c=>c.id==="tx-pc-32-57-transaction")?.description).toContain("prosecution must negate the exception");
+});
+
+test("Texas media and phishing use exact enacted identities and incorporated federal definitions",async({request})=>{
+ const charges=await allTexasCharges(request);const batch=JSON.parse(readFileSync("shared/texas-media-phishing.json","utf8"));expect(batch).toHaveLength(12);
+ for(const row of batch)expect(charges.find(c=>c.id===row.id)).toMatchObject({code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==="tx-pc-32-56-media-under-100")?.description).toContain("disseminated to another person");
+ expect(charges.find(c=>c.id==="tx-pc-32-56-phishing-150000-plus")?.description).toContain("requires the person to provide the information");
+ expect(charges.find(c=>c.id==="tx-pc-32-56-phishing-150000-plus")?.maxPenalty).toContain("5–99 years or life");
+ for(const row of batch)expect(row.conduct).toContain("for content provided by another person");
+});
+
+
+test("Texas commercial bribery and fiduciary property scopes keep exact roles and elderly grades", async ({request}) => {
+ const charges=await allTexasCharges(request);const rows=JSON.parse(readFileSync("shared/texas-fiduciary-property.json","utf8"));
+ expect(rows).toHaveLength(15);for(const row of rows)expect(charges.find(c=>c.id===row.id)).toMatchObject({id:row.id,name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+ expect(charges.find(c=>c.id==="tx-pc-32-43-commercial-bribery-giver").description).toContain("not strict liability");
+ expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100").maxPenalty).toMatch(/^Class C/);
+ expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100-elderly").maxPenalty).toMatch(/^Class B/);
+ expect(charges.find(c=>c.id==="tx-pc-32-45-misapplication-under-100").description).toContain("military power of attorney");
 });

@@ -8,12 +8,22 @@ describe("committed Texas deployment seed", () => {
     const seed = buildTexasSourceDatabaseSeed(manifest);
 
     expect(manifest.source).toBe(
-      "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",
+      "Official Texas statutes and enrolled Acts; incorporated U.S. Code definitions from OLRC",
     );
-    expect(manifest.catalogRecords).toHaveLength(854);
-    expect(seed.selectableChargeIds).toHaveLength(775);
+    expect(manifest.catalogRecords).toHaveLength(971);
+    expect(seed.selectableChargeIds).toHaveLength(892);
     expect(seed.sources.every((source) =>
-      source.canonicalUrl.startsWith("https://tcss.legis.texas.gov/resources/"),
+      ["tx:incorporated:USC47:153", "tx:incorporated:USC47:230", "tx:incorporated:USC10:1044", "tx:incorporated:USC10:1044a", "tx:incorporated:USC10:1044b", "tx:incorporated:USC10:1044d", "tx:incorporated:USC10:801"].includes(source.sourceKey)
+        ? source.canonicalUrl === `https://uscode.house.gov/us/usc/119-149/t${source.sourceKey.split(":")[2].slice(3)}/s${source.sourceKey.split(":").at(-1)}/`
+        : source.sourceKey.includes("ch1154-sb2373")
+          ? source.canonicalUrl === "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02373F.htm"
+          : source.sourceKey === "tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3"
+        ? source.canonicalUrl === "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01281F.htm"
+        : source.sourceKey === "tx:PE:32.56:enactment:2025-89-rs-ch19-sb1809-s1"
+          ? source.canonicalUrl === "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01809F.htm"
+          : source.sourceKey === "tx:PE:32.56:enactment:2025-89-rs-ch817-sb1333-s2"
+            ? source.canonicalUrl === "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01333F.htm"
+            : source.canonicalUrl.startsWith("https://tcss.legis.texas.gov/resources/"),
     )).toBe(true);
     expect(seed.snapshots.every((snapshot) =>
       snapshot.metadata.attorneyReview === "pending",

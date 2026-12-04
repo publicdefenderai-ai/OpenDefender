@@ -239,10 +239,12 @@ export function redactText(text: string | undefined): string {
   
   // Explicit labels cover identifiers that English NLP cannot reliably recognize.
   // Keep court dates and citations intact; birth dates require a birth-date label.
+  // Chinese OCR can space the label, connector and individual name characters.
+  // Match only the labelled name span; never remove spaces from the whole document.
   text = text
     .replace(/(\b(?:my name is|client name|full name|me llamo|mi nombre es|nombre completo)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
     .replace(/(^[ \t]*(?:name|nombre)\s*:[ \t]*)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/gimu, '$1[REDACTED_NAME]')
-    .replace(/((?:姓名|名字|我叫)\s*[:：]?\s*)[\p{Script=Han}·]{2,8}/gu, '$1[REDACTED_NAME]')
+    .replace(/((?:姓[^\S\r\n]*名|名[^\S\r\n]*字|我[^\S\r\n]*叫)[^\S\r\n]*[:：]?[^\S\r\n]*(?:是[^\S\r\n]*)?)[\p{Script=Han}](?:[^\S\r\n]*[\p{Script=Han}·]){1,7}/gu, '$1[REDACTED_NAME]')
     .replace(/((?:fecha de nacimiento|出生日期)\s*[:：]?\s*)[0-9年月日/ .-]{6,20}/giu, '$1[REDACTED_DOB]');
 
   // First pass: Use @redactpii/node for standard PII (email, SSN, phone, credit card)

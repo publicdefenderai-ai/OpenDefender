@@ -1,3 +1,13 @@
+import fiduciaryProperty from "./texas-fiduciary-property.json";
+import mediaPhishing from "./texas-media-phishing.json";
+import { texasIncorporatedCitation } from "./texas-incorporated-sources";
+import realProperty from "./texas-real-property.json";
+import giftCard from "./texas-gift-card.json";
+import documentWriting from "./texas-document-writing.json";
+import vulnerableFinancial from "./texas-vulnerable-financial.json";
+import mailKey from "./texas-mail-key.json";
+import { texasEnactmentReader, type TexasEnactmentIdentity } from "./texas-enactment-identity";
+import commitmentCustody from "./texas-commitment-custody.json";
 import escapeCustody from "./texas-escape-custody.json";
 import organizedRetail from "./texas-organized-retail.json";
 import theftInstruments from "./texas-theft-instruments.json";
@@ -43,18 +53,30 @@ import additions from "./texas-assault-public-intoxication.json";
 import { texasDwiConduct, texasDwiQualifications, texasDwiRecords } from "./texas-dwi";
 export { texasDwiUrl as texasReviewedUrl } from "./texas-dwi";
 
-const labels: Record<string, string> = { ED: "Educ.", BC: "Bus. & Com.", LG: "Loc. Gov’t", PW: "Parks & Wild.", CP: "Civ. Prac. & Rem.", TX: "Tax", FI: "Fin.", UT: "Util.", OC: "Occ.", GV: "Gov’t", IN: "Ins.", HS: "Health & Safety", HR: "Hum. Res.", PE: "Penal", TN: "Transp.", FA: "Fam.", AL: "Alco. Bev." };
+const labels: Record<string, string> = { ES: "Est.", ED: "Educ.", BC: "Bus. & Com.", LG: "Loc. Gov’t", PW: "Parks & Wild.", CP: "Civ. Prac. & Rem.", TX: "Tax", FI: "Fin.", UT: "Util.", OC: "Occ.", GV: "Gov’t", IN: "Ins.", HS: "Health & Safety", HR: "Hum. Res.", PE: "Penal", TN: "Transp.", FA: "Fam.", AL: "Alco. Bev." };
 
-export function texasReviewedCitation(ref: { code: string; section: string; subdivision?: string | null }) {
+export function texasReviewedCitation(ref: { code: string; section: string; subdivision?: string | null; enactment?: TexasEnactmentIdentity }) {
+  const incorporated = texasIncorporatedCitation(ref);
+  if (incorporated) return `${incorporated}${ref.subdivision ?? ""}`;
+  const reader = texasEnactmentReader(ref);
+  if (reader) return `${reader.label}; subdivision ${ref.subdivision ?? "whole section"}`;
   if (ref.code === "CR") return `Tex. Code Crim. Proc. art. ${ref.section}${ref.subdivision ?? ""}`;
   if (!labels[ref.code]) throw new Error(`Unsupported reviewed Texas code ${ref.code}`);
   return `Tex. ${labels[ref.code]} Code § ${ref.section}${ref.subdivision ?? ""}`;
 }
 
 export const texasReviewedRecords = [
+  ...fiduciaryProperty,
+  ...mediaPhishing,
+  ...realProperty,
+  ...giftCard,
+  ...documentWriting,
+  ...vulnerableFinancial,
+  ...mailKey,
   ...theftInstruments,
   ...organizedRetail,
   ...escapeCustody,
+  ...commitmentCustody,
   ...railroadInterference,
   ...propertyInterference,
   ...arsonDamage,

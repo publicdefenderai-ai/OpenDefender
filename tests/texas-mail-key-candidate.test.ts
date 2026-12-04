@@ -8,12 +8,13 @@ import { texasReviewedRecords } from "../shared/texas-reviewed";
 
 describe("enactment-specific mail-key research", () => {
  it("replays enacted conduct and grading without adding eligible records", () => {
-  expect(checkTexasMailKeyCandidate()).toMatchObject({scopes:2,catalogAdditions:0});
+  expect(checkTexasMailKeyCandidate()).toMatchObject({scopes:2,artifactScope:"historical_research_only",currentCatalogAssessed:false});
   expect(candidate.scopes.map(r=>r.degree)).toEqual(["F3","F2"]);
   expect(candidate.scopes.every(r=>r.conductSubdivision==="(b)"&&r.gradingSubdivision==="(c)")).toBe(true);
   expect(candidate.scopes[1].condition).toContain("under this section");
   const manifest=loadTexasAuthorityManifest();
-  for(const row of candidate.scopes){expect(manifest.catalogRecords.some(r=>r.chargeId===row.id)).toBe(false);expect(texasReviewedRecords.some(r=>r.id===row.id)).toBe(false);}
+  for(const row of candidate.scopes){expect(manifest.catalogRecords.find(r=>r.chargeId===row.id)?.disposition).toBe("exact_alias_rename");expect(texasReviewedRecords.find(r=>r.id===row.id)?.references[0]).toMatchObject({section:"32.56",subdivision:"(b)",enactment:{chapter:814,bill:"S.B. 1281",section:3}});}
+  // Historical candidate replay itself remains read-only; separate published rows supply eligibility.
  });
  it("rejects altered research grades, prior conditions and subdivision bindings",()=>{
   for(const field of ["degree","condition","conductSubdivision","gradingSubdivision"] as const){

@@ -7,19 +7,19 @@ import {loadResearch,collect,hash} from '../scripts/data-review/new-york-readine
 // @ts-ignore research module
 import {firstPublication,firstIds} from '../scripts/data-review/new-york-readiness/first-publication.mjs';
 describe('bounded NY prerequisite view of existing collector',()=>{
- it('pins four identities,16 statutory keys, and zero publication clearance',async()=>{
+ it('pins four identities,17 statutory keys, and zero publication clearance',async()=>{
   const p=await firstPublication(await loadResearch());
   expect(p.inventory.records.map((r:any)=>r.id)).toEqual(firstIds);
-  expect(p.sources).toHaveLength(16);expect(p.inventory.counts.publicationReady).toBe(0);
+  expect(p.sources).toHaveLength(17);expect(p.inventory.counts.publicationReady).toBe(0);
   expect(p.inventory.records.every((r:any)=>r.publicationReady===false)).toBe(true);
-  expect(p.sources.map((s:any)=>s.sourceKey)).toEqual(['ny:PBH:1392','ny:PEN:140.00','ny:PEN:140.10','ny:PEN:145.00','ny:PEN:15.05','ny:PEN:155.00','ny:PEN:155.05','ny:PEN:155.15','ny:PEN:155.25','ny:PEN:165.40','ny:PEN:165.55','ny:PEN:70.15','ny:PEN:80.00','ny:PEN:80.05','ny:RPA:1971','ny:RPA:1971-A']);
+  expect(p.sources.map((s:any)=>s.sourceKey)).toEqual(['ny:PBH:1392','ny:PEN:140.00','ny:PEN:140.10','ny:PEN:145.00','ny:PEN:145.13','ny:PEN:15.05','ny:PEN:155.00','ny:PEN:155.05','ny:PEN:155.15','ny:PEN:155.25','ny:PEN:165.40','ny:PEN:165.55','ny:PEN:70.15','ny:PEN:80.00','ny:PEN:80.05','ny:RPA:1971','ny:RPA:1971-A']);
  });
- it('links actual artifact hashes and preserves excluded subdivisions and pending scopes',async()=>{
+ it('links actual artifact hashes and preserves research qualifications and held applications',async()=>{
   const {inventory:i}=await firstPublication(await loadResearch());
   for(const a of i.firstPublicationPrerequisites.artifacts)expect(hash(fs.readFileSync(a.path))).toBe(a.sha256);
-  expect(i.records[2].unresolved.join(' ')).toContain('145.00(2) excluded');expect(i.records[3].unresolved.join(' ')).toContain('140.10(b)–(g) excluded');
-  expect(i.firstPublicationPrerequisites.pending.map((p:any)=>p.pr)).toEqual([332,334]);
-  expect(i.firstPublicationPrerequisites.pending.every((p:any)=>p.clearsHold===false)).toBe(true);
+  expect(i.records[2].unresolved.join(' ')).toContain('145.00(2) abandoned-building research supplied');expect(i.records[3].unresolved.join(' ')).toContain('camp instruction/regulatory applicability and railroad-purpose gloss remain held');
+  expect(i.firstPublicationPrerequisites.incorporated.map((p:any)=>p.pr)).toEqual([332,334]);
+  expect(i.firstPublicationPrerequisites.incorporated.every((p:any)=>p.clearsHold===false)).toBe(true);
  });
  it('does not discard same-key retained conflicts or mutate broad inventory',async()=>{
   const r=await loadResearch(),before=JSON.stringify(r.inventory),s=r.sources.find((s:any)=>s.sourceKey==='ny:PEN:155.25');
@@ -50,7 +50,7 @@ describe('bounded NY prerequisite view of existing collector',()=>{
     if(!s)throw Error('Unexpected requested key');
     return new Response(JSON.stringify({success:true,result:{lawId:s.lawId,docLevelId:s.section,title:s.versions[0].officialTitles[0],text:s.versions[0].text}}),{status:200});
    }});
-   expect(report.counts.completed).toBe(16);expect(report.counts.publicationReady).toBe(0);
+   expect(report.counts.completed).toBe(17);expect(report.counts.publicationReady).toBe(0);
    const i=JSON.parse(fs.readFileSync(path.join(output,'inventory.json'),'utf8'));expect(i.scope).toBe('first_four_identity_prerequisite_comparison_only');
   }finally{fs.rmSync(base,{recursive:true,force:true});}
  });

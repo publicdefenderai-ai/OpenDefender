@@ -1,3 +1,4 @@
+import { ContextualResource } from '@/components/resources/contextual-resource';
 import "./after-deportation.css";
 import { useEffect } from "react";
 import { Alert, AlertDescription } from "@/components/ui/alert";
@@ -13,7 +14,7 @@ const ORGS = [
   { key: "raices",     url: "https://raicestexas.org" },
   { key: "nilc",       url: "https://nilc.org" },
   { key: "clinic",     url: "https://cliniclegal.org" },
-  { key: "ian",        url: "https://immigrationadvocates.org" },
+  { key: "ian",        url: "https://www.immigrationadvocates.org/nonprofit/legaldirectory/" },
   { key: "twoEleven",  url: "https://211.org" },
   { key: "nlihc",      url: "https://nlihc.org" },
   { key: "vera",       url: "https://vera.org" },
@@ -107,7 +108,7 @@ export default function AfterDeportation() {
     </section>
     <section id="organizations" className="after-deportation-section" tabIndex={-1}>
       <h2>{t("afterDeportation.organizations.title")}</h2>
-      <div className="after-deportation-organizations">{ORGS.map(({key,url})=><div key={key}>
+      <div className="after-deportation-organizations">{ORGS.map(({key,url})=>key === "ian" ? <ContextualResource key={key} resource="immigrationDirectory" /> : <div key={key}>
         <h3><a href={url} target="_blank" rel="noopener noreferrer">{t(`afterDeportation.organizations.${key}.name`)}<span className="sr-only"> ({design.newTab})</span></a></h3>
         <p>{t(`afterDeportation.organizations.${key}.description`)}</p>
       </div>)}</div>

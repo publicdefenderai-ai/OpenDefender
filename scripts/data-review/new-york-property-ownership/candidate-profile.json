@@ -1,0 +1,180 @@
+{
+  "status": "dependency_profile_no_publication_or_activation",
+  "definition": {
+    "sourceKey": "ny:PEN:145.13",
+    "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/145.13",
+    "section": "145.13",
+    "officialTitle": "Definitions",
+    "text": "§ 145.13 Definitions.\n\nFor the purposes of sections 145.00, 145.05, 145.10 and 145.12 of this\narticle:\n\n\"Property of another\" shall include all property in which another\nperson has an ownership interest, whether or not a person who damages\nsuch property, or any other person, may also have an interest in such\nproperty.",
+    "contentSha256": "9c9796d26388b82accb4974a5479f790bfdf7cc7767e1368e37e1ad194d90284",
+    "pageSha256": "1e2cb306b4c235b6da7b660b89ad5361e25cf049201f0dc540c4a1f6d2c81d70",
+    "retrievedAt": "2026-12-02T05:05:48.187496+00:00",
+    "effectiveDateStart": null,
+    "versionStatus": "current_human_page_separate_enactment_binding",
+    "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+  },
+  "enactment": {
+    "sourceKey": "ny:enactment:2009:45",
+    "sourceUrl": "https://www.nysenate.gov/legislation/bills/2009/a2006",
+    "bill": "A2006",
+    "chapter": "45",
+    "signedDate": "2009-05-29",
+    "signatureEvidence": "May 29, 2009 signed chap.45",
+    "text": "S T A T E   O F   N E W   Y O R K\n________________________________________________________________________\n\n                                  2006\n\n                       2009-2010 Regular Sessions\n\n                          I N  A S S E M B L Y\n\n                            January 14, 2009\n                               ___________\n\nIntroduced  by  M.  of  A.  WEINSTEIN  --  read once and referred to the\n  Committee on Codes\n\nAN ACT to amend the penal law, in relation to property interests\n\n  THE PEOPLE OF THE STATE OF NEW YORK, REPRESENTED IN SENATE AND  ASSEM-\nBLY, DO ENACT AS FOLLOWS:\n\n  Section 1. Section 145.13 of the penal law, as added by chapter 601 of\nthe laws of 2008, is amended to read as follows:\nS 145.13 Definitions.\n  For the purposes of sections 145.00, 145.05, 145.10 and 145.12 of this\narticle:\n  \"Property  of another\" shall include ALL property [jointly or co-owned\nby another person. It shall be no defense that one believes that  he  or\nshe  has a reasonable ground or right to damage such property because he\nor she owns such property along with another person  unless  such  other\nperson  has  given  his or her consent to damage such property] IN WHICH\nANOTHER PERSON HAS AN OWNERSHIP INTEREST, WHETHER OR NOT  A  PERSON  WHO\nDAMAGES SUCH PROPERTY, OR ANY OTHER PERSON, MAY ALSO HAVE AN INTEREST IN\nSUCH PROPERTY.\n  S 2. This act shall take effect immediately.\n\n\n\n\n\n EXPLANATION--Matter in ITALICS (underscored) is new; matter in brackets\n                      [ ] is old law to be omitted.\n                                                           LBD03997-01-9",
+    "contentSha256": "c71c41938eee73b2d6932a1d918e105e1734a4ce02fda5970398cc006b8db640",
+    "pageSha256": "87405eeb5ef09121b13b333d5e1125f9d28516cc89dfcf99882c84a05dfffe62",
+    "retrievedAt": "2026-12-02T05:05:49.835515+00:00",
+    "signatureRowHtml": "<tr class=\"c-bill--actions-table--row\">\n                              <td class=\"c-bill--actions-table-col1\">May 29, 2009</td>\n                              <td class=\"c-bill--actions-table-col2\">\n                                                                                                                                                                                                          <span class=\"c-bill--action-line-assembly\">signed chap.45</span><br>\n                                                              </td>\n                            </tr>",
+    "signatureRowSha256": "12acae64d8ce0fbf57c583b8ef6204f04a6f9f45f6cebea57c88bdda7edbff53"
+  },
+  "effectiveDate": "2009-05-29",
+  "dateScope": "Current definition from chapter45 immediate commencement; not a retroactivity ruling or proof of all offense dates. Earlier conduct requires applicable earlier law.2008predecessor text is preserved as deleted text in the2009act, not asserted as current.",
+  "definitionMeaning": "Another person’s ownership interest is enough for the defined term even if the damaging actor also has an interest. This does not eliminate the offense’s separate absence-of-right/reasonable-ground element.",
+  "applications": [
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(1)",
+      "application": "property_of_another_direct",
+      "summary": "Damage must concern an ownership interest of another person; the actor’s own interest does not alone remove that element. Intentional damage and absence of a right or reasonable ground to believe a right remain separate requirements.",
+      "parentRecordSha256": "97284f98402b6142970867f7d4f2b558a01a3cb0b2775b050fc21806f7edf29c",
+      "parentScope": "subdivisions 1–4, including incorporated abandoned-building definition",
+      "evidence": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "retrievedAt": "2026-11-20T22:47:21.858566+00:00",
+        "start": 222,
+        "end": 279,
+        "text": "1. Intentionally damages property of another person; or\n\n"
+      },
+      "status": "research_supplied_review_and_integration_pending",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(2)",
+      "application": "definition_context_not_new_element",
+      "summary": "The section is listed in145.13, but this branch is destruction of a statutorily defined abandoned building. Do not manufacture an additional property-of-another element or replace the municipal certification/dependency requirements.",
+      "parentRecordSha256": "97284f98402b6142970867f7d4f2b558a01a3cb0b2775b050fc21806f7edf29c",
+      "parentScope": "subdivisions 1–4, including incorporated abandoned-building definition",
+      "evidence": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "retrievedAt": "2026-11-20T22:47:21.858566+00:00",
+        "start": 279,
+        "end": 469,
+        "text": "2. Intentionally participates in the destruction of an abandoned\nbuilding as defined in section one thousand nine hundred seventy-one-a\nof the real property actions and proceedings law; or\n\n"
+      },
+      "status": "research_supplied_review_and_integration_pending",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(3)",
+      "application": "property_of_another_direct",
+      "summary": "The shared definition applies to another person’s property; another ownership interest may coexist with the actor’s. Recklessness, damage exceeding250 dollars, and the no-right/reasonable-ground requirements remain.",
+      "parentRecordSha256": "97284f98402b6142970867f7d4f2b558a01a3cb0b2775b050fc21806f7edf29c",
+      "parentScope": "subdivisions 1–4, including incorporated abandoned-building definition",
+      "evidence": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "retrievedAt": "2026-11-20T22:47:21.858566+00:00",
+        "start": 469,
+        "end": 572,
+        "text": "3. Recklessly damages property of another person in an amount\nexceeding two hundred fifty dollars; or\n\n"
+      },
+      "status": "research_supplied_review_and_integration_pending",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(4)",
+      "application": "specific_ownership_rule_retained",
+      "summary": "This branch expressly says an ownership interest in the communication equipment is not a defense. Keep its dual intent and ongoing emergency-request conditions; do not replace that specific rule with the older deleted145.13 no-defense sentence.",
+      "parentRecordSha256": "97284f98402b6142970867f7d4f2b558a01a3cb0b2775b050fc21806f7edf29c",
+      "parentScope": "subdivisions 1–4, including incorporated abandoned-building definition",
+      "evidence": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "retrievedAt": "2026-11-20T22:47:21.858566+00:00",
+        "start": 572,
+        "end": 1345,
+        "text": "4. With intent to prevent a person from communicating a request for\nemergency assistance, intentionally disables or removes telephonic, TTY\nor similar communication sending equipment while that person: (a) is\nattempting to seek or is engaged in the process of seeking emergency\nassistance from police, law enforcement, fire or emergency medical\nservices personnel; or (b) is attempting to seek or is engaged in the\nprocess of seeking emergency assistance from another person or entity in\norder to protect himself, herself or a third person from imminent\nphysical injury. The fact that the defendant has an ownership interest\nin such equipment shall not be a defense to a charge pursuant to this\nsubdivision.\n\nCriminal mischief in the fourth degree is a class A misdemeanor."
+      },
+      "status": "research_supplied_review_and_integration_pending",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-145-05-1",
+      "section": "145.05",
+      "subdivision": "(1)",
+      "application": "property_of_another_direct",
+      "summary": "Shared ownership does not alone exclude the vehicle/property of another. Intent to damage, locked-vehicle entry with stealing intent, specified prior convictions and separate no-right/reasonable-ground conditions all remain required.",
+      "parentRecordSha256": "8a457d1a80f1f9583f305a87c9b6909de3ea91e411d7692a82efab51aa37ee18",
+      "parentScope": "1",
+      "evidence": {
+        "sourceKey": "ny:PEN:145.05",
+        "contentSha256": "222c23170f067145410512176fe91d38199c168ceb61c76f899ebf07feb7cb80",
+        "retrievedAt": "2026-11-20T22:47:22.620857+00:00",
+        "start": 274,
+        "end": 875,
+        "text": "1. damages the motor vehicle of another person, by breaking into such\nvehicle when it is locked with the intent of stealing property, and\nwithin the previous ten year period, has been convicted three or more\ntimes, in separate criminal transactions for which sentence was imposed\non separate occasions, of criminal mischief in the fourth degree as\ndefined in section 145.00, criminal mischief in the third degree as\ndefined in this section, criminal mischief in the second degree as\ndefined in section 145.10, or criminal mischief in the first degree as\ndefined in section 145.12 of this article; or\n\n"
+      },
+      "status": "research_supplied_review_and_integration_pending",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-145-05-2",
+      "section": "145.05",
+      "subdivision": "(2)",
+      "application": "property_of_another_direct",
+      "summary": "Another person’s ownership interest may coexist with the actor’s. Intentional damage exceeding250 dollars and absence of a right or reasonable grounds remain; joint ownership is neither automatic immunity nor automatic guilt.",
+      "parentRecordSha256": "6fecb8bc6ca712011ebcf1c57ed55831d435697c68fe0da354dc22ca5b87d3cd",
+      "parentScope": "2",
+      "evidence": {
+        "sourceKey": "ny:PEN:145.05",
+        "contentSha256": "222c23170f067145410512176fe91d38199c168ceb61c76f899ebf07feb7cb80",
+        "retrievedAt": "2026-11-20T22:47:22.620857+00:00",
+        "start": 875,
+        "end": 1022,
+        "text": "2. damages property of another person in an amount exceeding two\nhundred fifty dollars.\n\nCriminal mischief in the third degree is a class E felony."
+      },
+      "status": "research_supplied_review_and_integration_pending",
+      "publicationReady": false
+    }
+  ],
+  "otherStatutoryApplications": [
+    {
+      "section": "145.10",
+      "status": "within_definition_scope_no_candidate_row_in_this_profile"
+    },
+    {
+      "section": "145.12",
+      "status": "within_definition_scope_no_candidate_row_in_this_profile"
+    }
+  ],
+  "copy": {
+    "en": {
+      "text": "Property may belong to another person for these offenses even when the accused also has an ownership interest. The required conduct, mental state and absence of a right or reasonable grounds remain separate questions.",
+      "translationDraft": false
+    },
+    "es": {
+      "text": "A efectos de estos delitos, los bienes pueden ser de otra persona aunque la persona acusada también tenga un interés de propiedad. La conducta exigida, el estado mental y la ausencia de un derecho o de motivos razonables siguen siendo cuestiones separadas.",
+      "translationDraft": true
+    },
+    "zh": {
+      "text": "就这些罪名而言，即使被告也拥有产权，财物仍可能属于他人。法定行为、主观要件，以及是否无权行为且没有合理理由相信有此权利，仍须分别判断。",
+      "translationDraft": true
+    }
+  },
+  "remainingRequirements": [
+    "Official API comparison",
+    "Applicable earlier conduct and complete offense chronology",
+    "Independent review of full instruction/judicial context and all branch dependencies",
+    "Translation and product integration with selector/saved-guidance/print/PDF checks",
+    "Existing family and statewide holds remain unchanged"
+  ]
+}

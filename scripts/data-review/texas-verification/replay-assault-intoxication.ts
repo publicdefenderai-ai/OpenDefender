@@ -1,3 +1,20 @@
+import fiduciaryPropertyRows from "../../../shared/texas-fiduciary-property.json";
+import fiduciaryPropertyEvidence from "../output/texas-fiduciary-property-evidence.json";
+import mediaPhishingRows from "../../../shared/texas-media-phishing.json";
+import mediaPhishingEvidence from "../output/texas-media-phishing-evidence.json";
+import realPropertyRows from "../../../shared/texas-real-property.json";
+import realPropertyEvidence from "../output/texas-real-property-evidence.json";
+import giftCardRows from "../../../shared/texas-gift-card.json";
+import giftCardEvidence from "../output/texas-gift-card-evidence.json";
+import documentWritingRows from "../../../shared/texas-document-writing.json";
+import documentWritingEvidence from "../output/texas-document-writing-evidence.json";
+import vulnerableFinancialRows from "../../../shared/texas-vulnerable-financial.json";
+import vulnerableFinancialEvidence from "../output/texas-vulnerable-financial-evidence.json";
+import mailKeyRows from "../../../shared/texas-mail-key.json";
+import mailKeyEvidence from "../output/texas-mail-key-evidence.json";
+import { texasEvidenceKey } from "../../../shared/texas-enactment-identity";
+import commitmentCustodyRows from "../../../shared/texas-commitment-custody.json";
+import commitmentCustodyEvidence from "../output/texas-commitment-custody-evidence.json";
 import escapeCustodyRows from "../../../shared/texas-escape-custody.json";
 import escapeCustodyEvidence from "../output/texas-escape-custody-evidence.json";
 import organizedRetailRows from "../../../shared/texas-organized-retail.json";
@@ -102,6 +119,14 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["fiduciary-property", {rows:fiduciaryPropertyRows,evidence:Object.entries(fiduciaryPropertyEvidence)}],
+  ["media-phishing", {rows:mediaPhishingRows,evidence:Object.entries(mediaPhishingEvidence)}],
+  ["real-property", {rows:realPropertyRows,evidence:Object.entries(realPropertyEvidence)}],
+  ["gift-card", {rows:giftCardRows,evidence:Object.entries(giftCardEvidence)}],
+  ["document-writing", {rows:documentWritingRows,evidence:Object.entries(documentWritingEvidence)}],
+  ["vulnerable-financial", {rows:vulnerableFinancialRows,evidence:Object.entries(vulnerableFinancialEvidence)}],
+  ["mail-key", { rows: mailKeyRows, evidence: Object.entries(mailKeyEvidence) }],
+  ["commitment-custody", { rows: commitmentCustodyRows, evidence: Object.entries(commitmentCustodyEvidence) }],
   ["escape-custody", { rows: escapeCustodyRows, evidence: Object.entries(escapeCustodyEvidence) }],
   ["organized-retail", { rows: organizedRetailRows, evidence: Object.entries(organizedRetailEvidence) }],
   ["theft-instruments", { rows: theftInstrumentRows, evidence: Object.entries(theftInstrumentEvidence) }],
@@ -154,7 +179,7 @@ const generatedAt = new Date(Math.max(...[...sources.values()].map(doc => Date.p
 const records = rows.map(row => {
   const charge = criminalCharges.find(c => c.id === row.id)!;
   const docs = row.references.map(ref => {
-    const document = sources.get(`${ref.code}:${ref.section}`)!;
+    const document = sources.get(texasEvidenceKey(ref))!;
     return { ...document, retrievedAt: new Date(document.retrievedAt) };
   });
   const record = buildTexasManifestRecord(charge, docs, generatedAt);
