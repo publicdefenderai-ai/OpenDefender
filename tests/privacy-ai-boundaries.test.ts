@@ -60,3 +60,22 @@ it.each(['image/png','image/jpeg','image/webp','image/gif'])('rejects %s in sing
  expect(mocks.create).not.toHaveBeenCalled();expect(mocks.batchCreate).not.toHaveBeenCalled();
  expect(getSupportedFileTypes().map(t=>t.mimeType)).not.toContain(mimeType);
 });
+
+// Synthetic reproduction from the Linux OCR assessment; no real client information.
+const chineseOcrText = '本 文件 仅 用 于 虚构 的 文字 识别 测试 。\n我 的 姓名 是 张 小 明 。\n开庭 日 期 : 2030 年 12 月 10 日 。\n18 U.S.C. § 1343\n42 U.S.C. § 2000e-2';
+it.each(['姓名：张小明。','姓名 是 张 小 明 。','姓 名 ： 张 小 明。','名 字 是 张\t小\t明。','我 叫 张\u00a0小\u3000明。','姓名：阿布·卡迪尔。'])('redacts spaced Chinese name fields: %s',text=>{
+ const result=redactText(text);expect(result).toContain('[REDACTED_NAME]');expect(result.replace(/\s/g,'')).not.toMatch(/张小明|阿布·卡迪尔/);
+});
+it('keeps unlabelled Chinese context, hearing dates and legal identifiers unchanged',()=>{
+ const context='开庭 日 期 : 2030 年 12 月 10 日 。\n18 U.S.C. § 1343\n42 U.S.C. § 2000e-2\nPC 12022; HS 11350; CR1234567';
+ expect(redactText(context)).toBe(context);
+ const result=redactText(chineseOcrText);expect(result).toContain('本 文件 仅 用 于 虚构 的 文字 识别 测试 。');expect(result).toContain('2030 年 12 月 10 日');expect(result).toContain('18 U.S.C. § 1343');expect(result.replace(/\s/g,'')).not.toContain('张小明');
+});
+it('removes the observed spaced name before both synchronous and batch provider payloads',async()=>{
+ const document={file:Buffer.from(chineseOcrText),mimeType:'text/plain',filename:'synthetic-chinese.txt',language:'zh' as const};
+ mocks.batchCreate.mockResolvedValue({id:'synthetic-batch',created_at:'2030-01-01'});
+ await summarizeDocument(document);await createSummaryBatch([document]);
+ for(const request of [mocks.create.mock.calls.at(-1)?.[0],mocks.batchCreate.mock.calls.at(-1)?.[0]]){
+  const serialized=JSON.stringify(request);expect(serialized).toContain('[REDACTED_NAME]');expect(serialized.replace(/\s/g,'')).not.toContain('张小明');expect(serialized).toContain('18 U.S.C. § 1343');expect(serialized).toContain('42 U.S.C. § 2000e-2');
+ }
+});
