@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { familyCareDesignCopy } from "@/locales/family-care-design";
+import { CONTEXTUAL_RESOURCE_LINKS } from "@/lib/contextual-resource-links";
 import {
   Users,
   Copy,
@@ -414,6 +415,13 @@ export default function FamilyCareSupport() {
   ];
 
   const externalResources: ExternalResource[] = [
+    ...(["hipaaSharing", "healthRepresentatives", "medicareDisclosure"] as const).map((key): ExternalResource => ({
+      name: t(`support.familyCare.resources.${key}.name`),
+      description: t(`support.familyCare.resources.${key}.description`),
+      url: CONTEXTUAL_RESOURCE_LINKS[key],
+      type: "national",
+      free: true,
+    })),
     {
       name: "Eldercare Locator",
       description: t("support.familyCare.resources.eldercareLocator.description"),

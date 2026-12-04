@@ -8,4 +8,8 @@ export const CONTEXTUAL_RESOURCE_LINKS = {
   },
   immigrationDirectory: 'https://www.immigrationadvocates.org/nonprofit/legaldirectory/',
   restoration: 'https://ccresourcecenter.org/restoration-2-2/',
+  // Official medical-information resources checked 2026-12-04.
+  hipaaSharing: 'https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html',
+  healthRepresentatives: 'https://www.hhs.gov/hipaa/for-individuals/personal-representatives/index.html',
+  medicareDisclosure: 'https://www.cms.gov/medicare/cms-forms/cms-forms/cms-forms-items/cms1193148',
 } as const;

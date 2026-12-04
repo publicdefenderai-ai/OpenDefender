@@ -1974,7 +1974,7 @@ export default {
           "provider": {
             "label": "Carta al Proveedor de Salud — Notificando Cambio Temporal de Cuidador",
             "subject": "Asunto: Cambio Temporal en el Contacto de Cuidador — [Nombre Completo del Dependiente]",
-            "body": "Estimado/a [Nombre del Médico / Proveedor / Coordinador de Atención],\n\nLe escribo para informarle que estaré temporalmente menos disponible para servir como cuidador/a principal y contacto para [Nombre Completo del Dependiente] (Fecha de Nacimiento: [fecha]).\n\nA partir del [fecha], el contacto principal temporal para el cuidado de [Nombre del Dependiente] será:\n\nNombre: [Nombre Completo del Cuidador]\nRelación: [ej. hermano/a, hijo/a adulto/a, amigo/a de la familia]\nTeléfono: [Teléfono del Cuidador]\nCorreo: [Correo del Cuidador]\n\n[Nombre del Cuidador] está autorizado/a para:\n• Acompañar a [Nombre del Dependiente] a citas\n• Recibir información médica y actualizaciones\n• Tomar decisiones de atención rutinarias en nombre de [Nombre del Dependiente]\n\nSigo siendo accesible en [su teléfono / correo] para cualquier asunto que requiera mi participación directa. Por favor actualice sus registros en consecuencia. Si se requiere un formulario de autorización firmado, envíemelo a [su correo] y lo devolveré de inmediato.\n\nGracias por la atención que brinda a [Nombre del Dependiente].\n\nAtentamente,\n[Su Nombre]\n[Su Teléfono]\n[Su Correo]"
+            "body": "Estimado/a [Nombre del médico / Proveedor / Coordinador de atención]:\n\nTemporalmente tendré menos disponibilidad como cuidador/a y contacto de [Nombre completo de la persona a mi cuidado] (Fecha de nacimiento: [fecha]).\n\nContacto suplente propuesto a partir del [fecha]:\nNombre: [Nombre completo del cuidador]\nRelación: [relación]\nTeléfono: [teléfono del cuidador]\nCorreo electrónico: [correo del cuidador]\n\nPor favor, explique su procedimiento para actualizar los contactos, permitir que alguien acompañe a la persona a las citas y compartir información médica con un cuidador suplente. Indique qué formularios o documentos existentes necesita y quién debe dar su consentimiento o firmar.\n\nExplique también qué autoridad o documentación adicional se necesitaría para que alguien pudiera consentir un tratamiento. Esta carta no autoriza por sí sola el acceso a expedientes médicos ni otorga autoridad para tomar decisiones de atención médica.\n\nPuede contactarme en [su teléfono / correo] para coordinar estos arreglos.\n\nGracias por su ayuda.\n\nAtentamente,\n[Su nombre]\n[Su teléfono]\n[Su correo]"
           }
         },
         "callScripts": {
@@ -2000,6 +2000,18 @@ export default {
         }
       },
       "resources": {
+        "hipaaSharing": {
+          "name": "HHS: información compartida con familiares y amigos",
+          "description": "Explica cuándo los proveedores pueden compartir información relacionada con los cuidados, incluso sin autorización escrita en ciertas circunstancias."
+        },
+        "healthRepresentatives": {
+          "name": "HHS: representantes personales",
+          "description": "Explica cómo la autoridad para tomar decisiones médicas y la ley estatal afectan el acceso del representante a información médica."
+        },
+        "medicareDisclosure": {
+          "name": "Medicare: autorización para divulgar información médica (CMS-10106)",
+          "description": "Formulario oficial para permitir que Medicare comparta información médica personal con una persona designada. No otorga autoridad para decidir sobre tratamientos."
+        },
         "eldercareLocator": {
           "description": "Servicio nacional gratuito que conecta a los cuidadores con Agencias Locales de Área en Envejecimiento, que ofrecen atención domiciliaria, programas de comidas, transporte, servicios de día para adultos y apoyo para cuidadores."
         },
@@ -2026,7 +2038,7 @@ export default {
         },
         "q2": {
           "question": "¿Necesito decirles a los proveedores de atención sobre mi situación legal?",
-          "answer": "No. Los proveedores de atención — médicos, auxiliares de salud a domicilio, coordinadores de programas diurnos — no necesitan conocer su situación legal. Lo que necesitan es una actualización práctica: quién es la persona de contacto temporal, quién está autorizado para recibir información y tomar decisiones, y si algo en la rutina de atención está cambiando. Una carta o llamada breve y objetiva es todo lo que se requiere."
+          "answer": "Una actualización de cuidados puede centrarse en la disponibilidad, un contacto suplente propuesto y los cambios en la rutina. Por sí sola, no otorga acceso a información médica ni autoridad para consentir tratamientos. El paciente o un representante autorizado puede tener que completar los formularios del proveedor. HIPAA también permite compartir cierta información relacionada con los cuidados con familiares o amigos si el paciente acepta o no se opone, o si el proveedor considera que beneficia a un paciente que no está disponible o no puede dar su consentimiento. La autoridad para tomar decisiones es distinta y depende de la ley estatal y del poder médico, la tutela o la autorización para cuidar a un menor que corresponda. La autorización de divulgación de Medicare se refiere a información de Medicare, no a decisiones de tratamiento."
         },
         "q3": {
           "question": "¿Qué pasa si mi dependiente recibe beneficios que yo administro para ellos?",

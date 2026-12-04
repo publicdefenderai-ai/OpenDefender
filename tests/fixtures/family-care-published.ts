@@ -1,4 +1,5 @@
 // Independent pre-refresh snapshot from main 3ff45bee.
+// Provider letter, FAQ and official resources amended for the medical-authority correction, 2026-12-04.
 export default {
   "en": {
     "familyCare": {
@@ -60,7 +61,7 @@ export default {
           "provider": {
             "label": "Letter to Healthcare Provider — Notifying of Temporary Care Change",
             "subject": "Subject: Temporary Change in Caregiver Contact — [Dependent's Full Name]",
-            "body": "Dear [Doctor's Name / Provider / Care Coordinator],\n\nI am writing to let you know that I will be temporarily less available to serve as the primary caregiver and contact for [Dependent's Full Name] (Date of Birth: [DOB]).\n\nEffective [date], the temporary primary contact for [Dependent's Name]'s care will be:\n\nName: [Caregiver's Full Name]\nRelationship: [e.g., sibling, adult child, family friend]\nPhone: [Caregiver's phone]\nEmail: [Caregiver's email]\n\n[Caregiver's Name] is authorized to:\n• Attend appointments with [Dependent's Name]\n• Receive medical information and updates\n• Make routine care decisions on [Dependent's Name]'s behalf\n\nI remain reachable at [your phone / email] for anything that requires my direct involvement. Please update your records accordingly. If a signed authorization form is required, please send it to me at [your email] and I will return it promptly.\n\nThank you for the care you provide to [Dependent's Name].\n\nSincerely,\n[Your Name]\n[Your Phone]\n[Your Email]"
+            "body": "Dear [Doctor's Name / Provider / Care Coordinator],\n\nI will be temporarily less available as a caregiver and contact for [Dependent's Full Name] (Date of Birth: [DOB]).\n\nProposed backup contact from [date]:\nName: [Caregiver's Full Name]\nRelationship: [relationship]\nPhone: [Caregiver's phone]\nEmail: [Caregiver's email]\n\nPlease explain your process for updating care contacts, allowing someone to attend appointments, and sharing health information with a backup caregiver. Please identify any forms or existing documents you need, and who must consent or sign.\n\nPlease also explain what separate authority or documentation would be needed for someone to consent to treatment. This letter does not itself authorize access to medical records or give anyone authority to make health care decisions.\n\nI can be reached at [your phone / email] to coordinate these arrangements.\n\nThank you for your help.\n\nSincerely,\n[Your Name]\n[Your Phone]\n[Your Email]"
           }
         },
         "callScripts": {
@@ -103,6 +104,18 @@ export default {
         },
         "benefits": {
           "description": "BenefitsCheckup.org can help you identify programs your dependent may qualify for — including Medicaid home care, meal assistance, and utility support."
+        },
+        "hipaaSharing": {
+          "name": "HHS: sharing information with family and friends",
+          "description": "Explains when providers may share care-related information, including sharing without a written authorization in some circumstances."
+        },
+        "healthRepresentatives": {
+          "name": "HHS: personal representatives",
+          "description": "Explains how health care decision authority and state law affect a representative’s access to health information."
+        },
+        "medicareDisclosure": {
+          "name": "Medicare: authorization to disclose health information (CMS-10106)",
+          "description": "Official form for allowing Medicare to share personal health information with a named person. It does not grant treatment decision-making authority."
         }
       },
       "faq": {
@@ -112,7 +125,7 @@ export default {
         },
         "q2": {
           "question": "Do I need to tell care providers about my legal situation?",
-          "answer": "No. Care providers — doctors, home health aides, day program coordinators — don't need to know your legal situation. What they need is a practical update: who the temporary contact person is, who is authorized to receive information and make decisions, and whether anything about the care routine is changing. A brief, factual letter or call is all that's required."
+          "answer": "A care update can focus on availability, a proposed backup contact and changes to the care routine. It does not itself grant access to health information or authority to consent to treatment. The patient or an authorized representative may need to complete the provider's forms. HIPAA also permits some care-related sharing with family or friends when the patient agrees or does not object, or when a provider judges sharing to be in an unavailable or incapacitated patient's best interest. Decision-making authority is separate and depends on state law and any applicable health care proxy, guardianship or minor-caregiver authorization. Medicare's disclosure authorization concerns information from Medicare, not treatment decisions."
         },
         "q3": {
           "question": "What if my dependent gets benefits I manage for them?",
@@ -166,7 +179,7 @@ export default {
       "What if I'm the only person who can care for my dependent?",
       "You are not as alone as it may feel right now. Area Agencies on Aging, 211, and community nonprofits exist specifically to step in when primary caregivers have an interruption. Medicaid may cover in-home aide services. Respite care programs can provide short-term professional care. Start with a call to 211 or the Eldercare Locator (1-800-677-1116) — they can map out what's available locally.",
       "Do I need to tell care providers about my legal situation?",
-      "No. Care providers — doctors, home health aides, day program coordinators — don't need to know your legal situation. What they need is a practical update: who the temporary contact person is, who is authorized to receive information and make decisions, and whether anything about the care routine is changing. A brief, factual letter or call is all that's required.",
+      "A care update can focus on availability, a proposed backup contact and changes to the care routine. It does not itself grant access to health information or authority to consent to treatment. The patient or an authorized representative may need to complete the provider's forms. HIPAA also permits some care-related sharing with family or friends when the patient agrees or does not object, or when a provider judges sharing to be in an unavailable or incapacitated patient's best interest. Decision-making authority is separate and depends on state law and any applicable health care proxy, guardianship or minor-caregiver authorization. Medicare's disclosure authorization concerns information from Medicare, not treatment decisions.",
       "What if my dependent gets benefits I manage for them?",
       "If you are a representative payee for Social Security benefits, a Medicaid authorized representative, or manage other government benefits on behalf of your dependent, speak with your attorney to understand the implications. In most cases these arrangements remain intact, but if your availability changes significantly, a contingency plan may be worth putting in place.",
       "I have power of attorney for my dependent. Does my legal case affect that?",
@@ -179,7 +192,13 @@ export default {
       "If you're a primary caregiver for an aging parent, a family member with a disability, or another dependent, your legal situation doesn't change their needs — but it may change your ability to meet them. This guide helps you organize your dependent's care, line up support from your personal network, communicate clearly with providers, and find community resources — so you can navigate your case knowing the person you care for is in good hands.",
       "Mental Health & Treatment",
       "Financial Help",
-      "Childcare Support"
+      "Childcare Support",
+      "HHS: sharing information with family and friends",
+      "Explains when providers may share care-related information, including sharing without a written authorization in some circumstances.",
+      "HHS: personal representatives",
+      "Explains how health care decision authority and state law affect a representative’s access to health information.",
+      "Medicare: authorization to disclose health information (CMS-10106)",
+      "Official form for allowing Medicare to share personal health information with a named person. It does not grant treatment decision-making authority."
     ],
     "literal": [
       "You don't have to solve this alone",
@@ -208,7 +227,10 @@ export default {
       "https://www.caregiveraction.org/",
       "https://archrespite.org/",
       "https://www.211.org/",
-      "https://www.benefitscheckup.org/"
+      "https://www.benefitscheckup.org/",
+      "https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html",
+      "https://www.hhs.gov/hipaa/for-individuals/personal-representatives/index.html",
+      "https://www.cms.gov/medicare/cms-forms/cms-forms/cms-forms-items/cms1193148"
     ]
   },
   "es": {
@@ -271,7 +293,7 @@ export default {
           "provider": {
             "label": "Carta al Proveedor de Salud — Notificando Cambio Temporal de Cuidador",
             "subject": "Asunto: Cambio Temporal en el Contacto de Cuidador — [Nombre Completo del Dependiente]",
-            "body": "Estimado/a [Nombre del Médico / Proveedor / Coordinador de Atención],\n\nLe escribo para informarle que estaré temporalmente menos disponible para servir como cuidador/a principal y contacto para [Nombre Completo del Dependiente] (Fecha de Nacimiento: [fecha]).\n\nA partir del [fecha], el contacto principal temporal para el cuidado de [Nombre del Dependiente] será:\n\nNombre: [Nombre Completo del Cuidador]\nRelación: [ej. hermano/a, hijo/a adulto/a, amigo/a de la familia]\nTeléfono: [Teléfono del Cuidador]\nCorreo: [Correo del Cuidador]\n\n[Nombre del Cuidador] está autorizado/a para:\n• Acompañar a [Nombre del Dependiente] a citas\n• Recibir información médica y actualizaciones\n• Tomar decisiones de atención rutinarias en nombre de [Nombre del Dependiente]\n\nSigo siendo accesible en [su teléfono / correo] para cualquier asunto que requiera mi participación directa. Por favor actualice sus registros en consecuencia. Si se requiere un formulario de autorización firmado, envíemelo a [su correo] y lo devolveré de inmediato.\n\nGracias por la atención que brinda a [Nombre del Dependiente].\n\nAtentamente,\n[Su Nombre]\n[Su Teléfono]\n[Su Correo]"
+            "body": "Estimado/a [Nombre del médico / Proveedor / Coordinador de atención]:\n\nTemporalmente tendré menos disponibilidad como cuidador/a y contacto de [Nombre completo de la persona a mi cuidado] (Fecha de nacimiento: [fecha]).\n\nContacto suplente propuesto a partir del [fecha]:\nNombre: [Nombre completo del cuidador]\nRelación: [relación]\nTeléfono: [teléfono del cuidador]\nCorreo electrónico: [correo del cuidador]\n\nPor favor, explique su procedimiento para actualizar los contactos, permitir que alguien acompañe a la persona a las citas y compartir información médica con un cuidador suplente. Indique qué formularios o documentos existentes necesita y quién debe dar su consentimiento o firmar.\n\nExplique también qué autoridad o documentación adicional se necesitaría para que alguien pudiera consentir un tratamiento. Esta carta no autoriza por sí sola el acceso a expedientes médicos ni otorga autoridad para tomar decisiones de atención médica.\n\nPuede contactarme en [su teléfono / correo] para coordinar estos arreglos.\n\nGracias por su ayuda.\n\nAtentamente,\n[Su nombre]\n[Su teléfono]\n[Su correo]"
           }
         },
         "callScripts": {
@@ -314,6 +336,18 @@ export default {
         },
         "benefits": {
           "description": "BenefitsCheckup.org puede ayudarle a identificar programas para los que su dependiente puede calificar — incluyendo atención domiciliaria de Medicaid, asistencia alimentaria y apoyo para servicios públicos."
+        },
+        "hipaaSharing": {
+          "name": "HHS: información compartida con familiares y amigos",
+          "description": "Explica cuándo los proveedores pueden compartir información relacionada con los cuidados, incluso sin autorización escrita en ciertas circunstancias."
+        },
+        "healthRepresentatives": {
+          "name": "HHS: representantes personales",
+          "description": "Explica cómo la autoridad para tomar decisiones médicas y la ley estatal afectan el acceso del representante a información médica."
+        },
+        "medicareDisclosure": {
+          "name": "Medicare: autorización para divulgar información médica (CMS-10106)",
+          "description": "Formulario oficial para permitir que Medicare comparta información médica personal con una persona designada. No otorga autoridad para decidir sobre tratamientos."
         }
       },
       "faq": {
@@ -323,7 +357,7 @@ export default {
         },
         "q2": {
           "question": "¿Necesito decirles a los proveedores de atención sobre mi situación legal?",
-          "answer": "No. Los proveedores de atención — médicos, auxiliares de salud a domicilio, coordinadores de programas diurnos — no necesitan conocer su situación legal. Lo que necesitan es una actualización práctica: quién es la persona de contacto temporal, quién está autorizado para recibir información y tomar decisiones, y si algo en la rutina de atención está cambiando. Una carta o llamada breve y objetiva es todo lo que se requiere."
+          "answer": "Una actualización de cuidados puede centrarse en la disponibilidad, un contacto suplente propuesto y los cambios en la rutina. Por sí sola, no otorga acceso a información médica ni autoridad para consentir tratamientos. El paciente o un representante autorizado puede tener que completar los formularios del proveedor. HIPAA también permite compartir cierta información relacionada con los cuidados con familiares o amigos si el paciente acepta o no se opone, o si el proveedor considera que beneficia a un paciente que no está disponible o no puede dar su consentimiento. La autoridad para tomar decisiones es distinta y depende de la ley estatal y del poder médico, la tutela o la autorización para cuidar a un menor que corresponda. La autorización de divulgación de Medicare se refiere a información de Medicare, no a decisiones de tratamiento."
         },
         "q3": {
           "question": "¿Qué pasa si mi dependiente recibe beneficios que yo administro para ellos?",
@@ -377,7 +411,7 @@ export default {
       "¿Qué pasa si soy la única persona que puede cuidar a mi dependiente?",
       "No está tan solo/a como puede sentirse ahora. Las Agencias de Área en Envejecimiento, el 211 y las organizaciones sin fines de lucro comunitarias existen específicamente para intervenir cuando los cuidadores principales tienen una interrupción. Medicaid puede cubrir servicios de auxiliar en el hogar. Los programas de cuidado de relevo pueden proporcionar atención profesional a corto plazo. Comience con una llamada al 211 o al Localizador de Cuidado para Adultos Mayores (1-800-677-1116) — pueden mapear lo que está disponible localmente.",
       "¿Necesito decirles a los proveedores de atención sobre mi situación legal?",
-      "No. Los proveedores de atención — médicos, auxiliares de salud a domicilio, coordinadores de programas diurnos — no necesitan conocer su situación legal. Lo que necesitan es una actualización práctica: quién es la persona de contacto temporal, quién está autorizado para recibir información y tomar decisiones, y si algo en la rutina de atención está cambiando. Una carta o llamada breve y objetiva es todo lo que se requiere.",
+      "Una actualización de cuidados puede centrarse en la disponibilidad, un contacto suplente propuesto y los cambios en la rutina. Por sí sola, no otorga acceso a información médica ni autoridad para consentir tratamientos. El paciente o un representante autorizado puede tener que completar los formularios del proveedor. HIPAA también permite compartir cierta información relacionada con los cuidados con familiares o amigos si el paciente acepta o no se opone, o si el proveedor considera que beneficia a un paciente que no está disponible o no puede dar su consentimiento. La autoridad para tomar decisiones es distinta y depende de la ley estatal y del poder médico, la tutela o la autorización para cuidar a un menor que corresponda. La autorización de divulgación de Medicare se refiere a información de Medicare, no a decisiones de tratamiento.",
       "¿Qué pasa si mi dependiente recibe beneficios que yo administro para ellos?",
       "Si usted es el representante pagador de los beneficios del Seguro Social, un representante autorizado de Medicaid, o administra otros beneficios gubernamentales en nombre de su dependiente, hable con su abogado para entender las implicaciones. En la mayoría de los casos estos arreglos permanecen intactos, pero si su disponibilidad cambia significativamente, puede valer la pena establecer un plan de contingencia.",
       "Tengo poder notarial para mi dependiente. ¿Afecta mi caso legal eso?",
@@ -390,7 +424,13 @@ export default {
       "Si usted es el cuidador principal de un padre anciano, un familiar con discapacidad u otro dependiente, su situación legal no cambia las necesidades de ellos — pero puede afectar su capacidad para satisfacerlas. Esta guía le ayuda a organizar el cuidado de su dependiente, obtener apoyo de su red personal, comunicarse claramente con los proveedores y encontrar recursos comunitarios — para que pueda navegar su caso sabiendo que la persona que cuida está en buenas manos.",
       "Salud Mental y Tratamiento",
       "Ayuda Financiera",
-      "Apoyo para el Cuidado Infantil"
+      "Apoyo para el Cuidado Infantil",
+      "HHS: información compartida con familiares y amigos",
+      "Explica cuándo los proveedores pueden compartir información relacionada con los cuidados, incluso sin autorización escrita en ciertas circunstancias.",
+      "HHS: representantes personales",
+      "Explica cómo la autoridad para tomar decisiones médicas y la ley estatal afectan el acceso del representante a información médica.",
+      "Medicare: autorización para divulgar información médica (CMS-10106)",
+      "Formulario oficial para permitir que Medicare comparta información médica personal con una persona designada. No otorga autoridad para decidir sobre tratamientos."
     ],
     "literal": [
       "You don't have to solve this alone",
@@ -419,7 +459,10 @@ export default {
       "https://www.caregiveraction.org/",
       "https://archrespite.org/",
       "https://www.211.org/",
-      "https://www.benefitscheckup.org/"
+      "https://www.benefitscheckup.org/",
+      "https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html",
+      "https://www.hhs.gov/hipaa/for-individuals/personal-representatives/index.html",
+      "https://www.cms.gov/medicare/cms-forms/cms-forms/cms-forms-items/cms1193148"
     ]
   },
   "zh": {
@@ -482,7 +525,7 @@ export default {
           "provider": {
             "label": "致医疗服务提供者——通知临时护理变化",
             "subject": "Subject: Temporary Change in Caregiver Contact — [Dependent's Full Name]",
-            "body": "Dear [Doctor's Name / Provider / Care Coordinator],\n\nI am writing to let you know that I will be temporarily less available to serve as the primary caregiver and contact for [Dependent's Full Name] (Date of Birth: [DOB]).\n\nEffective [date], the temporary primary contact for [Dependent's Name]'s care will be:\n\nName: [Caregiver's Full Name]\nRelationship: [e.g., sibling, adult child, family friend]\nPhone: [Caregiver's phone]\nEmail: [Caregiver's email]\n\n[Caregiver's Name] is authorized to:\n• Attend appointments with [Dependent's Name]\n• Receive medical information and updates\n• Make routine care decisions on [Dependent's Name]'s behalf\n\nI remain reachable at [your phone / email] for anything that requires my direct involvement. Please update your records accordingly. If a signed authorization form is required, please send it to me at [your email] and I will return it promptly.\n\nThank you for the care you provide to [Dependent's Name].\n\nSincerely,\n[Your Name]\n[Your Phone]\n[Your Email]"
+            "body": "尊敬的[医生姓名 / 医疗服务提供者 / 护理协调员]：\n\n我暂时无法像以往一样担任[被照护者全名]（出生日期：[日期]）的照护者和联系人。\n\n拟自[日期]起安排以下后备联系人：\n姓名：[照护者全名]\n关系：[关系]\n电话：[照护者电话]\n电子邮箱：[照护者邮箱]\n\n请说明贵机构更新照护联系人、允许他人陪同就诊以及向后备照护者分享医疗信息的程序。请告知需要哪些表格或已有文件，以及应由谁同意或签字。\n\n也请说明，如需由他人同意治疗，还需要哪些单独的权限或文件。本信本身不授权查阅病历，也不授予任何人作出医疗决定的权力。\n\n您可以通过[您的电话 / 邮箱]与我联系，协调这些安排。\n\n感谢您的帮助。\n\n此致\n[您的姓名]\n[您的电话]\n[您的邮箱]"
           }
         },
         "callScripts": {
@@ -525,6 +568,18 @@ export default {
         },
         "benefits": {
           "description": "BenefitsCheckup.org帮助你识别被赡养人可能符合条件的计划——包括医疗补助家庭护理、餐饮援助和水电费支持。"
+        },
+        "hipaaSharing": {
+          "name": "HHS：与家人和朋友分享信息",
+          "description": "说明医疗机构何时可以分享与照护有关的信息，包括某些无需书面授权的情形。"
+        },
+        "healthRepresentatives": {
+          "name": "HHS：个人代表",
+          "description": "说明医疗决定权和州法律如何影响代表获取医疗信息的权限。"
+        },
+        "medicareDisclosure": {
+          "name": "Medicare：医疗信息披露授权（CMS-10106）",
+          "description": "允许 Medicare 向指定人员分享个人医疗信息的官方表格。该表格不赋予治疗决定权。"
         }
       },
       "faq": {
@@ -534,7 +589,7 @@ export default {
         },
         "q2": {
           "question": "我需要告诉护理提供者我的法律状况吗？",
-          "answer": "不需要。护理提供者——医生、家庭健康助理、日间项目协调员——不需要了解你的法律状况。他们需要的是实际更新：临时联系人是谁，谁被授权接收信息和做出决定，以及护理例行是否有任何变化。一封简短、实际的信件或电话就足够了。"
+          "answer": "照护情况更新可以说明您的时间安排、拟定的后备联系人及照护日常安排的变化。更新本身不会授予获取医疗信息或同意治疗的权限。患者或有权代理患者的人可能需要填写医疗机构的表格。HIPAA 也允许在患者同意或不反对时，或患者不在场或无法表示同意、且医疗机构判断分享符合患者利益时，向家人或朋友分享部分与照护有关的信息。医疗决定权是另一回事，取决于州法律以及适用的医疗代理、监护或未成年人照护授权。Medicare 的信息披露授权仅涉及 Medicare 的信息，不赋予治疗决定权。"
         },
         "q3": {
           "question": "如果我的被赡养人领取的福利由我管理怎么办？",
@@ -588,7 +643,7 @@ export default {
       "如果我是唯一能照顾被赡养人的人怎么办？",
       "你现在感觉到的并不像实际那么孤立无援。老龄服务区域机构、211和社区非营利组织的存在，正是为了在主要照顾者遇到中断时介入。医疗补助可能覆盖家庭助理服务。临时护理计划可以提供短期专业护理。从致电211或老年人照护定位服务（1-800-677-1116）开始——他们可以梳理出当地有哪些资源。",
       "我需要告诉护理提供者我的法律状况吗？",
-      "不需要。护理提供者——医生、家庭健康助理、日间项目协调员——不需要了解你的法律状况。他们需要的是实际更新：临时联系人是谁，谁被授权接收信息和做出决定，以及护理例行是否有任何变化。一封简短、实际的信件或电话就足够了。",
+      "照护情况更新可以说明您的时间安排、拟定的后备联系人及照护日常安排的变化。更新本身不会授予获取医疗信息或同意治疗的权限。患者或有权代理患者的人可能需要填写医疗机构的表格。HIPAA 也允许在患者同意或不反对时，或患者不在场或无法表示同意、且医疗机构判断分享符合患者利益时，向家人或朋友分享部分与照护有关的信息。医疗决定权是另一回事，取决于州法律以及适用的医疗代理、监护或未成年人照护授权。Medicare 的信息披露授权仅涉及 Medicare 的信息，不赋予治疗决定权。",
       "如果我的被赡养人领取的福利由我管理怎么办？",
       "如果你是社会保障福利的代理收款人、医疗补助授权代表，或代表被赡养人管理其他政府福利，请与律师讨论相关影响。在大多数情况下，这些安排保持不变，但如果你的可用性发生重大变化，制定应急计划可能值得考虑。",
       "我持有被赡养人的委托书。我的法律案件会影响它吗？",
@@ -601,7 +656,13 @@ export default {
       "如果你是年迈父母、残疾家庭成员或其他被赡养人的主要照顾者，你的法律状况不会改变他们的需求——但可能会影响你满足这些需求的能力。本指南帮助你整理被赡养人的护理需求，从个人网络中获得支持，清晰地与服务提供者沟通，寻找社区资源——让你在应对案件的同时放心所关心的人得到妥善照顾。",
       "心理健康与治疗",
       "财务帮助",
-      "儿童照顾支持"
+      "儿童照顾支持",
+      "HHS：与家人和朋友分享信息",
+      "说明医疗机构何时可以分享与照护有关的信息，包括某些无需书面授权的情形。",
+      "HHS：个人代表",
+      "说明医疗决定权和州法律如何影响代表获取医疗信息的权限。",
+      "Medicare：医疗信息披露授权（CMS-10106）",
+      "允许 Medicare 向指定人员分享个人医疗信息的官方表格。该表格不赋予治疗决定权。"
     ],
     "literal": [
       "You don't have to solve this alone",
@@ -630,7 +691,10 @@ export default {
       "https://www.caregiveraction.org/",
       "https://archrespite.org/",
       "https://www.211.org/",
-      "https://www.benefitscheckup.org/"
+      "https://www.benefitscheckup.org/",
+      "https://www.hhs.gov/hipaa/for-individuals/family-members-friends/index.html",
+      "https://www.hhs.gov/hipaa/for-individuals/personal-representatives/index.html",
+      "https://www.cms.gov/medicare/cms-forms/cms-forms/cms-forms-items/cms1193148"
     ]
   }
 } as const;

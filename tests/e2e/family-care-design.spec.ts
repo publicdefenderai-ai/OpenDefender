@@ -1,6 +1,12 @@
 import { expect, test } from "@playwright/test";
 import published from "../fixtures/family-care-published";
 
+const medicalAuthority = {
+  en: { limit: "This letter does not itself authorize access to medical records or give anyone authority to make health care decisions.", removed: "Make routine care decisions on" },
+  es: { limit: "Esta carta no autoriza por sí sola el acceso a expedientes médicos ni otorga autoridad para tomar decisiones de atención médica.", removed: "Tomar decisiones de atención rutinaria" },
+  zh: { limit: "本信本身不授权查阅病历，也不授予任何人作出医疗决定的权力。", removed: "Make routine care decisions on" },
+};
+
 for (const language of ["en", "es", "zh"] as const) {
   for (const theme of ["light", "dark"]) {
     test(`Family care guidance and caregiver handoffs in ${language}, ${theme}`, async ({ page }, info) => {
@@ -31,12 +37,21 @@ for (const language of ["en", "es", "zh"] as const) {
       for (const url of baseline.links) {
         await expect(main.locator(`a[href="${url}"]`).first()).toBeVisible();
       }
+      for (const url of baseline.links.filter(url => url.includes("hhs.gov/") || url.includes("cms.gov/"))) {
+        const link = main.locator(`a[href="${url}"]`);
+        await expect(link).toHaveAttribute("target", "_blank");
+        await expect(link).toHaveAttribute("rel", "noopener noreferrer");
+      }
 
       let observed = await main.innerText();
       const letters = [copy.emailTemplates.primaryHelper, copy.emailTemplates.secondaryHelper, copy.emailTemplates.provider];
       for (const letter of letters) {
         const group = messages.getByRole("group", { name: letter.label });
         await expect(group.locator("pre")).toHaveText(letter.body);
+        if (letter === copy.emailTemplates.provider) {
+          await expect(group.locator("pre")).toContainText(medicalAuthority[language].limit);
+          await expect(group.locator("pre")).not.toContainText(medicalAuthority[language].removed);
+        }
         await group.getByRole("button", { name: copy.copyButton, exact: true }).click();
         const expected = letter.subject ? `${letter.subject}\n\n${letter.body}` : letter.body;
         await expect.poll(() => page.evaluate(() => document.documentElement.dataset.clipboard)).toBe(expected);
