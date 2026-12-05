@@ -54,7 +54,7 @@ it('preserves legal identifiers at document and letter SDK boundaries while reda
  await generateLetter({letterType:'utility-hardship',answers:{context:legalText+'\n'+privateText}});
  assertSanitized();expect(JSON.stringify(mocks.create.mock.calls.at(-1))).toContain('HS 11350');expect(JSON.stringify(mocks.create.mock.calls.at(-1))).toContain('Charge name: Theft of property.');
 });
-it.each(['image/png','image/jpeg','image/webp','image/gif'])('rejects %s in single and batch services before any SDK call',async mimeType=>{
+it.each(['image/gif'])('rejects %s in single and batch services before any SDK call',async mimeType=>{
  const document={file:Buffer.from('synthetic private image'),mimeType,filename:'private-image'};
  await expect(summarizeDocument(document)).rejects.toThrow('Unsupported file type');
  await expect(createSummaryBatch([document])).rejects.toThrow('Unsupported file type');

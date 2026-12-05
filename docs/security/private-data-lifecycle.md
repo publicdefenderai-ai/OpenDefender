@@ -12,7 +12,11 @@ Text documents, letter generation, mitigation polishing and attorney AI sections
 
 Document follow-up questions are removed from the UI; the old HTTP endpoint returns 410 without AI processing, and the internal service rejects calls. Full extracted document text is no longer returned merely to support follow-up questions. Summary/download functionality remains. Letter and mitigation free-text fields remain available.
 
-Image uploads are temporarily disabled in the file picker, supported-type list and server validation for both single and batch requests. The vision-content builder also refuses direct calls. Text-based PDF, DOCX and TXT extraction remains supported. Image support requires tested local extraction and redaction before it can return.
+PNG, JPEG and WebP uploads use local text extraction before shared identifier redaction, for both single and batch summaries. The provider receives only bounded redacted text, never the image or its metadata. There is no vision fallback. Image-only PDFs still fail when selectable text cannot be extracted.
+
+The OCR subprocess has no provider credentials, uses bundled English/Spanish/Simplified Chinese models, and writes no upload or text files. It is destroyed after each image. Input is limited to 5 MB and 12 million decoded pixels, one image process per server instance, with a 60-second kill deadline and bounded output. Animated/multipage images, decoding errors, low-confidence or insufficient text, missing models and timeout all fail closed. Confidence is an OCR readability screen, not proof of complete identifier removal. OCR and automated redaction can miss details; handwriting, diagrams and layout are not reliably represented.
+
+`npm run build` packages the worker and local models under `dist`; `npm run dev` prepares models first. No model downloads occur during an upload. Model setup copies only public dependency assets. Before production rollout, Replit must verify this exact build's OCR behavior and memory use on its Linux hosting environment with fictional files. No production verification is claimed here. Tesseract's [local installation](https://github.com/naptha/tesseract.js/blob/master/docs/local-installation.md) and [worker API](https://github.com/naptha/tesseract.js/blob/master/docs/api.md) describe the local model path, cache control and termination options.
 
 ## Application retention
 

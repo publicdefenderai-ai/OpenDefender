@@ -5572,7 +5572,7 @@ export default {
       },
       "supportedFiles": {
         "title": "Qué Puede Cargar",
-        "description": "Admitimos archivos PDF con texto, DOCX y TXT dentro de los límites mostrados. La carga de imágenes no está disponible temporalmente. Quite información personal innecesaria antes de cargar."
+        "description": "Admitimos archivos PDF con texto, DOCX, TXT e imágenes claras de texto impreso dentro de los límites mostrados. Quite información personal innecesaria antes de cargar."
       },
       "tool": {
         "title": "Resumidor de Documentos",
@@ -5595,7 +5595,8 @@ export default {
         "dropHere": "Suelte el archivo aquí",
         "release": "Suelte para cargar",
         "clickOrDrag": "Haga clic para cargar o arrastre y suelte",
-        "fileTypes": "PDF con texto o DOCX de hasta 10 MB; TXT de hasta 1 MB. La carga de imágenes no está disponible temporalmente.",
+        "fileTypes": "PDF/DOCX hasta 10 MB; TXT hasta 1 MB; PNG, JPEG o WebP hasta 5 MB.",
+        "imageTextNote": "Las imágenes se leen como texto antes de resumirse. Use una imagen clara de texto impreso. Es posible que no se capten la escritura a mano, los diagramas o el diseño; compare el resumen con el original.",
         "documentType": "Tipo de Documento (ayuda a mejorar la precisión)",
         "documentTypes": {
           "contract": "Contrato/Acuerdo",
