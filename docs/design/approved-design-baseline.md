@@ -906,3 +906,13 @@ The disclaimer is a keyboard-operable native disclosure, initially open and befo
 A literal pre-change trilingual fixture verifies every published string, including interpolated install labels. Browser checks cover complete content/link preservation, process order, disclosure keyboard/print behavior, link names, 44px install targets and layout at 1280/375/320px in both themes. Very narrow screens use one process column so long translated words do not collide. The new spec is in the release allowlist. Light/dark desktop and mobile captures are inspected against the approved local reference. The refresh preserves existing claims and URLs; it does not certify current third-party availability, compatibility or legal accuracy.
 
 Remaining design work after this page: final cross-page design audit and any findings from that audit or outstanding PR reviews. Legal-content, privacy and production-readiness follow-ups remain separate.
+
+### Shared print and keyboard-focus closeout (December 4, 2026)
+
+The cross-page audit found that the shared `hsl(var(--ring))` outline was invalid for the current complete-color tokens, leaving reading-page links without a visible keyboard focus indicator. The fallback now uses `var(--ring)` and includes native buttons, fields and disclosure summaries as well as links and explicitly focusable controls. Page-specific focus styling remains in place.
+
+The shared print rule now hides site chrome by its explicit classes rather than every header, footer and navigation element. Article titles, document footers and resource-link navigation can remain on paper. The shared in-page navigation component is explicitly print-hidden. Print-only light-paper tokens cover the semantic and editorial palettes so dark screen preferences do not leave pale text on white paper. Screen theme choice and stored preferences are unchanged.
+
+The release-listed regression spec checks seven reading-page families in all three languages and both themes: real keyboard transitions and computed outlines, retained printed titles, hidden site chrome, text contrast on paper, retained RECAP resource links and return to the original screen palette. Existing rights-card and case-results print/export suites are also run. No legal content, storage or backend behavior is changed. This closes the shared print/focus findings only; search error/empty-state handling and the broader closeout inventory remain separate.
+
+Validation: typecheck and production build pass; all 69 focused browser cases pass. All three RECAP and seven Spanish Privacy Policy PDF pages from dark-mode sessions were rendered and visually inspected. The mobile bottom bar and focus outlines are suppressed on paper. No deployment or complete cross-page-audit claim.

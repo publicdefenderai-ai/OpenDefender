@@ -123,7 +123,7 @@ export function PageSectionNav({
   return (
     <nav
       aria-label={ariaLabel}
-      className="overflow-hidden border-b border-border/60 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80"
+      className="print:hidden overflow-hidden border-b border-border/60 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80"
     >
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-2.5 lg:gap-8 lg:py-4">
         <span className="hidden shrink-0 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground lg:block">
