@@ -434,8 +434,8 @@ export const courtFeesByState: Record<string, CourtFeeProfile> = {
     publicDefenderFee: "$0 (no application fee)",
     fineRange: "Misdemeanor: up to $1,000 · Felony: up to $250,000",
     surcharges: "Victim-witness assessment adds $50–$10,000 depending on charge",
-    waiverForm: "Affidavit of Indigency (MPC 301 / CJ-D 137A)",
-    waiverIncome: "Income ≤125% federal poverty level (or on public assistance)",
+    waiverForm: "Affidavit of Indigency; Supplement if applying under Category C",
+    waiverIncome: "Qualifying public assistance; after-tax income at or below 125% of current federal poverty guidelines; or inability to pay without depriving yourself or dependents of necessities",
     assistanceOrgs: [
       {
         name: "Greater Boston Legal Services",

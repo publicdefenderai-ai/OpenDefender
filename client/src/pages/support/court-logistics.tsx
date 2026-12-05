@@ -1,3 +1,4 @@
+import { LanguageAssistanceSection, useStateResourcesCopy } from "@/components/resources/state-resources";
 import { useTranslation } from "react-i18next";
 import { Link } from "wouter";
 import { courtLogisticsDesignCopy } from "@/locales/court-logistics-design";
@@ -175,6 +176,7 @@ function CourtRequirementsSection() {
 
 export default function CourtLogisticsSupport() {
   const { t, i18n } = useTranslation();
+  const { copy: resourceCopy } = useStateResourcesCopy();
   const language = i18n.resolvedLanguage ?? i18n.language;
   const copy = language.startsWith("es") ? courtLogisticsDesignCopy.es : language.startsWith("zh") ? courtLogisticsDesignCopy.zh : courtLogisticsDesignCopy.en;
   const startHereItems: ActionItem[] = [
@@ -310,6 +312,7 @@ export default function CourtLogisticsSupport() {
       mainClassName="court-logistics-page"
       actionHeading={copy.before}
       customNavItems={[
+        { id: "language-assistance", label: resourceCopy.languageTitle },
         { id: "court-reminders", label: t("support.courtLogistics.reminders.sectionTitle") },
         { id: "court-requirements", label: t("support.courtLogistics.requirements.sectionTitle") },
       ]}
@@ -341,7 +344,7 @@ export default function CourtLogisticsSupport() {
       externalResources={externalResources}
       faqs={faqs}
       tips={tips}
-      customSections={<><RemindersSection copy={copy} /><CourtRequirementsSection /></>}
+      customSections={<><LanguageAssistanceSection /><RemindersSection copy={copy} /><CourtRequirementsSection /></>}
       relatedLinks={[
         { label: t('support.relatedLinks.process'), href: "/case-timeline" },
         { label: t('support.relatedLinks.rights'), href: "/rights-info" },
