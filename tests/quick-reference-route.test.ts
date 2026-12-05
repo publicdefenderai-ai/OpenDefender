@@ -42,7 +42,10 @@ describe("Quick Reference route", () => {
     expect(pageSource).toContain('data-testid="print-all-cards"');
     expect(pageSource).toContain('cardTestId="printable-card"');
     expect(pageSource).toContain("window.print()");
-    expect(stylesSource).toContain("header, footer, nav, .print\\:hidden");
+    // Hide site chrome while preserving article headings and resource links.
+    expect(stylesSource).toContain(
+      ".design-header, .design-footer, .editorial-mobile-nav, .print\\:hidden",
+    );
     expect(stylesSource).toContain(".quick-ref-card");
     expect(stylesSource).toContain("break-inside: avoid");
   });
