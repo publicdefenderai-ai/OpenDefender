@@ -1,3 +1,4 @@
+import chineseOcrLayouts from './fixtures/privacy/chinese-ocr-layouts.json';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 const mocks=vi.hoisted(()=>({ create:vi.fn(), batchCreate:vi.fn() }));
 vi.hoisted(()=>{ process.env.ANTHROPIC_API_KEY='synthetic-test-key'; });
@@ -59,4 +60,67 @@ it.each(['image/png','image/jpeg','image/webp','image/gif'])('rejects %s in sing
  await expect(createSummaryBatch([document])).rejects.toThrow('Unsupported file type');
  expect(mocks.create).not.toHaveBeenCalled();expect(mocks.batchCreate).not.toHaveBeenCalled();
  expect(getSupportedFileTypes().map(t=>t.mimeType)).not.toContain(mimeType);
+});
+
+// Synthetic reproduction from the Linux OCR assessment; no real client information.
+const chineseOcrText = '本 文件 仅 用 于 虚构 的 文字 识别 测试 。\n我 的 姓名 是 张 小 明 。\n开庭 日 期 : 2030 年 12 月 10 日 。\n18 U.S.C. § 1343\n42 U.S.C. § 2000e-2';
+it.each(['姓名：张小明。','姓名 是 张 小 明 。','姓 名 ： 张 小 明。','名 字 是 张\t小\t明。','我 叫 张\u00a0小\u3000明。','姓名：阿布·卡迪尔。'])('redacts spaced Chinese name fields: %s',text=>{
+ const result=redactText(text);expect(result).toContain('[REDACTED_NAME]');expect(result.replace(/\s/g,'')).not.toMatch(/张小明|阿布·卡迪尔/);
+});
+it('keeps unlabelled Chinese context, hearing dates and legal identifiers unchanged',()=>{
+ const context='开庭 日 期 : 2030 年 12 月 10 日 。\n18 U.S.C. § 1343\n42 U.S.C. § 2000e-2\nPC 12022; HS 11350; CR1234567';
+ expect(redactText(context)).toBe(context);
+ const result=redactText(chineseOcrText);expect(result).toContain('本 文件 仅 用 于 虚构 的 文字 识别 测试 。');expect(result).toContain('2030 年 12 月 10 日');expect(result).toContain('18 U.S.C. § 1343');expect(result.replace(/\s/g,'')).not.toContain('张小明');
+});
+it('removes the observed spaced name before both synchronous and batch provider payloads',async()=>{
+ const document={file:Buffer.from(chineseOcrText),mimeType:'text/plain',filename:'synthetic-chinese.txt',language:'zh' as const};
+ mocks.batchCreate.mockResolvedValue({id:'synthetic-batch',created_at:'2030-01-01'});
+ await summarizeDocument(document);await createSummaryBatch([document]);
+ for(const request of [mocks.create.mock.calls.at(-1)?.[0],mocks.batchCreate.mock.calls.at(-1)?.[0]]){
+  const serialized=JSON.stringify(request);expect(serialized).toContain('[REDACTED_NAME]');expect(serialized.replace(/\s/g,'')).not.toContain('张小明');expect(serialized).toContain('18 U.S.C. § 1343');expect(serialized).toContain('42 U.S.C. § 2000e-2');
+ }
+});
+
+const chineseNameLineBreaks = ['姓名:\n张小明','姓名\n张小明','姓名：\r\n张 小 明','姓名 是\n张小明','姓名\n是 张 小 明','姓 名： 是\r\n 张\t小\t明','我 叫\n张小明','名字\r张小明'];
+it.each(chineseNameLineBreaks)('redacts a name separated from its label or connector by one line break: %s',input=>{
+ const result=redactText(input);expect(result).toContain('[REDACTED_NAME]');expect(result.replace(/\s/g,'')).not.toContain('张小明');
+});
+it('redacts an adjacent birth date before name matching can consume its label',()=>{
+ const result=redactText('姓名:张小明出生日期:1990年5月1日');
+ expect(result).toContain('[REDACTED_NAME]');expect(result).toContain('[REDACTED_DOB]');expect(result).not.toMatch(/张小明|1990|5月1/);
+});
+it('does not join unrelated paragraphs after an empty name label',()=>{
+ const input='姓名:\n\n法律引用：18 U.S.C. § 1343\n开庭日期：2030年12月10日';
+ expect(redactText(input)).toBe(input);
+});
+it.each(chineseNameLineBreaks)('removes multiline names at both actual provider boundaries: %s',async input=>{
+ const document={file:Buffer.from(input+'\n出生日期:1990年5月1日\n开庭日期:2030年12月10日\n18 U.S.C. § 1343; PC 12022; CR1234567'),mimeType:'text/plain',filename:'synthetic-form.txt',language:'zh' as const};
+ mocks.batchCreate.mockResolvedValue({id:'synthetic-batch',created_at:'2030-01-01'});
+ await summarizeDocument(document);await createSummaryBatch([document]);
+ for(const request of [mocks.create.mock.calls.at(-1)?.[0],mocks.batchCreate.mock.calls.at(-1)?.[0]]){
+  const payload=JSON.stringify(request);expect(payload).toContain('[REDACTED_NAME]');expect(payload).toContain('[REDACTED_DOB]');expect(payload.replace(/\s/g,'')).not.toContain('张小明');expect(payload).not.toContain('1990');
+  for(const retained of ['2030年12月10日','18 U.S.C. § 1343','PC 12022','CR1234567'])expect(payload).toContain(retained);
+ }
+});
+
+// Exact synthetic Linux OCR output, including blank lines and a misrecognized date bracket.
+it.each(chineseOcrLayouts)('removes observed OCR name and DOB at both provider boundaries: $id', async ({text}) => {
+ const document={file:Buffer.from(text),mimeType:'text/plain',filename:'synthetic-layout.txt',language:'zh' as const};
+ mocks.batchCreate.mockResolvedValue({id:'synthetic-batch',created_at:'2030-01-01'});
+ await summarizeDocument(document);await createSummaryBatch([document]);
+ for (const request of [mocks.create.mock.calls.at(-1)?.[0],mocks.batchCreate.mock.calls.at(-1)?.[0]]) {
+  const payload=JSON.stringify(request);
+  expect(payload).toContain('[REDACTED_NAME]');expect(payload).toContain('[REDACTED_DOB]');
+  expect(payload.replace(/\s/g,'')).not.toContain('张小明');expect(payload).not.toContain('1990');
+  expect(payload).toContain('2030 年 12 月 10 日');expect(payload).toContain('18 U.S.C. 1343');expect(payload).toContain('42 U.S.C. 2000e-2');
+ }
+});
+it.each(['法律引用：18 U.S.C. § 1343','开庭日期：2030年12月10日','这段文字说明案件的审理过程'])('does not consume a different field or paragraph after an empty name label: %s', context => {
+ const input='姓名:\n\n'+context;
+ expect(redactText(input)).toBe(input);
+});
+
+it('handles many CRLF blank lines without reinterpreting CRLF as two competing separators',()=>{
+ const input='\u59d3\u540d:'+ '\r\n'.repeat(300) + '18 U.S.C. \u00a7 1343';
+ expect(redactText(input)).toBe(input);
 });
