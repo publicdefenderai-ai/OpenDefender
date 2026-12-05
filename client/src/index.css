@@ -1398,14 +1398,49 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
 [role="button"]:focus-visible,
 [tabindex]:not([tabindex="-1"]):focus-visible {
-  outline: 2px solid hsl(var(--ring));
+  outline: 2px solid var(--ring);
   outline-offset: 2px;
 }
 
 @media print {
-  header, footer, nav, .print\:hidden,
+  /* Print uses paper colors regardless of the reader's screen theme. */
+  :root, .dark {
+    color-scheme: light;
+    --background: #fff;
+    --foreground: #000;
+    --card: #fff;
+    --card-foreground: #000;
+    --popover: #fff;
+    --popover-foreground: #000;
+    --primary: #302333;
+    --primary-foreground: #fff;
+    --secondary: #eee6e0;
+    --secondary-foreground: #000;
+    --muted: #f3f3f3;
+    --muted-foreground: #444;
+    --accent: #eee6e0;
+    --accent-foreground: #000;
+    --border: #999;
+    --editorial-paper: #fff;
+    --editorial-paper-deep: #f3f3f3;
+    --editorial-ink: #000;
+    --editorial-ink-soft: #444;
+    --editorial-signal: #302333;
+    --editorial-signal-soft: #eee6e0;
+    --editorial-rule: #999;
+  }
+  h1, h2, h3, summary { break-after: avoid; }
+  :focus-visible { outline: none !important; box-shadow: none !important; }
+  .mobile-nav-page-offset { padding-bottom: 0; }
+  /* Hide site chrome, not article headers, source links or document footers. */
+  .design-header, .design-footer, .editorial-mobile-nav, .print\:hidden,
   [class*="chat-launcher"], [class*="mobile-bottom-nav"],
   [class*="beta-banner"] {
     display: none !important;
