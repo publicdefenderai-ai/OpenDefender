@@ -388,7 +388,7 @@ export function SiteSearch({ open, onOpenChange, onCloseAutoFocus }: SiteSearchP
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent onCloseAutoFocus={onCloseAutoFocus} className="sm:max-w-[620px] max-h-[85vh] flex flex-col p-0">
-        <DialogHeader className="p-4 pb-0">
+        <DialogHeader className="p-4 pb-0 pr-14">
           <DialogTitle className="sr-only">
             {language === 'es' ? 'Buscar en el sitio' : language === 'zh' ? '搜索网站' : 'Search this site'}
           </DialogTitle>
