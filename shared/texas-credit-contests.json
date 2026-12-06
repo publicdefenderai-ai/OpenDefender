@@ -1,0 +1,1046 @@
+[
+  {
+    "id": "tx-pc-32-32-credit-under-100",
+    "name": "False written statement for property or credit: less than $100",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "misdemeanor",
+    "code": "32.32(b)",
+    "citation": "Tex. Penal Code §32.32(b)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement to obtain property or credit, including a mortgage loan. The written statement, material falsity or misleading character, required culpability and obtaining-purpose must be established; an ordinary error or a loan default alone does not establish the offense. Actual acquisition of the property or credit is not required. Jones v. State identifies the materially false or misleading statement, rather than the loan application, as the unit of prosecution: separate qualifying statements on one application can be separate offenses. That holding does not automatically decide whether repeated copies or statements constitute distinct acts in another case. Credit includes a money loan; property or services furnished on credit; extension of an obligation’s due date; comaking, endorsing or guaranteeing a note or another credit instrument; a line or letter of credit; a credit card; and a mortgage loan. The incorporated §32.31(a)(2) card definition includes an identification card, plate, coupon, book, number or another device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device itself is not produced. For this choice, the applicable property value or amount of credit is less than $100. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition. Section 32.03 permits aggregation only when amounts are obtained in Chapter 32 violations under one scheme or continuing course; it does not replace Jones’s statement-based unit with a universal one-conviction-per-application rule.",
+    "penalty": "Class C misdemeanor under (c)(1): ordinarily a fine up to $500. Section 12.43(c)’s Class C repeat rule is limited to §§42.01 and 49.02, not this offense. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The property/credit offense predates the mortgage-language amendment effective September 1, 2007 under H.B. 716 §§5 and 9. That Act’s §7 transition concerns limitation periods, not a new offense-date rule for every amendment. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.31",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-credit-100-749",
+    "name": "False written statement for property or credit: $100 or more but less than $750",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "misdemeanor",
+    "code": "32.32(b)",
+    "citation": "Tex. Penal Code §32.32(b)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement to obtain property or credit, including a mortgage loan. The written statement, material falsity or misleading character, required culpability and obtaining-purpose must be established; an ordinary error or a loan default alone does not establish the offense. Actual acquisition of the property or credit is not required. Jones v. State identifies the materially false or misleading statement, rather than the loan application, as the unit of prosecution: separate qualifying statements on one application can be separate offenses. That holding does not automatically decide whether repeated copies or statements constitute distinct acts in another case. Credit includes a money loan; property or services furnished on credit; extension of an obligation’s due date; comaking, endorsing or guaranteeing a note or another credit instrument; a line or letter of credit; a credit card; and a mortgage loan. The incorporated §32.31(a)(2) card definition includes an identification card, plate, coupon, book, number or another device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device itself is not produced. For this choice, the applicable property value or amount of credit is $100 or more but less than $750. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition. Section 32.03 permits aggregation only when amounts are obtained in Chapter 32 violations under one scheme or continuing course; it does not replace Jones’s statement-based unit with a universal one-conviction-per-application rule.",
+    "penalty": "Class B misdemeanor under (c)(2): ordinarily up to 180 days in jail, a fine up to $2,000, or both. A separately established qualifying prior conviction under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The property/credit offense predates the mortgage-language amendment effective September 1, 2007 under H.B. 716 §§5 and 9. That Act’s §7 transition concerns limitation periods, not a new offense-date rule for every amendment. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.31",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-credit-750-2499",
+    "name": "False written statement for property or credit: $750 or more but less than $2,500",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "misdemeanor",
+    "code": "32.32(b)",
+    "citation": "Tex. Penal Code §32.32(b)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement to obtain property or credit, including a mortgage loan. The written statement, material falsity or misleading character, required culpability and obtaining-purpose must be established; an ordinary error or a loan default alone does not establish the offense. Actual acquisition of the property or credit is not required. Jones v. State identifies the materially false or misleading statement, rather than the loan application, as the unit of prosecution: separate qualifying statements on one application can be separate offenses. That holding does not automatically decide whether repeated copies or statements constitute distinct acts in another case. Credit includes a money loan; property or services furnished on credit; extension of an obligation’s due date; comaking, endorsing or guaranteeing a note or another credit instrument; a line or letter of credit; a credit card; and a mortgage loan. The incorporated §32.31(a)(2) card definition includes an identification card, plate, coupon, book, number or another device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device itself is not produced. For this choice, the applicable property value or amount of credit is $750 or more but less than $2,500. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition. Section 32.03 permits aggregation only when amounts are obtained in Chapter 32 violations under one scheme or continuing course; it does not replace Jones’s statement-based unit with a universal one-conviction-per-application rule.",
+    "penalty": "Class A misdemeanor under (c)(3): ordinarily up to one year in jail, a fine up to $4,000, or both. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The property/credit offense predates the mortgage-language amendment effective September 1, 2007 under H.B. 716 §§5 and 9. That Act’s §7 transition concerns limitation periods, not a new offense-date rule for every amendment. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.31",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-credit-2500-29999",
+    "name": "False written statement for property or credit: $2,500 or more but less than $30,000",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "felony",
+    "code": "32.32(b)",
+    "citation": "Tex. Penal Code §32.32(b)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement to obtain property or credit, including a mortgage loan. The written statement, material falsity or misleading character, required culpability and obtaining-purpose must be established; an ordinary error or a loan default alone does not establish the offense. Actual acquisition of the property or credit is not required. Jones v. State identifies the materially false or misleading statement, rather than the loan application, as the unit of prosecution: separate qualifying statements on one application can be separate offenses. That holding does not automatically decide whether repeated copies or statements constitute distinct acts in another case. Credit includes a money loan; property or services furnished on credit; extension of an obligation’s due date; comaking, endorsing or guaranteeing a note or another credit instrument; a line or letter of credit; a credit card; and a mortgage loan. The incorporated §32.31(a)(2) card definition includes an identification card, plate, coupon, book, number or another device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device itself is not produced. For this choice, the applicable property value or amount of credit is $2,500 or more but less than $30,000. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition. Section 32.03 permits aggregation only when amounts are obtained in Chapter 32 violations under one scheme or continuing course; it does not replace Jones’s statement-based unit with a universal one-conviction-per-application rule.",
+    "penalty": "State jail felony under (c)(4): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding may change punishment; no such finding is presumed. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The property/credit offense predates the mortgage-language amendment effective September 1, 2007 under H.B. 716 §§5 and 9. That Act’s §7 transition concerns limitation periods, not a new offense-date rule for every amendment. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.31",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-credit-30000-149999",
+    "name": "False written statement for property or credit: $30,000 or more but less than $150,000",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "felony",
+    "code": "32.32(b)",
+    "citation": "Tex. Penal Code §32.32(b)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement to obtain property or credit, including a mortgage loan. The written statement, material falsity or misleading character, required culpability and obtaining-purpose must be established; an ordinary error or a loan default alone does not establish the offense. Actual acquisition of the property or credit is not required. Jones v. State identifies the materially false or misleading statement, rather than the loan application, as the unit of prosecution: separate qualifying statements on one application can be separate offenses. That holding does not automatically decide whether repeated copies or statements constitute distinct acts in another case. Credit includes a money loan; property or services furnished on credit; extension of an obligation’s due date; comaking, endorsing or guaranteeing a note or another credit instrument; a line or letter of credit; a credit card; and a mortgage loan. The incorporated §32.31(a)(2) card definition includes an identification card, plate, coupon, book, number or another device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device itself is not produced. For this choice, the applicable property value or amount of credit is $30,000 or more but less than $150,000. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition. Section 32.03 permits aggregation only when amounts are obtained in Chapter 32 violations under one scheme or continuing course; it does not replace Jones’s statement-based unit with a universal one-conviction-per-application rule.",
+    "penalty": "Third-degree felony under (c)(5): ordinarily two to 10 years in prison and an optional fine up to $10,000. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The property/credit offense predates the mortgage-language amendment effective September 1, 2007 under H.B. 716 §§5 and 9. That Act’s §7 transition concerns limitation periods, not a new offense-date rule for every amendment. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.31",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-credit-150000-299999",
+    "name": "False written statement for property or credit: $150,000 or more but less than $300,000",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "felony",
+    "code": "32.32(b)",
+    "citation": "Tex. Penal Code §32.32(b)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement to obtain property or credit, including a mortgage loan. The written statement, material falsity or misleading character, required culpability and obtaining-purpose must be established; an ordinary error or a loan default alone does not establish the offense. Actual acquisition of the property or credit is not required. Jones v. State identifies the materially false or misleading statement, rather than the loan application, as the unit of prosecution: separate qualifying statements on one application can be separate offenses. That holding does not automatically decide whether repeated copies or statements constitute distinct acts in another case. Credit includes a money loan; property or services furnished on credit; extension of an obligation’s due date; comaking, endorsing or guaranteeing a note or another credit instrument; a line or letter of credit; a credit card; and a mortgage loan. The incorporated §32.31(a)(2) card definition includes an identification card, plate, coupon, book, number or another device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device itself is not produced. For this choice, the applicable property value or amount of credit is $150,000 or more but less than $300,000. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition. Section 32.03 permits aggregation only when amounts are obtained in Chapter 32 violations under one scheme or continuing course; it does not replace Jones’s statement-based unit with a universal one-conviction-per-application rule.",
+    "penalty": "Second-degree felony under (c)(6): ordinarily two to 20 years in prison and an optional fine up to $10,000. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The property/credit offense predates the mortgage-language amendment effective September 1, 2007 under H.B. 716 §§5 and 9. That Act’s §7 transition concerns limitation periods, not a new offense-date rule for every amendment. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.31",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-credit-300000-plus",
+    "name": "False written statement for property or credit: $300,000 or more",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "felony",
+    "code": "32.32(b)",
+    "citation": "Tex. Penal Code §32.32(b)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement to obtain property or credit, including a mortgage loan. The written statement, material falsity or misleading character, required culpability and obtaining-purpose must be established; an ordinary error or a loan default alone does not establish the offense. Actual acquisition of the property or credit is not required. Jones v. State identifies the materially false or misleading statement, rather than the loan application, as the unit of prosecution: separate qualifying statements on one application can be separate offenses. That holding does not automatically decide whether repeated copies or statements constitute distinct acts in another case. Credit includes a money loan; property or services furnished on credit; extension of an obligation’s due date; comaking, endorsing or guaranteeing a note or another credit instrument; a line or letter of credit; a credit card; and a mortgage loan. The incorporated §32.31(a)(2) card definition includes an identification card, plate, coupon, book, number or another device authorizing a designated person or bearer to obtain property or services on credit, including its number or description when the device itself is not produced. For this choice, the applicable property value or amount of credit is $300,000 or more. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition. Section 32.03 permits aggregation only when amounts are obtained in Chapter 32 violations under one scheme or continuing course; it does not replace Jones’s statement-based unit with a universal one-conviction-per-application rule.",
+    "penalty": "First-degree felony under (c)(7): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The property/credit offense predates the mortgage-language amendment effective September 1, 2007 under H.B. 716 §§5 and 9. That Act’s §7 transition concerns limitation periods, not a new offense-date rule for every amendment. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.31",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-appraisal-under-100",
+    "name": "False written statement in paid real-property appraisal: less than $100",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "misdemeanor",
+    "code": "32.32(b-1)",
+    "citation": "Tex. Penal Code §32.32(b-1)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement in providing an appraisal of real property for compensation. Compensation and real-property appraisal are required conduct conditions; this is separate from making a statement to obtain property or credit under (b). The grading measure in (c) remains the value of property or amount of credit, not the appraisal fee. An inaccurate estimate alone does not establish material falsity or misleading character with the required intentional or knowing culpability. For this choice, the applicable property value or amount of credit is less than $100. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition.",
+    "penalty": "Class C misdemeanor under (c)(1): ordinarily a fine up to $500. Section 12.43(c)’s Class C repeat rule is limited to §§42.01 and 49.02, not this offense. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The compensated-appraisal branch was added by H.B. 2840 §5, effective September 1, 2009 under §6. It is not applied as a newly created offense to earlier appraisal conduct. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b-1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-appraisal-100-749",
+    "name": "False written statement in paid real-property appraisal: $100 or more but less than $750",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "misdemeanor",
+    "code": "32.32(b-1)",
+    "citation": "Tex. Penal Code §32.32(b-1)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement in providing an appraisal of real property for compensation. Compensation and real-property appraisal are required conduct conditions; this is separate from making a statement to obtain property or credit under (b). The grading measure in (c) remains the value of property or amount of credit, not the appraisal fee. An inaccurate estimate alone does not establish material falsity or misleading character with the required intentional or knowing culpability. For this choice, the applicable property value or amount of credit is $100 or more but less than $750. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition.",
+    "penalty": "Class B misdemeanor under (c)(2): ordinarily up to 180 days in jail, a fine up to $2,000, or both. A separately established qualifying prior conviction under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The compensated-appraisal branch was added by H.B. 2840 §5, effective September 1, 2009 under §6. It is not applied as a newly created offense to earlier appraisal conduct. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b-1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-appraisal-750-2499",
+    "name": "False written statement in paid real-property appraisal: $750 or more but less than $2,500",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "misdemeanor",
+    "code": "32.32(b-1)",
+    "citation": "Tex. Penal Code §32.32(b-1)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement in providing an appraisal of real property for compensation. Compensation and real-property appraisal are required conduct conditions; this is separate from making a statement to obtain property or credit under (b). The grading measure in (c) remains the value of property or amount of credit, not the appraisal fee. An inaccurate estimate alone does not establish material falsity or misleading character with the required intentional or knowing culpability. For this choice, the applicable property value or amount of credit is $750 or more but less than $2,500. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition.",
+    "penalty": "Class A misdemeanor under (c)(3): ordinarily up to one year in jail, a fine up to $4,000, or both. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The compensated-appraisal branch was added by H.B. 2840 §5, effective September 1, 2009 under §6. It is not applied as a newly created offense to earlier appraisal conduct. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b-1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-appraisal-2500-29999",
+    "name": "False written statement in paid real-property appraisal: $2,500 or more but less than $30,000",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "felony",
+    "code": "32.32(b-1)",
+    "citation": "Tex. Penal Code §32.32(b-1)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement in providing an appraisal of real property for compensation. Compensation and real-property appraisal are required conduct conditions; this is separate from making a statement to obtain property or credit under (b). The grading measure in (c) remains the value of property or amount of credit, not the appraisal fee. An inaccurate estimate alone does not establish material falsity or misleading character with the required intentional or knowing culpability. For this choice, the applicable property value or amount of credit is $2,500 or more but less than $30,000. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition.",
+    "penalty": "State jail felony under (c)(4): ordinarily 180 days to two years in state jail and an optional fine up to $10,000. A separately established §12.35(c) finding may change punishment; no such finding is presumed. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The compensated-appraisal branch was added by H.B. 2840 §5, effective September 1, 2009 under §6. It is not applied as a newly created offense to earlier appraisal conduct. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b-1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-appraisal-30000-149999",
+    "name": "False written statement in paid real-property appraisal: $30,000 or more but less than $150,000",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "felony",
+    "code": "32.32(b-1)",
+    "citation": "Tex. Penal Code §32.32(b-1)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement in providing an appraisal of real property for compensation. Compensation and real-property appraisal are required conduct conditions; this is separate from making a statement to obtain property or credit under (b). The grading measure in (c) remains the value of property or amount of credit, not the appraisal fee. An inaccurate estimate alone does not establish material falsity or misleading character with the required intentional or knowing culpability. For this choice, the applicable property value or amount of credit is $30,000 or more but less than $150,000. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition.",
+    "penalty": "Third-degree felony under (c)(5): ordinarily two to 10 years in prison and an optional fine up to $10,000. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The compensated-appraisal branch was added by H.B. 2840 §5, effective September 1, 2009 under §6. It is not applied as a newly created offense to earlier appraisal conduct. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b-1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-appraisal-150000-299999",
+    "name": "False written statement in paid real-property appraisal: $150,000 or more but less than $300,000",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "felony",
+    "code": "32.32(b-1)",
+    "citation": "Tex. Penal Code §32.32(b-1)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement in providing an appraisal of real property for compensation. Compensation and real-property appraisal are required conduct conditions; this is separate from making a statement to obtain property or credit under (b). The grading measure in (c) remains the value of property or amount of credit, not the appraisal fee. An inaccurate estimate alone does not establish material falsity or misleading character with the required intentional or knowing culpability. For this choice, the applicable property value or amount of credit is $150,000 or more but less than $300,000. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition.",
+    "penalty": "Second-degree felony under (c)(6): ordinarily two to 20 years in prison and an optional fine up to $10,000. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The compensated-appraisal branch was added by H.B. 2840 §5, effective September 1, 2009 under §6. It is not applied as a newly created offense to earlier appraisal conduct. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b-1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-32-appraisal-300000-plus",
+    "name": "False written statement in paid real-property appraisal: $300,000 or more",
+    "officialTitle": "FALSE STATEMENT TO OBTAIN PROPERTY OR CREDIT OR IN THE PROVISION OF CERTAIN SERVICES.",
+    "category": "felony",
+    "code": "32.32(b-1)",
+    "citation": "Tex. Penal Code §32.32(b-1)",
+    "conduct": "Intentionally or knowingly making a materially false or misleading written statement in providing an appraisal of real property for compensation. Compensation and real-property appraisal are required conduct conditions; this is separate from making a statement to obtain property or credit under (b). The grading measure in (c) remains the value of property or amount of credit, not the appraisal fee. An inaccurate estimate alone does not establish material falsity or misleading character with the required intentional or knowing culpability. For this choice, the applicable property value or amount of credit is $300,000 or more. Section 32.02 ordinarily measures property at fair market value at the time and place of the offense, or reasonable-time replacement cost if that market value cannot be ascertained. Its special document rules and deemed $750-to-less-than-$2,500 range apply when their conditions are met; the latter is not an exact $750 valuation. Its (d) deduction requires property or service stolen and proof by a preponderance of consideration given or a legal interest. Neither loan principal nor an interest in appraised property is automatically deductible under that condition.",
+    "penalty": "First-degree felony under (c)(7): ordinarily five to 99 years or life in prison and an optional fine up to $10,000. The current value bands in H.B. 1396 §§16, 30 and 31 apply to offenses committed on or after September 1, 2015; an offense with any element before then remains governed by the former law. The compensated-appraisal branch was added by H.B. 2840 §5, effective September 1, 2009 under §6. It is not applied as a newly created offense to earlier appraisal conduct. Earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(b-1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.32",
+        "subdivision": "(c)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-44-participant",
+    "name": "Publicly exhibited contest rigging: participant inducement",
+    "officialTitle": "RIGGING PUBLICLY EXHIBITED CONTEST.",
+    "category": "misdemeanor",
+    "code": "32.44(a)(1)(A)",
+    "citation": "Tex. Penal Code §32.44(a)(1)(A)",
+    "conduct": "With intent to affect the outcome, including the score, of a publicly exhibited contest, offering, conferring or agreeing to confer a benefit on, or threatening harm to, a participant to induce that participant not to use their best efforts. The best-efforts inducement is a required condition of this participant branch. Benefit under §1.07(a)(7) is anything reasonably regarded as economic gain or advantage, including a benefit to another person in whose welfare the beneficiary is interested. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The contest must be publicly exhibited. This section is distinct from deceptive sales contests and illegal athlete recruitment; those offenses’ special definitions and conditions are not automatically imported here.",
+    "penalty": "Class A misdemeanor under (c): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. This is not a benefit-value felony ladder. The current codification records the September 1, 1994 amendment; the offense predates it, and earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-44-official",
+    "name": "Publicly exhibited contest rigging: official or associated-person inducement",
+    "officialTitle": "RIGGING PUBLICLY EXHIBITED CONTEST.",
+    "category": "misdemeanor",
+    "code": "32.44(a)(1)(B)",
+    "citation": "Tex. Penal Code §32.44(a)(1)(B)",
+    "conduct": "With intent to affect the outcome, including the score, of a publicly exhibited contest, offering, conferring or agreeing to confer a benefit on, or threatening harm to, an official or other person associated with the contest. The participant-specific best-efforts phrase in (A) is not a substitute for this branch’s official-or-associated-person and outcome-intent conditions. Benefit under §1.07(a)(7) is anything reasonably regarded as economic gain or advantage, including a benefit to another person in whose welfare the beneficiary is interested. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The contest must be publicly exhibited. This section is distinct from deceptive sales contests and illegal athlete recruitment; those offenses’ special definitions and conditions are not automatically imported here.",
+    "penalty": "Class A misdemeanor under (c): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. This is not a benefit-value felony ladder. The current codification records the September 1, 1994 amendment; the offense predates it, and earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-44-tampering",
+    "name": "Publicly exhibited contest rigging: contest tampering",
+    "officialTitle": "RIGGING PUBLICLY EXHIBITED CONTEST.",
+    "category": "misdemeanor",
+    "code": "32.44(a)(2)",
+    "citation": "Tex. Penal Code §32.44(a)(2)",
+    "conduct": "With intent to affect the outcome, including the score, of a publicly exhibited contest, tampering with a person, animal or thing in a manner contrary to the rules of the contest. Both the rule-contrary manner and the outcome intent are required; a rules violation alone does not establish this offense. The contest must be publicly exhibited. This section is distinct from deceptive sales contests and illegal athlete recruitment; those offenses’ special definitions and conditions are not automatically imported here.",
+    "penalty": "Class A misdemeanor under (c): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. This is not a benefit-value felony ladder. The current codification records the September 1, 1994 amendment; the offense predates it, and earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-44-recipient",
+    "name": "Publicly exhibited contest rigging: accepting a contest-rigging benefit",
+    "officialTitle": "RIGGING PUBLICLY EXHIBITED CONTEST.",
+    "category": "misdemeanor",
+    "code": "32.44(b)",
+    "citation": "Tex. Penal Code §32.44(b)",
+    "conduct": "Intentionally or knowingly soliciting, accepting or agreeing to accept a benefit whose conferral constitutes an offense under (a). The conferral must meet the applicable (a) conditions, including intent to affect a publicly exhibited contest’s outcome and the required participant inducement or official/associated-person relationship. A suspicious payment alone is insufficient, and the recipient’s intentional or knowing culpability remains required. Benefit under §1.07(a)(7) is anything reasonably regarded as economic gain or advantage, including a benefit to another person in whose welfare the beneficiary is interested. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The contest must be publicly exhibited. This section is distinct from deceptive sales contests and illegal athlete recruitment; those offenses’ special definitions and conditions are not automatically imported here.",
+    "penalty": "Class A misdemeanor under (c): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately established qualifying prior conviction under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. This is not a benefit-value felony ladder. The current codification records the September 1, 1994 amendment; the offense predates it, and earlier conduct requires its applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.44",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]

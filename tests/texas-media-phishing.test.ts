@@ -28,7 +28,7 @@ it('preserves all 944 prior records and 79 holds; only manifest source labeling 
  expect(m.source).toBe('Official Texas statutes and enrolled Acts; incorporated U.S. Code definitions from OLRC');
  const prior={...m,source:'Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)',catalogRecords:m.catalogRecords.slice(0,944)};
  expect(new Set(prior.catalogRecords.map((x:any)=>x.chargeId)).size).toBe(944);expect(hash(JSON.stringify(prior))).toBe('482e456b63240c416c111a9c9c43c801ec2c3d5ce08fa6a6356bc1f257771207');
- const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toHaveLength(955);expect(m.catalogRecords).toHaveLength(1034);expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);expect(seed.sources).toHaveLength(407);expect(seed.links).toHaveLength(11986);
+ const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toHaveLength(973);expect(m.catalogRecords).toHaveLength(1052);expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);expect(seed.sources).toHaveLength(409);expect(seed.links).toHaveLength(12124);
  expect(seed.sourcePolicy).toBe('official_texas_statutes_with_incorporated_olrc_definitions');
 });
 it('pins complete conduct/value ladders and does not substitute the civil attempt or elderly offense',()=>{

@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(955);
+  expect(charges).toHaveLength(973);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -474,4 +474,12 @@ test('secured-creditor and transaction records retain exact branches and grades'
  expect(charges.find(c=>c.id==='tx-pc-32-33-proceeds-300000-plus').maxPenalty).toMatch(/^First-degree/);
  expect(charges.find(c=>c.id==='tx-pc-32-34-location').maxPenalty).toMatch(/^Class A/);
  expect(charges.find(c=>c.id==='tx-pc-32-35-arranger-2500-29999').maxPenalty).toMatch(/^State jail/);
+});
+
+test('Texas credit, appraisal and contest fraud preserve distinct conduct and grading',async({request})=>{
+ const charges=await allTexasCharges(request),rows=JSON.parse(readFileSync('shared/texas-credit-contests.json','utf8'));expect(rows).toHaveLength(18);
+ for(const row of rows)expect(charges.find(c=>c.id===row.id)).toMatchObject({id:row.id,name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+ expect(charges.find(c=>c.id==='tx-pc-32-32-appraisal-under-100').description).toContain('not the appraisal fee');
+ expect(charges.find(c=>c.id==='tx-pc-32-44-recipient').maxPenalty).toMatch(/^Class A misdemeanor/);
+ expect(charges.find(c=>c.id==='tx-pc-32-35-arranger-under-100').description).toContain('when §6.02 requires a culpable mental state');
 });
