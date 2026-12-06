@@ -63,6 +63,12 @@ const SECTION_LABELS: Record<SearchContentType, { en: string; es: string; zh: st
   charge:            { en: 'Criminal Charges', es: 'Cargos Criminales', zh: '刑事指控' },
 };
 
+const SEARCH_FEEDBACK = {
+  en: { error: "Search is unavailable right now.", retry: "Try again", empty: "Try a different term or fewer words.", clear: "Clear search" },
+  es: { error: "La búsqueda no está disponible en este momento.", retry: "Intentar de nuevo", empty: "Pruebe otro término o menos palabras.", clear: "Borrar búsqueda" },
+  zh: { error: "搜索暂时不可用。", retry: "重试", empty: "请尝试其他关键词或减少字数。", clear: "清除搜索" },
+};
+
 const POPULAR_SEARCHES: Record<'en' | 'es' | 'zh', string[]> = {
   en: ['bail', 'expungement', 'on parole', 'miranda rights', 'housing', 'right to attorney', 'probation'],
   es: ['fianza', 'eliminación de antecedentes', 'libertad condicional', 'derechos miranda', 'vivienda', 'derecho a abogado'],
@@ -163,7 +169,8 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      setDebouncedQuery(query);
+      setDebouncedQuery(query.trim());
+      setActiveFilter(null);
       setFocusedIndex(-1);
     }, 300);
     return () => clearTimeout(timer);
@@ -175,22 +182,37 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
     }
     if (!open) {
       setQuery("");
+      setDebouncedQuery("");
       setFocusedIndex(-1);
       setActiveFilter(null);
     }
   }, [open]);
 
-  const { data, isLoading, error } = useQuery<SearchResponse>({
+  const { data: response, isFetching, isSuccess, isError, refetch } = useQuery<SearchResponse>({
     queryKey: ['/api/site-search', { q: debouncedQuery, lang: language }],
-    queryFn: async () => {
+    queryFn: async ({ signal }) => {
       const params = new URLSearchParams({ q: debouncedQuery, lang: language });
-      const res = await fetch(`/api/site-search?${params}`);
+      const res = await fetch(`/api/site-search?${params}`, { signal });
       if (!res.ok) throw new Error('Search failed');
-      return res.json();
+      const body = await res.json();
+      if (!body || !body.groupedResults || typeof body.groupedResults !== 'object' ||
+          !Array.isArray(body.results) || typeof body.totalCount !== 'number' ||
+          ALL_TYPES.some(type => !Array.isArray(body.groupedResults[type]))) {
+        throw new Error('Invalid search response');
+      }
+      return body;
     },
-    enabled: debouncedQuery.length >= 2,
+    enabled: open && debouncedQuery.length >= 2 && query.trim() === debouncedQuery,
+    retry: false,
     staleTime: 60000,
   });
+
+  const feedback = SEARCH_FEEDBACK[language];
+  const canSearch = query.trim().length >= 2;
+  const queryIsCurrent = canSearch && query.trim() === debouncedQuery;
+  const showLoading = canSearch && (!queryIsCurrent || isFetching);
+  const showError = queryIsCurrent && !isFetching && isError;
+  const data = queryIsCurrent && !isFetching && isSuccess ? response : undefined;
 
   const handleResultClick = useCallback((url: string) => {
     onOpenChange(false);
@@ -230,7 +252,7 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
   // shown only when 2+ different types are represented (otherwise the grouped view is enough).
   // Each result here is removed from its grouped section below to prevent duplication.
   const bestMatches: SearchResult[] = (() => {
-    if (!data?.groupedResults) return [];
+    if (activeFilter || !data?.groupedResults) return [];
     const candidates = ALL_TYPES
       .filter(t => !PINNED_LAST.has(t))
       .flatMap(t => data.groupedResults[t] ?? [])
@@ -293,7 +315,7 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
   }, [totalFlat]);
 
   const hasResults = allSections.length > 0;
-  const showNoResults = debouncedQuery.length >= 2 && !isLoading && !hasResults;
+  const showNoResults = Boolean(data) && !hasResults;
 
   // Render as a function, not a component declared inside SiteSearch. A new
   // component type on focus would unmount the pressed link before its click.
@@ -387,7 +409,7 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="sm:max-w-[620px] max-h-[85vh] flex flex-col p-0">
-        <DialogHeader className="p-4 pb-0">
+        <DialogHeader className="p-4 pb-0 pr-14">
           <DialogTitle className="sr-only">
             {language === 'es' ? 'Buscar en el sitio' : language === 'zh' ? '搜索网站' : 'Search this site'}
           </DialogTitle>
@@ -412,7 +434,7 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
               aria-haspopup="listbox"
               aria-expanded={debouncedQuery.length >= 2 && hasResults}
               aria-controls="search-results"
-              aria-activedescendant={focusedIndex >= 0 ? `search-result-${focusedIndex}` : undefined}
+              aria-activedescendant={focusedIndex >= 0 && flatResults[focusedIndex] ? `search-result-${focusedIndex}` : undefined}
             />
             {query && (
               <Button
@@ -420,7 +442,7 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
                 size="sm"
                 className="absolute right-1 top-1/2 -translate-y-1/2 h-7 w-7 p-0"
                 onClick={() => { setQuery(""); setFocusedIndex(-1); inputRef.current?.focus(); }}
-                tabIndex={-1}
+                aria-label={feedback.clear}
               >
                 <X className="h-4 w-4" />
               </Button>
@@ -428,9 +450,9 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
           </div>
         </DialogHeader>
 
-        <div className="flex-1 overflow-hidden">
-          {isLoading && debouncedQuery.length >= 2 && (
-            <div className="flex items-center justify-center py-8">
+        <div className="flex-1 min-h-0 overflow-y-auto">
+          {showLoading && (
+            <div role="status" className="flex items-center justify-center py-8">
               <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
               <span className="ml-2 text-muted-foreground">
                 {language === 'es' ? 'Buscando...' : language === 'zh' ? '搜索中...' : 'Searching...'}
@@ -438,22 +460,24 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
             </div>
           )}
 
-          {error && (
-            <div className="p-4 text-center text-destructive">
-              {language === 'es' ? 'Error al buscar. Intente de nuevo.' : 'Search failed. Please try again.'}
+          {showError && (
+            <div className="p-6 text-center space-y-4">
+              <p role="alert" className="text-foreground">{feedback.error}</p>
+              <Button variant="outline" onClick={() => void refetch()}>{feedback.retry}</Button>
             </div>
           )}
 
           {showNoResults && (
-            <div className="p-8 text-center">
+            <div className="p-6 text-center break-words">
               <Search className="h-12 w-12 mx-auto text-muted-foreground/50 mb-4" />
-              <p className="text-muted-foreground">
+              <p role="status" className="text-muted-foreground">
                 {language === 'es'
                   ? `No se encontraron resultados para "${debouncedQuery}"`
                   : language === 'zh'
                   ? `未找到"${debouncedQuery}"的结果`
                   : `No results found for "${debouncedQuery}"`}
               </p>
+              <p className="text-sm text-muted-foreground mt-2">{feedback.empty}</p>
               {data?.suggestions && data.suggestions.length > 0 && (
                 <div className="mt-4">
                   <p className="text-sm text-muted-foreground mb-2">
@@ -593,7 +617,7 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
             </ScrollArea>
           )}
 
-          {!debouncedQuery && (
+          {!canSearch && (
             <div className="p-6 text-center">
               <Search className="h-10 w-10 mx-auto text-muted-foreground/40 mb-3" />
               <p className="text-sm text-muted-foreground mb-4">
@@ -623,7 +647,7 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
           )}
         </div>
 
-        <div className="p-3 border-t text-xs text-muted-foreground flex items-center justify-between">
+        <div className="p-3 border-t text-xs text-muted-foreground flex flex-wrap gap-2 items-center justify-between">
           <span>
             {language === 'es'
               ? 'Flechas para navegar · ESC para cerrar'

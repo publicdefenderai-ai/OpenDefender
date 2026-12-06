@@ -45,14 +45,14 @@ const variantIcons: Record<EmptyStateVariant, typeof Search> = {
 };
 
 const variantStyles: Record<EmptyStateVariant, React.CSSProperties> = {
-  search: { color: "hsl(var(--primary) / 0.3)" },
-  "no-results": { color: "hsl(var(--muted-foreground) / 0.3)" },
+  search: { color: "color-mix(in srgb, var(--primary) 30%, transparent)" },
+  "no-results": { color: "color-mix(in srgb, var(--muted-foreground) 30%, transparent)" },
   location: { color: "hsl(210 100% 50% / 0.3)" },
   chat: { color: "hsl(142 76% 36% / 0.3)" },
-  legal: { color: "hsl(var(--primary) / 0.3)" },
+  legal: { color: "color-mix(in srgb, var(--primary) 30%, transparent)" },
   community: { color: "hsl(270 76% 60% / 0.3)" },
   documents: { color: "hsl(38 92% 50% / 0.3)" },
-  error: { color: "hsl(var(--destructive) / 0.3)" },
+  error: { color: "color-mix(in srgb, var(--destructive) 30%, transparent)" },
 };
 
 export function EmptyState({
