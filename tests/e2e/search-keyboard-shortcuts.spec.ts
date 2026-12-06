@@ -52,7 +52,7 @@ for (const language of ['en', 'es', 'zh'] as const) for (const theme of ['light'
       await expect(allDialogs).toHaveCount(1);
       await expect(help).toBeVisible();
       expect(await help.evaluate(el => el.scrollWidth <= el.clientWidth + 1)).toBe(true);
-      if (width === 320) await page.screenshot({ path: info.outputPath('help-mobile.png') });
+      if (width === 320) await page.screenshot({ path: info.outputPath('help-mobile.png'), animations: 'disabled' });
       await page.keyboard.press('Escape');
       await expect(allDialogs).toHaveCount(0);
       await expect(origin).toBeFocused();
