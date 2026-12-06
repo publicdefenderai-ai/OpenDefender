@@ -8,12 +8,15 @@ export function useKeyboardShortcuts(options: KeyboardShortcutOptions = {}) {
   const { enabled = true } = options;
 
   const handleKeyDown = useCallback((event: KeyboardEvent) => {
-    if (!enabled) return;
+    if (!enabled || event.defaultPrevented || event.isComposing || event.repeat) return;
+    // Modal dialogs own their keyboard interactions, including Escape.
+    if (document.querySelector('[role="dialog"], [role="alertdialog"]')) return;
 
     const target = event.target as HTMLElement;
     const isInputFocused = 
       target.tagName === "INPUT" || 
-      target.tagName === "TEXTAREA" || 
+      target.tagName === "TEXTAREA" ||
+      target.tagName === "SELECT" ||
       target.isContentEditable;
 
     if (event.key === "/" && !isInputFocused) {
@@ -42,12 +45,6 @@ export function useKeyboardShortcuts(options: KeyboardShortcutOptions = {}) {
     }
 
     if (event.key === "?" && !isInputFocused) {
-      event.preventDefault();
-      const helpEvent = new CustomEvent("show-keyboard-shortcuts");
-      window.dispatchEvent(helpEvent);
-    }
-
-    if (event.key === "k" && (event.metaKey || event.ctrlKey)) {
       event.preventDefault();
       const helpEvent = new CustomEvent("show-keyboard-shortcuts");
       window.dispatchEvent(helpEvent);
@@ -88,13 +85,14 @@ export function useKeyboardShortcuts(options: KeyboardShortcutOptions = {}) {
 }
 
 export const KEYBOARD_SHORTCUTS = [
-  { keys: ["/"], description: "Focus search" },
-  { keys: ["Esc"], description: "Close dialog / unfocus" },
-  { keys: ["Ctrl+K"], description: "Show keyboard shortcuts" },
-  { keys: ["g", "h"], description: "Go to Home" },
-  { keys: ["g", "r"], description: "Go to Rights Info" },
-  { keys: ["g", "d"], description: "Go to Documents" },
-  { keys: ["g", "c"], description: "Go to Chat" },
+  { keys: ["Ctrl+K / ⌘+K"], description: { en: "Search this site", es: "Buscar en el sitio", zh: "搜索网站" } },
+  { keys: ["?"], description: { en: "Show keyboard shortcuts", es: "Mostrar atajos de teclado", zh: "显示键盘快捷键" } },
+  { keys: ["/"], description: { en: "Focus page search", es: "Enfocar la búsqueda de la página", zh: "聚焦页面搜索框" } },
+  { keys: ["Esc"], description: { en: "Close dialog / unfocus", es: "Cerrar diálogo / quitar el foco", zh: "关闭对话框／取消焦点" } },
+  { keys: ["g", "h"], description: { en: "Go to Home", es: "Ir al inicio", zh: "前往首页" } },
+  { keys: ["g", "r"], description: { en: "Go to Rights Info", es: "Ir a información sobre derechos", zh: "前往权利信息" } },
+  { keys: ["g", "d"], description: { en: "Go to Documents", es: "Ir a documentos", zh: "前往文件" } },
+  { keys: ["g", "c"], description: { en: "Go to Chat", es: "Ir al chat", zh: "前往聊天" } },
 ];
 
 export function showKeyboardShortcuts() {

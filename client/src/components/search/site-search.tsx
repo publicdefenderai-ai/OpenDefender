@@ -13,6 +13,7 @@ import type { SearchResponse, SearchResult, SearchContentType } from "@shared/se
 interface SiteSearchProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  onCloseAutoFocus?: (event: Event) => void;
 }
 
 const TYPE_ICONS: Record<SearchContentType, typeof FileText> = {
@@ -156,7 +157,7 @@ function findMatchedHeading(headings: string[] | undefined, matchedTerms: string
   return null;
 }
 
-export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
+export function SiteSearch({ open, onOpenChange, onCloseAutoFocus }: SiteSearchProps) {
   const { t: _t, i18n } = useTranslation();
   const [, setLocation] = useLocation();
   const [query, setQuery] = useState("");
@@ -408,7 +409,7 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="sm:max-w-[620px] max-h-[85vh] flex flex-col p-0">
+      <DialogContent onCloseAutoFocus={onCloseAutoFocus} className="sm:max-w-[620px] max-h-[85vh] flex flex-col p-0">
         <DialogHeader className="p-4 pb-0 pr-14">
           <DialogTitle className="sr-only">
             {language === 'es' ? 'Buscar en el sitio' : language === 'zh' ? '搜索网站' : 'Search this site'}
@@ -664,34 +665,58 @@ export function SiteSearch({ open, onOpenChange }: SiteSearchProps) {
   );
 }
 
-export function SearchButton() {
+export function SearchButton({ ownsKeyboardShortcut = true }: { ownsKeyboardShortcut?: boolean }) {
   const [open, setOpen] = useState(false);
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
+  const openedUrlRef = useRef('');
+  const openSearch = useCallback(() => {
+    previousFocusRef.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    openedUrlRef.current = window.location.href;
+    setOpen(true);
+  }, []);
   const { i18n } = useTranslation();
   const language = i18n.language === 'es' ? 'es' : i18n.language?.startsWith('zh') ? 'zh' : 'en';
 
   useEffect(() => {
+    if (!ownsKeyboardShortcut) return;
     const handleKeyDown = (e: KeyboardEvent) => {
-      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+      // The permanent header instance owns shortcuts at every viewport size;
+      // the mobile-menu button remains a pointer/Tab entry to the same search.
+      // Never stack search over another modal or interrupt IME input.
+      if (e.defaultPrevented || e.isComposing || e.repeat || e.altKey || e.shiftKey) return;
+      if (document.querySelector('[role="dialog"], [role="alertdialog"]')) return;
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
-        setOpen(true);
+        openSearch();
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, []);
+  }, [openSearch, ownsKeyboardShortcut]);
 
   return (
     <>
       <Button
+        ref={triggerRef}
+        aria-keyshortcuts="Control+k Meta+k"
         variant="ghost"
         size="icon"
-        onClick={() => setOpen(true)}
+        onClick={openSearch}
          className="h-11 w-11 md:h-9 md:w-9"
         aria-label={language === 'es' ? 'Buscar en el sitio' : language === 'zh' ? '搜索网站' : 'Search site'}
       >
         <Search className="h-4 w-4" />
       </Button>
-      <SiteSearch open={open} onOpenChange={setOpen} />
+      <SiteSearch open={open} onOpenChange={setOpen} onCloseAutoFocus={(event) => {
+        event.preventDefault();
+        // Canceling search returns to the originating control. Navigating to a
+        // result leaves focus management to the destination page instead.
+        if (window.location.href !== openedUrlRef.current) return;
+        const previous = previousFocusRef.current;
+        if (previous?.isConnected && previous.getClientRects().length) previous.focus();
+        else if (triggerRef.current?.getClientRects().length) triggerRef.current.focus();
+      }} />
     </>
   );
 }
