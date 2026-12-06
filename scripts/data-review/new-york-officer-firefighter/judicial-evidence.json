@@ -1,0 +1,15 @@
+[
+  {
+    "sourceKey": "ny:judicial:2007:00327",
+    "sourceUrl": "https://www.nycourts.gov/reporter/3dseries/2007/2007_00327.htm",
+    "officialTitle": "People v Martin, 2007 NY Slip Op 00327 [36 AD3d 717]",
+    "court": "Appellate Division, Second Department",
+    "decisionDate": "2007-01-16",
+    "retrievedAt": "2026-12-06T06:50:43.228746+00:00",
+    "rawDocumentRetained": false,
+    "text": "Here, the record does not support the People's contention that the defendant conceded the element that the arresting officer was engaged in a lawful duty at the time of the alleged assault (see Penal Law § 120.05 [3]). Since the court's charge removed that element from the jury's consideration, the defendant is entitled to a new trial (see People v Milhouse, supra; People v Greene, 221 AD2d 559 [1995]; Penal Law § 120.05 [3]).",
+    "contentSha256": "ce949d93d09a0a07111d47c72952167617b20d0f72e0218f04602300c8befaf7",
+    "acquisition": "Exact concluding paragraph from official web-reader output, with displayed line breaks collapsed. Direct raw HTML download returned HTTP 403; no full document bytes or complete subsequent-treatment review claimed.",
+    "qualification": "In this case the defendant had not conceded the lawful-duty element; removing that element from the jury required a new trial. A claimed valid search warrant or officer status did not itself justify removing the element. The opinion does not hold that the officers acted unlawfully, decide every warrant application or eliminate the stated concession qualification."
+  }
+]
