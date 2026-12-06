@@ -487,8 +487,8 @@
 @media (hover: hover) {
   .card-interactive:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 24px hsl(var(--foreground) / 0.1);
-    border-color: hsl(var(--primary) / 0.2);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--foreground) 10%, transparent);
+    border-color: color-mix(in srgb, var(--primary) 20%, transparent);
   }
 }
 
@@ -688,14 +688,14 @@
 @media (hover: hover) {
   .card-press:hover {
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px hsl(var(--foreground) / 0.08);
+    box-shadow: 0 4px 12px color-mix(in srgb, var(--foreground) 8%, transparent);
   }
 }
 
 /* Enhanced skeleton loading — wave shimmer */
 .skeleton-shimmer {
   @apply relative overflow-hidden;
-  background: hsl(var(--muted));
+  background: var(--muted);
 }
 
 .skeleton-shimmer::after {
@@ -705,9 +705,9 @@
   background: linear-gradient(
     90deg,
     transparent 0%,
-    hsl(var(--muted-foreground) / 0.08) 20%,
-    hsl(var(--muted-foreground) / 0.14) 50%,
-    hsl(var(--muted-foreground) / 0.08) 80%,
+    color-mix(in srgb, var(--muted-foreground) 8%, transparent) 20%,
+    color-mix(in srgb, var(--muted-foreground) 14%, transparent) 50%,
+    color-mix(in srgb, var(--muted-foreground) 8%, transparent) 80%,
     transparent 100%
   );
   background-size: 250% 100%;
@@ -749,7 +749,7 @@
 
 .skeleton-card {
   @apply rounded-xl p-6 border skeleton-shimmer;
-  border-color: hsl(var(--border) / 0.5);
+  border-color: color-mix(in srgb, var(--border) 50%, transparent);
 }
 
 .skeleton-button {
@@ -802,7 +802,7 @@
 
 .empty-state-icon {
   @apply w-20 h-20 mb-6;
-  color: hsl(var(--muted-foreground) / 0.4);
+  color: color-mix(in srgb, var(--muted-foreground) 40%, transparent);
 }
 
 .empty-state-title {
@@ -974,11 +974,11 @@
 .input-focus-ring {
   @apply transition-all duration-200 ease-out;
   @apply focus:ring-2 focus:ring-offset-0 focus:border-primary;
-  --tw-ring-color: hsl(var(--primary) / 0.2);
+  --tw-ring-color: color-mix(in srgb, var(--primary) 20%, transparent);
 }
 
 .input-focus-ring:focus {
-  box-shadow: 0 0 0 3px hsl(var(--primary) / 0.1);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 10%, transparent);
 }
 
 /* Success checkmark animation */
@@ -1042,7 +1042,7 @@
 }
 
 .card-hover:hover {
-  border-color: hsl(var(--primary) / 0.2);
+  border-color: color-mix(in srgb, var(--primary) 20%, transparent);
 }
 
 /* Card with subtle border glow on hover */
@@ -1067,7 +1067,7 @@
 }
 
 .card-glow:hover::before {
-  background: linear-gradient(135deg, hsl(var(--primary) / 0.3), hsl(var(--primary) / 0.1));
+  background: linear-gradient(135deg, color-mix(in srgb, var(--primary) 30%, transparent), color-mix(in srgb, var(--primary) 10%, transparent));
   opacity: 1;
 }
 
@@ -1087,9 +1087,9 @@
   @apply rounded-md;
   background: linear-gradient(
     90deg,
-    hsl(var(--muted)) 0%,
-    hsl(var(--muted-foreground) / 0.08) 50%,
-    hsl(var(--muted)) 100%
+    var(--muted) 0%,
+    color-mix(in srgb, var(--muted-foreground) 8%, transparent) 50%,
+    var(--muted) 100%
   );
   background-size: 200% 100%;
   animation: skeletonShimmer 1.8s ease-in-out infinite;
@@ -1169,8 +1169,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse at 20% 0%, hsl(var(--primary) / 0.1) 0%, transparent 50%),
-    radial-gradient(ellipse at 80% 100%, hsl(var(--accent) / 0.08) 0%, transparent 50%);
+    radial-gradient(ellipse at 20% 0%, color-mix(in srgb, var(--primary) 10%, transparent) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 100%, color-mix(in srgb, var(--accent) 8%, transparent) 0%, transparent 50%);
   pointer-events: none;
 }
 
@@ -1220,15 +1220,15 @@
 
 .stepper-line {
   @apply h-0.5 flex-1 mx-2;
-  background: hsl(var(--border));
+  background: var(--border);
 }
 
 .stepper-line-active {
-  background: linear-gradient(90deg, hsl(var(--primary)), hsl(var(--primary) / 0.5));
+  background: linear-gradient(90deg, var(--primary), color-mix(in srgb, var(--primary) 50%, transparent));
 }
 
 .stepper-line-complete {
-  background: hsl(var(--primary));
+  background: var(--primary);
 }
 
 .stepper-dot {
@@ -1242,7 +1242,7 @@
 
 .stepper-dot-active {
   @apply border-primary bg-primary text-primary-foreground;
-  box-shadow: 0 0 0 4px hsl(var(--primary) / 0.2);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 20%, transparent);
 }
 
 .stepper-dot-complete {

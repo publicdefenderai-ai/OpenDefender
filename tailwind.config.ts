@@ -52,21 +52,21 @@ export default {
           "5": "var(--chart-5)",
         },
         'legal': {
-          'blue': 'hsl(var(--legal-blue))',
-          'blue-dark': 'hsl(var(--legal-blue-dark))',
+          'blue': 'var(--legal-blue)',
+          'blue-dark': 'var(--legal-blue-dark)',
         },
         'urgent': {
-          'red': 'hsl(var(--urgent-red))',
-          'red-dark': 'hsl(var(--urgent-red-dark))',
+          'red': 'var(--urgent-red)',
+          'red-dark': 'var(--urgent-red-dark)',
         },
         'success': {
-          'green': 'hsl(var(--success-green))',
-          'green-dark': 'hsl(var(--success-green-dark))',
+          'green': 'var(--success-green)',
+          'green-dark': 'var(--success-green-dark)',
         },
         'neutral': {
-          'dark': 'hsl(var(--neutral-dark))',
-          'medium': 'hsl(var(--neutral-medium))',
-          'light': 'hsl(var(--neutral-light))',
+          'dark': 'var(--neutral-dark)',
+          'medium': 'var(--neutral-medium)',
+          'light': 'var(--neutral-light)',
         },
       },
       fontFamily: {
