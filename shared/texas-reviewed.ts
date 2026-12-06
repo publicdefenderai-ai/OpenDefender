@@ -1,3 +1,4 @@
+import creditContests from "./texas-credit-contests.json";
 import securedTransactions from "./texas-secured-transactions.json";
 import checksBusiness from "./texas-checks-business.json";
 import fiduciaryProperty from "./texas-fiduciary-property.json";
@@ -68,6 +69,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...creditContests,
   ...securedTransactions,
   ...checksBusiness,
   ...fiduciaryProperty,

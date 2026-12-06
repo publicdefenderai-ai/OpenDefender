@@ -1,3 +1,5 @@
+import creditContestsRows from "../../../shared/texas-credit-contests.json";
+import creditContestsEvidence from "../output/texas-credit-contests-evidence.json";
 import securedTransactionsRows from "../../../shared/texas-secured-transactions.json";
 import securedTransactionsEvidence from "../output/texas-secured-transactions-evidence.json";
 import checksBusinessRows from "../../../shared/texas-checks-business.json";
@@ -123,6 +125,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["credit-contests", {rows:creditContestsRows,evidence:Object.entries(creditContestsEvidence)}],
   ["secured-transactions", {rows:securedTransactionsRows,evidence:Object.entries(securedTransactionsEvidence)}],
   ["checks-business", {rows:checksBusinessRows,evidence:Object.entries(checksBusinessEvidence)}],
   ["fiduciary-property", {rows:fiduciaryPropertyRows,evidence:Object.entries(fiduciaryPropertyEvidence)}],
