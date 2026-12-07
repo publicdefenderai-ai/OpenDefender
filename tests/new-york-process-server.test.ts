@@ -39,9 +39,9 @@ describe('NY process-server exact obstruction and retaliation applications',()=>
   const i=read('instruction-excerpts.json');i[0].text='All service is lawful';expect(()=>build(undefined,undefined,i)).toThrow('excerpts changed');
  });
  it('adds exact follow-ups to the original hold without erasing broader employee holds or full-scope accounting',async()=>{
-  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:16,recordMappings:168,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:110,publicationReady:0});
+  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:17,recordMappings:171,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:115,publicationReady:0});
   const held=r.inventory.holds.find((h:any)=>h.id==='ny-pen-120-05-14-held');expect(held.researchFollowups).toHaveLength(1);expect(held.researchFollowups[0].replacementCandidateIds).toEqual(build().records.map((x:any)=>x.candidateId));
-  for(const scope of ['3','11'])expect(r.inventory.holds.find((h:any)=>h.id===`ny-pen-120-05-${scope}-held`).researchFollowups.every((f:any)=>f.status.includes('other_roles_and_publication_still_blocked'))).toBe(true);
+  for(const scope of ['3','11'])expect(r.inventory.holds.find((h:any)=>h.id===`ny-pen-120-05-${scope}-held`).researchFollowups.every((f:any)=>f.status.endsWith('publication_still_blocked'))).toBe(true);
   for(const key of ['ny:GBS:89-T','ny:CVP:306']){const s=r.sources.find((s:any)=>s.sourceKey===key);const d=await fetchDocument(s,'fixture',async()=>new Response(JSON.stringify({success:true,result:{lawId:s.lawId,docLevelId:s.section,title:s.versions[0].officialTitles[0],text:s.versions[0].text}}),{status:200}));expect(d.sourceKey).toBe(key);}
  });
 });

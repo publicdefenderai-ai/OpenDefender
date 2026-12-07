@@ -25,7 +25,7 @@ export async function loadQualifications(){
 }
 function checkBindings(value,sources){
  if(!value||typeof value!=='object')return;
- if(typeof value.sourceKey==='string'&&/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT|EDN|MHY|SOS|PBG|CVP|GMU|PBS):/.test(value.sourceKey)){
+ if(typeof value.sourceKey==='string'&&/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT|EDN|MHY|SOS|PBG|CVP|GMU|PBS|EXC):/.test(value.sourceKey)){
   const source=sources.find(s=>s.sourceKey===value.sourceKey);
   if(!source)throw Error('Qualification statute missing from comparison');
   if(value.contentSha256){
