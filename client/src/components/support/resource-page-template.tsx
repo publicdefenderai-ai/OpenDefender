@@ -86,7 +86,7 @@ const categoryThemes: Record<string, { accent: string; accentBg: string; accentB
 function SectionHeading({ title }: { title: string }) {
   return (
     <div className="editorial-section-heading flex items-center gap-4 mb-6">
-      <span className="text-xs font-semibold tracking-widest uppercase text-muted-foreground whitespace-nowrap">
+      <span className="min-w-0 whitespace-normal break-words text-xs leading-snug font-semibold tracking-widest uppercase text-muted-foreground">
         {title}
       </span>
       <div className="flex-1 h-px bg-border" />

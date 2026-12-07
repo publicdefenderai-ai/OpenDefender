@@ -638,6 +638,8 @@ The approved `court-logistics-content.html` reference has SHA-256 `dc9d4afadc3c7
 
 The eight preparation actions, court reminder services, research note, four requirement topics, five resource entries, five FAQs, practical tips and related destinations remain available. Previously English-only preparation and resource descriptions have Spanish and Chinese equivalents. The release browser spec follows all three guide links, checks keyboard access to the research note and requirement panels, verifies their text, and measures phone and desktop layouts across the three languages and both themes.
 
+December 6, 2026 closeout: shared support section labels can shrink and wrap, with sufficient line height for the larger page-specific type. This fixes Spanish Court Logistics FAQ/related labels extending beyond narrow containers. The earlier overflow assertion omitted these spans; it now includes them. A release-listed check covers the six routes that render the shared template in all languages/themes at 1280, 375 and 320px, checking both label boxes and their text bounds. Content and links are unchanged.
+
 ### Court Locator
 
 The approved `court-locator-content.html` reference has SHA-256 `93746e7d75704dc0c924cdb11307dd935a54b6bd98f37168032a685bbb3f8920`. The local ZIP search leads the page, followed by the court-notice reminder, results, independently expandable preparation information and related resources. The original live search remains connected. Empty and failed requests have distinct messages in English, Spanish and Chinese.

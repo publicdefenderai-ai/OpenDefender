@@ -61,7 +61,7 @@ for (const language of ["en", "es", "zh"] as const) {
       await expect.poll(() => image.evaluate((img: HTMLImageElement) => img.complete && img.naturalWidth > 0)).toBe(true);
       for (const width of [1280, 320]) {
         await page.setViewportSize({ width, height: 900 });
-        expect(await main.locator("h1,h2,p,a,button,li,summary").evaluateAll(nodes => nodes.filter(node => {
+        expect(await main.locator("h1,h2,p,a,button,li,summary,.editorial-section-heading > span").evaluateAll(nodes => nodes.filter(node => {
           const rect = node.getBoundingClientRect();
           return rect.width && (rect.left < -1 || rect.right > innerWidth + 1);
         }).map(node => node.textContent))).toEqual([]);
