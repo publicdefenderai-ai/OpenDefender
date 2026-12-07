@@ -10,7 +10,7 @@ const federal = [...new Map(manifest.catalogRecords.flatMap(r => r.provisions).f
 const acquired = new Date('2026-12-03T12:00:00.000Z');
 // Synthetic later release: tests do not claim that Public Law 119-150 is published.
 const currentThrough = 'Public Law 119-150 (December 1, 2026)';
-const index = 'Current Release Point Public Law 119-150 All files are current through '+currentThrough+'. 10 - Armed Forces ٭ 119-150 47 - Telecommunications 119-150';
+const index = 'Current Release Point Public Law 119-150 All files are current through '+currentThrough+'. 10 - Armed Forces ٭ 119-150 36 - Patriotic and National Observances, Ceremonies, and Organizations ٭ 119-150 47 - Telecommunications 119-150';
 const release = () => extractOlrcReleaseEvidence(index, acquired);
 function html(p: typeof federal[number], statement = currentThrough) {
  const heading = `§${p.section}. ${p.officialTitle}`;

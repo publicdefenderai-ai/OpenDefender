@@ -1,3 +1,4 @@
+import counterfeitObjects from "./texas-counterfeit-objects.json";
 import fraudInstruments from "./texas-fraud-instruments.json";
 import creditContests from "./texas-credit-contests.json";
 import securedTransactions from "./texas-secured-transactions.json";
@@ -70,6 +71,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...counterfeitObjects,
   ...fraudInstruments,
   ...creditContests,
   ...securedTransactions,

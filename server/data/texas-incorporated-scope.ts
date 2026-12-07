@@ -1,3 +1,4 @@
+import counterfeitRows from "../../shared/texas-counterfeit-objects.json";
 import { and, eq, inArray, or, sql, type SQL } from 'drizzle-orm';
 import { statuteSourceSnapshots, statuteSources, statuteChargeLinks } from '@shared/schema';
 import rows from '../../shared/texas-media-phishing.json';
@@ -6,6 +7,7 @@ import { texasReviewedSourceKey } from '../../shared/texas-incorporated-sources'
 /** Each dependency admits only its independently reviewed consuming family. */
 export const texasFederalConsumerIds = rows.map(row=>row.id);
 export const texasFederalDependencies = [
+ {key:texasReviewedSourceKey({code:"USC36",section:"220506"}),section:"USC36/220506",consumerIds:counterfeitRows.filter(row=>row.code.startsWith("32.23(")).map(row=>row.id)},
  ...['153','230'].map(section=>({key:texasReviewedSourceKey({code:'USC47',section}),section:`USC47/${section}`,consumerIds:texasFederalConsumerIds})),
  ...['1044','1044a','1044b','1044d','801'].map(section=>({key:texasReviewedSourceKey({code:'USC10',section}),section:`USC10/${section}`,consumerIds:fiduciaryRows.filter(row=>row.code==='32.45(b)').map(row=>row.id)})),
 ];

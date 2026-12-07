@@ -101,6 +101,11 @@ describe("Texas enactment identities", () => {
         expect(p.sourceKey).toBe(`tx:incorporated:USC10:${p.section}`);
         continue;
       }
+      if (p.lawId === "USC36") {
+        expect(p.section).toBe("220506");
+        expect(p.sourceKey).toBe("tx:incorporated:USC36:220506");
+        continue;
+      }
       expect(p.sourceKey).toBe(`tx:${p.lawId}:${p.section}`);
       expect(buildTexasSourceKey(p.lawId,p.section)).toBe(p.sourceKey);
       expect(p.metadata.enactment).toBeUndefined();

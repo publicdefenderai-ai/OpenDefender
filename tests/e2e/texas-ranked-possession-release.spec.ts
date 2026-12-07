@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(991);
+  expect(charges).toHaveLength(1010);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -491,3 +491,5 @@ test('Texas fraudulent instruments preserve specific predicates and incorporated
  expect(charges.find(c=>c.id==='tx-pc-37-101-forged-enhanced').maxPenalty).toMatch(/^Second-degree felony/);
  expect(charges.find(c=>c.id==='tx-pc-37-101-false-enhanced').description).toContain('intent to defraud or harm');
 });
+
+test('counterfeit objects, marks and unsigned checks retain their independent legal limits',async({request})=>{const charges=await allTexasCharges(request),rows=JSON.parse(readFileSync('shared/texas-counterfeit-objects.json','utf8'));expect(rows).toHaveLength(19);for(const r of rows)expect(charges.find(c=>c.id===r.id)).toMatchObject({id:r.id,name:r.name,code:r.code,description:r.conduct,maxPenalty:r.penalty,category:r.category});expect(charges.find(c=>c.id==='tx-pc-32-24-receiving').maxPenalty).toContain('former Class A');expect(charges.find(c=>c.id==='tx-pc-32-23-b2-under-100').description).toContain('knows or should have known');});

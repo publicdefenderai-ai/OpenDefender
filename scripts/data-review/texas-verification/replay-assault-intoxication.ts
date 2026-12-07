@@ -1,3 +1,5 @@
+import counterfeitObjectsRows from "../../../shared/texas-counterfeit-objects.json";
+import counterfeitObjectsEvidence from "../output/texas-counterfeit-objects-evidence.json";
 import fraudInstrumentsRows from "../../../shared/texas-fraud-instruments.json";
 import fraudInstrumentsEvidence from "../output/texas-fraud-instruments-evidence.json";
 import creditContestsRows from "../../../shared/texas-credit-contests.json";
@@ -127,6 +129,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["counterfeit-objects", {rows:counterfeitObjectsRows,evidence:Object.entries(counterfeitObjectsEvidence)}],
   ["fraud-instruments", {rows:fraudInstrumentsRows,evidence:Object.entries(fraudInstrumentsEvidence)}],
   ["credit-contests", {rows:creditContestsRows,evidence:Object.entries(creditContestsEvidence)}],
   ["secured-transactions", {rows:securedTransactionsRows,evidence:Object.entries(securedTransactionsEvidence)}],
