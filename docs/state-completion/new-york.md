@@ -1,0 +1,91 @@
+# New York completion ledger
+
+Snapshot: December 7, 2026. Merged base `b02486a9e2c7009922b43933267638a326233d6f`; PR [384](https://github.com/publicdefenderai-ai/OpenDefender/pull/384) at `5063b568fb6fda235035b98ca70b969eea234407` is awaiting review. Its six chronology updates are shown as pending, not merged. Counts are unchanged by that draft.
+
+See the [coordinated plan and forecast](../state-completion-ledger.md). This is a complete queue of identified work groups, not a claim that every statutory offense has already been enumerated. [Detailed evidence/accounting](new-york.json) includes mapped sections, packet counts, historical holds, article navigation and catalog identities.
+
+## Accounting
+
+- 189 research mappings, 18 packets, 13 consequence statements and 117 unique statutory keys. Mappings are applications, not a count of distinct offenses.
+- The mappings touch 28 Penal Law sections in 13 articles. No article is certified complete.
+- The official hierarchy has 49 specific-offense articles, plus 15 general/sentencing and 11 Part 4 articles. Thirty-six specific-offense articles have no mapping in the collector.
+- Thirty-two of 35 historical held rows have research follow-ups. Three contempt alternatives remain unmapped. Neither 35 nor three is the current total of unresolved work.
+- The legacy catalog's 121 identities and title/alias classifications are not substantive clearance. No reviewed replacement package is publication-ready; no current live count was checked here.
+- A bounded section crawl collected 318 distinct section links from 32 article pages and stopped on HTTP 429. Forty-three article pages remain unenumerated in that crawl. These are lower-bound navigation results, not a statewide offense denominator.
+
+## Current prerequisites for researched families
+
+Items below can be combined into family handoffs. They must not be added again as wholly independent research estimates when the same work is assigned in the family queue. The coordinating lane owns API, language and integration; research owns unresolved source/application requirements. Each item closes on retained evidence plus the corresponding independent checks, not on file presence.
+
+| ID | Stage / item | Required completion evidence |
+|---|---|---|
+| NY-P01 | Acquisition: Institutional e/f/g history | Nine contact-ground applications; acquire initial/intervening custody/local-facility/OCFS chains; i/j six-date update is PR 384 pending review, not merged main yet. |
+| NY-P02 | Acquisition: Older medical and officer chronology | Two EMS plus one emergency-department(3) applications; police/peace initial1967, firefighter1968 and first-aid1984 leads need retained primary enactments. Earlier failed routes are access blockers, not repeated research tasks. |
+| NY-P03 | Acquisition/application: Sanitarian qualifications | Four applications: state sanitary-code qualification and NYC title distinction. Proposed November2026 rule is not effective law; obtain operative rules/title authority and applicable dates. |
+| NY-P04 | Acquisition/application: Camp and railroad trespass | Two camp applications need applicable camp definitions/regulations and instruction treatment. One railroad-purpose CJI/statute discrepancy remains. Complete school evidence already supplied. |
+| NY-P05 | Substantive research: Contempt(5)/(6)/(7) | Three unmapped held alternatives, separately retain speech, publication/jury/proceeding and procedural restrictions. |
+| NY-P06 | Application review: Property boundary qualifications | §70.10 duplicate-number deed prior-conviction question remains unsupported; §155.30(9) religious-corporation incorporation and actual ownership/valuation/property classification need applicable support. No fabricated resolution. |
+| NY-P07 | Instruction/history: Existing28-section publication prerequisites | Finish exact per-subdivision CJI/judicial scope and applicable chronology beyond specific supplied chains. No reliable count of remaining distinct source tasks yet; generic per-row requirement lists overcount reused work. |
+| NY-P08 | Acquisition/technical comparison: API comparison | Run existing candidate-only full117-key comparison in approved API-enabled environment; local key unavailable. Four-ID17-key checkpoint is not statewide scope. Differences must return to affected records; equality alone does not clear legal/application checks. |
+| NY-P09 | Copy/language: Family-specific product and translations | Preserve exact role/ground qualifications and dates; ES/ZH marked untranslated research. Existing four-ID preview is only rehearsal. General-guide wording belongs to design lane, avoid duplication. |
+| NY-P10 | Integration: Runtime authority and identity integration | Reconcile exact IDs and citation overlays, source requirements and currentness, selector/search, saved-screen, print/PDF all callers; no silent substitution or narrowing of broad legacy records. |
+| NY-P11 | Isolated verification/approval: Release and production reconciliation | Test frozen integrated candidate, independently review/approve package, then separate exact publication and scoped source/eligibility/data approval with live verification. No current live NY result established here. |
+| NY-P12 | Universe inventory: Fullstate denominator and outside-PEN law | Finish official section classification, identify all charge-creating provisions and subdivisions. VAT, AGR, ECL, TAX, ABC, PBH, NAV and other laws plus NYC/local offenses need explicit scope/accounting; examples are not exhaustive. CPL/COR/FCA often supply procedures/status/consequences, not automatically charge rows. |
+
+## Remaining Penal Law families
+
+These are work groups, not promises of one PR each. Packet allowances are planning judgments based on breadth and dependencies, not measured charge counts. Already retained evidence is reused; a shared rule still needs an independent applicability decision for every consumer. General/sentencing rules from the 15 Part 1/2 articles are a cross-family obligation, including corporate/entity consequences where applicable. They are not considered complete merely because a punishment section has been downloaded.
+
+| ID | Articles | Remaining scope | Additional review-packet allowance |
+|---|---|---|---|
+| NY-F01 | 100, 105, 110, 115 | Solicitation, conspiracy, attempt and facilitation; include correct replacement research for held generic conspiracy and attempted-offense labels. | 2–4 |
+| NY-F02 | 120, 121 | Complete assault, stalking/menacing and strangulation beyond mapped sections; finish specialized-role history and current regulatory qualifications. | 3–5 |
+| NY-F03 | 125 | Homicide and vehicular homicide, degree/predicate distinctions, defenses and sentencing dependencies. | 3–5 |
+| NY-F04 | 130 | Remaining sex offenses plus existing institutional history, instructions, age/consent distinctions and consequence integration. | 5–9 |
+| NY-F05 | 135 | Kidnapping, coercion, unlawful imprisonment, trafficking and related current sections. | 2–4 |
+| NY-F06 | 140, 145, 150 | Complete burglary/trespass/mischief and arson; resolve camp/railroad instruction and property applicability gaps. | 2–4 |
+| NY-F07 | 155, 160, 165 | Complete larceny/robbery/other theft beyond mapped degrees; possession/use/services and deed prior-conviction qualification. | 3–5 |
+| NY-F08 | 156 | Computer offenses, exact authorization/intent/value/system predicates. | 1–2 |
+| NY-F09 | 158, 176, 177, 178, 179, 187 | Welfare, insurance, health-care, medication and mortgage fraud; retirement/repeal/current-applicability inventory before mappings. | 4–7 |
+| NY-F10 | 170, 175, 185, 190 | Forgery, false instruments/statements, creditor and other fraud; identity and card branches. | 4–7 |
+| NY-F11 | 180, 195, 200 | Commercial/public bribery, official misconduct, obstruction and related offenses. | 2–4 |
+| NY-F12 | 205, 210, 215 | Custody/escape, perjury, witness/evidence/judicial-process offenses; explicitly complete contempt(5)-(7). | 3–5 |
+| NY-F13 | 220, 222 | Controlled substances and cannabis, definitions/schedules/weights/age/licensing/current legality; replace inaccurate generic legacy identities only after full review. | 4–8 |
+| NY-F14 | 225 | Gambling and associated definitions, exceptions and enforcement distinctions. | 1–3 |
+| NY-F15 | 230, 235, 263 | Prostitution, obscenity and child sexual performance; constitutional limits and consequences. | 3–6 |
+| NY-F16 | 240, 241, 242, 245, 250 | Public order, rent-regulated tenant harassment, service animals, sensibilities and privacy; speech/privacy qualifications. | 4–7 |
+| NY-F17 | 255, 260 | Marital relationship, children, disabled and vulnerable-person offenses; status/age/defense dependencies. | 2–4 |
+| NY-F18 | 265, 270, 275, 280 | Weapons and public safety, recordings and drones; licensing, federal/state interactions and current judicial limits. | 5–9 |
+| NY-F19 | 400, 405, 410, 415, 420, 450, 460, 470, 480, 485, 500 | Part4 licensing, seizure/forfeiture, enterprise corruption, money laundering, drug forfeiture, terrorism and remaining administrative provisions; classify substantive offenses vs dependencies rather than omit Part4. | 4–7 |
+
+The family allowance totals **57–105** substantive review packets. This includes remaining work in partly covered articles and Part 4; it excludes outside-Penal-Law discovery and operational approval. Product/integration work is tracked in NY-P08–P11. Source/application work in NY-P01–P07 overlaps the applicable families and must not be double-counted.
+
+## Outside-Penal-Law inventory
+
+The [official law directory](https://www.nysenate.gov/legislation/laws) includes consolidated, unconsolidated and Court Act sources. No finite offense denominator has yet been established for these. Every source class stays in the queue; absence from the current catalog is not an exclusion. These groups currently have no defensible finite packet allowance.
+
+| ID | Work group | Discovery boundary |
+|---|---|---|
+| NY-X00 | Complete the statewide law index | Classify every consolidated and unconsolidated law, Court Act, relevant uncodified enactment and incorporated rule for charge-creating provisions, cross-references, civil-only provisions and exclusions. Retain an explicit no-criminal-provision disposition where supported. A keyword search is triage, not proof of completeness. |
+| NY-X01 | Traffic and transport | Vehicle and Traffic, Navigation, Highway, Transportation, Railroad and related laws; include statutory violations and traffic infractions, not only misdemeanors/felonies. |
+| NY-X02 | Alcohol, cannabis, public health and care | Alcoholic Beverage Control, Cannabis, Public Health, Mental Hygiene and Social Services; separate authorized conduct, regulatory rules, civil penalties and criminal provisions. |
+| NY-X03 | Environment, animals and recreation | Environmental Conservation, Agriculture and Markets, Parks and related resource laws and incorporated rules. |
+| NY-X04 | Business, professions, employment and finance | General Business, Education/professions, Labor, Tax, Banking, Insurance, Financial Services, Workers Compensation and associated economic/property laws. |
+| NY-X05 | Elections, public administration and justice | Election, Public Officers, Executive, Judiciary, Correction, Criminal Procedure and Court Acts; distinguish procedures and consequences from separate chargeable offenses. |
+| NY-X06 | Remaining laws and existing local records | All laws not assigned above, unconsolidated/enrolled Acts and authorized rules; individually reconcile the two existing NYC references and other existing local entries. A statewide claim does not establish completeness of every municipality’s ordinances; retain that separate inventory boundary visibly rather than silently excluding existing records. |
+
+## Resolved research that must not be commissioned again
+
+- **Four duplicate-number property holds:** 14 retail/deed mappings and two enacted parts supplied; no need to redo acquisition. §70.10 deed prior-conviction application remains separate.
+- **Eight specialized assault held subdivisions outside (3)/(11):** Public-service, healthcare/confinement and process-server follow-ups supplied. Application/instruction/product prerequisites remain, but these are not eight unmapped subdivisions.
+- **Assault (3)/(11) named role groups:** Medical, civic, transit, utility/sanitation and officer/firefighter research supplied. Older EMS/ED/officer dates and sanitarian applications remain; generic old reason other roles unreviewed is stale.
+- **All 18 institutional contact/ground holds:** 18 independently mapped applications supplied. k chronology merged; PR 384 supplies i/j dates for six existing applications, pending review. e/f/g history remains.
+- **Property ownership, claim of right, stolen-property inference, school/camp instructions, informational copy and 2019 misdemeanor chain:** Research/qualification profiles supplied and collector-integrated. Preserve precise camp/railroad qualifications; do not repeat entire tasks as absent.
+- **Civic/transit/utility initial dates:** Previously acquired enacted chains supplied; do not repeat closed retrievals.
+- **Registration consequence research:** 13 statements supplied and linked; actual application/date/product/language verification still required.
+
+## Source basis and limits
+
+Official [Penal Law hierarchy](https://www.nysenate.gov/legislation/laws/PEN), [specific offenses](https://www.nysenate.gov/legislation/laws/PEN/P3), [consolidated laws](https://www.nysenate.gov/legislation/laws/CONSOLIDATED), [unconsolidated laws](https://www.nysenate.gov/legislation/laws/UNCONSOLIDATED) and [Court Acts](https://www.nysenate.gov/legislation/laws/COURT_ACTS). The hierarchy is a discovery source, not legal clearance. API access is absent locally; use an existing approved environment, never credentials in chat. Do not repeatedly retry an unchanged access failure.
+
+All research, language, product and operational states remain separate. No receipt or production change is made by this ledger.

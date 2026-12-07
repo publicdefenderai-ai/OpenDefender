@@ -1,0 +1,163 @@
+{
+  "windowStart": "2026-12-03T00:00:00Z",
+  "windowEnd": "2026-12-07T10:36:20Z",
+  "method": "PR-title filter: New York or NY:, and Texas. Includes research follow-ups and integration; not equal-sized family units. Open-to-merge is elapsed time, not work hours or reviewer wait.",
+  "states": {
+    "NY": {
+      "count": 12,
+      "medianOpenToMergeHours": 8.3,
+      "prs": [
+        {
+          "number": 381,
+          "title": "New York institutional consent: 18 application prerequisites",
+          "createdAt": "2026-12-07T05:08:15Z",
+          "mergedAt": "2026-12-07T07:12:37Z"
+        },
+        {
+          "number": 377,
+          "title": "NY: bind officer and firefighter application prerequisites",
+          "createdAt": "2026-12-06T06:54:22Z",
+          "mergedAt": "2026-12-07T06:04:27Z"
+        },
+        {
+          "number": 375,
+          "title": "NY: bind utility and sanitation role prerequisites",
+          "createdAt": "2026-12-06T00:06:18Z",
+          "mergedAt": "2026-12-06T06:45:41Z"
+        },
+        {
+          "number": 370,
+          "title": "NY: resolve six transit-role initial commencement gaps",
+          "createdAt": "2026-12-04T22:56:11Z",
+          "mergedAt": "2026-12-05T22:05:52Z"
+        },
+        {
+          "number": 368,
+          "title": "NY: resolve six civic-role initial commencement gaps",
+          "createdAt": "2026-12-04T17:47:24Z",
+          "mergedAt": "2026-12-04T21:34:55Z"
+        },
+        {
+          "number": 361,
+          "title": "NY: bind ten civic-worker assault and appointment applications",
+          "createdAt": "2026-12-03T20:58:06Z",
+          "mergedAt": "2026-12-04T21:34:46Z"
+        },
+        {
+          "number": 359,
+          "title": "NY: bind fourteen transit assault role applications and chronology",
+          "createdAt": "2026-12-03T19:42:50Z",
+          "mergedAt": "2026-12-03T21:22:48Z"
+        },
+        {
+          "number": 358,
+          "title": "Bind New York medical and public-health worker assault research",
+          "createdAt": "2026-12-03T17:03:23Z",
+          "mergedAt": "2026-12-03T20:52:27Z"
+        },
+        {
+          "number": 355,
+          "title": "Bind New York process-server assault research and commencement chain",
+          "createdAt": "2026-12-03T16:14:51Z",
+          "mergedAt": "2026-12-03T19:35:19Z"
+        },
+        {
+          "number": 352,
+          "title": "Bind New York social-services and NYCHA assault research alternatives",
+          "createdAt": "2026-12-03T06:05:54Z",
+          "mergedAt": "2026-12-03T16:08:31Z"
+        },
+        {
+          "number": 351,
+          "title": "Bind three New York healthcare-assault research applications",
+          "createdAt": "2026-12-02T18:07:52Z",
+          "mergedAt": "2026-12-03T07:17:11Z"
+        },
+        {
+          "number": 347,
+          "title": "Assemble withheld New York property presentation preview",
+          "createdAt": "2026-12-02T16:29:31Z",
+          "mergedAt": "2026-12-03T06:00:13Z"
+        }
+      ]
+    },
+    "TX": {
+      "count": 12,
+      "medianOpenToMergeHours": 5.4,
+      "prs": [
+        {
+          "number": 380,
+          "title": "Texas counterfeit objects, marks and unsigned checks: 19 choices",
+          "createdAt": "2026-12-07T05:08:07Z",
+          "mergedAt": "2026-12-07T07:12:23Z"
+        },
+        {
+          "number": 379,
+          "title": "Texas fraudulent process, liens and financing records: 18 choices",
+          "createdAt": "2026-12-06T06:59:46Z",
+          "mergedAt": "2026-12-07T06:04:55Z"
+        },
+        {
+          "number": 374,
+          "title": "Add Texas credit appraisal and contest fraud choices",
+          "createdAt": "2026-12-06T00:04:46Z",
+          "mergedAt": "2026-12-06T06:45:24Z"
+        },
+        {
+          "number": 371,
+          "title": "Add 41 Texas secured-property and credit-card transaction scopes",
+          "createdAt": "2026-12-04T23:01:18Z",
+          "mergedAt": "2026-12-05T22:06:09Z"
+        },
+        {
+          "number": 369,
+          "title": "Texas bad checks and deceptive business: 22 scopes",
+          "createdAt": "2026-12-04T17:55:18Z",
+          "mergedAt": "2026-12-04T21:35:12Z"
+        },
+        {
+          "number": 363,
+          "title": "Texas commercial bribery and fiduciary property: 15 scopes",
+          "createdAt": "2026-12-03T21:13:43Z",
+          "mergedAt": "2026-12-03T23:32:38Z"
+        },
+        {
+          "number": 360,
+          "title": "Bind Texas media/phishing offenses to exact enacted and federal sources",
+          "createdAt": "2026-12-03T20:00:50Z",
+          "mergedAt": "2026-12-03T23:30:50Z"
+        },
+        {
+          "number": 357,
+          "title": "Texas real-property instruments and unauthorized transactions",
+          "createdAt": "2026-12-03T16:47:05Z",
+          "mergedAt": "2026-12-03T20:52:03Z"
+        },
+        {
+          "number": 356,
+          "title": "Texas gift-card enactment: 16 subdivision-bound choices",
+          "createdAt": "2026-12-03T16:16:06Z",
+          "mergedAt": "2026-12-03T19:35:34Z"
+        },
+        {
+          "number": 353,
+          "title": "Texas document execution and writing impairment: 25 supported choices",
+          "createdAt": "2026-12-03T06:12:11Z",
+          "mergedAt": "2026-12-03T16:08:39Z"
+        },
+        {
+          "number": 350,
+          "title": "Review Texas exploitation and elderly financial-abuse family",
+          "createdAt": "2026-12-02T18:04:20Z",
+          "mergedAt": "2026-12-03T07:17:05Z"
+        },
+        {
+          "number": 348,
+          "title": "Review Texas mail-receptacle key ordinary and repeat scopes",
+          "createdAt": "2026-12-02T16:32:14Z",
+          "mergedAt": "2026-12-03T06:00:19Z"
+        }
+      ]
+    }
+  }
+}

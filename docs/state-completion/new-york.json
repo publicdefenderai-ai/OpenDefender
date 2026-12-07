@@ -1,0 +1,2677 @@
+{
+  "preparedAt": "2026-12-07T20:09:41.815617+00:00",
+  "researchHead": "5063b568fb6fda235035b98ca70b969eea234407",
+  "mergedBase": "b02486a9e2c7009922b43933267638a326233d6f",
+  "pendingPR384": "Six chronology changes only; all counts same on base",
+  "counts": {
+    "packets": 18,
+    "recordMappings": 189,
+    "consequenceStatements": 13,
+    "heldApplications": 35,
+    "uniqueStatuteKeys": 117,
+    "retainedTextVersions": 117,
+    "conflictingKeys": 0,
+    "publicationReady": 0,
+    "dependencyProfiles": 1,
+    "qualificationProfiles": 5
+  },
+  "mappedSections": [
+    "120.00",
+    "120.05",
+    "120.10",
+    "120.14",
+    "121.11",
+    "121.12",
+    "130.20",
+    "140.05",
+    "140.10",
+    "140.15",
+    "140.20",
+    "140.25",
+    "140.30",
+    "145.00",
+    "145.05",
+    "155.25",
+    "155.30",
+    "155.35",
+    "155.40",
+    "160.05",
+    "160.10",
+    "160.15",
+    "165.40",
+    "170.20",
+    "195.05",
+    "205.30",
+    "215.50",
+    "240.26"
+  ],
+  "mappedArticles": [
+    120,
+    121,
+    130,
+    140,
+    145,
+    155,
+    160,
+    165,
+    170,
+    195,
+    205,
+    215,
+    240
+  ],
+  "packetMappingCounts": {
+    "new-york-assault-injury": 18,
+    "new-york-burglary-robbery": 19,
+    "new-york-civic-workers": 10,
+    "new-york-first-pass": 4,
+    "new-york-healthcare-assault": 3,
+    "new-york-institutional-consent": 18,
+    "new-york-medical-public-workers": 13,
+    "new-york-officer-firefighter": 3,
+    "new-york-person-order": 11,
+    "new-york-process-server": 2,
+    "new-york-property-degrees": 20,
+    "new-york-property-holds": 14,
+    "new-york-public-service-assault": 6,
+    "new-york-sex-forgery": 19,
+    "new-york-transit-workers": 14,
+    "new-york-trespass-order": 10,
+    "new-york-utility-sanitation": 5
+  },
+  "historicalHoldAccounting": {
+    "recorded": 35,
+    "withResearchFollowup": 32,
+    "withoutFollowup": 3,
+    "withoutFollowupIds": [
+      "ny-pen-215-50-5-held",
+      "ny-pen-215-50-6-held",
+      "ny-pen-215-50-7-held"
+    ],
+    "warning": "Neither35 nor3 is current unresolved-work total; specific residual prerequisites and fullstate gaps remain."
+  },
+  "officialUniverse": {
+    "articles": 75,
+    "part3Articles": 49,
+    "generalAndSentencingArticles": 15,
+    "part4Articles": 11,
+    "part3ArticlesWithSomeMapping": 13,
+    "part3ArticlesWithoutMapping": [
+      100,
+      105,
+      110,
+      115,
+      125,
+      135,
+      150,
+      156,
+      158,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      185,
+      187,
+      190,
+      200,
+      210,
+      220,
+      222,
+      225,
+      230,
+      235,
+      241,
+      242,
+      245,
+      250,
+      255,
+      260,
+      263,
+      265,
+      270,
+      275,
+      280
+    ],
+    "completeSectionCount": null,
+    "partialDistinctSectionLinks": 318,
+    "successfulArticlePages": 32,
+    "failedArticlePages": 43,
+    "limitation": "Stopped on HTTP429 without retry. Article inventory is navigation, not an offense count; no comprehensive percentage computed.",
+    "sources": [
+      "https://www.nysenate.gov/legislation/laws/PEN",
+      "https://www.nysenate.gov/legislation/laws/PEN/P3",
+      "https://www.nysenate.gov/legislation/laws/VAT",
+      "https://www.nysenate.gov/legislation/laws/CONSOLIDATED",
+      "https://www.nysenate.gov/legislation/laws/UNCONSOLIDATED",
+      "https://www.nysenate.gov/legislation/laws/COURT_ACTS"
+    ],
+    "articleRows": [
+      {
+        "articleKey": "P1TAA1",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TAA1",
+        "sections": [
+          "1.00",
+          "1.05"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P1TAA10",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TAA10",
+        "sections": [
+          "10.00"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P1TAA5",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TAA5",
+        "sections": [
+          "5.00",
+          "5.05",
+          "5.10"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P1TBA15",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TBA15",
+        "sections": [
+          "15.00",
+          "15.05",
+          "15.10",
+          "15.15",
+          "15.20",
+          "15.25"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P1TBA20",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TBA20",
+        "sections": [
+          "20.00",
+          "20.05",
+          "20.10",
+          "20.15",
+          "20.20",
+          "20.25"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P1TCA25",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TCA25",
+        "sections": [
+          "25.00"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P1TCA30",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TCA30",
+        "sections": [
+          "30.00"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P1TCA35",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TCA35",
+        "sections": [
+          "35.00",
+          "35.05",
+          "35.10",
+          "35.15",
+          "35.20",
+          "35.25",
+          "35.27",
+          "35.30"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P1TCA40",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P1TCA40",
+        "sections": [
+          "40.00",
+          "40.05",
+          "40.10",
+          "40.15"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P2TEA55",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P2TEA55",
+        "sections": [
+          "55.00",
+          "55.05",
+          "55.10"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P2TEA60",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P2TEA60",
+        "sections": [
+          "60.00",
+          "60.01",
+          "60.02",
+          "60.04",
+          "60.05",
+          "60.06",
+          "60.07",
+          "60.08",
+          "60.09",
+          "60.10",
+          "60.10-A",
+          "60.11",
+          "60.11-A",
+          "60.12",
+          "60.13",
+          "60.20",
+          "60.21",
+          "60.25",
+          "60.27",
+          "60.28",
+          "60.29",
+          "60.30",
+          "60.35",
+          "60.36",
+          "60.37"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P2TEA65",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P2TEA65",
+        "sections": [
+          "65.00",
+          "65.05",
+          "65.10",
+          "65.15",
+          "65.20"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P2TEA70",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P2TEA70",
+        "sections": [
+          "70.00",
+          "70.02",
+          "70.04",
+          "70.05",
+          "70.06",
+          "70.07",
+          "70.08",
+          "70.10",
+          "70.15",
+          "70.20",
+          "70.25",
+          "70.30",
+          "70.35",
+          "70.40",
+          "70.45",
+          "70.70",
+          "70.71",
+          "70.80",
+          "70.85"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P2TEA80",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P2TEA80",
+        "sections": [
+          "80.00",
+          "80.05",
+          "80.10",
+          "80.15"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P2TEA85",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P2TEA85",
+        "sections": [
+          "85.00",
+          "85.05",
+          "85.10",
+          "85.15"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TGA100",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TGA100",
+        "sections": [
+          "100.00",
+          "100.05",
+          "100.08",
+          "100.10",
+          "100.13",
+          "100.15",
+          "100.20"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TGA105",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TGA105",
+        "sections": [
+          "105.00",
+          "105.05",
+          "105.10",
+          "105.13",
+          "105.15",
+          "105.17",
+          "105.20",
+          "105.25",
+          "105.30",
+          "105.35"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TGA110",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TGA110",
+        "sections": [
+          "110.00",
+          "110.05",
+          "110.10"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TGA115",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TGA115",
+        "sections": [
+          "115.00",
+          "115.01",
+          "115.05",
+          "115.08",
+          "115.10",
+          "115.15",
+          "115.20"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3THA120",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3THA120",
+        "sections": [
+          "120.00",
+          "120.01",
+          "120.02",
+          "120.03",
+          "120.04",
+          "120.04-A",
+          "120.05",
+          "120.06",
+          "120.07",
+          "120.08",
+          "120.09",
+          "120.09-A",
+          "120.10",
+          "120.11",
+          "120.12",
+          "120.13",
+          "120.14",
+          "120.15",
+          "120.16",
+          "120.17",
+          "120.18",
+          "120.19",
+          "120.20",
+          "120.25",
+          "120.30",
+          "120.35",
+          "120.40",
+          "120.45",
+          "120.50",
+          "120.55",
+          "120.60",
+          "120.70"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3THA121",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3THA121",
+        "sections": [
+          "121.11",
+          "121.12",
+          "121.13",
+          "121.13-A",
+          "121.14"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3THA125",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3THA125",
+        "sections": [
+          "125.00",
+          "125.05",
+          "125.10",
+          "125.11",
+          "125.12",
+          "125.13",
+          "125.14",
+          "125.15",
+          "125.20",
+          "125.21",
+          "125.22",
+          "125.25",
+          "125.26",
+          "125.27"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3THA130",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3THA130",
+        "sections": [
+          "130.00",
+          "130.05",
+          "130.10",
+          "130.16",
+          "130.20",
+          "130.25",
+          "130.30",
+          "130.35",
+          "130.52",
+          "130.53",
+          "130.55",
+          "130.60",
+          "130.65",
+          "130.65-A",
+          "130.66",
+          "130.67",
+          "130.70",
+          "130.75",
+          "130.80",
+          "130.85",
+          "130.90",
+          "130.91",
+          "130.92",
+          "130.95",
+          "130.96"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3THA135",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3THA135",
+        "sections": [
+          "135.00",
+          "135.05",
+          "135.10",
+          "135.15",
+          "135.20",
+          "135.25",
+          "135.30",
+          "135.35",
+          "135.36",
+          "135.37",
+          "135.45",
+          "135.50",
+          "135.55",
+          "135.60",
+          "135.61",
+          "135.65",
+          "135.70",
+          "135.75"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TIA140",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TIA140",
+        "sections": [
+          "140.00",
+          "140.05",
+          "140.10",
+          "140.15",
+          "140.17",
+          "140.20",
+          "140.25",
+          "140.30",
+          "140.35",
+          "140.40"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TIA145",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TIA145",
+        "sections": [
+          "145.00",
+          "145.05",
+          "145.10",
+          "145.12",
+          "145.13",
+          "145.14",
+          "145.15",
+          "145.20",
+          "145.22",
+          "145.23",
+          "145.25",
+          "145.26",
+          "145.27",
+          "145.30",
+          "145.35",
+          "145.40",
+          "145.45",
+          "145.50",
+          "145.60",
+          "145.65",
+          "145.70"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TIA150",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TIA150",
+        "sections": [
+          "150.00",
+          "150.01",
+          "150.05",
+          "150.10",
+          "150.15",
+          "150.20"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TJA155",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TJA155",
+        "sections": [
+          "155.00",
+          "155.05",
+          "155.10",
+          "155.15",
+          "155.20",
+          "155.25",
+          "155.30",
+          "155.35",
+          "155.40",
+          "155.42",
+          "155.43",
+          "155.45"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TJA156",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TJA156",
+        "sections": [
+          "156.00",
+          "156.05",
+          "156.10",
+          "156.20",
+          "156.25",
+          "156.26",
+          "156.27",
+          "156.29",
+          "156.30",
+          "156.35",
+          "156.40",
+          "156.50"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TJA158",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TJA158",
+        "sections": [
+          "158.00",
+          "158.05",
+          "158.10",
+          "158.15",
+          "158.20",
+          "158.25",
+          "158.30",
+          "158.35",
+          "158.40",
+          "158.45",
+          "158.50"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TJA160",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TJA160",
+        "sections": [
+          "160.00",
+          "160.05",
+          "160.10",
+          "160.15"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TJA165",
+        "title": "NYS Open Legislation | NYSenate.gov",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TJA165",
+        "sections": [
+          "165.00",
+          "165.05",
+          "165.06",
+          "165.07",
+          "165.08",
+          "165.09",
+          "165.10",
+          "165.11",
+          "165.15",
+          "165.16",
+          "165.17",
+          "165.20",
+          "165.25",
+          "165.30",
+          "165.35",
+          "165.40",
+          "165.45",
+          "165.50",
+          "165.52",
+          "165.54",
+          "165.55",
+          "165.60",
+          "165.65",
+          "165.66",
+          "165.70",
+          "165.71",
+          "165.72",
+          "165.73",
+          "165.74"
+        ],
+        "error": null
+      },
+      {
+        "articleKey": "P3TKA170",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA170",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA175",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA175",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA176",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA176",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA177",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA177",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA178",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA178",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA179",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA179",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA180",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA180",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA185",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA185",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA187",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA187",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TKA190",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TKA190",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TLA195",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TLA195",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TLA200",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TLA200",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TLA205",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TLA205",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TLA210",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TLA210",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TLA215",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TLA215",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TMA220",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TMA220",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TMA222",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TMA222",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TMA225",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TMA225",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TMA230",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TMA230",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TMA235",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TMA235",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TNA240",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TNA240",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TNA241",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TNA241",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TNA242",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TNA242",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TNA245",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TNA245",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TNA250",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TNA250",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TOA255",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TOA255",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TOA260",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TOA260",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TOA263",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TOA263",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TPA265",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TPA265",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TPA270",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TPA270",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TPA275",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TPA275",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P3TPA280",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TPA280",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TWA400",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TWA400",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TWA405",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TWA405",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TWA410",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TWA410",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TWA415",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TWA415",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TWA420",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TWA420",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TWA450",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TWA450",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TXA460",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TXA460",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TXA470",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TXA470",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TXA480",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TXA480",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TYA485",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TYA485",
+        "sections": [],
+        "error": "CalledProcessError"
+      },
+      {
+        "articleKey": "P4TZA500",
+        "title": "",
+        "url": "https://www.nysenate.gov/legislation/laws/PEN/P4TZA500",
+        "sections": [],
+        "error": "CalledProcessError"
+      }
+    ]
+  },
+  "catalog": {
+    "rawRows": 121,
+    "rawUniqueCodeStrings": 111,
+    "rawCategories": {
+      "felony": 68,
+      "misdemeanor": 48,
+      "infraction": 5
+    },
+    "manifestDispositions": {
+      "retain": 33,
+      "exact_alias_rename": 58,
+      "require_exact_reselection": 30
+    },
+    "exactCodeMatchesToMappedSections": 20,
+    "warning": "Exact section-code overlap is only a triage aid, not a validated identity mapping or percentage complete. Manifest API/title disposition is not substantive legal approval. No live count asserted.",
+    "rows": [
+      {
+        "id": "ny-murder-in-the-first-degree",
+        "name": "Murder in the First Degree",
+        "code": "125.27",
+        "category": "felony"
+      },
+      {
+        "id": "ny-murder-in-the-second-degree",
+        "name": "Murder in the Second Degree",
+        "code": "125.25",
+        "category": "felony"
+      },
+      {
+        "id": "ny-voluntary-manslaughter",
+        "name": "Voluntary Manslaughter",
+        "code": "125.20",
+        "category": "felony"
+      },
+      {
+        "id": "ny-involuntary-manslaughter",
+        "name": "Involuntary Manslaughter",
+        "code": "125.15",
+        "category": "felony"
+      },
+      {
+        "id": "ny-criminally-negligent-homicide",
+        "name": "Criminally Negligent Homicide",
+        "code": "125.10",
+        "category": "felony"
+      },
+      {
+        "id": "ny-vehicular-homicide",
+        "name": "Vehicular Homicide",
+        "code": "125.12",
+        "category": "felony"
+      },
+      {
+        "id": "ny-felony-murder",
+        "name": "Felony Murder",
+        "code": "125.25",
+        "category": "felony"
+      },
+      {
+        "id": "ny-assault-in-the-first-degree",
+        "name": "Assault in the First Degree",
+        "code": "120.10",
+        "category": "felony"
+      },
+      {
+        "id": "ny-assault-in-the-second-degree",
+        "name": "Assault in the Second Degree",
+        "code": "120.05",
+        "category": "felony"
+      },
+      {
+        "id": "ny-assault-in-the-third-degree",
+        "name": "Assault in the Third Degree",
+        "code": "120.00",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-aggravated-assault",
+        "name": "Aggravated Assault",
+        "code": "120.11",
+        "category": "felony"
+      },
+      {
+        "id": "ny-assault-with-deadly-weapon",
+        "name": "Assault with Deadly Weapon",
+        "code": "120.10",
+        "category": "felony"
+      },
+      {
+        "id": "ny-assault-on-peace-officer",
+        "name": "Assault on Peace Officer",
+        "code": "120.08",
+        "category": "felony"
+      },
+      {
+        "id": "ny-menacing",
+        "name": "Menacing",
+        "code": "120.15",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-rape-in-the-first-degree",
+        "name": "Rape in the First Degree",
+        "code": "130.35",
+        "category": "felony"
+      },
+      {
+        "id": "ny-rape-in-the-second-degree",
+        "name": "Rape in the Second Degree",
+        "code": "130.30",
+        "category": "felony"
+      },
+      {
+        "id": "ny-sexual-assault-in-the-third-degree",
+        "name": "Rape in the Third Degree",
+        "code": "130.25",
+        "category": "felony"
+      },
+      {
+        "id": "ny-child-sexual-abuse",
+        "name": "Child Sexual Abuse",
+        "code": "130.65",
+        "category": "felony"
+      },
+      {
+        "id": "ny-sexual-exploitation-of-minor",
+        "name": "Sexual Exploitation of Minor",
+        "code": "263.15",
+        "category": "felony"
+      },
+      {
+        "id": "ny-grand-theft-in-the-first-degree",
+        "name": "Grand Theft in the First Degree",
+        "code": "155.42",
+        "category": "felony"
+      },
+      {
+        "id": "ny-grand-theft-in-the-second-degree",
+        "name": "Grand Theft in the Second Degree",
+        "code": "155.40",
+        "category": "felony"
+      },
+      {
+        "id": "ny-theft-by-receiving",
+        "name": "Theft by Receiving",
+        "code": "165.50",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-identity-theft",
+        "name": "Identity Theft",
+        "code": "190.78",
+        "category": "felony"
+      },
+      {
+        "id": "ny-credit-card-fraud",
+        "name": "Credit Card Fraud",
+        "code": "190.80",
+        "category": "felony"
+      },
+      {
+        "id": "ny-embezzlement",
+        "name": "Embezzlement",
+        "code": "155.05",
+        "category": "felony"
+      },
+      {
+        "id": "ny-burglary-in-the-first-degree",
+        "name": "Burglary in the First Degree",
+        "code": "140.30",
+        "category": "felony"
+      },
+      {
+        "id": "ny-burglary-in-the-second-degree",
+        "name": "Burglary in the Second Degree",
+        "code": "140.25",
+        "category": "felony"
+      },
+      {
+        "id": "ny-burglary-in-the-third-degree",
+        "name": "Burglary in the Third Degree",
+        "code": "140.20",
+        "category": "felony"
+      },
+      {
+        "id": "ny-auto-burglary",
+        "name": "Auto Burglary",
+        "code": "140.15",
+        "category": "felony"
+      },
+      {
+        "id": "ny-robbery-in-the-first-degree",
+        "name": "Robbery in the First Degree",
+        "code": "160.15",
+        "category": "felony"
+      },
+      {
+        "id": "ny-robbery-in-the-second-degree",
+        "name": "Robbery in the Second Degree",
+        "code": "160.10",
+        "category": "felony"
+      },
+      {
+        "id": "ny-robbery-in-the-third-degree",
+        "name": "Robbery in the Third Degree",
+        "code": "160.05",
+        "category": "felony"
+      },
+      {
+        "id": "ny-bank-robbery",
+        "name": "Bank Robbery",
+        "code": "367.72",
+        "category": "felony"
+      },
+      {
+        "id": "ny-possession-of-controlled-substance",
+        "name": "Criminal Possession of a Controlled Substance in the Seventh Degree",
+        "code": "220.03",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-possession-of-controlled-substance-fifth-degree",
+        "name": "Criminal Possession of a Controlled Substance in the Fifth Degree",
+        "code": "220.06",
+        "category": "felony"
+      },
+      {
+        "id": "ny-possession-of-controlled-substance-fourth-degree",
+        "name": "Criminal Possession of a Controlled Substance in the Fourth Degree",
+        "code": "220.09",
+        "category": "felony"
+      },
+      {
+        "id": "ny-possession-of-controlled-substance-third-degree",
+        "name": "Criminal Possession of a Controlled Substance in the Third Degree",
+        "code": "220.16",
+        "category": "felony"
+      },
+      {
+        "id": "ny-possession-of-controlled-substance-second-degree",
+        "name": "Criminal Possession of a Controlled Substance in the Second Degree",
+        "code": "220.18",
+        "category": "felony"
+      },
+      {
+        "id": "ny-possession-of-controlled-substance-first-degree",
+        "name": "Criminal Possession of a Controlled Substance in the First Degree",
+        "code": "220.21",
+        "category": "felony"
+      },
+      {
+        "id": "ny-criminal-sale-of-controlled-substance-fifth-degree",
+        "name": "Criminal Sale of a Controlled Substance in the Fifth Degree",
+        "code": "220.31",
+        "category": "felony"
+      },
+      {
+        "id": "ny-unlawful-manufacture-of-methamphetamine-third-degree",
+        "name": "Unlawful Manufacture of Methamphetamine in the Third Degree",
+        "code": "220.73",
+        "category": "felony"
+      },
+      {
+        "id": "ny-operating-as-major-trafficker",
+        "name": "Operating as a Major Trafficker",
+        "code": "220.77",
+        "category": "felony"
+      },
+      {
+        "id": "ny-criminally-using-drug-paraphernalia-second-degree",
+        "name": "Criminally Using Drug Paraphernalia in the Second Degree",
+        "code": "220.50",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-criminal-nuisance-first-degree",
+        "name": "Criminal Nuisance in the First Degree",
+        "code": "240.46",
+        "category": "felony"
+      },
+      {
+        "id": "ny-unlawful-carrying-of-weapon",
+        "name": "Unlawful Carrying of Weapon",
+        "code": "265.01",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-felon-in-possession-of-firearm",
+        "name": "Felon in Possession of Firearm",
+        "code": "265.01",
+        "category": "felony"
+      },
+      {
+        "id": "ny-discharge-of-firearm-in-city",
+        "name": "Discharge of Firearm in City",
+        "code": "265.35",
+        "category": "felony"
+      },
+      {
+        "id": "ny-possession-of-prohibited-weapon",
+        "name": "Possession of Prohibited Weapon",
+        "code": "265.01",
+        "category": "felony"
+      },
+      {
+        "id": "ny-wire-fraud",
+        "name": "Wire Fraud",
+        "code": "346.12",
+        "category": "felony"
+      },
+      {
+        "id": "ny-mail-fraud",
+        "name": "Mail Fraud",
+        "code": "235.45",
+        "category": "felony"
+      },
+      {
+        "id": "ny-check-fraud",
+        "name": "Check Fraud",
+        "code": "190.05",
+        "category": "felony"
+      },
+      {
+        "id": "ny-insurance-fraud",
+        "name": "Insurance Fraud",
+        "code": "176.15",
+        "category": "felony"
+      },
+      {
+        "id": "ny-tax-fraud",
+        "name": "Tax Fraud",
+        "code": "1801",
+        "category": "felony"
+      },
+      {
+        "id": "ny-forgery",
+        "name": "Forgery",
+        "code": "170.05",
+        "category": "felony"
+      },
+      {
+        "id": "ny-computer-fraud",
+        "name": "Computer Fraud",
+        "code": "156.05",
+        "category": "felony"
+      },
+      {
+        "id": "ny-disorderly-conduct",
+        "name": "Disorderly Conduct",
+        "code": "240.20",
+        "category": "infraction"
+      },
+      {
+        "id": "ny-public-intoxication",
+        "name": "Appearing in Public Under the Influence",
+        "code": "240.40",
+        "category": "infraction"
+      },
+      {
+        "id": "ny-trespassing",
+        "name": "Trespassing",
+        "code": "140.05",
+        "category": "infraction"
+      },
+      {
+        "id": "ny-vandalism",
+        "name": "Vandalism",
+        "code": "145.00",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-loitering",
+        "name": "Loitering",
+        "code": "240.35",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-dui-first-offense",
+        "name": "DUI First Offense",
+        "code": "1192",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-dui-second-offense",
+        "name": "DUI Second Offense",
+        "code": "1192",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-dui-third-offense",
+        "name": "DUI Third Offense",
+        "code": "1192",
+        "category": "felony"
+      },
+      {
+        "id": "ny-reckless-driving",
+        "name": "Reckless Driving",
+        "code": "1212",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-hit-and-run",
+        "name": "Hit and Run",
+        "code": "600",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-theft-of-services",
+        "name": "Theft of Services (Fare Evasion)",
+        "code": "165.15",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-petit-larceny",
+        "name": "Petit Larceny",
+        "code": "155.25",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-aggravated-unlicensed-operation",
+        "name": "Aggravated Unlicensed Operation of a Motor Vehicle",
+        "code": "511",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-criminal-contempt",
+        "name": "Criminal Contempt",
+        "code": "215.50",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-criminal-possession-of-stolen-property",
+        "name": "Criminal Possession of Stolen Property",
+        "code": "165.40",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-harassment",
+        "name": "Harassment",
+        "code": "240.26",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-turnstile-jumping",
+        "name": "Turnstile Jumping (Transit Fraud)",
+        "code": "165.15",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-open-container",
+        "name": "Open Container Violation",
+        "code": "1227",
+        "category": "infraction"
+      },
+      {
+        "id": "ny-failure-to-appear",
+        "name": "Failure to Appear",
+        "code": "215.59",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-probation-violation",
+        "name": "Probation Violation",
+        "code": "410.70",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-resisting-arrest",
+        "name": "Resisting Arrest / Obstruction",
+        "code": "205.30",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-protective-order-violation",
+        "name": "Violation of Protective Order",
+        "code": "215.51",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-open-container-violation",
+        "name": "Open Container Violation",
+        "code": "1227-a",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-minor-in-possession",
+        "name": "Minor in Possession of Alcohol",
+        "code": "65-c",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-false-info-to-police",
+        "name": "Providing False Information to Police",
+        "code": "240.50",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-harassment-stalking",
+        "name": "Harassment / Stalking",
+        "code": "120.45",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-contempt-of-court",
+        "name": "Contempt of Court",
+        "code": "750",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-solicitation",
+        "name": "Solicitation / Prostitution",
+        "code": "230.00",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-driving-without-insurance",
+        "name": "Driving Without Insurance",
+        "code": "319",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-expired-registration",
+        "name": "Driving with Expired Registration",
+        "code": "401",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-expired-inspection",
+        "name": "Driving with Expired/No Inspection",
+        "code": "306",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-failure-to-pay-child-support",
+        "name": "Criminal Nonsupport / Failure to Pay Child Support",
+        "code": "260.05",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-noise-violation",
+        "name": "Noise Violation / Disturbing the Peace by Noise",
+        "code": "240.20",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-indecent-exposure",
+        "name": "Indecent Exposure / Public Urination",
+        "code": "245.01",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-fake-id",
+        "name": "Possession of Fake/Fraudulent ID",
+        "code": "170.25",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-animal-at-large",
+        "name": "Animal at Large / Leash Law Violation",
+        "code": "121",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-animal-cruelty-misdemeanor",
+        "name": "Animal Cruelty (Misdemeanor)",
+        "code": "353",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-illegal-camping",
+        "name": "Illegal Camping / Sleeping in Public",
+        "code": "240.37",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-panhandling",
+        "name": "Panhandling / Aggressive Solicitation",
+        "code": "240.35",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-curfew-violation",
+        "name": "Curfew Violation",
+        "code": "722",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-trespass-after-warning",
+        "name": "Trespass After Warning / Return After Ban",
+        "code": "140.10",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-defective-vehicle-equipment",
+        "name": "Defective Vehicle Equipment / Broken Taillight",
+        "code": "375",
+        "category": "infraction"
+      },
+      {
+        "id": "ny-truancy",
+        "name": "Truancy / Chronic Absenteeism",
+        "code": "3212",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-littering",
+        "name": "Littering / Illegal Dumping",
+        "code": "71-2505",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-illegal-fireworks",
+        "name": "Illegal Discharge of Fireworks",
+        "code": "405",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-alcohol-in-park",
+        "name": "Possession of Alcohol in Park / Prohibited Area",
+        "code": "10-125",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-hunting-fishing-no-license",
+        "name": "Fishing / Hunting Without a License",
+        "code": "71-0925",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-criminal-attempt",
+        "name": "Criminal Attempt",
+        "code": "MPC § 5.01 / NY attempt statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-conspiracy",
+        "name": "Criminal Conspiracy",
+        "code": "MPC § 5.03 / NY conspiracy statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-aiding-and-abetting",
+        "name": "Aiding and Abetting / Accomplice Liability",
+        "code": "MPC § 2.06 / NY accomplice statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-accessory-after-the-fact",
+        "name": "Accessory After the Fact",
+        "code": "MPC § 2.07 / NY accessory statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-attempted-murder",
+        "name": "Attempted Murder",
+        "code": "NY attempted murder statute / MPC § 5.01",
+        "category": "felony"
+      },
+      {
+        "id": "ny-attempted-robbery",
+        "name": "Attempted Robbery",
+        "code": "NY attempted robbery statute / MPC § 5.01",
+        "category": "felony"
+      },
+      {
+        "id": "ny-attempted-sexual-assault",
+        "name": "Attempted Sexual Assault",
+        "code": "NY attempted sexual assault statute / MPC § 5.01",
+        "category": "felony"
+      },
+      {
+        "id": "ny-criminal-solicitation",
+        "name": "Criminal Solicitation",
+        "code": "MPC § 5.02 / NY solicitation statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-gang-enhancement",
+        "name": "Criminal Street Gang Enhancement",
+        "code": "NY gang enhancement statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-hate-crime-enhancement",
+        "name": "Hate Crime Enhancement",
+        "code": "NY hate crime statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-recidivist-enhancement",
+        "name": "Prior Felony / Recidivist Sentencing Enhancement",
+        "code": "NY habitual offender / recidivist statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-firearm-in-felony-enhancement",
+        "name": "Use of a Firearm in Commission of a Felony",
+        "code": "NY firearm enhancement statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-criminal-sale-of-controlled-substance-near-school-grounds",
+        "name": "Criminal Sale of a Controlled Substance in or Near School Grounds",
+        "code": "220.44",
+        "category": "felony"
+      },
+      {
+        "id": "ny-rico-organized-crime",
+        "name": "RICO / Organized Crime (Racketeering)",
+        "code": "NY organized crime / racketeering statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-money-laundering",
+        "name": "Money Laundering",
+        "code": "NY money laundering statute",
+        "category": "felony"
+      },
+      {
+        "id": "ny-juvenile-delinquency-felony",
+        "name": "Juvenile Delinquency Adjudication (Felony-Level Act)",
+        "code": "FCA §301.2",
+        "category": "felony"
+      },
+      {
+        "id": "ny-juvenile-delinquency-misdemeanor",
+        "name": "Juvenile Delinquency Adjudication (Misdemeanor-Level Act)",
+        "code": "FCA §301.2",
+        "category": "misdemeanor"
+      },
+      {
+        "id": "ny-juvenile-transfer-adult-court",
+        "name": "Juvenile Transfer to Adult Court (Waiver Hearing)",
+        "code": "NY Juvenile Court Act — transfer / waiver provisions",
+        "category": "felony"
+      },
+      {
+        "id": "ny-juvenile-firearm-possession",
+        "name": "Juvenile Firearm Possession",
+        "code": "NY juvenile firearm possession statute",
+        "category": "felony"
+      }
+    ]
+  },
+  "resolvedOrSuperseded": [
+    {
+      "item": "Four duplicate-number property holds",
+      "disposition": "14 retail/deed mappings and two enacted parts supplied; no need to redo acquisition. §70.10 deed prior-conviction application remains separate."
+    },
+    {
+      "item": "Eight specialized assault held subdivisions outside(3)/(11)",
+      "disposition": "Public-service, healthcare/confinement and process-server follow-ups supplied. Application/instruction/product prerequisites remain, but these are not eight unmapped subdivisions."
+    },
+    {
+      "item": "Assault(3)/(11) named role groups",
+      "disposition": "Medical, civic, transit, utility/sanitation and officer/firefighter research supplied. Older EMS/ED/officer dates and sanitarian applications remain; generic old reason other roles unreviewed is stale."
+    },
+    {
+      "item": "All18 institutional contact/ground holds",
+      "disposition": "18 independently mapped applications supplied. k chronology merged; PR384 supplies i/j dates for six existing applications, pending review. e/f/g history remains."
+    },
+    {
+      "item": "Property ownership, claim of right, stolen-property inference, school/camp instructions, informational copy and 2019 misdemeanor chain",
+      "disposition": "Research/qualification profiles supplied and collector-integrated. Preserve precise camp/railroad qualifications; do not repeat entire tasks as absent."
+    },
+    {
+      "item": "Civic/transit/utility initial dates",
+      "disposition": "Previously acquired enacted chains supplied; do not repeat closed retrievals."
+    },
+    {
+      "item": "Registration consequence research",
+      "disposition": "13 statements supplied and linked; actual application/date/product/language verification still required."
+    }
+  ],
+  "currentPrerequisites": [
+    {
+      "id": "NY-P01",
+      "stage": "Acquisition",
+      "work": "Institutional e/f/g history",
+      "nextEvidence": "Nine contact-ground applications; acquire initial/intervening custody/local-facility/OCFS chains; i/j six-date update is PR384 pending review, not mergedmain yet.",
+      "owner": "New York research lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P02",
+      "stage": "Acquisition",
+      "work": "Older medical and officer chronology",
+      "nextEvidence": "Two EMS plus one emergency-department(3) applications; police/peace initial1967, firefighter1968 and first-aid1984 leads need retained primary enactments. Earlier failed routes are access blockers, not repeated research tasks.",
+      "owner": "New York research lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P03",
+      "stage": "Acquisition/application",
+      "work": "Sanitarian qualifications",
+      "nextEvidence": "Four applications: state sanitary-code qualification and NYC title distinction. Proposed November2026 rule is not effective law; obtain operative rules/title authority and applicable dates.",
+      "owner": "New York research lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P04",
+      "stage": "Acquisition/application",
+      "work": "Camp and railroad trespass",
+      "nextEvidence": "Two camp applications need applicable camp definitions/regulations and instruction treatment. One railroad-purpose CJI/statute discrepancy remains. Complete school evidence already supplied.",
+      "owner": "New York research lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P05",
+      "stage": "Substantive research",
+      "work": "Contempt(5)/(6)/(7)",
+      "nextEvidence": "Three unmapped held alternatives, separately retain speech, publication/jury/proceeding and procedural restrictions.",
+      "owner": "New York research lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P06",
+      "stage": "Application review",
+      "work": "Property boundary qualifications",
+      "nextEvidence": "§70.10 duplicate-number deed prior-conviction question remains unsupported; §155.30(9) religious-corporation incorporation and actual ownership/valuation/property classification need applicable support. No fabricated resolution.",
+      "owner": "New York research lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P07",
+      "stage": "Instruction/history",
+      "work": "Existing28-section publication prerequisites",
+      "nextEvidence": "Finish exact per-subdivision CJI/judicial scope and applicable chronology beyond specific supplied chains. No reliable count of remaining distinct source tasks yet; generic per-row requirement lists overcount reused work.",
+      "owner": "New York research lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P08",
+      "stage": "Acquisition/technical comparison",
+      "work": "API comparison",
+      "nextEvidence": "Run existing candidate-only full117-key comparison in approved API-enabled environment; local key unavailable. Four-ID17-key checkpoint is not statewide scope. Differences must return to affected records; equality alone does not clear legal/application checks.",
+      "owner": "Coordination/integration lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P09",
+      "stage": "Copy/language",
+      "work": "Family-specific product and translations",
+      "nextEvidence": "Preserve exact role/ground qualifications and dates; ES/ZH marked untranslated research. Existing four-ID preview is only rehearsal. General-guide wording belongs to design lane, avoid duplication.",
+      "owner": "Coordination/integration lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P10",
+      "stage": "Integration",
+      "work": "Runtime authority and identity integration",
+      "nextEvidence": "Reconcile exact IDs and citation overlays, source requirements and currentness, selector/search, saved-screen, print/PDF all callers; no silent substitution or narrowing of broad legacy records. Explicitly reconcile the 14 hidden citation overlays; a same-section match alone does not clear the other legacy citations.",
+      "owner": "Coordination/integration lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P11",
+      "stage": "Isolated verification/approval",
+      "work": "Release and production reconciliation",
+      "nextEvidence": "Test frozen integrated candidate, independently review/approve package, then separate exact publication and scoped source/eligibility/data approval with live verification. No current live NY result established here.",
+      "owner": "Coordination/integration lane",
+      "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P12",
+      "stage": "Universe inventory",
+      "work": "Fullstate denominator and outside-PEN law",
+      "nextEvidence": "Finish official section classification, identify all charge-creating provisions and subdivisions. VAT, AGR, ECL, TAX, ABC, PBH, NAV and other laws plus NYC/local offenses need explicit scope/accounting; examples are not exhaustive. CPL/COR/FCA often supply procedures/status/consequences, not automatically charge rows.",
+      "owner": "Coordination/integration lane",
+      "status": "remaining_requirement"
+    }
+  ],
+  "fullScopeFamilies": [
+    {
+      "id": "NY-F01",
+      "articles": [
+        100,
+        105,
+        110,
+        115
+      ],
+      "work": "Solicitation, conspiracy, attempt and facilitation; include correct replacement research for held generic conspiracy and attempted-offense labels.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 2,
+        "high": 4,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F02",
+      "articles": [
+        120,
+        121
+      ],
+      "work": "Complete assault, stalking/menacing and strangulation beyond mapped sections; finish specialized-role history and current regulatory qualifications.",
+      "status": "partially researched",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 3,
+        "high": 5,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F03",
+      "articles": [
+        125
+      ],
+      "work": "Homicide and vehicular homicide, degree/predicate distinctions, defenses and sentencing dependencies.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 3,
+        "high": 5,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F04",
+      "articles": [
+        130
+      ],
+      "work": "Remaining sex offenses plus existing institutional history, instructions, age/consent distinctions and consequence integration.",
+      "status": "partially researched",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 5,
+        "high": 9,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F05",
+      "articles": [
+        135
+      ],
+      "work": "Kidnapping, coercion, unlawful imprisonment, trafficking and related current sections.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 2,
+        "high": 4,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F06",
+      "articles": [
+        140,
+        145,
+        150
+      ],
+      "work": "Complete burglary/trespass/mischief and arson; resolve camp/railroad instruction and property applicability gaps.",
+      "status": "partially researched",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 2,
+        "high": 4,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F07",
+      "articles": [
+        155,
+        160,
+        165
+      ],
+      "work": "Complete larceny/robbery/other theft beyond mapped degrees; possession/use/services and deed prior-conviction qualification.",
+      "status": "partially researched",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 3,
+        "high": 5,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F08",
+      "articles": [
+        156
+      ],
+      "work": "Computer offenses, exact authorization/intent/value/system predicates.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 1,
+        "high": 2,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F09",
+      "articles": [
+        158,
+        176,
+        177,
+        178,
+        179,
+        187
+      ],
+      "work": "Welfare, insurance, health-care, medication and mortgage fraud; retirement/repeal/current-applicability inventory before mappings.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 4,
+        "high": 7,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F10",
+      "articles": [
+        170,
+        175,
+        185,
+        190
+      ],
+      "work": "Forgery, false instruments/statements, creditor and other fraud; identity and card branches.",
+      "status": "partially researched",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 4,
+        "high": 7,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F11",
+      "articles": [
+        180,
+        195,
+        200
+      ],
+      "work": "Commercial/public bribery, official misconduct, obstruction and related offenses.",
+      "status": "partially researched",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 2,
+        "high": 4,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F12",
+      "articles": [
+        205,
+        210,
+        215
+      ],
+      "work": "Custody/escape, perjury, witness/evidence/judicial-process offenses; explicitly complete contempt(5)-(7).",
+      "status": "partially researched",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 3,
+        "high": 5,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F13",
+      "articles": [
+        220,
+        222
+      ],
+      "work": "Controlled substances and cannabis, definitions/schedules/weights/age/licensing/current legality; replace inaccurate generic legacy identities only after full review.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 4,
+        "high": 8,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F14",
+      "articles": [
+        225
+      ],
+      "work": "Gambling and associated definitions, exceptions and enforcement distinctions.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 1,
+        "high": 3,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F15",
+      "articles": [
+        230,
+        235,
+        263
+      ],
+      "work": "Prostitution, obscenity and child sexual performance; constitutional limits and consequences.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 3,
+        "high": 6,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F16",
+      "articles": [
+        240,
+        241,
+        242,
+        245,
+        250
+      ],
+      "work": "Public order, rent-regulated tenant harassment, service animals, sensibilities and privacy; speech/privacy qualifications.",
+      "status": "partially researched",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 4,
+        "high": 7,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F17",
+      "articles": [
+        255,
+        260
+      ],
+      "work": "Marital relationship, children, disabled and vulnerable-person offenses; status/age/defense dependencies.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 2,
+        "high": 4,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F18",
+      "articles": [
+        265,
+        270,
+        275,
+        280
+      ],
+      "work": "Weapons and public safety, recordings and drones; licensing, federal/state interactions and current judicial limits.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 5,
+        "high": 9,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    },
+    {
+      "id": "NY-F19",
+      "articles": [
+        400,
+        405,
+        410,
+        415,
+        420,
+        450,
+        460,
+        470,
+        480,
+        485,
+        500
+      ],
+      "work": "Part4 licensing, seizure/forfeiture, enterprise corruption, money laundering, drug forfeiture, terrorism and remaining administrative provisions; classify substantive offenses vs dependencies rather than omit Part4.",
+      "status": "no offense mapping in current collector",
+      "batchCount": "TBD after section/subdivision inventory; one family may require several review packets",
+      "planningPacketEquivalents": {
+        "low": 4,
+        "high": 7,
+        "basis": "Uncalibrated family-complexity planning allowance, not section/subdivision census; includes remaining substantive research only, no duplicate completed evidence."
+      },
+      "owner": "New York research lane"
+    }
+  ],
+  "forecast": {
+    "measuredEvidence": "Twelve NY research/qualification PRs merged in the Dec 3 00:00 UTC to Dec 7 10:36 UTC sample; median creation-to-merge elapsed time was 8.3 hours. This is not active work time, reviewer wait time, or twelve equal-sized families.",
+    "existingFamilyMilestone": "Planning allowance: 8–15 focused working days for completing applicable qualifications, API comparison, language/copy and product integration for researched families once dependencies are available. No promise that every mapping can be cleared; source or judicial blockers remain explicit.",
+    "fullState": "Remaining Penal Law family planning allowance: 57–105 review-sized packets. At 8 completed packets per lane per active week, 8–14 active weeks; sensitivity at 6–10 packets is 6–18 weeks. Outside-Penal-Law scope, product closeout and external approval/access waits are additional. This is not a fixed statewide completion date.",
+    "nextMeasurement": "Complete section classification and two genuinely complete family cycles, recording effort and distinct obligations closed, then replace scenario with bottom-up ranges.",
+    "parallelism": "Use shared source/chronology review once with independent applicability per row; run API/integration/language acquisition alongside remaining substantive families, not after all research.",
+    "familyPlanningTotal": {
+      "low": 57,
+      "high": 105,
+      "includes": "Full Penal Law remaining substantive work across 19 family groups including Part4",
+      "excludes": "Outside-PEN unknown universe, existing-family product/language/API integration, approval waiting"
+    }
+  },
+  "outsidePenalQueue": [
+    {
+      "id": "NY-X00",
+      "family": "Complete the statewide law index",
+      "scope": "Classify every consolidated and unconsolidated law, Court Act, relevant uncodified enactment and incorporated rule for charge-creating provisions, cross-references, civil-only provisions and exclusions. Retain an explicit no-criminal-provision disposition where supported. A keyword search is triage, not proof of completeness.",
+      "status": "discovery_required",
+      "packetRange": null
+    },
+    {
+      "id": "NY-X01",
+      "family": "Traffic and transport",
+      "scope": "Vehicle and Traffic, Navigation, Highway, Transportation, Railroad and related laws; include statutory violations and traffic infractions, not only misdemeanors/felonies.",
+      "status": "discovery_required",
+      "packetRange": null
+    },
+    {
+      "id": "NY-X02",
+      "family": "Alcohol, cannabis, public health and care",
+      "scope": "Alcoholic Beverage Control, Cannabis, Public Health, Mental Hygiene and Social Services; separate authorized conduct, regulatory rules, civil penalties and criminal provisions.",
+      "status": "discovery_required",
+      "packetRange": null
+    },
+    {
+      "id": "NY-X03",
+      "family": "Environment, animals and recreation",
+      "scope": "Environmental Conservation, Agriculture and Markets, Parks and related resource laws and incorporated rules.",
+      "status": "discovery_required",
+      "packetRange": null
+    },
+    {
+      "id": "NY-X04",
+      "family": "Business, professions, employment and finance",
+      "scope": "General Business, Education/professions, Labor, Tax, Banking, Insurance, Financial Services, Workers Compensation and associated economic/property laws.",
+      "status": "discovery_required",
+      "packetRange": null
+    },
+    {
+      "id": "NY-X05",
+      "family": "Elections, public administration and justice",
+      "scope": "Election, Public Officers, Executive, Judiciary, Correction, Criminal Procedure and Court Acts; distinguish procedures and consequences from separate chargeable offenses.",
+      "status": "discovery_required",
+      "packetRange": null
+    },
+    {
+      "id": "NY-X06",
+      "family": "Remaining laws and existing local records",
+      "scope": "All laws not assigned above, unconsolidated/enrolled Acts and authorized rules; individually reconcile the two existing NYC references and other existing local entries. A statewide claim does not establish completeness of every municipality’s ordinances; retain that separate inventory boundary visibly rather than silently excluding existing records.",
+      "status": "discovery_required",
+      "packetRange": null
+    }
+  ],
+  "ledgerBoundary": "Neutral research and delivery accounting only. Source navigation and text-marker candidates do not establish offenses, enforceability or complete subdivision coverage. No receipt, publication or production authority.",
+  "articleRouting": [
+    {
+      "articleKey": "P1TAA1",
+      "articleNumber": 1,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P1TAA10",
+      "articleNumber": 10,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P1TAA5",
+      "articleNumber": 5,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P1TBA15",
+      "articleNumber": 15,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P1TBA20",
+      "articleNumber": 20,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P1TCA25",
+      "articleNumber": 25,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P1TCA30",
+      "articleNumber": 30,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P1TCA35",
+      "articleNumber": 35,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P1TCA40",
+      "articleNumber": 40,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P2TEA55",
+      "articleNumber": 55,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P2TEA60",
+      "articleNumber": 60,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P2TEA65",
+      "articleNumber": 65,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P2TEA70",
+      "articleNumber": 70,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P2TEA80",
+      "articleNumber": 80,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P2TEA85",
+      "articleNumber": 85,
+      "batchId": "NY-G01"
+    },
+    {
+      "articleKey": "P3TGA100",
+      "articleNumber": 100,
+      "batchId": "NY-F01"
+    },
+    {
+      "articleKey": "P3TGA105",
+      "articleNumber": 105,
+      "batchId": "NY-F01"
+    },
+    {
+      "articleKey": "P3TGA110",
+      "articleNumber": 110,
+      "batchId": "NY-F01"
+    },
+    {
+      "articleKey": "P3TGA115",
+      "articleNumber": 115,
+      "batchId": "NY-F01"
+    },
+    {
+      "articleKey": "P3THA120",
+      "articleNumber": 120,
+      "batchId": "NY-F02"
+    },
+    {
+      "articleKey": "P3THA121",
+      "articleNumber": 121,
+      "batchId": "NY-F02"
+    },
+    {
+      "articleKey": "P3THA125",
+      "articleNumber": 125,
+      "batchId": "NY-F03"
+    },
+    {
+      "articleKey": "P3THA130",
+      "articleNumber": 130,
+      "batchId": "NY-F04"
+    },
+    {
+      "articleKey": "P3THA135",
+      "articleNumber": 135,
+      "batchId": "NY-F05"
+    },
+    {
+      "articleKey": "P3TIA140",
+      "articleNumber": 140,
+      "batchId": "NY-F06"
+    },
+    {
+      "articleKey": "P3TIA145",
+      "articleNumber": 145,
+      "batchId": "NY-F06"
+    },
+    {
+      "articleKey": "P3TIA150",
+      "articleNumber": 150,
+      "batchId": "NY-F06"
+    },
+    {
+      "articleKey": "P3TJA155",
+      "articleNumber": 155,
+      "batchId": "NY-F07"
+    },
+    {
+      "articleKey": "P3TJA156",
+      "articleNumber": 156,
+      "batchId": "NY-F08"
+    },
+    {
+      "articleKey": "P3TJA158",
+      "articleNumber": 158,
+      "batchId": "NY-F09"
+    },
+    {
+      "articleKey": "P3TJA160",
+      "articleNumber": 160,
+      "batchId": "NY-F07"
+    },
+    {
+      "articleKey": "P3TJA165",
+      "articleNumber": 165,
+      "batchId": "NY-F07"
+    },
+    {
+      "articleKey": "P3TKA170",
+      "articleNumber": 170,
+      "batchId": "NY-F10"
+    },
+    {
+      "articleKey": "P3TKA175",
+      "articleNumber": 175,
+      "batchId": "NY-F10"
+    },
+    {
+      "articleKey": "P3TKA176",
+      "articleNumber": 176,
+      "batchId": "NY-F09"
+    },
+    {
+      "articleKey": "P3TKA177",
+      "articleNumber": 177,
+      "batchId": "NY-F09"
+    },
+    {
+      "articleKey": "P3TKA178",
+      "articleNumber": 178,
+      "batchId": "NY-F09"
+    },
+    {
+      "articleKey": "P3TKA179",
+      "articleNumber": 179,
+      "batchId": "NY-F09"
+    },
+    {
+      "articleKey": "P3TKA180",
+      "articleNumber": 180,
+      "batchId": "NY-F11"
+    },
+    {
+      "articleKey": "P3TKA185",
+      "articleNumber": 185,
+      "batchId": "NY-F10"
+    },
+    {
+      "articleKey": "P3TKA187",
+      "articleNumber": 187,
+      "batchId": "NY-F09"
+    },
+    {
+      "articleKey": "P3TKA190",
+      "articleNumber": 190,
+      "batchId": "NY-F10"
+    },
+    {
+      "articleKey": "P3TLA195",
+      "articleNumber": 195,
+      "batchId": "NY-F11"
+    },
+    {
+      "articleKey": "P3TLA200",
+      "articleNumber": 200,
+      "batchId": "NY-F11"
+    },
+    {
+      "articleKey": "P3TLA205",
+      "articleNumber": 205,
+      "batchId": "NY-F12"
+    },
+    {
+      "articleKey": "P3TLA210",
+      "articleNumber": 210,
+      "batchId": "NY-F12"
+    },
+    {
+      "articleKey": "P3TLA215",
+      "articleNumber": 215,
+      "batchId": "NY-F12"
+    },
+    {
+      "articleKey": "P3TMA220",
+      "articleNumber": 220,
+      "batchId": "NY-F13"
+    },
+    {
+      "articleKey": "P3TMA222",
+      "articleNumber": 222,
+      "batchId": "NY-F13"
+    },
+    {
+      "articleKey": "P3TMA225",
+      "articleNumber": 225,
+      "batchId": "NY-F14"
+    },
+    {
+      "articleKey": "P3TMA230",
+      "articleNumber": 230,
+      "batchId": "NY-F15"
+    },
+    {
+      "articleKey": "P3TMA235",
+      "articleNumber": 235,
+      "batchId": "NY-F15"
+    },
+    {
+      "articleKey": "P3TNA240",
+      "articleNumber": 240,
+      "batchId": "NY-F16"
+    },
+    {
+      "articleKey": "P3TNA241",
+      "articleNumber": 241,
+      "batchId": "NY-F16"
+    },
+    {
+      "articleKey": "P3TNA242",
+      "articleNumber": 242,
+      "batchId": "NY-F16"
+    },
+    {
+      "articleKey": "P3TNA245",
+      "articleNumber": 245,
+      "batchId": "NY-F16"
+    },
+    {
+      "articleKey": "P3TNA250",
+      "articleNumber": 250,
+      "batchId": "NY-F16"
+    },
+    {
+      "articleKey": "P3TOA255",
+      "articleNumber": 255,
+      "batchId": "NY-F17"
+    },
+    {
+      "articleKey": "P3TOA260",
+      "articleNumber": 260,
+      "batchId": "NY-F17"
+    },
+    {
+      "articleKey": "P3TOA263",
+      "articleNumber": 263,
+      "batchId": "NY-F15"
+    },
+    {
+      "articleKey": "P3TPA265",
+      "articleNumber": 265,
+      "batchId": "NY-F18"
+    },
+    {
+      "articleKey": "P3TPA270",
+      "articleNumber": 270,
+      "batchId": "NY-F18"
+    },
+    {
+      "articleKey": "P3TPA275",
+      "articleNumber": 275,
+      "batchId": "NY-F18"
+    },
+    {
+      "articleKey": "P3TPA280",
+      "articleNumber": 280,
+      "batchId": "NY-F18"
+    },
+    {
+      "articleKey": "P4TWA400",
+      "articleNumber": 400,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TWA405",
+      "articleNumber": 405,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TWA410",
+      "articleNumber": 410,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TWA415",
+      "articleNumber": 415,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TWA420",
+      "articleNumber": 420,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TWA450",
+      "articleNumber": 450,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TXA460",
+      "articleNumber": 460,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TXA470",
+      "articleNumber": 470,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TXA480",
+      "articleNumber": 480,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TYA485",
+      "articleNumber": 485,
+      "batchId": "NY-F19"
+    },
+    {
+      "articleKey": "P4TZA500",
+      "articleNumber": 500,
+      "batchId": "NY-F19"
+    }
+  ],
+  "generalRulesWork": {
+    "id": "NY-G01",
+    "owner": "New York research lane, shared dependency review",
+    "scope": "All 15 general/sentencing articles, including entity liability and punishment; reuse existing exact-version evidence with independent applicability per consumer.",
+    "status": "cross_family_completion_audit",
+    "counting": "Shared work included in substantive family allowances; no additional packet total added."
+  }
+}
