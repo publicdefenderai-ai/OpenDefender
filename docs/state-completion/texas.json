@@ -1,0 +1,4630 @@
+{
+  "asOf": "2026-12-07T20:10:48.291573+00:00",
+  "candidateHead": "1b473a97a9dcae3b2f1fd2c6da2da3290df6a3dc",
+  "candidatePR": 385,
+  "mergedBase": "b02486a9e2c7009922b43933267638a326233d6f",
+  "counts": {
+    "configured": 1133,
+    "offlineEligible": 1054,
+    "legacyReselectionHolds": 79,
+    "candidateAdditionsAwaitingReview": 44,
+    "mergedBaseConfigured": 1089,
+    "mergedBaseOfflineEligible": 1010,
+    "explicitFamilyPackets": 56,
+    "familyMappedEligible": 1039,
+    "otherEligibleBaselineIdentities": 15,
+    "uniquePrimaryOffenseSectionKeys": 145,
+    "penalPrimaryOffenseSectionNumbers": 124,
+    "officialPenalChapters": 41,
+    "officialPrintedPenalSectionOccurrences": 467,
+    "officialUniquePenalSectionNumbers": 464
+  },
+  "countWarnings": [
+    "Offline eligibility is not live availability or exhaustive substantive review.",
+    "79 are retired/ineligible legacy identities, not 79 pending research questions.",
+    "Repeated same section numbers, definitions, repealed provisions and subdivisions prevent section/code/choice counts from being interchangeable.",
+    "No percentage statewide completion is justified before outside-code and subdivision discovery is completed."
+  ],
+  "families": [
+    {
+      "file": "shared/texas-animal-cruelty.json",
+      "records": 24,
+      "ids": [
+        "tx-pc-42-092-torture",
+        "tx-pc-42-092-kill-poison-injure",
+        "tx-pc-42-092-neglect",
+        "tx-pc-42-092-abandon",
+        "tx-pc-42-092-transport-confine",
+        "tx-pc-42-092-injure",
+        "tx-pc-42-092-fight",
+        "tx-pc-42-092-lure",
+        "tx-pc-42-092-overwork",
+        "tx-pc-42-09-torture",
+        "tx-pc-42-09-neglect",
+        "tx-pc-42-09-abandon",
+        "tx-pc-42-09-transport-confine",
+        "tx-pc-42-09-poison",
+        "tx-pc-42-09-fight",
+        "tx-pc-42-09-lure",
+        "tx-pc-42-09-trip-horse",
+        "tx-pc-42-09-overwork",
+        "tx-pc-42-091-a-attack",
+        "tx-pc-42-091-a-injure",
+        "tx-pc-42-091-a-kill",
+        "tx-pc-42-091-b-attack",
+        "tx-pc-42-091-b-injure",
+        "tx-pc-42-091-b-kill"
+      ],
+      "offenseSections": [
+        "42.09",
+        "42.091",
+        "42.092"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-arson-damage.json",
+      "records": 11,
+      "ids": [
+        "tx-pc-28-02-open-land",
+        "tx-pc-28-02-city",
+        "tx-pc-28-02-insured",
+        "tx-pc-28-02-secured",
+        "tx-pc-28-02-another-land",
+        "tx-pc-28-02-another-inside",
+        "tx-pc-28-02-reckless-danger",
+        "tx-pc-28-02-manufacture-fire",
+        "tx-pc-28-02-reckless-building",
+        "tx-pc-28-02-reckless-injury",
+        "tx-pc-28-04-reckless-damage"
+      ],
+      "offenseSections": [
+        "28.02",
+        "28.04"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-assault-public-intoxication.json",
+      "records": 6,
+      "ids": [
+        "tx-pc-22-01-bodily-injury",
+        "tx-assault-bodily-injury-family",
+        "tx-pc-22-01-family-prior",
+        "tx-pc-22-01-family-breath",
+        "tx-pc-22-01-family-breath-prior",
+        "tx-public-intoxication"
+      ],
+      "offenseSections": [
+        "22.01",
+        "49.02"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-card-identity-fraud.json",
+      "records": 28,
+      "ids": [
+        "tx-pc-32-31-1-a",
+        "tx-pc-32-31-1-b",
+        "tx-pc-32-31-2",
+        "tx-pc-32-31-3",
+        "tx-pc-32-31-4",
+        "tx-pc-32-31-5",
+        "tx-pc-32-31-6",
+        "tx-pc-32-31-7",
+        "tx-pc-32-31-8",
+        "tx-pc-32-31-9",
+        "tx-pc-32-31-10",
+        "tx-pc-32-31-11",
+        "tx-pc-32-51-person-under-5",
+        "tx-pc-32-51-person-5-to-9",
+        "tx-pc-32-51-person-10-to-49",
+        "tx-pc-32-51-person-50-plus",
+        "tx-pc-32-51-deceased-under-5",
+        "tx-pc-32-51-deceased-5-to-9",
+        "tx-pc-32-51-deceased-10-to-49",
+        "tx-pc-32-51-deceased-50-plus",
+        "tx-pc-32-51-child-under-5",
+        "tx-pc-32-51-child-5-to-9",
+        "tx-pc-32-51-child-10-to-49",
+        "tx-pc-32-51-child-50-plus",
+        "tx-pc-32-315-under-5",
+        "tx-pc-32-315-5-to-9",
+        "tx-pc-32-315-10-to-49",
+        "tx-pc-32-315-50-plus"
+      ],
+      "offenseSections": [
+        "32.31",
+        "32.315",
+        "32.51"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-carry-branches.json",
+      "records": 10,
+      "ids": [
+        "tx-pc-46-02-recent-assault",
+        "tx-pc-46-02-recent-deadly-conduct",
+        "tx-pc-46-02-recent-threat",
+        "tx-pc-46-02-recent-discharge",
+        "tx-pc-46-02-recent-display",
+        "tx-pc-46-02-vehicle-plain-view",
+        "tx-pc-46-02-vehicle-criminal-activity",
+        "tx-pc-46-02-vehicle-prohibition-felony",
+        "tx-pc-46-02-vehicle-prohibition-family",
+        "tx-pc-46-02-vehicle-prohibition-order"
+      ],
+      "offenseSections": [
+        "46.02"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-checks-business.json",
+      "records": 22,
+      "ids": [
+        "tx-pc-32-41-bad-check-ordinary",
+        "tx-pc-32-41-bad-check-child-support",
+        "tx-pc-32-42-false-measure-negligent",
+        "tx-pc-32-42-false-measure-class-a",
+        "tx-pc-32-42-short-sale-negligent",
+        "tx-pc-32-42-short-sale-class-a",
+        "tx-pc-32-42-excess-purchase-negligent",
+        "tx-pc-32-42-excess-purchase-class-a",
+        "tx-pc-32-42-adulterated-negligent",
+        "tx-pc-32-42-adulterated-class-a",
+        "tx-pc-32-42-passing-off-negligent",
+        "tx-pc-32-42-passing-off-class-a",
+        "tx-pc-32-42-not-new-negligent",
+        "tx-pc-32-42-not-new-class-a",
+        "tx-pc-32-42-style-grade-model-class-a",
+        "tx-pc-32-42-advertise-no-sale-class-a",
+        "tx-pc-32-42-advertise-demand-class-a",
+        "tx-pc-32-42-false-price-class-a",
+        "tx-pc-32-42-price-reduction-class-a",
+        "tx-pc-32-42-contest-class-a",
+        "tx-pc-32-42-advertisement-class-a",
+        "tx-pc-32-42-transaction-class-a"
+      ],
+      "offenseSections": [
+        "32.41",
+        "32.42"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-child-sexual-offenses.json",
+      "records": 30,
+      "ids": [
+        "tx-pc-21-11-contact",
+        "tx-pc-21-11-exposure",
+        "tx-pc-21-11-cause-exposure",
+        "tx-statutory-rape",
+        "tx-pc-22-011-b",
+        "tx-pc-22-011-c",
+        "tx-pc-22-011-d",
+        "tx-pc-22-011-e",
+        "tx-pc-22-021-a-age10-13",
+        "tx-pc-22-021-a-under10",
+        "tx-pc-22-021-a-under14-extra",
+        "tx-pc-22-021-a-age14-16-extra",
+        "tx-pc-22-021-b-age10-13",
+        "tx-pc-22-021-b-under10",
+        "tx-pc-22-021-b-under14-extra",
+        "tx-pc-22-021-b-age14-16-extra",
+        "tx-pc-22-021-c-age10-13",
+        "tx-pc-22-021-c-under10",
+        "tx-pc-22-021-c-under14-extra",
+        "tx-pc-22-021-c-age14-16-extra",
+        "tx-pc-22-021-d-age10-13",
+        "tx-pc-22-021-d-under10",
+        "tx-pc-22-021-d-under14-extra",
+        "tx-pc-22-021-d-age14-16-extra",
+        "tx-pc-22-021-e-age10-13",
+        "tx-pc-22-021-e-under10",
+        "tx-pc-22-021-e-under14-extra",
+        "tx-pc-22-021-e-age14-16-extra",
+        "tx-sexual-assault-in-the-second-degree",
+        "tx-sexual-assault-in-the-first-degree"
+      ],
+      "offenseSections": [
+        "21.11",
+        "22.011",
+        "22.021"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-commitment-custody.json",
+      "records": 35,
+      "ids": [
+        "tx-pc-38-07-juvenile-ordinary",
+        "tx-pc-38-07-juvenile-felony-status",
+        "tx-pc-38-07-juvenile-nonsecure-postconviction",
+        "tx-pc-38-07-juvenile-weapon",
+        "tx-pc-38-07-juvenile-secure-postconviction",
+        "tx-pc-38-07-mental-ordinary",
+        "tx-pc-38-07-mental-felony-status",
+        "tx-pc-38-07-mental-nonsecure-postconviction",
+        "tx-pc-38-07-mental-weapon",
+        "tx-pc-38-07-mental-secure-postconviction",
+        "tx-pc-38-07-chemical-ordinary",
+        "tx-pc-38-07-chemical-felony-status",
+        "tx-pc-38-07-chemical-nonsecure-postconviction",
+        "tx-pc-38-07-chemical-weapon",
+        "tx-pc-38-07-chemical-secure-postconviction",
+        "tx-pc-38-113-fail-report",
+        "tx-pc-38-113-leave",
+        "tx-pc-38-114-provide-ordinary",
+        "tx-pc-38-114-provide-employee-volunteer",
+        "tx-pc-38-114-introduce-ordinary",
+        "tx-pc-38-114-introduce-employee-volunteer",
+        "tx-pc-38-114-possess-ordinary",
+        "tx-pc-38-114-possess-employee-volunteer",
+        "tx-pc-38-115-overflight-ordinary",
+        "tx-pc-38-115-overflight-prior",
+        "tx-pc-38-115-overflight-contraband-person",
+        "tx-pc-38-115-overflight-contraband-facility",
+        "tx-pc-38-115-contact-ordinary",
+        "tx-pc-38-115-contact-prior",
+        "tx-pc-38-115-contact-contraband-person",
+        "tx-pc-38-115-contact-contraband-facility",
+        "tx-pc-38-115-interference-ordinary",
+        "tx-pc-38-115-interference-prior",
+        "tx-pc-38-115-interference-contraband-person",
+        "tx-pc-38-115-interference-contraband-facility"
+      ],
+      "offenseSections": [
+        "38.07",
+        "38.113",
+        "38.114",
+        "38.115"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-communications-stalking.json",
+      "records": 28,
+      "ids": [
+        "tx-pc-42-07-obscene",
+        "tx-pc-42-07-threat",
+        "tx-pc-42-07-false-report",
+        "tx-pc-42-07-repeated-phone",
+        "tx-pc-42-07-hangup",
+        "tx-pc-42-07-permit-phone",
+        "tx-pc-42-07-repeated-electronic",
+        "tx-pc-42-07-internet-publication",
+        "tx-pc-42-07-tracking",
+        "tx-pc-42-07-temporary-number",
+        "tx-pc-42-07-repeat",
+        "tx-pc-42-07-utility",
+        "tx-pc-42-07-court-employee",
+        "tx-pc-42-07-court-employee-repeat",
+        "tx-pc-42-07-judge",
+        "tx-pc-42-07-judge-repeat",
+        "tx-pc-42-07-electronic-child-harm",
+        "tx-pc-42-07-electronic-prior-injunction",
+        "tx-pc-42-07-publication-child-harm",
+        "tx-pc-42-07-publication-prior-injunction",
+        "tx-pc-42-072-threat",
+        "tx-pc-42-072-threat-repeat",
+        "tx-pc-42-072-harassment",
+        "tx-pc-42-072-harassment-repeat",
+        "tx-pc-33-07-web-page",
+        "tx-pc-33-07-website-message",
+        "tx-pc-33-07-false-attribution",
+        "tx-pc-33-07-emergency-response"
+      ],
+      "offenseSections": [
+        "33.07",
+        "42.07",
+        "42.072"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-counterfeit-objects.json",
+      "records": 19,
+      "ids": [
+        "tx-pc-32-22-making",
+        "tx-pc-32-22-possession",
+        "tx-pc-32-22-certification",
+        "tx-pc-32-24-stealing",
+        "tx-pc-32-24-receiving",
+        "tx-pc-32-23-b1-under-100",
+        "tx-pc-32-23-b1-100-749",
+        "tx-pc-32-23-b1-750-2499",
+        "tx-pc-32-23-b1-2500-29999",
+        "tx-pc-32-23-b1-30000-149999",
+        "tx-pc-32-23-b1-150000-299999",
+        "tx-pc-32-23-b1-300000-plus",
+        "tx-pc-32-23-b2-under-100",
+        "tx-pc-32-23-b2-100-749",
+        "tx-pc-32-23-b2-750-2499",
+        "tx-pc-32-23-b2-2500-29999",
+        "tx-pc-32-23-b2-30000-149999",
+        "tx-pc-32-23-b2-150000-299999",
+        "tx-pc-32-23-b2-300000-plus"
+      ],
+      "offenseSections": [
+        "32.22",
+        "32.23",
+        "32.24"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-credential-fraud.json",
+      "records": 44,
+      "ids": [
+        "tx-pc-32-50-product",
+        "tx-pc-32-50-inducement",
+        "tx-pc-32-52-substandard-advertising",
+        "tx-pc-32-52-substandard-employment",
+        "tx-pc-32-52-substandard-license",
+        "tx-pc-32-52-substandard-advancement",
+        "tx-pc-32-52-substandard-education",
+        "tx-pc-32-52-substandard-government",
+        "tx-pc-32-52-ungranted-advertising",
+        "tx-pc-32-52-ungranted-employment",
+        "tx-pc-32-52-ungranted-license",
+        "tx-pc-32-52-ungranted-advancement",
+        "tx-pc-32-52-ungranted-education",
+        "tx-pc-32-52-ungranted-government",
+        "tx-pc-32-52-revoked-advertising",
+        "tx-pc-32-52-revoked-employment",
+        "tx-pc-32-52-revoked-license",
+        "tx-pc-32-52-revoked-advancement",
+        "tx-pc-32-52-revoked-education",
+        "tx-pc-32-52-revoked-government",
+        "tx-pc-32-54-fraudulent-advertising",
+        "tx-pc-32-54-fraudulent-priority",
+        "tx-pc-32-54-fraudulent-preference",
+        "tx-pc-32-54-fraudulent-license",
+        "tx-pc-32-54-fraudulent-advancement",
+        "tx-pc-32-54-fraudulent-benefit",
+        "tx-pc-32-54-fraudulent-education",
+        "tx-pc-32-54-fraudulent-state-government",
+        "tx-pc-32-54-ungranted-advertising",
+        "tx-pc-32-54-ungranted-priority",
+        "tx-pc-32-54-ungranted-preference",
+        "tx-pc-32-54-ungranted-license",
+        "tx-pc-32-54-ungranted-advancement",
+        "tx-pc-32-54-ungranted-benefit",
+        "tx-pc-32-54-ungranted-education",
+        "tx-pc-32-54-ungranted-state-government",
+        "tx-pc-32-54-revoked-advertising",
+        "tx-pc-32-54-revoked-priority",
+        "tx-pc-32-54-revoked-preference",
+        "tx-pc-32-54-revoked-license",
+        "tx-pc-32-54-revoked-advancement",
+        "tx-pc-32-54-revoked-benefit",
+        "tx-pc-32-54-revoked-education",
+        "tx-pc-32-54-revoked-state-government"
+      ],
+      "offenseSections": [
+        "32.50",
+        "32.52",
+        "32.54"
+      ],
+      "stage": "draft_PR385"
+    },
+    {
+      "file": "shared/texas-credit-contests.json",
+      "records": 18,
+      "ids": [
+        "tx-pc-32-32-credit-under-100",
+        "tx-pc-32-32-credit-100-749",
+        "tx-pc-32-32-credit-750-2499",
+        "tx-pc-32-32-credit-2500-29999",
+        "tx-pc-32-32-credit-30000-149999",
+        "tx-pc-32-32-credit-150000-299999",
+        "tx-pc-32-32-credit-300000-plus",
+        "tx-pc-32-32-appraisal-under-100",
+        "tx-pc-32-32-appraisal-100-749",
+        "tx-pc-32-32-appraisal-750-2499",
+        "tx-pc-32-32-appraisal-2500-29999",
+        "tx-pc-32-32-appraisal-30000-149999",
+        "tx-pc-32-32-appraisal-150000-299999",
+        "tx-pc-32-32-appraisal-300000-plus",
+        "tx-pc-32-44-participant",
+        "tx-pc-32-44-official",
+        "tx-pc-32-44-tampering",
+        "tx-pc-32-44-recipient"
+      ],
+      "offenseSections": [
+        "32.32",
+        "32.44"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-deadly-fluid.json",
+      "records": 19,
+      "ids": [
+        "tx-pc-22-05-reckless-danger",
+        "tx-pc-22-05-discharge-individual",
+        "tx-pc-22-05-discharge-habitation",
+        "tx-pc-22-05-discharge-building",
+        "tx-pc-22-05-discharge-vehicle",
+        "tx-pc-22-11-confined-listed",
+        "tx-pc-22-11-confined-other-liquid",
+        "tx-pc-22-11-tcco-duty-listed",
+        "tx-pc-22-11-tcco-duty-other-liquid",
+        "tx-pc-22-11-tcco-retaliation-listed",
+        "tx-pc-22-11-tcco-retaliation-other-liquid",
+        "tx-pc-22-11-contractor-duty-listed",
+        "tx-pc-22-11-contractor-duty-other-liquid",
+        "tx-pc-22-11-contractor-retaliation-listed",
+        "tx-pc-22-11-contractor-retaliation-other-liquid",
+        "tx-pc-22-11-public-duty-listed",
+        "tx-pc-22-11-public-duty-other-liquid",
+        "tx-pc-22-11-public-retaliation-listed",
+        "tx-pc-22-11-public-retaliation-other-liquid"
+      ],
+      "offenseSections": [
+        "22.05",
+        "22.11"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-disorderly-class-c.json",
+      "records": 10,
+      "ids": [
+        "tx-pc-42-01-fighting-words",
+        "tx-pc-42-01-fighting-gesture",
+        "tx-pc-42-01-chemical-odor",
+        "tx-pc-42-01-public-noise",
+        "tx-pc-42-01-residential-noise",
+        "tx-pc-42-01-public-fight",
+        "tx-pc-42-01-public-exposure",
+        "tx-pc-42-01-looking-dwelling",
+        "tx-pc-42-01-looking-hotel-room",
+        "tx-pc-42-01-looking-private-area"
+      ],
+      "offenseSections": [
+        "42.01"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-document-writing.json",
+      "records": 25,
+      "ids": [
+        "tx-pc-32-46-document-under-100",
+        "tx-pc-32-46-document-under-100-elderly-medicaid",
+        "tx-pc-32-46-document-100-749",
+        "tx-pc-32-46-document-100-749-elderly-medicaid",
+        "tx-pc-32-46-document-750-2499",
+        "tx-pc-32-46-document-750-2499-elderly-medicaid",
+        "tx-pc-32-46-document-2500-29999",
+        "tx-pc-32-46-document-2500-29999-elderly-medicaid",
+        "tx-pc-32-46-document-30000-149999",
+        "tx-pc-32-46-document-30000-149999-elderly-medicaid",
+        "tx-pc-32-46-document-150000-299999",
+        "tx-pc-32-46-document-150000-299999-elderly-medicaid",
+        "tx-pc-32-46-document-300000-plus",
+        "tx-pc-32-46-purported-court",
+        "tx-pc-32-46-purported-court-elderly-medicaid",
+        "tx-pc-32-47-writing-ordinary",
+        "tx-pc-32-47-writing-will",
+        "tx-pc-32-47-writing-recordable",
+        "tx-pc-32-47-price-under-100",
+        "tx-pc-32-47-price-100-749",
+        "tx-pc-32-47-price-750-2499",
+        "tx-pc-32-47-price-2500-29999",
+        "tx-pc-32-47-price-30000-149999",
+        "tx-pc-32-47-price-150000-299999",
+        "tx-pc-32-47-price-300000-plus"
+      ],
+      "offenseSections": [
+        "32.46",
+        "32.47"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-drug-test-inhalants.json",
+      "records": 12,
+      "ids": [
+        "tx-hsc-481-133-use",
+        "tx-hsc-481-133-possess",
+        "tx-hsc-481-133-deliver",
+        "tx-hsc-481-133-possess-deliver",
+        "tx-hsc-481-133-manufacture-deliver",
+        "tx-hsc-485-031-use",
+        "tx-hsc-485-031-possess",
+        "tx-hsc-485-033-use",
+        "tx-hsc-485-033-possess",
+        "tx-hsc-485-033-deliver",
+        "tx-hsc-485-033-possess-deliver",
+        "tx-hsc-485-033-manufacture-deliver"
+      ],
+      "offenseSections": [
+        "481.133",
+        "485.031",
+        "485.033"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-escape-custody.json",
+      "records": 16,
+      "ids": [
+        "tx-pc-38-06-ordinary",
+        "tx-pc-38-06-felony-custody",
+        "tx-pc-38-06-secure-or-law-enforcement",
+        "tx-pc-38-06-tjjd",
+        "tx-pc-38-06-bodily-injury",
+        "tx-pc-38-06-serious-injury",
+        "tx-pc-38-06-deadly-weapon",
+        "tx-pc-38-07-employee-ordinary",
+        "tx-pc-38-07-employee-felony-custody",
+        "tx-pc-38-07-employee-nonsecure-felony-confinement",
+        "tx-pc-38-07-employee-weapon",
+        "tx-pc-38-07-employee-secure-felony-confinement",
+        "tx-pc-38-09-introduce-ordinary",
+        "tx-pc-38-09-introduce-deadly-weapon",
+        "tx-pc-38-09-provide-ordinary",
+        "tx-pc-38-09-provide-deadly-weapon"
+      ],
+      "offenseSections": [
+        "38.06",
+        "38.07",
+        "38.09"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-family-safety.json",
+      "records": 20,
+      "ids": [
+        "tx-pc-22-04-serious-intentional",
+        "tx-pc-22-04-serious-reckless",
+        "tx-pc-22-04-bodily-intentional",
+        "tx-pc-22-04-bodily-reckless",
+        "tx-pc-22-04-negligent",
+        "tx-pc-22-04-institutional-serious-intentional",
+        "tx-pc-22-04-institutional-serious-reckless",
+        "tx-pc-22-04-institutional-bodily-intentional",
+        "tx-pc-22-04-institutional-bodily-reckless",
+        "tx-pc-22-04-institutional-negligent",
+        "tx-pc-22-04-direct-care",
+        "tx-pc-22-041-abandon-return",
+        "tx-pc-22-041-abandon-no-return",
+        "tx-pc-22-041-abandon-imminent-danger",
+        "tx-pc-22-041-endanger",
+        "tx-pc-25-11-continuous",
+        "tx-pc-42-062-a",
+        "tx-pc-42-062-a-prior",
+        "tx-pc-42-062-b",
+        "tx-pc-42-062-b-prior"
+      ],
+      "offenseSections": [
+        "22.04",
+        "22.041",
+        "25.11",
+        "42.062"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-fiduciary-property.json",
+      "records": 15,
+      "ids": [
+        "tx-pc-32-43-commercial-bribery-recipient",
+        "tx-pc-32-43-commercial-bribery-giver",
+        "tx-pc-32-45-misapplication-under-100",
+        "tx-pc-32-45-misapplication-100-749",
+        "tx-pc-32-45-misapplication-750-2499",
+        "tx-pc-32-45-misapplication-2500-29999",
+        "tx-pc-32-45-misapplication-30000-149999",
+        "tx-pc-32-45-misapplication-150000-299999",
+        "tx-pc-32-45-misapplication-300000-plus",
+        "tx-pc-32-45-misapplication-under-100-elderly",
+        "tx-pc-32-45-misapplication-100-749-elderly",
+        "tx-pc-32-45-misapplication-750-2499-elderly",
+        "tx-pc-32-45-misapplication-2500-29999-elderly",
+        "tx-pc-32-45-misapplication-30000-149999-elderly",
+        "tx-pc-32-45-misapplication-150000-299999-elderly"
+      ],
+      "offenseSections": [
+        "32.43",
+        "32.45"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-fraud-instruments.json",
+      "records": 18,
+      "ids": [
+        "tx-pc-32-48-payment-ordinary",
+        "tx-pc-32-48-payment-repeat",
+        "tx-pc-32-48-authority-ordinary",
+        "tx-pc-32-48-authority-repeat",
+        "tx-pc-32-48-action-ordinary",
+        "tx-pc-32-48-action-repeat",
+        "tx-pc-32-49-debtor-ordinary",
+        "tx-pc-32-49-debtor-public-servant",
+        "tx-pc-32-49-owner-ordinary",
+        "tx-pc-32-49-owner-public-servant",
+        "tx-pc-37-101-forged-ordinary",
+        "tx-pc-37-101-forged-enhanced",
+        "tx-pc-37-101-false-ordinary",
+        "tx-pc-37-101-false-enhanced",
+        "tx-pc-37-101-groundless-ordinary",
+        "tx-pc-37-101-groundless-enhanced",
+        "tx-pc-37-13-ordinary",
+        "tx-pc-37-13-repeat"
+      ],
+      "offenseSections": [
+        "32.48",
+        "32.49",
+        "37.101",
+        "37.13"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-gift-card.json",
+      "records": 16,
+      "ids": [
+        "tx-pc-32-56-gift-acquire-under-5",
+        "tx-pc-32-56-gift-acquire-5-9",
+        "tx-pc-32-56-gift-acquire-10-49",
+        "tx-pc-32-56-gift-acquire-50-plus",
+        "tx-pc-32-56-gift-tamper-under-5",
+        "tx-pc-32-56-gift-tamper-5-9",
+        "tx-pc-32-56-gift-tamper-10-49",
+        "tx-pc-32-56-gift-tamper-50-plus",
+        "tx-pc-32-56-gift-use-under-5",
+        "tx-pc-32-56-gift-use-5-9",
+        "tx-pc-32-56-gift-use-10-49",
+        "tx-pc-32-56-gift-use-50-plus",
+        "tx-pc-32-56-gift-display-under-5",
+        "tx-pc-32-56-gift-display-5-9",
+        "tx-pc-32-56-gift-display-10-49",
+        "tx-pc-32-56-gift-display-50-plus"
+      ],
+      "offenseSections": [
+        "32.56"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-indecent-contact.json",
+      "records": 30,
+      "ids": [
+        "tx-pc-21-07-intercourse",
+        "tx-pc-21-07-intercourse-svp",
+        "tx-pc-21-07-deviate-intercourse",
+        "tx-pc-21-07-deviate-intercourse-svp",
+        "tx-pc-21-07-sexual-contact",
+        "tx-pc-21-07-sexual-contact-svp",
+        "tx-pc-21-08-anus-ordinary",
+        "tx-pc-21-08-anus-one-prior",
+        "tx-pc-21-08-anus-two-priors",
+        "tx-pc-21-08-anus-svp",
+        "tx-pc-21-08-genitals-ordinary",
+        "tx-pc-21-08-genitals-one-prior",
+        "tx-pc-21-08-genitals-two-priors",
+        "tx-pc-21-08-genitals-svp",
+        "tx-pc-22-012-touch-ordinary",
+        "tx-pc-22-012-touch-prior",
+        "tx-pc-22-012-touch-provider",
+        "tx-pc-22-012-touch-provider-prior",
+        "tx-pc-22-012-touch-with-ordinary",
+        "tx-pc-22-012-touch-with-prior",
+        "tx-pc-22-012-touch-with-provider",
+        "tx-pc-22-012-touch-with-provider-prior",
+        "tx-pc-22-012-expose-other-ordinary",
+        "tx-pc-22-012-expose-other-prior",
+        "tx-pc-22-012-expose-other-provider",
+        "tx-pc-22-012-expose-other-provider-prior",
+        "tx-pc-22-012-bodily-substance-ordinary",
+        "tx-pc-22-012-bodily-substance-prior",
+        "tx-pc-22-012-bodily-substance-provider",
+        "tx-pc-22-012-bodily-substance-provider-prior"
+      ],
+      "offenseSections": [
+        "21.07",
+        "21.08",
+        "22.012"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-intoxication-harm.json",
+      "records": 15,
+      "ids": [
+        "tx-pc-49-045-ordinary",
+        "tx-pc-49-045-prior-manslaughter",
+        "tx-pc-49-045-two-priors",
+        "tx-pc-49-07-ordinary",
+        "tx-pc-49-07-firefighter",
+        "tx-pc-49-07-ems",
+        "tx-pc-49-07-peace-officer",
+        "tx-pc-49-07-judge",
+        "tx-pc-49-07-persistent-vegetative-state",
+        "tx-vehicular-homicide",
+        "tx-pc-49-08-firefighter",
+        "tx-pc-49-08-ems",
+        "tx-pc-49-08-peace-officer",
+        "tx-pc-49-08-judge",
+        "tx-pc-49-08-multiple-deaths"
+      ],
+      "offenseSections": [
+        "49.045",
+        "49.07",
+        "49.08"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-justice-process.json",
+      "records": 17,
+      "ids": [
+        "tx-pc-37-09-pending",
+        "tx-pc-37-09-pending-corpse",
+        "tx-pc-37-09-subsequent",
+        "tx-pc-37-09-subsequent-corpse",
+        "tx-pc-37-09-fabricating",
+        "tx-pc-37-09-unreported-corpse",
+        "tx-pc-36-06-retaliation",
+        "tx-pc-36-06-retaliation-juror",
+        "tx-pc-36-06-obstruction",
+        "tx-pc-36-06-obstruction-juror",
+        "tx-pc-36-06-disclosure",
+        "tx-pc-36-06-disclosure-injury",
+        "tx-pc-38-15-a-1",
+        "tx-pc-38-15-a-2",
+        "tx-pc-38-15-a-3",
+        "tx-pc-38-15-a-4",
+        "tx-pc-38-15-a-5"
+      ],
+      "offenseSections": [
+        "36.06",
+        "37.09",
+        "38.15"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-mail-identity.json",
+      "records": 23,
+      "ids": [
+        "tx-pc-31-20-deprive-under-10",
+        "tx-pc-31-20-deprive-10-29",
+        "tx-pc-31-20-deprive-30-plus",
+        "tx-pc-31-20-instrument-under-10",
+        "tx-pc-31-20-instrument-10-29",
+        "tx-pc-31-20-instrument-30-plus",
+        "tx-pc-31-20-identity-under-10",
+        "tx-pc-31-20-identity-under-10-vulnerable",
+        "tx-pc-31-20-identity-10-19",
+        "tx-pc-31-20-identity-10-19-vulnerable",
+        "tx-pc-31-20-identity-20-49",
+        "tx-pc-31-20-identity-20-49-vulnerable",
+        "tx-pc-31-20-identity-50-plus",
+        "tx-pc-31-20-negotiable-up-to-5",
+        "tx-pc-31-20-negotiable-up-to-5-vulnerable",
+        "tx-pc-31-20-negotiable-6-9",
+        "tx-pc-31-20-negotiable-6-9-vulnerable",
+        "tx-pc-31-20-negotiable-10-49",
+        "tx-pc-31-20-negotiable-10-49-vulnerable",
+        "tx-pc-31-20-negotiable-50-plus",
+        "tx-pc-31-11-alter",
+        "tx-pc-31-11-known",
+        "tx-pc-31-11-reasonable"
+      ],
+      "offenseSections": [
+        "31.11",
+        "31.20"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-mail-key.json",
+      "records": 2,
+      "ids": [
+        "tx-pc-32-56-mail-key-ordinary",
+        "tx-pc-32-56-mail-key-repeat"
+      ],
+      "offenseSections": [
+        "32.56"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-media-phishing.json",
+      "records": 12,
+      "ids": [
+        "tx-pc-32-56-media-under-100",
+        "tx-pc-32-56-media-100-749",
+        "tx-pc-32-56-media-750-2499",
+        "tx-pc-32-56-media-2500-29999",
+        "tx-pc-32-56-media-30000-149999",
+        "tx-pc-32-56-media-150000-plus",
+        "tx-pc-32-56-phishing-under-100",
+        "tx-pc-32-56-phishing-100-749",
+        "tx-pc-32-56-phishing-750-2499",
+        "tx-pc-32-56-phishing-2500-29999",
+        "tx-pc-32-56-phishing-30000-149999",
+        "tx-pc-32-56-phishing-150000-plus"
+      ],
+      "offenseSections": [
+        "32.56"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-organized-retail.json",
+      "records": 24,
+      "ids": [
+        "tx-pc-31-16-concert-under100",
+        "tx-pc-31-16-concert-100-750",
+        "tx-pc-31-16-concert-750-2500",
+        "tx-pc-31-16-concert-2500-30000",
+        "tx-pc-31-16-concert-30000-150000",
+        "tx-pc-31-16-concert-150000-plus",
+        "tx-pc-31-16-repeated-under100",
+        "tx-pc-31-16-repeated-100-750",
+        "tx-pc-31-16-repeated-750-2500",
+        "tx-pc-31-16-repeated-2500-30000",
+        "tx-pc-31-16-repeated-30000-150000",
+        "tx-pc-31-16-repeated-150000-plus",
+        "tx-pc-31-16-benefit-under100",
+        "tx-pc-31-16-benefit-100-750",
+        "tx-pc-31-16-benefit-750-2500",
+        "tx-pc-31-16-benefit-2500-30000",
+        "tx-pc-31-16-benefit-30000-150000",
+        "tx-pc-31-16-benefit-150000-plus",
+        "tx-pc-31-16-overwhelm-under100",
+        "tx-pc-31-16-overwhelm-100-750",
+        "tx-pc-31-16-overwhelm-750-2500",
+        "tx-pc-31-16-overwhelm-2500-30000",
+        "tx-pc-31-16-overwhelm-30000-150000",
+        "tx-pc-31-16-overwhelm-150000-plus"
+      ],
+      "offenseSections": [
+        "31.16"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-possession-weights.json",
+      "records": 23,
+      "ids": [
+        "tx-hsc-481-115-e",
+        "tx-hsc-481-115-f",
+        "tx-hsc-481-116-d",
+        "tx-hsc-481-116-e",
+        "tx-hsc-481-117-b",
+        "tx-hsc-481-117-c",
+        "tx-hsc-481-117-d",
+        "tx-hsc-481-117-e",
+        "tx-hsc-481-1161-b-1",
+        "tx-hsc-481-1161-b-2",
+        "tx-hsc-481-1161-b-3",
+        "tx-hsc-481-1161-b-4",
+        "tx-hsc-481-1161-b-5",
+        "tx-hsc-481-1161-b-6",
+        "tx-hsc-481-121-b-2",
+        "tx-hsc-481-121-b-3",
+        "tx-hsc-481-121-b-4",
+        "tx-hsc-481-121-b-5",
+        "tx-hsc-481-121-b-6",
+        "tx-hsc-483-041-possession",
+        "tx-hsc-483-041-sale",
+        "tx-hsc-481-121-zone-two-ounces",
+        "tx-pc-30-05-residential-treatment"
+      ],
+      "offenseSections": [
+        "30.05",
+        "481.115",
+        "481.116",
+        "481.1161",
+        "481.117",
+        "481.121",
+        "483.041"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-priority-closeout.json",
+      "records": 14,
+      "ids": [
+        "tx-aggravated-assault",
+        "tx-pc-22-02-a-2",
+        "tx-driving-while-license-invalid",
+        "tx-driving-while-license-invalid-prior",
+        "tx-driving-while-license-invalid-financial",
+        "tx-driving-while-license-invalid-intoxication",
+        "tx-driving-while-license-invalid-collision",
+        "tx-protective-order-violation",
+        "tx-protective-order-violation-victim",
+        "tx-protective-order-violation-weapon",
+        "tx-protective-order-violation-priors",
+        "tx-protective-order-violation-assault-stalking",
+        "tx-pc-46-02-a-5",
+        "tx-pc-46-02-a-6"
+      ],
+      "offenseSections": [
+        "22.02",
+        "25.07",
+        "46.02",
+        "521.457"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-prohibited-possession.json",
+      "records": 26,
+      "ids": [
+        "tx-pc-46-04-felony-window",
+        "tx-pc-46-04-felony-after-window",
+        "tx-pc-46-04-gang-vehicle",
+        "tx-pc-46-04-family-assault-window",
+        "tx-pc-46-041-armor",
+        "tx-pc-46-10-prison-weapon",
+        "tx-pc-38-11-provide-substance-ordinary",
+        "tx-pc-38-11-provide-substance-employee",
+        "tx-pc-38-11-provide-substance-employee-death",
+        "tx-pc-38-11-take-inside-ordinary",
+        "tx-pc-38-11-take-inside-employee",
+        "tx-pc-38-11-take-inside-employee-death",
+        "tx-pc-38-11-take-property-ordinary",
+        "tx-pc-38-11-take-property-employee",
+        "tx-pc-38-11-take-property-employee-death",
+        "tx-pc-38-11-provide-weapon",
+        "tx-pc-38-11-provide-device",
+        "tx-pc-38-11-provide-money",
+        "tx-pc-38-11-provide-tobacco",
+        "tx-pc-38-11-possess-substance",
+        "tx-pc-38-11-possess-weapon",
+        "tx-pc-38-11-confined-device",
+        "tx-pc-38-11-civil-device",
+        "tx-pc-38-11-acquire-device",
+        "tx-pc-38-11-relay-device",
+        "tx-pc-38-11-pay-service"
+      ],
+      "offenseSections": [
+        "38.11",
+        "46.04",
+        "46.041",
+        "46.10"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-property-access.json",
+      "records": 5,
+      "ids": [
+        "tx-pc-31-03-e-1",
+        "tx-pc-31-03-e-2-b",
+        "tx-pc-31-03-e-3",
+        "tx-criminal-trespass",
+        "tx-pc-31-07-unauthorized-use"
+      ],
+      "offenseSections": [
+        "30.05",
+        "31.03",
+        "31.07"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-property-interference.json",
+      "records": 11,
+      "ids": [
+        "tx-pc-28-08-under-100",
+        "tx-pc-28-08-100-750",
+        "tx-pc-28-08-750-2500",
+        "tx-pc-28-08-2500-30000",
+        "tx-pc-28-08-30000-150000",
+        "tx-pc-28-08-150000-300000",
+        "tx-pc-28-08-300000-plus",
+        "tx-pc-28-08-protected-place",
+        "tx-pc-28-09-ordinary",
+        "tx-pc-28-09-damage-100000",
+        "tx-pc-28-09-specified-method"
+      ],
+      "offenseSections": [
+        "28.08",
+        "28.09"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-property-loss.json",
+      "records": 13,
+      "ids": [
+        "tx-criminal-mischief",
+        "tx-pc-28-03-b-1-a",
+        "tx-pc-28-03-b-2",
+        "tx-pc-28-03-b-3-a",
+        "tx-pc-28-03-b-4-a",
+        "tx-pc-28-03-b-5-a",
+        "tx-pc-28-03-b-6-a",
+        "tx-pc-28-03-b-7",
+        "tx-pc-31-03-e-4-a",
+        "tx-pc-31-03-e-4-c",
+        "tx-pc-31-03-e-5",
+        "tx-pc-31-03-e-6-a",
+        "tx-pc-31-03-e-7"
+      ],
+      "offenseSections": [
+        "28.03",
+        "31.03"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-protected-assault.json",
+      "records": 24,
+      "ids": [
+        "tx-pc-22-01-public-servant",
+        "tx-pc-22-01-peace-officer",
+        "tx-pc-22-01-judge",
+        "tx-pc-22-01-custody-contractor",
+        "tx-pc-22-01-security",
+        "tx-pc-22-01-emergency",
+        "tx-pc-22-01-process-server",
+        "tx-pc-22-01-forced-abortion-injury",
+        "tx-pc-22-01-pregnant",
+        "tx-pc-22-01-hospital",
+        "tx-pc-22-01-utility",
+        "tx-pc-22-01-civil-office-1",
+        "tx-pc-22-01-civil-office-2",
+        "tx-pc-22-01-civil-office-3",
+        "tx-pc-22-01-civil-contractor-1",
+        "tx-pc-22-01-civil-contractor-2",
+        "tx-pc-22-01-civil-contractor-3",
+        "tx-pc-22-01-ordinary-2",
+        "tx-pc-22-01-sports-2",
+        "tx-pc-22-01-forced-abortion-2",
+        "tx-pc-22-01-ordinary-3",
+        "tx-pc-22-01-sports-3",
+        "tx-pc-22-01-forced-abortion-3",
+        "tx-pc-22-01-elderly-disabled-contact"
+      ],
+      "offenseSections": [
+        "22.01"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-protective-firearms.json",
+      "records": 5,
+      "ids": [
+        "tx-pc-46-04-dissolution-order",
+        "tx-pc-46-04-family-order",
+        "tx-pc-46-04-emergency-order",
+        "tx-pc-46-04-chapter7b-order",
+        "tx-pc-46-04-foreign-order"
+      ],
+      "offenseSections": [
+        "46.04"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-protective-order-followups.json",
+      "records": 10,
+      "ids": [
+        "tx-pc-25-071-direct-ordinary",
+        "tx-pc-25-071-direct-priors",
+        "tx-pc-25-071-indirect-ordinary",
+        "tx-pc-25-071-indirect-priors",
+        "tx-pc-25-071-no-contact-ordinary",
+        "tx-pc-25-071-no-contact-priors",
+        "tx-pc-25-071-proximity-ordinary",
+        "tx-pc-25-071-proximity-priors",
+        "tx-pc-25-072-ordinary",
+        "tx-pc-25-072-qualifying-weapon"
+      ],
+      "offenseSections": [
+        "25.071",
+        "25.072"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-public-peace.json",
+      "records": 25,
+      "ids": [
+        "tx-pc-42-01-public-discharge",
+        "tx-pc-42-01-alarming-display",
+        "tx-pc-42-01-road-discharge",
+        "tx-pc-42-12",
+        "tx-pc-42-03-obstruct-ordinary",
+        "tx-pc-42-03-obstruct-emergency-vehicle",
+        "tx-pc-42-03-obstruct-emergency-facility",
+        "tx-pc-42-03-obstruct-exhibition",
+        "tx-pc-42-03-obstruct-exhibition-prior",
+        "tx-pc-42-03-obstruct-exhibition-intoxicated",
+        "tx-pc-42-03-obstruct-exhibition-injury",
+        "tx-pc-42-03-order-obstruction-ordinary",
+        "tx-pc-42-03-order-obstruction-emergency-vehicle",
+        "tx-pc-42-03-order-obstruction-emergency-facility",
+        "tx-pc-42-03-order-obstruction-exhibition",
+        "tx-pc-42-03-order-obstruction-exhibition-prior",
+        "tx-pc-42-03-order-obstruction-exhibition-intoxicated",
+        "tx-pc-42-03-order-obstruction-exhibition-injury",
+        "tx-pc-42-03-order-hazard-ordinary",
+        "tx-pc-42-03-order-hazard-emergency-vehicle",
+        "tx-pc-42-03-order-hazard-emergency-facility",
+        "tx-pc-42-03-order-hazard-exhibition",
+        "tx-pc-42-03-order-hazard-exhibition-prior",
+        "tx-pc-42-03-order-hazard-exhibition-intoxicated",
+        "tx-pc-42-03-order-hazard-exhibition-injury"
+      ],
+      "offenseSections": [
+        "42.01",
+        "42.03",
+        "42.12"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-railroad-interference.json",
+      "records": 24,
+      "ids": [
+        "tx-pc-28-07-projectile-ordinary",
+        "tx-pc-28-07-projectile-injury",
+        "tx-pc-28-07-entry",
+        "tx-pc-28-07-tamper-under-100",
+        "tx-pc-28-07-tamper-100-750",
+        "tx-pc-28-07-tamper-750-2500",
+        "tx-pc-28-07-tamper-2500-30000",
+        "tx-pc-28-07-tamper-30000-150000",
+        "tx-pc-28-07-tamper-150000-300000",
+        "tx-pc-28-07-tamper-300000-plus",
+        "tx-pc-28-07-obstruct-under-100",
+        "tx-pc-28-07-obstruct-100-750",
+        "tx-pc-28-07-obstruct-750-2500",
+        "tx-pc-28-07-obstruct-2500-30000",
+        "tx-pc-28-07-obstruct-30000-150000",
+        "tx-pc-28-07-obstruct-150000-300000",
+        "tx-pc-28-07-obstruct-300000-plus",
+        "tx-pc-28-07-derail-under-100",
+        "tx-pc-28-07-derail-100-750",
+        "tx-pc-28-07-derail-750-2500",
+        "tx-pc-28-07-derail-2500-30000",
+        "tx-pc-28-07-derail-30000-150000",
+        "tx-pc-28-07-derail-150000-300000",
+        "tx-pc-28-07-derail-300000-plus"
+      ],
+      "offenseSections": [
+        "28.07"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-ranked-arrest.json",
+      "records": 9,
+      "ids": [
+        "tx-pc-38-03-c",
+        "tx-pc-38-03-d",
+        "tx-evading-arrest",
+        "tx-pc-38-04-prior",
+        "tx-pc-38-04-vehicle",
+        "tx-failure-to-identify",
+        "tx-pc-38-02-fugitive-refusal",
+        "tx-pc-38-02-false",
+        "tx-pc-38-02-fugitive-false"
+      ],
+      "offenseSections": [
+        "38.02",
+        "38.03",
+        "38.04"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-ranked-burglary.json",
+      "records": 13,
+      "ids": [
+        "tx-pc-30-02-building",
+        "tx-pc-30-02-habitation",
+        "tx-pc-30-02-prescription",
+        "tx-pc-30-02-other-felony",
+        "tx-auto-burglary",
+        "tx-pc-30-04-one-prior",
+        "tx-pc-30-04-two-priors",
+        "tx-pc-30-04-rail",
+        "tx-pc-30-04-prescription",
+        "tx-pc-30-05-habitation",
+        "tx-pc-30-05-superfund",
+        "tx-pc-30-05-infrastructure",
+        "tx-trespass-after-warning"
+      ],
+      "offenseSections": [
+        "30.02",
+        "30.04",
+        "30.05"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-ranked-delivery.json",
+      "records": 14,
+      "ids": [
+        "tx-hsc-481-112-b",
+        "tx-hsc-481-112-c",
+        "tx-hsc-481-112-d",
+        "tx-hsc-481-112-e",
+        "tx-hsc-481-112-f",
+        "tx-hsc-481-1123-b",
+        "tx-hsc-481-1123-c",
+        "tx-hsc-481-1123-d",
+        "tx-hsc-481-1123-e",
+        "tx-hsc-481-1123-f",
+        "tx-hsc-481-113-b",
+        "tx-hsc-481-113-c",
+        "tx-hsc-481-113-d",
+        "tx-hsc-481-113-e"
+      ],
+      "offenseSections": [
+        "481.112",
+        "481.1123",
+        "481.113"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-ranked-possession.json",
+      "records": 6,
+      "ids": [
+        "tx-hsc-481-115-b",
+        "tx-possession-of-marijuana",
+        "tx-hsc-481-115-c",
+        "tx-hsc-481-116-b",
+        "tx-hsc-481-115-d",
+        "tx-hsc-481-116-c"
+      ],
+      "offenseSections": [
+        "481.115",
+        "481.116",
+        "481.121"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-ranked-theft.json",
+      "records": 2,
+      "ids": [
+        "tx-pc-31-03-e-2-a",
+        "tx-pc-31-03-e-4-d"
+      ],
+      "offenseSections": [
+        "31.03"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-real-property.json",
+      "records": 3,
+      "ids": [
+        "tx-pc-32-56-false-property-instrument",
+        "tx-pc-32-57-advertise",
+        "tx-pc-32-57-transaction"
+      ],
+      "offenseSections": [
+        "32.56",
+        "32.57"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-records-bail.json",
+      "records": 48,
+      "ids": [
+        "tx-pc-37-08-investigator",
+        "tx-pc-37-08-agency-employee",
+        "tx-pc-37-08-corrections-jailer",
+        "tx-pc-38-10-ordinary",
+        "tx-pc-38-10-fine-only",
+        "tx-pc-38-10-felony",
+        "tx-pc-37-10-false-entry-ordinary",
+        "tx-pc-37-10-false-entry-ordinary-harm",
+        "tx-pc-37-10-false-entry-issued-document",
+        "tx-pc-37-10-false-entry-issued-document-harm",
+        "tx-pc-37-10-false-entry-expert-report",
+        "tx-pc-37-10-false-entry-testing-device-report",
+        "tx-pc-37-10-false-entry-search-warrant",
+        "tx-pc-37-10-fabricate-present-use-ordinary",
+        "tx-pc-37-10-fabricate-present-use-ordinary-harm",
+        "tx-pc-37-10-fabricate-present-use-issued-document",
+        "tx-pc-37-10-fabricate-present-use-issued-document-harm",
+        "tx-pc-37-10-fabricate-present-use-expert-report",
+        "tx-pc-37-10-fabricate-present-use-testing-device-report",
+        "tx-pc-37-10-fabricate-present-use-search-warrant",
+        "tx-pc-37-10-destroy-conceal-impair-ordinary",
+        "tx-pc-37-10-destroy-conceal-impair-ordinary-harm",
+        "tx-pc-37-10-destroy-conceal-impair-issued-document",
+        "tx-pc-37-10-destroy-conceal-impair-issued-document-harm",
+        "tx-pc-37-10-destroy-conceal-impair-expert-report",
+        "tx-pc-37-10-destroy-conceal-impair-testing-device-report",
+        "tx-pc-37-10-destroy-conceal-impair-search-warrant",
+        "tx-pc-37-10-possess-sell-unlawful-use-ordinary",
+        "tx-pc-37-10-possess-sell-unlawful-use-ordinary-harm",
+        "tx-pc-37-10-possess-sell-unlawful-use-issued-document",
+        "tx-pc-37-10-possess-sell-unlawful-use-issued-document-harm",
+        "tx-pc-37-10-possess-sell-unlawful-use-expert-report",
+        "tx-pc-37-10-possess-sell-unlawful-use-testing-device-report",
+        "tx-pc-37-10-possess-sell-unlawful-use-search-warrant",
+        "tx-pc-37-10-make-present-use-false-ordinary",
+        "tx-pc-37-10-make-present-use-false-ordinary-harm",
+        "tx-pc-37-10-make-present-use-false-issued-document",
+        "tx-pc-37-10-make-present-use-false-issued-document-harm",
+        "tx-pc-37-10-make-present-use-false-expert-report",
+        "tx-pc-37-10-make-present-use-false-testing-device-report",
+        "tx-pc-37-10-make-present-use-false-search-warrant",
+        "tx-pc-37-10-possess-sell-unlawfully-obtained-ordinary",
+        "tx-pc-37-10-possess-sell-unlawfully-obtained-ordinary-harm",
+        "tx-pc-37-10-possess-sell-unlawfully-obtained-issued-document",
+        "tx-pc-37-10-possess-sell-unlawfully-obtained-issued-document-harm",
+        "tx-pc-37-10-possess-sell-unlawfully-obtained-expert-report",
+        "tx-pc-37-10-possess-sell-unlawfully-obtained-testing-device-report",
+        "tx-pc-37-10-possess-sell-unlawfully-obtained-search-warrant"
+      ],
+      "offenseSections": [
+        "37.08",
+        "37.10",
+        "38.10"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-road-safety.json",
+      "records": 16,
+      "ids": [
+        "tx-reckless-driving",
+        "tx-tn-545-420-ordinary",
+        "tx-tn-545-420-one-prior",
+        "tx-tn-545-420-intoxicated",
+        "tx-tn-545-420-open-container",
+        "tx-tn-545-420-two-priors",
+        "tx-tn-545-420-bodily-injury",
+        "tx-tn-545-420-serious-or-death",
+        "tx-tn-550-021-death",
+        "tx-tn-550-021-serious-injury",
+        "tx-tn-550-021-other-injury",
+        "tx-tn-550-022-under-200",
+        "tx-tn-550-022-200-plus",
+        "tx-tn-550-022-freeway-relocation",
+        "tx-tn-550-024-under-200",
+        "tx-tn-550-024-200-plus"
+      ],
+      "offenseSections": [
+        "545.401",
+        "545.420",
+        "550.021",
+        "550.022",
+        "550.024"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-roadway-duties.json",
+      "records": 22,
+      "ids": [
+        "tx-trc-545-421-ordinary",
+        "tx-trc-545-421-imminent-danger",
+        "tx-trc-550-025-notify-under-200",
+        "tx-trc-550-025-notify-200-plus",
+        "tx-trc-550-025-license-under-200",
+        "tx-trc-550-025-license-200-plus",
+        "tx-trc-504-945-wrong-vehicle",
+        "tx-trc-504-945-wrong-vehicle-owner-alteration",
+        "tx-trc-504-945-wrong-period",
+        "tx-trc-504-945-wrong-period-owner-alteration",
+        "tx-trc-504-945-blur",
+        "tx-trc-504-945-blur-owner-alteration",
+        "tx-trc-504-945-device",
+        "tx-trc-504-945-device-owner-alteration",
+        "tx-trc-504-945-angle",
+        "tx-trc-504-945-angle-owner-alteration",
+        "tx-trc-504-945-state-name",
+        "tx-trc-504-945-state-name-owner-alteration",
+        "tx-trc-504-945-fictitious",
+        "tx-trc-504-945-number-color-ordinary",
+        "tx-trc-504-945-number-color-one-prior",
+        "tx-trc-504-945-number-color-two-priors"
+      ],
+      "offenseSections": [
+        "504.945",
+        "545.421",
+        "550.025"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-robbery-restraint.json",
+      "records": 13,
+      "ids": [
+        "tx-robbery-in-the-second-degree",
+        "tx-robbery-in-the-first-degree",
+        "tx-pc-20-02-ordinary",
+        "tx-pc-20-02-child",
+        "tx-pc-20-02-risk",
+        "tx-pc-20-02-public-servant",
+        "tx-pc-20-02-custody",
+        "tx-pc-20-02-civil",
+        "tx-pc-20-02-peace-officer",
+        "tx-pc-20-02-judge",
+        "tx-pc-29-04-ordinary",
+        "tx-pc-29-04-vehicle",
+        "tx-pc-29-04-robbery"
+      ],
+      "offenseSections": [
+        "20.02",
+        "29.02",
+        "29.03",
+        "29.04"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-secured-transactions.json",
+      "records": 41,
+      "ids": [
+        "tx-pc-32-33-hinder-under-100",
+        "tx-pc-32-33-proceeds-under-100",
+        "tx-pc-32-33-hinder-100-749",
+        "tx-pc-32-33-proceeds-100-749",
+        "tx-pc-32-33-hinder-750-2499",
+        "tx-pc-32-33-proceeds-750-2499",
+        "tx-pc-32-33-hinder-2500-29999",
+        "tx-pc-32-33-proceeds-2500-29999",
+        "tx-pc-32-33-hinder-30000-149999",
+        "tx-pc-32-33-proceeds-30000-149999",
+        "tx-pc-32-33-hinder-150000-299999",
+        "tx-pc-32-33-proceeds-150000-299999",
+        "tx-pc-32-33-hinder-300000-plus",
+        "tx-pc-32-33-proceeds-300000-plus",
+        "tx-pc-32-34-branch-1-under-30000",
+        "tx-pc-32-34-branch-1-30000-149999",
+        "tx-pc-32-34-branch-1-150000-299999",
+        "tx-pc-32-34-branch-1-300000-plus",
+        "tx-pc-32-34-branch-2-under-30000",
+        "tx-pc-32-34-branch-2-30000-149999",
+        "tx-pc-32-34-branch-2-150000-299999",
+        "tx-pc-32-34-branch-2-300000-plus",
+        "tx-pc-32-34-branch-3-under-30000",
+        "tx-pc-32-34-branch-3-30000-149999",
+        "tx-pc-32-34-branch-3-150000-299999",
+        "tx-pc-32-34-branch-3-300000-plus",
+        "tx-pc-32-34-location",
+        "tx-pc-32-35-vendor-under-100",
+        "tx-pc-32-35-vendor-100-749",
+        "tx-pc-32-35-vendor-750-2499",
+        "tx-pc-32-35-vendor-2500-29999",
+        "tx-pc-32-35-vendor-30000-149999",
+        "tx-pc-32-35-vendor-150000-299999",
+        "tx-pc-32-35-vendor-300000-plus",
+        "tx-pc-32-35-arranger-under-100",
+        "tx-pc-32-35-arranger-100-749",
+        "tx-pc-32-35-arranger-750-2499",
+        "tx-pc-32-35-arranger-2500-29999",
+        "tx-pc-32-35-arranger-30000-149999",
+        "tx-pc-32-35-arranger-150000-299999",
+        "tx-pc-32-35-arranger-300000-plus"
+      ],
+      "offenseSections": [
+        "32.33",
+        "32.34",
+        "32.35"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-service-forgery.json",
+      "records": 49,
+      "ids": [
+        "tx-pc-31-04-secured-under-100",
+        "tx-pc-31-04-secured-100-750",
+        "tx-pc-31-04-secured-750-2500",
+        "tx-pc-31-04-secured-2500-30000",
+        "tx-pc-31-04-secured-30000-150000",
+        "tx-pc-31-04-secured-150000-300000",
+        "tx-pc-31-04-secured-300000-plus",
+        "tx-pc-31-04-diverted-under-100",
+        "tx-pc-31-04-diverted-100-750",
+        "tx-pc-31-04-diverted-750-2500",
+        "tx-pc-31-04-diverted-2500-30000",
+        "tx-pc-31-04-diverted-30000-150000",
+        "tx-pc-31-04-diverted-150000-300000",
+        "tx-pc-31-04-diverted-300000-plus",
+        "tx-pc-31-04-rental-under-100",
+        "tx-pc-31-04-rental-100-750",
+        "tx-pc-31-04-rental-750-2500",
+        "tx-pc-31-04-rental-2500-30000",
+        "tx-pc-31-04-rental-30000-150000",
+        "tx-pc-31-04-rental-150000-300000",
+        "tx-pc-31-04-rental-300000-plus",
+        "tx-pc-31-04-nonpayment-under-100",
+        "tx-pc-31-04-nonpayment-100-750",
+        "tx-pc-31-04-nonpayment-750-2500",
+        "tx-pc-31-04-nonpayment-2500-30000",
+        "tx-pc-31-04-nonpayment-30000-150000",
+        "tx-pc-31-04-nonpayment-150000-300000",
+        "tx-pc-31-04-nonpayment-300000-plus",
+        "tx-pc-32-21-ordinary",
+        "tx-pc-32-21-ordinary-elderly",
+        "tx-pc-32-21-commercial",
+        "tx-pc-32-21-commercial-elderly",
+        "tx-pc-32-21-currency",
+        "tx-pc-32-21-currency-elderly",
+        "tx-pc-32-21-government-record",
+        "tx-pc-32-21-government-record-elderly",
+        "tx-pc-32-21-government-interest",
+        "tx-pc-32-21-government-interest-elderly",
+        "tx-pc-32-21-value-under-100",
+        "tx-pc-32-21-value-under-100-elderly",
+        "tx-pc-32-21-value-100-750",
+        "tx-pc-32-21-value-100-750-elderly",
+        "tx-pc-32-21-value-750-2500",
+        "tx-pc-32-21-value-750-2500-elderly",
+        "tx-pc-32-21-value-2500-30000",
+        "tx-pc-32-21-value-2500-30000-elderly",
+        "tx-pc-32-21-value-30000-150000",
+        "tx-pc-32-21-value-30000-150000-elderly",
+        "tx-pc-32-21-value-150000-plus"
+      ],
+      "offenseSections": [
+        "31.04",
+        "32.21"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-sexual-commerce.json",
+      "records": 21,
+      "ids": [
+        "tx-pc-43-02-ordinary",
+        "tx-pc-43-02-one-two-priors",
+        "tx-pc-43-02-three-priors",
+        "tx-pc-43-021-adult-first",
+        "tx-pc-43-021-adult-first-school",
+        "tx-pc-43-021-adult-prior",
+        "tx-pc-43-021-adult-prior-school",
+        "tx-pc-43-021-minor-actual",
+        "tx-pc-43-021-minor-actual-school",
+        "tx-pc-43-021-minor-represented",
+        "tx-pc-43-021-minor-represented-school",
+        "tx-pc-43-021-minor-believed",
+        "tx-pc-43-021-minor-believed-school",
+        "tx-pc-43-03-proceeds-ordinary",
+        "tx-pc-43-03-proceeds-prior",
+        "tx-pc-43-03-proceeds-minor",
+        "tx-pc-43-03-solicit-ordinary",
+        "tx-pc-43-03-solicit-prior",
+        "tx-pc-43-03-solicit-minor",
+        "tx-pc-43-032",
+        "tx-pc-43-04"
+      ],
+      "offenseSections": [
+        "43.02",
+        "43.021",
+        "43.03",
+        "43.032",
+        "43.04"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-supervision-obstruction.json",
+      "records": 10,
+      "ids": [
+        "tx-pc-38-05-harbor-ordinary",
+        "tx-pc-38-05-harbor-known-felony",
+        "tx-pc-38-05-means-ordinary",
+        "tx-pc-38-05-means-known-felony",
+        "tx-pc-38-05-warn-ordinary",
+        "tx-pc-38-05-warn-known-felony",
+        "tx-pc-38-112-ordinary",
+        "tx-pc-38-112-super-intensive",
+        "tx-pc-38-14-take",
+        "tx-pc-38-14-attempt"
+      ],
+      "offenseSections": [
+        "38.05",
+        "38.112",
+        "38.14"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-theft-instruments.json",
+      "records": 18,
+      "ids": [
+        "tx-pc-16-01-possess-intended-capital",
+        "tx-pc-16-01-possess-intended-f1",
+        "tx-pc-16-01-possess-intended-f2",
+        "tx-pc-16-01-possess-intended-f3",
+        "tx-pc-16-01-possess-intended-sj",
+        "tx-pc-16-01-possess-intended-a",
+        "tx-pc-16-01-possess-intended-b",
+        "tx-pc-16-01-manufacture",
+        "tx-pc-16-01-adapt",
+        "tx-pc-16-01-sell",
+        "tx-pc-16-01-install",
+        "tx-pc-16-01-set-up",
+        "tx-pc-31-15-possess",
+        "tx-pc-31-15-manufacture",
+        "tx-pc-31-15-sell",
+        "tx-pc-31-15-offer",
+        "tx-pc-31-15-distribute",
+        "tx-pc-30-03-coin-machine"
+      ],
+      "offenseSections": [
+        "16.01",
+        "30.03",
+        "31.15"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-threats-alerts.json",
+      "records": 16,
+      "ids": [
+        "tx-pc-22-07-emergency",
+        "tx-pc-22-07-ordinary-fear",
+        "tx-pc-22-07-family",
+        "tx-pc-22-07-public-servant",
+        "tx-pc-22-07-peace-officer",
+        "tx-pc-22-07-judge",
+        "tx-pc-22-07-interruption",
+        "tx-pc-22-07-interruption-loss",
+        "tx-pc-22-07-public-service",
+        "tx-pc-22-07-public-fear",
+        "tx-pc-22-07-government",
+        "tx-pc-42-06-ordinary",
+        "tx-pc-42-06-institution-service",
+        "tx-pc-42-0601-ordinary",
+        "tx-pc-42-0601-repeat",
+        "tx-pc-42-0601-injury-death"
+      ],
+      "offenseSections": [
+        "22.07",
+        "42.06",
+        "42.0601"
+      ],
+      "stage": "merged_research_not_live_verification"
+    },
+    {
+      "file": "shared/texas-vulnerable-financial.json",
+      "records": 9,
+      "ids": [
+        "tx-pc-32-53-exploitation-child",
+        "tx-pc-32-53-exploitation-elderly",
+        "tx-pc-32-53-exploitation-disabled",
+        "tx-pc-32-55-financial-abuse-under-100",
+        "tx-pc-32-55-financial-abuse-100-749",
+        "tx-pc-32-55-financial-abuse-750-2499",
+        "tx-pc-32-55-financial-abuse-2500-29999",
+        "tx-pc-32-55-financial-abuse-30000-149999",
+        "tx-pc-32-55-financial-abuse-150000-plus"
+      ],
+      "offenseSections": [
+        "32.53",
+        "32.55"
+      ],
+      "stage": "merged_research_not_live_verification"
+    }
+  ],
+  "baselineEligible": [
+    {
+      "id": "tx-involuntary-manslaughter",
+      "code": "19.04",
+      "provisions": 1
+    },
+    {
+      "id": "tx-criminally-negligent-homicide",
+      "code": "19.05",
+      "provisions": 1
+    },
+    {
+      "id": "tx-sexual-exploitation-of-minor",
+      "code": "43.25",
+      "provisions": 1
+    },
+    {
+      "id": "tx-possession-of-prohibited-weapon",
+      "code": "46.05",
+      "provisions": 1
+    },
+    {
+      "id": "tx-insurance-fraud",
+      "code": "35.02",
+      "provisions": 1
+    },
+    {
+      "id": "tx-dui-first-offense",
+      "code": "49.04(b)",
+      "provisions": 9
+    },
+    {
+      "id": "tx-dui-second-offense",
+      "code": "49.09(a)",
+      "provisions": 9
+    },
+    {
+      "id": "tx-criminal-attempt",
+      "code": "MPC § 5.01 / TX attempt statute",
+      "provisions": 1
+    },
+    {
+      "id": "tx-conspiracy",
+      "code": "MPC § 5.03 / TX conspiracy statute",
+      "provisions": 1
+    },
+    {
+      "id": "tx-aiding-and-abetting",
+      "code": "MPC § 2.06 / TX accomplice statute",
+      "provisions": 1
+    },
+    {
+      "id": "tx-criminal-solicitation",
+      "code": "MPC § 5.02 / TX solicitation statute",
+      "provisions": 1
+    },
+    {
+      "id": "tx-rico-organized-crime",
+      "code": "TX organized crime / racketeering statute",
+      "provisions": 1
+    },
+    {
+      "id": "tx-money-laundering",
+      "code": "TX money laundering statute",
+      "provisions": 1
+    },
+    {
+      "id": "tx-dwi-bac-015",
+      "code": "49.04(d)",
+      "provisions": 9
+    },
+    {
+      "id": "tx-dwi-open-container",
+      "code": "49.04(c)",
+      "provisions": 9
+    }
+  ],
+  "heldLegacyIdentities": [
+    {
+      "id": "tx-felony-murder",
+      "code": "19.02(b)(3)",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"MURDER.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-domestic-violence-assault",
+      "code": "22.01",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"FAMILY VIOLENCE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-assault-on-peace-officer",
+      "code": "22.01(b)(1)",
+      "disposition": "require_exact_reselection",
+      "reason": "The legacy officer-assault identity requires selection of the applicable role, conduct and grade.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-menacing",
+      "code": "9.5",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"TERRORISTIC THREAT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-child-sexual-abuse",
+      "code": "21.11",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"INDECENCY WITH A CHILD.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-petty-theft",
+      "code": "31.03",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"THEFT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-theft-by-receiving",
+      "code": "31.03(a)",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"THEFT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-identity-theft",
+      "code": "32.51",
+      "disposition": "require_exact_reselection",
+      "reason": "The generic fraud identity requires selection of its conduct and quantity/grade branch.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-credit-card-fraud",
+      "code": "32.31",
+      "disposition": "require_exact_reselection",
+      "reason": "The generic fraud identity requires selection of its conduct and quantity/grade branch.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-embezzlement",
+      "code": "31.03",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"THEFT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-shoplifting",
+      "code": "31.03",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"THEFT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-burglary-in-the-first-degree",
+      "code": "30.02",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"BURGLARY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-burglary-in-the-second-degree",
+      "code": "30.02",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"BURGLARY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-residential-burglary",
+      "code": "30.02(a)(1)",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"BURGLARY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-commercial-burglary",
+      "code": "30.02(a)(2)",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"BURGLARY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-bank-robbery",
+      "code": "18 U.S.C. § 2113",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"AGGRAVATED ROBBERY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-possession-of-controlled-substance",
+      "code": "481.115",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OFFENSE: POSSESSION OF SUBSTANCE IN PENALTY GROUP 1 OR 1-B.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-possession-with-intent-to-distribute",
+      "code": "481.112",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OFFENSE: POSSESSION OF SUBSTANCE IN PENALTY GROUP 1 OR 1-B.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-distribution-of-controlled-substance",
+      "code": "481.112",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OFFENSE: MANUFACTURE OR DELIVERY OF SUBSTANCE IN PENALTY GROUP 1.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-manufacturing-controlled-substance",
+      "code": "481.112",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OFFENSE: MANUFACTURE OR DELIVERY OF SUBSTANCE IN PENALTY GROUP 1.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-drug-trafficking",
+      "code": "481.112",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OFFENSE: MANUFACTURE OR DELIVERY OF SUBSTANCE IN PENALTY GROUP 1.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-possession-of-drug-paraphernalia",
+      "code": "481.125",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OFFENSE: POSSESSION OR DELIVERY OF DRUG PARAPHERNALIA.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-maintaining-drug-house",
+      "code": "17.7",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OFFENSE: POSSESSION OF SUBSTANCE IN PENALTY GROUP 3.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-unlawful-carrying-of-weapon",
+      "code": "46.02",
+      "disposition": "require_exact_reselection",
+      "reason": "The section-wide carrying-weapons identity requires selection of the applicable conduct and grading branch.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-felon-in-possession-of-firearm",
+      "code": "46.04",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"UNLAWFUL POSSESSION OF FIREARM.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-discharge-of-firearm-in-city",
+      "code": "42.12",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DISCHARGE OF FIREARM IN CERTAIN MUNICIPALITIES.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-wire-fraud",
+      "code": "25.15",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"PRESUMPTION FOR THEFT BY CHECK OR SIMILAR SIGHT ORDER.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-mail-fraud",
+      "code": "1.19",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"FORGERY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-check-fraud",
+      "code": "32.41",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"ISSUANCE OF BAD CHECK OR SIMILAR SIGHT ORDER.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-tax-fraud",
+      "code": "171.212",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"FURNISHING FALSE INFORMATION TO CUSTOMS BROKER; CIVIL PENALTY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-forgery",
+      "code": "32.21",
+      "disposition": "require_exact_reselection",
+      "reason": "The generic fraud identity requires selection of its conduct and quantity/grade branch.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-computer-fraud",
+      "code": "33.02",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"BREACH OF COMPUTER SECURITY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-disorderly-conduct",
+      "code": "42.01",
+      "disposition": "require_exact_reselection",
+      "reason": "The section-wide disorderly-conduct identity requires selection of the applicable reviewed conduct and grading branch; no automatic successor is assigned.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-loitering",
+      "code": "25.3",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DISORDERLY CONDUCT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-dui-third-offense",
+      "code": "49.04",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"ENHANCED OFFENSES AND PENALTIES.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-hit-and-run",
+      "code": "550.021",
+      "disposition": "require_exact_reselection",
+      "reason": "The generic collision identity requires selection of the applicable duty and injury/damage grade.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-theft-under-2500",
+      "code": "31.03",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"THEFT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-terroristic-threat",
+      "code": "22.07",
+      "disposition": "require_exact_reselection",
+      "reason": "The section-wide terroristic-threat identity requires selection of its intent and grading branch.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-failure-to-appear",
+      "code": "38.10",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"BAIL JUMPING AND FAILURE TO APPEAR.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-probation-violation",
+      "code": "42A.751",
+      "disposition": "require_exact_reselection",
+      "reason": "The catalog citation is not a Texas statutory citation supported by TCSS; do not infer a state-law replacement.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-resisting-arrest",
+      "code": "38.03",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"RESISTING ARREST, SEARCH, OR TRANSPORTATION.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-open-container",
+      "code": "49.031",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"POSSESSION OF ALCOHOLIC BEVERAGE IN MOTOR VEHICLE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-minor-in-possession",
+      "code": "106.04",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"POSSESSION OF ALCOHOL BY A MINOR.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-false-info-to-police",
+      "code": "37.08",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"FALSE REPORT TO PEACE OFFICER, FEDERAL SPECIAL INVESTIGATOR, LAW ENFORCEMENT EMPLOYEE, CORRECTIONS OFFICER, OR JAILER.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-harassment",
+      "code": "42.07",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"HARASSMENT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-contempt-of-court",
+      "code": "21.002",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"INTERPRETERS FOR DEAF PERSONS.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-solicitation",
+      "code": "43.02",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"PROSTITUTION.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-driving-without-insurance",
+      "code": "601.051",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OPERATION OF MOTOR VEHICLE IN VIOLATION OF MOTOR VEHICLE LIABILITY INSURANCE REQUIREMENT; OFFENSE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-expired-registration",
+      "code": "502.412",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OPERATION OF VEHICLE WITH EXPIRED LICENSE PLATE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-expired-inspection",
+      "code": "548.602",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"OPERATING A VEHICLE WITHOUT COMPLYING WITH INSPECTION REQUIREMENTS AS CERTIFIED; OFFENSE; DISMISSAL OF CHARGE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-failure-to-pay-child-support",
+      "code": "25.05",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"CRIMINAL NONSUPPORT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-noise-violation",
+      "code": "42.01",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DISORDERLY CONDUCT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-indecent-exposure",
+      "code": "21.08",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"INDECENT EXPOSURE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-fake-id",
+      "code": "521.453",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"MISREPRESENTATION OF AGE BY A MINOR.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-animal-at-large",
+      "code": "822.005",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"ATTACK BY DOG.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-animal-cruelty-misdemeanor",
+      "code": "42.09",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"CRUELTY TO NONLIVESTOCK ANIMALS.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-illegal-camping",
+      "code": "48.05",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"CRIMINAL TRESPASS.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-panhandling",
+      "code": "42.03",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DISORDERLY CONDUCT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-unregistered-vehicle",
+      "code": "502.002",
+      "disposition": "require_exact_reselection",
+      "reason": "One or more required TCSS provisions was unavailable; the compound or section-specific charge is incomplete.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-curfew-violation",
+      "code": "51.03",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DELINQUENT CONDUCT; CONDUCT INDICATING A NEED FOR SUPERVISION.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-defective-vehicle-equipment",
+      "code": "547.004",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"GENERAL OFFENSES.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-truancy",
+      "code": "25.085",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"AGREEMENT FOR DISMISSAL OF PARENT CONTRIBUTING TO NONATTENDANCE CHARGE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-littering",
+      "code": "365.012",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"ILLEGAL DUMPING; DISCARDING LIGHTED MATERIALS; CRIMINAL PENALTIES.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-illegal-fireworks",
+      "code": "352.020",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"PROHIBITED USE OF FIREWORKS.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-alcohol-in-park",
+      "code": "48.02",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"POSSESSION OF ALCOHOLIC BEVERAGE IN MOTOR VEHICLE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-hunting-fishing-no-license",
+      "code": "66.006",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DEFINITIONS.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-accessory-after-the-fact",
+      "code": "MPC § 2.07 / TX accessory statute",
+      "disposition": "require_exact_reselection",
+      "reason": "The generic hindering identity requires exact conduct and grade reselection; no automatic successor is assigned.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-attempted-murder",
+      "code": "15.01",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"CRIMINAL ATTEMPT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-attempted-robbery",
+      "code": "TX attempted robbery statute / MPC § 5.01",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"CRIMINAL ATTEMPT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-attempted-sexual-assault",
+      "code": "TX attempted sexual assault statute / MPC § 5.01",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"CRIMINAL ATTEMPT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-gang-enhancement",
+      "code": "TX gang enhancement statute",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"ENGAGING IN ORGANIZED CRIMINAL ACTIVITY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-hate-crime-enhancement",
+      "code": "TX hate crime statute",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"PENALTY IF OFFENSE COMMITTED BECAUSE OF BIAS OR PREJUDICE.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-recidivist-enhancement",
+      "code": "TX habitual offender / recidivist statute",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"PENALTIES FOR REPEAT AND HABITUAL FELONY OFFENDERS ON TRIAL FOR FIRST, SECOND, OR THIRD DEGREE FELONY.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-firearm-in-felony-enhancement",
+      "code": "TX firearm enhancement statute",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"UNLAWFUL POSSESSION OF FIREARM.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-drug-school-zone-enhancement",
+      "code": "TX drug-free school zone statute",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DRUG-FREE ZONES.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-juvenile-delinquency-felony",
+      "code": "Fam. §51.02",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DELINQUENT CONDUCT; CONDUCT INDICATING A NEED FOR SUPERVISION.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-juvenile-delinquency-misdemeanor",
+      "code": "Fam. §51.02",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"DELINQUENT CONDUCT; CONDUCT INDICATING A NEED FOR SUPERVISION.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-juvenile-transfer-adult-court",
+      "code": "TX Juvenile Court Act — transfer / waiver provisions",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"WAIVER OF JURISDICTION AND DISCRETIONARY TRANSFER TO CRIMINAL COURT.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    },
+    {
+      "id": "tx-juvenile-firearm-possession",
+      "code": "TX juvenile firearm possession statute",
+      "disposition": "require_exact_reselection",
+      "reason": "TCSS section exists, but its official title \"MAKING A FIREARM ACCESSIBLE TO A CHILD.\" is not an exact or explicitly reviewed mapping for the catalog label.",
+      "restorationPolicy": "Do not reactivate or auto-alias; related new reviewed choices do not establish identity equivalence."
+    }
+  ],
+  "substantiveOpenApplications": [
+    {
+      "id": "TX-H01",
+      "scope": "§32.42 negligent deceptive-business conduct with only a qualifying prior Class A conviction",
+      "next": "Resolve missing/ambiguous statutory grading with controlling authority; no invented default."
+    },
+    {
+      "id": "TX-H02",
+      "scope": "§32.47 exactly one of the price/writing conditions satisfied",
+      "next": "Resolve statutory grading/application gap without assigning the neighboring branch by analogy."
+    },
+    {
+      "id": "TX-H03",
+      "scope": "Gift-card enactment count applications not supported by reviewed tiers",
+      "next": "Assess activated/noncounterfeit and packaging/count predicates; retain supported16choices, hold unsupported applications."
+    },
+    {
+      "id": "TX-H04",
+      "scope": "§42.01(a)(4) expressive-contact branch",
+      "next": "Obtain controlling scope support; Jimmerson discussion alone was not a merits holding."
+    },
+    {
+      "id": "TX-H05",
+      "scope": "Chapter51 and H.B.2017 dependent enhancement/application",
+      "next": "Current controlling judicial status and exact temporal/charge applicability; separate operational permission from printed law."
+    },
+    {
+      "id": "TX-H06",
+      "scope": "§16.01 lower-category result where intended offense is Class C",
+      "next": "Do not manufacture a below-Class-C category; retain explicit application gap."
+    }
+  ],
+  "penalChapters": [
+    {
+      "chapter": "CHAPTER 1. GENERAL PROVISIONS",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm",
+      "sourceSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+      "printedSectionOccurrences": 10,
+      "uniqueSectionNumbers": 10,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [
+        "1.03",
+        "1.07"
+      ],
+      "noPrimaryOffenseBinding": [
+        "1.01",
+        "1.02",
+        "1.03",
+        "1.04",
+        "1.05",
+        "1.06",
+        "1.07",
+        "1.08",
+        "1.09",
+        "1.10"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "dependency_only",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 2. BURDEN OF PROOF",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.2.htm",
+      "sourceSha256": "433e47cf57d777a65318997d4780da50460edf5f46f93ce0994df26cb2671d86",
+      "printedSectionOccurrences": 5,
+      "uniqueSectionNumbers": 5,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [
+        "2.02",
+        "2.03",
+        "2.04",
+        "2.05"
+      ],
+      "noPrimaryOffenseBinding": [
+        "2.01",
+        "2.02",
+        "2.03",
+        "2.04",
+        "2.05"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "dependency_only",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 3. MULTIPLE PROSECUTIONS",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.3.htm",
+      "sourceSha256": "031c804625144d3d05a0d2b78f825e9b98ece4530505c75f387bf8114ef6d007",
+      "printedSectionOccurrences": 4,
+      "uniqueSectionNumbers": 4,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [
+        "3.03",
+        "3.04"
+      ],
+      "noPrimaryOffenseBinding": [
+        "3.01",
+        "3.02",
+        "3.03",
+        "3.04"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "3.03"
+      ],
+      "stage": "dependency_only",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 6. CULPABILITY GENERALLY",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm",
+      "sourceSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+      "printedSectionOccurrences": 4,
+      "uniqueSectionNumbers": 4,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [
+        "6.01",
+        "6.02",
+        "6.03",
+        "6.04"
+      ],
+      "noPrimaryOffenseBinding": [
+        "6.01",
+        "6.02",
+        "6.03",
+        "6.04"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "6.01"
+      ],
+      "stage": "dependency_only",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 7. CRIMINAL RESPONSIBILITY FOR CONDUCT OF ANOTHER",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.7.htm",
+      "sourceSha256": "38d885b1a14cb461773cb81ab5794bd69311cb0e8397ed61e19ccdaaaae01daf",
+      "printedSectionOccurrences": 7,
+      "uniqueSectionNumbers": 7,
+      "primaryOffenseSections": [
+        "7.02"
+      ],
+      "dependencyOnlySections": [
+        "7.21",
+        "7.22"
+      ],
+      "noPrimaryOffenseBinding": [
+        "7.01",
+        "7.03",
+        "7.21",
+        "7.22",
+        "7.23",
+        "7.24"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 8. GENERAL DEFENSES TO CRIMINAL RESPONSIBILITY",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.8.htm",
+      "sourceSha256": "93bb3c52a1762e3b8b2daeb89afd48c5978bf13e8aba0a57fd06c41cb6d607cf",
+      "printedSectionOccurrences": 9,
+      "uniqueSectionNumbers": 9,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [
+        "8.06"
+      ],
+      "noPrimaryOffenseBinding": [
+        "8.01",
+        "8.02",
+        "8.03",
+        "8.04",
+        "8.05",
+        "8.06",
+        "8.07",
+        "8.08",
+        "8.09"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "dependency_only",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 9. JUSTIFICATION EXCLUDING CRIMINAL RESPONSIBILITY",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.9.htm",
+      "sourceSha256": "1f7d415f4f4fdc684819a37764ced3b38f6cd5d1f92c514fdb95abe0c075b422",
+      "printedSectionOccurrences": 24,
+      "uniqueSectionNumbers": 24,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [
+        "9.02",
+        "9.04",
+        "9.21",
+        "9.22",
+        "9.31",
+        "9.32",
+        "9.33",
+        "9.51"
+      ],
+      "noPrimaryOffenseBinding": [
+        "9.01",
+        "9.02",
+        "9.03",
+        "9.04",
+        "9.05",
+        "9.06",
+        "9.21",
+        "9.22",
+        "9.31",
+        "9.32",
+        "9.33",
+        "9.34",
+        "9.41",
+        "9.42",
+        "9.43",
+        "9.44",
+        "9.51",
+        "9.52",
+        "9.53",
+        "9.54",
+        "9.55",
+        "9.61",
+        "9.62",
+        "9.63"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "dependency_only",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 12. PUNISHMENTS",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm",
+      "sourceSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "printedSectionOccurrences": 27,
+      "uniqueSectionNumbers": 27,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [
+        "12.02",
+        "12.03",
+        "12.04",
+        "12.21",
+        "12.22",
+        "12.23",
+        "12.32",
+        "12.33",
+        "12.34",
+        "12.35",
+        "12.41",
+        "12.42",
+        "12.425",
+        "12.43",
+        "12.50",
+        "12.51"
+      ],
+      "noPrimaryOffenseBinding": [
+        "12.01",
+        "12.02",
+        "12.03",
+        "12.04",
+        "12.21",
+        "12.22",
+        "12.23",
+        "12.31",
+        "12.32",
+        "12.33",
+        "12.34",
+        "12.35",
+        "12.41",
+        "12.42",
+        "12.425",
+        "12.43",
+        "12.44",
+        "12.45",
+        "12.46",
+        "12.47",
+        "12.48",
+        "12.49",
+        "12.50",
+        "12.501",
+        "12.502",
+        "12.503",
+        "12.51"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "12.01",
+        "12.21",
+        "12.22",
+        "12.23",
+        "12.31",
+        "12.32",
+        "12.33",
+        "12.34",
+        "12.35",
+        "12.42",
+        "12.51"
+      ],
+      "stage": "dependency_only",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 15. PREPARATORY OFFENSES",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.15.htm",
+      "sourceSha256": "f6171a044c0197c715e447466e782ab00e4ff0cab5c323bbf29e401c37ee7266",
+      "printedSectionOccurrences": 7,
+      "uniqueSectionNumbers": 7,
+      "primaryOffenseSections": [
+        "15.01",
+        "15.02",
+        "15.03"
+      ],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "15.031",
+        "15.032",
+        "15.04",
+        "15.05"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "15.031",
+        "15.032",
+        "15.04"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 16. CRIMINAL INSTRUMENTS, INTERCEPTION OF WIRE OR ORAL COMMUNICATION, AND INSTALLATION OF TRACKING DEVICE",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.16.htm",
+      "sourceSha256": "d878fe5ef4ffe3075a557296fd3f8b5699830612b3402fdf34de6849c1a8b040",
+      "printedSectionOccurrences": 6,
+      "uniqueSectionNumbers": 6,
+      "primaryOffenseSections": [
+        "16.01"
+      ],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "16.02",
+        "16.03",
+        "16.04",
+        "16.05",
+        "16.06"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "16.02",
+        "16.03",
+        "16.04",
+        "16.05",
+        "16.06"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 19. CRIMINAL HOMICIDE",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.19.htm",
+      "sourceSha256": "a7f27e388df3c88c5742428edb109c8068d9bb033305038cec7d618d1509d84c",
+      "printedSectionOccurrences": 6,
+      "uniqueSectionNumbers": 6,
+      "primaryOffenseSections": [
+        "19.04",
+        "19.05"
+      ],
+      "dependencyOnlySections": [
+        "19.02"
+      ],
+      "noPrimaryOffenseBinding": [
+        "19.01",
+        "19.02",
+        "19.03",
+        "19.06"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "19.02",
+        "19.03"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 20. KIDNAPPING, UNLAWFUL RESTRAINT, AND  SMUGGLING OF PERSONS",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20.htm",
+      "sourceSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5",
+      "printedSectionOccurrences": 7,
+      "uniqueSectionNumbers": 7,
+      "primaryOffenseSections": [
+        "20.02"
+      ],
+      "dependencyOnlySections": [
+        "20.01",
+        "20.05"
+      ],
+      "noPrimaryOffenseBinding": [
+        "20.01",
+        "20.03",
+        "20.04",
+        "20.05",
+        "20.06",
+        "20.07"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "20.03",
+        "20.04",
+        "20.05",
+        "20.06",
+        "20.07"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 20A. TRAFFICKING OF PERSONS",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20A.htm",
+      "sourceSha256": "59165ad73b9f6d0014fb22dccd4243d29bd69c7c3f45d710fa84771c4a4534e3",
+      "printedSectionOccurrences": 5,
+      "uniqueSectionNumbers": 5,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [
+        "20A.01",
+        "20A.02"
+      ],
+      "noPrimaryOffenseBinding": [
+        "20A.01",
+        "20A.02",
+        "20A.03",
+        "20A.04",
+        "20A.05"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "20A.02",
+        "20A.03"
+      ],
+      "stage": "dependency_only",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 21. SEXUAL OFFENSES",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.21.htm",
+      "sourceSha256": "4ed390c7ed727d5b626d33fa9c74093d829c9b4bb73f9368d7603e360fb11ff8",
+      "printedSectionOccurrences": 15,
+      "uniqueSectionNumbers": 15,
+      "primaryOffenseSections": [
+        "21.07",
+        "21.08",
+        "21.11"
+      ],
+      "dependencyOnlySections": [
+        "21.01"
+      ],
+      "noPrimaryOffenseBinding": [
+        "21.01",
+        "21.02",
+        "21.03",
+        "21.06",
+        "21.09",
+        "21.12",
+        "21.15",
+        "21.16",
+        "21.165",
+        "21.17",
+        "21.18",
+        "21.19"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "21.02",
+        "21.03",
+        "21.06",
+        "21.09",
+        "21.12",
+        "21.15",
+        "21.16",
+        "21.165",
+        "21.17",
+        "21.18",
+        "21.19"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 22. ASSAULTIVE OFFENSES",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.22.htm",
+      "sourceSha256": "003a726b550541141c252164fec707bc4e043554afc873ec01df2b53e31a5ebf",
+      "printedSectionOccurrences": 15,
+      "uniqueSectionNumbers": 15,
+      "primaryOffenseSections": [
+        "22.01",
+        "22.011",
+        "22.012",
+        "22.02",
+        "22.021",
+        "22.04",
+        "22.041",
+        "22.05",
+        "22.07",
+        "22.11"
+      ],
+      "dependencyOnlySections": [
+        "22.06"
+      ],
+      "noPrimaryOffenseBinding": [
+        "22.06",
+        "22.08",
+        "22.09",
+        "22.10",
+        "22.12"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "22.06",
+        "22.08",
+        "22.09",
+        "22.10"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 25. OFFENSES AGAINST THE FAMILY",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.25.htm",
+      "sourceSha256": "5c2fca1af6a082a50cfaf4ddf738ac795a175da69d4677c4015740dc4fc4a8cf",
+      "printedSectionOccurrences": 15,
+      "uniqueSectionNumbers": 15,
+      "primaryOffenseSections": [
+        "25.07",
+        "25.071",
+        "25.072",
+        "25.11"
+      ],
+      "dependencyOnlySections": [
+        "25.01",
+        "25.02"
+      ],
+      "noPrimaryOffenseBinding": [
+        "25.01",
+        "25.02",
+        "25.03",
+        "25.031",
+        "25.04",
+        "25.05",
+        "25.06",
+        "25.08",
+        "25.081",
+        "25.09",
+        "25.10"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "25.01",
+        "25.02",
+        "25.03",
+        "25.031",
+        "25.04",
+        "25.05",
+        "25.06",
+        "25.08",
+        "25.081",
+        "25.09",
+        "25.10"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 28. ARSON, CRIMINAL MISCHIEF, AND OTHER PROPERTY DAMAGE OR DESTRUCTION",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.28.htm",
+      "sourceSha256": "3d434817839b47dd3abdde510dbd1b165de55188947d419a1aa522b081ac6579",
+      "printedSectionOccurrences": 10,
+      "uniqueSectionNumbers": 10,
+      "primaryOffenseSections": [
+        "28.02",
+        "28.03",
+        "28.04",
+        "28.07",
+        "28.08",
+        "28.09"
+      ],
+      "dependencyOnlySections": [
+        "28.01",
+        "28.05",
+        "28.06",
+        "28.10"
+      ],
+      "noPrimaryOffenseBinding": [
+        "28.01",
+        "28.05",
+        "28.06",
+        "28.10"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 29. ROBBERY",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.29.htm",
+      "sourceSha256": "322cd167dd8b5c7ca1666f6551c0e9cd6d3f19b7babf787f3c8b3c922adc5f99",
+      "printedSectionOccurrences": 4,
+      "uniqueSectionNumbers": 4,
+      "primaryOffenseSections": [
+        "29.02",
+        "29.03",
+        "29.04"
+      ],
+      "dependencyOnlySections": [
+        "29.01"
+      ],
+      "noPrimaryOffenseBinding": [
+        "29.01"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 30. BURGLARY AND CRIMINAL TRESPASS",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm",
+      "sourceSha256": "c2f80fd50a95a10cd28c9974a369df675aaa2f4e347c24ba72cb881ef61fdb23",
+      "printedSectionOccurrences": 7,
+      "uniqueSectionNumbers": 7,
+      "primaryOffenseSections": [
+        "30.02",
+        "30.03",
+        "30.04",
+        "30.05"
+      ],
+      "dependencyOnlySections": [
+        "30.01"
+      ],
+      "noPrimaryOffenseBinding": [
+        "30.01",
+        "30.06",
+        "30.07"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "30.06",
+        "30.07"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 31. THEFT",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm",
+      "sourceSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+      "printedSectionOccurrences": 23,
+      "uniqueSectionNumbers": 23,
+      "primaryOffenseSections": [
+        "31.03",
+        "31.04",
+        "31.07",
+        "31.11",
+        "31.15",
+        "31.16",
+        "31.20"
+      ],
+      "dependencyOnlySections": [
+        "31.01",
+        "31.06",
+        "31.08",
+        "31.09"
+      ],
+      "noPrimaryOffenseBinding": [
+        "31.01",
+        "31.02",
+        "31.05",
+        "31.06",
+        "31.08",
+        "31.09",
+        "31.10",
+        "31.12",
+        "31.13",
+        "31.14",
+        "31.17",
+        "31.18",
+        "31.19",
+        "31.21",
+        "31.22",
+        "31.23"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "31.05",
+        "31.12",
+        "31.13",
+        "31.14",
+        "31.17",
+        "31.18",
+        "31.19",
+        "31.21",
+        "31.22",
+        "31.23"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 32. FRAUD",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm",
+      "sourceSha256": "6255dc525bea48ddf1e73fa8ee58f9948a6985492adde51ba6605bc7802dbd3c",
+      "printedSectionOccurrences": 36,
+      "uniqueSectionNumbers": 33,
+      "primaryOffenseSections": [
+        "32.21",
+        "32.22",
+        "32.23",
+        "32.24",
+        "32.31",
+        "32.315",
+        "32.32",
+        "32.33",
+        "32.34",
+        "32.35",
+        "32.41",
+        "32.42",
+        "32.43",
+        "32.44",
+        "32.45",
+        "32.46",
+        "32.47",
+        "32.48",
+        "32.49",
+        "32.50",
+        "32.51",
+        "32.52",
+        "32.53",
+        "32.54",
+        "32.55",
+        "32.56",
+        "32.57"
+      ],
+      "dependencyOnlySections": [
+        "32.01",
+        "32.02",
+        "32.03"
+      ],
+      "noPrimaryOffenseBinding": [
+        "32.01",
+        "32.02",
+        "32.03",
+        "32.441",
+        "32.60",
+        "32.61"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "32.441",
+        "32.60",
+        "32.61"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 33. COMPUTER CRIMES",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.33.htm",
+      "sourceSha256": "d49792574c548ade530a89e7aa01cb74df0a2ce5b4982ee8701edfc6a8edb680",
+      "printedSectionOccurrences": 10,
+      "uniqueSectionNumbers": 10,
+      "primaryOffenseSections": [
+        "33.07"
+      ],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "33.01",
+        "33.02",
+        "33.021",
+        "33.022",
+        "33.023",
+        "33.024",
+        "33.03",
+        "33.04",
+        "33.05"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "33.02",
+        "33.021",
+        "33.022",
+        "33.023",
+        "33.024",
+        "33.05"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 33A. TELECOMMUNICATIONS CRIMES",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.33A.htm",
+      "sourceSha256": "4d8b9bfc903fd784d51b77e8d250ad5eaa8246f2b6cc6895648e5441dd2b2623",
+      "printedSectionOccurrences": 7,
+      "uniqueSectionNumbers": 7,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "33A.01",
+        "33A.02",
+        "33A.03",
+        "33A.04",
+        "33A.05",
+        "33A.051",
+        "33A.06"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "33A.02",
+        "33A.03",
+        "33A.04",
+        "33A.05",
+        "33A.051"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 34. MONEY LAUNDERING",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.34.htm",
+      "sourceSha256": "a8aed66109f1c205d44520fa8b818fb8118ef9306fc582e37a58b06bcc271fd7",
+      "printedSectionOccurrences": 4,
+      "uniqueSectionNumbers": 4,
+      "primaryOffenseSections": [
+        "34.02"
+      ],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "34.01",
+        "34.021",
+        "34.03"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 35. INSURANCE FRAUD",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.35.htm",
+      "sourceSha256": "a64e3d218968df84431503057653ae13a8d158d6afe1ee66adb2b55eb541bea5",
+      "printedSectionOccurrences": 6,
+      "uniqueSectionNumbers": 6,
+      "primaryOffenseSections": [
+        "35.02"
+      ],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "35.01",
+        "35.015",
+        "35.025",
+        "35.03",
+        "35.04"
+      ],
+      "unmappedOffenseTextCandidates": [],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 35A. HEALTH CARE FRAUD",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.35A.htm",
+      "sourceSha256": "95d50901e9fb4e0bcd2d09755b0ef9b8c39a42ce4835c0acc86b0cb1b932c7c9",
+      "printedSectionOccurrences": 2,
+      "uniqueSectionNumbers": 2,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "35A.01",
+        "35A.02"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "35A.02"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 36. BRIBERY AND CORRUPT INFLUENCE",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.36.htm",
+      "sourceSha256": "c9b863b99baea3a44c935ec2985a4ecfd5fe07c1a7cbfa177c91ddc9e9712996",
+      "printedSectionOccurrences": 10,
+      "uniqueSectionNumbers": 10,
+      "primaryOffenseSections": [
+        "36.06"
+      ],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "36.01",
+        "36.02",
+        "36.03",
+        "36.04",
+        "36.05",
+        "36.07",
+        "36.08",
+        "36.09",
+        "36.10"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "36.02",
+        "36.03",
+        "36.04",
+        "36.05",
+        "36.07",
+        "36.08",
+        "36.09"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 37. PERJURY AND OTHER FALSIFICATION",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.37.htm",
+      "sourceSha256": "028c993236c47e420e50d6fda84c117732515f6a45add1d9ed5fdd4bb0ae1045",
+      "printedSectionOccurrences": 17,
+      "uniqueSectionNumbers": 17,
+      "primaryOffenseSections": [
+        "37.08",
+        "37.09",
+        "37.10",
+        "37.101",
+        "37.13"
+      ],
+      "dependencyOnlySections": [
+        "37.01"
+      ],
+      "noPrimaryOffenseBinding": [
+        "37.01",
+        "37.02",
+        "37.03",
+        "37.04",
+        "37.05",
+        "37.06",
+        "37.07",
+        "37.081",
+        "37.082",
+        "37.11",
+        "37.12",
+        "37.14"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "37.02",
+        "37.03",
+        "37.081",
+        "37.082",
+        "37.11",
+        "37.12",
+        "37.14"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 38. OBSTRUCTING GOVERNMENTAL OPERATION",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.38.htm",
+      "sourceSha256": "4b8ba79c20d72eb5be2053175e6d4fcafd37a955629dd4feb027450edcac6f16",
+      "printedSectionOccurrences": 30,
+      "uniqueSectionNumbers": 30,
+      "primaryOffenseSections": [
+        "38.02",
+        "38.03",
+        "38.04",
+        "38.05",
+        "38.06",
+        "38.07",
+        "38.09",
+        "38.10",
+        "38.11",
+        "38.112",
+        "38.113",
+        "38.114",
+        "38.115",
+        "38.14",
+        "38.15"
+      ],
+      "dependencyOnlySections": [
+        "38.01",
+        "38.08"
+      ],
+      "noPrimaryOffenseBinding": [
+        "38.01",
+        "38.08",
+        "38.111",
+        "38.12",
+        "38.122",
+        "38.123",
+        "38.13",
+        "38.151",
+        "38.152",
+        "38.16",
+        "38.17",
+        "38.171",
+        "38.172",
+        "38.18",
+        "38.19"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "38.111",
+        "38.12",
+        "38.122",
+        "38.123",
+        "38.13",
+        "38.151",
+        "38.152",
+        "38.16",
+        "38.17",
+        "38.171",
+        "38.172",
+        "38.18",
+        "38.19"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 39. ABUSE OF OFFICE",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.39.htm",
+      "sourceSha256": "553add39d0735af13366aec48e744e949e3e26364491db54c98aa4d9305b9fcb",
+      "printedSectionOccurrences": 9,
+      "uniqueSectionNumbers": 9,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "39.01",
+        "39.015",
+        "39.02",
+        "39.03",
+        "39.04",
+        "39.041",
+        "39.05",
+        "39.06",
+        "39.07"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "39.02",
+        "39.03",
+        "39.04",
+        "39.041",
+        "39.05",
+        "39.06",
+        "39.07"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 42. DISORDERLY CONDUCT AND RELATED OFFENSES",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.42.htm",
+      "sourceSha256": "afd55680b91b395520a43851baa1b877fdce5daa38bb27bf305906655b838c13",
+      "printedSectionOccurrences": 26,
+      "uniqueSectionNumbers": 26,
+      "primaryOffenseSections": [
+        "42.01",
+        "42.03",
+        "42.06",
+        "42.0601",
+        "42.062",
+        "42.07",
+        "42.072",
+        "42.09",
+        "42.091",
+        "42.092",
+        "42.12"
+      ],
+      "dependencyOnlySections": [
+        "42.04",
+        "42.08",
+        "42.107"
+      ],
+      "noPrimaryOffenseBinding": [
+        "42.02",
+        "42.04",
+        "42.05",
+        "42.055",
+        "42.061",
+        "42.074",
+        "42.075",
+        "42.08",
+        "42.10",
+        "42.105",
+        "42.107",
+        "42.11",
+        "42.13",
+        "42.14",
+        "42.15"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "42.02",
+        "42.05",
+        "42.055",
+        "42.061",
+        "42.074",
+        "42.075",
+        "42.08",
+        "42.10",
+        "42.105",
+        "42.107",
+        "42.11",
+        "42.13",
+        "42.14",
+        "42.15"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 43. PUBLIC INDECENCY",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm",
+      "sourceSha256": "9e6e678cae50b9cad14720487b1799e46f967501f491b1d911f922a47e0e4ee4",
+      "printedSectionOccurrences": 23,
+      "uniqueSectionNumbers": 23,
+      "primaryOffenseSections": [
+        "43.02",
+        "43.021",
+        "43.03",
+        "43.032",
+        "43.04",
+        "43.25"
+      ],
+      "dependencyOnlySections": [
+        "43.01",
+        "43.05",
+        "43.26",
+        "43.261"
+      ],
+      "noPrimaryOffenseBinding": [
+        "43.01",
+        "43.031",
+        "43.041",
+        "43.05",
+        "43.06",
+        "43.21",
+        "43.22",
+        "43.23",
+        "43.231",
+        "43.235",
+        "43.24",
+        "43.251",
+        "43.26",
+        "43.261",
+        "43.262",
+        "43.27",
+        "43.28"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "43.031",
+        "43.041",
+        "43.05",
+        "43.22",
+        "43.23",
+        "43.231",
+        "43.235",
+        "43.24",
+        "43.251",
+        "43.26",
+        "43.261",
+        "43.262",
+        "43.28"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 46. WEAPONS",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.46.htm",
+      "sourceSha256": "f1942ec9af6b0f90041d32c0653b18432d8290564e5a77b0ea6546bdae1adbd3",
+      "printedSectionOccurrences": 17,
+      "uniqueSectionNumbers": 17,
+      "primaryOffenseSections": [
+        "46.02",
+        "46.04",
+        "46.041",
+        "46.05",
+        "46.10"
+      ],
+      "dependencyOnlySections": [
+        "46.01",
+        "46.11",
+        "46.15"
+      ],
+      "noPrimaryOffenseBinding": [
+        "46.01",
+        "46.03",
+        "46.035",
+        "46.06",
+        "46.07",
+        "46.08",
+        "46.09",
+        "46.11",
+        "46.12",
+        "46.13",
+        "46.14",
+        "46.15"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "46.03",
+        "46.035",
+        "46.06",
+        "46.08",
+        "46.09",
+        "46.13",
+        "46.14"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 47. GAMBLING",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.47.htm",
+      "sourceSha256": "baaa3ad3b550dde077362f17f6757eeb2dad20962fa0658808afe91bd92cfd84",
+      "printedSectionOccurrences": 11,
+      "uniqueSectionNumbers": 11,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "47.01",
+        "47.02",
+        "47.03",
+        "47.04",
+        "47.05",
+        "47.06",
+        "47.07",
+        "47.08",
+        "47.09",
+        "47.10",
+        "47.11"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "47.02",
+        "47.03",
+        "47.04",
+        "47.05",
+        "47.06"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 48. CONDUCT AFFECTING PUBLIC HEALTH",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.48.htm",
+      "sourceSha256": "00a2b730577239a9e792f0e71ffc3c21c939714b7cb4c12c1d5d68bc943f48cd",
+      "printedSectionOccurrences": 6,
+      "uniqueSectionNumbers": 6,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "48.01",
+        "48.015",
+        "48.02",
+        "48.03",
+        "48.04",
+        "48.05"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "48.01",
+        "48.015",
+        "48.02",
+        "48.03",
+        "48.04",
+        "48.05"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 49. INTOXICATION AND ALCOHOLIC BEVERAGE OFFENSES",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.49.htm",
+      "sourceSha256": "5ac60be1e66fbb012ae06724304b0df728629588e5079c53b7ba24f31764661f",
+      "printedSectionOccurrences": 15,
+      "uniqueSectionNumbers": 15,
+      "primaryOffenseSections": [
+        "49.02",
+        "49.04",
+        "49.045",
+        "49.07",
+        "49.08"
+      ],
+      "dependencyOnlySections": [
+        "49.01",
+        "49.031",
+        "49.05",
+        "49.06",
+        "49.061",
+        "49.065",
+        "49.09",
+        "49.10",
+        "49.11"
+      ],
+      "noPrimaryOffenseBinding": [
+        "49.01",
+        "49.031",
+        "49.05",
+        "49.06",
+        "49.061",
+        "49.065",
+        "49.09",
+        "49.10",
+        "49.11",
+        "49.12"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "49.031",
+        "49.05",
+        "49.06",
+        "49.061",
+        "49.065"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 50. FIREWORKS",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.50.htm",
+      "sourceSha256": "5256f86a84b811127f46b15b84761345c645bd9bf587acc6285b414d0b1475e6",
+      "printedSectionOccurrences": 2,
+      "uniqueSectionNumbers": 2,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "50.01",
+        "50.02"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "50.02"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 51. ILLEGAL ENTRY INTO THIS STATE",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.51.htm",
+      "sourceSha256": "eb5ada014bd120412d06b31d08e88bdddbb253f67aaf7d3189837bdfd761f509",
+      "printedSectionOccurrences": 4,
+      "uniqueSectionNumbers": 4,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "51.01",
+        "51.02",
+        "51.03",
+        "51.04"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "51.02",
+        "51.03",
+        "51.04"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 71. ORGANIZED CRIME",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.71.htm",
+      "sourceSha256": "d657c9bbbdae5f4566af29155f152b23096e566123594bc2f18b1e76b5f85fbd",
+      "printedSectionOccurrences": 10,
+      "uniqueSectionNumbers": 10,
+      "primaryOffenseSections": [
+        "71.02"
+      ],
+      "dependencyOnlySections": [
+        "71.01"
+      ],
+      "noPrimaryOffenseBinding": [
+        "71.01",
+        "71.021",
+        "71.022",
+        "71.023",
+        "71.028",
+        "71.029",
+        "71.03",
+        "71.04",
+        "71.05"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "71.021",
+        "71.022",
+        "71.023"
+      ],
+      "stage": "partly_bound",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 72. RACKETEERING AND UNLAWFUL DEBT COLLECTION",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.72.htm",
+      "sourceSha256": "6f4ced58fde6f10ef94bfcc0fc3878ee71431bc9c015059a9fbadd692ab323a0",
+      "printedSectionOccurrences": 5,
+      "uniqueSectionNumbers": 5,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "72.01",
+        "72.02",
+        "72.03",
+        "72.04",
+        "72.05"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "72.02",
+        "72.03",
+        "72.04"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    },
+    {
+      "chapter": "CHAPTER 76. TERRORISTIC OFFENSES",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.76.htm",
+      "sourceSha256": "3b8e8f0a946f5d210f26ed76680e64c2506fec8edc0c607d5eb2dacbf9406a20",
+      "printedSectionOccurrences": 7,
+      "uniqueSectionNumbers": 7,
+      "primaryOffenseSections": [],
+      "dependencyOnlySections": [],
+      "noPrimaryOffenseBinding": [
+        "76.01",
+        "76.02",
+        "76.03",
+        "76.04",
+        "76.045",
+        "76.046",
+        "76.05"
+      ],
+      "unmappedOffenseTextCandidates": [
+        "76.02",
+        "76.03",
+        "76.04",
+        "76.045",
+        "76.046"
+      ],
+      "stage": "no_manifest_binding",
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+    }
+  ],
+  "remainingPenalPackets": [
+    {
+      "id": "TX-01",
+      "family": "Baseline identities and common liability",
+      "scope": "15 eligible baseline/DWI identities; §§7.02,15.01–15.03,19.04–19.05,34.02,35.02,43.25,46.05 and DWI bindings",
+      "packetEquivalentRange": [
+        2,
+        4
+      ],
+      "nextAction": "Identity/readiness triage only: distinguish the four reviewed DWI-module identities from 11 older baseline records. Substantive work is counted in its owning family: §§34.02/35.02 in TX-10, §43.25 in TX-15, §46.05 in TX-16, DWI conditions in TX-19, and liability in TX-21. Do not double-count that research here.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-02",
+      "family": "Homicide and preparatory offenses",
+      "scope": "§§19.02–19.03,15.031–15.032 and applicable attempt/solicitation/conspiracy applications",
+      "packetEquivalentRange": [
+        2,
+        4
+      ],
+      "nextAction": "Murder/capital murder, grooming, and condition-specific grading; preserve unconstitutional or repealed provisions as excluded where required.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-03",
+      "family": "Kidnapping, smuggling and trafficking",
+      "scope": "Chapters20/20A remaining §§20.03–20.07,20A.02–20A.03",
+      "packetEquivalentRange": [
+        2,
+        4
+      ],
+      "nextAction": "Separate ordinary kidnapping from immigration-linked applicability; Chapter51 issue does not stop unrelated supported conduct.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-04",
+      "family": "Remaining sexual offenses and recording",
+      "scope": "§§21.02–21.03,21.09,21.12,21.15–21.19",
+      "packetEquivalentRange": [
+        3,
+        5
+      ],
+      "nextAction": "Full consent/age/educator/media boundaries and constitutional exclusions, including unenforceable§21.06 as no-choice disposition.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-05",
+      "family": "Child/family custody and support",
+      "scope": "§§25.01–25.06,25.08–25.10",
+      "packetEquivalentRange": [
+        2,
+        4
+      ],
+      "nextAction": "Bigamy, prohibited sexual conduct, custody interference, nonsupport and placement/guardian offenses.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-06",
+      "family": "Remaining assault/public danger",
+      "scope": "§§22.08–22.10 and uncovered current assault branches",
+      "packetEquivalentRange": [
+        1,
+        2
+      ],
+      "nextAction": "Do not treat existing section-wide rows as every subsection cleared.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-07",
+      "family": "Special theft and property",
+      "scope": "§§31.05,31.12–31.14,31.17–31.19,31.21–31.23; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements",
+      "packetEquivalentRange": [
+        3,
+        5
+      ],
+      "nextAction": "Trade secrets, communications devices, cargo/petroleum/converters/metals, real-property theft and licensed-carry trespass. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-08",
+      "family": "Remaining fraud statutes",
+      "scope": "§§32.441,32.60–32.61 and explicit open classification applications",
+      "packetEquivalentRange": [
+        1,
+        3
+      ],
+      "nextAction": "Check recent real-property/disaster enactments separately from already reviewed same-number§32.56 enactments.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-09",
+      "family": "Interception, tracking, computer and telecommunications",
+      "scope": "Chapter 16 §§16.02–16.06 plus §16.01 residuals; Chapters 33/33A except reviewed 33.07",
+      "packetEquivalentRange": [
+        3,
+        6
+      ],
+      "nextAction": "Intercepted communications, tracking and pen-register conduct; security, solicitation, interference/data/decryption, voting machines, access devices and caller ID. Preserve judicial limits and TX-H06.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-10",
+      "family": "Financial/insurance/health-care closeout",
+      "scope": "Chapters34/35/35A",
+      "packetEquivalentRange": [
+        2,
+        3
+      ],
+      "nextAction": "Existing baseline laundering/insurance rows require full subtype/value and defense audit; health-care fraud is an untouched family.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-11",
+      "family": "Public corruption and office abuse",
+      "scope": "Chapters36/39 except36.06",
+      "packetEquivalentRange": [
+        3,
+        5
+      ],
+      "nextAction": "Bribery/coercion/witness tampering/gifts, official oppression/custody sexual misconduct and office-information offenses.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-12",
+      "family": "Remaining falsification",
+      "scope": "§§37.02–37.07,37.081–37.082,37.11–37.12,37.14",
+      "packetEquivalentRange": [
+        2,
+        3
+      ],
+      "nextAction": "Perjury, missing-child/port reports, impersonation and identification with exact defenses.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-13",
+      "family": "Remaining justice interference and reporting",
+      "scope": "§§38.111,38.12–38.123,38.13,38.151–38.152,38.16–38.19",
+      "packetEquivalentRange": [
+        2,
+        4
+      ],
+      "nextAction": "Barratry/practice restrictions, service animals/radio/process, mandated reporting and commercial accident-report use.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-14",
+      "family": "Remaining public peace/animals",
+      "scope": "§§42.02,42.05–42.055,42.061,42.074–42.075,42.08,42.10–42.107,42.11,42.13–42.15",
+      "packetEquivalentRange": [
+        3,
+        5
+      ],
+      "nextAction": "Riot/expression limits, confidential addresses, corpse/fighting/animal-possession, flag exclusion and lasers/aircraft.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-15",
+      "family": "Remaining commercial sex and sexual media",
+      "scope": "§§43.031,43.041,43.05,43.22–43.28",
+      "packetEquivalentRange": [
+        3,
+        5
+      ],
+      "nextAction": "Compelling/online prostitution, obscenity and child media, reporting/performance branches, constitutional and effective-date limits.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-16",
+      "family": "Weapons closeout",
+      "scope": "§§46.03,46.035,46.06,46.08–46.09,46.13–46.14 and remaining46.02/.05 branches",
+      "packetEquivalentRange": [
+        2,
+        4
+      ],
+      "nextAction": "Locations, transfers, explosives, child access and smuggling; modern judicial and nonapplicability rules.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-17",
+      "family": "Gambling",
+      "scope": "Chapter47",
+      "packetEquivalentRange": [
+        1,
+        2
+      ],
+      "nextAction": "All conduct/defense branches, tribal/federal and qualifying-game boundaries where applicable.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-18",
+      "family": "Public health, camping and fireworks",
+      "scope": "Chapters48/50",
+      "packetEquivalentRange": [
+        1,
+        3
+      ],
+      "nextAction": "Tobacco, organ/tissue trade, camping and fireworks; keep ordinance scope separate.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-19",
+      "family": "Intoxication modes and open container",
+      "scope": "§§49.031,49.05–49.065,49.09 and uncovered conditions",
+      "packetEquivalentRange": [
+        1,
+        2
+      ],
+      "nextAction": "Air/water/amusement modes and child passenger branches; common enhancement audit.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-20",
+      "family": "Organized crime, racketeering and terrorism",
+      "scope": "Chapters71/72/76",
+      "packetEquivalentRange": [
+        2,
+        4
+      ],
+      "nextAction": "Predicate scope, new enactments, transnational repression and foreign-law enforcement; no blanket guilt from organization label.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-21",
+      "family": "General-rule completion audit",
+      "scope": "Chapters1–3,6–9,12 across all consumers",
+      "packetEquivalentRange": [
+        1,
+        3
+      ],
+      "nextAction": "Definitions/sentencing/general defenses already heavily reused, but per-consumer applicability and newer enhancements need independent coverage accounting.",
+      "owner": "Texas research lane",
+      "status": "remaining_scope_review"
+    },
+    {
+      "id": "TX-22",
+      "owner": "Texas research lane",
+      "status": "current_authority_and_applicability_review",
+      "family": "Chapter 51 and dependent applications",
+      "scope": "Chapter 51; H.B. 2017 dependent enhancement/application, including relevant intoxication predicates",
+      "packetEquivalentRange": [
+        1,
+        3
+      ],
+      "nextAction": "Bind current controlling judicial status, exact dates and dependent charge applications. A supported hold/exclusion can be the correct present disposition; the planning allowance does not predict future court decisions or authorize activation."
+    }
+  ],
+  "outsideCodeDiscoveryQueue": [
+    {
+      "id": "TX-X01",
+      "family": "Health and Safety",
+      "scope": "Controlled-substance residuals, manufacture/delivery penalty groups, paraphernalia, dangerous drugs, reporting and public-health crimes",
+      "sourceBoundary": "HS481/483/485 plus complete code offense-marker inventory",
+      "initialPacketEquivalentRange": [
+        3,
+        6
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X02",
+      "family": "Transportation",
+      "scope": "License/ID, registration/inspection/insurance, traffic/vehicle/equipment and commercial/special transport crimes",
+      "sourceBoundary": "TN521/502/548/601/541–600 and complete offense inventory",
+      "initialPacketEquivalentRange": [
+        4,
+        8
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X03",
+      "family": "Alcoholic Beverage",
+      "scope": "Minor purchase/possession/consumption, sales/service/licensing and regulatory offenses",
+      "sourceBoundary": "AL101/106 and all criminal-penalty provisions",
+      "initialPacketEquivalentRange": [
+        2,
+        4
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X04",
+      "family": "Family/Education/Criminal Procedure",
+      "scope": "Failure to report abuse, custody/juvenile procedures distinguished from offenses, school offenses and registration/bond duties",
+      "sourceBoundary": "FA261, ED25/37, CR62/17 and other express offenses",
+      "initialPacketEquivalentRange": [
+        2,
+        5
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X05",
+      "family": "Occupations/health professions",
+      "scope": "Licensing/practice, professional falsification, controlled activities and regulated businesses",
+      "sourceBoundary": "OC criminal-penalty inventory",
+      "initialPacketEquivalentRange": [
+        3,
+        7
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X06",
+      "family": "Election/Government",
+      "scope": "Election conduct, public records/ethics and government-specific offenses",
+      "sourceBoundary": "EL/GV express offenses; exclude civil-only penalties",
+      "initialPacketEquivalentRange": [
+        2,
+        5
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X07",
+      "family": "Environmental/natural resources",
+      "scope": "Waste/water/air/oil/gas, dumping and related natural-resource offenses",
+      "sourceBoundary": "WA/HS365/NR environmental penalty provisions",
+      "initialPacketEquivalentRange": [
+        2,
+        5
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X08",
+      "family": "Parks/Wildlife/Agriculture",
+      "scope": "Hunting/fishing/wildlife and agricultural regulatory crimes",
+      "sourceBoundary": "PW/AG express offenses",
+      "initialPacketEquivalentRange": [
+        2,
+        5
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X09",
+      "family": "Commercial/financial/tax/property",
+      "scope": "Tax, insurance, finance, commerce, property/estates, labor and utility crimes outside Penal Code",
+      "sourceBoundary": "TX/IN/I1/FI/BC/BO/PR/ES/LA/UT express offenses",
+      "initialPacketEquivalentRange": [
+        3,
+        7
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X10",
+      "family": "Remaining official code and uncodified-law sweep",
+      "scope": "Human Resources, Local Government, Special District/Auxiliary Water/Vernon statutes and session laws not yet codified; all other official code classes, including Civil Practice and Remedies, Probate and constitutional provisions, require an explicit classification rather than presumed exclusion.",
+      "sourceBoundary": "HR/LG/SD/WL/CV plus enrolled Acts and future effective dates",
+      "initialPacketEquivalentRange": [
+        2,
+        5
+      ],
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    },
+    {
+      "id": "TX-X11",
+      "family": "Local rules boundary",
+      "scope": "Municipal ordinances/county orders/authorized rules can define offenses under Penal Code1.03(a)",
+      "sourceBoundary": "Separate jurisdiction/source inventory; no exhaustive statewide-local promise",
+      "initialPacketEquivalentRange": null,
+      "owner": "Texas research lane, inventory coordinated centrally",
+      "status": "discovery_required"
+    }
+  ],
+  "dpsBenchmark": {
+    "source": "https://www.dps.texas.gov/administration/crime_records/pages/aareststatsoffense26.xlsx",
+    "sha256": "779a075cbb9e423f75330cda4fe9d89585c0b28fe41c5b577cd50161309b9483",
+    "workbookAsOf": "As of 01-13-2026 4:24PM",
+    "year": 2025,
+    "statewideAdult": 831210,
+    "statewideJuvenile": 44782,
+    "eligibleCodes": 2378,
+    "excludedCodes": 57,
+    "excludedAdult": 71549,
+    "top25": [
+      {
+        "code": "54040009",
+        "label": "DRIVING WHILE INTOXICATED",
+        "law": "PC",
+        "citation": "49.04",
+        "adult": 50134,
+        "juvenile": 44
+      },
+      {
+        "code": "13990031",
+        "label": "ASSAULT CAUSES BODILY INJURY FAMILY MEMBER",
+        "law": "PC",
+        "citation": "22.01(a)(1)",
+        "adult": 44649,
+        "juvenile": 3774
+      },
+      {
+        "code": "35990247",
+        "label": "POSS CS PG 1/1-B <1G",
+        "law": "HSC",
+        "citation": "481.115(b)",
+        "adult": 36273,
+        "juvenile": 81
+      },
+      {
+        "code": "35620008",
+        "label": "POSS MARIJ < 2OZ",
+        "law": "HSC",
+        "citation": "481.121(b)(1)",
+        "adult": 34955,
+        "juvenile": 509
+      },
+      {
+        "code": "57070020",
+        "label": "CRIMINAL TRESPASS",
+        "law": "PC",
+        "citation": "30.05(d)(1)",
+        "adult": 30751,
+        "juvenile": 958
+      },
+      {
+        "code": "23990191",
+        "label": "THEFT PROP >=$100<$750",
+        "law": "PC",
+        "citation": "31.03(e)(2)(A)",
+        "adult": 19943,
+        "juvenile": 1156
+      },
+      {
+        "code": "52030027",
+        "label": "UNL CARRYING WEAPON",
+        "law": "PC",
+        "citation": "46.02(b)",
+        "adult": 19321,
+        "juvenile": 919
+      },
+      {
+        "code": "48010006",
+        "label": "RESIST ARREST SEARCH OR TRANSP",
+        "law": "PC",
+        "citation": "38.03(a)",
+        "adult": 18432,
+        "juvenile": 964
+      },
+      {
+        "code": "35990248",
+        "label": "POSS CS PG 1/1-B >=1G<4G",
+        "law": "HSC",
+        "citation": "481.115(c)",
+        "adult": 17698,
+        "juvenile": 57
+      },
+      {
+        "code": "13150005",
+        "label": "AGG ASSLT W/DEADLY WEAPON",
+        "law": "PC",
+        "citation": "22.02(a)(2)",
+        "adult": 17589,
+        "juvenile": 1126
+      },
+      {
+        "code": "54990067",
+        "label": "DRIVING W/LIC INV W/PREV CONV/SUSP/W/O FIN RES",
+        "law": "TRC",
+        "citation": "521.457(f)(f-1)",
+        "adult": 15301,
+        "juvenile": 1
+      },
+      {
+        "code": "13990001",
+        "label": "ASSAULT CAUSES BODILY INJ",
+        "law": "PC",
+        "citation": "22.01(a)(1)",
+        "adult": 14591,
+        "juvenile": 5946
+      },
+      {
+        "code": "48010017",
+        "label": "EVADING ARREST DETENTION",
+        "law": "PC",
+        "citation": "38.04(b)",
+        "adult": 14075,
+        "juvenile": 2260
+      },
+      {
+        "code": "35990019",
+        "label": "POSS CS PG 2 < 1G",
+        "law": "HSC",
+        "citation": "481.116(b)",
+        "adult": 12193,
+        "juvenile": 2058
+      },
+      {
+        "code": "54040014",
+        "label": "DRIVING WHILE INTOXICATED BAC >= 0.15",
+        "law": "PC",
+        "citation": "49.04(d)",
+        "adult": 11546,
+        "juvenile": 6
+      },
+      {
+        "code": "23990196",
+        "label": "THEFT PROP <$2,500  2/MORE PREV CONV",
+        "law": "PC",
+        "citation": "31.03(e)(4)(D)",
+        "adult": 10620,
+        "juvenile": 1
+      },
+      {
+        "code": "54040010",
+        "label": "DRIVING WHILE INTOXICATED 2ND",
+        "law": "PC",
+        "citation": "49.09(a)",
+        "adult": 10443,
+        "juvenile": 0
+      },
+      {
+        "code": "13990076",
+        "label": "ASSAULT FAM/HOUSE MEM IMPEDE BREATH/CIRCULAT",
+        "law": "PC",
+        "citation": "22.01(b)(2)(B)",
+        "adult": 10224,
+        "juvenile": 193
+      },
+      {
+        "code": "48010020",
+        "label": "EVADING ARREST DET W/VEH",
+        "law": "PC",
+        "citation": "38.04(b)(2)(A)",
+        "adult": 9792,
+        "juvenile": 665
+      },
+      {
+        "code": "35990249",
+        "label": "POSS CS PG 1/1-B >=4G<200G",
+        "law": "HSC",
+        "citation": "481.115(d)",
+        "adult": 8851,
+        "juvenile": 25
+      },
+      {
+        "code": "24110003",
+        "label": "UNAUTH USE OF VEHICLE",
+        "law": "PC",
+        "citation": "31.07",
+        "adult": 8401,
+        "juvenile": 1081
+      },
+      {
+        "code": "48990009",
+        "label": "FAIL TO ID FUGITIVE INTENT GIVE FALSE INFO",
+        "law": "PC",
+        "citation": "38.02(d)(2)",
+        "adult": 8163,
+        "juvenile": 57
+      },
+      {
+        "code": "54040012",
+        "label": "DRIVING WHILE INTOXICATED/OPEN ALCH CONTAINER",
+        "law": "PC",
+        "citation": "49.04(c)",
+        "adult": 8116,
+        "juvenile": 5
+      },
+      {
+        "code": "35990020",
+        "label": "POSS CS PG 2 >= 1G < 4G",
+        "law": "HSC",
+        "citation": "481.116(c)",
+        "adult": 8068,
+        "juvenile": 978
+      },
+      {
+        "code": "38990027",
+        "label": "VIOL BOND/PROTECTIVE ORDER",
+        "law": "PC",
+        "citation": "25.07(g)",
+        "adult": 7782,
+        "juvenile": 4
+      }
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://statutes.capitol.texas.gov/",
+      "purpose": "official code universe"
+    },
+    {
+      "url": "https://tcss.legis.texas.gov/api/StatuteCode/GetTopLevelHeadings/S%2F24/PE/1/false/false",
+      "purpose": "41 current Penal Code chapters"
+    },
+    {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.03",
+      "purpose": "criminal offenses extend beyond Penal Code to statute, ordinance, county order and authorized rule"
+    }
+  ],
+  "productionTasks": [
+    "Reconcile deployed SHA and reviewed package identities read-only; current live Texas selection was not checked in this task.",
+    "Fresh production gap assessment for exact reviewed IDs/source versions; preserve held identities and pending source reviews.",
+    "Prepare reviewed scoped execution plan and exact source/snapshot/link counts; do not infer counts from offline manifest.",
+    "Separate publication/receipt/content and database approvals; preserve other states and rollback/idempotency guards.",
+    "After authorized operation, exact paginated public selector/provenance/saved-output checks on both domains.",
+    "English reviewed content and marked Spanish/Chinese fallback are not completed legal translations; translation review remains separate."
+  ],
+  "forecast": {
+    "penalPacketEquivalents": [
+      43,
+      83
+    ],
+    "outsideInitialPacketEquivalents": [
+      25,
+      57
+    ],
+    "basis": "Planning ranges for coherent complete review packets, not new charge-count quotas. Some sections already researched as dependencies can be reused but every conduct/grade branch still needs review. Outside-code ranges are discovery-stage floors/scenarios, not a bounded exhaustive denominator.",
+    "effortPerPacketHours": [
+      3,
+      10
+    ],
+    "timelineConstraint": "Use observed throughput only for bounded scopes; legal holds and uncodified/local discovery have no justified finite completion deadline. Re-estimate after complete outside-code offense inventory and two representative larger packets.",
+    "effortPerPacketHoursNote": "The 3–10 hour range is an uncalibrated planning allowance, not observed preparation times. Forecast uses packet/week sensitivity rather than treating these as measured working hours."
+  },
+  "ledgerBoundary": "Neutral research and delivery accounting only. Source navigation and text-marker candidates do not establish offenses, enforceability or complete subdivision coverage. No receipt, publication or production authority.",
+  "chapterRouting": [
+    {
+      "chapter": "1",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-21"
+    },
+    {
+      "chapter": "2",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-21"
+    },
+    {
+      "chapter": "3",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-21"
+    },
+    {
+      "chapter": "6",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-21"
+    },
+    {
+      "chapter": "7",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-21"
+    },
+    {
+      "chapter": "8",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-21"
+    },
+    {
+      "chapter": "9",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-21"
+    },
+    {
+      "chapter": "12",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-21"
+    },
+    {
+      "chapter": "15",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-02"
+    },
+    {
+      "chapter": "16",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-09"
+    },
+    {
+      "chapter": "19",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-02"
+    },
+    {
+      "chapter": "20",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-03"
+    },
+    {
+      "chapter": "20A",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-03"
+    },
+    {
+      "chapter": "21",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-04"
+    },
+    {
+      "chapter": "22",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-06"
+    },
+    {
+      "chapter": "25",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-05"
+    },
+    {
+      "chapter": "28",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-07"
+    },
+    {
+      "chapter": "29",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-07"
+    },
+    {
+      "chapter": "30",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-07"
+    },
+    {
+      "chapter": "31",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-07"
+    },
+    {
+      "chapter": "32",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-08"
+    },
+    {
+      "chapter": "33",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-09"
+    },
+    {
+      "chapter": "33A",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-09"
+    },
+    {
+      "chapter": "34",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-10"
+    },
+    {
+      "chapter": "35",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-10"
+    },
+    {
+      "chapter": "35A",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-10"
+    },
+    {
+      "chapter": "36",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-11"
+    },
+    {
+      "chapter": "37",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-12"
+    },
+    {
+      "chapter": "38",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-13"
+    },
+    {
+      "chapter": "39",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-11"
+    },
+    {
+      "chapter": "42",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-14"
+    },
+    {
+      "chapter": "43",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-15"
+    },
+    {
+      "chapter": "46",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-16"
+    },
+    {
+      "chapter": "47",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-17"
+    },
+    {
+      "chapter": "48",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-18"
+    },
+    {
+      "chapter": "49",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-19"
+    },
+    {
+      "chapter": "50",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-18"
+    },
+    {
+      "chapter": "51",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-22"
+    },
+    {
+      "chapter": "71",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-20"
+    },
+    {
+      "chapter": "72",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-20"
+    },
+    {
+      "chapter": "76",
+      "assignment": "Complete all discovered subdivisions and residual closeout; a primary section binding alone is insufficient.",
+      "batchId": "TX-20"
+    }
+  ]
+}

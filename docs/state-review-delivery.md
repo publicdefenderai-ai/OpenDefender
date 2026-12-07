@@ -36,12 +36,14 @@ Use the existing state inventories as the source of scope. Maintain each outstan
 
 Separate a genuine unresolved legal issue from completed research awaiting integration. A production gap is owned by the delivery lane, not sent back as an instruction to repeat legal review. An external access problem needs one concrete request and an alternative-source assessment, not repeated unchanged acquisition attempts. Escalate only a new discrepancy or an actual decision.
 
+The [New York and Texas completion ledger](state-completion-ledger.md) is the active remaining-work account for those lanes. Its batch IDs distinguish unreviewed scope, unresolved applications, completed research awaiting integration, retired identities and operational work. Update that account rather than repeating historical holds as current blockers.
+
 Current delivery queue, without granting execution authority:
 
 | Work | Owner | Next completion evidence |
 |---|---|---|
 | NY | Research + integration | Full-scope prerequisite inventory; complete family evidence including missing dependencies; official API comparison and integrated behavior checks. PR336's narrow comparison is a checkpoint, not a replacement for statewide scope. |
-| Texas | Research + integration | Complete related family packets; preserve Chapter51, mail-key and other actual holds until supported; independent manifest and seed consistency. |
+| Texas | Research + integration | Complete the families and actual unresolved applications in the completion ledger; preserve retired identities and independent manifest and seed consistency. A completed mail-key packet is not an outstanding family simply because an older handoff listed it. |
 | Florida | Delivery + Replit | Pin the reviewed package/candidate; reconcile fresh production comparison with its exact scoped runner; return concrete publication and database proposals separately. Do not restart completed legal research without changed evidence. |
 | Release limitations | Delivery | One owner and reproducer for each unresolved failure, with baseline/candidate comparison and evidence-linked disposition. Do not propagate the same TODO into every state PR. |
 | Freshness | Maintenance preparation | Source/version comparison and affected-record inventory before receipt deadlines; no automatic renewal or activation. |
