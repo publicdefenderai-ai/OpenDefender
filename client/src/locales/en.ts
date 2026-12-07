@@ -3963,6 +3963,20 @@ export default {
     }
   },
   "statutes": {
+    "feedback": {
+      "emptyTitle": "No statutes were returned.",
+      "emptyHint": "Try a different term or clear the search. No matches here does not mean no relevant law exists.",
+      "clear": "Clear search",
+      "searching": "Searching statutes…",
+      "results_one": "{{count}} statute found",
+      "results_other": "{{count}} statutes found",
+      "source": "Source",
+      "selectState": "Select a state",
+      "chooseState": "Select a state to view the available statutes.",
+      "citationLabel": "Statute citation",
+      "lookUp": "Look up",
+      "citationHint": "Enter a citation above to look for statute text from OpenLaws."
+    },
     "reader": {
       "heading": "Criminal laws.",
       "accent": "Go to the source.",

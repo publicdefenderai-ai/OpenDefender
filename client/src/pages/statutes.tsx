@@ -1,7 +1,7 @@
 import "./statutes.css";
 import { Link } from "wouter";
-import { useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import { useState, useRef } from "react";
+import { useQuery, type QueryFunctionContext } from "@tanstack/react-query";
 import { useTranslation } from "react-i18next";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
@@ -111,19 +111,46 @@ const US_STATES = [
   { code: 'WY', name: 'Wyoming' },
 ];
 
+async function fetchStatuteSearch({ queryKey, signal }: QueryFunctionContext): Promise<StatuteSearchResult> {
+  const response = await fetch(String(queryKey[0]), { credentials: 'include', signal });
+  if (!response.ok) throw new Error('Statute search unavailable');
+  const data = await response.json();
+  // Only an explicitly successful collection can produce an empty-results state.
+  if (data?.success !== true || !Array.isArray(data.statutes) ||
+      data.statutes.some((item: unknown) => !item || typeof item !== 'object' || Array.isArray(item))) {
+    throw new Error('Invalid statute search response');
+  }
+  return data;
+}
+
+function StatuteResultsSummary({ count, source, onClear }: { count: number; source?: string; onClear?: () => void }) {
+  const { t } = useTranslation();
+  return count === 0 ? (
+    <div className="statutes-empty" data-testid="statutes-empty">
+      <p role="status">{t('statutes.feedback.emptyTitle')}</p>
+      <p className="text-sm text-muted-foreground">{t('statutes.feedback.emptyHint')}</p>
+      {onClear && <Button variant="outline" onClick={onClear}>{t('statutes.feedback.clear')}</Button>}
+    </div>
+  ) : <div role="status" className="mb-4 text-sm text-muted-foreground">
+    {t('statutes.feedback.results', { count })}{source && ` · ${t('statutes.feedback.source')}: ${source}`}
+  </div>;
+}
+
 interface StatuteResponseErrorAlertProps {
   onRetry?: () => void;
+  retryTestId?: string;
   isRetrying?: boolean;
 }
 
 function StatuteResponseErrorAlert({
   onRetry,
+  retryTestId = "button-retry-state-statutes",
   isRetrying = false,
 }: StatuteResponseErrorAlertProps) {
   const { t } = useTranslation();
 
   return (
-    <Alert variant="destructive" data-testid="statute-response-error">
+    <Alert variant="default" className="statutes-error" data-testid="statute-response-error">
       <AlertCircle className="h-4 w-4" />
       <AlertDescription className={onRetry ? "flex flex-col items-start gap-3 sm:flex-row sm:items-center" : undefined}>
         <span>{t('statutes.errors.loadFailed')}</span>
@@ -134,7 +161,7 @@ function StatuteResponseErrorAlert({
             onClick={onRetry}
             disabled={isRetrying}
             className="w-full sm:w-auto"
-            data-testid="button-retry-state-statutes"
+            data-testid={retryTestId}
           >
             {isRetrying && <Loader2 className="h-4 w-4 animate-spin" />}
             {t('statutes.errors.retry')}
@@ -149,6 +176,7 @@ export default function StatutesPage() {
   const { t } = useTranslation();
   const [selectedState, setSelectedState] = useState<string>('');
   const [searchQuery, setSearchQuery] = useState('');
+  const searchInputRef = useRef<HTMLInputElement>(null);
   const [activeSearchQuery, setActiveSearchQuery] = useState('');
   const [activeTab, setActiveTab] = useState<string>('federal');
 
@@ -168,9 +196,13 @@ export default function StatutesPage() {
   const {
     data: federalStatutes,
     isLoading: loadingFederal,
+    isFetching: fetchingFederal,
+    refetch: refetchFederalStatutes,
     error: federalError,
   } = useQuery<StatuteSearchResult>({
     queryKey: [federalUrl],
+    queryFn: fetchStatuteSearch,
+    retry: false,
   });
 
   const {
@@ -181,13 +213,15 @@ export default function StatutesPage() {
     refetch: refetchStateStatutes,
   } = useQuery<StatuteSearchResult>({
     queryKey: [stateUrl],
+    queryFn: fetchStatuteSearch,
     enabled: !!selectedState,
     retry: false,
   });
 
   const {
     data: citationResult,
-    isLoading: loadingCitation,
+    isFetching: loadingCitation,
+    refetch: refetchCitation,
     error: citationError,
   } = useQuery<LiveStatuteLookup>({
     queryKey: [`/api/openlaws/citation/${encodeURIComponent(activeCitation)}`],
@@ -195,7 +229,10 @@ export default function StatutesPage() {
   });
 
   const handleSearch = () => {
-    setActiveSearchQuery(searchQuery);
+    if (searchQuery === activeSearchQuery) {
+      if (activeTab === 'federal') void refetchFederalStatutes();
+      else if (selectedState) void refetchStateStatutes();
+    } else setActiveSearchQuery(searchQuery);
   };
 
   const handleStateRetry = () => {
@@ -205,11 +242,14 @@ export default function StatutesPage() {
   };
 
   const handleCitationLookup = () => {
+    if (loadingCitation) return;
     if (citationInput.trim()) {
-      setActiveCitation(citationInput.trim());
+      if (citationInput.trim() === activeCitation) void refetchCitation();
+      else setActiveCitation(citationInput.trim());
     }
   };
 
+  const clearSearch = () => { setSearchQuery(''); setActiveSearchQuery(''); searchInputRef.current?.focus(); };
   const displayStatutes = activeTab === 'federal' ? federalStatutes : stateStatutes;
 
   const filteredStatutes = displayStatutes?.statutes || [];
@@ -243,13 +283,13 @@ export default function StatutesPage() {
           {activeTab !== 'lookup' && <form className="statutes-search" onSubmit={event => { event.preventDefault(); handleSearch(); }}>
             <label htmlFor="statutes-query">{t('statutes.reader.query')}</label>
             <div>
-              <Input id="statutes-query" value={searchQuery} onChange={e => setSearchQuery(e.target.value)} data-testid="input-search-statutes" />
+              <Input ref={searchInputRef} id="statutes-query" value={searchQuery} onChange={e => setSearchQuery(e.target.value)} data-testid="input-search-statutes" />
               <Button type="submit" data-testid="button-search">{t('statutes.reader.search')}</Button>
             </div>
           </form>}
           <TabsContent value="federal" className="mt-6">
-            {loadingFederal ? (
-              <div className="space-y-4">
+            {loadingFederal || fetchingFederal ? (
+              <div className="space-y-4" role="status" aria-label={t("statutes.feedback.searching")}>
                 {[1, 2, 3].map((i) => (
                   <Card key={i} className="editorial-card">
                     <CardHeader>
@@ -264,13 +304,10 @@ export default function StatutesPage() {
                 ))}
               </div>
             ) : federalError || federalStatutes?.error ? (
-              <StatuteResponseErrorAlert />
+              <StatuteResponseErrorAlert onRetry={() => void refetchFederalStatutes()} isRetrying={fetchingFederal} retryTestId="button-retry-federal-statutes" />
             ) : (
               <>
-                <div className="mb-4 text-sm text-muted-foreground">
-                  {filteredStatutes.length} {filteredStatutes.length === 1 ? 'statute' : 'statutes'} found
-                  {federalStatutes?.source && ` · Source: ${federalStatutes.source}`}
-                </div>
+                <StatuteResultsSummary count={filteredStatutes.length} source={federalStatutes?.source} onClear={activeSearchQuery ? clearSearch : undefined} />
                 <div className="grid gap-4">
                   {filteredStatutes.map((statute, index) => (
                     <StatuteCard key={statute.packageId || index} statute={statute} />
@@ -283,8 +320,8 @@ export default function StatutesPage() {
           <TabsContent value="state" className="mt-6">
             <div className="mb-6">
               <Select value={selectedState} onValueChange={setSelectedState}>
-                <SelectTrigger className="w-full max-w-xs" data-testid="select-state">
-                  <SelectValue placeholder="Select a state" />
+                <SelectTrigger aria-label={t("statutes.feedback.selectState")} className="w-full max-w-xs" data-testid="select-state">
+                  <SelectValue placeholder={t("statutes.feedback.selectState")} />
                 </SelectTrigger>
                 <SelectContent>
                   {US_STATES.map(state => (
@@ -300,11 +337,11 @@ export default function StatutesPage() {
               <Alert>
                 <AlertCircle className="h-4 w-4" />
                 <AlertDescription>
-                  Please select a state to view its criminal statutes
+                  {t("statutes.feedback.chooseState")}
                 </AlertDescription>
               </Alert>
             ) : loadingState || fetchingState ? (
-              <div className="space-y-4">
+              <div className="space-y-4" role="status" aria-label={t("statutes.feedback.searching")}>
                 {[1, 2, 3].map((i) => (
                   <Card key={i} className="editorial-card">
                     <CardHeader>
@@ -325,10 +362,7 @@ export default function StatutesPage() {
               />
             ) : (
               <>
-                <div className="mb-4 text-sm text-muted-foreground">
-                  {filteredStatutes.length} {filteredStatutes.length === 1 ? 'statute' : 'statutes'} found
-                  {stateStatutes?.source && ` · Source: ${stateStatutes.source}`}
-                </div>
+                <StatuteResultsSummary count={filteredStatutes.length} source={stateStatutes?.source} onClear={activeSearchQuery ? clearSearch : undefined} />
                 <div className="grid gap-4">
                   {filteredStatutes.map((statute, index) => (
                     <StatuteCard key={index} statute={statute} />
@@ -348,6 +382,7 @@ export default function StatutesPage() {
                 </p>
                 <div className="flex flex-col gap-3 sm:flex-row">
                   <Input
+                    aria-label={t("statutes.feedback.citationLabel")}
                     placeholder="e.g. Cal. Penal Code § 242"
                     value={citationInput}
                     onChange={(e) => setCitationInput(e.target.value)}
@@ -357,12 +392,12 @@ export default function StatutesPage() {
                   />
                   <Button
                     onClick={handleCitationLookup}
-                    disabled={!citationInput.trim()}
+                    disabled={!citationInput.trim() || loadingCitation}
                     className="min-h-[44px] sm:w-auto"
                     data-testid="button-citation-lookup"
                   >
                     <Zap className="h-4 w-4 mr-2" />
-                    Look Up
+                    {t("statutes.feedback.lookUp")}
                   </Button>
                 </div>
               </div>
@@ -382,7 +417,7 @@ export default function StatutesPage() {
 
               {!loadingCitation && (citationError || citationResult?.error) && (
                 <Alert
-                  variant="destructive"
+                  variant="default" className="statutes-error"
                   aria-live="assertive"
                   aria-atomic="true"
                 >
@@ -445,7 +480,7 @@ export default function StatutesPage() {
                   </Card>
                 ) : (
                   <Alert
-                    variant="destructive"
+                    variant="default" className="statutes-error"
                     aria-live="assertive"
                     aria-atomic="true"
                   >
@@ -460,7 +495,7 @@ export default function StatutesPage() {
               {!activeCitation && !loadingCitation && (
                 <div className="editorial-surface rounded-lg border-dashed p-8 text-center text-muted-foreground">
                   <BookOpen className="h-10 w-10 mx-auto mb-3 opacity-40" />
-                  <p className="text-sm">Enter a citation above to retrieve live statute text from OpenLaws</p>
+                  <p className="text-sm">{t("statutes.feedback.citationHint")}</p>
                 </div>
               )}
             </div>
@@ -496,7 +531,8 @@ function StatuteCard({ statute }: { statute: Statute }) {
 
   const {
     data: liveData,
-    isLoading: loadingLive,
+    isFetching: loadingLive,
+    refetch: refetchLive,
     error: liveError,
   } = useQuery<LiveStatuteLookup>({
     queryKey: [`/api/openlaws/citation/${encodeURIComponent(statute.citation || '')}`],
@@ -627,13 +663,14 @@ function StatuteCard({ statute }: { statute: Statute }) {
                   </div>
                 ) : liveError || liveData?.error ? (
                   <Alert
-                    variant="destructive"
+                    variant="default" className="statutes-error"
                     aria-live="assertive"
                     aria-atomic="true"
                   >
                     <AlertCircle className="h-4 w-4" />
                     <AlertDescription>
                       {t(`statutes.errors.${liveFailureKey}`, { citation: statute.citation })}
+                      {liveFailureKey === 'citationFailed' && <div className="mt-3"><Button variant="outline" onClick={() => void refetchLive()}>{t('statutes.errors.retry')}</Button></div>}
                       {liveFailureKey !== 'citationFailed' && statute.url && (
                         <> <a href={statute.url} target="_blank" rel="noopener noreferrer" className="text-primary underline">View the official source.</a></>
                       )}

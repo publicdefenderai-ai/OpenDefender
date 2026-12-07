@@ -3965,6 +3965,20 @@ export default {
     }
   },
   "statutes": {
+    "feedback": {
+      "emptyTitle": "No se devolvieron estatutos.",
+      "emptyHint": "Pruebe otro término o borre la búsqueda. La falta de coincidencias aquí no significa que no exista una ley pertinente.",
+      "clear": "Borrar búsqueda",
+      "searching": "Buscando estatutos…",
+      "results_one": "{{count}} estatuto encontrado",
+      "results_other": "{{count}} estatutos encontrados",
+      "source": "Fuente",
+      "selectState": "Seleccione un estado",
+      "chooseState": "Seleccione un estado para ver los estatutos disponibles.",
+      "citationLabel": "Cita del estatuto",
+      "lookUp": "Buscar",
+      "citationHint": "Ingrese una cita arriba para buscar el texto del estatuto en OpenLaws."
+    },
     "reader": {
       "heading": "Leyes penales.",
       "accent": "Consulte la fuente.",
