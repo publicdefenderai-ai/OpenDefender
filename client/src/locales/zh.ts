@@ -3964,6 +3964,20 @@ export default {
     }
   },
   "statutes": {
+    "feedback": {
+      "emptyTitle": "未返回任何法规。",
+      "emptyHint": "请尝试其他关键词或清除搜索。此处没有匹配结果，并不表示不存在相关法律。",
+      "clear": "清除搜索",
+      "searching": "正在搜索法规……",
+      "results_one": "找到 {{count}} 条法规",
+      "results_other": "找到 {{count}} 条法规",
+      "source": "来源",
+      "selectState": "选择州",
+      "chooseState": "请选择一个州以查看可用的法规。",
+      "citationLabel": "法规引文",
+      "lookUp": "查询",
+      "citationHint": "在上方输入引文，以查找 OpenLaws 提供的法规文本。"
+    },
     "reader": {
       "heading": "刑事法律",
       "accent": "查阅原文",

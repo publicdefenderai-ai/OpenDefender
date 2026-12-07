@@ -24,3 +24,7 @@
   .statutes-opening { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; }
   .statutes-modes [role=tab] { flex: 1; padding-inline: .35rem; }
 }
+
+/* Error meaning is conveyed by the alert and message, with readable text in both themes. */
+.statutes-error { background: var(--card); color: var(--foreground); border-inline-start: 3px solid var(--primary); }
+.statutes-empty { padding: 1.5rem; border: 1px solid var(--border); display: grid; justify-items: start; gap: .75rem; overflow-wrap: anywhere; }
