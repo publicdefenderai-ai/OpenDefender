@@ -1,3 +1,4 @@
+import {restoreTexasBaselineHistory} from "./fixtures/texas-baseline-history";
 import retailRows from "../shared/texas-organized-retail.json";
 import instrumentRows from "../shared/texas-theft-instruments.json";
 import railroadRows from "../shared/texas-railroad-interference.json";
@@ -32,7 +33,7 @@ it("preserves all 838 preceding records and manifest metadata exactly",async()=>
  const m=expandTexasManifest(JSON.parse(readFileSync("scripts/data-review/output/tx-source-manifest.json","utf8"))) as any;
  const priorIds=[...baseline.recordIds,...orderRows.map(r=>r.id),...inhalantRows.map(r=>r.id),...arsonRows.map(r=>r.id),...propertyRows.map(r=>r.id),...railroadRows.map(r=>r.id),...instrumentRows.map(r=>r.id),...retailRows.map(r=>r.id)];const ids=new Set(priorIds);const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.filter((r:any)=>ids.has(r.chargeId))};
  expect(prior.catalogRecords.map((r:any)=>r.chargeId)).toEqual(priorIds);
- expect(prior.catalogRecords).toHaveLength(838);expect(createHash("sha256").update(JSON.stringify(prior)).digest("hex")).toBe("f3ee7cdadd3c42ca03b787245b32383036cf4fdf003e0fb9725fcc1b2837124e");
+ expect(prior.catalogRecords).toHaveLength(838);expect(createHash("sha256").update(JSON.stringify(restoreTexasBaselineHistory(prior))).digest("hex")).toBe("f3ee7cdadd3c42ca03b787245b32383036cf4fdf003e0fb9725fcc1b2837124e");
 });
 it("retains sixteen independently graded custody and implement scopes",()=>{
  expect(rows).toHaveLength(16);expect(new Set(rows.map(r=>r.id)).size).toBe(16);expect(rows.filter(r=>r.category==="misdemeanor")).toHaveLength(2);

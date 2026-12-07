@@ -1,3 +1,4 @@
+import { hasHeldTexasBaseline, TexasBaselineConfirmationError } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, NewYorkPlaceholderConfirmationError } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../locales/guidance-reader";
 import { isOhioPlan, canOutputOhioPlan, OhioChargeConfirmationError } from "./ohio-guidance-output";
@@ -227,6 +228,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   if (isOhioPlan(guidance) && !await canOutputOhioPlan(guidance)) {
     throw new OhioChargeConfirmationError();
   }
+  if (hasHeldTexasBaseline(guidance)) throw new TexasBaselineConfirmationError();
   if (hasHeldNewYorkPlaceholder(guidance)) throw new NewYorkPlaceholderConfirmationError();
   const doc = new jsPDF();
   const pageWidth = doc.internal.pageSize.getWidth();

@@ -1,3 +1,4 @@
+import {restoreTexasBaselineHistory} from "./fixtures/texas-baseline-history";
 import {it,expect} from "vitest";
 import {createHash} from "node:crypto";
 import {readFileSync} from "node:fs";
@@ -26,10 +27,10 @@ it('replays each exact subdivision and rejects absent or tampered evidence',()=>
  for(const lang of ['en','es','zh'])expect(getChargeExplanation(r.name,'TX',lang,r.id)).toMatchObject({plainSummary:r.conduct,degreeContext:r.penalty,untranslated:lang!=='en',translationDraft:false});expect(r.conduct+r.penalty).not.toContain('—');}
  expect(CHARGE_CITATIONS[rows[0].id].alternateCitations?.[0]).toContain('Ch. 817 (S.B. 1333), Sec. 2');
 });
-it('preserves every prior record, metadata and 79 holds exactly',()=>{
+it('preserves every prior record, metadata through the historical hold projection',()=>{
  const m=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'))) as any;const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.slice(0,941)};
- expect(prior.catalogRecords).toHaveLength(941);expect(new Set(prior.catalogRecords.map((r:any)=>r.chargeId)).size).toBe(941);expect(hash(JSON.stringify(prior))).toBe('7bccf814b88d503390cc65ed3b26c580acfb8017acc540d6453300d68e3304ec');
- const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toHaveLength(1054);expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);
+ expect(prior.catalogRecords).toHaveLength(941);expect(new Set(prior.catalogRecords.map((r:any)=>r.chargeId)).size).toBe(941);expect(hash(JSON.stringify(restoreTexasBaselineHistory(prior)))).toBe('7bccf814b88d503390cc65ed3b26c580acfb8017acc540d6453300d68e3304ec');
+ const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toHaveLength(1043);expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
  expect(seed.sources.filter(s=>s.sourceKey.startsWith('tx:PE:32.56')).map(s=>s.sourceKey).sort()).toEqual(['tx:PE:32.56:enactment:2025-89-rs-ch1154-sb2373-s2','tx:'+key,'tx:PE:32.56:enactment:2025-89-rs-ch19-sb1809-s1','tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3'].sort());
 });
 it('keeps the instrument offense distinct from both residential transaction branches',()=>{

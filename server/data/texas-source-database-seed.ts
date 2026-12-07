@@ -1,3 +1,4 @@
+import { TEXAS_BASELINE_HOLD_IDS } from "@shared/texas-baseline-hold";
 import { parseOlrcCurrentThrough } from "./texas-incorporated-document";
 import { texasIncorporatedSource, texasIncorporatedCitation, texasReviewedSourceKey } from "../../shared/texas-incorporated-sources";
 import { validateTexasIncorporatedDocument, type TexasIncorporatedEvidence } from "./texas-incorporated-document";
@@ -269,7 +270,7 @@ export function provisionFromDocument(
 }
 
 export function texasReferencesForCharge(charge: CriminalCharge): Array<{ code: string; section: string; subdivision: string | null; supportRole: string; enactment?: TexasEnactmentIdentity }> {
-  if (charge.id === texasHeldHinderingId || charge.id === texasHeldDisorderlyId || charge.id === texasHeldThreatId || charge.id === texasHeldOfficerId || texasHeldFraudIds.has(charge.id) || charge.id === texasHeldRoadId || charge.id === texasHeldCarryId || texasHeldDeliveryIds.has(charge.id)) return [];
+  if (TEXAS_BASELINE_HOLD_IDS.has(charge.id) || charge.id === texasHeldHinderingId || charge.id === texasHeldDisorderlyId || charge.id === texasHeldThreatId || charge.id === texasHeldOfficerId || texasHeldFraudIds.has(charge.id) || charge.id === texasHeldRoadId || charge.id === texasHeldCarryId || texasHeldDeliveryIds.has(charge.id)) return [];
   const reviewed = texasReviewedById.get(charge.id);
   if (reviewed) return reviewed.references;
   return parseTexasCitation(CHARGE_CITATIONS[charge.id]?.citation ?? "").map((ref, i) => ({
@@ -402,6 +403,7 @@ export function buildTexasSourceDatabaseSeed(
   manifest: TexasAuthorityManifest,
 ): AuthoritySourceDatabaseSeed {
   for (const record of manifest.catalogRecords) {
+    if (TEXAS_BASELINE_HOLD_IDS.has(record.chargeId) && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas baseline identity requires exact reselection");
     if (record.chargeId === texasHeldHinderingId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas hindering identity requires exact reselection");
     if (record.chargeId === texasHeldThreatId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas terroristic-threat identity requires exact reselection");
     if (record.chargeId === texasHeldOfficerId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas officer-assault identity requires exact reselection");
@@ -437,6 +439,7 @@ export function buildTexasSourceDatabaseSeed(
   const snapshots: AuthoritySnapshotSeed[] = [];
   const links: AuthorityChargeLinkSeed[] = [];
   for (const record of manifest.catalogRecords) {
+    if (TEXAS_BASELINE_HOLD_IDS.has(record.chargeId) && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas baseline identity requires exact reselection");
     if (record.chargeId === texasHeldHinderingId && ["retain", "exact_alias_rename"].includes(record.disposition)) throw new Error("Legacy Texas hindering identity requires exact reselection");
     if (record.disposition !== "retain" && record.disposition !== "exact_alias_rename") continue;
     for (const provision of record.provisions) {

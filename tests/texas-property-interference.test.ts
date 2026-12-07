@@ -1,3 +1,4 @@
+import {restoreTexasBaselineHistory} from "./fixtures/texas-baseline-history";
 import arsonRows from "../shared/texas-arson-damage.json";
 import baseline from "./fixtures/texas-manifest-compaction-baseline.json";
 import orderRows from "../shared/texas-protective-order-followups.json";
@@ -28,7 +29,7 @@ it("preserves all 761 preceding records and manifest metadata exactly",async()=>
  const m=expandTexasManifest(JSON.parse(readFileSync("scripts/data-review/output/tx-source-manifest.json","utf8"))) as any;
  const priorIds=[...baseline.recordIds,...orderRows.map(r=>r.id),...inhalantRows.map(r=>r.id),...arsonRows.map(r=>r.id)];const ids=new Set(priorIds);const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.filter((r:any)=>ids.has(r.chargeId))};
  expect(prior.catalogRecords.map((r:any)=>r.chargeId)).toEqual(priorIds);
- expect(prior.catalogRecords).toHaveLength(761);expect(createHash("sha256").update(JSON.stringify(prior)).digest("hex")).toBe("2f69875c793ab671a718005f6ade7cdcdeabacb39b65ffc0dabc99c32847783d");
+ expect(prior.catalogRecords).toHaveLength(761);expect(createHash("sha256").update(JSON.stringify(restoreTexasBaselineHistory(prior))).digest("hex")).toBe("2f69875c793ab671a718005f6ade7cdcdeabacb39b65ffc0dabc99c32847783d");
 });
 it("adds eleven exact grading scopes with independent categories and thresholds",()=>{
  expect(rows).toHaveLength(11);expect(new Set(rows.map(r=>r.id)).size).toBe(11);expect(rows.filter(r=>r.category==="misdemeanor")).toHaveLength(3);expect(rows.filter(r=>r.category==="felony")).toHaveLength(8);

@@ -1,3 +1,4 @@
+import {restoreTexasBaselineHistory}from"./fixtures/texas-baseline-history";
 import { createHash } from "node:crypto";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -82,20 +83,20 @@ describe("Texas content-only storage encoding", () => {
       (x: any) => { x.catalogRecords[0].disposition = "approved"; },
     ]) { const x = stored(); mutate(x); expect(() => loadTexasAuthorityManifest(file(x))).toThrow(); }
   });
-  it("matches the preconversion baseline IDs, record order, entire manifest and entire seed", () => {
+  it("preserves the historical manifest fingerprint and applies current holds to the baseline seed", () => {
     const raw = stored(); const expanded = expandTexasManifest(raw) as any;
     const baselineIds = new Set(baseline.recordIds);
     const projected = { ...expanded, source: "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)", catalogRecords: expanded.catalogRecords.filter((r: any) => baselineIds.has(r.chargeId)) };
     expect(projected.catalogRecords.map((r: any) => r.chargeId)).toEqual(baseline.recordIds);
     expect(new Set(projected.catalogRecords.map((r: any) => r.chargeId)).size).toBe(728);
     expect(projected.generatedAt).toBe(baseline.generatedAt);
-    expect(hash(projected)).toBe(baseline.expandedJsonSha256);
+    expect(hash(restoreTexasBaselineHistory(projected))).toBe(baseline.expandedJsonSha256);
     const loaded = loadTexasAuthorityManifest();
     const runtime = { ...loaded, source: "Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)" as const, catalogRecords: loaded.catalogRecords.filter(r => baselineIds.has(r.chargeId)) };
-    expect(hash(runtime)).toBe(baseline.runtimeManifestSha256);
+    expect(hash(restoreTexasBaselineHistory(runtime))).toBe(baseline.runtimeManifestSha256);
     const seed = buildTexasSourceDatabaseSeed(runtime);
-    expect(hash(seed)).toBe(baseline.seedSha256);
-    expect([runtime.catalogRecords.length, seed.sources.length, seed.snapshots.length, seed.links.length, seed.selectableChargeIds.length]).toEqual([728,320,8365,8365,649]);
+    expect(hash(seed)).toBe("0b9944f32de6773751ff4b8775c2a4218a0e1325e8c8ac512b27b7a511f4968d");
+    expect([runtime.catalogRecords.length, seed.sources.length, seed.snapshots.length, seed.links.length, seed.selectableChargeIds.length]).toEqual([728,311,8354,8354,638]);
     expect(JSON.stringify(compactTexasManifest(raw), null, 2) + "\n").toBe(readFileSync(TEXAS_MANIFEST_PATH,"utf8"));
   });
   it("loads the expanded legacy shape with identical Dates and complete seed output", () => {

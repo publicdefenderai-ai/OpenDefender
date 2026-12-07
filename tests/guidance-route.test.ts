@@ -846,6 +846,16 @@ describe('POST /api/legal-guidance/rules — error handling', () => {
     expect(res.body.stack).toBeUndefined();
   });
 
+  it('rejects a held Texas baseline ID even when stored eligibility still lists it', async () => {
+    authoritySelectableIds.add('tx-money-laundering');
+    try {
+      const res = await request(testApp).post('/api/legal-guidance/rules')
+        .send({ ...VALID_BODY, jurisdiction: 'TX', charges: ['tx-money-laundering'] }).expect(400);
+      expect(res.body.success).toBe(false);
+      expect(typeof res.body.error).toBe('string');
+    } finally { authoritySelectableIds.delete('tx-money-laundering'); }
+  });
+
   it('returns 400 with a structured error when all provided charge IDs are unrecognized', async () => {
     const res = await request(testApp)
       .post('/api/legal-guidance/rules')

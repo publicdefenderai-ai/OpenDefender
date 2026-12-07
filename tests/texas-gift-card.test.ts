@@ -1,3 +1,4 @@
+import {restoreTexasBaselineHistory} from "./fixtures/texas-baseline-history";
 import {it,expect} from "vitest";
 import {createHash} from "node:crypto";
 import {readFileSync} from "node:fs";
@@ -31,12 +32,12 @@ it('replays all 16 source-bound scopes and rejects missing or changed evidence',
  expect(CHARGE_CITATIONS[r.id].alternateCitations?.[0]).toContain('Ch. 19 (S.B. 1809), Sec. 1');expect(r.conduct+r.penalty).not.toContain('—');
  }
 });
-it('preserves every prior record, metadata and all 79 holds exactly',()=>{
+it('preserves every prior record, metadata through the historical hold projection',()=>{
  const m=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'))) as any;
  const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.slice(0,925)};
  expect(prior.catalogRecords).toHaveLength(925);expect(new Set(prior.catalogRecords.map((r:any)=>r.chargeId)).size).toBe(925);
- expect(hash(JSON.stringify(prior))).toBe('ba266dbd735d1064adc9ca1cdd3bf3901989f12ea084deb07a41ca3b6507fb4d');
- const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);
+ expect(hash(JSON.stringify(restoreTexasBaselineHistory(prior)))).toBe('ba266dbd735d1064adc9ca1cdd3bf3901989f12ea084deb07a41ca3b6507fb4d');
+ const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
  expect(seed.sources.filter(s=>s.sourceKey.startsWith('tx:PE:32.56')).map(s=>s.sourceKey).sort()).toEqual(expect.arrayContaining(['tx:'+giftKey,'tx:'+mailKey]));
 });
 it('keeps all four conduct subdivisions and all four actual count grades',()=>{

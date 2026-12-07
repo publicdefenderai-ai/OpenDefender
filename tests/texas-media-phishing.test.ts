@@ -1,3 +1,4 @@
+import {restoreTexasBaselineHistory} from "./fixtures/texas-baseline-history";
 import {it,expect} from 'vitest';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
@@ -23,12 +24,12 @@ it('replays all 12 exact conduct/value identities, rejects missing evidence, and
  expect(resolveGuidanceCharge({id:r.id,name:r.name,code:r.code,classification:r.category},'TX')?.id).toBe(r.id);expect(resolveGuidanceCharge({code:r.code,name:r.name,classification:r.category},'TX')).toBeUndefined();
  for(const lang of ['en','es','zh'])expect(getChargeExplanation(r.name,'TX',lang,r.id)).toMatchObject({plainSummary:r.conduct,degreeContext:r.penalty,untranslated:lang!=='en',translationDraft:false});expect(r.conduct+r.penalty).not.toContain('—');}
 });
-it('preserves all 944 prior records and 79 holds; only manifest source labeling evolves',()=>{
+it('preserves all 944 prior records through the historical hold projection; only manifest source labeling evolves',()=>{
  const m=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'))) as any;
  expect(m.source).toBe('Official Texas statutes and enrolled Acts; incorporated U.S. Code definitions from OLRC');
  const prior={...m,source:'Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)',catalogRecords:m.catalogRecords.slice(0,944)};
- expect(new Set(prior.catalogRecords.map((x:any)=>x.chargeId)).size).toBe(944);expect(hash(JSON.stringify(prior))).toBe('482e456b63240c416c111a9c9c43c801ec2c3d5ce08fa6a6356bc1f257771207');
- const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toHaveLength(1054);expect(m.catalogRecords).toHaveLength(1133);expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);expect(seed.sources).toHaveLength(442);expect(seed.links).toHaveLength(12785);
+ expect(new Set(prior.catalogRecords.map((x:any)=>x.chargeId)).size).toBe(944);expect(hash(JSON.stringify(restoreTexasBaselineHistory(prior)))).toBe('482e456b63240c416c111a9c9c43c801ec2c3d5ce08fa6a6356bc1f257771207');
+ const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toHaveLength(1043);expect(m.catalogRecords).toHaveLength(1133);expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);expect(seed.sources).toHaveLength(433);expect(seed.links).toHaveLength(12774);
  expect(seed.sourcePolicy).toBe('official_texas_statutes_with_incorporated_olrc_definitions');
 });
 it('pins complete conduct/value ladders and does not substitute the civil attempt or elderly offense',()=>{

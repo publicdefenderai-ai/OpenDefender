@@ -156,6 +156,10 @@ function makeGuidance(
 // ── Tests ─────────────────────────────────────────────────────────────────────
 
 describe('generateGuidancePDF — charge summary row citation logic', () => {
+  it('rejects each held Texas baseline before rendering or saving any PDF', async()=>{
+    for(const id of ['tx-involuntary-manslaughter','tx-criminally-negligent-homicide','tx-sexual-exploitation-of-minor','tx-possession-of-prohibited-weapon','tx-insurance-fraud','tx-criminal-attempt','tx-conspiracy','tx-aiding-and-abetting','tx-criminal-solicitation','tx-rico-organized-crime','tx-money-laundering']){const guidance=makeGuidance([{id,name:'UNSAFE',classification:'felony',code:'legacy'}]);await expect(generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:'Texas'}},'en')).rejects.toThrow('Confirm the Texas charge selection');}
+    expect(mockDoc.text).not.toHaveBeenCalled();expect(mockDoc.save).not.toHaveBeenCalled();
+  });
   it('rejects held New York plans before rendering any PDF content', async () => {
     for (const id of ['ny-conspiracy','ny-recidivist-enhancement','ny-money-laundering']) {
       const guidance = makeGuidance([{id,name:'Historical unsafe charge',classification:'felony',code:'legacy'}]);

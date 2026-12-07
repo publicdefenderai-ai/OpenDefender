@@ -1,0 +1,145 @@
+[
+  {
+    "id": "tx-involuntary-manslaughter",
+    "names": [
+      "Manslaughter",
+      "Involuntary Manslaughter"
+    ],
+    "codes": [
+      "19.04"
+    ],
+    "owner": "TX-02",
+    "historicalDisposition": "exact_alias_rename",
+    "historicalDispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping."
+  },
+  {
+    "id": "tx-criminally-negligent-homicide",
+    "names": [
+      "Criminally Negligent Homicide"
+    ],
+    "codes": [
+      "19.05"
+    ],
+    "owner": "TX-02",
+    "historicalDisposition": "retain",
+    "historicalDispositionReason": "Catalog label matches the official TCSS title."
+  },
+  {
+    "id": "tx-sexual-exploitation-of-minor",
+    "names": [
+      "Sexual Performance by a Child",
+      "Sexual Exploitation of Minor"
+    ],
+    "codes": [
+      "43.25"
+    ],
+    "owner": "TX-15",
+    "historicalDisposition": "exact_alias_rename",
+    "historicalDispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping."
+  },
+  {
+    "id": "tx-possession-of-prohibited-weapon",
+    "names": [
+      "Prohibited Weapons",
+      "Possession of Prohibited Weapon"
+    ],
+    "codes": [
+      "46.05"
+    ],
+    "owner": "TX-16",
+    "historicalDisposition": "exact_alias_rename",
+    "historicalDispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping."
+  },
+  {
+    "id": "tx-insurance-fraud",
+    "names": [
+      "Insurance Fraud"
+    ],
+    "codes": [
+      "35.02"
+    ],
+    "owner": "TX-10",
+    "historicalDisposition": "retain",
+    "historicalDispositionReason": "Catalog label matches the official TCSS title."
+  },
+  {
+    "id": "tx-criminal-attempt",
+    "names": [
+      "Criminal Attempt"
+    ],
+    "codes": [
+      "MPC \u00a7 5.01 / TX attempt statute",
+      "15.01"
+    ],
+    "owner": "TX-02",
+    "historicalDisposition": "retain",
+    "historicalDispositionReason": "Catalog label matches the official TCSS title."
+  },
+  {
+    "id": "tx-conspiracy",
+    "names": [
+      "Criminal Conspiracy"
+    ],
+    "codes": [
+      "MPC \u00a7 5.03 / TX conspiracy statute",
+      "15.02"
+    ],
+    "owner": "TX-02",
+    "historicalDisposition": "retain",
+    "historicalDispositionReason": "Catalog label matches the official TCSS title."
+  },
+  {
+    "id": "tx-aiding-and-abetting",
+    "names": [
+      "Criminal Responsibility for Conduct of Another",
+      "Aiding and Abetting / Accomplice Liability"
+    ],
+    "codes": [
+      "MPC \u00a7 2.06 / TX accomplice statute",
+      "7.02"
+    ],
+    "owner": "TX-21",
+    "historicalDisposition": "exact_alias_rename",
+    "historicalDispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping."
+  },
+  {
+    "id": "tx-criminal-solicitation",
+    "names": [
+      "Criminal Solicitation"
+    ],
+    "codes": [
+      "MPC \u00a7 5.02 / TX solicitation statute",
+      "15.03"
+    ],
+    "owner": "TX-02",
+    "historicalDisposition": "retain",
+    "historicalDispositionReason": "Catalog label matches the official TCSS title."
+  },
+  {
+    "id": "tx-rico-organized-crime",
+    "names": [
+      "Engaging in Organized Criminal Activity",
+      "RICO / Organized Crime (Racketeering)"
+    ],
+    "codes": [
+      "TX organized crime / racketeering statute",
+      "71.02"
+    ],
+    "owner": "TX-20",
+    "historicalDisposition": "exact_alias_rename",
+    "historicalDispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping."
+  },
+  {
+    "id": "tx-money-laundering",
+    "names": [
+      "Money Laundering"
+    ],
+    "codes": [
+      "TX money laundering statute",
+      "34.02"
+    ],
+    "owner": "TX-10",
+    "historicalDisposition": "retain",
+    "historicalDispositionReason": "Catalog label matches the official TCSS title."
+  }
+]

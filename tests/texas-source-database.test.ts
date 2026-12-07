@@ -35,15 +35,15 @@ describe("Texas authority manifest", () => {
 
     expect(manifest.catalogRecords).toHaveLength(txCount);
     expect(new Set(manifest.catalogRecords.map((record) => record.chargeId)).size).toBe(txCount);
-    expect(seed.sources).toHaveLength(442);
-    expect(seed.snapshots).toHaveLength(12785);
-    expect(seed.links).toHaveLength(12785);
-    expect(seed.selectableChargeIds).toHaveLength(1054);
+    expect(seed.sources).toHaveLength(433);
+    expect(seed.snapshots).toHaveLength(12774);
+    expect(seed.links).toHaveLength(12774);
+    expect(seed.selectableChargeIds).toHaveLength(1043);
     expect(seed.selectableChargeIds).toContain("tx-aggravated-assault");
     expect(seed.selectableChargeIds).not.toContain("tx-bank-robbery");
     expect(seed.selectableChargeIds).not.toContain("tx-wire-fraud");
     expect(manifest.catalogRecords.filter((record) =>
-      record.disposition === "require_exact_reselection")).toHaveLength(79);
+      record.disposition === "require_exact_reselection")).toHaveLength(90);
   });
 
   it("stores TCSS text, hashes, currentness evidence, and official source identity", () => {
@@ -111,7 +111,7 @@ describe("Texas authority manifest", () => {
   });
 
   it("exposes official names for reviewed aliases and TCSS URLs in the shared catalog helpers", () => {
-    expect(getChargeById("tx-involuntary-manslaughter")?.name).toBe("Manslaughter");
+    expect(getChargeById("tx-involuntary-manslaughter")).toBeUndefined();
     expect(getChargeById("tx-identity-theft")).toBeUndefined(); // Quantity and conduct require exact reselection.
     expect(getChargesByJurisdiction("TX").find((charge) =>
       charge.id === "tx-auto-burglary")?.name).toBe("Burglary of Vehicles");
