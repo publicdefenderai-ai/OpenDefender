@@ -1,6 +1,6 @@
 # Earlier institutional-ground history
 
-Research-only follow-up for NY-P01, prepared from main `8fbccb55408129a75033f8242383be0c29d84315`. It binds nine existing §130.20(1), (2) and (3) applications to their distinct §130.05(3)(e), (f) and (g) histories. It adds no charge mappings, source identities, receipt, runtime import or publication approval.
+Research-only follow-up for NY-P01, prepared from main `8fbccb55408129a75033f8242383be0c29d84315`. It binds nine existing §130.20(1), (2) and (3) applications to their distinct §130.05(3)(e), (f) and (g) histories. It adds no charge mappings, statutory source identities, receipt, runtime import or publication approval. The five enacted-source identities are separate chronology evidence.
 
 | Enacted source | Supplied scope | Applicable commencement |
 |---|---|---|
