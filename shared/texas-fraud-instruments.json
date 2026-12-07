@@ -1,0 +1,866 @@
+[
+  {
+    "id": "tx-pc-32-48-payment-ordinary",
+    "name": "Simulated legal process: payment purpose, ordinary",
+    "officialTitle": "SIMULATING LEGAL PROCESS.",
+    "category": "misdemeanor",
+    "code": "32.48(a)(1)",
+    "citation": "Tex. Penal Code §32.48(a)(1)",
+    "conduct": "Recklessly causing delivery to another of a document that simulates a summons, complaint, judgment or other court process, with intent of inducing payment of a claim. Reckless delivery and the specified intent are separate conditions. Mailing to any person with intent that the person forward it to the intended recipient is sufficient delivery under (b). Under (c), a statement that the document is not legal process, or the purported issuer’s lack of legal authority, is not itself a defense. Runningwolf v. State requires consideration of the totality of relevant facts and whether a similarly situated reasonable recipient would believe the document was legal process. Legal language or a recipient’s subjective reaction alone is not conclusive. That decision addressed evidentiary sufficiency, not blanket constitutional approval of every application. Filing, presenting or delivering the document to a clerk or clerk employee of a court created or established under Texas law creates the intent presumption in (d). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. This is the ordinary grade; the separately listed repeat grade requires the prior-conviction condition.",
+    "penalty": "Class A misdemeanor under §32.48(e): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21.  Section 12.43 applies only when its conditions are established, and subsection (d) gives an offense-specific repeat provision priority. A qualifying general prior can require a 90-day minimum if confinement is imposed where (a) applies; the fine-only alternative remains. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(b)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-48-payment-repeat",
+    "name": "Simulated legal process: payment purpose, prior conviction",
+    "officialTitle": "SIMULATING LEGAL PROCESS.",
+    "category": "felony",
+    "code": "32.48(a)(1)",
+    "citation": "Tex. Penal Code §32.48(a)(1)",
+    "conduct": "Recklessly causing delivery to another of a document that simulates a summons, complaint, judgment or other court process, with intent of inducing payment of a claim. Reckless delivery and the specified intent are separate conditions. Mailing to any person with intent that the person forward it to the intended recipient is sufficient delivery under (b). Under (c), a statement that the document is not legal process, or the purported issuer’s lack of legal authority, is not itself a defense. Runningwolf v. State requires consideration of the totality of relevant facts and whether a similarly situated reasonable recipient would believe the document was legal process. Legal language or a recipient’s subjective reaction alone is not conclusive. That decision addressed evidentiary sufficiency, not blanket constitutional approval of every application. Filing, presenting or delivering the document to a clerk or clerk employee of a court created or established under Texas law creates the intent presumption in (d). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. This repeat choice requires a previous conviction for a violation of this section, shown at trial.",
+    "penalty": "State jail felony under §32.48(f): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35.  A separately established §12.35(c) finding can change punishment; none is presumed. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(b)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-48-authority-ordinary",
+    "name": "Simulated legal process: authority purpose, ordinary",
+    "officialTitle": "SIMULATING LEGAL PROCESS.",
+    "category": "misdemeanor",
+    "code": "32.48(a)(2)(A)",
+    "citation": "Tex. Penal Code §32.48(a)(2)(A)",
+    "conduct": "Recklessly causing delivery to another of a document that simulates a summons, complaint, judgment or other court process, with intent of causing another to submit to the putative authority of the document. Reckless delivery and the specified intent are separate conditions. Mailing to any person with intent that the person forward it to the intended recipient is sufficient delivery under (b). Under (c), a statement that the document is not legal process, or the purported issuer’s lack of legal authority, is not itself a defense. Runningwolf v. State requires consideration of the totality of relevant facts and whether a similarly situated reasonable recipient would believe the document was legal process. Legal language or a recipient’s subjective reaction alone is not conclusive. That decision addressed evidentiary sufficiency, not blanket constitutional approval of every application. Filing, presenting or delivering the document to a clerk or clerk employee of a court created or established under Texas law creates the intent presumption in (d). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. This is the ordinary grade; the separately listed repeat grade requires the prior-conviction condition.",
+    "penalty": "Class A misdemeanor under §32.48(e): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21.  Section 12.43 applies only when its conditions are established, and subsection (d) gives an offense-specific repeat provision priority. A qualifying general prior can require a 90-day minimum if confinement is imposed where (a) applies; the fine-only alternative remains. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(b)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-48-authority-repeat",
+    "name": "Simulated legal process: authority purpose, prior conviction",
+    "officialTitle": "SIMULATING LEGAL PROCESS.",
+    "category": "felony",
+    "code": "32.48(a)(2)(A)",
+    "citation": "Tex. Penal Code §32.48(a)(2)(A)",
+    "conduct": "Recklessly causing delivery to another of a document that simulates a summons, complaint, judgment or other court process, with intent of causing another to submit to the putative authority of the document. Reckless delivery and the specified intent are separate conditions. Mailing to any person with intent that the person forward it to the intended recipient is sufficient delivery under (b). Under (c), a statement that the document is not legal process, or the purported issuer’s lack of legal authority, is not itself a defense. Runningwolf v. State requires consideration of the totality of relevant facts and whether a similarly situated reasonable recipient would believe the document was legal process. Legal language or a recipient’s subjective reaction alone is not conclusive. That decision addressed evidentiary sufficiency, not blanket constitutional approval of every application. Filing, presenting or delivering the document to a clerk or clerk employee of a court created or established under Texas law creates the intent presumption in (d). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. This repeat choice requires a previous conviction for a violation of this section, shown at trial.",
+    "penalty": "State jail felony under §32.48(f): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35.  A separately established §12.35(c) finding can change punishment; none is presumed. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(b)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-48-action-ordinary",
+    "name": "Simulated legal process: action purpose, ordinary",
+    "officialTitle": "SIMULATING LEGAL PROCESS.",
+    "category": "misdemeanor",
+    "code": "32.48(a)(2)(B)",
+    "citation": "Tex. Penal Code §32.48(a)(2)(B)",
+    "conduct": "Recklessly causing delivery to another of a document that simulates a summons, complaint, judgment or other court process, with intent of causing another to take action, or refrain from action, in response to, in compliance with, or on the basis of the document. Reckless delivery and the specified intent are separate conditions. Mailing to any person with intent that the person forward it to the intended recipient is sufficient delivery under (b). Under (c), a statement that the document is not legal process, or the purported issuer’s lack of legal authority, is not itself a defense. Runningwolf v. State requires consideration of the totality of relevant facts and whether a similarly situated reasonable recipient would believe the document was legal process. Legal language or a recipient’s subjective reaction alone is not conclusive. That decision addressed evidentiary sufficiency, not blanket constitutional approval of every application. Filing, presenting or delivering the document to a clerk or clerk employee of a court created or established under Texas law creates the intent presumption in (d). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. This is the ordinary grade; the separately listed repeat grade requires the prior-conviction condition.",
+    "penalty": "Class A misdemeanor under §32.48(e): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21.  Section 12.43 applies only when its conditions are established, and subsection (d) gives an offense-specific repeat provision priority. A qualifying general prior can require a 90-day minimum if confinement is imposed where (a) applies; the fine-only alternative remains. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(b)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-48-action-repeat",
+    "name": "Simulated legal process: action purpose, prior conviction",
+    "officialTitle": "SIMULATING LEGAL PROCESS.",
+    "category": "felony",
+    "code": "32.48(a)(2)(B)",
+    "citation": "Tex. Penal Code §32.48(a)(2)(B)",
+    "conduct": "Recklessly causing delivery to another of a document that simulates a summons, complaint, judgment or other court process, with intent of causing another to take action, or refrain from action, in response to, in compliance with, or on the basis of the document. Reckless delivery and the specified intent are separate conditions. Mailing to any person with intent that the person forward it to the intended recipient is sufficient delivery under (b). Under (c), a statement that the document is not legal process, or the purported issuer’s lack of legal authority, is not itself a defense. Runningwolf v. State requires consideration of the totality of relevant facts and whether a similarly situated reasonable recipient would believe the document was legal process. Legal language or a recipient’s subjective reaction alone is not conclusive. That decision addressed evidentiary sufficiency, not blanket constitutional approval of every application. Filing, presenting or delivering the document to a clerk or clerk employee of a court created or established under Texas law creates the intent presumption in (d). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. This repeat choice requires a previous conviction for a violation of this section, shown at trial.",
+    "penalty": "State jail felony under §32.48(f): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35.  A separately established §12.35(c) finding can change punishment; none is presumed. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.48",
+        "subdivision": "(b)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-49-debtor-ordinary",
+    "name": "Refusal to release fraudulent lien: debtor request, ordinary",
+    "officialTitle": "REFUSAL TO EXECUTE RELEASE OF FRAUDULENT LIEN OR CLAIM.",
+    "category": "misdemeanor",
+    "code": "32.49(a)(2)(A)",
+    "citation": "Tex. Penal Code §32.49(a)(2)(A)",
+    "conduct": "With intent to defraud or harm another, owning, holding or being beneficiary of a purported lien or claim against real or personal property or an interest in it, fraudulent as described by Government Code §51.901(c), and refusing to execute a release at the request of the obligor or debtor not later than the 21st day after receipt of actual or written notice of that request sent by registered or certified mail, return receipt requested, to the last known address, or by telephonic document transfer to the current telecopier number. The period runs from receipt, not merely mailing. Failure to execute the release within that period raises the intent presumption in (b). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. The incorporated §51.901(c) grounds concern purported nonexistent-court process; purported property liens or claims lacking the specified lawful, consensual or judicial basis; filings by or for an inmate; and the specified purported conveyances involving a qualifying Title 7 or 8 conviction or the owner-affidavit and mailing-certificate procedure under Property Code §5.0206. For (c)(2), Gutierrez v. Rodriguez applied the civil rule requiring a purported lien and absence of all three recognized legitimate bases, notwithstanding the text’s “or”; a mere dispute over a lien’s underlying validity is not automatically presumptive fraud. That civil decision does not itself determine criminal guilt. Under (c-1), supporting documentation containing the property owner’s signature, supplied to the county clerk at filing or on the clerk’s request, or a filer engaged solely in the described real-property closing, settlement or transactional-services business, creates a presumption of nonfraud, not categorical immunity. Subsection (e) permits rebuttal of the inmate-specific (c)(3) presumption with the sworn, notarized debtor/obligor/owner statement of a security agreement and authorized financing-statement filing under Business & Commerce Code §9.509. It is not a general rebuttal rule for every ground. Inmate means a person housed in a secure correctional facility, with that facility defined by Penal Code §1.07(a)(45). The §5.0206 route requires the recorded owner affidavit and mailing certificate, the prescribed notices, and no timely recorded controverting affidavit within the 120-day period under §5.0206(d); it is not satisfied by an informal accusation. No notice, clerk action or civil title procedure alone proves all criminal elements. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. This is the ordinary grade where the known-public-servant property-owner enhancement is not established.",
+    "penalty": "Class A misdemeanor under §32.49(c): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21.  Section 12.43 applies only when its conditions are established, and subsection (d) gives an offense-specific repeat provision priority. A qualifying general prior can require a 90-day minimum if confinement is imposed where (a) applies; the fine-only alternative remains. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively. H.B. 4996 §§1–3 added the known-public-servant owner grade effective September 1, 2025; its any-element transition preserves former law for earlier offenses. The incorporated 2025 affidavit and nonfraud-presumption amendments have their own source dates: S.B. 647 §3 applies to documents filed, recorded or offered on or after September 1, 2025. The January 1, 2026 notification amendment in §51.901(g) is not a new criminal grade or a substitute for these elements. Earlier conduct requires the applicable earlier incorporated text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.49",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.49",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "51.901",
+        "subdivision": "(c)-(c-1),(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "5.0206",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "9.509",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25),(a)(41),(a)(45)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-49-debtor-public-servant",
+    "name": "Refusal to release fraudulent lien: debtor request, known public-servant owner",
+    "officialTitle": "REFUSAL TO EXECUTE RELEASE OF FRAUDULENT LIEN OR CLAIM.",
+    "category": "felony",
+    "code": "32.49(a)(2)(A)",
+    "citation": "Tex. Penal Code §32.49(a)(2)(A)",
+    "conduct": "With intent to defraud or harm another, owning, holding or being beneficiary of a purported lien or claim against real or personal property or an interest in it, fraudulent as described by Government Code §51.901(c), and refusing to execute a release at the request of the obligor or debtor not later than the 21st day after receipt of actual or written notice of that request sent by registered or certified mail, return receipt requested, to the last known address, or by telephonic document transfer to the current telecopier number. The period runs from receipt, not merely mailing. Failure to execute the release within that period raises the intent presumption in (b). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. The incorporated §51.901(c) grounds concern purported nonexistent-court process; purported property liens or claims lacking the specified lawful, consensual or judicial basis; filings by or for an inmate; and the specified purported conveyances involving a qualifying Title 7 or 8 conviction or the owner-affidavit and mailing-certificate procedure under Property Code §5.0206. For (c)(2), Gutierrez v. Rodriguez applied the civil rule requiring a purported lien and absence of all three recognized legitimate bases, notwithstanding the text’s “or”; a mere dispute over a lien’s underlying validity is not automatically presumptive fraud. That civil decision does not itself determine criminal guilt. Under (c-1), supporting documentation containing the property owner’s signature, supplied to the county clerk at filing or on the clerk’s request, or a filer engaged solely in the described real-property closing, settlement or transactional-services business, creates a presumption of nonfraud, not categorical immunity. Subsection (e) permits rebuttal of the inmate-specific (c)(3) presumption with the sworn, notarized debtor/obligor/owner statement of a security agreement and authorized financing-statement filing under Business & Commerce Code §9.509. It is not a general rebuttal rule for every ground. Inmate means a person housed in a secure correctional facility, with that facility defined by Penal Code §1.07(a)(45). The §5.0206 route requires the recorded owner affidavit and mailing certificate, the prescribed notices, and no timely recorded controverting affidavit within the 120-day period under §5.0206(d); it is not satisfied by an informal accusation. No notice, clerk action or civil title procedure alone proves all criminal elements. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The property owner must be a public servant as defined in §1.07(a)(41), and the actor must know that status. The requester’s occupation alone is not this enhancement.",
+    "penalty": "Third-degree felony under §32.49(c): ordinarily two to 10 years in prison and an optional fine up to $10,000 under §12.34.  These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively. H.B. 4996 §§1–3 added the known-public-servant owner grade effective September 1, 2025; its any-element transition preserves former law for earlier offenses. The incorporated 2025 affidavit and nonfraud-presumption amendments have their own source dates: S.B. 647 §3 applies to documents filed, recorded or offered on or after September 1, 2025. The January 1, 2026 notification amendment in §51.901(g) is not a new criminal grade or a substitute for these elements. Earlier conduct requires the applicable earlier incorporated text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.49",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.49",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "51.901",
+        "subdivision": "(c)-(c-1),(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "5.0206",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "9.509",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25),(a)(41),(a)(45)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-49-owner-ordinary",
+    "name": "Refusal to release fraudulent lien: owner request, ordinary",
+    "officialTitle": "REFUSAL TO EXECUTE RELEASE OF FRAUDULENT LIEN OR CLAIM.",
+    "category": "misdemeanor",
+    "code": "32.49(a)(2)(B)",
+    "citation": "Tex. Penal Code §32.49(a)(2)(B)",
+    "conduct": "With intent to defraud or harm another, owning, holding or being beneficiary of a purported lien or claim against real or personal property or an interest in it, fraudulent as described by Government Code §51.901(c), and refusing to execute a release at the request of a person owning an interest in the real or personal property described as the basis for the claim not later than the 21st day after receipt of actual or written notice of that request sent by registered or certified mail, return receipt requested, to the last known address, or by telephonic document transfer to the current telecopier number. The period runs from receipt, not merely mailing. Failure to execute the release within that period raises the intent presumption in (b). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. The incorporated §51.901(c) grounds concern purported nonexistent-court process; purported property liens or claims lacking the specified lawful, consensual or judicial basis; filings by or for an inmate; and the specified purported conveyances involving a qualifying Title 7 or 8 conviction or the owner-affidavit and mailing-certificate procedure under Property Code §5.0206. For (c)(2), Gutierrez v. Rodriguez applied the civil rule requiring a purported lien and absence of all three recognized legitimate bases, notwithstanding the text’s “or”; a mere dispute over a lien’s underlying validity is not automatically presumptive fraud. That civil decision does not itself determine criminal guilt. Under (c-1), supporting documentation containing the property owner’s signature, supplied to the county clerk at filing or on the clerk’s request, or a filer engaged solely in the described real-property closing, settlement or transactional-services business, creates a presumption of nonfraud, not categorical immunity. Subsection (e) permits rebuttal of the inmate-specific (c)(3) presumption with the sworn, notarized debtor/obligor/owner statement of a security agreement and authorized financing-statement filing under Business & Commerce Code §9.509. It is not a general rebuttal rule for every ground. Inmate means a person housed in a secure correctional facility, with that facility defined by Penal Code §1.07(a)(45). The §5.0206 route requires the recorded owner affidavit and mailing certificate, the prescribed notices, and no timely recorded controverting affidavit within the 120-day period under §5.0206(d); it is not satisfied by an informal accusation. No notice, clerk action or civil title procedure alone proves all criminal elements. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. This is the ordinary grade where the known-public-servant property-owner enhancement is not established.",
+    "penalty": "Class A misdemeanor under §32.49(c): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21.  Section 12.43 applies only when its conditions are established, and subsection (d) gives an offense-specific repeat provision priority. A qualifying general prior can require a 90-day minimum if confinement is imposed where (a) applies; the fine-only alternative remains. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively. H.B. 4996 §§1–3 added the known-public-servant owner grade effective September 1, 2025; its any-element transition preserves former law for earlier offenses. The incorporated 2025 affidavit and nonfraud-presumption amendments have their own source dates: S.B. 647 §3 applies to documents filed, recorded or offered on or after September 1, 2025. The January 1, 2026 notification amendment in §51.901(g) is not a new criminal grade or a substitute for these elements. Earlier conduct requires the applicable earlier incorporated text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.49",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.49",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "51.901",
+        "subdivision": "(c)-(c-1),(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "5.0206",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "9.509",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25),(a)(41),(a)(45)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-49-owner-public-servant",
+    "name": "Refusal to release fraudulent lien: owner request, known public-servant owner",
+    "officialTitle": "REFUSAL TO EXECUTE RELEASE OF FRAUDULENT LIEN OR CLAIM.",
+    "category": "felony",
+    "code": "32.49(a)(2)(B)",
+    "citation": "Tex. Penal Code §32.49(a)(2)(B)",
+    "conduct": "With intent to defraud or harm another, owning, holding or being beneficiary of a purported lien or claim against real or personal property or an interest in it, fraudulent as described by Government Code §51.901(c), and refusing to execute a release at the request of a person owning an interest in the real or personal property described as the basis for the claim not later than the 21st day after receipt of actual or written notice of that request sent by registered or certified mail, return receipt requested, to the last known address, or by telephonic document transfer to the current telecopier number. The period runs from receipt, not merely mailing. Failure to execute the release within that period raises the intent presumption in (b). A presumption is not a conclusive finding of guilt. Section 2.05(a) requires sufficient supporting evidence before submission, proof beyond a reasonable doubt of the facts giving rise to the presumption, and an instruction that the jury may, but need not, find the presumed element. All other offense elements still require proof beyond a reasonable doubt; reasonable doubt about the supporting facts prevents use of the presumption. The incorporated §51.901(c) grounds concern purported nonexistent-court process; purported property liens or claims lacking the specified lawful, consensual or judicial basis; filings by or for an inmate; and the specified purported conveyances involving a qualifying Title 7 or 8 conviction or the owner-affidavit and mailing-certificate procedure under Property Code §5.0206. For (c)(2), Gutierrez v. Rodriguez applied the civil rule requiring a purported lien and absence of all three recognized legitimate bases, notwithstanding the text’s “or”; a mere dispute over a lien’s underlying validity is not automatically presumptive fraud. That civil decision does not itself determine criminal guilt. Under (c-1), supporting documentation containing the property owner’s signature, supplied to the county clerk at filing or on the clerk’s request, or a filer engaged solely in the described real-property closing, settlement or transactional-services business, creates a presumption of nonfraud, not categorical immunity. Subsection (e) permits rebuttal of the inmate-specific (c)(3) presumption with the sworn, notarized debtor/obligor/owner statement of a security agreement and authorized financing-statement filing under Business & Commerce Code §9.509. It is not a general rebuttal rule for every ground. Inmate means a person housed in a secure correctional facility, with that facility defined by Penal Code §1.07(a)(45). The §5.0206 route requires the recorded owner affidavit and mailing certificate, the prescribed notices, and no timely recorded controverting affidavit within the 120-day period under §5.0206(d); it is not satisfied by an informal accusation. No notice, clerk action or civil title procedure alone proves all criminal elements. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. The property owner must be a public servant as defined in §1.07(a)(41), and the actor must know that status. The requester’s occupation alone is not this enhancement.",
+    "penalty": "Third-degree felony under §32.49(c): ordinarily two to 10 years in prison and an optional fine up to $10,000 under §12.34.  These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively. H.B. 4996 §§1–3 added the known-public-servant owner grade effective September 1, 2025; its any-element transition preserves former law for earlier offenses. The incorporated 2025 affidavit and nonfraud-presumption amendments have their own source dates: S.B. 647 §3 applies to documents filed, recorded or offered on or after September 1, 2025. The January 1, 2026 notification amendment in §51.901(g) is not a new criminal grade or a substitute for these elements. Earlier conduct requires the applicable earlier incorporated text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.49",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.49",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "51.901",
+        "subdivision": "(c)-(c-1),(e)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "5.0206",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "9.509",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25),(a)(41),(a)(45)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-101-forged-ordinary",
+    "name": "Fraudulent financing statement: forged, ordinary",
+    "officialTitle": "FRAUDULENT FILING OF FINANCING STATEMENT.",
+    "category": "felony",
+    "code": "37.101(a)(1)",
+    "citation": "Tex. Penal Code §37.101(a)(1)",
+    "conduct": "Knowingly presenting or causing to be presented for filing a financing statement that the actor knows is forged. Both the presentation and the required knowledge of the specified defect must be established. This is specific to a financing statement; a disputed claim, inaccurate document or unsuccessful filing alone does not establish all elements. The statute requires presentation for filing, not successful acceptance by the filing office. This is the ordinary forged-statement grade; two or more prior convictions under this section are required for its separate second-degree grade. These alternatives identify their own statutory conditions; separate choices do not by themselves establish cumulative convictions or punishments for a single act.",
+    "penalty": "Third-degree felony under §37.101(b): ordinarily two to 10 years in prison and an optional fine up to $10,000 under §12.34.  These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-101-forged-enhanced",
+    "name": "Fraudulent financing statement: forged, two prior convictions",
+    "officialTitle": "FRAUDULENT FILING OF FINANCING STATEMENT.",
+    "category": "felony",
+    "code": "37.101(a)(1)",
+    "citation": "Tex. Penal Code §37.101(a)(1)",
+    "conduct": "Knowingly presenting or causing to be presented for filing a financing statement that the actor knows is forged. Both the presentation and the required knowledge of the specified defect must be established. This is specific to a financing statement; a disputed claim, inaccurate document or unsuccessful filing alone does not establish all elements. The statute requires presentation for filing, not successful acceptance by the filing office. This choice requires two or more previous convictions under this section, shown at trial. These alternatives identify their own statutory conditions; separate choices do not by themselves establish cumulative convictions or punishments for a single act.",
+    "penalty": "Second-degree felony under §37.101(b): ordinarily two to 20 years in prison and an optional fine up to $10,000 under §12.33.  These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-101-false-ordinary",
+    "name": "Fraudulent financing statement: false, ordinary",
+    "officialTitle": "FRAUDULENT FILING OF FINANCING STATEMENT.",
+    "category": "misdemeanor",
+    "code": "37.101(a)(2)",
+    "citation": "Tex. Penal Code §37.101(a)(2)",
+    "conduct": "Knowingly presenting or causing to be presented for filing a financing statement that the actor knows contains a material false statement. Both the presentation and the required knowledge of the specified defect must be established. This is specific to a financing statement; a disputed claim, inaccurate document or unsuccessful filing alone does not establish all elements. The statute requires presentation for filing, not successful acceptance by the filing office. This is the ordinary grade; the separate state-jail grade requires intent to defraud or harm another. The forged-statement repeat ladder is not applied to this branch. These alternatives identify their own statutory conditions; separate choices do not by themselves establish cumulative convictions or punishments for a single act.",
+    "penalty": "Class A misdemeanor under §37.101(b): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21.  Section 12.43 applies only when its conditions are established, and subsection (d) gives an offense-specific repeat provision priority. A qualifying general prior can require a 90-day minimum if confinement is imposed where (a) applies; the fine-only alternative remains. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-101-false-enhanced",
+    "name": "Fraudulent financing statement: false, intent to defraud or harm",
+    "officialTitle": "FRAUDULENT FILING OF FINANCING STATEMENT.",
+    "category": "felony",
+    "code": "37.101(a)(2)",
+    "citation": "Tex. Penal Code §37.101(a)(2)",
+    "conduct": "Knowingly presenting or causing to be presented for filing a financing statement that the actor knows contains a material false statement. Both the presentation and the required knowledge of the specified defect must be established. This is specific to a financing statement; a disputed claim, inaccurate document or unsuccessful filing alone does not establish all elements. The statute requires presentation for filing, not successful acceptance by the filing office. This choice additionally requires intent to defraud or harm another. Harm has the meaning in §1.07(a)(25), including reasonably regarded loss, disadvantage or injury and harm to someone in whose welfare the affected person is interested. These alternatives identify their own statutory conditions; separate choices do not by themselves establish cumulative convictions or punishments for a single act.",
+    "penalty": "State jail felony under §37.101(b): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35.  A separately established §12.35(c) finding can change punishment; none is presumed. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-101-groundless-ordinary",
+    "name": "Fraudulent financing statement: groundless, ordinary",
+    "officialTitle": "FRAUDULENT FILING OF FINANCING STATEMENT.",
+    "category": "misdemeanor",
+    "code": "37.101(a)(3)",
+    "citation": "Tex. Penal Code §37.101(a)(3)",
+    "conduct": "Knowingly presenting or causing to be presented for filing a financing statement that the actor knows is groundless. Both the presentation and the required knowledge of the specified defect must be established. This is specific to a financing statement; a disputed claim, inaccurate document or unsuccessful filing alone does not establish all elements. The statute requires presentation for filing, not successful acceptance by the filing office. This is the ordinary grade; the separate state-jail grade requires intent to defraud or harm another. The forged-statement repeat ladder is not applied to this branch. These alternatives identify their own statutory conditions; separate choices do not by themselves establish cumulative convictions or punishments for a single act.",
+    "penalty": "Class A misdemeanor under §37.101(b): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21.  Section 12.43 applies only when its conditions are established, and subsection (d) gives an offense-specific repeat provision priority. A qualifying general prior can require a 90-day minimum if confinement is imposed where (a) applies; the fine-only alternative remains. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-101-groundless-enhanced",
+    "name": "Fraudulent financing statement: groundless, intent to defraud or harm",
+    "officialTitle": "FRAUDULENT FILING OF FINANCING STATEMENT.",
+    "category": "felony",
+    "code": "37.101(a)(3)",
+    "citation": "Tex. Penal Code §37.101(a)(3)",
+    "conduct": "Knowingly presenting or causing to be presented for filing a financing statement that the actor knows is groundless. Both the presentation and the required knowledge of the specified defect must be established. This is specific to a financing statement; a disputed claim, inaccurate document or unsuccessful filing alone does not establish all elements. The statute requires presentation for filing, not successful acceptance by the filing office. This choice additionally requires intent to defraud or harm another. Harm has the meaning in §1.07(a)(25), including reasonably regarded loss, disadvantage or injury and harm to someone in whose welfare the affected person is interested. These alternatives identify their own statutory conditions; separate choices do not by themselves establish cumulative convictions or punishments for a single act.",
+    "penalty": "State jail felony under §37.101(b): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35.  A separately established §12.35(c) finding can change punishment; none is presumed. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.101",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-13-ordinary",
+    "name": "Fraudulent court record: ordinary",
+    "officialTitle": "RECORD OF A FRAUDULENT COURT.",
+    "category": "misdemeanor",
+    "code": "37.13(a)",
+    "citation": "Tex. Penal Code §37.13(a)",
+    "conduct": "Making, presenting or using a document or other record with knowledge that it is not a record of a court created or established under the constitution or laws of Texas or the United States, and with intent that it be given the same legal effect as a record of such a court. An erroneous filing or disagreement with a court does not alone establish the required knowledge and intended legal effect. This is the ordinary grade; two or more prior convictions under this section are required for its separate felony grade. Under (c), conduct also constituting an offense under §32.48 or §37.10 may be prosecuted under any of those sections; this is not an automatic authorization of cumulative punishments.",
+    "penalty": "Class A misdemeanor under §37.13(b): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21.  Section 12.43 applies only when its conditions are established, and subsection (d) gives an offense-specific repeat provision priority. A qualifying general prior can require a 90-day minimum if confinement is imposed where (a) applies; the fine-only alternative remains. These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.13",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.13",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-13-repeat",
+    "name": "Fraudulent court record: two prior convictions",
+    "officialTitle": "RECORD OF A FRAUDULENT COURT.",
+    "category": "felony",
+    "code": "37.13(a)",
+    "citation": "Tex. Penal Code §37.13(a)",
+    "conduct": "Making, presenting or using a document or other record with knowledge that it is not a record of a court created or established under the constitution or laws of Texas or the United States, and with intent that it be given the same legal effect as a record of such a court. An erroneous filing or disagreement with a court does not alone establish the required knowledge and intended legal effect. Two or more previous convictions under this section must be shown at trial for this choice. Under (c), conduct also constituting an offense under §32.48 or §37.10 may be prosecuted under any of those sections; this is not an automatic authorization of cumulative punishments.",
+    "penalty": "Third-degree felony under §37.13(b): ordinarily two to 10 years in prison and an optional fine up to $10,000 under §12.34.  These offenses were added by H.B. 1185 (1997), effective May 21, 1997. Its §21 preserves former law when any offense element occurred before the effective date; this packet does not apply the new offense retroactively.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.13",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.13",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]

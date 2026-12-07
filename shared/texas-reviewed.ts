@@ -1,3 +1,4 @@
+import fraudInstruments from "./texas-fraud-instruments.json";
 import creditContests from "./texas-credit-contests.json";
 import securedTransactions from "./texas-secured-transactions.json";
 import checksBusiness from "./texas-checks-business.json";
@@ -56,7 +57,7 @@ import additions from "./texas-assault-public-intoxication.json";
 import { texasDwiConduct, texasDwiQualifications, texasDwiRecords } from "./texas-dwi";
 export { texasDwiUrl as texasReviewedUrl } from "./texas-dwi";
 
-const labels: Record<string, string> = { ES: "Est.", ED: "Educ.", BC: "Bus. & Com.", LG: "Loc. Gov’t", PW: "Parks & Wild.", CP: "Civ. Prac. & Rem.", TX: "Tax", FI: "Fin.", UT: "Util.", OC: "Occ.", GV: "Gov’t", IN: "Ins.", HS: "Health & Safety", HR: "Hum. Res.", PE: "Penal", TN: "Transp.", FA: "Fam.", AL: "Alco. Bev." };
+const labels: Record<string, string> = { PR: "Prop.", ES: "Est.", ED: "Educ.", BC: "Bus. & Com.", LG: "Loc. Gov’t", PW: "Parks & Wild.", CP: "Civ. Prac. & Rem.", TX: "Tax", FI: "Fin.", UT: "Util.", OC: "Occ.", GV: "Gov’t", IN: "Ins.", HS: "Health & Safety", HR: "Hum. Res.", PE: "Penal", TN: "Transp.", FA: "Fam.", AL: "Alco. Bev." };
 
 export function texasReviewedCitation(ref: { code: string; section: string; subdivision?: string | null; enactment?: TexasEnactmentIdentity }) {
   const incorporated = texasIncorporatedCitation(ref);
@@ -69,6 +70,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...fraudInstruments,
   ...creditContests,
   ...securedTransactions,
   ...checksBusiness,

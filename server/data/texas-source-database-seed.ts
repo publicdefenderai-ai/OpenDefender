@@ -42,6 +42,8 @@ export interface TexasSourceDocument {
 }
 
 const CODE_MAP: Array<[string, string]> = [
+  ["Prop. Code", "PR"],
+  ["Property Code", "PR"],
   ["Est. Code", "ES"],
   ["Estates Code", "ES"],
   ["Bus. & Com. Code", "BC"],
@@ -79,6 +81,7 @@ const CODE_MAP: Array<[string, string]> = [
 ];
 
 const CODE_PREFIX: Record<string, string> = {
+  PR: "Tex. Prop. Code",
   ES: "Tex. Est. Code",
   BC: "Tex. Bus. & Com. Code",
   LG: "Tex. Loc. Gov’t Code",
