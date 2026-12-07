@@ -141,5 +141,22 @@
     "fullTextSha256": null,
     "start": null,
     "end": null
+  },
+  {
+    "code": "USC36",
+    "section": "220506",
+    "title": "Exclusive right to name, seals, emblems, and badges",
+    "sourceUrl": "https://uscode.house.gov/us/usc/119-149/t36/s220506/",
+    "effectiveDateStart": null,
+    "textSha256": "19a53a1e0deacc0b20dcf79fa252a3fe22d0cb955bac432d093e87d8d4a46336",
+    "key": "usc36-220506",
+    "jurisdiction": "US",
+    "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "currentThrough": "Public Law 119-149 (November 23, 2026)",
+    "currentThroughDate": "2026-11-23",
+    "enactment": null,
+    "fullTextSha256": null,
+    "start": null,
+    "end": null
   }
 ]

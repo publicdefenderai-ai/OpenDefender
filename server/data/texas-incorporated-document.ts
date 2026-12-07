@@ -4,7 +4,7 @@ import type { TexasSourceDocument } from "./texas-source-database-seed";
 export const OLRC_CURRENT_RELEASE_URL = "https://uscode.house.gov/download.html";
 export interface OlrcReleaseEvidence { sourceUrl:string; checkedAt:string; text:string; textSha256:string; htmlSha256:string; }
 export interface TexasIncorporatedEvidence { key: string; currentThrough: string | null; fullText?: string; release?:OlrcReleaseEvidence; }
-const TITLE_LABELS: Record<string, string> = { USC47: "47 - Telecommunications", USC10: "10 - Armed Forces" };
+const TITLE_LABELS: Record<string, string> = { USC36: "36 - Patriotic and National Observances, Ceremonies, and Organizations", USC47: "47 - Telecommunications", USC10: "10 - Armed Forces" };
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 /** A release date is evidence currency, never an offense effective date. */
 export function parseOlrcCurrentThrough(value: string) {

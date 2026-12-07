@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "tx-pc-32-22-making",
+    "name": "Criminal simulation: making",
+    "officialTitle": "CRIMINAL SIMULATION.",
+    "category": "misdemeanor",
+    "code": "32.22(a)(1)",
+    "citation": "Tex. Penal Code §32.22(a)(1)",
+    "conduct": "With intent to defraud or harm another: Making or altering an object, in whole or in part, so that it appears to have value because of age, antiquity, rarity, source or authorship that it does not have. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. An object’s inaccuracy or an honest disagreement about value alone does not establish the required fraudulent or harmful intent.",
+    "penalty": "Class A misdemeanor under (b): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately proved qualifying prior under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. There is no value-based felony ladder in this section. The offense predates its September 1, 1994 amendment; earlier conduct requires the applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.22",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.22",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-22-possession",
+    "name": "Criminal simulation: possession",
+    "officialTitle": "CRIMINAL SIMULATION.",
+    "category": "misdemeanor",
+    "code": "32.22(a)(2)",
+    "citation": "Tex. Penal Code §32.22(a)(2)",
+    "conduct": "With intent to defraud or harm another: Possessing an object made or altered to appear to have value because of age, antiquity, rarity, source or authorship that it does not have, with intent to sell, pass or otherwise utter that object. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. An object’s inaccuracy or an honest disagreement about value alone does not establish the required fraudulent or harmful intent.",
+    "penalty": "Class A misdemeanor under (b): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately proved qualifying prior under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. There is no value-based felony ladder in this section. The offense predates its September 1, 1994 amendment; earlier conduct requires the applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.22",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.22",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-22-certification",
+    "name": "Criminal simulation: certification",
+    "officialTitle": "CRIMINAL SIMULATION.",
+    "category": "misdemeanor",
+    "code": "32.22(a)(3)",
+    "citation": "Tex. Penal Code §32.22(a)(3)",
+    "conduct": "With intent to defraud or harm another: Authenticating or certifying an object made or altered to appear to have value because of age, antiquity, rarity, source or authorship that it does not have, as genuine or as different from what it is. Harm under §1.07(a)(25) includes anything reasonably regarded as loss, disadvantage or injury, including harm to another person in whose welfare the affected person is interested. An object’s inaccuracy or an honest disagreement about value alone does not establish the required fraudulent or harmful intent.",
+    "penalty": "Class A misdemeanor under (b): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately proved qualifying prior under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. There is no value-based felony ladder in this section. The offense predates its September 1, 1994 amendment; earlier conduct requires the applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.22",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.22",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(25)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-24-stealing",
+    "name": "Unsigned stolen check or sight order: stealing",
+    "officialTitle": "STEALING OR RECEIVING STOLEN CHECK OR SIMILAR SIGHT ORDER.",
+    "category": "felony",
+    "code": "32.24(a)",
+    "citation": "Tex. Penal Code §32.24(a)",
+    "conduct": "Stealing an unsigned check or similar sight order. Chapter 32 defines steal as acquiring property or service by theft. The applicable §31.03 unlawful-appropriation and intent-to-deprive requirements must be established; possession alone is not the stealing branch. The instrument must be unsigned. This is not the separate offense of passing a check for insufficient funds or forging a signature. Section 31.01 supplies the referenced theft terms, including appropriation, deprive and effective consent; owner has its meaning under §1.07(a)(35); their applicable conditions cannot be assumed from the check’s location.",
+    "penalty": "State jail felony under (b): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35. A separately established §12.35(c) finding may change punishment; none is presumed. S.B. 1451 §§1–3 raises the grade effective September 1, 2025. Its any-element transition preserves former law when any element occurred before that date; the former Class A grade is not silently replaced for earlier conduct. The offense itself was added effective September 1, 1999.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.24",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.24",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-24-receiving",
+    "name": "Unsigned stolen check or sight order: receiving",
+    "officialTitle": "STEALING OR RECEIVING STOLEN CHECK OR SIMILAR SIGHT ORDER.",
+    "category": "felony",
+    "code": "32.24(a)",
+    "citation": "Tex. Penal Code §32.24(a)",
+    "conduct": "Receiving an unsigned check or similar sight order with knowledge that it has been stolen and with intent to use it, sell it or transfer it to a person other than the person from whom it was stolen. The stolen status, knowledge and specified intent must each be established; mere accidental receipt is not enough. The instrument must be unsigned. This is not the separate offense of passing a check for insufficient funds or forging a signature. Section 31.01 supplies the referenced theft terms, including appropriation, deprive and effective consent; owner has its meaning under §1.07(a)(35); their applicable conditions cannot be assumed from the check’s location.",
+    "penalty": "State jail felony under (b): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35. A separately established §12.35(c) finding may change punishment; none is presumed. S.B. 1451 §§1–3 raises the grade effective September 1, 2025. Its any-element transition preserves former law when any element occurred before that date; the former Class A grade is not silently replaced for earlier conduct. The offense itself was added effective September 1, 1999.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.24",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.24",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.01",
+        "subdivision": "(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b1-under-100",
+    "name": "Trademark counterfeiting: intentional counterfeit conduct, less than $100",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "misdemeanor",
+    "code": "32.23(b)(1)",
+    "citation": "Tex. Penal Code §32.23(b)(1)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that bears or is identified by a counterfeit mark under (b)(1). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is less than $100. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Class C misdemeanor under (e)(1): ordinarily a fine up to $500 under §12.23. Section 12.43(c)’s Class C repeat rule is limited to §§42.01 and 49.02, not this offense. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b1-100-749",
+    "name": "Trademark counterfeiting: intentional counterfeit conduct, $100 or more but less than $750",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "misdemeanor",
+    "code": "32.23(b)(1)",
+    "citation": "Tex. Penal Code §32.23(b)(1)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that bears or is identified by a counterfeit mark under (b)(1). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $100 or more but less than $750. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Class B misdemeanor under (e)(2): ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. A separately established qualifying prior under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b1-750-2499",
+    "name": "Trademark counterfeiting: intentional counterfeit conduct, $750 or more but less than $2,500",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "misdemeanor",
+    "code": "32.23(b)(1)",
+    "citation": "Tex. Penal Code §32.23(b)(1)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that bears or is identified by a counterfeit mark under (b)(1). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $750 or more but less than $2,500. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Class A misdemeanor under (e)(3): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately established qualifying prior under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b1-2500-29999",
+    "name": "Trademark counterfeiting: intentional counterfeit conduct, $2,500 or more but less than $30,000",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "felony",
+    "code": "32.23(b)(1)",
+    "citation": "Tex. Penal Code §32.23(b)(1)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that bears or is identified by a counterfeit mark under (b)(1). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $2,500 or more but less than $30,000. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "State jail felony under (e)(4): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35. A separately established §12.35(c) finding may change punishment; none is presumed. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b1-30000-149999",
+    "name": "Trademark counterfeiting: intentional counterfeit conduct, $30,000 or more but less than $150,000",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "felony",
+    "code": "32.23(b)(1)",
+    "citation": "Tex. Penal Code §32.23(b)(1)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that bears or is identified by a counterfeit mark under (b)(1). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $30,000 or more but less than $150,000. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Third-degree felony under (e)(5): ordinarily two to 10 years in prison and an optional fine up to $10,000 under §12.34. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b1-150000-299999",
+    "name": "Trademark counterfeiting: intentional counterfeit conduct, $150,000 or more but less than $300,000",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "felony",
+    "code": "32.23(b)(1)",
+    "citation": "Tex. Penal Code §32.23(b)(1)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that bears or is identified by a counterfeit mark under (b)(1). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $150,000 or more but less than $300,000. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Second-degree felony under (e)(6): ordinarily two to 20 years in prison and an optional fine up to $10,000 under §12.33. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b1-300000-plus",
+    "name": "Trademark counterfeiting: intentional counterfeit conduct, $300,000 or more",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "felony",
+    "code": "32.23(b)(1)",
+    "citation": "Tex. Penal Code §32.23(b)(1)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that bears or is identified by a counterfeit mark under (b)(1). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $300,000 or more. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "First-degree felony under (e)(7): ordinarily five to 99 years or life in prison and an optional fine up to $10,000 under §12.32. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b2-under-100",
+    "name": "Trademark counterfeiting: knows or should have known, less than $100",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "misdemeanor",
+    "code": "32.23(b)(2)",
+    "citation": "Tex. Penal Code §32.23(b)(2)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that the person knows or should have known bears or is identified by a counterfeit mark under (b)(2). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is less than $100. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Class C misdemeanor under (e)(1): ordinarily a fine up to $500 under §12.23. Section 12.43(c)’s Class C repeat rule is limited to §§42.01 and 49.02, not this offense. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b2-100-749",
+    "name": "Trademark counterfeiting: knows or should have known, $100 or more but less than $750",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "misdemeanor",
+    "code": "32.23(b)(2)",
+    "citation": "Tex. Penal Code §32.23(b)(2)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that the person knows or should have known bears or is identified by a counterfeit mark under (b)(2). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $100 or more but less than $750. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Class B misdemeanor under (e)(2): ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. A separately established qualifying prior under §12.43(b) can require a 30-day minimum if confinement is imposed; the fine-only alternative remains. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b2-750-2499",
+    "name": "Trademark counterfeiting: knows or should have known, $750 or more but less than $2,500",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "misdemeanor",
+    "code": "32.23(b)(2)",
+    "citation": "Tex. Penal Code §32.23(b)(2)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that the person knows or should have known bears or is identified by a counterfeit mark under (b)(2). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $750 or more but less than $2,500. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Class A misdemeanor under (e)(3): ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A separately established qualifying prior under §12.43(a) can require a 90-day minimum if confinement is imposed; the fine-only alternative remains. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b2-2500-29999",
+    "name": "Trademark counterfeiting: knows or should have known, $2,500 or more but less than $30,000",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "felony",
+    "code": "32.23(b)(2)",
+    "citation": "Tex. Penal Code §32.23(b)(2)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that the person knows or should have known bears or is identified by a counterfeit mark under (b)(2). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $2,500 or more but less than $30,000. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "State jail felony under (e)(4): ordinarily 180 days to two years in state jail and an optional fine up to $10,000 under §12.35. A separately established §12.35(c) finding may change punishment; none is presumed. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b2-30000-149999",
+    "name": "Trademark counterfeiting: knows or should have known, $30,000 or more but less than $150,000",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "felony",
+    "code": "32.23(b)(2)",
+    "citation": "Tex. Penal Code §32.23(b)(2)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that the person knows or should have known bears or is identified by a counterfeit mark under (b)(2). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $30,000 or more but less than $150,000. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Third-degree felony under (e)(5): ordinarily two to 10 years in prison and an optional fine up to $10,000 under §12.34. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b2-150000-299999",
+    "name": "Trademark counterfeiting: knows or should have known, $150,000 or more but less than $300,000",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "felony",
+    "code": "32.23(b)(2)",
+    "citation": "Tex. Penal Code §32.23(b)(2)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that the person knows or should have known bears or is identified by a counterfeit mark under (b)(2). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $150,000 or more but less than $300,000. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "Second-degree felony under (e)(6): ordinarily two to 20 years in prison and an optional fine up to $10,000 under §12.33. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-32-23-b2-300000-plus",
+    "name": "Trademark counterfeiting: knows or should have known, $300,000 or more",
+    "officialTitle": "TRADEMARK COUNTERFEITING.",
+    "category": "felony",
+    "code": "32.23(b)(2)",
+    "citation": "Tex. Penal Code §32.23(b)(2)",
+    "conduct": "Intentionally manufacturing, displaying, advertising, distributing, offering for sale, selling, or possessing with intent to sell or distribute a counterfeit mark or an item or service that the person knows or should have known bears or is identified by a counterfeit mark under (b)(2). Under Nazemi’s majority, (b)(1) requires intentional conduct concerning the counterfeit character; merely intending an ordinary sale does not automatically establish that condition. The intentional conduct requirement remains distinct from (b)(2)’s knows-or-should-have-known wording; the two alternatives are not interchangeable. A counterfeit mark must be identical to or substantially indistinguishable from a protected mark, with use or production not authorized by its owner. A protected trademark, service mark or identification mark must satisfy one of (a)(3)’s registration or specific Olympic-protection alternatives; not every similar logo or unregistered trade name qualifies. An identification mark is a data plate, serial number or part identification number. Business & Commerce Code §16.001(8),(10) supplies the service-mark and trademark definitions: source-identifying and distinguishing words, names, symbols, devices or combinations, including the specified radio/television features for services. Registered protection includes Texas registration, the principal USPTO register or another state’s registration. Section 16.105 supplies its separate Olympic-symbol uses and permission conditions. The federal alternative retains the former §371 et seq. reference through the 1998 recodification’s reference rule; current 36 USC §220506 states the specific Olympic/Paralympic names, symbols and words, authorized contributor/supplier uses, and pre-existing and geographic-reference protections. Its Washington geographic rule requires all stated conditions, not any use of the word Olympic. This is not a claim that every former §371 et seq. provision became §220506, or that a federal civil remedy alone establishes the Texas offense. For this choice the retail value is $300,000 or more. Under (a)(4), retail value is the actor’s regular selling price, not an automatic genuine-brand market price. If a counterfeit component is used, distributed or sold in or on a finished product, the measure is the regular selling price of the finished product. Subsection (d) permits aggregation of retail value only for counterfeiting under one scheme or continuing course. A state or federal registration certificate is prima facie evidence of its stated facts under (c), not conclusive proof of every offense element.",
+    "penalty": "First-degree felony under (e)(7): ordinarily five to 99 years or life in prison and an optional fine up to $10,000 under §12.32. Under Code of Criminal Procedure art. 18.182, after conviction or deferred adjudication for this offense, a seized item bearing or identified by a counterfeit mark must be forfeited to the protected-mark owner if that owner requests return before the disposal order, or otherwise destroyed. S.B. 1164 §§2–3 applies that rule to offenses committed on or after September 1, 2019 and preserves former law if any element occurred earlier. The disposition rule is not authority to dispose of unseized or unrelated property. Current value bands follow H.B. 1396 §§15, 30 and 31, effective September 1, 2015 with its any-element transition. H.B. 3141 §§1–5 took effect September 1, 2012 and preserves former law for suits, proceedings or appeals already pending on that date, rather than adopting the 2015 any-element trigger; it is not the date this 1997 offense first existed. Earlier conduct requires the applicable earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(e)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "32.23",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.001",
+        "subdivision": "(8),(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "BC",
+        "section": "16.105",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "USC36",
+        "section": "220506",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "18.182",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
