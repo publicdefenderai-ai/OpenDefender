@@ -158,5 +158,39 @@
     "fullTextSha256": null,
     "start": null,
     "end": null
+  },
+  {
+    "code": "USC38",
+    "section": "101",
+    "title": "Definitions",
+    "sourceUrl": "https://uscode.house.gov/us/usc/119-149/t38/s101/",
+    "effectiveDateStart": null,
+    "textSha256": "4db2051edcb234f3295bce9a5b85c63138b5ee7bfd57ff6316652f5b3355fba6",
+    "key": "usc38-101",
+    "jurisdiction": "US",
+    "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "currentThrough": "Public Law 119-149 (November 23, 2026)",
+    "currentThroughDate": "2026-11-23",
+    "enactment": null,
+    "fullTextSha256": null,
+    "start": null,
+    "end": null
+  },
+  {
+    "code": "USC38",
+    "section": "4215",
+    "title": "Priority of service for veterans in Department of Labor job training programs",
+    "sourceUrl": "https://uscode.house.gov/us/usc/119-149/t38/s4215/",
+    "effectiveDateStart": null,
+    "textSha256": "1950ae699d9ce24402920cf39d01b8ff26b256fcd2db7419fc3c9534692c8c1a",
+    "key": "usc38-4215",
+    "jurisdiction": "US",
+    "publisher": "Office of the Law Revision Counsel, U.S. House of Representatives",
+    "currentThrough": "Public Law 119-149 (November 23, 2026)",
+    "currentThroughDate": "2026-11-23",
+    "enactment": null,
+    "fullTextSha256": null,
+    "start": null,
+    "end": null
   }
 ]

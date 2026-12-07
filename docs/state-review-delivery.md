@@ -28,6 +28,8 @@ This read-only report separates the changes introduced by a branch from base-onl
 
 Provide one neutral handoff: exact SHAs and prerequisites; added/changed/retired identities; changed claims and evidence spans; unchanged artifact comparison; exact checks and their revisions; remaining holds. Keep private legal deliberations outside public artifacts. The reviewer independently checks every new or materially changed legal claim; unchanged approved context is linked rather than presented as new work.
 
+A newly admitted source or title requires checking all existing currentness, identity, seed and eligibility consumers, with explicit independent title-list assertions, not only the new family's tests.
+
 Keep all required independent consistency, replay, typecheck, build and behavior checks. Run identical broad checks once for a frozen combined candidate in the required environment, with an exact result record. Reuse that evidence only for the identical candidate/environment or after a documented dependency-impact assessment; never relabel old results as a new run. Re-run on material changes, unresolved failures or evidence of interference. Full release checks and production verification remain separate. Known failures remain failures with explicit disposition, never hidden skips.
 
 ## One actionable work list
