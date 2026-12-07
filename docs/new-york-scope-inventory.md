@@ -21,7 +21,7 @@ The earlier successful article pages were reused unchanged, retaining their actu
 
 The snapshot is pinned independently. Replay checks exact official HTTPS host, no credentials or nondefault port, path/label identity, source URL, article membership, duplicate identities and routing coverage. Section identity suffixes are preserved. No API key, response body or authority receipt is read or written by replay.
 
-The older collector record shape does not contain a law identifier. Coverage matching therefore requires the explicit existing PEN-only research-packet contract and a matching `ny:PEN:<section>` source occurrence for that packet. Explicit non-PEN or unknown packet records cannot increase Penal Law coverage merely by sharing a section number. New research-packet contracts must be added deliberately; source text availability alone does not establish a research mapping.
+The older collector record shape does not contain a law identifier. Coverage matching therefore requires the explicit existing PEN-only research-packet contract and a matching `ny:PEN:<section>` source occurrence for that packet. Explicit non-PEN or unknown packet records cannot increase Penal Law coverage merely by sharing a section number. The complete build rejects any omitted or multiply represented research identity. New research-packet contracts must be added deliberately; source text availability alone does not establish a research mapping.
 
 ## Existing collector entry point
 

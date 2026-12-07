@@ -65,6 +65,14 @@ export function build(documents = read('navigation.json'), research) {
     }
     if (articles.length !== 75 || Object.keys(articleRoutes).length !== 75 || new Set(laws.map(l => l.id)).size !== laws.length)
         throw Error('Incomplete or overlapping top-level routing');
+    // A new research contract cannot disappear silently from the coverage view.
+    const representedIds = sections.flatMap(section => section.researchMappingIds);
+    const originalIds = research.inventory.records.map(record => record.id);
+    if (new Set(originalIds).size !== originalIds.length ||
+        representedIds.length !== originalIds.length ||
+        originalIds.some(id => representedIds.filter(mappedId => mappedId === id).length !== 1)) {
+        throw Error('Unsupported or unresolved research identity: every record must map exactly once under the explicit PEN contract');
+    }
     return { status: 'candidate_scope_accounting_not_legal_review_or_publication', counts: { penalArticles: articles.length, penalSectionNavigationItems: sections.length, lawDirectoryEntries: laws.length, outsidePenalLawEntries: laws.filter(l => l.id !== 'PEN').length, mappedSections: sections.filter(s => s.researchMappingIds.length).length, unclassifiedSections: sections.length, reviewedNoncriminalSections: 0, publicationReady: 0 }, researchCounts: research.inventory.counts, directoryCounts: Object.fromEntries(['CONSOLIDATED', 'UNCONSOLIDATED', 'COURT_ACTS'].map(k => [k, laws.filter(l => l.directory === k).length])), articles, sections, laws, evidence: documents.map(d => ({ id: d.id, url: d.url, retrievedAt: d.retrievedAt, pageSha256: d.pageSha256, fragmentSha256: hash(JSON.stringify([d.headingHtml, d.titleHtml, d.anchors])), status: d.evidenceStatus })), limitations: ['Official navigation snapshot, not exhaustive offense/subdivision count or currentness certification', `All ${sections.length} section identities require an explicit substantive disposition; definitions, repeals and civil provisions are not inferred from titles`, 'Outside-law directories identify sources only; their sections, uncodified amendments, incorporated rules and local ordinances are not yet exhaustively inventoried', 'Known source freshness, judicial/application, language, exact identity and runtime/publication prerequisites remain unchanged', 'API source comparison is not performed by this offline inventory'] };
 }
 export function validate(packet, documents, research) { if (JSON.stringify(packet) !== JSON.stringify(build(documents, research)))

@@ -24,5 +24,19 @@ describe('New York scope navigation inventory', () => {
     it('rejects changed hosts, paths, queries, identities and empty-label challenge-like fixtures', () => { const raw = read('navigation.json')[0].anchors[0]; for (const bad of [raw.replace('www.nysenate.gov', 'example.com'), raw.replace('https://', 'http://'), raw.replace('https://', 'https://user:password@'), raw.replace('www.nysenate.gov', 'www.nysenate.gov:8443'), raw.replace('/laws/PEN/', '/laws/VAT/'), raw.replace('class="nys-openleg-result-item-link"', 'class="challenge"'), raw.replace(/href="([^"]+)"/, 'href="$1?redirect=1"'), raw.replace(/SECTION [^<]+/, 'SECTION 999.99')])
         expect(() => parseAnchor(bad, 'penal_article')).toThrow(); });
     it('requires the supported PEN packet contract and matching source occurrence, not numeric section alone', async () => { const r = await loadResearch(), base = r.inventory.records.find((x: any) => x.section === '130.20'); r.inventory.records.push({ ...base, id: 'external', lawId: 'VAT' }, { ...base, id: 'unknown', packet: 'unknown-packet' }); const rows = mappedPenalRecords(r, '130.20'); expect(rows.some((x: any) => ['external', 'unknown'].includes(x.id))).toBe(false); const noSource = structuredClone(r); noSource.inventory.sources = noSource.inventory.sources.filter((s: any) => s.sourceKey !== 'ny:PEN:130.20'); expect(mappedPenalRecords(noSource, '130.20')).toEqual([]); });
+    it('fails closed when a research record is unknown, non-PEN, absent from navigation or lacks its source occurrence', async () => {
+        const original = await loadResearch();
+        for (const change of [
+            (r: any) => { r.inventory.records[0].packet = 'future-unknown-packet'; },
+            (r: any) => { r.inventory.records[0].lawId = 'VAT'; },
+            (r: any) => { r.inventory.records.push({ ...r.inventory.records[0], id: 'extra-outside-record', section: '999.99' }); },
+            (r: any) => { const section = r.inventory.records[0].section; r.inventory.sources = r.inventory.sources.filter((source: any) => source.sourceKey !== `ny:PEN:${section}`); },
+            (r: any) => { r.inventory.records.push({ ...r.inventory.records[0] }); },
+        ]) {
+            const changed = structuredClone(original);
+            change(changed);
+            expect(() => build(undefined, changed)).toThrow('Unsupported or unresolved research identity');
+        }
+    });
     it('preserves the full research inventory and does not add research mappings or statutory authority sources', async () => { const r = await loadResearch(), before = JSON.stringify(r.inventory); const p = build(undefined, r); expect(JSON.stringify(r.inventory)).toBe(before); expect(p.researchCounts).toMatchObject({ recordMappings: 189, heldApplications: 35, uniqueStatuteKeys: 117, publicationReady: 0 }); expect(p.sections.reduce((n: number, s: any) => n + s.researchMappingIds.length, 0)).toBe(189); });
 });
