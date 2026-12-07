@@ -19,6 +19,150 @@
     "selectedBlockSha256": "b69353010ce38adccd8f8fb6f7ed99adae883efe9d64b72e4de06b6d61536d9f",
     "normalization": "Case-sensitive lowercase outer pre block, including any nested printed-page blocks; embedded STYLE and tags removed, entities decoded, outside whitespace trimmed. Printed line numbers and amendment brackets retained."
   },
+  "institutionalChronology": {
+    "status": "chronology_research_no_runtime_or_activation",
+    "counts": {
+      "existingApplications": 6,
+      "newMappings": 0,
+      "newStatutorySources": 0,
+      "newEnactedParts": 2,
+      "publishedChoices": 0
+    },
+    "grounds": {
+      "i": {
+        "status": "initial_and_2018_ground_chain_supplied_application_and_publication_still_blocked",
+        "effectiveDate": "2013-01-16",
+        "latestRetainedGroundAmendment": "2018-05-12",
+        "evidenceKeys": [
+          "ny:enactment:2012:501:G",
+          "ny:enactment:2018:55:JJ"
+        ],
+        "currentGround": {
+          "role": "residential_ground",
+          "sourceKey": "ny:PEN:130.05",
+          "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+          "start": 5967,
+          "end": 7654,
+          "text": "(i) a resident or inpatient of a residential facility operated,\nlicensed or certified by (i) the office of mental health; (ii) the\noffice for people with developmental disabilities; or (iii) the office\nof alcoholism and substance abuse services, and the actor is an employee\nof the facility not married to such resident or inpatient. For purposes\nof this paragraph, \"employee\" means either: an employee of the agency\noperating the residential facility, who knows or reasonably should know\nthat such person is a resident or inpatient of such facility and who\nprovides direct care services, case management services, medical or\nother clinical services, habilitative services or direct supervision of\nthe residents in the facility in which the resident resides; or an\nofficer or other employee, consultant, contractor or volunteer of the\nresidential facility, who knows or reasonably should know that the\nperson is a resident of such facility and who is in direct contact with\nresidents or inpatients; provided, however, that the provisions of this\nparagraph shall only apply to a consultant, contractor or volunteer\nproviding services pursuant to a contractual arrangement with the agency\noperating the residential facility or, in the case of a volunteer, a\nwritten agreement with such facility, provided that the person received\nwritten notice concerning the provisions of this paragraph; provided\nfurther, however, \"employee\" shall not include a person with a\ndevelopmental disability who is or was receiving services and is also an\nemployee of a service provider and who has sexual contact with another\nservice recipient who is a consenting adult who has consented to such\ncontact; or\n\n"
+        },
+        "qualification": "The residential ground began January 16, 2013; the 2018 part retained its actor, notice, nonmarriage and consenting-adult exclusion text while changing its final connector to add paragraph (j). Current contact subdivisions still require the separate September 1, 2024 rewrite. This does not make current contact definitions applicable in 2013."
+      },
+      "j": {
+        "status": "initial_ground_and_marriage_defense_chain_supplied_application_and_publication_still_blocked",
+        "effectiveDate": "2018-05-12",
+        "latestRetainedGroundAmendment": "2018-05-12",
+        "evidenceKeys": [
+          "ny:enactment:2018:55:JJ"
+        ],
+        "currentGround": {
+          "role": "law_enforcement_ground",
+          "sourceKey": "ny:PEN:130.05",
+          "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+          "start": 7654,
+          "end": 8032,
+          "text": "(j) detained or otherwise in the custody of a police officer, peace\nofficer, or other law enforcement official and the actor is a police\nofficer, peace officer or other law enforcement official who either: (i)\nis detaining or maintaining custody of such person; or (ii) knows, or\nreasonably should know, that at the time of the offense, such person was\ndetained or in custody.\n\n"
+        },
+        "qualification": "Both law-enforcement actor alternatives and the corresponding 130.10(4) marriage defense commenced May 12, 2018, not the April signing or budget date. The defense applies only where lack of consent is based solely on the specified incapacity. Current contact subdivisions require the separate September 1, 2024 rewrite."
+      }
+    },
+    "evidence": [
+      {
+        "sourceKey": "ny:enactment:2012:501:G",
+        "bill": "2011-s7749",
+        "signedDate": "2012-12-17",
+        "effectiveDate": "2013-01-16",
+        "signatureRowSha256": "2eb74235608787033e7843a20841e1af9f136b3bf949b0ac086d6e98aeac6bfa",
+        "part": {
+          "role": "complete_enacted_part",
+          "sourceKey": "ny:enactment:2012:501:G",
+          "contentSha256": "d337175908c86a0186da83a3cf9918a1447d085f44db097a0f8e6f88718959df",
+          "start": 376233,
+          "end": 382401,
+          "text": "    34                                   PART G\n \n    35    Section  1.  The opening paragraph and subdivision 4 of section 240.50\n    36  of the penal law, the opening paragraph as amended by chapter 276 of the\n    37  laws of 1973 and subdivision 4 as amended by chapter 400 of the laws  of\n    38  2008, are amended to read as follows:\n    39    A  person  is  guilty  of  falsely  reporting an incident in the third\n    40  degree when, knowing the information reported, conveyed or circulated to\n    41  be false or baseless, he or she:\n    42    4. Reports, by word or action, an alleged occurrence or  condition  of\n    43  child  abuse  or maltreatment or abuse or neglect of a vulnerable person\n    44  which did not in fact occur or exist to:\n\n    45    (a) the statewide central register of child abuse and maltreatment, as\n    46  defined in title six of article six of the social services  law  or  the\n    47  vulnerable  persons'  central  register  as defined in article eleven of\n    48  such law, or\n    49    (b) any person required to report cases of suspected  child  abuse  or\n    50  maltreatment  pursuant  to subdivision one of section four hundred thir-\n    51  teen of the social services law or to report cases of suspected abuse or\n    52  neglect of a vulnerable person pursuant to section four hundred  ninety-\n    53  one  of  such  law,  knowing  that the person is required to report such\n    54  cases, and with the intent that such an alleged occurrence  be  reported\n\n        S. 7749                            89                           A. 10721\n \n\n     1  to  the statewide central register or vulnerable persons' central regis-\n     2  ter.\n     3    §  2.  Paragraph  (h)  of subdivision 3 of section 130.05 of the penal\n     4  law, as amended by chapter 264 of the laws of 2003, is amended and a new\n     5  paragraph (i) is added to read as follows:\n     6    (h) a client or patient and the actor is a  health  care  provider  or\n     7  mental  health  care  provider  charged with rape in the third degree as\n     8  defined in section 130.25, criminal sexual act in the  third  degree  as\n     9  defined  in section 130.40, aggravated sexual abuse in the fourth degree\n    10  as defined in section 130.65-a, or sexual abuse in the third  degree  as\n    11  defined in section 130.55, and the act of sexual conduct occurs during a\n    12  treatment session, consultation, interview, or examination[.]; or\n\n    13    (i)  a  resident  or  inpatient  of  a  residential facility operated,\n    14  licensed or certified by (i) the  office  of  mental  health;  (ii)  the\n    15  office  for  people with developmental disabilities; or (iii) the office\n    16  of alcoholism and substance abuse services, and the actor is an employee\n    17  of the facility not married to such resident or inpatient. For  purposes\n    18  of  this  paragraph,  \"employee\" means either: an employee of the agency\n    19  operating the residential facility, who knows or reasonably should  know\n    20  that  such  person  is  a resident or inpatient of such facility and who\n    21  provides direct care services,  case  management  services,  medical  or\n    22  other  clinical services, habilitative services or direct supervision of\n\n    23  the residents in the facility in which the resident resides; or an offi-\n    24  cer or other employee, consultant, contractor or volunteer of the  resi-\n    25  dential facility, who knows or reasonably should know that the person is\n    26  a  resident of such facility and who is in direct contact with residents\n    27  or inpatients; provided, however, that the provisions of this  paragraph\n    28  shall  only  apply  to  a  consultant, contractor or volunteer providing\n    29  services pursuant to a contractual arrangement with the agency operating\n    30  the residential facility or, in the  case  of  a  volunteer,  a  written\n    31  agreement  with such facility, provided that the person received written\n    32  notice concerning the provisions of this  paragraph;  provided  further,\n\n    33  however,  \"employee\"  shall  not  include  a person with a developmental\n    34  disability who is or was receiving services and is also an employee of a\n    35  service provider and who has sexual contact with another service recipi-\n    36  ent who is a consenting adult who has consented to such contact.\n    37    § 3. The penal law is amended by adding a new section 260.24  to  read\n    38  as follows:\n    39  § 260.24 Endangering  the  welfare of an incompetent or physically disa-\n    40             bled person in the second degree.\n    41    A person is guilty of endangering the welfare  of  an  incompetent  or\n    42  physically disabled person in the second degree when he or she reckless-\n    43  ly  engages  in conduct which is likely to be injurious to the physical,\n\n    44  mental or moral welfare of a person who is unable to care for himself or\n    45  herself because of physical disability, mental disease or defect.\n    46    Endangering the welfare  of  an  incompetent  or  physically  disabled\n    47  person in the second degree is a class A misdemeanor.\n    48    § 4. Section 260.25 of the penal law, as amended by chapter 381 of the\n    49  laws of 1998, is amended to read as follows:\n    50  §  260.25  Endangering the welfare of an incompetent or physically disa-\n    51               bled person in the first degree.\n    52    A person is guilty of endangering the welfare  of  an  incompetent  or\n    53  physically disabled person in the first degree when he knowingly acts in\n    54  a manner likely to be injurious to the physical, mental or moral welfare\n    55  of  a  person  who  is  unable to care for himself or herself because of\n\n    56  physical disability, mental disease or defect.\n\n        S. 7749                            90                           A. 10721\n \n     1    Endangering the welfare  of  an  incompetent  or  physically  disabled\n     2  person in the first degree is a class [A misdemeanor] E felony.\n     3    §  5.  This  act shall take effect on the thirtieth day after it shall\n     4  have become a law.\n \n"
+        },
+        "commencement": {
+          "role": "part_commencement",
+          "sourceKey": "ny:enactment:2012:501:G",
+          "contentSha256": "d337175908c86a0186da83a3cf9918a1447d085f44db097a0f8e6f88718959df",
+          "start": 382301,
+          "end": 382401,
+          "text": "§  5.  This  act shall take effect on the thirtieth day after it shall\n     4  have become a law.\n \n"
+        },
+        "globalCommencement": {
+          "role": "global_part_exception",
+          "sourceKey": "ny:enactment:2012:501:G",
+          "contentSha256": "d337175908c86a0186da83a3cf9918a1447d085f44db097a0f8e6f88718959df",
+          "start": 392454,
+          "end": 392675,
+          "text": "§  4.  This  act shall take effect immediately provided, however, that\n    28  the applicable effective date of Parts A through H of this act shall  be\n\n    29  as specifically set forth in the last section of such Parts."
+        }
+      },
+      {
+        "sourceKey": "ny:enactment:2018:55:JJ",
+        "bill": "2017-a9505d",
+        "signedDate": "2018-04-12",
+        "effectiveDate": "2018-05-12",
+        "signatureRowSha256": "b9cbab164f0c57621e98e120b0a29cfec4b5c6a9bb45313d58e7a2921ad5288f",
+        "part": {
+          "role": "complete_enacted_part",
+          "sourceKey": "ny:enactment:2018:55:JJ",
+          "contentSha256": "a49518e4e5c82e3d44698df0ac46abdd520843510d20f3498465980752f3550f",
+          "start": 82080,
+          "end": 85907,
+          "text": "    28                                   PART JJ\n \n    29    Section  1.  Paragraph  (i)  of subdivision 3 of section 130.05 of the\n    30  penal law, as added by section 2 of part G of chapter 501 of the laws of\n    31  2012, is amended and a new paragraph (j) is added to read as follows:\n    32    (i) a resident  or  inpatient  of  a  residential  facility  operated,\n    33  licensed  or  certified  by  (i)  the  office of mental health; (ii) the\n    34  office for people with developmental disabilities; or (iii)  the  office\n    35  of alcoholism and substance abuse services, and the actor is an employee\n    36  of  the facility not married to such resident or inpatient. For purposes\n    37  of this paragraph, \"employee\" means either: an employee  of  the  agency\n    38  operating  the residential facility, who knows or reasonably should know\n    39  that such person is a resident or inpatient of  such  facility  and  who\n    40  provides  direct  care  services,  case  management services, medical or\n    41  other clinical services, habilitative services or direct supervision  of\n    42  the residents in the facility in which the resident resides; or an offi-\n    43  cer  or other employee, consultant, contractor or volunteer of the resi-\n    44  dential facility, who knows or reasonably should know that the person is\n    45  a resident of such facility and who is in direct contact with  residents\n    46  or  inpatients; provided, however, that the provisions of this paragraph\n\n        S. 7505--C                         23                         A. 9505--D\n \n     1  shall only apply to a  consultant,  contractor  or  volunteer  providing\n     2  services pursuant to a contractual arrangement with the agency operating\n     3  the  residential  facility  or,  in  the  case of a volunteer, a written\n     4  agreement  with such facility, provided that the person received written\n     5  notice concerning the provisions of this  paragraph;  provided  further,\n     6  however,  \"employee\"  shall  not  include  a person with a developmental\n     7  disability who is or was receiving services and is also an employee of a\n     8  service provider and who has sexual contact with another service recipi-\n     9  ent who is a consenting adult who has consented to such contact[.]; or\n    10    (j) detained or otherwise in the custody of a  police  officer,  peace\n    11  officer,  or  other  law  enforcement official and the actor is a police\n    12  officer, peace officer or other law enforcement official who either: (i)\n    13  is detaining or maintaining custody of such person; or  (ii)  knows,  or\n    14  reasonably should know, that at the time of the offense, such person was\n    15  detained or in custody.\n    16    §  2.  Subdivision 4 of section 130.10 of the penal law, as amended by\n    17  chapter 205 of the laws of 2011, is amended to read as follows:\n    18    4. In any prosecution under this article in which the victim's lack of\n    19  consent is based solely on his or her incapacity to consent  because  he\n    20  or she was less than seventeen years old, mentally disabled, a client or\n    21  patient  and  the actor is a health care provider, detained or otherwise\n    22  in custody of law enforcement under the circumstances described in para-\n    23  graph (j) of subdivision three of section 130.05  of  this  article,  or\n    24  committed to the care and custody or supervision of the state department\n    25  of  corrections and community supervision or a hospital and the actor is\n    26  an employee, it shall be a defense that the defendant was married to the\n    27  victim as defined in subdivision four of section 130.00 of this article.\n    28    § 3. This act shall take effect on the thirtieth day  after  it  shall\n    29  have become a law.\n \n"
+        },
+        "commencement": {
+          "role": "part_commencement",
+          "sourceKey": "ny:enactment:2018:55:JJ",
+          "contentSha256": "a49518e4e5c82e3d44698df0ac46abdd520843510d20f3498465980752f3550f",
+          "start": 85807,
+          "end": 85907,
+          "text": "§ 3. This act shall take effect on the thirtieth day  after  it  shall\n    29  have become a law.\n \n"
+        },
+        "globalCommencement": {
+          "role": "global_part_exception",
+          "sourceKey": "ny:enactment:2018:55:JJ",
+          "contentSha256": "a49518e4e5c82e3d44698df0ac46abdd520843510d20f3498465980752f3550f",
+          "start": 120753,
+          "end": 120973,
+          "text": "§ 3. This act shall take effect immediately  provided,  however,  that\n    49  the applicable effective date of Parts A through OO of this act shall be\n    50  as specifically set forth in the last section of such Parts."
+        }
+      }
+    ],
+    "reconciliation": {
+      "residentialChange": "same_actor_notice_nonmarriage_exclusion_conditions_only_final_connector_changes",
+      "initialResidential": {
+        "role": "initial_residential_ground",
+        "sourceKey": "ny:enactment:2012:501:G",
+        "contentSha256": "d337175908c86a0186da83a3cf9918a1447d085f44db097a0f8e6f88718959df",
+        "start": 378700,
+        "end": 380638,
+        "text": "(i)  a  resident  or  inpatient  of  a  residential facility operated,\n    14  licensed or certified by (i) the  office  of  mental  health;  (ii)  the\n    15  office  for  people with developmental disabilities; or (iii) the office\n    16  of alcoholism and substance abuse services, and the actor is an employee\n    17  of the facility not married to such resident or inpatient. For  purposes\n    18  of  this  paragraph,  \"employee\" means either: an employee of the agency\n    19  operating the residential facility, who knows or reasonably should  know\n    20  that  such  person  is  a resident or inpatient of such facility and who\n    21  provides direct care services,  case  management  services,  medical  or\n    22  other  clinical services, habilitative services or direct supervision of\n\n    23  the residents in the facility in which the resident resides; or an offi-\n    24  cer or other employee, consultant, contractor or volunteer of the  resi-\n    25  dential facility, who knows or reasonably should know that the person is\n    26  a  resident of such facility and who is in direct contact with residents\n    27  or inpatients; provided, however, that the provisions of this  paragraph\n    28  shall  only  apply  to  a  consultant, contractor or volunteer providing\n    29  services pursuant to a contractual arrangement with the agency operating\n    30  the residential facility or, in the  case  of  a  volunteer,  a  written\n    31  agreement  with such facility, provided that the person received written\n    32  notice concerning the provisions of this  paragraph;  provided  further,\n\n    33  however,  \"employee\"  shall  not  include  a person with a developmental\n    34  disability who is or was receiving services and is also an employee of a\n    35  service provider and who has sexual contact with another service recipi-\n    36  ent who is a consenting adult who has consented to such contact.\n    37    "
+      },
+      "enactedMarriageDefense": {
+        "role": "enacted_ordinary_marriage_defense",
+        "sourceKey": "ny:enactment:2018:55:JJ",
+        "contentSha256": "a49518e4e5c82e3d44698df0ac46abdd520843510d20f3498465980752f3550f",
+        "start": 84997,
+        "end": 85807,
+        "text": "4. In any prosecution under this article in which the victim's lack of\n    19  consent is based solely on his or her incapacity to consent  because  he\n    20  or she was less than seventeen years old, mentally disabled, a client or\n    21  patient  and  the actor is a health care provider, detained or otherwise\n    22  in custody of law enforcement under the circumstances described in para-\n    23  graph (j) of subdivision three of section 130.05  of  this  article,  or\n    24  committed to the care and custody or supervision of the state department\n    25  of  corrections and community supervision or a hospital and the actor is\n    26  an employee, it shall be a defense that the defendant was married to the\n    27  victim as defined in subdivision four of section 130.00 of this article.\n    28    "
+      },
+      "defenseComparison": "matches_retained_current_130_10_4"
+    },
+    "marriageDefense": {
+      "role": "current_ordinary_marriage_defense",
+      "sourceKey": "ny:PEN:130.10",
+      "contentSha256": "20c2f789c1bf3f10d6fdd2d0e64d96d910f02dd970513897a0e15acd8cf01569",
+      "start": 1423,
+      "end": 2139,
+      "text": "4. In any prosecution under this article in which the victim's lack of\nconsent is based solely on his or her incapacity to consent because he\nor she was less than seventeen years old, mentally disabled, a client or\npatient and the actor is a health care provider, detained or otherwise\nin custody of law enforcement under the circumstances described in\nparagraph (j) of subdivision three of section 130.05 of this article, or\ncommitted to the care and custody or supervision of the state department\nof corrections and community supervision or a hospital and the actor is\nan employee, it shall be a defense that the defendant was married to the\nvictim as defined in subdivision four of section 130.00 of this article."
+    },
+    "remainingPrerequisites": [
+      "Earlier e/f/g initial and intervening ground chronologies remain held",
+      "Historical pre-September-2024 contact definitions are not converted into current mappings",
+      "Actual institutional/actor/notice/marriage facts, complete judicial evidence, API comparison, consequence application, translation and product integration remain required"
+    ]
+  },
   "parentAmendments": [
     {
       "sourceKey": "ny:bill:2023:S3161",
@@ -1106,9 +1250,22 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_and_2018_ground_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2013-01-16",
+          "latestRetainedGroundAmendment": "2018-05-12",
+          "evidenceKeys": [
+            "ny:enactment:2012:501:G",
+            "ny:enactment:2018:55:JJ"
+          ],
+          "currentGround": {
+            "role": "residential_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 5967,
+            "end": 7654,
+            "text": "(i) a resident or inpatient of a residential facility operated,\nlicensed or certified by (i) the office of mental health; (ii) the\noffice for people with developmental disabilities; or (iii) the office\nof alcoholism and substance abuse services, and the actor is an employee\nof the facility not married to such resident or inpatient. For purposes\nof this paragraph, \"employee\" means either: an employee of the agency\noperating the residential facility, who knows or reasonably should know\nthat such person is a resident or inpatient of such facility and who\nprovides direct care services, case management services, medical or\nother clinical services, habilitative services or direct supervision of\nthe residents in the facility in which the resident resides; or an\nofficer or other employee, consultant, contractor or volunteer of the\nresidential facility, who knows or reasonably should know that the\nperson is a resident of such facility and who is in direct contact with\nresidents or inpatients; provided, however, that the provisions of this\nparagraph shall only apply to a consultant, contractor or volunteer\nproviding services pursuant to a contractual arrangement with the agency\noperating the residential facility or, in the case of a volunteer, a\nwritten agreement with such facility, provided that the person received\nwritten notice concerning the provisions of this paragraph; provided\nfurther, however, \"employee\" shall not include a person with a\ndevelopmental disability who is or was receiving services and is also an\nemployee of a service provider and who has sexual contact with another\nservice recipient who is a consenting adult who has consented to such\ncontact; or\n\n"
+          },
+          "qualification": "The residential ground began January 16, 2013; the 2018 part retained its actor, notice, nonmarriage and consenting-adult exclusion text while changing its final connector to add paragraph (j). Current contact subdivisions still require the separate September 1, 2024 rewrite. This does not make current contact definitions applicable in 2013."
         }
       },
       "instruction": {
@@ -1416,9 +1573,21 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_ground_and_marriage_defense_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2018-05-12",
+          "latestRetainedGroundAmendment": "2018-05-12",
+          "evidenceKeys": [
+            "ny:enactment:2018:55:JJ"
+          ],
+          "currentGround": {
+            "role": "law_enforcement_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 7654,
+            "end": 8032,
+            "text": "(j) detained or otherwise in the custody of a police officer, peace\nofficer, or other law enforcement official and the actor is a police\nofficer, peace officer or other law enforcement official who either: (i)\nis detaining or maintaining custody of such person; or (ii) knows, or\nreasonably should know, that at the time of the offense, such person was\ndetained or in custody.\n\n"
+          },
+          "qualification": "Both law-enforcement actor alternatives and the corresponding 130.10(4) marriage defense commenced May 12, 2018, not the April signing or budget date. The defense applies only where lack of consent is based solely on the specified incapacity. Current contact subdivisions require the separate September 1, 2024 rewrite."
         }
       },
       "instruction": {
@@ -3032,9 +3201,22 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_and_2018_ground_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2013-01-16",
+          "latestRetainedGroundAmendment": "2018-05-12",
+          "evidenceKeys": [
+            "ny:enactment:2012:501:G",
+            "ny:enactment:2018:55:JJ"
+          ],
+          "currentGround": {
+            "role": "residential_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 5967,
+            "end": 7654,
+            "text": "(i) a resident or inpatient of a residential facility operated,\nlicensed or certified by (i) the office of mental health; (ii) the\noffice for people with developmental disabilities; or (iii) the office\nof alcoholism and substance abuse services, and the actor is an employee\nof the facility not married to such resident or inpatient. For purposes\nof this paragraph, \"employee\" means either: an employee of the agency\noperating the residential facility, who knows or reasonably should know\nthat such person is a resident or inpatient of such facility and who\nprovides direct care services, case management services, medical or\nother clinical services, habilitative services or direct supervision of\nthe residents in the facility in which the resident resides; or an\nofficer or other employee, consultant, contractor or volunteer of the\nresidential facility, who knows or reasonably should know that the\nperson is a resident of such facility and who is in direct contact with\nresidents or inpatients; provided, however, that the provisions of this\nparagraph shall only apply to a consultant, contractor or volunteer\nproviding services pursuant to a contractual arrangement with the agency\noperating the residential facility or, in the case of a volunteer, a\nwritten agreement with such facility, provided that the person received\nwritten notice concerning the provisions of this paragraph; provided\nfurther, however, \"employee\" shall not include a person with a\ndevelopmental disability who is or was receiving services and is also an\nemployee of a service provider and who has sexual contact with another\nservice recipient who is a consenting adult who has consented to such\ncontact; or\n\n"
+          },
+          "qualification": "The residential ground began January 16, 2013; the 2018 part retained its actor, notice, nonmarriage and consenting-adult exclusion text while changing its final connector to add paragraph (j). Current contact subdivisions still require the separate September 1, 2024 rewrite. This does not make current contact definitions applicable in 2013."
         }
       },
       "instruction": {
@@ -3342,9 +3524,21 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_ground_and_marriage_defense_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2018-05-12",
+          "latestRetainedGroundAmendment": "2018-05-12",
+          "evidenceKeys": [
+            "ny:enactment:2018:55:JJ"
+          ],
+          "currentGround": {
+            "role": "law_enforcement_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 7654,
+            "end": 8032,
+            "text": "(j) detained or otherwise in the custody of a police officer, peace\nofficer, or other law enforcement official and the actor is a police\nofficer, peace officer or other law enforcement official who either: (i)\nis detaining or maintaining custody of such person; or (ii) knows, or\nreasonably should know, that at the time of the offense, such person was\ndetained or in custody.\n\n"
+          },
+          "qualification": "Both law-enforcement actor alternatives and the corresponding 130.10(4) marriage defense commenced May 12, 2018, not the April signing or budget date. The defense applies only where lack of consent is based solely on the specified incapacity. Current contact subdivisions require the separate September 1, 2024 rewrite."
         }
       },
       "instruction": {
@@ -4958,9 +5152,22 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_and_2018_ground_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2013-01-16",
+          "latestRetainedGroundAmendment": "2018-05-12",
+          "evidenceKeys": [
+            "ny:enactment:2012:501:G",
+            "ny:enactment:2018:55:JJ"
+          ],
+          "currentGround": {
+            "role": "residential_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 5967,
+            "end": 7654,
+            "text": "(i) a resident or inpatient of a residential facility operated,\nlicensed or certified by (i) the office of mental health; (ii) the\noffice for people with developmental disabilities; or (iii) the office\nof alcoholism and substance abuse services, and the actor is an employee\nof the facility not married to such resident or inpatient. For purposes\nof this paragraph, \"employee\" means either: an employee of the agency\noperating the residential facility, who knows or reasonably should know\nthat such person is a resident or inpatient of such facility and who\nprovides direct care services, case management services, medical or\nother clinical services, habilitative services or direct supervision of\nthe residents in the facility in which the resident resides; or an\nofficer or other employee, consultant, contractor or volunteer of the\nresidential facility, who knows or reasonably should know that the\nperson is a resident of such facility and who is in direct contact with\nresidents or inpatients; provided, however, that the provisions of this\nparagraph shall only apply to a consultant, contractor or volunteer\nproviding services pursuant to a contractual arrangement with the agency\noperating the residential facility or, in the case of a volunteer, a\nwritten agreement with such facility, provided that the person received\nwritten notice concerning the provisions of this paragraph; provided\nfurther, however, \"employee\" shall not include a person with a\ndevelopmental disability who is or was receiving services and is also an\nemployee of a service provider and who has sexual contact with another\nservice recipient who is a consenting adult who has consented to such\ncontact; or\n\n"
+          },
+          "qualification": "The residential ground began January 16, 2013; the 2018 part retained its actor, notice, nonmarriage and consenting-adult exclusion text while changing its final connector to add paragraph (j). Current contact subdivisions still require the separate September 1, 2024 rewrite. This does not make current contact definitions applicable in 2013."
         }
       },
       "instruction": {
@@ -5268,9 +5475,21 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_ground_and_marriage_defense_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2018-05-12",
+          "latestRetainedGroundAmendment": "2018-05-12",
+          "evidenceKeys": [
+            "ny:enactment:2018:55:JJ"
+          ],
+          "currentGround": {
+            "role": "law_enforcement_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 7654,
+            "end": 8032,
+            "text": "(j) detained or otherwise in the custody of a police officer, peace\nofficer, or other law enforcement official and the actor is a police\nofficer, peace officer or other law enforcement official who either: (i)\nis detaining or maintaining custody of such person; or (ii) knows, or\nreasonably should know, that at the time of the offense, such person was\ndetained or in custody.\n\n"
+          },
+          "qualification": "Both law-enforcement actor alternatives and the corresponding 130.10(4) marriage defense commenced May 12, 2018, not the April signing or budget date. The defense applies only where lack of consent is based solely on the specified incapacity. Current contact subdivisions require the separate September 1, 2024 rewrite."
         }
       },
       "instruction": {
@@ -5978,7 +6197,7 @@
   ],
   "publicationPrerequisites": [
     "All 18 original institutional holds remain visible with scoped follow-ups",
-    "Five earlier institutional-ground chronologies remain held; probation’s November 2025 commencement is separately bound",
+    "Three earlier institutional-ground chronologies (e/f/g) remain held; i/j and probation initial dates are separately bound, without clearing all historical application",
     "Actual custody, placement, facility authorization, actor duties, notice, marriage and exclusion facts require application review",
     "Official API comparison, complete judicial/instruction packaging, registration application, ES/ZH translation and product integration remain required"
   ]

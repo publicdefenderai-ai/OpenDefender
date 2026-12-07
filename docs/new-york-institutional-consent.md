@@ -17,7 +17,7 @@ Paragraphs (f), (g) and (i) include nonmarriage in their ground text. Paragraphs
 
 ## Chronology, instructions and consequences
 
-The final enacted S2922, 2024 chapter 503, was signed November 22, 2024. Its next-November commencement is November 1, 2025. That is the separately bound initial date for paragraph (k); the September 2024 contact rewrite cannot backdate it. The five earlier institutional grounds retain initial/intervening chronology holds.
+The final enacted S2922, 2024 chapter 503, was signed November 22, 2024. Its next-November commencement is November 1, 2025. That is the separately bound initial date for paragraph (k); the September 2024 contact rewrite cannot backdate it. The [residential/custody chronology follow-up](new-york-institutional-chronology.md) supplies the initial (i) and (j) dates and their retained 2018 chain. The earlier (e), (f) and (g) initial/intervening chronology holds remain.
 
 Three exact official CJI excerpts, one for each contact subdivision, state that a paragraph added after the September 1, 2024 instruction date applies only on or after its own commencement. These are explicitly labeled official web-reader excerpts, not retained full PDF bytes or completed instruction packaging. The existing 13-statement registration packet is replayed and hash-linked to every mapping. Its adult consequence research does not by itself assign a risk level, duration or actual reporting duty.
 
@@ -27,7 +27,7 @@ Twenty statutory sources retain their original acquisition metadata; Correction 
 
 The full collector reports 18 packets, 189 mappings, 13 consequence statements, 35 original held applications and 117 statutory keys/versions, with no conflicting versions. Publication-ready remains zero. Actual custody, facility authorization, placement, actor duties, notice, marriage and exclusion facts still require application review. Historical scope, complete judicial/instruction evidence, registration application, Spanish/Chinese translation and runtime integration remain prerequisites. This packet closes missing research bindings without changing the original hold inventory or reducing statewide scope.
 
-The draft depends on PR 377's unchanged officer/firefighter packet. Merge that parent first. The next useful institutional work is the five earlier grounds' enactment history and complete instruction/application review; unrelated inaccessible historical retrieval is not repeated by this packet.
+The original packet and its officer/firefighter predecessor are merged. The next institutional work is the remaining (e), (f) and (g) enactment history and complete instruction/application review; unrelated inaccessible historical retrieval is not repeated by this packet.
 
 ## Reproduction
 
