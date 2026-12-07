@@ -1,6 +1,6 @@
 # New York completion ledger
 
-Snapshot: December 7, 2026. Merged base `b02486a9e2c7009922b43933267638a326233d6f`; PR [384](https://github.com/publicdefenderai-ai/OpenDefender/pull/384) at `5063b568fb6fda235035b98ca70b969eea234407` is awaiting review. Its six chronology updates are shown as pending, not merged. Counts are unchanged by that draft.
+Original accounting snapshot: December 7, 2026, base `b02486a9e2c7009922b43933267638a326233d6f`; the accompanying JSON preserves that historical snapshot. Current update on base `8fbccb55408129a75033f8242383be0c29d84315`: PR [384](https://github.com/publicdefenderai-ai/OpenDefender/pull/384) is merged. Its six i/j chronology updates and this candidate’s nine e/f/g history bindings add no mappings or publication clearance. PR 387 navigation enumeration remains a separate review item.
 
 See the [coordinated plan and forecast](../state-completion-ledger.md). This is a complete queue of identified work groups, not a claim that every statutory offense has already been enumerated. [Detailed evidence/accounting](new-york.json) includes mapped sections, packet counts, historical holds, article navigation and catalog identities.
 
@@ -19,7 +19,7 @@ Items below can be combined into family handoffs. They must not be added again a
 
 | ID | Stage / item | Required completion evidence |
 |---|---|---|
-| NY-P01 | Acquisition: Institutional e/f/g history | Nine contact-ground applications; acquire initial/intervening custody/local-facility/OCFS chains; i/j six-date update is PR 384 pending review, not merged main yet. |
+| NY-P01 | Research supplied; initial e/f acquisition remains | Nine existing applications now bind the 2000, 2007, 2011 and 2021 enacted chain; g initial date is February 1, 2001. Initial e/f chapter 266 of 1996 remains unretained. PR 384’s six i/j date updates are merged. Application, judicial, API and product prerequisites remain; see [earlier institutional history](../new-york-earlier-institutional-history.md). |
 | NY-P02 | Acquisition: Older medical and officer chronology | Two EMS plus one emergency-department(3) applications; police/peace initial1967, firefighter1968 and first-aid1984 leads need retained primary enactments. Earlier failed routes are access blockers, not repeated research tasks. |
 | NY-P03 | Acquisition/application: Sanitarian qualifications | Four applications: state sanitary-code qualification and NYC title distinction. Proposed November2026 rule is not effective law; obtain operative rules/title authority and applicable dates. |
 | NY-P04 | Acquisition/application: Camp and railroad trespass | Two camp applications need applicable camp definitions/regulations and instruction treatment. One railroad-purpose CJI/statute discrepancy remains. Complete school evidence already supplied. |
@@ -79,7 +79,7 @@ The [official law directory](https://www.nysenate.gov/legislation/laws) includes
 - **Four duplicate-number property holds:** 14 retail/deed mappings and two enacted parts supplied; no need to redo acquisition. §70.10 deed prior-conviction application remains separate.
 - **Eight specialized assault held subdivisions outside (3)/(11):** Public-service, healthcare/confinement and process-server follow-ups supplied. Application/instruction/product prerequisites remain, but these are not eight unmapped subdivisions.
 - **Assault (3)/(11) named role groups:** Medical, civic, transit, utility/sanitation and officer/firefighter research supplied. Older EMS/ED/officer dates and sanitarian applications remain; generic old reason other roles unreviewed is stale.
-- **All 18 institutional contact/ground holds:** 18 independently mapped applications supplied. k chronology merged; PR 384 supplies i/j dates for six existing applications, pending review. e/f/g history remains.
+- **All 18 institutional contact/ground holds:** 18 independently mapped applications supplied. k and PR 384 i/j chronology are merged. The earlier-history candidate supplies g initial and e/f/g 2000-forward chains; initial e/f 1996 text and commencement remain unretained. All original application holds remain visible.
 - **Property ownership, claim of right, stolen-property inference, school/camp instructions, informational copy and 2019 misdemeanor chain:** Research/qualification profiles supplied and collector-integrated. Preserve precise camp/railroad qualifications; do not repeat entire tasks as absent.
 - **Civic/transit/utility initial dates:** Previously acquired enacted chains supplied; do not repeat closed retrievals.
 - **Registration consequence research:** 13 statements supplied and linked; actual application/date/product/language verification still required.

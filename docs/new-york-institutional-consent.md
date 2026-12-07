@@ -17,7 +17,7 @@ Paragraphs (f), (g) and (i) include nonmarriage in their ground text. Paragraphs
 
 ## Chronology, instructions and consequences
 
-The final enacted S2922, 2024 chapter 503, was signed November 22, 2024. Its next-November commencement is November 1, 2025. That is the separately bound initial date for paragraph (k); the September 2024 contact rewrite cannot backdate it. The [residential/custody chronology follow-up](new-york-institutional-chronology.md) supplies the initial (i) and (j) dates and their retained 2018 chain. The earlier (e), (f) and (g) initial/intervening chronology holds remain.
+The final enacted S2922, 2024 chapter 503, was signed November 22, 2024. Its next-November commencement is November 1, 2025. That is the separately bound initial date for paragraph (k); the September 2024 contact rewrite cannot backdate it. The [residential/custody chronology follow-up](new-york-institutional-chronology.md) supplies the initial (i) and (j) dates and their retained 2018 chain. The [earlier-history follow-up](new-york-earlier-institutional-history.md) supplies (g) initial and e/f/g 2000-forward chains; initial (e)/(f) 1996 evidence remains held.
 
 Three exact official CJI excerpts, one for each contact subdivision, state that a paragraph added after the September 1, 2024 instruction date applies only on or after its own commencement. These are explicitly labeled official web-reader excerpts, not retained full PDF bytes or completed instruction packaging. The existing 13-statement registration packet is replayed and hash-linked to every mapping. Its adult consequence research does not by itself assign a risk level, duration or actual reporting duty.
 
