@@ -26,7 +26,7 @@ it('scopes linked eligibility/provenance/retirement and metadata review queries 
 it('returns exact enacted primary citations and incorporated definition provenance',async()=>{
  for(const id of ids){const row=records.find(r=>r.chargeId===id)!;fixture.links=row.provisions.map(p=>({...p,sourceKey:p.sourceKey,chargeId:id}));
  const result=await getAuthorityChargeProvenance('TX',id);expect(result?.citation).toBe(row.provisions[0].citation);expect(result?.sources).toHaveLength(row.provisions.length);}
- const q=new PgDialect().sqlToQuery(authoritySourceScope('TX'));expect(q.params).toEqual(['TX','US','tx:incorporated:USC36:220506','tx:incorporated:USC47:153','tx:incorporated:USC47:230','tx:incorporated:USC10:1044','tx:incorporated:USC10:1044a','tx:incorporated:USC10:1044b','tx:incorporated:USC10:1044d','tx:incorporated:USC10:801']);
+ const q=new PgDialect().sqlToQuery(authoritySourceScope('TX'));expect(q.params).toEqual(['TX','US','tx:incorporated:USC38:101','tx:incorporated:USC38:4215','tx:incorporated:USC36:220506','tx:incorporated:USC47:153','tx:incorporated:USC47:230','tx:incorporated:USC10:1044','tx:incorporated:USC10:1044a','tx:incorporated:USC10:1044b','tx:incorporated:USC10:1044d','tx:incorporated:USC10:801']);
 });
 
 it('uses the narrow scope in the actual pending-review query',async()=>{
@@ -46,4 +46,9 @@ it('enforces Title 10 dependencies through actual eligibility and provenance wit
 it('enforces the Olympic-mark dependency in actual eligibility without cross-family substitution',async()=>{
  const id='tx-pc-32-23-b1-under-100',row=loadTexasAuthorityManifest().catalogRecords.find(r=>r.chargeId===id)!;
  const own=row.provisions.map(p=>({chargeId:id,sourceKey:p.sourceKey,supportRole:p.supportRole,citation:p.citation,subdivision:p.subdivision,contentHash:p.contentHash}));fixture.metadata={selectableChargeIds:[id],catalogRecords:[row]};fixture.links=own;expect(await getCurrentAuthoritySelectableChargeIds('TX')).toEqual(new Set([id]));const key='tx:incorporated:USC36:220506';for(const patch of [{sourceKey:'tx:incorporated:USC10:1044b'},{chargeId:'tx-pc-32-56-media-under-100'},{sourceKey:'us:usc:36:220506'},{contentHash:'wrong'}]){fixture.links=own.map(l=>l.sourceKey===key?{...l,...patch}:l);expect(await getCurrentAuthoritySelectableChargeIds('TX')).toEqual(new Set());}fixture.links=row.provisions.map(p=>({...p,chargeId:id}));const result=await getAuthorityChargeProvenance('TX',id);expect(result?.sources).toHaveLength(row.provisions.length);
+});
+
+it('enforces military-priority Title 38 sources in actual eligibility and provenance',async()=>{
+ const id='tx-pc-32-54-fraudulent-priority',row=loadTexasAuthorityManifest().catalogRecords.find(r=>r.chargeId===id)!;
+ const own=row.provisions.map(p=>({chargeId:id,sourceKey:p.sourceKey,supportRole:p.supportRole,citation:p.citation,subdivision:p.subdivision,contentHash:p.contentHash}));fixture.metadata={selectableChargeIds:[id],catalogRecords:[row]};fixture.links=own;expect(await getCurrentAuthoritySelectableChargeIds('TX')).toEqual(new Set([id]));for(const key of ['tx:incorporated:USC38:101','tx:incorporated:USC38:4215'])for(const patch of [{sourceKey:'tx:incorporated:USC10:1044b'},{chargeId:'tx-pc-32-54-fraudulent-advertising'},{sourceKey:'us:usc:38:101'},{contentHash:'wrong'}]){fixture.links=own.map(l=>l.sourceKey===key?{...l,...patch}:l);expect(await getCurrentAuthoritySelectableChargeIds('TX')).toEqual(new Set());}fixture.links=row.provisions.map(p=>({...p,chargeId:id}));const result=await getAuthorityChargeProvenance('TX',id);expect(result?.sources).toHaveLength(row.provisions.length);
 });

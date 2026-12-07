@@ -101,6 +101,11 @@ describe("Texas enactment identities", () => {
         expect(p.sourceKey).toBe(`tx:incorporated:USC10:${p.section}`);
         continue;
       }
+      if (p.lawId === "USC38") {
+        expect(["101", "4215"]).toContain(p.section);
+        expect(p.sourceKey).toBe(`tx:incorporated:USC38:${p.section}`);
+        continue;
+      }
       if (p.lawId === "USC36") {
         expect(p.section).toBe("220506");
         expect(p.sourceKey).toBe("tx:incorporated:USC36:220506");
