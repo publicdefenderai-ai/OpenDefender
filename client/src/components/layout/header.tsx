@@ -28,7 +28,8 @@ export function Header() {
   }, []);
   useEffect(() => {
     const close = (event: KeyboardEvent) => {
-      if (event.key !== "Escape") return;
+      if (event.key !== "Escape" || event.defaultPrevented) return;
+      if (document.querySelector('[role="dialog"], [role="alertdialog"]')) return;
       if (resourcesOpen) { setResourcesOpen(false); resourcesButton.current?.focus(); }
       else if (mobileOpen) { setMobileOpen(false); menuButton.current?.focus(); }
     };
@@ -87,7 +88,7 @@ export function Header() {
       <div className="design-mobile-start">{resources.slice(0, 2).map(([href, label]) => navLink(href, label))}</div>
       {groups.map(group => <details key={group.label}><summary>{group.label}</summary><div>{group.links.map(([href, label]) => navLink(href, label))}</div></details>)}
       {language("select-language-mobile")}
-      <SearchButton />
+      <SearchButton ownsKeyboardShortcut={false} />
     </nav>}
   </header>;
 }
