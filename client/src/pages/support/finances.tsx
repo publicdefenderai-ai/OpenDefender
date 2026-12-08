@@ -1,3 +1,4 @@
+import { MassachusettsWaiverResources } from "@/components/resources/state-resources";
 import { NrrcResources } from "@/components/nrrc-resources";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -280,6 +281,7 @@ export default function FinancesSupport() {
                           Form: <strong>{feeData.waiverForm}</strong> · Threshold: {feeData.waiverIncome}
                         </p>
                       </div>
+                      {feeData.stateCode === "MA" && <MassachusettsWaiverResources />}
                       {feeData.assistanceOrgs.length > 0 && (
                         <div className="space-y-2">
                           <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">

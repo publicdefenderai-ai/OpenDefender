@@ -55,6 +55,13 @@ for (const language of ["en", "es", "zh"] as const) {
         await main.getByRole("button", { name: faq.question }).click();
         await expect(main).toContainText(faq.answer);
       }
+      // Independently retain the criminal-case no-cost point and its scope qualification.
+      const interpreterFacts = {
+        en: ['In criminal cases', 'at no cost', 'rules for other proceedings vary'],
+        es: ['En las causas penales', 'sin costo', 'las reglas para otros procedimientos varían'],
+        zh: ['在刑事案件中', '免费提供口译服务', '其他程序的规则有所不同'],
+      };
+      for (const fact of interpreterFacts[language]) await expect(main).toContainText(fact);
       for (const resource of Object.values(content.resources)) await expect(main).toContainText(resource.description);
       for (const tip of Object.values(content.tips)) await expect(main).toContainText(tip);
       const image = main.locator(".court-logistics-hero img");

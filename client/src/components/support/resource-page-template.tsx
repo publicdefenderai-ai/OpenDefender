@@ -56,6 +56,8 @@ export interface ResourcePageProps {
   overview: string;
   startHereItems: ActionItem[];
   externalResources: ExternalResource[];
+  externalResourcesTitle?: string;
+  afterExternalResources?: ReactNode;
   faqs?: FAQ[];
   tips?: string[];
   relatedLinks?: { label: string; href: string }[];
@@ -274,6 +276,8 @@ export function ResourcePageTemplate({
   overview,
   startHereItems,
   externalResources,
+  externalResourcesTitle,
+  afterExternalResources,
   faqs,
   tips,
   relatedLinks,
@@ -393,13 +397,14 @@ export function ResourcePageTemplate({
               <section id="section-resources" className="py-10 md:py-12 bg-muted/30 scroll-mt-20 editorial-reading">
                 <div className={sidebar ? "" : "container mx-auto px-4"}>
                   <ScrollReveal>
-                    <SectionHeading title={t('support.helpfulResources')} />
+                    {externalResourcesTitle ? <h2 className="mb-6 text-2xl font-semibold">{externalResourcesTitle}</h2> : <SectionHeading title={t('support.helpfulResources')} />}
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                       {externalResources.map((resource, index) => (
                         <ResourceCard key={index} resource={resource} theme={theme} />
                       ))}
                     </div>
                   </ScrollReveal>
+                  {afterExternalResources}
                 </div>
               </section>
 

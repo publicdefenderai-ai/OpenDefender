@@ -60,6 +60,7 @@ const testProcess = spawn(
     "playwright.release.config.ts",
     "tests/e2e/api-reference-design.spec.ts",
     "tests/e2e/navigation-accessibility.spec.ts",
+    "tests/e2e/page-titles.spec.ts",
     "tests/e2e/search-keyboard-shortcuts.spec.ts",
     "tests/e2e/shared-print-focus.spec.ts",
     "tests/e2e/site-search-states.spec.ts",
@@ -89,6 +90,7 @@ const testProcess = spawn(
     "tests/e2e/immigration-attorney-design.spec.ts",
     "tests/e2e/immigration-toolkit-design.spec.ts",
     "tests/e2e/contextual-resource-links.spec.ts",
+    "tests/e2e/state-resources-language-access.spec.ts",
 
     "tests/e2e/immigration-family-design.spec.ts",
     "tests/e2e/daca-tps-design.spec.ts",

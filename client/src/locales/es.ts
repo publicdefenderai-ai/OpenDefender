@@ -1194,7 +1194,7 @@ export default {
         },
         "q5": {
           "question": "¿Qué pasa si necesito un intérprete?",
-          "answer": "Las cortes proporcionan intérpretes gratuitos para quienes los necesiten. Solicite un intérprete con anticipación contactando al secretario de la corte. Tiene derecho a entender todos los procedimientos en su caso."
+          "answer": "En las causas penales, los tribunales generalmente proporcionan intérpretes sin costo a quienes los necesitan; las reglas para otros procedimientos varían. La secretaría del tribunal o la oficina de acceso lingüístico puede explicar cómo y cuándo solicitar un intérprete. La disponibilidad y los procedimientos dependen del sistema judicial y del procedimiento. La sección de asistencia lingüística de esta página incluye contactos y recursos para solicitudes."
         }
       },
       "tips": {

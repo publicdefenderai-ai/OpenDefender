@@ -1,3 +1,4 @@
+import { LanguageAssistanceLink } from "@/components/resources/state-resources";
 import type { ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "wouter";
@@ -68,6 +69,7 @@ export default function CourtDateGuide() {
       </GuideSection>
       <GuideSection id="dg-day" title={t("sections.dayOf.title")}>
         <p>{t("sections.dayOf.intro")}</p>
+        <LanguageAssistanceLink />
         {[1, 2, 3, 4, 5, 6].map(n => <label key={n}><input type="checkbox" />{t("sections.dayOf.item" + n)}</label>)}
       </GuideSection>
       <GuideSection id="dg-missed" title={t("sections.missed.title")}>

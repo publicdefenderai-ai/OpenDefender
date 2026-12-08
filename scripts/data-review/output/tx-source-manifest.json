@@ -8,8 +8,8 @@
       "catalogLabel": "Involuntary Manslaughter",
       "catalogCode": "19.04",
       "catalogCategory": "felony",
-      "disposition": "exact_alias_rename",
-      "dispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "MANSLAUGHTER.",
       "provisions": [
         {
@@ -60,8 +60,8 @@
       "catalogLabel": "Criminally Negligent Homicide",
       "catalogCode": "19.05",
       "catalogCategory": "felony",
-      "disposition": "retain",
-      "dispositionReason": "Catalog label matches the official TCSS title.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "CRIMINALLY NEGLIGENT HOMICIDE.",
       "provisions": [
         {
@@ -459,8 +459,8 @@
       "catalogLabel": "Sexual Exploitation of Minor",
       "catalogCode": "43.25",
       "catalogCategory": "felony",
-      "disposition": "exact_alias_rename",
-      "dispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "SEXUAL PERFORMANCE BY A CHILD.",
       "provisions": [
         {
@@ -1154,8 +1154,8 @@
       "catalogLabel": "Possession of Prohibited Weapon",
       "catalogCode": "46.05",
       "catalogCategory": "felony",
-      "disposition": "exact_alias_rename",
-      "dispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "PROHIBITED WEAPONS.",
       "provisions": [
         {
@@ -1239,8 +1239,8 @@
       "catalogLabel": "Insurance Fraud",
       "catalogCode": "35.02",
       "catalogCategory": "felony",
-      "disposition": "retain",
-      "dispositionReason": "Catalog label matches the official TCSS title.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "INSURANCE FRAUD.",
       "provisions": [
         {
@@ -5935,8 +5935,8 @@
       "catalogLabel": "Criminal Attempt",
       "catalogCode": "MPC § 5.01 / TX attempt statute",
       "catalogCategory": "felony",
-      "disposition": "retain",
-      "dispositionReason": "Catalog label matches the official TCSS title.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "CRIMINAL ATTEMPT.",
       "provisions": [
         {
@@ -5987,8 +5987,8 @@
       "catalogLabel": "Criminal Conspiracy",
       "catalogCode": "MPC § 5.03 / TX conspiracy statute",
       "catalogCategory": "felony",
-      "disposition": "retain",
-      "dispositionReason": "Catalog label matches the official TCSS title.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "CRIMINAL CONSPIRACY.",
       "provisions": [
         {
@@ -6039,8 +6039,8 @@
       "catalogLabel": "Aiding and Abetting / Accomplice Liability",
       "catalogCode": "MPC § 2.06 / TX accomplice statute",
       "catalogCategory": "felony",
-      "disposition": "exact_alias_rename",
-      "dispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "CRIMINAL RESPONSIBILITY FOR CONDUCT OF ANOTHER.",
       "provisions": [
         {
@@ -6135,8 +6135,8 @@
       "catalogLabel": "Criminal Solicitation",
       "catalogCode": "MPC § 5.02 / TX solicitation statute",
       "catalogCategory": "felony",
-      "disposition": "retain",
-      "dispositionReason": "Catalog label matches the official TCSS title.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "CRIMINAL SOLICITATION.",
       "provisions": [
         {
@@ -6242,8 +6242,8 @@
       "catalogLabel": "RICO / Organized Crime (Racketeering)",
       "catalogCode": "TX organized crime / racketeering statute",
       "catalogCategory": "felony",
-      "disposition": "exact_alias_rename",
-      "dispositionReason": "The official TCSS title is supported by an explicit reviewed Texas alias mapping.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "ENGAGING IN ORGANIZED CRIMINAL ACTIVITY.",
       "provisions": [
         {
@@ -6294,8 +6294,8 @@
       "catalogLabel": "Money Laundering",
       "catalogCode": "TX money laundering statute",
       "catalogCategory": "felony",
-      "disposition": "retain",
-      "dispositionReason": "Catalog label matches the official TCSS title.",
+      "disposition": "require_exact_reselection",
+      "dispositionReason": "Historical section binding does not verify the legacy conduct, grade, defenses or consequences. Exact reviewed selection is required; no automatic successor is assigned. Retained provisions are historical evidence, not selection authorization.",
       "canonicalTitle": "MONEY LAUNDERING.",
       "provisions": [
         {

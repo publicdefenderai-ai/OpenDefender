@@ -1,3 +1,4 @@
+import {restoreTexasBaselineHistory} from "./fixtures/texas-baseline-history";
 import { CHARGE_CITATIONS } from "../shared/criminal-charge-citations";
 import { it, expect } from "vitest";
 import { createHash } from "node:crypto";
@@ -30,13 +31,13 @@ it("replays both exact enactment records and requires new exact saved IDs",()=>{
  for(const lang of ['en','es','zh'])expect(getChargeExplanation(row.name,'TX',lang,row.id)).toMatchObject({plainSummary:row.conduct,degreeContext:row.penalty,untranslated:lang!=='en',translationDraft:false});
  }
 });
-it("preserves every preceding record, metadata and all79 catalog holds",()=>{
+it("preserves every preceding record, metadata through the historical hold projection",()=>{
  const m=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'))) as any;
  const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.slice(0,889)};
  expect(prior.catalogRecords).toHaveLength(889);
  expect(new Set(prior.catalogRecords.map((r:any)=>r.chargeId)).size).toBe(889);
- expect(createHash('sha256').update(JSON.stringify(prior)).digest('hex')).toBe('5ccbb6412f1a3d4bbdfd56fb11e671a2cc20a3021409374161e6262a25e392c9');
- const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);
+ expect(createHash('sha256').update(JSON.stringify(restoreTexasBaselineHistory(prior))).digest('hex')).toBe('5ccbb6412f1a3d4bbdfd56fb11e671a2cc20a3021409374161e6262a25e392c9');
+ const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
  expect(seed.sources.filter(s=>s.sourceKey==='tx:PE:32.56')).toHaveLength(0);
  expect(seed.sources.filter(s=>s.sourceKey==='tx:PE:32.56:enactment:2025-89-rs-ch814-sb1281-s3')).toHaveLength(1);
 });

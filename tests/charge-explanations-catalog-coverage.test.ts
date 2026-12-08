@@ -2,20 +2,25 @@ import { describe, expect, it } from 'vitest';
 import { getChargeExplanation } from '../shared/charge-explanations';
 import { CALIFORNIA_ADDITION_IDS } from '../shared/california-authority';
 import { criminalCharges } from '../shared/criminal-charges';
+import { TEXAS_BASELINE_HOLD_IDS } from '../shared/texas-baseline-hold';
 
 describe('charge explanation catalog coverage', () => {
-  it('has an explanation by name for legacy records and by canonical ID for California additions', () => {
+  it('has an explanation by name for non-held legacy records and by canonical ID for California additions', () => {
     // A jurisdiction-specific statutory name must not require a generic
     // explanation that could accidentally export that state's law elsewhere.
     // New statutory branches require canonical IDs: display names need not be
     // unique. Check every addition by ID, retaining the name-only guarantee for
-    // all other records instead of silently dropping unmatched additions.
+    // all other non-held records instead of silently dropping unmatched additions.
+    // Texas baseline holds intentionally suppress historical explanations,
+    // including name-only saved records. Their absence is asserted below.
     for (const id of CALIFORNIA_ADDITION_IDS) {
       const charge = criminalCharges.find(row => row.id === id)!;
       expect(charge, id).toBeDefined();
       expect(getChargeExplanation(charge.name, charge.jurisdiction, 'en', id)?.canonicalChargeId, id).toBe(id);
     }
-    const charges = [...new Map(criminalCharges.filter(charge => !CALIFORNIA_ADDITION_IDS.has(charge.id)).map(charge =>
+    const charges = [...new Map(criminalCharges.filter(charge =>
+      !CALIFORNIA_ADDITION_IDS.has(charge.id) && !TEXAS_BASELINE_HOLD_IDS.has(charge.id),
+    ).map(charge =>
       [`${charge.jurisdiction}:${charge.name}`, charge])).values()];
     const unmatchedChargeNames = charges.filter(
       charge => getChargeExplanation(charge.name, charge.jurisdiction) === null,
@@ -24,11 +29,22 @@ describe('charge explanation catalog coverage', () => {
     expect(
       unmatchedChargeNames,
       [
-        'Every charge in shared/criminal-charges.ts must have a matching explanation.',
+        'Every non-held charge in shared/criminal-charges.ts must have a matching explanation.',
         'Add an entry to shared/charge-explanations.ts for:',
         ...unmatchedChargeNames.map((chargeName) => `  - ${chargeName}`),
       ].join('\n'),
     ).toEqual([]);
+  });
+
+  it.each(['en', 'es', 'zh'])('withholds all eleven Texas baseline explanations by name and ID in %s', (language) => {
+    expect(TEXAS_BASELINE_HOLD_IDS.size).toBe(11);
+    for (const id of TEXAS_BASELINE_HOLD_IDS) {
+      const charge = criminalCharges.find(row => row.id === id);
+      expect(charge, id).toBeDefined();
+      expect(charge?.jurisdiction, id).toBe('TX');
+      expect(getChargeExplanation(charge!.name, 'TX', language), id).toBeNull();
+      expect(getChargeExplanation(charge!.name, 'TX', language, id), id).toBeNull();
+    }
   });
 
   it.each([

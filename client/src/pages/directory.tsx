@@ -1,3 +1,5 @@
+import { useStateResourcesCopy } from "@/components/resources/state-resources";
+import { STATE_RESOURCE_LINKS } from "@/lib/state-resource-links";
 import { reliefResources } from "@/locales/relief-resources";
 import { useRef, useState } from "react";
 import { Link } from "wouter";
@@ -16,6 +18,7 @@ export default function Directory() {
   useScrollToTop();
   const { t, i18n } = useTranslation();
   const copy = directoryDesignCopy[i18n.language.startsWith("es") ? "es" : i18n.language.startsWith("zh") ? "zh" : "en"];
+  const { copy: resourceCopy, newTab } = useStateResourcesCopy();
   const nrrc = getNrrcResources(i18n.language);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState(-1);
@@ -69,6 +72,7 @@ export default function Directory() {
         { title: t("howTo.sections.lifeSupport.mentalHealth.title"),    description: t("howTo.sections.lifeSupport.mentalHealth.description"),    link: "/support/mental-health" },
         { title: t("howTo.sections.lifeSupport.transportation.title"),  description: t("howTo.sections.lifeSupport.transportation.description"),  link: "/support/transportation" },
         { title: t("howTo.sections.lifeSupport.childcare.title"),       description: t("howTo.sections.lifeSupport.childcare.description"),       link: "/support/childcare" },
+        { title: resourceCopy.languageTitle, description: resourceCopy.languageShort, link: "/support/court-logistics#language-assistance" },
         { title: t("howTo.sections.lifeSupport.courtLogistics.title"),  description: t("howTo.sections.lifeSupport.courtLogistics.description"),  link: "/support/court-logistics" },
         { title: t("howTo.sections.lifeSupport.pdIntakeForm.title"),    description: t("howTo.sections.lifeSupport.pdIntakeForm.description"),    link: "/support/court-logistics/intake-form" },
         { title: t("howTo.sections.lifeSupport.courtDateGuide.title"),  description: t("howTo.sections.lifeSupport.courtDateGuide.description"),  link: "/support/court-logistics/court-date-guide" },
@@ -118,6 +122,11 @@ export default function Directory() {
         { title: t("howTo.sections.attorneyTools.intakeChecklist.title"),   description: t("howTo.sections.attorneyTools.intakeChecklist.description"),   link: "/for-advocates/intake-checklist" },
       ],
     },
+    {
+      title: resourceCopy.states,
+      description: resourceCopy.directoryCoverage,
+      resources: [{ title: resourceCopy.reentry, description: resourceCopy.reentryDescription, link: STATE_RESOURCE_LINKS.maReentry }],
+    },
   ];
 
   const total = inventoryCategories.reduce((n, cat) => n + cat.resources.length, 0);
@@ -163,7 +172,7 @@ export default function Directory() {
             <h2 id={`directory-category-${cat.index}`}>{cat.title}<span>{number(cat.resources.length)}</span></h2>
             <p>{cat.description}</p>
             {cat.resources.map(resource=>{ const ResourceLink = resource.link.startsWith("https://") ? "a" : Link; return <ResourceLink className="directory-resource" key={resource.link} href={resource.link} {...(resource.link.startsWith("https://") ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
-              <h3>{resource.title}</h3><p>{resource.description}</p>
+              <h3>{resource.title}{resource.link.startsWith("https://") && <span className="sr-only"> ({newTab})</span>}</h3><p>{resource.description}</p>
             </ResourceLink>; })}
           </section>))}
           {found===0 && <div className="directory-empty"><h2>{copy.empty}</h2><p>{copy.emptyHint}</p><button onClick={reset}>{copy.reset}</button></div>}

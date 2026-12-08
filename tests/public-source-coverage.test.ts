@@ -113,9 +113,9 @@ describe("public-source coverage gate", () => {
     expect(report.nextHighestValueCoverageTargets.map((target) => target.rows)).toEqual(
       // Ohio includes retired manslaughter, aggravated-assault, vandalism, insurance-fraud and domestic-violence
       // identities requiring explicit reselection.
-      // Texas includes generic identity-theft, forgery and disorderly-conduct selections held for exact reselection.
+      // Texas includes retired generic selections and eleven unsupported baseline identities held for exact reselection.
       // New York includes the three held generic/MPC placeholder identities.
-      [129, 69, 109, 94, 93, 92, 79, 60, 30, 21],
+      [129, 69, 109, 94, 93, 92, 90, 60, 30, 21],
     );
     for (const target of report.nextHighestValueCoverageTargets) {
       expect(target.coveragePercentage).toBeGreaterThanOrEqual(0);
