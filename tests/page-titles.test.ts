@@ -36,6 +36,21 @@ describe('page titles', () => {
     expect(getPageTitle('/attorney/playbooks/123', 'en')).toBe('Attorney playbook | OpenDefender');
     expect(getPageTitle('/not-a-page', 'en')).toBe('Page not found | OpenDefender');
   });
+  it('matches router capitalization and one optional trailing slash without exposing URL details', () => {
+    for (const route of [...Object.keys(pageTitles), ...Object.keys(titleAliases)]) {
+      for (const language of ['en', 'es', 'zh']) {
+        const expected = getPageTitle(route, language);
+        const trailing = route === '/' ? route : `${route}/`;
+        expect(getPageTitle(route.toUpperCase(), language)).toBe(expected);
+        expect(getPageTitle(trailing, language)).toBe(expected);
+        expect(getPageTitle(`${trailing.toUpperCase()}?name=PRIVATE_CASE#PRIVATE_NOTE`, language)).toBe(expected);
+      }
+    }
+    expect(getPageTitle('/STATUTES/', 'en')).toBe('Statutes | OpenDefender');
+    expect(getPageTitle('/ATTORNEY/DOCUMENTS/PRIVATE_ID/', 'en')).toBe('Document builder | OpenDefender');
+    expect(getPageTitle('/ATTORNEY/PLAYBOOKS/PRIVATE_ID/', 'es')).toBe('Guía para abogados | OpenDefender');
+    expect(getPageTitle('/STATUTES//', 'en')).toBe('Page not found | OpenDefender');
+  });
   it('uses destination names for legacy links', () => {
     for (const [alias, destination] of Object.entries(titleAliases)) for (const language of ['en', 'es', 'zh']) {
       expect(getPageTitle(alias, language)).toBe(getPageTitle(destination, language));

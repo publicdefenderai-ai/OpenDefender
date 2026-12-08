@@ -49,3 +49,12 @@ for (const width of [1280, 320]) {
     }
   });
 }
+
+test('valid mixed-case and trailing-slash URLs keep their localized page titles', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('i18nextLng', 'es'));
+  for (const path of ['/statutes/', '/STATUTES', '/StAtUtEs/?name=PRIVATE_CASE#PRIVATE_NOTE']) {
+    await page.goto(path);
+    await expect(page).toHaveTitle('Leyes | OpenDefender');
+    await expect(page.locator('#missing-page-title')).toHaveCount(0);
+  }
+});

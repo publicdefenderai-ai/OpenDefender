@@ -87,7 +87,8 @@ export const titleAliases: Record<string, string> = {
 };
 
 export function getPageTitle(location: string, language: string): string {
-  const path = location.split(/[?#]/, 1)[0];
+  const rawPath = location.split(/[?#]/, 1)[0].toLowerCase();
+  const path = rawPath.length > 1 ? rawPath.replace(/\/$/, '') : rawPath;
   let title = pageTitles[titleAliases[path] ?? path];
   if (/^\/attorney\/documents\/[^/]+$/.test(path)) title = ['Document builder', 'Herramienta de documentos', '文件编写工具'];
   if (/^\/attorney\/playbooks\/[^/]+$/.test(path)) title = ['Attorney playbook', 'Guía para abogados', '律师指南'];
