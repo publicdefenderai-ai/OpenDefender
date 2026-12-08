@@ -8,9 +8,9 @@ const packet=build(sources);
 const row=(section:string,scope:string)=>packet.records.find((r:any)=>r.section===section&&r.scope===scope)!;
 const text=(r:any,role:string)=>r.bindings.find((b:any)=>b.role===role).text;
 describe('NY trespass and court/public-order research',()=>{
- it('accounts independently for ten mappings, three holds and four primary sections',()=>{
-  expect(packet.records.map((r:any)=>`${r.section}:${r.scope}`)).toEqual(['140.05:whole','140.15:1','140.15:2','215.50:1','215.50:2','215.50:3','215.50:4','240.26:1','240.26:2','240.26:3']);
-  expect(packet.heldAlternatives.map((r:any)=>r.scope)).toEqual(['5','6','7']);expect(sources).toHaveLength(16);
+ it('accounts independently for thirteen mappings, three original holds and four primary sections',()=>{
+  expect(packet.records.map((r:any)=>`${r.section}:${r.scope}`)).toEqual(['140.05:whole','140.15:1','140.15:2','215.50:1','215.50:2','215.50:3','215.50:4','240.26:1','240.26:2','240.26:3','215.50:5','215.50:6','215.50:7']);
+  expect(packet.heldAlternatives.map((r:any)=>r.scope)).toEqual(['5','6','7']);expect(sources).toHaveLength(21);
   expect(packet.counts.publishedChoices).toBe(0);expect(packet.records.every((r:any)=>r.publicationStatus.startsWith('blocked_'))).toBe(true);
  });
  it('binds every span and source without inventing effective dates',()=>{
@@ -44,7 +44,7 @@ describe('NY trespass and court/public-order research',()=>{
  });
  it('keeps reused acquisition records byte-equivalent to prior packets',()=>{
   const retained=new Map();for(const name of ['new-york-first-pass','new-york-person-order','new-york-assault-injury'])for(const s of JSON.parse(fs.readFileSync(`scripts/data-review/${name}/candidate-sources.json`,'utf8')))if(!retained.has(s.sourceKey))retained.set(s.sourceKey,s);
-  const reused=sources.filter((s:any)=>s.sourceKey.startsWith('ny:PEN:'));expect(reused).toHaveLength(12);for(const s of reused)expect(s).toEqual(retained.get(s.sourceKey));
+  const reused=sources.filter((s:any)=>s.sourceKey.startsWith('ny:PEN:')&&s.sourceKey!=='ny:PEN:15.15');expect(reused).toHaveLength(12);for(const s of reused)expect(s).toEqual(retained.get(s.sourceKey));
  });
  it('validates special API law and section identities and suppresses transport details',async()=>{
   const s=sources.find((s:any)=>s.sourceKey==='ny:COR:168-L');

@@ -6,7 +6,7 @@ Prepared December 7, 2026. This replaces repeated historical TODO lists with one
 
 | State | Merged work | Pending reviewed-candidate work | What the counts do not establish |
 |---|---|---|---|
-| New York | 18 research packets, 189 mappings, 117 statutory keys; 32 of 35 historical held rows have research follow-ups | PR384 supplies six chronology updates; counts unchanged | Mappings are not distinct offenses. The researched replacement package is not yet publication-ready. |
+| New York | Current candidate: 18 research packets, 192 mappings, 122 statutory keys; all 35 historical held rows have qualified research follow-ups | PR 384 is merged; PR 390 supplies nine earlier chronology updates; the contempt follow-up adds three mappings while retaining all application holds | Mappings are not distinct offenses. The researched replacement package is not yet publication-ready. |
 | Texas | 1,089 configured identities, 1,010 offline eligible, 79 legacy reselection holds | PR385 adds 44 credential applications: 1,133 configured and 1,054 offline eligible | Eligibility is not proof of statewide coverage or production availability. The 79 holds are retired legacy selections, not 79 unresolved legal questions. |
 
 Baseline: `b02486a9e2c7009922b43933267638a326233d6f`. Pending NY head: `5063b568fb6fda235035b98ca70b969eea234407`. Pending TX head: `1b473a97a9dcae3b2f1fd2c6da2da3290df6a3dc`. Drafts are not treated as merged or approved. No production read was performed for this ledger.
