@@ -1,0 +1,98 @@
+// Fixed page names only. Never interpolate case details, query strings, IDs or user input.
+type PageTitle = readonly [english: string, spanish: string, simplifiedChinese: string];
+export const pageTitles: Record<string, PageTitle> = {
+  '/': ['Free case support and rights information', 'Apoyo gratuito e información sobre sus derechos', '免费案件支持与权利信息'],
+  '/urgent-help': ['Urgent help', 'Ayuda urgente', '紧急帮助'],
+  '/urgent-help/arrested': ['Arrest and custody information', 'Información sobre arrestos y detención', '逮捕与羁押信息'],
+  '/urgent-help/charged': ['Charges and release information', 'Información sobre cargos y libertad', '指控与获释信息'],
+  '/urgent-help/family': ['Help for family and friends', 'Ayuda para familiares y amigos', '亲友帮助'],
+  '/rights-info': ['Your legal rights', 'Sus derechos legales', '您的法律权利'],
+  '/case-guidance': ['Case Guidance', 'Orientación sobre el caso', '案件指引'],
+  '/court-locator': ['Court locator', 'Localizador de tribunales', '法院查找'],
+  '/immigration-guidance': ['Immigration information', 'Información de inmigración', '移民信息'],
+  '/immigration-guidance/daca-tps': ['DACA and TPS', 'DACA y TPS', 'DACA 与 TPS'],
+  '/immigration-guidance/workplace-raids': ['Workplace raids', 'Redadas en el lugar de trabajo', '工作场所突袭'],
+  '/immigration-guidance/family-planning': ['Family emergency planning', 'Planificación de emergencias familiares', '家庭应急计划'],
+  '/immigration-guidance/bond-hearings': ['Immigration bond hearings', 'Audiencias de fianza de inmigración', '移民保释听证会'],
+  '/immigration-guidance/find-attorney': ['Find immigration legal help', 'Buscar ayuda legal de inmigración', '寻找移民法律帮助'],
+  '/immigration-guidance/find-detained': ['Find someone in immigration detention', 'Encontrar a una persona detenida por inmigración', '寻找被移民拘留的人'],
+  '/immigration-guidance/know-your-rights': ['Rights during immigration encounters', 'Derechos durante encuentros con inmigración', '移民执法接触中的权利'],
+  '/immigration-guidance/raids-toolkit': ['Immigration preparation toolkit', 'Herramientas de preparación para inmigración', '移民应急准备工具包'],
+  '/immigration-guidance/after-deportation': ['After deportation', 'Después de la deportación', '被遣返之后'],
+  '/legal-glossary': ['Legal glossary', 'Glosario legal', '法律术语表'],
+  '/diversion-programs': ['Diversion programs', 'Programas de desvío', '分流项目'],
+  '/record-expungement': ['Record expungement', 'Eliminación de antecedentes', '犯罪记录清除'],
+  '/mission-statement': ['Our mission', 'Nuestra misión', '我们的使命'],
+  '/court-records': ['Court records search', 'Búsqueda de registros judiciales', '法院记录搜索'],
+  '/recap-extensions': ['RECAP browser extensions', 'Extensiones de navegador RECAP', 'RECAP 浏览器扩展'],
+  '/case-timeline': ['Case timeline', 'Cronología del caso', '案件时间线'],
+  '/bail': ['Bail and pretrial release', 'Fianza y libertad antes del juicio', '保释与审前释放'],
+  '/plea-agreements': ['Plea agreements', 'Acuerdos de culpabilidad', '认罪协议'],
+  '/quick-reference-cards': ['Quick reference cards', 'Tarjetas de referencia rápida', '快速参考卡'],
+  '/friends-family': ['Family and friends', 'Familiares y amigos', '家人和朋友'],
+  '/friends-family/toolkit': ['Family toolkit', 'Herramientas para familias', '家庭工具包'],
+  '/first-24-hours': ['First 24 hours', 'Primeras 24 horas', '最初24小时'],
+  '/collateral-consequences': ['Collateral consequences screener', 'Evaluación de consecuencias colaterales', '附带后果筛查'],
+  '/right-to-counsel': ['Right to counsel', 'Derecho a un abogado', '获得律师帮助的权利'],
+  '/warrants': ['Warrants and your rights', 'Órdenes judiciales y sus derechos', '令状与您的权利'],
+  '/for-advocates': ['Advocate resources', 'Recursos para defensores comunitarios', '倡导者资源'],
+  '/for-advocates/mitigation-builder': ['Mitigation builder', 'Herramienta de mitigación', '减刑材料编写工具'],
+  '/for-advocates/intake-checklist': ['Advocate intake checklist', 'Lista de admisión para defensores comunitarios', '倡导者接待清单'],
+  '/directory': ['Resource directory', 'Directorio de recursos', '资源目录'],
+  '/how-to': ['How to use OpenDefender', 'Cómo usar OpenDefender', '如何使用 OpenDefender'],
+  '/privacy-policy': ['Privacy policy', 'Política de privacidad', '隐私政策'],
+  '/disclaimers': ['Notice and disclaimers', 'Aviso y descargos de responsabilidad', '声明与免责声明'],
+  '/statutes': ['Statutes', 'Leyes', '法规'],
+  '/chat': ['Case support chat', 'Chat de apoyo para el caso', '案件支持聊天'],
+  '/document-library': ['Case documents library', 'Biblioteca de documentos del caso', '案件文件库'],
+  '/legal-aid': ['Find legal help', 'Buscar ayuda legal', '寻找法律帮助'],
+  '/support': ['Life and family support', 'Apoyo para la vida y la familia', '生活与家庭支持'],
+  '/support/employment': ['Employment support', 'Apoyo laboral', '就业支持'],
+  '/support/finances': ['Financial support', 'Apoyo financiero', '财务支持'],
+  '/support/court-logistics': ['Court logistics', 'Logística del tribunal', '出庭安排'],
+  '/support/mental-health': ['Mental health support', 'Apoyo para la salud mental', '心理健康支持'],
+  '/support/transportation': ['Transportation support', 'Apoyo de transporte', '交通支持'],
+  '/support/childcare': ['Childcare support', 'Apoyo para el cuidado infantil', '儿童照护支持'],
+  '/support/housing': ['Housing support', 'Apoyo de vivienda', '住房支持'],
+  '/support/family-care': ['Family and dependent care', 'Cuidado de familiares y dependientes', '家庭与受抚养人照护'],
+  '/support/reputation': ['Reputation and records', 'Reputación y antecedentes', '声誉与记录'],
+  '/support/reputation/eligibility': ['Record clearance screener', 'Evaluación de eliminación de antecedentes', '记录清除筛查'],
+  '/support/reentry': ['Reentry resources', 'Recursos de reintegración', '重返社会资源'],
+  '/support/personal-health': ['Personal health support', 'Apoyo para la salud personal', '个人健康支持'],
+  '/support/court-logistics/intake-form': ['Public defender intake form', 'Formulario de admisión del defensor público', '公设辩护人接待表'],
+  '/support/court-logistics/court-date-guide': ['Court date guide', 'Guía de fechas de audiencia', '出庭日期指南'],
+  '/support/court-logistics/bail-preparation': ['Bail hearing preparation', 'Preparación para la audiencia de fianza', '保释听证会准备'],
+  '/document-summarizer': ['Document summarizer', 'Resumen de documentos', '文件摘要工具'],
+  '/letter-generator': ['Letter generator', 'Generador de cartas', '信函生成工具'],
+  '/attorney': ['Attorney workspace', 'Espacio de trabajo para abogados', '律师工作区'],
+  '/attorney/verify': ['Attorney verification', 'Verificación de abogados', '律师验证'],
+  '/attorney/documents': ['Attorney document catalog', 'Catálogo de documentos para abogados', '律师文件目录'],
+  '/attorney/playbooks': ['Attorney playbook catalog', 'Catálogo de guías para abogados', '律师指南目录'],
+  '/api-docs': ['Developer API reference', 'Referencia de API para desarrolladores', '开发者 API 参考'],
+  '/widgets': ['Embeddable widgets', 'Widgets integrables', '可嵌入组件'],
+  '/tech-docs': ['Technical documentation', 'Documentación técnica', '技术文档'],
+  '/data-sources': ['Data sources', 'Fuentes de datos', '数据来源'],
+  '/embed/search': ['Embedded legal search', 'Búsqueda legal integrada', '嵌入式法律搜索'],
+  '/embed/rights': ['Embedded rights information', 'Información de derechos integrada', '嵌入式权利信息'],
+  '/embed/glossary': ['Embedded legal glossary', 'Glosario legal integrado', '嵌入式法律术语表'],
+  '/admin/citation-review': ['Citation review', 'Revisión de citas', '引文审核'],
+  '/admin/attorney-review': ['Attorney review', 'Revisión de abogados', '律师审核'],
+  '/admin/provider-metrics': ['Provider metrics', 'Métricas del proveedor', '服务提供商指标'],
+  '/admin/texas-source-review': ['Texas source review', 'Revisión de fuentes de Texas', '得克萨斯州来源审核'],
+};
+
+export const titleAliases: Record<string, string> = {
+  '/process': '/case-timeline', '/quick-reference': '/rights-info', '/search-seizure': '/rights-info',
+  '/collateral-consequences-screener': '/collateral-consequences', '/resources': '/legal-aid', '/terms': '/disclaimers',
+};
+
+export function getPageTitle(location: string, language: string): string {
+  const rawPath = location.split(/[?#]/, 1)[0].toLowerCase();
+  const path = rawPath.length > 1 ? rawPath.replace(/\/$/, '') : rawPath;
+  let title = pageTitles[titleAliases[path] ?? path];
+  if (/^\/attorney\/documents\/[^/]+$/.test(path)) title = ['Document builder', 'Herramienta de documentos', '文件编写工具'];
+  if (/^\/attorney\/playbooks\/[^/]+$/.test(path)) title = ['Attorney playbook', 'Guía para abogados', '律师指南'];
+  title ??= ['Page not found', 'Página no encontrada', '未找到页面'];
+  const index = language.toLowerCase().startsWith('es') ? 1 : language.toLowerCase().startsWith('zh') ? 2 : 0;
+  return `${title[index]} | OpenDefender`;
+}

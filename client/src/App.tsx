@@ -13,6 +13,7 @@ import { ChatProvider } from "@/contexts/chat-context";
 import { AttorneyProvider } from "@/contexts/attorney-context";
 import { ChatLauncher } from "@/components/chat/chat-launcher";
 import { KeyboardShortcutsDialog } from "@/components/ui/keyboard-shortcuts-dialog";
+import { PageTitle } from "@/components/navigation/page-title";
 import { MobileBottomNav } from "@/components/navigation/mobile-bottom-nav";
 import { useKeyboardShortcuts } from "@/hooks/use-keyboard-shortcuts";
 import { Loader2, X } from "lucide-react";
@@ -312,6 +313,7 @@ function App() {
           <ChatProvider>
             <AttorneyProvider>
               <TooltipProvider>
+                <PageTitle />
                 <Toaster />
                 <SkipNavigation />
                 <BetaBanner />

@@ -938,3 +938,11 @@ The cross-page audit found low-contrast statute error text in dark mode. Page-lo
 Only successful, structurally valid collections can render an empty result. The localized empty state explains that no matches here does not establish that no relevant law exists, and offers a clear-search action that restores input focus. Search status, result counts, state selection and citation entry feedback now have English, Spanish and Simplified Chinese labels. The provider integration, API routes and legal data are unchanged.
 
 The release-listed recovery spec covers collection failures and retries, malformed responses, empty/clear transitions, selected-state retention, repeated citation requests, preserved reader content, mobile bounds and measured alert contrast in both themes. Provider responses in these checks are mocked; this is not a new live OpenLaws validation or a production deployment.
+
+### Localized browser page titles (December 7, 2026)
+
+The cross-page audit found that every route retained the same generic document title. Fixed English, Spanish and Simplified Chinese page names now identify the current page in browser tabs and history. A shared title component responds to route and language changes outside the lazy-loaded page content. Legacy routes use their destination names, dynamic attorney tools use generic tool names, and unknown paths receive a localized not-found title.
+
+Titles come exclusively from the fixed route-label registry. They never derive from rendered headings, questionnaire answers, document text, names, search terms, URL query strings/fragments or dynamic IDs. The static HTML title remains the pre-JavaScript fallback; this is not server-rendered metadata or an SEO change. Existing popup print titles are untouched.
+
+A route-coverage test requires a title for every registered static route and rejects stale entries. Browser checks cover direct loads, internal links, back/forward navigation, redirects, language changes at desktop/mobile widths, print-media stability and exclusion of sample private input from the title. The new browser spec is release-listed. No body copy, navigation destinations, provider, storage or production changes.
