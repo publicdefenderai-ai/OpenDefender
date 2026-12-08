@@ -1,3 +1,4 @@
+import { isHeldTexasBaseline } from "./texas-baseline-hold";
 import { texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedById, texasReviewedRecords, texasReviewedCitation, texasReviewedUrl } from "./texas-reviewed";
 import { FLORIDA_LEGACY_REMAINING } from "./florida-legacy-remaining";
 import { FLORIDA_LEGACY_SEXUAL } from "./florida-legacy-sexual";
@@ -3817,6 +3818,7 @@ export function getChargeExplanation(
   language?: string,
   canonicalChargeId?: string,
 ): ChargeExplanationWithJurisdiction | null {
+  if (isHeldTexasBaseline({id:canonicalChargeId,name:chargeName},jurisdiction)) return null;
   if (canonicalChargeId && texasHeldDeliveryIds.has(canonicalChargeId)) return null;
   if (canonicalChargeId === texasHeldThreatId || canonicalChargeId === texasHeldOfficerId || texasHeldFraudIds.has(canonicalChargeId ?? "") || canonicalChargeId === texasHeldRoadId || canonicalChargeId === texasHeldCarryId || canonicalChargeId === texasHeldTheftId) return null;
   const reviewed = jurisdiction?.toUpperCase() === "TX"

@@ -1,3 +1,4 @@
+import {restoreTexasBaselineHistory} from "./fixtures/texas-baseline-history";
 import {it,expect} from "vitest";
 import {createHash} from "node:crypto";
 import {readFileSync} from "node:fs";
@@ -23,12 +24,12 @@ it('replays every method and grade, rejects changed evidence and requires exact 
  expect(r.conduct+r.penalty).not.toContain('—');
  }
 });
-it('preserves all 900 prior records, metadata and 79 holds exactly',()=>{
+it('preserves all 900 prior records, metadata through the historical hold projection',()=>{
  const m=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'))) as any;
  const prior={...m,source:"Texas Legislative Council TCSS static HTML (tcss.legis.texas.gov/resources)",catalogRecords:m.catalogRecords.slice(0,900)};
  expect(prior.catalogRecords).toHaveLength(900);expect(new Set(prior.catalogRecords.map((r:any)=>r.chargeId)).size).toBe(900);
- expect(hash(JSON.stringify(prior))).toBe('b48bc68f83509ce71ba6724d33b44c86e89613bd133f928d965587abb1bc40fe');
- const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(79);
+ expect(hash(JSON.stringify(restoreTexasBaselineHistory(prior)))).toBe('b48bc68f83509ce71ba6724d33b44c86e89613bd133f928d965587abb1bc40fe');
+ const seed=buildTexasSourceDatabaseSeed(loadTexasAuthorityManifest());expect(seed.selectableChargeIds).toEqual(expect.arrayContaining(rows.map(r=>r.id)));expect(m.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('independently checks every grade and enhancement boundary',()=>{
  expect(rows).toHaveLength(25);expect(rows.filter(r=>r.category==='misdemeanor')).toHaveLength(9);

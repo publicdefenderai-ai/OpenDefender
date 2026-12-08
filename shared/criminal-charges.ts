@@ -1,3 +1,4 @@
+import { TEXAS_BASELINE_HOLD_IDS } from "./texas-baseline-hold";
 import { NEW_YORK_PLACEHOLDER_HOLD_IDS } from './new-york-placeholder-hold';
 import { texasHeldHinderingId, texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedRecords } from "./texas-reviewed";
 import { texasDwiRecords } from "./texas-dwi";
@@ -94673,7 +94674,7 @@ export function normalizeChargeId(id: string): string {
 }
 
 export function isChargeIdRequiringReselection(id: string): boolean {
-  return NY_CHARGE_IDS_REQUIRING_RESELECTION.has(id) ||
+  return TEXAS_BASELINE_HOLD_IDS.has(id) || NY_CHARGE_IDS_REQUIRING_RESELECTION.has(id) ||
     OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(id) ||
     getCaliforniaLegacyDisposition(id)?.disposition === 'reselection-required';
 }
@@ -94930,7 +94931,7 @@ function withAuthorityDisplayName(charge: CriminalCharge): CriminalCharge {
 export function getChargeById(id: string): CriminalCharge | undefined {
   const normalizedId = normalizeChargeId(id);
   if (
-    normalizedId === texasHeldHinderingId || normalizedId === texasHeldDisorderlyId || normalizedId === texasHeldThreatId || normalizedId === texasHeldOfficerId || texasHeldFraudIds.has(normalizedId) || normalizedId === texasHeldRoadId || texasHeldDeliveryIds.has(normalizedId) || normalizedId === texasHeldCarryId || normalizedId === texasHeldTheftId ||
+    TEXAS_BASELINE_HOLD_IDS.has(normalizedId) || normalizedId === texasHeldHinderingId || normalizedId === texasHeldDisorderlyId || normalizedId === texasHeldThreatId || normalizedId === texasHeldOfficerId || texasHeldFraudIds.has(normalizedId) || normalizedId === texasHeldRoadId || texasHeldDeliveryIds.has(normalizedId) || normalizedId === texasHeldCarryId || normalizedId === texasHeldTheftId ||
     NY_CHARGE_IDS_REQUIRING_RESELECTION.has(normalizedId) ||
     OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(normalizedId)
   ) return undefined;
@@ -94997,6 +94998,7 @@ export function getChargesByJurisdiction(jurisdiction: string): CriminalCharge[]
   const normalizedJurisdiction = jurisdiction.toUpperCase().trim();
   const charges = criminalCharges.filter(charge =>
     charge.jurisdiction === normalizedJurisdiction &&
+    !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
     charge.id !== "tx-check-fraud" &&
     !(normalizedJurisdiction === 'NY' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id)) &&
     !(normalizedJurisdiction === 'OH' && OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(charge.id)),
@@ -95020,7 +95022,8 @@ export function getSelectableCharges(): CriminalCharge[] {
   return [
     ...criminalCharges.filter((charge) =>
       charge.jurisdiction !== 'CA' &&
-      charge.id !== "tx-check-fraud" &&
+      !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
+    charge.id !== "tx-check-fraud" &&
       !(charge.jurisdiction === 'NY' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id)) &&
       !(charge.jurisdiction === 'OH' && OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(charge.id)),
     ).map(withAuthorityDisplayName),

@@ -1,3 +1,4 @@
+import { TEXAS_BASELINE_HOLD_IDS } from "@shared/texas-baseline-hold";
 import { texasEnactmentReader } from "../../shared/texas-enactment-identity";
 import { authoritySnapshotScope, authoritySourceScope, isTexasFederalBinding } from "../data/texas-incorporated-scope";
 import { texasReviewedSourceKey, texasIncorporatedCitation } from "../../shared/texas-incorporated-sources";
@@ -284,6 +285,7 @@ export async function getCurrentAuthoritySelectableChargeIds(
       ? metadata.selectableChargeIds.filter((value): value is string => typeof value === "string")
       : [],
   );
+  if (jurisdiction === "TX") for (const id of TEXAS_BASELINE_HOLD_IDS) selectable.delete(id);
   if (jurisdiction === "OH") {
     for (const id of selectable) {
       if (!isReviewedOhioChargeId(id)) selectable.delete(id);

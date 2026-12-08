@@ -1,3 +1,4 @@
+import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../../locales/guidance-reader";
 import React from "react";
@@ -231,6 +232,9 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
  */
 export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetails, ohioVerified = false }: { guidance: GuidanceViewModel; language?: string; chargeDetails?: React.ReactNode; ohioVerified?: boolean }) {
   const guidance = normalizeGuidance(raw);
+  if (hasHeldTexasBaseline(guidance)) {
+    return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{texasBaselineNotice(language)}</p></article>;
+  }
   if (hasHeldNewYorkPlaceholder(guidance)) {
     return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{newYorkPlaceholderNotice(language)}</p></article>;
   }

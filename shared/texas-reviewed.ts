@@ -1,3 +1,4 @@
+import { isHeldTexasBaseline } from "./texas-baseline-hold";
 import credentialFraud from "./texas-credential-fraud.json";
 import counterfeitObjects from "./texas-counterfeit-objects.json";
 import fraudInstruments from "./texas-fraud-instruments.json";
@@ -217,6 +218,6 @@ export function isTexasAmbiguousHindering(charge: TexasSavedSelection, jurisdict
 }
 
 export function needsTexasChargeReselection(charge: TexasSavedSelection, jurisdiction?: string) {
-  return isTexasAmbiguousHindering(charge, jurisdiction) || isTexasAmbiguousDisorderly(charge, jurisdiction) || isTexasAmbiguousThreat(charge, jurisdiction) || isTexasAmbiguousOfficerAssault(charge, jurisdiction) || isTexasAmbiguousFraud(charge, jurisdiction) || isTexasAmbiguousCollision(charge, jurisdiction) || isTexasAmbiguousDelivery(charge, jurisdiction) || isTexasHeldTheftSelection(charge, jurisdiction) || isTexasHeldCarrySelection(charge, jurisdiction) ||
+  return isHeldTexasBaseline(charge, jurisdiction) || isTexasAmbiguousHindering(charge, jurisdiction) || isTexasAmbiguousDisorderly(charge, jurisdiction) || isTexasAmbiguousThreat(charge, jurisdiction) || isTexasAmbiguousOfficerAssault(charge, jurisdiction) || isTexasAmbiguousFraud(charge, jurisdiction) || isTexasAmbiguousCollision(charge, jurisdiction) || isTexasAmbiguousDelivery(charge, jurisdiction) || isTexasHeldTheftSelection(charge, jurisdiction) || isTexasHeldCarrySelection(charge, jurisdiction) ||
     isTexasAmbiguousVehicleBurglary(charge, jurisdiction);
 }
