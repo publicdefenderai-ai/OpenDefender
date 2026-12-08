@@ -80,3 +80,6 @@ export const DATA_SOURCE_CONFIDENCE: Record<DataSourceId, SourceConfidence> = {
 };
 // Contextual publisher links are separate from the underlying legal-data inventory.
 export { CONTEXTUAL_RESOURCE_LINKS } from "./contextual-resource-links";
+
+// Local service and court-access navigation, separate from legal-data sources.
+export { STATE_RESOURCE_LINKS } from "./state-resource-links";

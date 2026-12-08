@@ -1192,7 +1192,7 @@ export default {
         },
         "q5": {
           "question": "What if I need an interpreter?",
-          "answer": "Courts provide free interpreters for those who need them. Request an interpreter in advance by contacting the court clerk. You have a right to understand all proceedings in your case."
+          "answer": "In criminal cases, courts generally provide interpreters at no cost to people who need them; rules for other proceedings vary. The court clerk or language-access office can explain interpreter requests and timing. Availability and procedures depend on the court system and proceeding. The language-assistance section on this page includes contacts and request resources."
         }
       },
       "tips": {

@@ -1,3 +1,4 @@
+import { StateReentryResources, useStateResourcesCopy } from "@/components/resources/state-resources";
 import { ContextualResource } from '@/components/resources/contextual-resource';
 import { NrrcResources } from "@/components/nrrc-resources";
 import { useTranslation } from "react-i18next";
@@ -131,6 +132,7 @@ function CustomSections() {
 }
 
 export default function ReentrySupport() {
+  const { copy: resourceCopy } = useStateResourcesCopy();
   const { t, i18n } = useTranslation();
   const lang = i18n.resolvedLanguage ?? i18n.language;
   const copy = lang.startsWith("es") ? reentryDesignCopy.es : lang.startsWith("zh") ? reentryDesignCopy.zh : reentryDesignCopy.en;
@@ -265,6 +267,8 @@ export default function ReentrySupport() {
       overview={t("support.reentry.overview")}
       startHereItems={startHereItems}
       externalResources={externalResources}
+      externalResourcesTitle={resourceCopy.national}
+      afterExternalResources={<StateReentryResources />}
       faqs={faqs}
       customSections={<><CustomSections /><NrrcResources ids={["home", "consequences", "housing"]} /></>}
       relatedLinks={[
