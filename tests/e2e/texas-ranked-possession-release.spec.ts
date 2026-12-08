@@ -498,3 +498,14 @@ test('academic and military credential scopes preserve distinct uses and grade l
 
 
 test('reviewed homicide replacements preserve separate grades without reviving historical identities',async({request})=>{const charges=await allTexasCharges(request),rows=JSON.parse(readFileSync('shared/texas-homicide-replacements.json','utf8'));expect(rows).toHaveLength(3);for(const r of rows)expect(charges.find(c=>c.id===r.id)).toMatchObject({id:r.id,name:r.name,code:r.code,description:r.conduct,maxPenalty:r.penalty,category:r.category});for(const id of ['tx-involuntary-manslaughter','tx-criminally-negligent-homicide'])expect(charges.some(c=>c.id===id)).toBe(false);expect(charges.find(c=>c.id==='tx-pc-19-04-critical-infrastructure-death').description).toContain('extended power outage');expect(charges.find(c=>c.id==='tx-pc-19-05-criminal-negligence-death').maxPenalty).toContain('180 days–2 years');});
+
+
+test('critical-infrastructure homicide returns the general consent limits and applicable enhancement', async ({ request }) => {
+ const row = (await allTexasCharges(request)).find(charge => charge.id === 'tx-pc-19-04-critical-infrastructure-death');
+ expect(row).toBeDefined();
+ expect(row.description).toContain('the actor knows lacks legal authority to act for the owner');
+ expect(row.description).toContain('the actor knows cannot make reasonable decisions because of youth, mental disease or defect, or intoxication');
+ expect(row.description).not.toMatch(/advanced.age/i);
+ expect(row.maxPenalty).not.toContain('raise second-degree punishment to first degree');
+ expect(row.maxPenalty).toContain('a first-degree offense with a qualifying prior has a 15-year minimum');
+});

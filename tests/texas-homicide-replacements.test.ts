@@ -27,3 +27,31 @@ it('pins actual enactment transition and limited official majority holding',()=>
  expect(bills[0].spans.find(s=>s.section==='3')?.text).toContain('any element');expect(bills[0].spans.find(s=>s.section==='4')?.text).toContain('September 1, 2023');
  expect(context).toHaveLength(1);expect(hash(context[0].text)).toBe(context[0].textSha256);expect(context[0].text).toContain('unanimous Court');expect(context[0].text).toContain('Publish');expect(context[0].scope).toContain('not a categorical exemption');
 });
+
+it('uses the general effective-consent definition and only applicable first-degree enhancement text', () => {
+ const row = rows.find(r => r.id === 'tx-pc-19-04-critical-infrastructure-death')!;
+ expect(row.references).toContainEqual({code:'PE',section:'1.07',subdivision:'(a)(19)',supportRole:'grading'});
+ const source = evidence['PE:1.07'].text;
+ const definition = source.slice(source.indexOf('(19) "Effective consent"'), source.indexOf('(20)', source.indexOf('(19) "Effective consent"')));
+ for (const clause of [
+  '(A) induced by force, threat, or fraud',
+  '(B) given by a person the actor knows is not legally authorized to act for the owner',
+  '(C) given by a person who by reason of youth, mental disease or defect, or intoxication is known by the actor to be unable to make reasonable decisions',
+  '(D) given solely to detect the commission of an offense',
+ ]) expect(definition).toContain(clause);
+ expect(definition).not.toMatch(/advanced.age/i);
+ for (const language of ['en','es','zh']) {
+  const explanation = getChargeExplanation(row.name, 'TX', language, row.id)!;
+  for (const phrase of [
+   'consent by a person legally authorized to act for the owner',
+   'induced by force, threat or fraud',
+   'the actor knows lacks legal authority to act for the owner',
+   'the actor knows cannot make reasonable decisions because of youth, mental disease or defect, or intoxication',
+   'given solely to detect an offense',
+  ]) expect(explanation.plainSummary).toContain(phrase);
+  expect(explanation.plainSummary).not.toMatch(/advanced.age/i);
+  expect(explanation.degreeContext).not.toContain('raise second-degree punishment to first degree');
+  expect(explanation.degreeContext).toContain('a first-degree offense with a qualifying prior has a 15-year minimum');
+ }
+ expect(rows[0].penalty).toContain('raise second-degree punishment to first degree');
+});
