@@ -95,9 +95,15 @@ export async function observe(source, transport, {apiKey, previous}={}) {
       const index=await transport.get(OLRC_CURRENT_RELEASE_URL);
       const release=extractOlrcReleaseEvidence(index.text,new Date(index.retrievedAt));
       const ref={code:source.code,section:source.section};
-      const observedUrl=texasIncorporatedFetchUrl(ref,release,new Date());
+      const observedUrl=texasIncorporatedFetchUrl(ref,release,new Date(index.retrievedAt));
       raw=await transport.get(observedUrl);
-      const current=extractTexasIncorporatedDocument(raw.text,ref,new Date(raw.retrievedAt),release);
+      // The authority validator requires an index observation at or after document
+      // acquisition. Keep real timestamps and fetch a new index, rather than
+      // relabelling the earlier observation or weakening that requirement.
+      const after=await transport.get(OLRC_CURRENT_RELEASE_URL,{refresh:true});
+      const confirmed=extractOlrcReleaseEvidence(after.text,new Date(after.retrievedAt));
+      if(confirmed.textSha256!==release.textSha256)throw new CollectionError('federal_release_changed_during_acquisition');
+      const current=extractTexasIncorporatedDocument(raw.text,ref,new Date(raw.retrievedAt),confirmed);
       result=compareText(source,{text:current.text,title:current.title,publisherCurrentThrough:current.incorporatedEvidence.currentThrough});
       result.observedUrl=observedUrl;
       result.releaseFingerprint=release.textSha256;
