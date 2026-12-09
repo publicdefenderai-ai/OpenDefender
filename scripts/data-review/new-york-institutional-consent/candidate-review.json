@@ -158,9 +158,226 @@
       "text": "4. In any prosecution under this article in which the victim's lack of\nconsent is based solely on his or her incapacity to consent because he\nor she was less than seventeen years old, mentally disabled, a client or\npatient and the actor is a health care provider, detained or otherwise\nin custody of law enforcement under the circumstances described in\nparagraph (j) of subdivision three of section 130.05 of this article, or\ncommitted to the care and custody or supervision of the state department\nof corrections and community supervision or a hospital and the actor is\nan employee, it shall be a defense that the defendant was married to the\nvictim as defined in subdivision four of section 130.00 of this article."
     },
     "remainingPrerequisites": [
-      "Earlier e/f/g initial and intervening ground chronologies remain held",
+      "The earlier-history packet separately supplies g initial and e/f/g 2000-forward chains; e/f initial 1996 enactment remains held",
       "Historical pre-September-2024 contact definitions are not converted into current mappings",
       "Actual institutional/actor/notice/marriage facts, complete judicial evidence, API comparison, consequence application, translation and product integration remain required"
+    ]
+  },
+  "earlierInstitutionalHistory": {
+    "status": "chronology_research_no_runtime_or_activation",
+    "counts": {
+      "existingApplications": 9,
+      "newMappings": 0,
+      "newStatutorySources": 0,
+      "newEnactments": 5,
+      "publishedChoices": 0
+    },
+    "grounds": {
+      "e": {
+        "status": "2000_forward_chain_supplied_1996_initial_enactment_still_held",
+        "effectiveDate": null,
+        "latestRetainedGroundAmendment": "2021-08-02",
+        "evidenceKeys": [
+          "ny:enactment:2000:1",
+          "ny:enactment:2007:335",
+          "ny:enactment:2011:62:C:B",
+          "ny:enactment:2011:205",
+          "ny:enactment:2021:322"
+        ],
+        "currentGround": {
+          "role": "current_e_ground",
+          "sourceKey": "ny:PEN:130.05",
+          "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+          "start": 1336,
+          "end": 3356,
+          "text": "(e) committed to the care and custody or supervision of the state\ndepartment of corrections and community supervision or a hospital, as\nsuch term is defined in subdivision two of section four hundred of the\ncorrection law, and the actor is an employee who knows or reasonably\nshould know that such person is committed to the care and custody or\nsupervision of such department or hospital. For purposes of this\nparagraph, \"employee\" means (i) an employee of the state department of\ncorrections and community supervision who, as part of his or her\nemployment, performs duties: (A) in a state correctional facility in\nwhich the victim is confined at the time of the offense consisting of\nproviding custody, medical or mental health services, counseling\nservices, educational programs, vocational training, institutional\nparole services or direct supervision to incarcerated individuals; or\n\n(B) of supervising persons released on community supervision and\nsupervises the victim at the time of the offense or has supervised the\nvictim and the victim is still under community supervision at the time\nof the offense; or\n\n(ii) an employee of the office of mental health who, as part of his or\nher employment, performs duties in a state correctional facility or\nhospital, as such term is defined in subdivision two of section four\nhundred of the correction law in which the incarcerated individual is\nconfined at the time of the offense, consisting of providing custody,\nmedical or mental health services, or direct supervision to such\nincarcerated individuals; or\n\n(iii) a person, including a volunteer, providing direct services to\nincarcerated individuals in a state correctional facility in which the\nvictim is confined at the time of the offense pursuant to a contractual\narrangement with the state department of corrections and community\nsupervision or, in the case of a volunteer, a written agreement with\nsuch department, provided that the person received written notice\nconcerning the provisions of this paragraph; or\n\n"
+        },
+        "qualification": "The 2000 reenactment, November 1, 2007 provider expansion, March 31, 2011 merger amendment, and August 2, 2021 terminology amendment are supplied. Initial 1996 chapter 266 text and commencement remain unretained; no initial date is inferred. November 1, 2011 added community supervision and changed employee duties and ordinary marriage-defense treatment; those rules are not backdated."
+      },
+      "f": {
+        "status": "2000_forward_chain_supplied_1996_initial_enactment_still_held",
+        "effectiveDate": null,
+        "latestRetainedGroundAmendment": "2021-08-02",
+        "evidenceKeys": [
+          "ny:enactment:2000:1",
+          "ny:enactment:2007:335",
+          "ny:enactment:2011:62:C:B",
+          "ny:enactment:2021:322"
+        ],
+        "currentGround": {
+          "role": "current_f_ground",
+          "sourceKey": "ny:PEN:130.05",
+          "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+          "start": 3356,
+          "end": 4657,
+          "text": "(f) committed to the care and custody of a local correctional\nfacility, as such term is defined in subdivision two of section forty of\nthe correction law, and the actor is an employee, not married to such\nperson, who knows or reasonably should know that such person is\ncommitted to the care and custody of such facility. For purposes of this\nparagraph, \"employee\" means an employee of the local correctional\nfacility where the person is committed who performs professional duties\nconsisting of providing custody, medical or mental health services,\ncounseling services, educational services, or vocational training for\nincarcerated individuals. For purposes of this paragraph, \"employee\"\nshall also mean a person, including a volunteer or a government employee\nof the state department of corrections and community supervision or a\nlocal health, education or probation agency, providing direct services\nto incarcerated individuals in the local correctional facility in which\nthe victim is confined at the time of the offense pursuant to a\ncontractual arrangement with the local correctional department or, in\nthe case of such a volunteer or government employee, a written agreement\nwith such department, provided that such person received written notice\nconcerning the provisions of this paragraph; or\n\n"
+        },
+        "qualification": "The 2000 reenactment, November 1, 2007 provider expansion, March 31, 2011 merger amendment, and August 2, 2021 terminology amendment are supplied. Initial 1996 chapter 266 text and commencement remain unretained; no initial date is inferred."
+      },
+      "g": {
+        "status": "initial_and_current_ground_chain_supplied_application_and_publication_still_blocked",
+        "effectiveDate": "2001-02-01",
+        "latestRetainedGroundAmendment": "2011-11-01",
+        "evidenceKeys": [
+          "ny:enactment:2000:1",
+          "ny:enactment:2011:205"
+        ],
+        "currentGround": {
+          "role": "current_g_ground",
+          "sourceKey": "ny:PEN:130.05",
+          "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+          "start": 4657,
+          "end": 5507,
+          "text": "(g) committed to or placed with the office of children and family\nservices and in residential care, and the actor is an employee, not\nmarried to such person, who knows or reasonably should know that such\nperson is committed to or placed with such office of children and family\nservices and in residential care. For purposes of this paragraph,\n\"employee\" means an employee of the office of children and family\nservices or of a residential facility in which such person is committed\nto or placed at the time of the offense who, as part of his or her\nemployment, performs duties consisting of providing custody, medical or\nmental health services, counseling services, educational services,\nvocational training, or direct supervision to persons committed to or\nplaced in a residential facility operated by the office of children and\nfamily services; or\n\n"
+        },
+        "qualification": "OCFS residential incapacity began February 1, 2001. The November 1, 2011 amendment added the specified placement and employment-duty limits and direct supervision, while retaining nonmarriage. The 2011 ordinary marriage defense does not include this ground."
+      }
+    },
+    "evidence": [
+      {
+        "sourceKey": "ny:enactment:2000:1",
+        "bill": "1999-s8238",
+        "signedDate": "2000-10-19",
+        "effectiveDate": "2001-02-01",
+        "amendment": {
+          "role": "2000_ground_reenactment_and_OCFS_addition",
+          "sourceKey": "ny:enactment:2000:1",
+          "contentSha256": "30ba472aa233fe252e3bf665c05a16a74581df783be471809e4ea32655e557fb",
+          "start": 5756,
+          "end": 9811,
+          "text": "§  3.  Subdivision 3 of section 130.05 of the penal law, as amended by\n    25  chapter 266 of the laws of 1996, is amended to read as follows:\n    26    3. A person is deemed incapable of consent when he or she is:\n    27    (a) less than seventeen years old; or\n    28    (b) mentally [defective] disabled; or\n\n    29    (c) mentally incapacitated; or\n    30    (d) physically helpless; or\n    31    (e) committed to the care and  custody  of  the  state  department  of\n    32  correctional services or a hospital, as such term is defined in subdivi-\n    33  sion two of section four hundred of the correction law, and the actor is\n    34  an  employee, not married to such person, who knows or reasonably should\n    35  know that such person is committed to  the  care  and  custody  of  such\n    36  department or hospital. For purposes of this paragraph, \"employee\" means\n    37  (i)  an  employee  of  the state department of correctional services who\n    38  performs professional duties in a state correctional facility consisting\n    39  of providing custody, medical  or  mental  health  services,  counseling\n    40  services, educational programs, or vocational training for inmates;\n    41    (ii)  an  employee of the division of parole who performs professional\n\n    42  duties in a state correctional facility and who  provides  institutional\n    43  parole  services  pursuant  to  section  two hundred fifty-nine-e of the\n    44  executive law; or\n\n        S. 8238                             3                           A. 11538\n \n     1    (iii) an employee of the office of mental health who performs  profes-\n     2  sional duties in a state correctional facility or hospital, as such term\n     3  is  defined in subdivision two of section four hundred of the correction\n     4  law, consisting of  providing  custody,  or  medical  or  mental  health\n     5  services for such inmates; or\n     6    (f)  committed to the care and custody of a local correctional facili-\n     7  ty, as such term is defined in subdivision two of section forty  of  the\n     8  correction  law,  and  the  actor  is  an  employee, not married to such\n     9  person, who knows or reasonably should know that such person is  commit-\n\n    10  ted to the care and custody of such facility. For purposes of this para-\n    11  graph,  \"employee\"  means an employee of the local correctional facility\n    12  where the person is committed who performs professional duties  consist-\n    13  ing  of providing custody, medical or mental health services, counseling\n    14  services, educational services, or vocational training  for  inmates[.];\n    15  or\n    16    (g)  committed  to  or  placed  with the office of children and family\n    17  services and in residential care, and the  actor  is  an  employee,  not\n    18  married  to  such  person, who knows or reasonably should know that such\n    19  person is committed to or placed with such office of children and family\n    20  services and in  residential  care.  For  purposes  of  this  paragraph,\n\n    21  \"employee\"  means  an  employee  of  the  office  of children and family\n    22  services or of a residential facility who performs duties consisting  of\n    23  providing   custody,  medical  or  mental  health  services,  counseling\n    24  services, educational  services,  or  vocational  training  for  persons\n    25  committed  to  or placed with the office of children and family services\n    26  and in residential care; or\n    27    (h) a client or patient and the actor is a  health  care  provider  or\n    28  mental  health  care  provider  charged with rape in the third degree as\n    29  defined in section 130.25, sodomy in the  third  degree  as  defined  in\n    30  section  130.40, aggravated sexual abuse in the fourth degree as defined\n    31  in section 130.65-a, or sexual abuse in the third degree as  defined  in\n\n    32  section  130.55, and the act of sexual conduct occurs during a treatment\n    33  session, consultation, interview, or examination.\n    34    "
+        },
+        "commencement": {
+          "role": "2000_full_commencement",
+          "sourceKey": "ny:enactment:2000:1",
+          "contentSha256": "30ba472aa233fe252e3bf665c05a16a74581df783be471809e4ea32655e557fb",
+          "start": 81677,
+          "end": 82768,
+          "text": "§ 57. This act shall take effect February 1, 2001; provided that:\n    12    (a)  the  amendments  made  to  section  272  of the correction law by\n    13  section nine of this act shall not affect the expiration of such section\n    14  pursuant to chapter 79 of the laws of 1989 as amended and  shall  expire\n    15  and be deemed repealed therewith;\n    16    (b)  the  amendments made to paragraph (b) of subdivision 2 of section\n    17  168-p of the correction law by section 16 of this act  shall  expire  on\n    18  September  1,  2001 when upon such date such amendment shall be repealed\n\n    19  and said paragraph (b) shall be read as it existed in law  on  the  date\n    20  immediately the effective date of this act;\n    21    (c) subdivision 2-a of section 168-p of the correction law as added by\n    22  section  17 of this act shall expire and be deemed repealed on September\n    23  1, 2001; and\n    24    (d) provided further that any rules or regulations necessary  for  the\n    25  implementation of this act shall be promulgated on or before such effec-\n    26  tive date."
+        },
+        "signatureRowSha256": "250859221cad70c195f99dfab4a4cd0f5a916de7b4419f5fe919996d808d2082"
+      },
+      {
+        "sourceKey": "ny:enactment:2007:335",
+        "bill": "2007-s5012a",
+        "signedDate": "2007-07-18",
+        "effectiveDate": "2007-11-01",
+        "amendment": {
+          "role": "2007_provider_routes",
+          "sourceKey": "ny:enactment:2007:335",
+          "contentSha256": "2e276120a0916ded252fdd0ebc28359a2f9cf64e01a9cc92d2db7971f8e06dc4",
+          "start": 1215,
+          "end": 3779,
+          "text": "Section  1.  Paragraph  (e)  of subdivision 3 of section 130.05 of the\n     2  penal law is amended by adding  a  new  subparagraph  (iv)  to  read  as\n     3  follows:\n     4    (iv)  a  person,  including  a volunteer, providing direct services to\n     5  inmates in the state  correctional  facility  in  which  the  victim  is\n     6  confined  at  the time of the offense pursuant to a contractual arrange-\n\n     7  ment with the state department of correctional services or, in the  case\n     8  of  a volunteer, a written agreement with such department, provided that\n     9  the  person received written notice concerning the  provisions  of  this\n    10  paragraph; or\n    11    §  2.  Paragraph  (f)  of subdivision 3 of section 130.05 of the penal\n    12  law, as amended by chapter 1 of the laws of 2000, is amended to read  as\n    13  follows:\n    14    (f)  committed to the care and custody of a local correctional facili-\n    15  ty, as such term is defined in subdivision two of section forty  of  the\n    16  correction  law,  and  the  actor  is  an  employee, not married to such\n    17  person, who knows or reasonably should know that such person is  commit-\n    18  ted to the care and custody of such facility. For purposes of this para-\n    19  graph,  \"employee\"  means an employee of the local correctional facility\n\n    20  where the person is committed who performs professional duties  consist-\n \n         EXPLANATION--Matter in italics (underscored) is new; matter in brackets\n                              [ ] is old law to be omitted.\n                                                                   LBD11674-03-7\n\n        S. 5012--A                          2\n \n     1  ing  of providing custody, medical or mental health services, counseling\n     2  services, educational services, or vocational training for inmates.  For\n     3  purposes of this paragraph, \"employee\" shall also mean a person, includ-\n     4  ing a volunteer or a government employee of the state division of parole\n     5  or  a  local  health,  education  or  probation agency, providing direct\n     6  services to inmates in the local  correctional  facility  in  which  the\n\n     7  victim  is confined at the time of the offense pursuant to a contractual\n     8  arrangement with the local correctional department or, in  the  case  of\n     9  such  a  volunteer or government employee, a written agreement with such\n    10  department, provided that such person received written notice concerning\n    11  the provisions of this paragraph; or\n    12    "
+        },
+        "commencement": {
+          "role": "2007_commencement",
+          "sourceKey": "ny:enactment:2007:335",
+          "contentSha256": "2e276120a0916ded252fdd0ebc28359a2f9cf64e01a9cc92d2db7971f8e06dc4",
+          "start": 3779,
+          "end": 3907,
+          "text": "§ 3. This act shall take effect on the first of November next succeed-\n    13  ing the date on which it shall have become a law."
+        },
+        "signatureRowSha256": "d1e0f21617f582de051f4146376ba113eac495cf3f18c12ef478b7bbde93e966"
+      },
+      {
+        "sourceKey": "ny:enactment:2011:62:C:B",
+        "bill": "2011-s2812c",
+        "signedDate": "2011-03-31",
+        "effectiveDate": "2011-03-31",
+        "amendment": {
+          "role": "2011_merger_e_f",
+          "sourceKey": "ny:enactment:2011:62:C:B",
+          "contentSha256": "208dcdea6bc16e47d7c49341f6afaee73e66f609ce121ff22d66d69df2d98b15",
+          "start": 758209,
+          "end": 762227,
+          "text": "§ 127-q. Paragraphs (e) and (f) of subdivision 3 of section 130.05  of\n    53  the  penal  law,  paragraph  (e)  as amended by chapter 1 of the laws of\n    54  2000, subparagraph (iv) of paragraph (e) as added and paragraph  (f)  as\n    55  amended  by  chapter  335  of  the  laws of 2007, are amended to read as\n    56  follows:\n\n        S. 2812--C                         177                        A. 4012--C\n \n     1    (e) committed to the care and  custody  of  the  state  department  of\n     2  [correctional  services]  corrections  and  community  supervision  or a\n     3  hospital, as such term is defined in subdivision  two  of  section  four\n     4  hundred of the correction law, and the actor is an employee, not married\n     5  to  such person, who knows or reasonably should know that such person is\n     6  committed to the care and custody of such department  or  hospital.  For\n     7  purposes  of  this  paragraph,  \"employee\"  means (i) an employee of the\n     8  state department of [correctional services]  corrections  and  community\n     9  supervision who performs professional duties: (A) in a state correction-\n    10  al  facility  consisting  of providing custody, medical or mental health\n    11  services,  counseling  services,  educational  programs,  or  vocational\n    12  training for inmates; or\n    13    [(ii)  an employee of the division of parole who performs professional\n    14  duties] (B) in a state correctional facility and who  provides  institu-\n    15  tional  parole services [pursuant to section two hundred fifty-nine-e of\n    16  the executive law]; or\n    17    [(iii)] (ii) an employee of the office of mental health  who  performs\n    18  professional  duties  in  a  state correctional facility or hospital, as\n    19  such term is defined in subdivision two of section four hundred  of  the\n    20  correction  law,  consisting  of providing custody, or medical or mental\n    21  health services for such inmates; or\n    22    [(iv)]  (iii)  a  person,  including  a  volunteer,  providing  direct\n    23  services  to  inmates  in  the  state correctional facility in which the\n    24  victim is confined at the time of the offense pursuant to a  contractual\n    25  arrangement  with  the  state department of correctional services or, in\n    26  the case of a volunteer,  a  written  agreement  with  such  department,\n    27  provided   that  the  person  received  written  notice  concerning  the\n    28  provisions of this paragraph; or\n    29    (f) committed to the care and custody of a local correctional  facili-\n    30  ty,  as  such term is defined in subdivision two of section forty of the\n    31  correction law, and the actor  is  an  employee,  not  married  to  such\n    32  person,  who knows or reasonably should know that such person is commit-\n    33  ted to the care and custody of such facility. For purposes of this para-\n    34  graph, \"employee\" means an employee of the local  correctional  facility\n    35  where  the person is committed who performs professional duties consist-\n    36  ing of providing custody, medical or mental health services,  counseling\n    37  services,  educational services, or vocational training for inmates. For\n    38  purposes of this paragraph, \"employee\" shall also mean a person, includ-\n    39  ing a volunteer or a government  employee  of  the  state  [division  of\n    40  parole]  department  of corrections and community supervision or a local\n    41  health, education or probation  agency,  providing  direct  services  to\n    42  inmates  in  the  local  correctional  facility  in  which the victim is\n    43  confined at the time of the offense pursuant to a  contractual  arrange-\n    44  ment  with  the  local correctional department or, in the case of such a\n    45  volunteer or government employee, a written agreement with such  depart-\n    46  ment,  provided  that such person received written notice concerning the\n    47  provisions of this paragraph; or\n    48    "
+        },
+        "commencement": {
+          "role": "subpart_B_full_34_exceptions",
+          "sourceKey": "ny:enactment:2011:62:C:B",
+          "contentSha256": "208dcdea6bc16e47d7c49341f6afaee73e66f609ce121ff22d66d69df2d98b15",
+          "start": 872693,
+          "end": 883664,
+          "text": "§ 174. This act shall take effect immediately, provided that:\n     5    1.  the  amendments  to  section  72-a  of  the correction law made by\n     6  section seven of this act  shall  not  affect  the  expiration  of  such\n     7  section and shall expire and be deemed repealed therewith;\n     8    2.  the amendments to section 91 of the correction law made by section\n     9  ten of this act shall take effect on the same date as the  reversion  of\n    10  such  section  as  provided  in section 8 of part H of chapter 56 of the\n    11  laws of 2009, as amended;\n    12    3. the amendments to section 92 of the correction law made by  section\n    13  eleven  of  this act shall take effect on the same date as the reversion\n    14  of such section as provided in section 8 of part H of chapter 56 of  the\n    15  laws of 2009, as amended;\n    16    4.  the  amendments  to  section  140-a  of the correction law made by\n    17  section sixteen of this act shall not affect the repeal of such  section\n    18  and shall be deemed repealed therewith;\n    19    5. the amendments to section 803 of the correction law made by section\n    20  thirty-seven  of  this  act  shall  be subject to the expiration of such\n    21  section and shall expire and be deemed repealed therewith;\n    22    6. the amendments to section 803 of the correction law made by section\n    23  thirty-eight of this act shall take effect  on  the  same  date  as  the\n    24  reversion  of such section as provided in section 74 of chapter 3 of the\n    25  laws of 1995, as amended;\n    26    7. the amendments to section 806 of the correction law made by section\n    27  forty of this act shall not affect the repeal of such section and  shall\n    28  expire and be deemed repealed therewith;\n    29    8.  the  amendments  to subdivision 1 of section 851 of the correction\n    30  law made by section forty-one of this act shall be subject to the  expi-\n    31  ration  and reversion of such subdivision pursuant to section 5 of chap-\n    32  ter 554 of the laws of  1986,  as  amended,  when  upon  such  date  the\n    33  provisions of section forty-one-a of this act shall take effect;\n    34    9.  the  amendments  to subdivision 1 of section 851 of the correction\n    35  law made by section forty-one-a of this act  shall  be  subject  to  the\n    36  expiration  and  reversion of such subdivision pursuant to section 10 of\n    37  chapter 339 of the laws of 1972, as amended, when  upon  such  date  the\n    38  provisions of section forty-one-b of this act shall take effect;\n    39    10.  the  amendments  to  the  closing  paragraph  of subdivision 2 of\n    40  section 851 of the correction law made by section forty-two of this  act\n    41  shall  be  subject  to  the expiration and reversion of such subdivision\n    42  pursuant to section 46 of chapter 60 of the laws of  1994,  as  amended,\n    43  when  upon  such  date the provisions of section forty-three of this act\n    44  shall take effect;\n    45    10-a. the amendments to subdivision 5 of section 851 of the correction\n    46  law made by section forty-three-a of this act shall take effect upon the\n    47  expirations of section 42 of chapter 60 of the laws of 1994, section  10\n    48  of  chapter 339 of the laws of 1972 and section 3 of chapter 554 of laws\n    49  of 1986;\n    50    11. the amendments to subdivision 5 of section 852 of  the  correction\n    51  law  made by section forty-four of this act shall not affect the expira-\n    52  tion and reversion of such  section  and  shall  expire  and  be  deemed\n    53  repealed therewith;\n    54    12.  the  amendments to subdivision 2 of section 852 of the correction\n    55  law made by section forty-five of this act shall take effect on the same\n\n        S. 2812--C                         204                        A. 4012--C\n \n     1  date as the reversion of such section as provided in section 10 of chap-\n     2  ter 339 of the laws of 1972, as amended;\n     3    13.  the  amendments to subdivision 2 of section 856 of the correction\n     4  law made by section forty-six of this act shall take effect on the  same\n     5  date  as the reversion of section 856 as provided in section 10 of chap-\n     6  ter 339 of the laws of 1972, as amended;\n     7    14. the amendments to subdivision 6 of section 855 of  the  correction\n     8  law  made  by  section  forty-seven  of this act shall be subject to the\n     9  expiration and reversion of such section pursuant to section 10 of chap-\n    10  ter 339 of the laws of  1972,  as  amended,  when  upon  such  date  the\n    11  provisions of section forty-eight of this act shall take effect;\n    12    15.  the  amendments  to  subdivision (f) of section 1101 of the civil\n    13  practice law and rules made by section fifty-one of this act  shall  not\n    14  affect the expiration and reversion of such subdivision and shall expire\n    15  and be deemed repealed therewith;\n    16    16. the amendments to subdivisions 2 and 4 of section 209 of the civil\n    17  service  law made by section sixty-four of this act shall not affect the\n    18  expiration of such subdivisions and shall expire and be deemed  repealed\n    19  therewith;\n    20    17.  the  amendments  to  subdivision  9 of section 10 of the court of\n    21  claims act made by section sixty-seven of this act shall not affect  the\n    22  expiration  of  such subdivision and shall expire and be deemed repealed\n    23  therewith;\n    24    18. the amendments to section 410.91 of  the  criminal  procedure  law\n    25  made  by  section seventy-six of this act shall not affect the repeal of\n    26  such section and shall expire and be deemed repealed therewith;\n    27    19. the amendments to subdivisions 2 and 4 of section  430.20  of  the\n    28  criminal  procedure  law made by section seventy-seven of this act shall\n    29  be subject to the expiration and reversion of such subdivisions pursuant\n    30  to section 74 of chapter 3 of the laws of 1995, as  amended,  when  upon\n    31  such date the provisions of section seventy-eight of this act shall take\n    32  effect;\n    33    20.  the  amendments  to  section  83-m of the legislative law made by\n    34  section one hundred eighteen of this act shall not affect the repeal  of\n    35  such section and shall expire and be deemed repealed therewith;\n    36    21.  the amendments to subdivision 7 of section 70.06 of the penal law\n    37  made by section one hundred twenty-three of this act  shall  not  affect\n    38  the  repeal  of such subdivision and shall expire and be deemed repealed\n    39  therewith;\n    40    22. the amendments to subdivisions 1 and 3 of  section  70.20  of  the\n    41  penal  law  made by section one hundred twenty-four of this act shall be\n    42  subject to the expiration and reversion of such subdivisions pursuant to\n    43  section 74 of chapter 3 of the laws of 1995, as amended, when upon  such\n    44  date the provisions of section one hundred twenty-five of this act shall\n    45  take effect;\n    46    23.  the  amendments  to  the  opening  paragraph  of subdivision 1 of\n    47  section 70.30 of the penal law made by section one hundred twenty-six of\n    48  this act shall be subject to the expiration and reversion of such  para-\n    49  graph  pursuant  to  section  74  of  chapter  3 of the laws of 1995, as\n    50  amended, when upon such date the provisions of section one hundred twen-\n    51  ty-seven of this act shall take effect;\n    52    24. the amendments to subdivision 7 of section 70.30 of the penal  law\n    53  made  by section one hundred twenty-six of this act shall not affect the\n    54  expiration of such subdivision and shall expire and be  deemed  repealed\n    55  therewith;\n\n        S. 2812--C                         205                        A. 4012--C\n \n     1    25.  the  amendments to section 70.35 of the penal law made by section\n     2  one hundred twenty-seven-a of this act shall be subject to  the  expira-\n     3  tion  and  reversion of such section pursuant to section 74 of chapter 3\n     4  of the laws of 1995, as amended, when upon such date the  provisions  of\n     5  section one hundred twenty-seven-b of this act shall take effect;\n     6    26.  the amendments to paragraph (a) of subdivision 1 of section 70.40\n     7  of the penal law made by section one hundred twenty-seven-c of this  act\n     8  shall be subject to the expiration and reversion of such paragraph, when\n     9  upon  such  date the provisions of section one hundred twenty-seven-d of\n    10  this act shall take effect;\n    11    27. the amendments to paragraph (b) of subdivision 1 of section  70.40\n    12  of  the  penal  law made by section one hundred twenty-seven-d-1 of this\n    13  act shall be subject to the expiration and reversion of  such  paragraph\n    14  pursuant  to  section  74  of chapter 3 of the laws of 1995, as amended,\n    15  when upon such date the provisions of section one hundred twenty-seven-e\n    16  of this act shall take effect;\n    17    28. the amendments to paragraph (c) of subdivision 1 of section  70.40\n    18  of  the penal law made by section one hundred twenty-seven-f of this act\n    19  shall not affect the repeal of such paragraph and shall  expire  and  be\n    20  deemed repealed therewith;\n    21    29.  the amendments to subdivision 1 of section 85.15 of the penal law\n    22  made by section one hundred twenty-seven-1 of this act shall be  subject\n    23  to  the expiration and reversion of such subdivision pursuant to section\n    24  74 of chapter 3 of the laws of 1995, as amended, when upon such date the\n    25  provisions of section one hundred twenty-seven-m of this act shall  take\n    26  effect;\n    27    30.  the amendments to section 205.17 of the penal law made by section\n    28  one hundred twenty-seven-n of this act shall not affect  the  expiration\n    29  of such section and shall expire therewith;\n    30    31.  the amendments to section 205.19 of the penal law made by section\n    31  one hundred twenty-seven-o of this act shall not affect  the  expiration\n    32  of such section and shall expire therewith;\n    33    32.  the  amendments  to  subdivision  26 of section 206 of the public\n    34  health law made by section one hundred twenty-seven-t of this act  shall\n    35  take  effect  on  the  same  date and in the same manner as section 2 of\n    36  chapter 419 of the laws of 2009 takes effect;\n    37    33. the amendments to section 99-m of the state finance  law  made  by\n    38  section one hundred sixty-one of this act shall not affect the repeal of\n    39  such section and shall expire and be deemed repealed therewith; and\n    40    34.  the  amendments  to  section 163 of the state finance law made by\n    41  section one hundred sixty-five of this act shall not affect  the  repeal\n    42  of such section and shall expire and be deemed repealed therewith.\n    43    "
+        },
+        "signatureRowSha256": "186c7fc331cacca9c603e876bb7c009c89107809cdfbc76552f9e614352c0b4c"
+      },
+      {
+        "sourceKey": "ny:enactment:2011:205",
+        "bill": "2011-s5455b",
+        "signedDate": "2011-07-20",
+        "effectiveDate": "2011-11-01",
+        "amendment": {
+          "role": "2011_e_g_and_marriage_defense",
+          "sourceKey": "ny:enactment:2011:205",
+          "contentSha256": "55c2fe5abdd33e9c73498de67ef990b8f3af191dc92e3caac30b2306bb9c6fd5",
+          "start": 1211,
+          "end": 6241,
+          "text": "Section 1. Paragraph (e) of subdivision 3 of  section  130.05  of  the\n     2  penal law, as amended by section 127-q of subpart B of part C of chapter\n     3  62 of the laws of 2011, is amended to read as follows:\n     4    (e)  committed  to  the  care  and custody or supervision of the state\n     5  department of corrections and community supervision or  a  hospital,  as\n\n     6  such  term  is defined in subdivision two of section four hundred of the\n     7  correction law, and the actor is  an  employee[,  not  married  to  such\n     8  person,] who knows or reasonably should know that such person is commit-\n     9  ted  to the care and custody or supervision of such department or hospi-\n    10  tal. For purposes of this paragraph, \"employee\" means (i) an employee of\n    11  the state department of corrections and community  supervision  who,  as\n    12  part  of his or her employment, performs [professional] duties: (A) in a\n    13  state correctional facility in which the victim is confined at the  time\n    14  of the offense consisting of providing custody, medical or mental health\n    15  services,  counseling  services,  educational  programs, [or] vocational\n\n    16  training [for], institutional parole services or direct  supervision  to\n    17  inmates; or\n    18    (B)  [in  a state correctional facility and who provides institutional\n    19  parole services] of supervising persons  released  on  community  super-\n \n         EXPLANATION--Matter in italics (underscored) is new; matter in brackets\n                              [ ] is old law to be omitted.\n                                                                   LBD09356-08-1\n\n        S. 5455--B                          2\n \n     1  vision  and  supervises  the  victim  at  the time of the offense or has\n     2  supervised the victim and the victim is  still  under  community  super-\n     3  vision at the time of the offense; or\n\n     4    (ii) an employee of the office of mental health who, as part of his or\n     5  her  employment,  performs [professional] duties in a state correctional\n     6  facility or hospital, as such term is  defined  in  subdivision  two  of\n     7  section  four  hundred  of  the  correction  law  in which the inmate is\n     8  confined at the time of the offense, consisting  of  providing  custody,\n     9  [or]  medical  or mental health services [for], or direct supervision to\n    10  such inmates; or\n    11    (iii) a person, including a volunteer, providing  direct  services  to\n    12  inmates  in  [the]  a state correctional facility in which the victim is\n    13  confined at the time of the offense pursuant to a  contractual  arrange-\n\n    14  ment  with  the  state department of [correctional services] corrections\n    15  and community supervision or, in the case  of  a  volunteer,  a  written\n    16  agreement  with such department, provided that the person received writ-\n    17  ten notice concerning the provisions of this paragraph; or\n    18    § 2. Paragraph (g) of subdivision 3 of section  130.05  of  the  penal\n    19  law,  as amended by chapter 1 of the laws of 2000, is amended to read as\n    20  follows:\n    21    (g) committed to or placed with the  office  of  children  and  family\n    22  services  and  in  residential  care,  and the actor is an employee, not\n    23  married to such person, who knows or reasonably should  know  that  such\n    24  person is committed to or placed with such office of children and family\n    25  services  and  in  residential  care.  For  purposes  of this paragraph,\n\n    26  \"employee\" means an employee  of  the  office  of  children  and  family\n    27  services  or of a residential facility in which such person is committed\n    28  to or placed at the time of the offense who,  as  part  of  his  or  her\n    29  employment,  performs duties consisting of providing custody, medical or\n    30  mental health services, counseling services, educational services,  [or]\n    31  vocational training [for], or direct supervision to persons committed to\n    32  or  placed  [with]  in  a residential facility operated by the office of\n    33  children and family services [and in residential care]; or\n    34    § 3. Subdivision 4 of section 130.10 of the penal  law,  as  added  by\n    35  chapter 264 of the laws of 2003, is amended to read as follows:\n\n    36    4. In any prosecution under this article in which the victim's lack of\n    37  consent  is  based solely on his or her incapacity to consent because he\n    38  or she was less than seventeen years  old,  mentally  disabled,  [or]  a\n    39  client  or patient and the actor is a health care provider, or committed\n    40  to the care and custody  or  supervision  of  the  state  department  of\n    41  corrections  and community supervision or a hospital and the actor is an\n    42  employee, it shall be a defense that the defendant was  married  to  the\n    43  victim as defined in subdivision four of section 130.00 of this article.\n    44    "
+        },
+        "commencement": {
+          "role": "2011_commencement_and_offense_date",
+          "sourceKey": "ny:enactment:2011:205",
+          "contentSha256": "55c2fe5abdd33e9c73498de67ef990b8f3af191dc92e3caac30b2306bb9c6fd5",
+          "start": 6241,
+          "end": 6442,
+          "text": "§ 4. This act shall take effect on the first of November next succeed-\n    45  ing  the  date  on  which  it shall have become a law and shall apply to\n    46  offenses committed on or after such date."
+        },
+        "signatureRowSha256": "804b054e5716da0fd2db469a71cf28dd5ea858b0e73c1675cb20dcbb335aac93"
+      },
+      {
+        "sourceKey": "ny:enactment:2021:322",
+        "bill": "2021-a2395",
+        "signedDate": "2021-08-02",
+        "effectiveDate": "2021-08-02",
+        "amendment": {
+          "role": "2021_e_f_terminology",
+          "sourceKey": "ny:enactment:2021:322",
+          "contentSha256": "b6cdc8b0c54e8cdc5efa58050bb3e7428c826786f05b57c72cf297069312be69",
+          "start": 219384,
+          "end": 223665,
+          "text": "§ 105. Paragraphs (e) and (f) of subdivision 3 of  section  130.05  of\n    43  the  penal  law,  paragraph (e) as amended by chapter 205 of the laws of\n    44  2011 and paragraph (f) as amended by section 127-q of subpart B of  part\n    45  C of chapter 62 of the laws of 2011, are amended to read as follows:\n    46    (e)  committed  to  the  care  and custody or supervision of the state\n    47  department of corrections and community supervision or  a  hospital,  as\n    48  such  term  is defined in subdivision two of section four hundred of the\n    49  correction law, and the actor is an employee  who  knows  or  reasonably\n    50  should  know  that  such  person is committed to the care and custody or\n    51  supervision of such department or hospital. For purposes of  this  para-\n    52  graph,  \"employee\"  means  (i)  an  employee  of the state department of\n    53  corrections and community supervision who, as part of his or her employ-\n    54  ment, performs duties: (A) in a state correctional facility in which the\n    55  victim is confined at the time of the offense  consisting  of  providing\n    56  custody,  medical or mental health services, counseling services, educa-\n\n        A. 2395                            52\n \n     1  tional programs, vocational training, institutional parole  services  or\n     2  direct supervision to [inmates] incarcerated individuals; or\n     3    (B)  of  supervising  persons  released  on  community supervision and\n     4  supervises the victim at the time of the offense or has  supervised  the\n     5  victim  and  the victim is still under community supervision at the time\n     6  of the offense; or\n     7    (ii) an employee of the office of mental health who, as part of his or\n     8  her employment, performs duties in  a  state  correctional  facility  or\n     9  hospital,  as  such  term  is defined in subdivision two of section four\n    10  hundred of the correction law in which the [inmate]  incarcerated  indi-\n    11  vidual  is  confined at the time of the offense, consisting of providing\n    12  custody, medical or mental health services,  or  direct  supervision  to\n    13  such [inmates] incarcerated individuals; or\n    14    (iii)  a  person,  including a volunteer, providing direct services to\n    15  [inmates] incarcerated individuals in a state correctional  facility  in\n    16  which  the  victim  is confined at the time of the offense pursuant to a\n    17  contractual arrangement with the state  department  of  corrections  and\n    18  community  supervision  or, in the case of a volunteer, a written agree-\n    19  ment with such department, provided that  the  person  received  written\n    20  notice concerning the provisions of this paragraph; or\n    21    (f)  committed to the care and custody of a local correctional facili-\n    22  ty, as such term is defined in subdivision two of section forty  of  the\n    23  correction  law,  and  the  actor  is  an  employee, not married to such\n    24  person, who knows or reasonably should know that such person is  commit-\n    25  ted to the care and custody of such facility. For purposes of this para-\n    26  graph,  \"employee\"  means an employee of the local correctional facility\n    27  where the person is committed who performs professional duties  consist-\n    28  ing  of providing custody, medical or mental health services, counseling\n    29  services, educational services, or  vocational  training  for  [inmates]\n    30  incarcerated  individuals.    For purposes of this paragraph, \"employee\"\n    31  shall also mean a person, including a volunteer or a government employee\n    32  of the state department of corrections and community  supervision  or  a\n    33  local  health,  education or probation agency, providing direct services\n    34  to [inmates] incarcerated individuals in the local correctional facility\n    35  in which the victim is confined at the time of the offense pursuant to a\n    36  contractual arrangement with the local correctional  department  or,  in\n    37  the case of such a volunteer or government employee, a written agreement\n    38  with  such department, provided that such person received written notice\n    39  concerning the provisions of this paragraph; or\n    40    "
+        },
+        "commencement": {
+          "role": "2021_full_30_exceptions",
+          "sourceKey": "ny:enactment:2021:322",
+          "contentSha256": "b6cdc8b0c54e8cdc5efa58050bb3e7428c826786f05b57c72cf297069312be69",
+          "start": 743357,
+          "end": 755067,
+          "text": "§  322.  This  act  shall  take effect immediately, provided, however,\n     7  that:\n     8    1. the amendments to subdivision 1 of section 259-c of  the  executive\n     9  law made by section eight of this act shall be subject to the expiration\n    10  and  reversion  of such subdivision pursuant to subdivision d of section\n    11  74 of chapter 3 of the laws of 1995, as amended, when upon such date the\n    12  provisions of section eight-a of this act shall take effect;\n    13    2. the amendments to subdivision 2 of section 259-c of  the  executive\n    14  law  made  by  section eight-b of this act shall take effect on the same\n    15  date and in the same manner as section 38-b of subpart A of  part  C  of\n    16  chapter 62 of the laws of 2011, takes effect;\n    17    3.  the amendments to paragraph (a) of subdivision 2 and paragraph (d)\n    18  of subdivision 3 of section 259-i of the executive law made  by  section\n    19  eleven  of  this act shall be subject to the expiration and reversion of\n    20  such paragraphs pursuant to subdivision d of section 74 of chapter 3  of\n    21  the  laws  of  1995,  as  amended, when upon such date the provisions of\n    22  section eleven-a of this act shall take effect;\n    23    4. the amendments to paragraph (a) of subdivision 1 of  section  259-r\n    24  of  the  executive  law  made  by  section fourteen of this act shall be\n    25  subject to the expiration and reversion of such  paragraph  pursuant  to\n    26  subdivision  d  of  section  74  of  chapter  3  of the laws of 1995, as\n    27  amended, when upon such date the provisions  of  section  fourteen-a  of\n    28  this act shall take effect;\n    29    5.  the  amendments  to paragraph b of subdivision 2 of section 265 of\n    30  the executive law made by section sixteen of this act shall  not  affect\n    31  the repeal of such section and shall be deemed repealed therewith;\n    32    6.  the  amendments  to  paragraph  (a-1)  of subdivision 1 of section\n    33  2807-c of the public health law made by section fifty-three of this  act\n    34  shall  be  subject  to  the  expiration  and reversion of such paragraph\n    35  pursuant to subdivision 5 of section 168 of chapter 639 of the  laws  of\n    36  1996,  as  amended, when upon such date the provisions of section fifty-\n    37  three-a of this act shall take effect;\n    38    7. the amendments to subdivision 5 of section 60.35 of the  penal  law\n    39  made  by  section  one hundred three of this act shall be subject to the\n    40  expiration and reversion of such subdivision pursuant to  subdivision  h\n    41  of  section  74  of chapter 3 of the laws of 1995, as amended, when upon\n    42  such date the provisions of section one  hundred  three-a  of  this  act\n    43  shall take effect;\n    44    8.  the  amendments to paragraph (d) of subdivision 1 of section 70.20\n    45  of the penal law made by section one hundred four of this act  shall  be\n    46  subject  to the expiration and reversion of such subdivision pursuant to\n    47  subdivision d of section 74 of  chapter  3  of  the  laws  of  1995,  as\n    48  amended,  when  upon  such  date  the  provisions of section one hundred\n    49  four-a of this act shall take effect;\n    50    9. the amendments to subdivision 18 of section 2 of the correction law\n    51  made by section one hundred seven of this act shall be  subject  to  the\n    52  expiration and reversion of such subdivision pursuant to subdivision (q)\n    53  of  section 427 of chapter 55 of the laws of 1992, as amended, when upon\n    54  such date the provisions of section one  hundred  seven-a  of  this  act\n    55  shall take effect;\n\n        A. 2395                            175\n \n     1    10.  the  amendments to subdivision 17 of section 45 of the correction\n     2  law made by section one hundred twenty-one of this act shall not  affect\n     3  the repeal of such subdivision and shall be deemed repealed therewith;\n     4    11.  the  amendments  to subdivision 5 of section 72 of the correction\n     5  law made by section one  hundred  twenty-eight  of  this  act  shall  be\n     6  subject  to the expiration and reversion of such subdivision pursuant to\n     7  section 10 of chapter 339 of the laws of 1972,  as  amended,  when  upon\n     8  such  date  the provisions of section one hundred twenty-eight-a of this\n     9  act shall take effect;\n    10    12. the amendments to section 72-a  of  the  correction  law  made  by\n    11  section one hundred twenty-nine of this act shall not affect the expira-\n    12  tion of such section and shall be deemed to expire therewith;\n    13    13. the amendments to section 91 of the correction law made by section\n    14  one hundred forty-two of this act shall be subject to the expiration and\n    15  reversion  of such section pursuant to section 8 of part H of chapter 56\n    16  of the laws of 2009, as amended, when upon such date the  provisions  of\n    17  section one hundred forty-two-a of this act shall take effect;\n    18    14. the amendments to section 92 of the correction law made by section\n    19  one  hundred  forty-three of this act shall be subject to the expiration\n    20  and reversion of such section pursuant to section 8 of part H of chapter\n    21  56 of the laws of 2009, as amended, when upon such date  the  provisions\n    22  of section one hundred forty-three-a of this act shall take effect;\n    23    15.  the  amendments  to  sections  500-b,  500-c,  and  500-o  of the\n    24  correction law made by sections one hundred  ninety-eight,  one  hundred\n    25  ninety-nine,  and  two  hundred  three  of this act shall not affect the\n    26  repeal of such sections and shall be deemed repealed therewith;\n    27    16. the amendments to subdivision (a) of section 601 of the correction\n    28  law made by section two hundred nine of this act shall be subject to the\n    29  expiration and reversion of such subdivision pursuant to  subdivision  d\n    30  of  section  74  of chapter 3 of the laws of 1995, as amended, when upon\n    31  such date the provisions of section two hundred nine-a of this act shall\n    32  take effect;\n    33    17. the amendments to subdivision (b) of section 601 of the correction\n    34  law made by section two hundred nine-a of this act shall take effect  on\n    35  the  same date and in the same manner as section 6 of chapter 738 of the\n    36  laws of 2004, takes effect;\n    37    18. the amendments to article 22-A  of  the  correction  law  made  by\n    38  sections  two  hundred twenty, two hundred twenty-one, two hundred twen-\n    39  ty-two and two hundred twenty-three of this act  shall  not  affect  the\n    40  expiration of such article and shall be deemed to expire therewith;\n    41    19.  the  amendments  to  section  803  of  the correction law made by\n    42  section two hundred twenty-four of this act  shall  be  subject  to  the\n    43  expiration  and  reversion  of such section pursuant to subdivision d of\n    44  section 74 of chapter 3 of the laws of 1995, as amended, when upon  such\n    45  date  the  provisions  of  section two hundred twenty-four-a of this act\n    46  shall take effect;\n    47    20. the amendments to section  805  of  the  correction  law  made  by\n    48  section two hundred twenty-six of this act shall be subject to the expi-\n    49  ration  and  reversion  of  such  section  pursuant  to subdivision d of\n    50  section 74 of chapter 3 of the laws of 1995, as amended, when upon  such\n    51  date  the  provisions  of  section  two hundred twenty-six-a of this act\n    52  shall take effect;\n    53    21. the amendments to section  806  of  the  correction  law  made  by\n    54  section two hundred twenty-seven of this act shall not affect the repeal\n    55  of such section and shall be deemed repealed therewith;\n\n        A. 2395                            176\n \n     1    22.  the  amendments to subdivision 2 of section 851 of the correction\n     2  law made by section two  hundred  twenty-eight  of  this  act  shall  be\n     3  subject  to the expiration and reversion of such subdivision and section\n     4  pursuant to subdivision (c) of section 46 of chapter 60 of the  laws  of\n     5  1994 and section 10 of chapter 339 of the laws of 1972, as amended, when\n     6  upon  such  date the provisions of section two hundred twenty-eight-b of\n     7  this act shall take effect;\n     8    23. the amendments to section  851  of  the  correction  law  made  by\n     9  sections  two  hundred  twenty-eight-b and two hundred twenty-eight-c of\n    10  this act shall be subject  to  the  expiration  and  reversion  of  such\n    11  section  pursuant  to subdivision (c) of section 46 of chapter 60 of the\n    12  laws of 1994, section 10 of chapter 339 of the laws of 1972, and section\n    13  5 of chapter 554 of the laws of 1986, as amended, when  upon  such  date\n    14  section two hundred twenty-eight-d of this act shall take effect;\n    15    24.  the  amendments  to  section  851  of the correction law, made by\n    16  section two hundred twenty-eight-a of this act,  shall  not  affect  the\n    17  expiration  and reversion of such section pursuant to chapter 339 of the\n    18  laws of 1972, as amended, and shall expire  therewith,  when  upon  such\n    19  date section two hundred twenty-eight-c of this act shall take effect;\n    20    25.  the  amendments  to  section  852  of the correction law, made by\n    21  section two hundred twenty-nine of this act  shall  be  subject  to  the\n    22  expiration  and reversion of such section pursuant to chapter 339 of the\n    23  laws of 1972, as amended, when upon such date the provisions of  section\n    24  two hundred twenty-nine-a of this act shall take effect;\n    25    26.  the  amendments  to  section  855  of the correction law, made by\n    26  section two hundred thirty-one of this act, shall not affect the expira-\n    27  tion and reversion of such section pursuant to chapter 339 of  the  laws\n    28  of 1972, as amended, and shall expire therewith, when upon such date the\n    29  provisions  of  section  two hundred thirty-one-a of this act shall take\n    30  effect;\n    31    27. the amendments to section  856  of  the  correction  law  made  by\n    32  section two hundred thirty-two of this act shall be subject to the expi-\n    33  ration and reversion of such section pursuant to chapter 339 of the laws\n    34  of  1972,  as amended, when upon such date the provisions of section two\n    35  hundred thirty-two-a of this act shall take effect;\n    36    27-a. the amendments to section 865 of  the  correction  law  made  by\n    37  section  two  hundred  thirty-seven of this act shall take effect on the\n    38  same date and in the same manner as section 2 of part KK of  chapter  55\n    39  of the laws of 2019, takes effect;\n    40    28.  the  amendments  to  subdivision  9 of section 10 of the court of\n    41  claims act made by section two hundred forty-six of this act  shall  not\n    42  affect  the expiration of such subdivision and shall be deemed to expire\n    43  therewith;\n    44    29. the amendments to subdivision (f) of section  1101  of  the  civil\n    45  practice  law  and  rules made by section two hundred forty-nine of this\n    46  act shall not affect the expiration of such  subdivision  and  shall  be\n    47  deemed to expire therewith; and\n    48    30.  the  amendments to subdivision d of section 9-149 of the adminis-\n    49  trative code of the city of New York made by section two  hundred  nine-\n    50  ty-four  of this act shall not affect the repeal of such subdivision and\n    51  shall be deemed repealed therewith."
+        },
+        "signatureRowSha256": "e28f80ff270b55f7e3b083c20280df37d3549f907fe094ed984b59ff6bb33635"
+      }
+    ],
+    "wrappers": [
+      {
+        "role": "Part_C_subpart_exception",
+        "sourceKey": "ny:enactment:2011:62:C:B",
+        "contentSha256": "208dcdea6bc16e47d7c49341f6afaee73e66f609ce121ff22d66d69df2d98b15",
+        "start": 884369,
+        "end": 884636,
+        "text": "§ 3. This act shall take effect immediately  provided,  however,  that\n    53  the  applicable  effective date of Subparts A and B of this act shall be\n    54  as specifically set forth in the last section of such Subparts.\n \n    55                                   "
+      },
+      {
+        "role": "global_part_exception",
+        "sourceKey": "ny:enactment:2011:62:C:B",
+        "contentSha256": "208dcdea6bc16e47d7c49341f6afaee73e66f609ce121ff22d66d69df2d98b15",
+        "start": 919786,
+        "end": 920006,
+        "text": "§  3.  This  act shall take effect immediately provided, however, that\n    21  the applicable effective date of Parts A through E of this act shall  be\n    22  as specifically set forth in the last section of such Parts."
+      }
+    ],
+    "reconciliation": {
+      "finalGroundsMatchCurrent": true,
+      "terminologyChangeOnly": "inmate/inmates to incarcerated individual/individuals, bound to 2021 chapter 322, not silently normalized",
+      "historicalMarriageDefense": "4. In any prosecution under this article in which the victim's lack of consent is based solely on his or her incapacity to consent because he or she was less than seventeen years old, mentally disabled, a client or patient and the actor is a health care provider, or committed to the care and custody or supervision of the state department of corrections and community supervision or a hospital and the actor is an employee, it shall be a defense that the defendant was married to the victim as defined in subdivision four of section 130.00 of this article.",
+      "currentMarriageDefense": "4. In any prosecution under this article in which the victim's lack of consent is based solely on his or her incapacity to consent because he or she was less than seventeen years old, mentally disabled, a client or patient and the actor is a health care provider, detained or otherwise in custody of law enforcement under the circumstances described in paragraph (j) of subdivision three of section 130.05 of this article, or committed to the care and custody or supervision of the state department of corrections and community supervision or a hospital and the actor is an employee, it shall be a defense that the defendant was married to the victim as defined in subdivision four of section 130.00 of this article."
+    },
+    "remainingPrerequisites": [
+      "1996 chapter 266 initial e/f enactment and commencement remain unretained",
+      "All contact applications retain the separate September 1, 2024 definition rewrite; this packet does not backdate current contact definitions",
+      "Institutional and actor facts, complete judicial evidence, API comparison, registration application, translation and product integration remain required"
     ]
   },
   "parentAmendments": [
@@ -316,9 +533,25 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
+          "status": "2000_forward_chain_supplied_1996_initial_enactment_still_held",
           "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "latestRetainedGroundAmendment": "2021-08-02",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2007:335",
+            "ny:enactment:2011:62:C:B",
+            "ny:enactment:2011:205",
+            "ny:enactment:2021:322"
+          ],
+          "currentGround": {
+            "role": "current_e_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 1336,
+            "end": 3356,
+            "text": "(e) committed to the care and custody or supervision of the state\ndepartment of corrections and community supervision or a hospital, as\nsuch term is defined in subdivision two of section four hundred of the\ncorrection law, and the actor is an employee who knows or reasonably\nshould know that such person is committed to the care and custody or\nsupervision of such department or hospital. For purposes of this\nparagraph, \"employee\" means (i) an employee of the state department of\ncorrections and community supervision who, as part of his or her\nemployment, performs duties: (A) in a state correctional facility in\nwhich the victim is confined at the time of the offense consisting of\nproviding custody, medical or mental health services, counseling\nservices, educational programs, vocational training, institutional\nparole services or direct supervision to incarcerated individuals; or\n\n(B) of supervising persons released on community supervision and\nsupervises the victim at the time of the offense or has supervised the\nvictim and the victim is still under community supervision at the time\nof the offense; or\n\n(ii) an employee of the office of mental health who, as part of his or\nher employment, performs duties in a state correctional facility or\nhospital, as such term is defined in subdivision two of section four\nhundred of the correction law in which the incarcerated individual is\nconfined at the time of the offense, consisting of providing custody,\nmedical or mental health services, or direct supervision to such\nincarcerated individuals; or\n\n(iii) a person, including a volunteer, providing direct services to\nincarcerated individuals in a state correctional facility in which the\nvictim is confined at the time of the offense pursuant to a contractual\narrangement with the state department of corrections and community\nsupervision or, in the case of a volunteer, a written agreement with\nsuch department, provided that the person received written notice\nconcerning the provisions of this paragraph; or\n\n"
+          },
+          "qualification": "The 2000 reenactment, November 1, 2007 provider expansion, March 31, 2011 merger amendment, and August 2, 2021 terminology amendment are supplied. Initial 1996 chapter 266 text and commencement remain unretained; no initial date is inferred. November 1, 2011 added community supervision and changed employee duties and ordinary marriage-defense treatment; those rules are not backdated."
         }
       },
       "instruction": {
@@ -642,9 +875,24 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
+          "status": "2000_forward_chain_supplied_1996_initial_enactment_still_held",
           "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "latestRetainedGroundAmendment": "2021-08-02",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2007:335",
+            "ny:enactment:2011:62:C:B",
+            "ny:enactment:2021:322"
+          ],
+          "currentGround": {
+            "role": "current_f_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 3356,
+            "end": 4657,
+            "text": "(f) committed to the care and custody of a local correctional\nfacility, as such term is defined in subdivision two of section forty of\nthe correction law, and the actor is an employee, not married to such\nperson, who knows or reasonably should know that such person is\ncommitted to the care and custody of such facility. For purposes of this\nparagraph, \"employee\" means an employee of the local correctional\nfacility where the person is committed who performs professional duties\nconsisting of providing custody, medical or mental health services,\ncounseling services, educational services, or vocational training for\nincarcerated individuals. For purposes of this paragraph, \"employee\"\nshall also mean a person, including a volunteer or a government employee\nof the state department of corrections and community supervision or a\nlocal health, education or probation agency, providing direct services\nto incarcerated individuals in the local correctional facility in which\nthe victim is confined at the time of the offense pursuant to a\ncontractual arrangement with the local correctional department or, in\nthe case of such a volunteer or government employee, a written agreement\nwith such department, provided that such person received written notice\nconcerning the provisions of this paragraph; or\n\n"
+          },
+          "qualification": "The 2000 reenactment, November 1, 2007 provider expansion, March 31, 2011 merger amendment, and August 2, 2021 terminology amendment are supplied. Initial 1996 chapter 266 text and commencement remain unretained; no initial date is inferred."
         }
       },
       "instruction": {
@@ -940,9 +1188,22 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_and_current_ground_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2001-02-01",
+          "latestRetainedGroundAmendment": "2011-11-01",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2011:205"
+          ],
+          "currentGround": {
+            "role": "current_g_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 4657,
+            "end": 5507,
+            "text": "(g) committed to or placed with the office of children and family\nservices and in residential care, and the actor is an employee, not\nmarried to such person, who knows or reasonably should know that such\nperson is committed to or placed with such office of children and family\nservices and in residential care. For purposes of this paragraph,\n\"employee\" means an employee of the office of children and family\nservices or of a residential facility in which such person is committed\nto or placed at the time of the offense who, as part of his or her\nemployment, performs duties consisting of providing custody, medical or\nmental health services, counseling services, educational services,\nvocational training, or direct supervision to persons committed to or\nplaced in a residential facility operated by the office of children and\nfamily services; or\n\n"
+          },
+          "qualification": "OCFS residential incapacity began February 1, 2001. The November 1, 2011 amendment added the specified placement and employment-duty limits and direct supervision, while retaining nonmarriage. The 2011 ordinary marriage defense does not include this ground."
         }
       },
       "instruction": {
@@ -2267,9 +2528,25 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
+          "status": "2000_forward_chain_supplied_1996_initial_enactment_still_held",
           "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "latestRetainedGroundAmendment": "2021-08-02",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2007:335",
+            "ny:enactment:2011:62:C:B",
+            "ny:enactment:2011:205",
+            "ny:enactment:2021:322"
+          ],
+          "currentGround": {
+            "role": "current_e_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 1336,
+            "end": 3356,
+            "text": "(e) committed to the care and custody or supervision of the state\ndepartment of corrections and community supervision or a hospital, as\nsuch term is defined in subdivision two of section four hundred of the\ncorrection law, and the actor is an employee who knows or reasonably\nshould know that such person is committed to the care and custody or\nsupervision of such department or hospital. For purposes of this\nparagraph, \"employee\" means (i) an employee of the state department of\ncorrections and community supervision who, as part of his or her\nemployment, performs duties: (A) in a state correctional facility in\nwhich the victim is confined at the time of the offense consisting of\nproviding custody, medical or mental health services, counseling\nservices, educational programs, vocational training, institutional\nparole services or direct supervision to incarcerated individuals; or\n\n(B) of supervising persons released on community supervision and\nsupervises the victim at the time of the offense or has supervised the\nvictim and the victim is still under community supervision at the time\nof the offense; or\n\n(ii) an employee of the office of mental health who, as part of his or\nher employment, performs duties in a state correctional facility or\nhospital, as such term is defined in subdivision two of section four\nhundred of the correction law in which the incarcerated individual is\nconfined at the time of the offense, consisting of providing custody,\nmedical or mental health services, or direct supervision to such\nincarcerated individuals; or\n\n(iii) a person, including a volunteer, providing direct services to\nincarcerated individuals in a state correctional facility in which the\nvictim is confined at the time of the offense pursuant to a contractual\narrangement with the state department of corrections and community\nsupervision or, in the case of a volunteer, a written agreement with\nsuch department, provided that the person received written notice\nconcerning the provisions of this paragraph; or\n\n"
+          },
+          "qualification": "The 2000 reenactment, November 1, 2007 provider expansion, March 31, 2011 merger amendment, and August 2, 2021 terminology amendment are supplied. Initial 1996 chapter 266 text and commencement remain unretained; no initial date is inferred. November 1, 2011 added community supervision and changed employee duties and ordinary marriage-defense treatment; those rules are not backdated."
         }
       },
       "instruction": {
@@ -2593,9 +2870,24 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
+          "status": "2000_forward_chain_supplied_1996_initial_enactment_still_held",
           "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "latestRetainedGroundAmendment": "2021-08-02",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2007:335",
+            "ny:enactment:2011:62:C:B",
+            "ny:enactment:2021:322"
+          ],
+          "currentGround": {
+            "role": "current_f_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 3356,
+            "end": 4657,
+            "text": "(f) committed to the care and custody of a local correctional\nfacility, as such term is defined in subdivision two of section forty of\nthe correction law, and the actor is an employee, not married to such\nperson, who knows or reasonably should know that such person is\ncommitted to the care and custody of such facility. For purposes of this\nparagraph, \"employee\" means an employee of the local correctional\nfacility where the person is committed who performs professional duties\nconsisting of providing custody, medical or mental health services,\ncounseling services, educational services, or vocational training for\nincarcerated individuals. For purposes of this paragraph, \"employee\"\nshall also mean a person, including a volunteer or a government employee\nof the state department of corrections and community supervision or a\nlocal health, education or probation agency, providing direct services\nto incarcerated individuals in the local correctional facility in which\nthe victim is confined at the time of the offense pursuant to a\ncontractual arrangement with the local correctional department or, in\nthe case of such a volunteer or government employee, a written agreement\nwith such department, provided that such person received written notice\nconcerning the provisions of this paragraph; or\n\n"
+          },
+          "qualification": "The 2000 reenactment, November 1, 2007 provider expansion, March 31, 2011 merger amendment, and August 2, 2021 terminology amendment are supplied. Initial 1996 chapter 266 text and commencement remain unretained; no initial date is inferred."
         }
       },
       "instruction": {
@@ -2891,9 +3183,22 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_and_current_ground_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2001-02-01",
+          "latestRetainedGroundAmendment": "2011-11-01",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2011:205"
+          ],
+          "currentGround": {
+            "role": "current_g_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 4657,
+            "end": 5507,
+            "text": "(g) committed to or placed with the office of children and family\nservices and in residential care, and the actor is an employee, not\nmarried to such person, who knows or reasonably should know that such\nperson is committed to or placed with such office of children and family\nservices and in residential care. For purposes of this paragraph,\n\"employee\" means an employee of the office of children and family\nservices or of a residential facility in which such person is committed\nto or placed at the time of the offense who, as part of his or her\nemployment, performs duties consisting of providing custody, medical or\nmental health services, counseling services, educational services,\nvocational training, or direct supervision to persons committed to or\nplaced in a residential facility operated by the office of children and\nfamily services; or\n\n"
+          },
+          "qualification": "OCFS residential incapacity began February 1, 2001. The November 1, 2011 amendment added the specified placement and employment-duty limits and direct supervision, while retaining nonmarriage. The 2011 ordinary marriage defense does not include this ground."
         }
       },
       "instruction": {
@@ -4218,9 +4523,25 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
+          "status": "2000_forward_chain_supplied_1996_initial_enactment_still_held",
           "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "latestRetainedGroundAmendment": "2021-08-02",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2007:335",
+            "ny:enactment:2011:62:C:B",
+            "ny:enactment:2011:205",
+            "ny:enactment:2021:322"
+          ],
+          "currentGround": {
+            "role": "current_e_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 1336,
+            "end": 3356,
+            "text": "(e) committed to the care and custody or supervision of the state\ndepartment of corrections and community supervision or a hospital, as\nsuch term is defined in subdivision two of section four hundred of the\ncorrection law, and the actor is an employee who knows or reasonably\nshould know that such person is committed to the care and custody or\nsupervision of such department or hospital. For purposes of this\nparagraph, \"employee\" means (i) an employee of the state department of\ncorrections and community supervision who, as part of his or her\nemployment, performs duties: (A) in a state correctional facility in\nwhich the victim is confined at the time of the offense consisting of\nproviding custody, medical or mental health services, counseling\nservices, educational programs, vocational training, institutional\nparole services or direct supervision to incarcerated individuals; or\n\n(B) of supervising persons released on community supervision and\nsupervises the victim at the time of the offense or has supervised the\nvictim and the victim is still under community supervision at the time\nof the offense; or\n\n(ii) an employee of the office of mental health who, as part of his or\nher employment, performs duties in a state correctional facility or\nhospital, as such term is defined in subdivision two of section four\nhundred of the correction law in which the incarcerated individual is\nconfined at the time of the offense, consisting of providing custody,\nmedical or mental health services, or direct supervision to such\nincarcerated individuals; or\n\n(iii) a person, including a volunteer, providing direct services to\nincarcerated individuals in a state correctional facility in which the\nvictim is confined at the time of the offense pursuant to a contractual\narrangement with the state department of corrections and community\nsupervision or, in the case of a volunteer, a written agreement with\nsuch department, provided that the person received written notice\nconcerning the provisions of this paragraph; or\n\n"
+          },
+          "qualification": "The 2000 reenactment, November 1, 2007 provider expansion, March 31, 2011 merger amendment, and August 2, 2021 terminology amendment are supplied. Initial 1996 chapter 266 text and commencement remain unretained; no initial date is inferred. November 1, 2011 added community supervision and changed employee duties and ordinary marriage-defense treatment; those rules are not backdated."
         }
       },
       "instruction": {
@@ -4544,9 +4865,24 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
+          "status": "2000_forward_chain_supplied_1996_initial_enactment_still_held",
           "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "latestRetainedGroundAmendment": "2021-08-02",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2007:335",
+            "ny:enactment:2011:62:C:B",
+            "ny:enactment:2021:322"
+          ],
+          "currentGround": {
+            "role": "current_f_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 3356,
+            "end": 4657,
+            "text": "(f) committed to the care and custody of a local correctional\nfacility, as such term is defined in subdivision two of section forty of\nthe correction law, and the actor is an employee, not married to such\nperson, who knows or reasonably should know that such person is\ncommitted to the care and custody of such facility. For purposes of this\nparagraph, \"employee\" means an employee of the local correctional\nfacility where the person is committed who performs professional duties\nconsisting of providing custody, medical or mental health services,\ncounseling services, educational services, or vocational training for\nincarcerated individuals. For purposes of this paragraph, \"employee\"\nshall also mean a person, including a volunteer or a government employee\nof the state department of corrections and community supervision or a\nlocal health, education or probation agency, providing direct services\nto incarcerated individuals in the local correctional facility in which\nthe victim is confined at the time of the offense pursuant to a\ncontractual arrangement with the local correctional department or, in\nthe case of such a volunteer or government employee, a written agreement\nwith such department, provided that such person received written notice\nconcerning the provisions of this paragraph; or\n\n"
+          },
+          "qualification": "The 2000 reenactment, November 1, 2007 provider expansion, March 31, 2011 merger amendment, and August 2, 2021 terminology amendment are supplied. Initial 1996 chapter 266 text and commencement remain unretained; no initial date is inferred."
         }
       },
       "instruction": {
@@ -4842,9 +5178,22 @@
           "sourcePacketHash": "900f4e1eee0c8fec47f986680babdd04fd777e60799eeba1c607db9f86025983"
         },
         "institutionalGround": {
-          "status": "held_initial_and_intervening_ground_chronology",
-          "effectiveDate": null,
-          "qualification": "The 2024 contact rewrite does not establish this institutional ground’s initial enactment or every intervening employee/facility amendment."
+          "status": "initial_and_current_ground_chain_supplied_application_and_publication_still_blocked",
+          "effectiveDate": "2001-02-01",
+          "latestRetainedGroundAmendment": "2011-11-01",
+          "evidenceKeys": [
+            "ny:enactment:2000:1",
+            "ny:enactment:2011:205"
+          ],
+          "currentGround": {
+            "role": "current_g_ground",
+            "sourceKey": "ny:PEN:130.05",
+            "contentSha256": "edf002580e86e91277704899f18e100b046d79b1856e83c0367d29f82c6b3b32",
+            "start": 4657,
+            "end": 5507,
+            "text": "(g) committed to or placed with the office of children and family\nservices and in residential care, and the actor is an employee, not\nmarried to such person, who knows or reasonably should know that such\nperson is committed to or placed with such office of children and family\nservices and in residential care. For purposes of this paragraph,\n\"employee\" means an employee of the office of children and family\nservices or of a residential facility in which such person is committed\nto or placed at the time of the offense who, as part of his or her\nemployment, performs duties consisting of providing custody, medical or\nmental health services, counseling services, educational services,\nvocational training, or direct supervision to persons committed to or\nplaced in a residential facility operated by the office of children and\nfamily services; or\n\n"
+          },
+          "qualification": "OCFS residential incapacity began February 1, 2001. The November 1, 2011 amendment added the specified placement and employment-duty limits and direct supervision, while retaining nonmarriage. The 2011 ordinary marriage defense does not include this ground."
         }
       },
       "instruction": {
@@ -6197,7 +6546,7 @@
   ],
   "publicationPrerequisites": [
     "All 18 original institutional holds remain visible with scoped follow-ups",
-    "Three earlier institutional-ground chronologies (e/f/g) remain held; i/j and probation initial dates are separately bound, without clearing all historical application",
+    "The e/f initial 1996 enactment remains held; g initial and e/f/g 2000-forward amendments are supplied, as are i/j and probation dates, without clearing all historical application",
     "Actual custody, placement, facility authorization, actor duties, notice, marriage and exclusion facts require application review",
     "Official API comparison, complete judicial/instruction packaging, registration application, ES/ZH translation and product integration remain required"
   ]

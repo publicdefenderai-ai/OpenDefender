@@ -1,0 +1,57 @@
+[
+  {
+    "sourceKey": "ny:enactment:2000:1",
+    "bill": "1999-s8238",
+    "chapter": "1",
+    "signedDate": "2000-10-19",
+    "effectiveDate": "2001-02-01",
+    "sourceUrl": "https://nyassembly.gov/leg/?bn=S08238&term=1999&Summary=Y&Actions=Y&Text=Y",
+    "contentSha256": "30ba472aa233fe252e3bf665c05a16a74581df783be471809e4ea32655e557fb",
+    "signatureRowSha256": "250859221cad70c195f99dfab4a4cd0f5a916de7b4419f5fe919996d808d2082",
+    "selectedBlockSha256": "bcd900c043859a09a5d62256255980ebb9067d8e5c1d46e9392172b1edb096db"
+  },
+  {
+    "sourceKey": "ny:enactment:2007:335",
+    "bill": "2007-s5012a",
+    "chapter": "335",
+    "signedDate": "2007-07-18",
+    "effectiveDate": "2007-11-01",
+    "sourceUrl": "https://nyassembly.gov/leg/?bn=S05012A&term=2007&Summary=Y&Actions=Y&Text=Y",
+    "contentSha256": "2e276120a0916ded252fdd0ebc28359a2f9cf64e01a9cc92d2db7971f8e06dc4",
+    "signatureRowSha256": "d1e0f21617f582de051f4146376ba113eac495cf3f18c12ef478b7bbde93e966",
+    "selectedBlockSha256": "1ad1903859ec78f771525b4523e55379f336c58be70eb5857ab85a5a758cc979"
+  },
+  {
+    "sourceKey": "ny:enactment:2011:62:C:B",
+    "bill": "2011-s2812c",
+    "chapter": "62",
+    "signedDate": "2011-03-31",
+    "effectiveDate": "2011-03-31",
+    "sourceUrl": "https://nyassembly.gov/leg/?bn=S02812C&term=2011&Summary=Y&Actions=Y&Text=Y",
+    "contentSha256": "208dcdea6bc16e47d7c49341f6afaee73e66f609ce121ff22d66d69df2d98b15",
+    "signatureRowSha256": "186c7fc331cacca9c603e876bb7c009c89107809cdfbc76552f9e614352c0b4c",
+    "selectedBlockSha256": "bce8c0f3d1ee512b4458a12d2ec01729d2b0ad037e0b16f3d5bb75b2da169cc3"
+  },
+  {
+    "sourceKey": "ny:enactment:2011:205",
+    "bill": "2011-s5455b",
+    "chapter": "205",
+    "signedDate": "2011-07-20",
+    "effectiveDate": "2011-11-01",
+    "sourceUrl": "https://nyassembly.gov/leg/?bn=S05455B&term=2011&Summary=Y&Actions=Y&Text=Y",
+    "contentSha256": "55c2fe5abdd33e9c73498de67ef990b8f3af191dc92e3caac30b2306bb9c6fd5",
+    "signatureRowSha256": "804b054e5716da0fd2db469a71cf28dd5ea858b0e73c1675cb20dcbb335aac93",
+    "selectedBlockSha256": "20d43c39ad7cb51996991c9ddc2283c7d453374075e374d157e0bc34c7eacf22"
+  },
+  {
+    "sourceKey": "ny:enactment:2021:322",
+    "bill": "2021-a2395",
+    "chapter": "322",
+    "signedDate": "2021-08-02",
+    "effectiveDate": "2021-08-02",
+    "sourceUrl": "https://nyassembly.gov/leg/?bn=A02395&term=2021&Summary=Y&Actions=Y&Text=Y",
+    "contentSha256": "b6cdc8b0c54e8cdc5efa58050bb3e7428c826786f05b57c72cf297069312be69",
+    "signatureRowSha256": "e28f80ff270b55f7e3b083c20280df37d3549f907fe094ed984b59ff6bb33635",
+    "selectedBlockSha256": "9be953ed5583c55326fdc05b6903905d4a8f236dcdae90ebf7c9549cfcfcb3f3"
+  }
+]

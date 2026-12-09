@@ -15,7 +15,7 @@ The exact normalized 2018 (i)/(j) text matches the retained current statutory gr
 
 ## Historical boundaries remain
 
-These are incapacity-ground dates, not permission to apply today's contact definitions to conduct in 2013 or 2018. Each current contact mapping retains the separately reviewed September 1, 2024 rewrite. Earlier conduct still requires its actual offense definition and other applicable law. Paragraph (k)'s separately bound November 1, 2025 commencement is unchanged. The earlier (e), (f) and (g) initial/intervening ground chronologies remain held.
+These are incapacity-ground dates, not permission to apply today's contact definitions to conduct in 2013 or 2018. Each current contact mapping retains the separately reviewed September 1, 2024 rewrite. Earlier conduct still requires its actual offense definition and other applicable law. Paragraph (k)'s separately bound November 1, 2025 commencement is unchanged. The [earlier-history follow-up](new-york-earlier-institutional-history.md) supplies (g) initial and e/f/g 2000-forward chains; initial (e)/(f) 1996 evidence remains held.
 
 Both new enacted texts retain acquisition time, official URL, full selected bill text, its hash, selected-block metadata and exact signing-row HTML/hash. The original raw pages remain local acquisition artifacts; the repository does not claim archived complete HTML pages. Twenty-two previously retained statutory sources and all instruction excerpts keep their original bytes and acquisition metadata. No independent API comparison is claimed.
 
