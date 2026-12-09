@@ -37,6 +37,28 @@ async function expectNoHorizontalOverflow(page: Page, width: number) {
 }
 
 test.describe("intent navigation and accessibility", () => {
+  for (const [language, home, mobile, breadcrumb] of [
+    ["en", "Home", "Mobile navigation", "Breadcrumb"],
+    ["es", "Inicio", "Navegación móvil", "Ruta de navegación"],
+    ["zh", "首页", "移动导航", "页面路径"],
+  ]) {
+    test(`shared navigation labels follow the selected language: ${language}`, async ({ page }) => {
+      await page.addInitScript(language => localStorage.setItem("i18nextLng", language), language);
+      for (const route of ["/case-timeline", "/quick-reference", "/document-library", "/record-expungement", "/rights-info", "/immigration-guidance/find-attorney"]) {
+        await page.setViewportSize({ width: 1280, height: 900 });
+        await page.goto(route);
+        const trail = page.getByRole("navigation", { name: breadcrumb, exact: true });
+        await expect(trail.getByTestId("breadcrumb-link-0")).toHaveText(home);
+      }
+      await page.goto("/case-timeline");
+      await page.setViewportSize({ width: 320, height: 820 });
+      const nav = page.getByRole("navigation", { name: mobile, exact: true });
+      await expect(nav.getByRole("link", { name: home, exact: true })).toBeVisible();
+      await expect(page.getByTestId("breadcrumb-back-mobile")).toHaveText(home);
+      await expectNoHorizontalOverflow(page, 320);
+    });
+  }
+
   test("language selectors name Simplified Chinese and retain switching on desktop and mobile", async ({ page }) => {
     await page.goto("/");
     for (const [width, id] of [[1280, "desktop"], [320, "mobile"]] as const) {

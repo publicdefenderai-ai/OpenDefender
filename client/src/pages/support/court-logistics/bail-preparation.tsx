@@ -55,7 +55,7 @@ export default function BailPreparation() {
     <ScanFirstPageFrame mainClassName="bail-prep">
       <div className="bail-prep-screen">
         <header>
-          <nav aria-label={t("breadcrumb")}><Link href="/">{t("breadcrumb.home", { keyPrefix: "", defaultValue: "Home" })}</Link> / <Link href="/support/court-logistics">{t("sidebar.courtLogistics")}</Link> / {t("breadcrumb")}</nav>
+          <nav aria-label={t("breadcrumb")}><Link href="/">{t("navigation.home", { keyPrefix: "", defaultValue: "Home" })}</Link> / <Link href="/support/court-logistics">{t("sidebar.courtLogistics")}</Link> / {t("breadcrumb")}</nav>
           <h1>{t("heroTitle")}</h1>
           <p>{t("heroSubtitle")}</p>
           <div className="bail-prep-actions"><a className="bail-prep-primary" href="#documentation">{t("design.start")}</a><a href="#templates">{t("sidebar.templates")}</a></div>

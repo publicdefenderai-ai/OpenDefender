@@ -35,6 +35,8 @@ for (const language of ["en", "es", "zh"] as const) {
       }))).toBe(true);
       await page.emulateMedia({ media: "print" });
       await expect(print).toBeHidden();
+      await expect(form.getByRole("heading", { level: 1 })).toBeHidden();
+      await expect(form.locator("article").first()).toContainText(copy.formTitle);
       await expect(form.locator("details")).toBeHidden();
       await expect(form.locator("article")).toHaveCount(4);
       for (const option of Object.values(copy.options)) await expect(form.getByText(option, { exact: true }).first()).toBeVisible();

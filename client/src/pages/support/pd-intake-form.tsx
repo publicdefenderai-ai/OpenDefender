@@ -41,7 +41,7 @@ export default function PdIntakeForm() {
   const formTitle = t("pdIntakeForm.formTitle");
   return (
     <ScanFirstPageFrame mainClassName="pd-intake-page">
-      <header>
+      <header className="print:hidden">
         <p>{t("pdIntakeForm.badge")}</p>
         <h1>{t("pdIntakeForm.title")}</h1>
         <p>{t("pdIntakeForm.intro")}</p>

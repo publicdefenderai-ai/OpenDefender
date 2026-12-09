@@ -88,8 +88,8 @@ for (const language of ['en', 'es', 'zh']) for (const theme of ['light', 'dark']
     for (const text of [guidance.overview, 'Fixture critical warning', 'Fixture rights reminder', 'Fixture resource description', 'Fixture uncertainty details']) await expect(plan).toContainText(text);
   });
 }
-test('desktop export retains confirmation and produces PDF', async ({ page }, testInfo) => {
-  await setup(page);
+for (const language of ['en', 'es', 'zh']) test(`desktop export retains confirmation and readable PDF priority markers: ${language}`, async ({ page }, testInfo) => {
+  await setup(page, language);
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto('/case-guidance?session=design-results');
   await expect(page.getByTestId('guidance-dashboard')).toBeVisible();
@@ -104,7 +104,18 @@ test('desktop export retains confirmation and produces PDF', async ({ page }, te
   const stream = await download.createReadStream();
   const chunks: Buffer[] = [];
   for await (const chunk of stream!) chunks.push(Buffer.from(chunk));
-  expect(Buffer.concat(chunks).subarray(0, 5).toString()).toBe('%PDF-');
+  const bytes = Buffer.concat(chunks);
+  expect(bytes.subarray(0, 5).toString()).toBe('%PDF-');
+  await download.saveAs(testInfo.outputPath('export.pdf'));
+  const parser = new PDFParse({ data: new Uint8Array(bytes) });
+  try {
+    const text = (await parser.getText()).text.replace(/\s+/g, ' ');
+    for (const urgency of ['URGENT', 'HIGH', 'MEDIUM', 'LOW']) expect(text).toContain(`> ${urgency}`);
+    expect(text).not.toContain('%¸');
+    expect(text).toContain(guidance.overview);
+  } finally {
+    await parser.destroy();
+  }
 });
 test('expired session remains recoverable', async ({ page }, testInfo) => {
   await setup(page);
@@ -193,11 +204,15 @@ for (const hasAttorney of [true, false, null]) {
     await screen.getByTestId('button-toggle-dynamic-response-0').click();
     await screen.getByTestId('collapsible-uncertainties').click();
 
-    async function verifyDocument(bytes: Buffer) {
+    async function verifyDocument(bytes: Buffer, downloaded = false) {
       const parser = new PDFParse({ data: new Uint8Array(bytes) });
       try {
         const document = (await parser.getText()).text.replace(/\s+/g, ' ');
         for (const fragment of fragments) expect(document).toContain(fragment);
+        if (downloaded) {
+          for (const urgency of ["URGENT", "HIGH", "MEDIUM", "LOW"]) expect(document).toContain(`> ${urgency}`);
+          expect(document).not.toContain("%¸");
+        }
       } finally {
         await parser.destroy();
       }
@@ -214,7 +229,7 @@ for (const hasAttorney of [true, false, null]) {
     const path = testInfo.outputPath('export.pdf');
     await download.saveAs(path);
     const { readFile } = await import('node:fs/promises');
-    await verifyDocument(await readFile(path));
+    await verifyDocument(await readFile(path), true);
   });
 }
 

@@ -34,7 +34,7 @@ export default function RightsInfo() {
   ];
   return (
     <ScanFirstPageFrame mainClassName="rights-page">
-      <PageBreadcrumb items={[{ label: t("breadcrumb.home", "Home"), href: "/" }]} currentPage={t("rights.hero.title")} />
+      <PageBreadcrumb items={[{ label: t("navigation.home", "Home"), href: "/" }]} currentPage={t("rights.hero.title")} />
       <header className="rights-width rights-intro">
         <h1 data-testid="heading-rights-title">{t("rights.hero.title")}</h1>
         <p data-testid="text-rights-subtitle">{t("rights.hero.subtitle")}</p>

@@ -635,7 +635,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       if (urgency === 'URGENT') doc.setTextColor(192, 0, 0);
       else if (urgency === 'HIGH') doc.setTextColor(180, 100, 0);
       else doc.setTextColor(80, 80, 80);
-      doc.text(`\u25b8 ${urgency}`, margin + 5, yPosition);
+      // Keep the marker encodable by both the built-in Latin and embedded CJK fonts.
+      doc.text(`> ${urgency}`, margin + 5, yPosition);
       yPosition += 5;
       // Action text — markdown stripped so **bold** never appears raw
       doc.setFontSize(10);

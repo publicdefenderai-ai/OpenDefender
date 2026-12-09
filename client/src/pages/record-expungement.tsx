@@ -16,7 +16,7 @@ export default function RecordExpungement() {
   const screener = "/support/reputation/eligibility";
   return (
     <ScanFirstPageFrame>
-      <PageBreadcrumb items={[{ label: t("breadcrumb.home"), href: "/" }]} currentPage={t("recordExpungement.hero.title")} />
+      <PageBreadcrumb items={[{ label: t("navigation.home"), href: "/" }]} currentPage={t("recordExpungement.hero.title")} />
       <div className="mx-auto max-w-4xl px-5 pb-16 sm:px-10">
         <header className="py-12" id="expungement-check">
           <h1 className="max-w-2xl text-4xl font-medium tracking-tight sm:text-6xl">{copy.title}</h1>
