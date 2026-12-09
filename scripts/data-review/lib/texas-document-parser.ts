@@ -96,4 +96,3 @@ export function extractDocument(
     effectiveDateStart: extractLatestEffectiveDate(text),
   };
 }
-
