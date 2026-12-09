@@ -1,3 +1,4 @@
+import minorSolicitation from "./texas-minor-solicitation.json";
 import preparatoryOffenses from "./texas-preparatory-offenses.json";
 import homicideReplacements from "./texas-homicide-replacements.json";
 import { isHeldTexasBaseline } from "./texas-baseline-hold";
@@ -76,6 +77,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 
 export const texasReviewedRecords = [
   ...preparatoryOffenses,
+  ...minorSolicitation,
   ...homicideReplacements,
   ...credentialFraud,
   ...counterfeitObjects,

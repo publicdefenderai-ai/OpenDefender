@@ -1,0 +1,182 @@
+{
+  "scopes": [
+    {
+      "chargeId": "tx-pc-15-031-a-ordinary-capital",
+      "objectCode": "PE",
+      "objectSection": "19.03",
+      "objectSubdivision": "(a),(b)",
+      "eligibility": "CR42A.054(a)",
+      "conditions": "Capital murder requires its particular murder and aggravating conditions."
+    },
+    {
+      "chargeId": "tx-pc-15-031-a-ordinary-first",
+      "objectCode": "PE",
+      "objectSection": "29.03",
+      "objectSubdivision": "(a),(b)",
+      "eligibility": "CR42A.054(a)",
+      "conditions": "Aggravated robbery is F1."
+    },
+    {
+      "chargeId": "tx-pc-15-031-a-gang-first",
+      "objectCode": "PE",
+      "objectSection": "29.03",
+      "objectSubdivision": "(a),(b)",
+      "eligibility": "CR42A.054(a)",
+      "conditions": "Aggravated robbery is F1."
+    },
+    {
+      "chargeId": "tx-pc-15-031-a-ordinary-second",
+      "objectCode": "PE",
+      "objectSection": "21.11",
+      "objectSubdivision": "(a)(1),(d)",
+      "eligibility": "CR42A.054(a)",
+      "conditions": "Indecency involving sexual contact is F2; the section’s age, intent and defense conditions remain applicable."
+    },
+    {
+      "chargeId": "tx-pc-15-031-a-gang-second",
+      "objectCode": "PE",
+      "objectSection": "21.11",
+      "objectSubdivision": "(a)(1),(d)",
+      "eligibility": "CR42A.054(a)",
+      "conditions": "Indecency involving sexual contact is F2; the section’s age, intent and defense conditions remain applicable."
+    },
+    {
+      "chargeId": "tx-pc-15-031-a-ordinary-third",
+      "objectCode": "PE",
+      "objectSection": "21.11",
+      "objectSubdivision": "(a)(2),(d)",
+      "eligibility": "CR42A.054(a)",
+      "conditions": "Indecent exposure under this child-specific section is F3; this is not generic indecent exposure under21.08."
+    },
+    {
+      "chargeId": "tx-pc-15-031-a-gang-third",
+      "objectCode": "PE",
+      "objectSection": "21.11",
+      "objectSubdivision": "(a)(2),(d)",
+      "eligibility": "CR42A.054(a)",
+      "conditions": "Indecent exposure under this child-specific section is F3; this is not generic indecent exposure under21.08."
+    },
+    {
+      "chargeId": "tx-pc-15-031-a-gang-state-jail",
+      "objectCode": "PE",
+      "objectSection": "43.26",
+      "objectSubdivision": "(c-3)",
+      "eligibility": "CR42A.054(a)",
+      "conditions": "The computer-generated depiction branch supplies a SJF object only under its actual conditions."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-ordinary-first",
+      "objectCode": "PE",
+      "objectSection": "22.021",
+      "objectSubdivision": "(a),(e)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Aggravated sexual assault is F1; actual elements and age/consent conditions remain required."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-gang-first",
+      "objectCode": "PE",
+      "objectSection": "22.021",
+      "objectSubdivision": "(a),(e)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Aggravated sexual assault is F1; actual elements and age/consent conditions remain required."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-ordinary-second",
+      "objectCode": "PE",
+      "objectSection": "21.11",
+      "objectSubdivision": "(a)(1),(d)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Indecency involving sexual contact is F2; the section’s age, intent and defense conditions remain applicable."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-gang-second",
+      "objectCode": "PE",
+      "objectSection": "21.11",
+      "objectSubdivision": "(a)(1),(d)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Indecency involving sexual contact is F2; the section’s age, intent and defense conditions remain applicable."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-ordinary-third",
+      "objectCode": "PE",
+      "objectSection": "21.11",
+      "objectSubdivision": "(a)(2),(d)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Indecent exposure under this child-specific section is F3; this is not generic indecent exposure under21.08."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-gang-third",
+      "objectCode": "PE",
+      "objectSection": "21.11",
+      "objectSubdivision": "(a)(2),(d)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Indecent exposure under this child-specific section is F3; this is not generic indecent exposure under21.08."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-gang-state-jail",
+      "objectCode": "PE",
+      "objectSection": "43.02",
+      "objectSubdivision": "(a),(c)(2)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Three or more qualifying prior prostitution convictions make the identified object offense SJF; priors are not inferred or transferred between people."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-ordinary-class-a",
+      "objectCode": "PE",
+      "objectSection": "43.02",
+      "objectSubdivision": "(a),(c)(1)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "One or two qualifying prior prostitution convictions are required for the Class A object."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-gang-class-a",
+      "objectCode": "PE",
+      "objectSection": "43.02",
+      "objectSubdivision": "(a),(c)(1)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "One or two qualifying prior prostitution convictions are required for the Class A object."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-ordinary-class-b",
+      "objectCode": "PE",
+      "objectSection": "43.02",
+      "objectSubdivision": "(a),(c)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Ordinary prostitution is a Class B object; the actual fee/sexual-conduct conditions and defenses still apply."
+    },
+    {
+      "chargeId": "tx-pc-15-031-b-gang-class-b",
+      "objectCode": "PE",
+      "objectSection": "43.02",
+      "objectSubdivision": "(a),(c)",
+      "eligibility": "PE15.031(b)",
+      "conditions": "Ordinary prostitution is a Class B object; the actual fee/sexual-conduct conditions and defenses still apply."
+    }
+  ],
+  "unpublishedApplications": [
+    {
+      "id": "TX02-MINOR-SJF-LOWERING-A",
+      "scope": "15.031(a) with a state-jail-felony object absent gang findings",
+      "disposition": "No category assigned",
+      "nextAction": "Resolve cross-class lowering from primary authority; 15.031(e) lacks the express SJF-to-Class-A language in15.01 and15.02."
+    },
+    {
+      "id": "TX02-MINOR-SJF-LOWERING-B",
+      "scope": "15.031(b) with a state-jail-felony object absent gang findings",
+      "disposition": "No category assigned",
+      "nextAction": "Same statutory category-boundary review; the object remains in family scope."
+    },
+    {
+      "id": "TX02-MINOR-GANG-CAPITAL",
+      "scope": "15.031(a) with a capital object and all gang findings",
+      "disposition": "No punishment range assigned",
+      "nextAction": "Reconcile same-category text with capital sentencing and constitutional limitations for noncompleted homicide before publishing a sentence."
+    }
+  ],
+  "otherBoundaries": [
+    "15.04(d) application to minor solicitation requires its own statutory finding; the nonpublished Chrisman opinion did not adjudicate disputed entitlement.",
+    "No Chapter15 object is generated despite15.03 appearing in42A.054(a).",
+    "15.032 does not replace actual-child condition with belief alone.",
+    "Below-Class-C punishment following a claimed15.04(d) finding on the supported ClassC resulting row remains with the existing TX-02 lower-category question; no lower sentence is assigned."
+  ]
+}
