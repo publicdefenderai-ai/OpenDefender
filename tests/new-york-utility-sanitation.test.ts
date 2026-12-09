@@ -45,7 +45,7 @@ describe('NY utility and sanitation prerequisite research',()=>{
   const p=build();p.records[0].chronology.initialEnactmentBinding=p.records[3].chronology.initialEnactmentBinding;expect(()=>validate(p)).toThrow('candidate changed');
  });
  it('preserves every original hold and independently counts the expanded full-state inventory',async()=>{
-  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:18,recordMappings:192,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:126,retainedTextVersions:126,conflictingKeys:0,publicationReady:0});
+  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:19,recordMappings:194,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:129,retainedTextVersions:129,conflictingKeys:0,publicationReady:0});
   for(const scope of ['3','11']){const h=i.holds.find((h:any)=>h.id===`ny-pen-120-05-${scope}-held`);expect(h.researchFollowups.find((f:any)=>f.status.startsWith('partial_utility')).replacementCandidateIds).toHaveLength(scope==='3'?3:2);expect(h.researchFollowups.some((f:any)=>f.status.startsWith('partial_civic'))).toBe(true);}
   for(const r of build().records){expect(r.publicationStatus).toMatch(/^blocked/);expect(r.translationDisposition).toEqual({en:'research_source_language',es:'untranslated',zh:'untranslated'});}
  });

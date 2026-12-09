@@ -85,3 +85,7 @@ npm run check
 ```
 
 74 focused tests passed across five files, including 21 new tests. TypeScript passed. The new and four earlier research replays passed. Independently re-parsing the original raw acquisitions reproduced all 24 titles, statutory bodies, HTML hashes and text hashes. Eight confirmed meaning/binding mutations are rejected. No full release suite, live API acquisition, database integration or production check is claimed.
+
+## Later qualification packet
+
+The [strangulation follow-up](new-york-strangulation.md) supplies retained instruction, initial 2010 enactment and identified defense-amendment evidence for the two existing §121.12 rows. Their original candidate records and sources remain unchanged; qualifications attach separately in the full inventory. That follow-up also adds two §121.13 research alternatives and keeps §121.13-a assigned as remaining scope. It does not clear publication or complete later-authority/currentness review.
