@@ -9,7 +9,7 @@ The retained official navigation contains:
 - 75 Penal Law articles: 49 specific-offense articles, 15 general/sentencing articles and 11 Part 4 articles.
 - 873 distinct Penal Law section navigation identities. The publisher's `260.31` and `260.31*2` identities remain separate.
 - 134 law-directory entries: 94 consolidated laws, 32 unconsolidated laws and eight Court Acts. Penal Law is one of the 134; the other 133 remain routed sources whose sections require inventory.
-- 28 Penal Law sections with some existing candidate mappings. The 189 mappings, 117 statutory keys and 35 historical holds are unchanged. Some mappings do not establish complete section coverage.
+- 28 Penal Law sections with some existing candidate mappings. The contempt follow-up brings the current integrated candidate to 192 mappings and 122 statutory keys; all 35 historical hold records remain. Navigation identities and routing are unchanged. Some mappings do not establish complete section coverage.
 
 Every article and section has a completion-ledger family route. Every law-directory identity has an outside-law route or, for Penal Law, the Penal navigation route. An unfamiliar law remains in NY-X06 for classification, never silently excluded. General/sentencing articles remain a cross-family obligation; Part 4 enterprise, money-laundering, terrorism and other provisions are not omitted.
 
@@ -42,6 +42,6 @@ The independently asserted fixture totals are intentionally fixed to this eviden
 
 The 43 previously missing article-page inventories are closed. Every enumerated section now needs a substantive disposition within its named family. Outside-law work can proceed from the 133 explicitly routed sources rather than an unbounded list of examples. New source classes or local jurisdictions remain explicit additions, not implied exhaustive coverage.
 
-An environment-presence check found no local `NY_SENATE_API_KEY`; no value or secret file was read. The existing 117-key candidate source comparison still needs an approved API-enabled environment. This navigation work does not replace that comparison or clear currentness, chronology, judicial, language, identity, runtime or publication prerequisites.
+An environment-presence check found no local `NY_SENATE_API_KEY`; no value or secret file was read. The current 122-key candidate source comparison still needs an approved API-enabled environment. This navigation work does not replace that comparison or clear currentness, chronology, judicial, language, identity, runtime or publication prerequisites.
 
 Preparation and acquisition: December 7, 2026. Base: `b02486a9e2c7009922b43933267638a326233d6f`. The completion ledger's family IDs are reproduced as routing conventions; this draft does not depend on the unmerged ledger PR or change PR 384. No receipt, import, production or publication operation is included.

@@ -1,17 +1,17 @@
 # New York completion ledger
 
-Original accounting snapshot: December 7, 2026, base `b02486a9e2c7009922b43933267638a326233d6f`; the accompanying JSON preserves that historical snapshot. Current update on base `8fbccb55408129a75033f8242383be0c29d84315`: PR [384](https://github.com/publicdefenderai-ai/OpenDefender/pull/384) is merged. Its six i/j chronology updates and this candidate’s nine e/f/g history bindings add no mappings or publication clearance. PR 387 navigation enumeration remains a separate review item.
+Original accounting snapshot: December 7, 2026, base `b02486a9e2c7009922b43933267638a326233d6f`; the accompanying JSON preserves that historical snapshot. Current integrated candidate includes main `0509de37` plus unchanged PR 387 and PR 390 parents, which remain separate merge prerequisites. PR [384](https://github.com/publicdefenderai-ai/OpenDefender/pull/384) is merged. PR 390 supplies nine e/f/g history bindings without adding mappings; this contempt follow-up adds three qualified mappings without publication clearance.
 
 See the [coordinated plan and forecast](../state-completion-ledger.md). This is a complete queue of identified work groups, not a claim that every statutory offense has already been enumerated. [Detailed evidence/accounting](new-york.json) includes mapped sections, packet counts, historical holds, article navigation and catalog identities.
 
 ## Accounting
 
-- 189 research mappings, 18 packets, 13 consequence statements and 117 unique statutory keys. Mappings are applications, not a count of distinct offenses.
+- 192 research mappings, 18 packets, 13 consequence statements and 122 unique statutory keys in this candidate; the historical JSON snapshot remains unchanged. Mappings are applications, not a count of distinct offenses.
 - The mappings touch 28 Penal Law sections in 13 articles. No article is certified complete.
 - The official hierarchy has 49 specific-offense articles, plus 15 general/sentencing and 11 Part 4 articles. Thirty-six specific-offense articles have no mapping in the collector.
-- Thirty-two of 35 historical held rows have research follow-ups. Three contempt alternatives remain unmapped. Neither 35 nor three is the current total of unresolved work.
+- All 35 historical held rows now have some research follow-up, including the three contempt alternatives. This does not count resolved holds or the total remaining work; scope-specific limitations remain.
 - The legacy catalog's 121 identities and title/alias classifications are not substantive clearance. No reviewed replacement package is publication-ready; no current live count was checked here.
-- A bounded section crawl collected 318 distinct section links from 32 article pages and stopped on HTTP 429. Forty-three article pages remain unenumerated in that crawl. These are lower-bound navigation results, not a statewide offense denominator.
+- The historical snapshot’s partial crawl had 318 section links. The integrated PR 387 inventory supplies all 873 Penal Law section navigation identities and 134 law-directory entries, including 133 outside Penal Law. These are source/navigation inventories, not classified statewide offenses or publication clearance.
 
 ## Current prerequisites for researched families
 
@@ -23,10 +23,10 @@ Items below can be combined into family handoffs. They must not be added again a
 | NY-P02 | Acquisition: Older medical and officer chronology | Two EMS plus one emergency-department(3) applications; police/peace initial1967, firefighter1968 and first-aid1984 leads need retained primary enactments. Earlier failed routes are access blockers, not repeated research tasks. |
 | NY-P03 | Acquisition/application: Sanitarian qualifications | Four applications: state sanitary-code qualification and NYC title distinction. Proposed November2026 rule is not effective law; obtain operative rules/title authority and applicable dates. |
 | NY-P04 | Acquisition/application: Camp and railroad trespass | Two camp applications need applicable camp definitions/regulations and instruction treatment. One railroad-purpose CJI/statute discrepancy remains. Complete school evidence already supplied. |
-| NY-P05 | Substantive research: Contempt(5)/(6)/(7) | Three unmapped held alternatives, separately retain speech, publication/jury/proceeding and procedural restrictions. |
+| NY-P05 | Qualified research supplied; application/source review remains | Three previously unmapped alternatives now have independent research rows. All three original holds remain: (5) constitutional publication limits; (6) exact jury mandate/oath and nonexhaustive local rules; (7) Picard as-applied scope and post-remand order details. See [contempt follow-up](../new-york-contempt-followup.md). |
 | NY-P06 | Application review: Property boundary qualifications | §70.10 duplicate-number deed prior-conviction question remains unsupported; §155.30(9) religious-corporation incorporation and actual ownership/valuation/property classification need applicable support. No fabricated resolution. |
 | NY-P07 | Instruction/history: Existing28-section publication prerequisites | Finish exact per-subdivision CJI/judicial scope and applicable chronology beyond specific supplied chains. No reliable count of remaining distinct source tasks yet; generic per-row requirement lists overcount reused work. |
-| NY-P08 | Acquisition/technical comparison: API comparison | Run existing candidate-only full117-key comparison in approved API-enabled environment; local key unavailable. Four-ID17-key checkpoint is not statewide scope. Differences must return to affected records; equality alone does not clear legal/application checks. |
+| NY-P08 | Acquisition/technical comparison: API comparison | Run existing candidate-only full122-key comparison in approved API-enabled environment; local key unavailable. Four-ID17-key checkpoint is not statewide scope. Differences must return to affected records; equality alone does not clear legal/application checks. |
 | NY-P09 | Copy/language: Family-specific product and translations | Preserve exact role/ground qualifications and dates; ES/ZH marked untranslated research. Existing four-ID preview is only rehearsal. General-guide wording belongs to design lane, avoid duplication. |
 | NY-P10 | Integration: Runtime authority and identity integration | Reconcile exact IDs and citation overlays, source requirements and currentness, selector/search, saved-screen, print/PDF all callers; no silent substitution or narrowing of broad legacy records. |
 | NY-P11 | Isolated verification/approval: Release and production reconciliation | Test frozen integrated candidate, independently review/approve package, then separate exact publication and scoped source/eligibility/data approval with live verification. No current live NY result established here. |
@@ -89,3 +89,5 @@ The [official law directory](https://www.nysenate.gov/legislation/laws) includes
 Official [Penal Law hierarchy](https://www.nysenate.gov/legislation/laws/PEN), [specific offenses](https://www.nysenate.gov/legislation/laws/PEN/P3), [consolidated laws](https://www.nysenate.gov/legislation/laws/CONSOLIDATED), [unconsolidated laws](https://www.nysenate.gov/legislation/laws/UNCONSOLIDATED) and [Court Acts](https://www.nysenate.gov/legislation/laws/COURT_ACTS). The hierarchy is a discovery source, not legal clearance. API access is absent locally; use an existing approved environment, never credentials in chat. Do not repeatedly retry an unchanged access failure.
 
 All research, language, product and operational states remain separate. No receipt or production change is made by this ledger.
+
+Current candidate update: the three contempt alternatives now have research follow-ups, so all 35 historical hold records have some follow-up evidence. This is not a count of resolved holds; the scope-specific application and publication limits remain. PR 390 remains a separate parent review dependency.

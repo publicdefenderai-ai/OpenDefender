@@ -7,7 +7,7 @@ import {validateOutput,fetchCandidateDocument as fetchPenalDocument} from '../ne
 const here=path.dirname(fileURLToPath(import.meta.url));
 export async function fetchCandidateDocument(reference,apiKey,fetcher=fetch){
  if(reference.sourceKey.startsWith('ny:PEN:')||reference.sourceKey.startsWith('ny:CPL:'))return fetchPenalDocument(reference,apiKey,fetcher);
- if(!['ny:COR:168-A','ny:COR:168-F','ny:COR:168-L','ny:JUD:753-A'].includes(reference.sourceKey)||!apiKey)throw Error('Exact batch identity and API credential required');
+ if(!['ny:COR:168-A','ny:COR:168-F','ny:COR:168-L','ny:JUD:753-A','ny:JUD:509','ny:JUD:516','ny:JUD:517','ny:JUD:527'].includes(reference.sourceKey)||!apiKey)throw Error('Exact batch identity and API credential required');
  const [,lawId,section]=reference.sourceKey.split(':');
  try{
   const response=await fetcher(`https://legislation.nysenate.gov/api/3/laws/${lawId}/${section}?key=${encodeURIComponent(apiKey)}`,{signal:AbortSignal.timeout(15000),redirect:'error'});

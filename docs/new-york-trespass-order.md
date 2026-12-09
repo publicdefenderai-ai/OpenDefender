@@ -1,6 +1,6 @@
 # New York trespass and court/public-order research
 
-This packet adds **10 research mappings across four benchmark sections**, plus **three explicitly held alternatives**. It changes no runtime catalog, citation overlay, manifest, receipt, eligibility, translation, saved guidance or production data. The three existing New York placeholder holds remain unchanged. None of these mappings is publication-cleared or verified live.
+This packet now contains **13 research mappings across four benchmark sections**, while preserving **three original hold records** with explicit qualified research follow-ups. The December 8 contempt follow-up supplies (5), (6) and (7) without clearing their application or publication limits. It changes no runtime catalog, citation overlay, manifest, receipt, eligibility, translation, saved guidance or production data. The three existing New York placeholder holds remain unchanged. None of these mappings is publication-cleared or verified live.
 
 Base: `38842e5c4aa002db4ea940352785af79dde8ee1b`.
 
@@ -10,10 +10,10 @@ Base: `38842e5c4aa002db4ea940352785af79dde8ee1b`.
 |---|---|---|---|
 | 140.05 | Whole offense | Violation | Judicial construction of unlawful entry/license and conduct-date review remain |
 | 140.15 | (1), (2) | A misdemeanor | Registration/risk status and school exceptions must be applied independently |
-| 215.50 | (1)–(4) | A misdemeanor | (5), (6), (7) separately held |
+| 215.50 | (1)–(7) | A misdemeanor | (5), (6), (7) retain original holds and specific constitutional/procedural qualifications |
 | 240.26 | (1)–(3) | Violation | Speech, legitimate-purpose and labor-activity boundaries remain |
 
-Each row binds its own conduct, the shared statutory preamble where applicable, its section's grading text, sentencing and fine spans, and the exact dependency set. The ten mappings are alternatives, not ten existing catalog identities or ten new live choices.
+Each row binds its own conduct, the shared statutory preamble where applicable, its section's grading text, sentencing and fine spans, and the exact dependency set. These are independently qualified research alternatives, not existing catalog identities or new live choices.
 
 - Trespass under 140.05 is a violation. The 140.00 premises, dwelling and entry/license definitions are retained; public access is not automatically unlawful entry.
 - Section 140.15(2) requires Article 6-C registration and level two or three designation, plus knowledge that the registration-offense victim attends **or formerly attended** the school. All five exceptions remain bound. The separate dwelling/unlawful-entry wording of (1) is not transplanted into (2). Correction Law 168-A, 168-F and 168-L provide retained registration and classification context, not a finding that any particular person is registered or barred from a school. Other Article 6-C duration, relief and individual applicability provisions remain a publication prerequisite if needed for product claims.
@@ -29,7 +29,7 @@ If imprisonment is imposed, the ordinary A-misdemeanor maximum is **364 days**, 
 
 ## Evidence and reproducibility
 
-There are **16 retained Senate human-page documents**: **12 reused without changing acquisition metadata**, and **four newly acquired** Correction/Judiciary dependencies. New acquisitions were made November 28 UTC / November 27 Pacific. Publisher page dates are not treated as substantive effective dates. Every `effectiveDateStart` remains null pending chronology review.
+The original packet retained 16 Senate human-page documents, including 12 reused and four newly acquired Correction/Judiciary dependencies. The December 8 follow-up preserves all 16 unchanged and adds five documents: Judiciary Law 509, 516, 517 and 527, and Penal Law 15.15. There are now **21 retained statutory documents**. New acquisitions were made November 28 UTC / November 27 Pacific. Publisher page dates are not treated as substantive effective dates. Every `effectiveDateStart` remains null pending chronology review.
 
 Original raw HTML for older packets is not present in this checkout's working environment. Reused text hashes and complete metadata are checked against their committed packets; this is not a new claim to have re-fetched or rehashed those original raw pages. The four newly acquired raw HTML files were checked against their recorded page hashes. The source packet contains text and metadata; raw downloads remain outside Git.
 
@@ -43,8 +43,6 @@ npm run check
 
 The collector writes only to a new external candidate directory and validates exact API identities. No API acquisition was performed for this packet. Human-page research does not substitute for the application's approved API authority path. API comparison, amendment chronology, judicial/CJI limits, legacy-ID reconciliation and product/translation review remain prerequisites.
 
-## Benchmark progress and next slice
+## Current follow-up and remaining work
 
-Including this packet, **26 of the 28 selected benchmark sections have at least one research mapping**. This does not mean all subdivisions of those sections are cleared. The remaining wholly unmapped benchmark sections are **130.20 and 170.20**; specialized assault, duplicate-number property provisions and this packet's contempt holds remain separately accounted for.
-
-The benchmark is purposive, not a measured charging-frequency ranking. Acquisition is deduplicated, existing timestamps are preserved, and explicit per-subdivision holds avoid making an entire section wait for unrelated questions. The next lane should resolve the two remaining benchmark sections before treating broader research coverage as complete; publication readiness remains a separate task.
+[The contempt follow-up](new-york-contempt-followup.md) supplies three mappings with independently retained court/rule qualifications. All 28 benchmark sections already have some research mapping; this is not comprehensive statewide coverage. Full current inventory: 18 packets, 192 mappings, 13 consequence statements, 35 historical holds and 122 statutory keys/versions. None is publication-ready merely because it has a mapping. The completion ledger preserves the statewide remaining scope, and the three contempt holds remain linked to application-limited follow-ups.

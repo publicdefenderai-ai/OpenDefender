@@ -1,0 +1,86 @@
+{
+  "evidence": [
+    {
+      "id": "picard",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USCOURTS-ca2-20-03161/pdf/USCOURTS-ca2-20-03161-0.pdf",
+      "contentSha256": "e3360dd380e7aa1c40462ab909ebe04629126d90e6f68aa02a735f68aea8788c",
+      "acquisition": "Official PDF bytes downloaded; pypdf text extraction, selected majority pages. Original extracted spelling retained; concurrence excluded from last Pennekamp page.",
+      "retainedRawPdf": false,
+      "rawPdfSha256": "eb878b80d739c588667d8158bab4c0fc0d6d3417ac6631c9ae001c0fa810330a",
+      "pages": [
+        1,
+        27,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "id": "pennekamp",
+      "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-328/pdf/USREPORTS-328-331.pdf",
+      "contentSha256": "8f22a9896e8f4f38c1eff19df1c2266b4b58ea19e1d86de77ba3ad2e89ffa36b",
+      "acquisition": "Official PDF bytes downloaded; pypdf text extraction, selected majority pages. Original extracted spelling retained; concurrence excluded from last Pennekamp page.",
+      "retainedRawPdf": false,
+      "rawPdfSha256": "daeaacd5d269203465aa827f04f94194272f45f72ffafbdb2bc9a07ae6675b47",
+      "pages": [
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "cji5",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/215/215-50%285%29.pdf",
+      "contentSha256": "54d06c37a216d921d9eceb4c7674e172cacdfbab6c8b8fc192210053e7652bfe",
+      "acquisition": "Selected official web-reader excerpts; line breaks normalized. Full PDF not acquired; no raw PDF bytes or full-document hash claimed.",
+      "retainedRawPdf": false
+    },
+    {
+      "id": "cji6",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/215/215-50%286%29.pdf",
+      "contentSha256": "535db23b5fc7e9d4090b5df57d791cd794c68e5356d4601692cbdc93cd967632",
+      "acquisition": "Selected official web-reader excerpts; line breaks normalized. Direct file retrieval unavailable (403); no raw PDF/HTML bytes or full-document hash claimed.",
+      "retainedRawPdf": false
+    },
+    {
+      "id": "cji7",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/215/215-50%287%29.pdf",
+      "contentSha256": "75bb33e0c5c76325b9e00b9f91711a87460ffdf24ee396e0abad117e17f1aa43",
+      "acquisition": "Selected official web-reader excerpts; line breaks normalized. Full PDF not acquired; no raw PDF bytes or full-document hash claimed.",
+      "retainedRawPdf": false
+    },
+    {
+      "id": "jury-rule",
+      "sourceUrl": "https://www.nycourts.gov/rules/part-128-uniform-rules-jury-system",
+      "contentSha256": "3a70e166a76bc831e7a8f10d297e89dd54f6cdfa836b5fdf3e495f61b91ab89e",
+      "acquisition": "Selected official web-reader excerpts; line breaks normalized. Direct file retrieval unavailable (403); no raw PDF/HTML bytes or full-document hash claimed.",
+      "retainedRawPdf": false
+    }
+  ],
+  "sources": {
+    "ny:PEN:140.05": "9ca35db6482c30bdb26757cbf8210b59fe82512c9689af5c5a6da5d0228036e0",
+    "ny:PEN:140.15": "bf4f1c7ede295c7c642e2672d432954ee0bdafdd8ce8cde1fb7b25d04f714042",
+    "ny:PEN:215.50": "eeaed539aa76cbbf4daf407c141927ff85b3b7b89a2f6c0ee62f4e4dd839bc59",
+    "ny:PEN:240.26": "41026234722ee52982c604080b1a3f39b95ea0c506cb74f4d7ac493af58de5bb",
+    "ny:PEN:140.00": "c7cd579ded50b32cd28c39123e520b89acac12d5686a550988560284011efd37",
+    "ny:PEN:70.15": "c42ad9782002f5f2f67b588cecd5fd447758be9d6b94d546bdeb806abc8f25a6",
+    "ny:PEN:80.05": "34340ff33b4dd7ff0da7819c590ba3b14e0618390861b8636f5f8b7428c68dbe",
+    "ny:PEN:10.00": "fce1b50fd1c570a18acbc64a8ad2dd3f0441a1d0d7a2e37697d69275948f2c70",
+    "ny:PEN:15.05": "d46131dd4d8df91c1dc2a4d60afdde2b975f31d75d583acd7ba527e73fc624a0",
+    "ny:PEN:60.01": "26ac682077046758c02ee14bdb7eeb64cca685577d538b394c4ba9cb505ef02f",
+    "ny:PEN:65.00": "2f9eb9fefe298a5b86bf6f90f4934c44c1580587541ec3118da1e3cf8fcaaed6",
+    "ny:COR:168-A": "5990ba69145b4b830fa0e6d90b16b0a84dd821cb2b4b0319cf7bbe9bbdbd47e7",
+    "ny:COR:168-F": "f7fd99bbbd025df9b9659fc59b3bf79d8f2e999dca5f1b2a9d4828171da258b1",
+    "ny:COR:168-L": "33a3fadf95aab50468d4eb435b5f743e0e75777003bec7c117f471968f2a222c",
+    "ny:JUD:753-A": "166a8c23203617c1c1c6b28bb085b0d804831d6c896914c2bdfc78ebfdca1c0d",
+    "ny:PEN:80.00": "37abae9ec6915e72afecb97975425e9332451377e0b84e7564cf650b577ae500",
+    "ny:JUD:509": "289f49087f0429ce01a6f6de096c399437e70289eaaf1554c0a96dce8dab71bc",
+    "ny:JUD:516": "fe78dde81ec98e8844eb0fdfaf0e648a511ebc493bd2fbb374e1d46d14078be7",
+    "ny:JUD:517": "219fc6d77119d0897517a446906e642e950ff37d047044e5fe5294c2066171d3",
+    "ny:JUD:527": "d156c455cc41848f62278d88e03624b036fa9b7b09868da894eff19fc375d7e2",
+    "ny:PEN:15.15": "d4de9f741d1ad2ac3a60f3e556695516d8a8d45ea014c7f966d28f8b1f48f59e"
+  }
+}

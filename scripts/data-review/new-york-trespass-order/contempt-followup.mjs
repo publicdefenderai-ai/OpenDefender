@@ -1,0 +1,41 @@
+/** Three retained contempt alternatives with separately bound application limits. */
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+const read = file => JSON.parse(fs.readFileSync(new URL(file,import.meta.url),'utf8'));
+const hash = text => createHash('sha256').update(text).digest('hex');
+const pins = read('contempt-pins.json');
+const span = (doc,role,start=0,end=doc.text.length) => {
+ if(start<0||end<=start||end>doc.text.length)throw Error('Missing contempt evidence boundary');
+ return {role,sourceKey:doc.sourceKey,contentSha256:doc.contentSha256,start,end,text:doc.text.slice(start,end)};
+};
+const subset = (doc,role,from,to) => {
+ const start=doc.text.indexOf(from);return span(doc,role,start,to?doc.text.indexOf(to,start+from.length):doc.text.length);
+};
+export function buildFollowup(sources,evidence=read('contempt-evidence.json')) {
+ if(sources.length!==21||new Set(sources.map(s=>s.sourceKey)).size!==21||evidence.length!==6)throw Error('Contempt dependency set incomplete');
+ for(const source of sources)if(pins.sources[source.sourceKey]!==source.contentSha256||hash(source.text)!==source.contentSha256)throw Error('Contempt source version changed');
+ for(let i=0;i<evidence.length;i++){
+  for(const [key,value]of Object.entries(pins.evidence[i]))if(JSON.stringify(evidence[i][key])!==JSON.stringify(value))throw Error('Judicial evidence identity changed');
+  if(hash(evidence[i].text)!==pins.evidence[i].contentSha256||!Number.isFinite(Date.parse(evidence[i].retrievedAt)))throw Error('Judicial evidence text changed');
+ }
+ const docs=new Map(sources.map(s=>[s.sourceKey,s])),get=key=>docs.get('ny:'+key),primary=get('PEN:215.50');
+ const citation=id=>{const e=evidence.find(e=>e.id===id);return {id,sourceUrl:e.sourceUrl,contentSha256:e.contentSha256,text:e.text,acquisition:e.acquisition};};
+ const specifications=[
+  {scope:'5',summary:'Knowingly publishing a false or grossly inaccurate report of a court’s proceedings. The knowledge requirement is not replaced by mere error, disagreement or criticism. The printed prohibition is subject to constitutional limits on contempt by publication.',
+   qualification:'Pennekamp reversed contempt based on newspaper criticism of judicial conduct, despite assumed deliberate factual distortion, because the danger to fair judicial administration lacked the necessary clearness and immediacy on that record. It did not decide New York §215.50(5) or establish that every false report is protected. A statutory and CJI match alone does not establish a constitutionally permissible prosecution.',
+   evidenceIds:['cji5','pennekamp'],deps:['PEN:15.05'],unresolved:['Case-specific speech, procedural and constitutional application; no blanket enforceability or invalidity conclusion','Full current judicial treatment of §215.50(5) and applicable historical enactment chain']},
+  {scope:'6',summary:'Intentional failure to obey a mandate, process or notice issued under the jury-service statutes or rules specifically incorporated in this subdivision, or intentional refusal to be sworn as provided there. The actual issuing authority and required act must be established; this is not a general offense for disobeying any government notice.',
+   qualification:'The CJI requires conscious objective or purpose and identifies the applicable law or rule as a necessary predicate. Judiciary Law 509 and 516 supply questionnaire/interview and service-summons authority; 517 supplies postponement and excusal context. Section 527 describes a separate civil noncompliance procedure, including receipt, notice and hearing protections, a maximum $250 civil penalty, and an order fixing jury service. Its civil preponderance standard is not the criminal burden of proof. Rule 128.12(a) calls for inquiry into nonresponse. Nonresponse alone is not proof of criminal intent. The retained examples do not exhaust every incorporated rule, local special statute or oath authority.',
+   evidenceIds:['cji6','jury-rule'],deps:['PEN:15.05','JUD:509','JUD:516','JUD:517','JUD:527'],unresolved:['Identify the exact mandate or oath, lawful statutory/rule/special-statute authority, service and required conduct in each application','Other incorporated jury provisions and local special statutes are not exhaustively retained','Full Iannielli opinion and original 1972 enactment not retained; CJI reference/date is not a substitute']},
+  {scope:'7',summary:'The printed alternative addresses specified calling aloud, shouting or signs on or along a public street or sidewalk within 200 feet of a courthouse, concerning a trial being held there, the character of its court or jury, or requested action in that trial. It is not a blanket prohibition on courthouse-adjacent advocacy.',
+   qualification:'In Picard, the Second Circuit vacated the district court’s facial injunction and remanded for narrower relief for the conduct presented: advocacy unconnected to a specific trial through non-intrusive, non-disruptive leafletting. The majority did not decide the constitutionality of every other application or the appropriate buffer size on a different factual record. The older CJI’s printed elements do not incorporate that decision. No categorical strict-liability conclusion is drawn from the absence of an express mental-state word; §15.15 and judicial application remain relevant.',
+   evidenceIds:['cji7','picard'],deps:['PEN:15.15'],unresolved:['Case-specific First Amendment scrutiny, mens rea and procedural application remain required','Exact post-remand injunction and parties/notice scope are not retained in this packet','No blanket invalidity, blanket validity or permission for targeted trial interference; historical enactment chain not supplied']},
+ ];
+ const common=['PEN:10.00','PEN:15.05','PEN:60.01','PEN:65.00','PEN:70.15','PEN:80.05','PEN:80.00'];
+ const records=specifications.map(p=>{
+  const start=primary.text.indexOf(`${p.scope}. `),end=p.scope==='7'?primary.text.lastIndexOf('\n\n'):primary.text.indexOf(`${Number(p.scope)+1}. `,start);
+  const bindings=[span(primary,'conduct_subdivision',start,end),subset(primary,'grading','Criminal contempt in the second degree is'),...Array.from(new Set([...common,...p.deps])).map(key=>span(get(key),'dependency_context')),subset(get('PEN:70.15'),'ordinary_imprisonment','1. Class A','1-a.'),subset(get('PEN:80.05'),'ordinary_fine','1. Class A','2.'),subset(get('PEN:80.05'),'alternative_gain_fine','5. Alternative','6.')];
+  return {candidateId:`ny-pen-215-50-${p.scope}`,section:'215.50',scope:p.scope,officialTitle:primary.officialTitle,summary:p.summary,statutoryGrade:'class A misdemeanor',sentencingSummary:'If imprisonment is imposed, ordinary class A misdemeanor confinement is no more than 364 days; the ordinary individual fine is no more than $1,000. These are statutory sentencing limits, not a prediction of outcome.',fineQualification:'Section 80.05(5) permits the alternative gain-based fine, subject to 80.00(2)–(3). Corporate fines, restitution, fees and special dispositions are not resolved here.',bindings,limitations:{application:p.qualification,unresolved:p.unresolved,judicialEvidence:p.evidenceIds.map(citation)},chronology:{status:'held_enacted_history_and_offense_date_application',instructionApplicabilityLabel:'Committed on or after September 1, 1972',qualification:'The instruction label is retained as instruction metadata, not proof of the original act or every amendment. Current class A 364-day sentencing also needs offense-date application.'},translationDisposition:{en:'research_draft',es:'untranslated',zh:'untranslated'},publicationStatus:'blocked_pending_application_history_API_translation_and_product_review'};
+ });
+ return {records,priorHoldDispositions:records.map(r=>({candidateId:r.candidateId+'-held',status:'contempt_research_supplied_application_and_publication_limits_remain',replacementCandidateIds:[r.candidateId],remaining:r.limitations.unresolved})),scopeNotes:['All three original contempt hold records remain visible; research follow-ups do not authorize publication','The five new statutory source identities and six judicial/rule evidence excerpts do not resolve every incorporated local jury rule or historical source','Existing ten trespass/order/harassment mappings remain unchanged; this adds three independently qualified research mappings']};
+}
