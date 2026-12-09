@@ -1,0 +1,3794 @@
+[
+  {
+    "id": "tx-pc-15-031-a-ordinary-capital",
+    "name": "Solicitation of a minor: (a) capital felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(a)",
+    "citation": "Tex. Penal Code §15.031(a), (e)",
+    "conduct": "With intent that a qualifying offense listed in Article 42A.054(a) be committed, requesting, commanding or attempting to induce an actual minor younger than 17 to engage in specific conduct that would constitute that offense or make the minor a party to it. This branch does not substitute an adult merely believed to be a minor. Article 42A.054(a) includes restricted injury, burglary and drug branches; their specified victim, purpose, grade or enhancement conditions must be satisfied, not just the section number. This choice requires an intended capital felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000 under §12.32. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "19.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-a-ordinary-first",
+    "name": "Solicitation of a minor: (a) first-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(a)",
+    "citation": "Tex. Penal Code §15.031(a), (e)",
+    "conduct": "With intent that a qualifying offense listed in Article 42A.054(a) be committed, requesting, commanding or attempting to induce an actual minor younger than 17 to engage in specific conduct that would constitute that offense or make the minor a party to it. This branch does not substitute an adult merely believed to be a minor. Article 42A.054(a) includes restricted injury, burglary and drug branches; their specified victim, purpose, grade or enhancement conditions must be satisfied, not just the section number. This choice requires an intended first-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000 under §12.33. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "29.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-a-gang-first",
+    "name": "Solicitation of a minor: (a) gang findings, first-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(a)",
+    "citation": "Tex. Penal Code §15.031(a), (e)",
+    "conduct": "With intent that a qualifying offense listed in Article 42A.054(a) be committed, requesting, commanding or attempting to induce an actual minor younger than 17 to engage in specific conduct that would constitute that offense or make the minor a party to it. This branch does not substitute an adult merely believed to be a minor. Article 42A.054(a) includes restricted injury, burglary and drug branches; their specified victim, purpose, grade or enhancement conditions must be satisfied, not just the section number. This choice requires an intended first-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000 under §12.32. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "29.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-a-ordinary-second",
+    "name": "Solicitation of a minor: (a) second-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(a)",
+    "citation": "Tex. Penal Code §15.031(a), (e)",
+    "conduct": "With intent that a qualifying offense listed in Article 42A.054(a) be committed, requesting, commanding or attempting to induce an actual minor younger than 17 to engage in specific conduct that would constitute that offense or make the minor a party to it. This branch does not substitute an adult merely believed to be a minor. Article 42A.054(a) includes restricted injury, burglary and drug branches; their specified victim, purpose, grade or enhancement conditions must be satisfied, not just the section number. This choice requires an intended second-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000 under §12.34. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": "(a)(1),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-a-gang-second",
+    "name": "Solicitation of a minor: (a) gang findings, second-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(a)",
+    "citation": "Tex. Penal Code §15.031(a), (e)",
+    "conduct": "With intent that a qualifying offense listed in Article 42A.054(a) be committed, requesting, commanding or attempting to induce an actual minor younger than 17 to engage in specific conduct that would constitute that offense or make the minor a party to it. This branch does not substitute an adult merely believed to be a minor. Article 42A.054(a) includes restricted injury, burglary and drug branches; their specified victim, purpose, grade or enhancement conditions must be satisfied, not just the section number. This choice requires an intended second-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000 under §12.33. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": "(a)(1),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-a-ordinary-third",
+    "name": "Solicitation of a minor: (a) third-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(a)",
+    "citation": "Tex. Penal Code §15.031(a), (e)",
+    "conduct": "With intent that a qualifying offense listed in Article 42A.054(a) be committed, requesting, commanding or attempting to induce an actual minor younger than 17 to engage in specific conduct that would constitute that offense or make the minor a party to it. This branch does not substitute an adult merely believed to be a minor. Article 42A.054(a) includes restricted injury, burglary and drug branches; their specified victim, purpose, grade or enhancement conditions must be satisfied, not just the section number. This choice requires an intended third-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in a state jail and a possible fine up to $10,000 under §12.35. Separate §12.35(c) and §12.425 findings can alter punishment; deadly-weapon or qualifying-prior facts are not presumed. A §12.44 reduction or community supervision is not automatic. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": "(a)(2),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(17)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-a-gang-third",
+    "name": "Solicitation of a minor: (a) gang findings, third-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(a)",
+    "citation": "Tex. Penal Code §15.031(a), (e)",
+    "conduct": "With intent that a qualifying offense listed in Article 42A.054(a) be committed, requesting, commanding or attempting to induce an actual minor younger than 17 to engage in specific conduct that would constitute that offense or make the minor a party to it. This branch does not substitute an adult merely believed to be a minor. Article 42A.054(a) includes restricted injury, burglary and drug branches; their specified victim, purpose, grade or enhancement conditions must be satisfied, not just the section number. This choice requires an intended third-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000 under §12.34. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": "(a)(2),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-a-gang-state-jail",
+    "name": "Solicitation of a minor: (a) gang findings, state jail felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(a)",
+    "citation": "Tex. Penal Code §15.031(a), (e)",
+    "conduct": "With intent that a qualifying offense listed in Article 42A.054(a) be committed, requesting, commanding or attempting to induce an actual minor younger than 17 to engage in specific conduct that would constitute that offense or make the minor a party to it. This branch does not substitute an adult merely believed to be a minor. Article 42A.054(a) includes restricted injury, burglary and drug branches; their specified victim, purpose, grade or enhancement conditions must be satisfied, not just the section number. This choice requires an intended state jail felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in a state jail and a possible fine up to $10,000 under §12.35. Separate §12.35(c) and §12.425 findings can alter punishment; deadly-weapon or qualifying-prior facts are not presumed. A §12.44 reduction or community supervision is not automatic. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": "(c-3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(17)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-ordinary-first",
+    "name": "Solicitation of a minor: (b) first-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended first-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000 under §12.33. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-gang-first",
+    "name": "Solicitation of a minor: (b) gang findings, first-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended first-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions.",
+    "penalty": "First-degree felony: ordinarily 5–99 years or life in prison and a possible fine up to $10,000 under §12.32. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-ordinary-second",
+    "name": "Solicitation of a minor: (b) second-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended second-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000 under §12.34. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-gang-second",
+    "name": "Solicitation of a minor: (b) gang findings, second-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended second-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000 under §12.33. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-ordinary-third",
+    "name": "Solicitation of a minor: (b) third-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended third-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in a state jail and a possible fine up to $10,000 under §12.35. Separate §12.35(c) and §12.425 findings can alter punishment; deadly-weapon or qualifying-prior facts are not presumed. A §12.44 reduction or community supervision is not automatic. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(17)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-gang-third",
+    "name": "Solicitation of a minor: (b) gang findings, third-degree felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended third-degree felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000 under §12.34. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-gang-state-jail",
+    "name": "Solicitation of a minor: (b) gang findings, state jail felony object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "felony",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended state jail felony. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions.",
+    "penalty": "State jail felony: ordinarily 180 days–2 years in a state jail and a possible fine up to $10,000 under §12.35. Separate §12.35(c) and §12.425 findings can alter punishment; deadly-weapon or qualifying-prior facts are not presumed. A §12.44 reduction or community supervision is not automatic. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(17)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-ordinary-class-a",
+    "name": "Solicitation of a minor: (b) Class A misdemeanor object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "misdemeanor",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended Class A misdemeanor. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice. These misdemeanor-object categories concern §43.02: its Class B base and Class A one-or-two-prior branch are distinct. The requested conduct and applicable defenses remain necessary; the minor’s personal nonresponsibility is separately addressed by §15.031(d).",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. Any §12.43 repeat-offender minimum requires its specified prior and any required confinement assessment. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-gang-class-a",
+    "name": "Solicitation of a minor: (b) gang findings, Class A misdemeanor object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "misdemeanor",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended Class A misdemeanor. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions. These misdemeanor-object categories concern §43.02: its Class B base and Class A one-or-two-prior branch are distinct. The requested conduct and applicable defenses remain necessary; the minor’s personal nonresponsibility is separately addressed by §15.031(d).",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. Any §12.43 repeat-offender minimum requires its specified prior and any required confinement assessment. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-ordinary-class-b",
+    "name": "Solicitation of a minor: (b) Class B misdemeanor object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "misdemeanor",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended Class B misdemeanor. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The additional gang findings in §15.031(e)(1)–(2) are not included in this ordinary lower-category choice. These misdemeanor-object categories concern §43.02: its Class B base and Class A one-or-two-prior branch are distinct. The requested conduct and applicable defenses remain necessary; the minor’s personal nonresponsibility is separately addressed by §15.031(d).",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500 under §12.23. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) lowers the established solicited-offense category once. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. The outcome of a claimed lower-grade mitigation below Class C requires separate legal resolution; no lower sentence is assigned here.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-031-b-gang-class-b",
+    "name": "Solicitation of a minor: (b) gang findings, Class B misdemeanor object",
+    "officialTitle": "CRIMINAL SOLICITATION OF A MINOR.",
+    "category": "misdemeanor",
+    "code": "15.031(b)",
+    "citation": "Tex. Penal Code §15.031(b), (e)",
+    "conduct": "With intent that an offense under §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, §22.011, §22.021, §43.02, §43.021, §43.05(a)(2) or §43.25 be committed, by any means requesting, commanding or attempting to induce a minor younger than 17, or another person believed to be younger than 17, to engage in conduct constituting that offense or making that person a party to it. This branch can concern a believed minor even when the other person is an adult. This choice requires an intended Class B misdemeanor. The intended offense, its elements and its legally applicable category must be established independently, including any victim, conduct or grading conditions. The requested conduct is assessed under circumstances as the actor believes them to be. Section 15.05 excludes solicitation of a preparatory offense defined in Chapter 15; the inclusion of §15.03 in Article 42A.054(a) does not supply a separate preparatory-on-preparatory choice. Section 15.031(c) bars conviction on the minor’s uncorroborated testimony unless the solicitation occurred under circumstances strongly corroborative of both the solicitation and the actor’s intent that the minor act. Corroboration is assessed from other incriminating evidence tending to connect the accused to the crime, not by automatically treating the accusation itself as corroboration. The rule does not require every element to be independently proved by the corroborating evidence alone. The minor’s lack of criminal responsibility, acquittal, nonprosecution, conviction for a different offense or category, immunity, the actor’s specified personal incapacity to commit the object offense and actual completion are not defenses under §15.031(d). The same-category branch requires proof at trial that the actor was at least 17, was a member of a criminal street gang at the time, and acted with intent either to further that gang’s criminal activities or to avoid detection as a gang member. Under §71.01(d), a criminal street gang consists of three or more persons with a common identifying sign or symbol or an identifiable leadership who continuously or regularly associate in committing criminal activities. Association alone does not establish these conditions. These misdemeanor-object categories concern §43.02: its Class B base and Class A one-or-two-prior branch are distinct. The requested conduct and applicable defenses remain necessary; the minor’s personal nonresponsibility is separately addressed by §15.031(d).",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. Any §12.43 repeat-offender minimum requires its specified prior and any required confinement assessment. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.031(e) retains the solicited offense’s category only on all specified gang findings. Section 15.04(d) separately addresses punishment mitigation for voluntary abandonment or countermanding before the intended offense was committed, with substantial effort to prevent it; lowering punishment requires the statutory finding. Sections 15.04(a) and (b) enumerate other offense sections, so this choice does not promise an affirmative defense to §15.031 merely from withdrawal. Article 62.001(5)(G) makes Chapter 15 solicitation reportable only when the object offense or conduct is within its listed paragraphs (A), (B), (C), (D), (E), (K) or (L). This includes qualifying deferred and juvenile adjudications under the definition, but not every §15.031 offense automatically. Paragraph (G) does not list (B-1); a prostitution-related label alone does not establish reportability. H.B.1422 §§16 and 23–24 added the §21.03 target effective September 1, 2025, with prior law preserved if any element occurred earlier. This did not create the older solicitation offense or the 2009 gang rule. H.B.2086 §§2, 9 and 47 applies the gang change from September 1, 2009, preserving prior law if any element occurred earlier.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.031",
+        "subdivision": "(c)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.04",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-032-grooming-1-ordinary",
+    "name": "Child grooming: constituting the offense",
+    "officialTitle": "CHILD GROOMING.",
+    "category": "felony",
+    "code": "15.032(a)(1)",
+    "citation": "Tex. Penal Code §15.032(a)(1), (b)",
+    "conduct": "With intent that an offense under Chapter 43, or an offense involving sexual activity whose occurrence would subject the actor to criminal liability under Chapter 20A, 21 or 22, be committed, knowingly persuading, inducing, enticing or coercing, or attempting to do so, an actual child younger than 18 to engage in specific conduct that, under circumstances as the actor believes them to be, would constitute that offense. The Chapter 43 arm is separately stated; the sexual-activity condition qualifies the Chapter 20A, 21 and 22 arm. This is not any conversation with a child or a general unhealthy-relationship label: the specified criminal objective and conduct must be proved. An adult merely believed to be a child is not substituted for the actual-child condition in this choice. Under §15.032(c), the affirmative defense requires the actor to be under 18, the other child to be under 18, and conduct only between those two. In addition, the other child must either be within three years older or younger and in a dating relationship with the actor at the time, or be the actor’s spouse at the time. Age proximity alone is insufficient; the spouse alternative does not remove the two-under-18 and only-between conditions. The defendant bears the preponderance burden under §2.04. Under (d), if the same conduct also constitutes another Penal Code offense, prosecution may be under either section but not both.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000 under §12.34. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.032(b) sets this ordinary category. S.B.1527 §§6.01, 6.04 and 7.01 created this offense effective September 1, 2023; an element before that date preserves prior law. H.B.1422 §§17 and 23–24 added the §21.03 prior effective September 1, 2025, also preserving prior law if any element occurred earlier. H.B.2000 §§2–4 separately makes a grooming conviction or adjudication, including deferred or juvenile adjudication, reportable for sex-offender registration through Article 62.001(5)(M), for offenses on or after September 1, 2025 with the same any-element transition. This is the grooming paragraph enacted by H.B.2000, not the separate civil-commitment paragraph also labeled (M).",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.032",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.032",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-032-grooming-1-prior",
+    "name": "Child grooming: constituting the offense, qualifying prior",
+    "officialTitle": "CHILD GROOMING.",
+    "category": "felony",
+    "code": "15.032(a)(1)",
+    "citation": "Tex. Penal Code §15.032(a)(1), (b)",
+    "conduct": "With intent that an offense under Chapter 43, or an offense involving sexual activity whose occurrence would subject the actor to criminal liability under Chapter 20A, 21 or 22, be committed, knowingly persuading, inducing, enticing or coercing, or attempting to do so, an actual child younger than 18 to engage in specific conduct that, under circumstances as the actor believes them to be, would constitute that offense. The Chapter 43 arm is separately stated; the sexual-activity condition qualifies the Chapter 20A, 21 and 22 arm. This is not any conversation with a child or a general unhealthy-relationship label: the specified criminal objective and conduct must be proved. An adult merely believed to be a child is not substituted for the actual-child condition in this choice. Under §15.032(c), the affirmative defense requires the actor to be under 18, the other child to be under 18, and conduct only between those two. In addition, the other child must either be within three years older or younger and in a dating relationship with the actor at the time, or be the actor’s spouse at the time. Age proximity alone is insufficient; the spouse alternative does not remove the two-under-18 and only-between conditions. The defendant bears the preponderance burden under §2.04. Under (d), if the same conduct also constitutes another Penal Code offense, prosecution may be under either section but not both. The higher grade requires a previous conviction under Chapter 20A involving §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, or §22.011 or §22.021 with a victim younger than 18. Any previous conviction or a prior grooming conviction alone does not satisfy that list.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000 under §12.33. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.032(b) sets this qualifying-prior category. S.B.1527 §§6.01, 6.04 and 7.01 created this offense effective September 1, 2023; an element before that date preserves prior law. H.B.1422 §§17 and 23–24 added the §21.03 prior effective September 1, 2025, also preserving prior law if any element occurred earlier. H.B.2000 §§2–4 separately makes a grooming conviction or adjudication, including deferred or juvenile adjudication, reportable for sex-offender registration through Article 62.001(5)(M), for offenses on or after September 1, 2025 with the same any-element transition. This is the grooming paragraph enacted by H.B.2000, not the separate civil-commitment paragraph also labeled (M).",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.032",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.032",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-032-grooming-2-ordinary",
+    "name": "Child grooming: making the child a party",
+    "officialTitle": "CHILD GROOMING.",
+    "category": "felony",
+    "code": "15.032(a)(2)",
+    "citation": "Tex. Penal Code §15.032(a)(2), (b)",
+    "conduct": "With intent that an offense under Chapter 43, or an offense involving sexual activity whose occurrence would subject the actor to criminal liability under Chapter 20A, 21 or 22, be committed, knowingly persuading, inducing, enticing or coercing, or attempting to do so, an actual child younger than 18 to engage in specific conduct that, under circumstances as the actor believes them to be, would make the child a party to that offense. The Chapter 43 arm is separately stated; the sexual-activity condition qualifies the Chapter 20A, 21 and 22 arm. This is not any conversation with a child or a general unhealthy-relationship label: the specified criminal objective and conduct must be proved. An adult merely believed to be a child is not substituted for the actual-child condition in this choice. Under §15.032(c), the affirmative defense requires the actor to be under 18, the other child to be under 18, and conduct only between those two. In addition, the other child must either be within three years older or younger and in a dating relationship with the actor at the time, or be the actor’s spouse at the time. Age proximity alone is insufficient; the spouse alternative does not remove the two-under-18 and only-between conditions. The defendant bears the preponderance burden under §2.04. Under (d), if the same conduct also constitutes another Penal Code offense, prosecution may be under either section but not both.",
+    "penalty": "Third-degree felony: ordinarily 2–10 years in prison and a possible fine up to $10,000 under §12.34. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.032(b) sets this ordinary category. S.B.1527 §§6.01, 6.04 and 7.01 created this offense effective September 1, 2023; an element before that date preserves prior law. H.B.1422 §§17 and 23–24 added the §21.03 prior effective September 1, 2025, also preserving prior law if any element occurred earlier. H.B.2000 §§2–4 separately makes a grooming conviction or adjudication, including deferred or juvenile adjudication, reportable for sex-offender registration through Article 62.001(5)(M), for offenses on or after September 1, 2025 with the same any-element transition. This is the grooming paragraph enacted by H.B.2000, not the separate civil-commitment paragraph also labeled (M).",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.032",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.032",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-15-032-grooming-2-prior",
+    "name": "Child grooming: making the child a party, qualifying prior",
+    "officialTitle": "CHILD GROOMING.",
+    "category": "felony",
+    "code": "15.032(a)(2)",
+    "citation": "Tex. Penal Code §15.032(a)(2), (b)",
+    "conduct": "With intent that an offense under Chapter 43, or an offense involving sexual activity whose occurrence would subject the actor to criminal liability under Chapter 20A, 21 or 22, be committed, knowingly persuading, inducing, enticing or coercing, or attempting to do so, an actual child younger than 18 to engage in specific conduct that, under circumstances as the actor believes them to be, would make the child a party to that offense. The Chapter 43 arm is separately stated; the sexual-activity condition qualifies the Chapter 20A, 21 and 22 arm. This is not any conversation with a child or a general unhealthy-relationship label: the specified criminal objective and conduct must be proved. An adult merely believed to be a child is not substituted for the actual-child condition in this choice. Under §15.032(c), the affirmative defense requires the actor to be under 18, the other child to be under 18, and conduct only between those two. In addition, the other child must either be within three years older or younger and in a dating relationship with the actor at the time, or be the actor’s spouse at the time. Age proximity alone is insufficient; the spouse alternative does not remove the two-under-18 and only-between conditions. The defendant bears the preponderance burden under §2.04. Under (d), if the same conduct also constitutes another Penal Code offense, prosecution may be under either section but not both. The higher grade requires a previous conviction under Chapter 20A involving §20A.02(a)(7) or (8), §21.02, §21.03, §21.11, or §22.011 or §22.021 with a victim younger than 18. Any previous conviction or a prior grooming conviction alone does not satisfy that list.",
+    "penalty": "Second-degree felony: ordinarily 2–20 years in prison and a possible fine up to $10,000 under §12.33. Separately established qualifying priors may alter this range under §12.42. Juvenile adjudications count only under the limited conduct-date, commitment and subsection conditions in §12.42(f) and Family Code §51.13(d), not as adult convictions universally. An executed jail or prison sentence is not automatic; community-supervision eligibility and sentencing findings are separate questions. Section 15.032(b) sets this qualifying-prior category. S.B.1527 §§6.01, 6.04 and 7.01 created this offense effective September 1, 2023; an element before that date preserves prior law. H.B.1422 §§17 and 23–24 added the §21.03 prior effective September 1, 2025, also preserving prior law if any element occurred earlier. H.B.2000 §§2–4 separately makes a grooming conviction or adjudication, including deferred or juvenile adjudication, reportable for sex-offender registration through Article 62.001(5)(M), for offenses on or after September 1, 2025 with the same any-element transition. This is the grooming paragraph enacted by H.B.2000, not the separate civil-commitment paragraph also labeled (M).",
+    "references": [
+      {
+        "code": "PE",
+        "section": "15.032",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "15.032",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)(7)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "7.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "51.13",
+        "subdivision": "(a),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.055",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.056",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      }
+    ]
+  }
+]
