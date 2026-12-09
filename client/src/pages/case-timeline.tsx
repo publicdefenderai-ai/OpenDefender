@@ -47,7 +47,7 @@ export default function CaseTimeline() {
   }, [selectedStage]);
   return (
     <ScanFirstPageFrame mainClassName="timeline-page">
-      <PageBreadcrumb items={[{ label: t("breadcrumb.home", "Home"), href: "/" }]} currentPage={t("caseTimeline.title", "Case Timeline & Process")} />
+      <PageBreadcrumb items={[{ label: t("navigation.home", "Home"), href: "/" }]} currentPage={t("caseTimeline.title", "Case Timeline & Process")} />
       <header className="timeline-width timeline-intro">
         <p className="timeline-label">{t("caseTimeline.title", "Case Timeline & Process")}</p>
         <h1>{t("caseTimeline.design.heading")}</h1>

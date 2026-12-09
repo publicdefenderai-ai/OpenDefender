@@ -66,7 +66,7 @@ export default function DocumentLibrary() {
   return (
     <>
       <Header />
-      <PageBreadcrumb items={[{ label: t("breadcrumb.home"), href: "/" }]} currentPage={t("documentLibrary.title")} />
+      <PageBreadcrumb items={[{ label: t("navigation.home"), href: "/" }]} currentPage={t("documentLibrary.title")} />
       <div className="library-reader" data-skip-content tabIndex={-1}>
         <header className="library-intro">
           <div>

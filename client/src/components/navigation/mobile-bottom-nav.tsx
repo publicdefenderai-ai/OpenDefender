@@ -20,8 +20,8 @@ export function MobileBottomNav() {
     {
       href: "/",
       icon: Home,
-      label: t("nav.home", "Home"),
-      mobileLabel: t("nav.home", "Home"),
+      label: t("navigation.home", "Home"),
+      mobileLabel: t("navigation.home", "Home"),
     },
     {
       href: byId.urgent.href,
@@ -61,7 +61,7 @@ export function MobileBottomNav() {
     <nav
       className="editorial-mobile-nav fixed bottom-0 left-0 right-0 z-40 border-t md:hidden safe-area-bottom"
       role="navigation"
-      aria-label={t("nav.mobileNavigation", "Mobile navigation")}
+      aria-label={t("navigation.mobileLabel", "Mobile navigation")}
     >
       <div className="flex items-center justify-around h-16 px-1 sm:px-2 gap-0.5">
         {navItems.map((item) => {

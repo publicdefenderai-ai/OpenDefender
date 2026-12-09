@@ -41,7 +41,7 @@ export default function QuickReference() {
   const [printAllPending, setPrintAllPending] = useState(false);
 
   const breadcrumbItems = [
-    { label: t("breadcrumb.home", "Home"), href: "/" },
+    { label: t("navigation.home", "Home"), href: "/" },
   ];
 
   const handlePrint = () => {

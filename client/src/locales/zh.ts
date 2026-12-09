@@ -168,6 +168,9 @@ export default {
     "mobileMenu": "菜单"
   },
   "navigation": {
+    "home": "首页",
+    "mobileLabel": "移动导航",
+    "breadcrumbLabel": "页面路径",
     "groups": {
       "case": "了解您的案件",
       "help": "寻找帮助",

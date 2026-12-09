@@ -168,6 +168,9 @@ export default {
     "lightMode": "Modo Claro"
   },
   "navigation": {
+    "home": "Inicio",
+    "mobileLabel": "Navegación móvil",
+    "breadcrumbLabel": "Ruta de navegación",
     "groups": {
       "case": "Entender su caso",
       "help": "Encontrar ayuda",

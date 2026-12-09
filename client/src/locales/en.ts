@@ -166,6 +166,9 @@ export default {
     "mobileMenu": "Menu"
   },
   "navigation": {
+    "home": "Home",
+    "mobileLabel": "Mobile navigation",
+    "breadcrumbLabel": "Breadcrumb",
     "groups": {
       "case": "Understand your case",
       "help": "Find help",

@@ -23,7 +23,7 @@ export default function FindAttorney() {
   const design = immigrationAttorneyCopy[locale];
 
   const breadcrumbItems = [
-    { label: t('breadcrumb.home', 'Home'), href: '/' },
+    { label: t('navigation.home', 'Home'), href: '/' },
     { label: t('breadcrumb.immigrationGuidance', 'Immigration Guidance'), href: '/immigration-guidance' }
   ];
 

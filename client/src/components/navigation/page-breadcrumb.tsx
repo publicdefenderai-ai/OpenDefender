@@ -31,7 +31,7 @@ export function PageBreadcrumb({ items, currentPage, className }: PageBreadcrumb
 
   return (
     <nav 
-      aria-label="Breadcrumb" 
+      aria-label={t("navigation.breadcrumbLabel")}
       className={cn("editorial-breadcrumb border-b border-border/40 bg-muted/20", className)}
     >
       <div className="max-w-7xl mx-auto px-4 py-2.5">
