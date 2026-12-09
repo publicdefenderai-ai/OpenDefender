@@ -46,7 +46,7 @@ describe('remaining contempt alternatives and independent limits',()=>{
   for(const section of ['509','516','517','527']){const s=sources.find((s:any)=>s.sourceKey===`ny:JUD:${section}`);const fixture=async()=>({ok:true,json:async()=>({success:true,result:{lawId:'JUD',docLevelId:section,title:'Fixture section',text:'Fixture statutory body '.repeat(8)}})})as any;expect((await fetchCandidateDocument(s,'test-token',fixture)).section).toBe(section);await expect(fetchCandidateDocument({...s,sourceKey:'ny:JUD:999'},'test-token',fixture)).rejects.toThrow('Exact batch');}
  });
  it('accounts for the full state and carries all three qualified follow-ups without clearing any hold',async()=>{
-  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:18,recordMappings:192,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:122,retainedTextVersions:122,conflictingKeys:0,publicationReady:0});
+  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:18,recordMappings:192,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:126,retainedTextVersions:126,conflictingKeys:0,publicationReady:0});
   for(const n of ['5','6','7']){const id=`ny-pen-215-50-${n}`,h=i.holds.find((h:any)=>h.id===id+'-held');expect(h.researchFollowups[0].replacementCandidateIds).toEqual([id]);const r=i.records.find((r:any)=>r.id===id);expect(r.retainedLimits.limitations.unresolved.length).toBeGreaterThan(0);expect(r.readiness).toBe('not_publication_ready');}
  });
 });

@@ -1,0 +1,15 @@
+{
+  "sourceKey": "ny:enactment:2010:479",
+  "bill": "S08175",
+  "chapter": "479",
+  "signedDate": "2010-08-30",
+  "effectiveDate": "2010-08-30",
+  "sourceUrl": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08175&term=2009&Summary=Y&Actions=Y&Text=Y",
+  "retrievedAt": "2026-12-09T04:31:41.418187+00:00",
+  "text": "STATE OF NEW YORK\n        ________________________________________________________________________\n \n                                          8175\n \n                    IN SENATE\n \n                                      June 14, 2010\n                                       ___________\n \n        Introduced  by  Sen.  KLEIN  -- read twice and ordered printed, and when\n          printed to be committed to the Committee on Rules\n \n        AN ACT to amend the penal law, in relation to larceny of religious prop-\n          erty\n \n          The People of the State of New York, represented in Senate and  Assem-\n        bly, do enact as follows:\n \n     1    Section  1. Subdivision 9 of section 155.30 of the penal law, as added\n\n     2  by chapter 450 of the laws of 1990, is amended to read as follows:\n     3    9. The property consists of a scroll, religious vestment, a vessel, an\n     4  item comprising a display of religious symbols which forms  a  represen-\n     5  tative  expression  of  faith,  or  other miscellaneous item of property\n     6  [having] which:\n     7    (a) has a value of at least one hundred dollars; and\n     8    (b) is kept for or used in connection with religious  worship  in  any\n     9  building  [or],  structure  or  upon  the  curtilage of such building or\n    10  structure used as a place of religious worship  by  a  religious  corpo-\n    11  ration,  as  incorporated  under  the  religious corporations law or the\n    12  education law.\n\n    13    § 2. This act shall take effect immediately.\n \n \n \n \n \n \n         EXPLANATION--Matter in italics (underscored) is new; matter in brackets\n                              [ ] is old law to be omitted.\n                                                                   LBD17733-02-0",
+  "contentSha256": "cf0def413223162a20c883446c6cf10fce92e9a377cea9f898e9a1a143510e57",
+  "signatureRowHtml": "<tr><td style='width:10%; padding-right:0.8em;'>08/30/2010</td><td colspan='50'>SIGNED CHAP.479</td></tr>",
+  "signatureRowSha256": "672ac0bd5164c2414d2b97baa6a324825ff4ee4b53104e31a44ec9382bdd7539",
+  "pageSha256": "a5666e7d09d7d0d8f5328c252f96ee05b14463ca58a89b51b46a31e5738ecee5",
+  "extraction": "First case-sensitive lower-case outer pre block; remove HTML tags and decode entities; trim only. Raw page remains local; selected full bill text and signing row retained."
+}

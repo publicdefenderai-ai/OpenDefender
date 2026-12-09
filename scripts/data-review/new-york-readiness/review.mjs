@@ -39,8 +39,11 @@ export async function loadResearch(){
  const directory=path.join(reviewRoot,'new-york-property-ownership');
  const raw=fs.readFileSync(path.join(directory,'candidate-profile.json'),'utf8'),rawSources=fs.readFileSync(path.join(directory,'candidate-sources.json'),'utf8');
  const profile=JSON.parse(raw),module=await import(pathToFileURL(path.join(directory,'review.mjs')).href);module.validate(profile);
- const result=makeInventory([...packets,{name:'new-york-property-ownership',packet:{records:[]},sources:JSON.parse(rawSources),packetHash:hash(raw),sourcesHash:hash(rawSources)}]);
- result.inventory.packets=result.inventory.packets.filter(p=>p.name!=='new-york-property-ownership');
+ const religiousDirectory=path.join(reviewRoot,'new-york-religious-property');
+ const religiousRaw=fs.readFileSync(path.join(religiousDirectory,'candidate-profile.json'),'utf8'),religiousSources=fs.readFileSync(path.join(religiousDirectory,'candidate-sources.json'),'utf8');
+ const religiousModule=await import(pathToFileURL(path.join(religiousDirectory,'review.mjs')).href);religiousModule.validate(JSON.parse(religiousRaw));
+ const result=makeInventory([...packets,{name:'new-york-religious-property',packet:{records:[]},sources:JSON.parse(religiousSources),packetHash:hash(religiousRaw),sourcesHash:hash(religiousSources)},{name:'new-york-property-ownership',packet:{records:[]},sources:JSON.parse(rawSources),packetHash:hash(raw),sourcesHash:hash(rawSources)}]);
+ result.inventory.packets=result.inventory.packets.filter(p=>!['new-york-property-ownership','new-york-religious-property'].includes(p.name));
  result.inventory.counts.packets=packets.length;result.inventory.counts.dependencyProfiles=1;
  result.inventory.dependencyProfiles=[{name:'new-york-property-ownership',packetHash:hash(raw),sourcesHash:hash(rawSources),definitionHash:profile.definition.contentSha256,effectiveDate:profile.effectiveDate,status:profile.status,applications:profile.applications,otherStatutoryApplications:profile.otherStatutoryApplications,remainingRequirements:profile.remainingRequirements}];
  for(const r of result.inventory.records){const applications=profile.applications.filter(a=>a.id===r.id&&a.section===r.section);if(applications.length)r.dependencyResearch={profile:'new-york-property-ownership',status:'research_supplied_review_and_integration_pending',applications:applications.map(a=>a.subdivision)};}

@@ -1,0 +1,25 @@
+{
+  "statutes": {
+    "ny:RCO:2-A": "4b5cb2e53fcc6cbf9707bb78b34d270da867da31f7bf91231bdf1b1b8d06c6b3",
+    "ny:RCO:3": "8e91cfc4b8a7d25b6cae5436556fb41a947ab269833d166d5c4b2f0bca7ba597",
+    "ny:EDN:216": "08d1051d155d3971e541e1f560c9494bce74ca88b5de439b534dbe5d77900080",
+    "ny:EDN:216-A": "3ad25fafcdef04d2aaa84054fe22f8b02c8c2cde2f6fccc1e5064c79ae2e5c00",
+    "ny:PEN:155.30": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+    "ny:PEN:155.00": "3aff351e379bef7701baa689a53cc45471cf3a32ce9447ac8f0327b045c21cd3",
+    "ny:PEN:155.05": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+    "ny:PEN:155.15": "18ff822295f0ec13eecea9dc2c8ecf52de1d46f426c7b6413d0aa716a4356722",
+    "ny:PEN:155.20": "759553b7526ee6d6e91222130c191aec98d28963a746a5acb35da4bd52035d9c",
+    "ny:RCO:2": "1130c183fca0fbc7fb2d7502d2b953efb2f9abf661f28aa08ed76beff44885e2"
+  },
+  "enactment": {
+    "sourceKey": "ny:enactment:2010:479",
+    "bill": "S08175",
+    "chapter": "479",
+    "signedDate": "2010-08-30",
+    "effectiveDate": "2010-08-30",
+    "sourceUrl": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08175&term=2009&Summary=Y&Actions=Y&Text=Y",
+    "contentSha256": "cf0def413223162a20c883446c6cf10fce92e9a377cea9f898e9a1a143510e57",
+    "signatureRowSha256": "672ac0bd5164c2414d2b97baa6a324825ff4ee4b53104e31a44ec9382bdd7539"
+  },
+  "parentRecordSha256": "37125e0df9cc5cfba28fe6f543e4feb9576489161eeecb6df63c38e8005525d4"
+}

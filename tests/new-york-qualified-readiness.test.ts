@@ -6,7 +6,7 @@ import {loadQualifications,attachQualifications} from '../scripts/data-review/ne
 describe('NY full-state qualification accounting',()=>{
  it('preserves full research scope, existing holds and all nonqualification prerequisites',async()=>{
   const {inventory:i}=await loadResearch();
-  expect(i.counts).toMatchObject({packets:18,recordMappings:192,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:122,qualificationProfiles:5,publicationReady:0});
+  expect(i.counts).toMatchObject({packets:18,recordMappings:192,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:126,qualificationProfiles:6,publicationReady:0});
   expect(i.records.every((r:any)=>r.remainingRequirements.includes('API_source_comparison')&&r.readiness==='not_publication_ready')).toBe(true);
   expect(i.holds).toHaveLength(35);
   expect(i.registrationPrerequisite.researchStatements).toHaveLength(13);
@@ -47,7 +47,7 @@ describe('NY full-state qualification accounting',()=>{
   r.inventory.records=r.inventory.records.filter((r:any)=>r.id!=='ny-vandalism');
   expect(()=>attachQualifications(r,p)).toThrow('parent identity');
   const rWithParents=await loadResearch();
-  const q=await loadQualifications();q[2].packet.records[0].statutoryEvidence.start++;
+  const q=await loadQualifications();q.find((p:any)=>p.name==='new-york-mischief-trespass-instructions').packet.records[0].statutoryEvidence.start++;
   expect(()=>attachQualifications(rWithParents,q)).toThrow('span mismatch');
  });
 });
