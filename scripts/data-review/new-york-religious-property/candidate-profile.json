@@ -1,0 +1,218 @@
+{
+  "status": "qualification_research_no_publication_or_activation",
+  "scope": "One existing §155.30(9) mapping; no new offense or live choice. Incorporation routes and property qualifications are supplied; actual entity and property facts are not adjudicated.",
+  "records": [
+    {
+      "id": "ny-pen-155-30-9",
+      "section": "155.30",
+      "subdivision": "(9)(a)-(b)",
+      "parentRecordSha256": "37125e0df9cc5cfba28fe6f543e4feb9576489161eeecb6df63c38e8005525d4",
+      "status": "research_supplied_application_review_pending",
+      "publicationReady": false,
+      "qualifications": [
+        {
+          "id": "property_and_value",
+          "text": "The listed religious-property categories, value of at least $100, and the worship-use/location/corporation condition apply together. Exactly $100 satisfies the threshold; a religious label or any item near a church does not alone establish the branch. Value follows §155.20: ordinarily market value at the time and place of the crime, or replacement cost within a reasonable time if market value cannot satisfactorily be ascertained; its special rules and deemed-value fallback remain applicable.",
+          "evidence": [
+            {
+              "role": "religious_property_subdivision",
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 1080,
+              "end": 1632,
+              "text": "9. The property consists of a scroll, religious vestment, a vessel, an\nitem comprising a display of religious symbols which forms a\nrepresentative expression of faith, or other miscellaneous item of\nproperty which:\n\n(a) has a value of at least one hundred dollars; and\n\n(b) is kept for or used in connection with religious worship in any\nbuilding, structure or upon the curtilage of such building or structure\nused as a place of religious worship by a religious corporation, as\nincorporated under the religious corporations law or the education law;\nor"
+            },
+            {
+              "role": "value_rules",
+              "sourceKey": "ny:PEN:155.20",
+              "contentSha256": "759553b7526ee6d6e91222130c191aec98d28963a746a5acb35da4bd52035d9c",
+              "start": 0,
+              "end": 1994,
+              "text": "§ 155.20 Larceny; value of stolen property.\n\nFor the purposes of this title, the value of property shall be\nascertained as follows:\n\n1. Except as otherwise specified in this section, value means the\nmarket value of the property at the time and place of the crime, or if\nsuch cannot be satisfactorily ascertained, the cost of replacement of\nthe property within a reasonable time after the crime.\n\n2. Whether or not they have been issued or delivered, certain written\ninstruments, not including those having a readily ascertainable market\nvalue such as some public and corporate bonds and securities, shall be\nevaluated as follows:\n\n(a) The value of an instrument constituting an evidence of debt, such\nas a check, draft or promissory note, shall be deemed the amount due or\ncollectable thereon or thereby, such figure ordinarily being the face\namount of the indebtedness less any portion thereof which has been\nsatisfied.\n\n(b) The value of a ticket or equivalent instrument which evidences a\nright to receive a transportation, entertainment or other service shall\nbe deemed the price stated thereon, if any; and if no price is stated\nthereon the value shall be deemed the price of such ticket or equivalent\ninstrument which the issuer charges the general public.\n\n(c) The value of any other instrument which creates, releases,\ndischarges or otherwise affects any valuable legal right, privilege or\nobligation shall be deemed the greatest amount of economic loss which\nthe owner of the instrument might reasonably suffer by virtue of the\nloss of the instrument.\n\n3. Where the property consists of gas, steam, water or electricity,\nwhich is provided for charge or compensation, the value shall be the\nvalue of the property stolen in any consecutive twelve-month period.\n\n4. When the value of property cannot be satisfactorily ascertained\npursuant to the standards set forth in subdivisions one and two of this\nsection, its value shall be deemed to be an amount less than two hundred\nfifty dollars."
+            }
+          ]
+        },
+        {
+          "id": "ownership_and_intent",
+          "text": "Larceny requires the applicable §155.05 taking, obtaining or withholding theory and intent to deprive or appropriate. An owner ordinarily has a superior right to possession under §155.00(5), with its theft, joint/common ownership and security-interest qualifications. The worship corporation must use the qualifying place; §155.30(9) does not separately require that corporation to own the item. Actual superior possession, value and worship use remain matters of evidence. The claim-of-right defense in §155.15(1) is limited to its stated trespassory-taking and embezzlement settings; it is not a universal defense to every larceny theory.",
+          "evidence": [
+            {
+              "role": "ownership_definition",
+              "sourceKey": "ny:PEN:155.00",
+              "contentSha256": "3aff351e379bef7701baa689a53cc45471cf3a32ce9447ac8f0327b045c21cd3",
+              "start": 1387,
+              "end": 2334,
+              "text": "5. \"Owner.\" When property is taken, obtained or withheld by one person\nfrom another person, an \"owner\" thereof means any person who has a right\nto possession thereof superior to that of the taker, obtainer or\nwithholder.\n\nA person who has obtained possession of property by theft or other\nillegal means shall be deemed to have a right of possession superior to\nthat of a person who takes, obtains or withholds it from him by\nlarcenous means.\n\nA joint or common owner of property shall not be deemed to have a\nright of possession thereto superior to that of any other joint or\ncommon owner thereof.\n\nIn the absence of a specific agreement to the contrary, a person in\nlawful possession of property shall be deemed to have a right of\npossession superior to that of a person having only a security interest\ntherein, even if legal title lies with the holder of the security\ninterest pursuant to a conditional sale contract or other security\nagreement."
+            },
+            {
+              "role": "larceny_theories",
+              "sourceKey": "ny:PEN:155.05",
+              "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+              "start": 0,
+              "end": 5330,
+              "text": "§ 155.05 Larceny; defined.\n\n1. A person steals property and commits larceny when, with intent to\ndeprive another of property or to appropriate the same to himself or to\na third person, he wrongfully takes, obtains or withholds such property\nfrom an owner thereof.\n\n2. Larceny includes a wrongful taking, obtaining or withholding of\nanother's property, with the intent prescribed in subdivision one of\nthis section, committed in any of the following ways:\n\n(a) By conduct heretofore defined or known as common law larceny by\ntrespassory taking, common law larceny by trick, embezzlement, or\nobtaining property by false pretenses;\n\n(b) By acquiring lost property.\n\nA person acquires lost property when he exercises control over\nproperty of another which he knows to have been lost or mislaid, or to\nhave been delivered under a mistake as to the identity of the recipient\nor the nature or amount of the property, without taking reasonable\nmeasures to return such property to the owner;\n\n(c) By committing the crime of issuing a bad check, as defined in\nsection 190.05;\n\n(d) By false promise.\n\nA person obtains property by false promise when, pursuant to a scheme\nto defraud, he obtains property of another by means of a representation,\nexpress or implied, that he or a third person will in the future engage\nin particular conduct, and when he does not intend to engage in such\nconduct or, as the case may be, does not believe that the third person\nintends to engage in such conduct.\n\nIn any prosecution for larceny based upon a false promise, the\ndefendant's intention or belief that the promise would not be performed\nmay not be established by or inferred from the fact alone that such\npromise was not performed. Such a finding may be based only upon\nevidence establishing that the facts and circumstances of the case are\nwholly consistent with guilty intent or belief and wholly inconsistent\nwith innocent intent or belief, and excluding to a moral certainty every\nhypothesis except that of the defendant's intention or belief that the\npromise would not be performed;\n\n(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n\n(i) Cause physical injury to some person in the future; or\n\n(ii) Cause damage to property; or\n\n(iii) Engage in other conduct constituting a crime; or\n\n(iv) Accuse some person of a crime or cause criminal charges or\nremoval proceedings to be instituted against him or her; or\n\n(v) Expose a secret or publicize an asserted fact, whether true or\nfalse, tending to subject some person to hatred, contempt or ridicule;\nor\n\n(vi) Cause a strike, boycott or other collective labor group action\ninjurious to some person's business; except that such a threat shall not\nbe deemed extortion when the property is demanded or received for the\nbenefit of the group in whose interest the actor purports to act; or\n\n(vii) Testify or provide information or withhold testimony or\ninformation with respect to another's legal claim or defense; or\n\n(viii) Use or abuse his position as a public servant by performing\nsome act within or related to his official duties, or by failing or\nrefusing to perform an official duty, in such manner as to affect some\nperson adversely; or\n\n(ix) Perform any other act which would not in itself materially\nbenefit the actor but which is calculated to harm another person\nmaterially with respect to such other person's health, safety, business,\ncalling, career, financial condition, reputation or personal\nrelationships;or\n\n(f) By wage theft.\n\nA person obtains property by wage theft when such person hires a\nperson to perform services and the person performs such services and the\nperson does not pay wages, at the minimum wage rate and overtime, or\npromised wage, if greater than the minimum wage rate and overtime, to\nsaid person for work performed. In a prosecution for wage theft, for the\npurposes of venue, it is permissible to aggregate all nonpayments or\nunderpayments to one person from one person, into one larceny count,\neven if the nonpayments or underpayments occurred in multiple counties.\nIt is also permissible to aggregate nonpayments or underpayments from a\nworkforce into one larceny count even if such nonpayments or\nunderpayments occurred in multiple counties; or\n\n(g) By deed theft. A person commits deed theft when such person:\n\n(i) Intentionally alters, falsifies, forges, or misrepresents any\nwritten instrument involved in the conveyance or financing of real\nproperty, such as a residential or commercial deed or title, with the\nintent to deceive, defraud, or unlawfully transfer or encumber the\nownership rights or a portion thereof of a residential or commercial\nproperty; or\n\n(ii) with intent to defraud, misrepresents themselves as the owner or\nauthorized representative of residential or commercial real property to\ninduce others to rely on such false information in order to obtain\nownership or possession of such real property; or\n\n(iii) with intent to defraud, takes, obtains, or transfers title or\nownership of real property by fraud, misrepresentation, forgery,\nlarceny, false pretenses, false promise, or any other fraudulent or\ndeceptive practice."
+            },
+            {
+              "role": "limited_defenses",
+              "sourceKey": "ny:PEN:155.15",
+              "contentSha256": "18ff822295f0ec13eecea9dc2c8ecf52de1d46f426c7b6413d0aa716a4356722",
+              "start": 0,
+              "end": 628,
+              "text": "§ 155.15 Larceny; defenses.\n\n1. In any prosecution for larceny committed by trespassory taking or\nembezzlement, it is an affirmative defense that the property was\nappropriated under a claim of right made in good faith.\n\n2. In any prosecution for larceny by extortion committed by instilling\nin the victim a fear that he or another person would be charged with a\ncrime, it is an affirmative defense that the defendant reasonably\nbelieved the threatened charge to be true and that his sole purpose was\nto compel or induce the victim to take reasonable action to make good\nthe wrong which was the subject of such threatened charge."
+            }
+          ]
+        },
+        {
+          "id": "religious_corporations_route",
+          "text": "RCO §2 distinguishes incorporated and unincorporated churches. RCO §2-a addresses the chapter’s general application, including certain entities formed under other laws or outside New York; that broader application does not by itself establish the Penal Law’s narrower requirement of incorporation under the Religious Corporations Law or Education Law. RCO §3 identifies certificate acknowledgment, filing and recording locations; it is evidence context, not an exhaustive account of all denominational formation routes or proof that a particular entity was validly incorporated.",
+          "evidence": [
+            {
+              "role": "corporation_definitions",
+              "sourceKey": "ny:RCO:2",
+              "contentSha256": "1130c183fca0fbc7fb2d7502d2b953efb2f9abf661f28aa08ed76beff44885e2",
+              "start": 0,
+              "end": 1592,
+              "text": "§ 2. Definitions.  A \"Religious Corporations Law corporation\" is a\ncorporation created for religious purposes to which this chapter applies\nunder section two-a of this chapter. Unless the context otherwise\nrequires, whenever \"religious corporation\" or \"corporation\" is used in\nthis chapter, such term shall mean a \"Religious Corporations Law\ncorporation\".\n\nAn \"incorporated church\" is a religious corporation created to enable\nits members to meet for divine worship or other religious observances.\n\nAn \"unincorporated church\" is a congregation, society, or other\nassemblage of persons who are accustomed to statedly meet for divine\nworship or other religious observances, without having been incorporated\nfor that purpose.\n\nThe term \"clergyman\" and the term \"minister\" include a duly authorized\npastor, rector, priest, rabbi, pandit, swami, guru, granthi, imam,\nmoulvi, maulana and a person having authority from, or in accordance\nwith, the rules and regulations of the governing ecclesiastical body of\nthe denomination or order, if any, to which the church belongs, or\notherwise from the church or synagogue to preside over and direct the\nspiritual affairs of the church or synagogue.\n\nThe term \"funeral entity\" means a person, partnership, corporation,\nlimited liability company or other form of business organization\nproviding funeral home services, or owning, controlling, conducting or\naffiliated with a funeral home, any subsidiary thereof or an officer,\ndirector or stockholder having a ten per centum or greater proprietary,\nbeneficial, equitable or credit interest in a funeral home."
+            },
+            {
+              "role": "general_application_not_penal_equivalence",
+              "sourceKey": "ny:RCO:2-A",
+              "contentSha256": "4b5cb2e53fcc6cbf9707bb78b34d270da867da31f7bf91231bdf1b1b8d06c6b3",
+              "start": 0,
+              "end": 582,
+              "text": "§ 2-a. Application. This chapter applies (a) to every corporation\nheretofore or hereafter formed under this chapter, and (b) to every\ncorporation formed under any other statute or special act of this state\nwhich would, if it were to be formed currently under the laws of this\nstate, be formed under this chapter, and (c) to every corporation formed\nunder laws other than the statutes of this state which is authorized to\nconduct or which conducts activities in this state and which would, if\nit were to be formed currently under the laws of this state, be formed\nunder this chapter."
+            },
+            {
+              "role": "filing_context",
+              "sourceKey": "ny:RCO:3",
+              "contentSha256": "8e91cfc4b8a7d25b6cae5436556fb41a947ab269833d166d5c4b2f0bca7ba597",
+              "start": 0,
+              "end": 2142,
+              "text": "§ 3. Filing and recording certificates of incorporation of religious\ncorporations. The certificate of incorporation of a religious\ncorporation shall be acknowledged or proved before an officer authorized\nto take the acknowledgment or proof of deeds or conveyances of real\nestate, to be recorded in the county in which the principal office or\nplace of worship of said corporation is or is intended to be situated,\nand shall be filed and recorded in the office of the clerk of said\ncounty. If there is not, or is not intended to be, any such office or\nplace of worship, the certificate shall be filed and recorded in the\noffice of the secretary of state. Where a religious corporation removes\nto another county within the state a duplicate copy of its certificate\nof incorporation together with a statement of such removal duly signed\nand acknowledged by the directors and officers of said corporation may\nbe filed in the office of the clerk of said county to which it has\nremoved.\n\nThe recording of any certificate of a religious corporation organized\nunder provisions of \"An act to provide for the incorporation of\nreligious societies,\" passed April fifth, eighteen hundred and thirteen,\nand of the acts amending the same, in the office of a clerk of a county\nprior to the passage of chapter thirty-five of the laws of eighteen\nhundred and ninety-seven, instead of in the office of the register of\nsuch county, shall be regarded and construed and such recording is\nhereby declared to be of the same validity, force and effect as would\nhave been the recording of such certificate in the proper office. And\nevery act, deed, matter and thing done or performed by every such\nreligious society or corporation since the recording of its certificate\nin the office of said county clerk is hereby ratified, confirmed and\ndeclared to be as valid in all respects as if the said certificate had\nbeen properly and appropriately recorded in the office of the register\nof the county in which said religious society or corporation was\norganized; but this section shall not affect any suit or proceeding\nalready commenced arising out of such original mistake."
+            }
+          ]
+        },
+        {
+          "id": "education_law_route",
+          "text": "EDN §216 authorizes Regents incorporation by an instrument under seal recorded in their office, subject to the stated powers, purposes and limitations. The section also recognizes other formation/consent arrangements, which are not automatically incorporation under the Education Law for this criminal predicate. EDN §216-a defines education corporation for that section, including certain foreign entities, and excludes business corporations from that definition. Neither an educational charter nor the section-specific education-corporation label alone proves that the entity is the qualifying religious corporation using the place of worship. Actual charter, governing law, status and worship use need independent application review.",
+          "evidence": [
+            {
+              "role": "chartering_context",
+              "sourceKey": "ny:EDN:216",
+              "contentSha256": "08d1051d155d3971e541e1f560c9494bce74ca88b5de439b534dbe5d77900080",
+              "start": 0,
+              "end": 2635,
+              "text": "§ 216. Charters. Under such name, with such number of trustees or\nother managers, and with such powers, privileges and duties, and subject\nto such limitations and restrictions in all respects as the regents may\nprescribe in conformity to law, they may, by an instrument under their\nseal and recorded in their office, incorporate any university, college,\nacademy, library, museum, or other institution or association for the\npromotion of science, literature, art, history or other department of\nknowledge, or of education in any way, associations of teachers,\nstudents, graduates of educational institutions, and other associations\nwhose approved purposes are, in whole or in part, of educational or\ncultural value deemed worthy of recognition and encouragement by the\nuniversity. No school; college; university or other entity providing\npost secondary education; library; or museum or historical society shall\nbe incorporated under the business corporation law, the not-for-profit\ncorporation law, or any other general law without the consent of the\ncommissioner or, in the case of a college or university, without the\nwritten authorization of the Regents. Any other entity incorporated for\neducational purposes may be formed under the business corporation law or\nthe not-for-profit corporation law without the consent of the\ncommissioner, provided that such institution or association submits a\ncertified copy of the certificate of incorporation to the commissioner\nwithin thirty days after the corporation receives confirmation from the\ndepartment of state that the certificate has been accepted for filing.\n\nNo individual, association, partnership, company or corporation not\nauthorized by special charter from the legislature of this state or by\ncharter from the regents to operate a museum, or arboretum shall\nknowingly use, advertise or transact business under the names \"museum,\"\nor \"arboretum,\" or any name, title or descriptive material indicating or\ntending to imply that said individual, association, partnership, company\nor corporation conducts, carries on, or is such a business when it is\nnot, or that it is authorized to operate as such, unless the right to do\nso has been granted by the regents or the commissioner in writing. Any\nviolation of this paragraph shall be a misdemeanor. Notwithstanding any\nother provision of this section, an individual, association,\npartnership, company or corporation doing business under any of such\nnames on the effective date of this paragraph may come into compliance\nwith this paragraph by obtaining consent of the regents or the\ncommissioner within one year of such effective date."
+            },
+            {
+              "role": "section_specific_education_definition",
+              "sourceKey": "ny:EDN:216-A",
+              "contentSha256": "3ad25fafcdef04d2aaa84054fe22f8b02c8c2cde2f6fccc1e5064c79ae2e5c00",
+              "start": 0,
+              "end": 832,
+              "text": "§ 216-a. Applicability of not-for-profit corporation law. 1. The term\n\"education corporation\" as used in this section means a corporation (a)\nchartered or incorporated by the regents or otherwise formed under this\nchapter, or (b) formed by a special act of this state with its principal\npurpose an education purpose and which is a member of the university of\nthe state of New York, or (c) formed under laws other than the statutes\nof this state which, if it were to be formed currently under the laws of\nthis state, might be chartered by the regents, and which has been\nauthorized to conduct its activities in this state by the regents or as\nan authorized foreign education corporation with the consent of the\ncommissioner. A corporation as defined in the business corporation law\nis not an education corporation under this section."
+            }
+          ]
+        }
+      ],
+      "chronology": {
+        "sourceKey": "ny:enactment:2010:479",
+        "contentSha256": "cf0def413223162a20c883446c6cf10fce92e9a377cea9f898e9a1a143510e57",
+        "effectiveDate": "2010-08-30",
+        "amendment": "9. The property consists of a scroll, religious vestment, a vessel, an\nitem comprising a display of religious symbols which forms  a  representative  expression  of  faith,  or  other miscellaneous item of property\n which:\n(a) has a value of at least one hundred dollars; and\n(b) is kept for or used in connection with religious  worship  in  any\nbuilding  ,  structure  or  upon  the  curtilage of such building or\nstructure used as a place of religious worship  by  a  religious  corporation,  as  incorporated  under  the  religious corporations law or the\neducation law.",
+        "meaning": "Chapter 479’s immediate commencement binds the current subdivision wording. Initial 1990 chapter 450 and earlier conduct are not independently closed; current incorporation-source publisher dates are not commencement dates."
+      },
+      "copy": {
+        "en": {
+          "text": "This branch concerns specified property worth at least $100 that is kept for or used in religious worship at a qualifying place used by a religious corporation incorporated under the named New York laws. The required larceny intent, superior possession and incorporation facts remain separate questions.",
+          "translationDraft": true
+        },
+        "es": {
+          "status": "not_translated"
+        },
+        "zh": {
+          "status": "not_translated"
+        }
+      }
+    }
+  ],
+  "enactment": {
+    "sourceKey": "ny:enactment:2010:479",
+    "bill": "S08175",
+    "chapter": "479",
+    "signedDate": "2010-08-30",
+    "effectiveDate": "2010-08-30",
+    "sourceUrl": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08175&term=2009&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-09T04:31:41.418187+00:00",
+    "text": "STATE OF NEW YORK\n        ________________________________________________________________________\n \n                                          8175\n \n                    IN SENATE\n \n                                      June 14, 2010\n                                       ___________\n \n        Introduced  by  Sen.  KLEIN  -- read twice and ordered printed, and when\n          printed to be committed to the Committee on Rules\n \n        AN ACT to amend the penal law, in relation to larceny of religious prop-\n          erty\n \n          The People of the State of New York, represented in Senate and  Assem-\n        bly, do enact as follows:\n \n     1    Section  1. Subdivision 9 of section 155.30 of the penal law, as added\n\n     2  by chapter 450 of the laws of 1990, is amended to read as follows:\n     3    9. The property consists of a scroll, religious vestment, a vessel, an\n     4  item comprising a display of religious symbols which forms  a  represen-\n     5  tative  expression  of  faith,  or  other miscellaneous item of property\n     6  [having] which:\n     7    (a) has a value of at least one hundred dollars; and\n     8    (b) is kept for or used in connection with religious  worship  in  any\n     9  building  [or],  structure  or  upon  the  curtilage of such building or\n    10  structure used as a place of religious worship  by  a  religious  corpo-\n    11  ration,  as  incorporated  under  the  religious corporations law or the\n    12  education law.\n\n    13    § 2. This act shall take effect immediately.\n \n \n \n \n \n \n         EXPLANATION--Matter in italics (underscored) is new; matter in brackets\n                              [ ] is old law to be omitted.\n                                                                   LBD17733-02-0",
+    "contentSha256": "cf0def413223162a20c883446c6cf10fce92e9a377cea9f898e9a1a143510e57",
+    "signatureRowHtml": "<tr><td style='width:10%; padding-right:0.8em;'>08/30/2010</td><td colspan='50'>SIGNED CHAP.479</td></tr>",
+    "signatureRowSha256": "672ac0bd5164c2414d2b97baa6a324825ff4ee4b53104e31a44ec9382bdd7539",
+    "pageSha256": "a5666e7d09d7d0d8f5328c252f96ee05b14463ca58a89b51b46a31e5738ecee5",
+    "extraction": "First case-sensitive lower-case outer pre block; remove HTML tags and decode entities; trim only. Raw page remains local; selected full bill text and signing row retained."
+  },
+  "sourceBindings": [
+    {
+      "sourceKey": "ny:RCO:2-A",
+      "contentSha256": "4b5cb2e53fcc6cbf9707bb78b34d270da867da31f7bf91231bdf1b1b8d06c6b3",
+      "retrievedAt": "2026-12-09T04:30:51.636874+00:00"
+    },
+    {
+      "sourceKey": "ny:RCO:3",
+      "contentSha256": "8e91cfc4b8a7d25b6cae5436556fb41a947ab269833d166d5c4b2f0bca7ba597",
+      "retrievedAt": "2026-12-09T04:30:52.351933+00:00"
+    },
+    {
+      "sourceKey": "ny:EDN:216",
+      "contentSha256": "08d1051d155d3971e541e1f560c9494bce74ca88b5de439b534dbe5d77900080",
+      "retrievedAt": "2026-12-09T04:30:52.482693+00:00"
+    },
+    {
+      "sourceKey": "ny:EDN:216-A",
+      "contentSha256": "3ad25fafcdef04d2aaa84054fe22f8b02c8c2cde2f6fccc1e5064c79ae2e5c00",
+      "retrievedAt": "2026-12-09T04:30:52.574310+00:00"
+    },
+    {
+      "sourceKey": "ny:PEN:155.30",
+      "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+      "retrievedAt": "2026-11-20T22:47:24.285755+00:00"
+    },
+    {
+      "sourceKey": "ny:PEN:155.00",
+      "contentSha256": "3aff351e379bef7701baa689a53cc45471cf3a32ce9447ac8f0327b045c21cd3",
+      "retrievedAt": "2026-11-20T22:47:38.566613+00:00"
+    },
+    {
+      "sourceKey": "ny:PEN:155.05",
+      "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+      "retrievedAt": "2026-11-20T22:47:39.266787+00:00"
+    },
+    {
+      "sourceKey": "ny:PEN:155.15",
+      "contentSha256": "18ff822295f0ec13eecea9dc2c8ecf52de1d46f426c7b6413d0aa716a4356722",
+      "retrievedAt": "2026-11-20T22:47:40.487829+00:00"
+    },
+    {
+      "sourceKey": "ny:PEN:155.20",
+      "contentSha256": "759553b7526ee6d6e91222130c191aec98d28963a746a5acb35da4bd52035d9c",
+      "retrievedAt": "2026-11-22T20:44:11.821091+00:00"
+    },
+    {
+      "sourceKey": "ny:RCO:2",
+      "contentSha256": "1130c183fca0fbc7fb2d7502d2b953efb2f9abf661f28aa08ed76beff44885e2",
+      "retrievedAt": "2026-11-22T20:44:17.345120+00:00"
+    }
+  ],
+  "remainingRequirements": [
+    "Official API comparison",
+    "Actual incorporation, charter and religious-use application; denomination-specific formation rules if contested",
+    "Applicable larceny theory, ownership, valuation and property classification evidence",
+    "Initial enactment and complete earlier-conduct chronology; current incorporation-rule chronology",
+    "Full instruction/judicial context, translations and product integration",
+    "Existing property and statewide holds remain; §70.10 deed question is unchanged"
+  ],
+  "outsidePenalLawLead": {
+    "sourceKey": "ny:EDN:216",
+    "status": "unreviewed_separate_museum_arboretum_misdemeanor_not_mapped_here"
+  }
+}
