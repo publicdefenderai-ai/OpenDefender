@@ -3911,9 +3911,30 @@
         2,
         3
       ],
-      "nextAction": "Perjury, missing-child/port reports, impersonation and identification with exact defenses.",
+      "nextAction": "Review the public-identity/false-report packet; remaining substantive research covers §§37.02–37.07 perjury, materiality, retraction, inconsistent statements and oath irregularities. Preserve all existing holds and separate production approval.",
       "owner": "Texas research lane",
-      "status": "remaining_scope_review"
+      "status": "partial_packet_prepared",
+      "preparedPacket": {
+        "path": "docs/texas-public-identity.md",
+        "sections": [
+          "37.081",
+          "37.082",
+          "37.11",
+          "37.12",
+          "37.14"
+        ],
+        "choices": 9,
+        "remainingSections": [
+          "37.02",
+          "37.03",
+          "37.04",
+          "37.05",
+          "37.06",
+          "37.07"
+        ],
+        "stage": "prepared_for_independent_review",
+        "publicationAuthority": false
+      }
     },
     {
       "id": "TX-13",

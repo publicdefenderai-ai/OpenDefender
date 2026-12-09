@@ -1,3 +1,4 @@
+import publicIdentity from "./texas-public-identity.json";
 import minorSolicitation from "./texas-minor-solicitation.json";
 import preparatoryOffenses from "./texas-preparatory-offenses.json";
 import homicideReplacements from "./texas-homicide-replacements.json";
@@ -76,6 +77,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...publicIdentity,
   ...preparatoryOffenses,
   ...minorSolicitation,
   ...homicideReplacements,
