@@ -1,0 +1,76 @@
+# New York and Texas source comparison
+
+This is maintenance preparation. It creates external observation artifacts, not new authority. It does not renew receipts, change retained evidence, run an importer, access a database, publish content or activate monitoring. Full state research scope and existing holds remain unchanged.
+
+## Existing components and the gap
+
+| Existing component | Capability reused | Missing connection supplied here |
+|---|---|---|
+| `scripts/source-monitor/check-availability.ts` | Official-source availability probes and receipt deadline reporting | A separate NY/TX text and inventory comparison; availability alone is not a content comparison |
+| `scripts/data-review/new-york-readiness/review.mjs` | Replayed, deduplicated research inventory; bounded exact-identity Senate API collector; conflict preservation; external output boundary | Automatic discovery of supplemental source packets, affected-record accounting, repeat observations and inventory-change reports |
+| NY retained navigation and its parser | Official Penal article and outside-law directory identities | Comparison of additions, removals, title changes and Penal root article membership |
+| Texas compact manifest and enactment evidence | Full retained text, exact source identities, per-charge subdivisions and dependency roles | Deduplicated acquisition of chapter files and reverse dependency reports, preserving all same-number enactments |
+| Texas chapter parser | Extracts adjacent repeated versions without selecting the first sibling | Moved unchanged to a pure module so the monitor does not import the manifest-writing command |
+| TX completion ledger | Enumerated Penal chapters and section identities | Added/removed section and repeated-version count checks |
+
+The existing availability monitor and its activation setting are unchanged. The new monitor does not replace the existing NY API comparison as a publication prerequisite.
+
+## Commands
+
+Run from a checkout with locked development dependencies installed:
+
+```sh
+node --import tsx scripts/source-monitor/ny-tx-monitor.mjs --inventory --state both
+node --import tsx scripts/source-monitor/ny-tx-monitor.mjs --collect --state TX --output /absolute/new/external-directory
+node --import tsx scripts/source-monitor/ny-tx-monitor.mjs --collect --state NY --output /absolute/new/external-directory
+```
+
+NY statutory collection uses `NY_SENATE_API_KEY` only from an already approved environment. Do not put credentials in commands, reports, chat or tracked files. Missing access is reported as unavailable, not silently omitted. Request URLs containing credentials are never written; credential echoes are rejected before raw responses are saved.
+
+For later runs, add `--previous /absolute/prior-run/state.json`. The previous state is an observation record, never a replacement reviewed baseline. Wrong-scope, corrupt or unsupported observation state is rejected. `--limit N` is available for bounded checks and always reports unexamined sources; it cannot establish complete comparison. Existing directories, checkout paths and symlinks into any checkout are rejected as output destinations.
+
+Artifacts:
+
+- `inventory.json`: source identities, retained text versions, artifact paths and dependents.
+- `raw/<sha256>`: bounded original response bytes, deduplicated per run. No generated or fetched material overwrites retained evidence.
+- `report.json`: full old/new text when different, source and inventory differences, publisher metadata observations, affected records, attempted/unavailable/unexamined counts and explicit limitations.
+- `state.json`: checksummed observation state for repeated-alert suppression and previous publisher metadata/document fingerprints.
+
+Exit 0 means all selected sources were examined without a reported review condition. It is not a legal-currentness certification. Exit 1 means unavailable or unexamined sources (or a failed operation). Exit 2 means a completed collection with review conditions, including changed text, conflicting retained versions, missing document baselines or changed inventory membership. Results requiring review remain visible on every run even when duplicate notification is suppressed. Two consecutive acquisition failures trigger a persistent-failure notification; a single failure still makes the run incomplete.
+
+## Comparison boundaries
+
+Whitespace collapse is the only text normalization used for equality. Numbers, punctuation, negation, subdivisions and case remain significant. Titles are compared where separately retained. Raw pages and comparison texts remain available for examination.
+
+NY publisher dates are compared with prior observations and labelled as publisher metadata. They are not independently verified substantive effective dates. The first run explicitly has no prior publisher-metadata baseline. Existing NY statutory replays are reused before collection. Supplemental records without exact binding maps use clearly labelled conservative packet associations, not invented legal-applicability findings.
+
+Texas provisions preserve each charge ID, subdivision and dependency role. A shared definition change reaches every recorded dependent, even when the offense section itself is unchanged. Same-number enacted sections keep their discriminated source keys and compare the complete retained sibling text; no new version is automatically selected. Non-adjacent repeated anchors fail validation. Federal incorporated sources use the existing OLRC current-release resolver and strict section validator rather than polling obsolete historical URLs. Publisher release metadata is compared with the retained edition, and the release index is rechecked after collection. A changed index or failed recheck invalidates affected federal observations. Changed text or unsupported currentness remains a review failure; no historical URL is silently treated as current.
+
+Supplemental PDFs, bill pages and other sources without section adapters receive raw-document observations. A retained raw hash supports a byte comparison only. An excerpt hash is never substituted for a full-document hash. Without a retained raw baseline, the report says so even after repeated identical observations. Changed document bytes require examination; no PDF extraction, judicial holding, statutory reconstruction or legal interpretation is inferred. Unsupported hosts are reported unavailable and require an explicit adapter review.
+
+## Scheduling and continued state reviews
+
+The separate workflow can be manually dispatched after review. Its weekly schedule is disabled unless `NY_TX_SOURCE_MONITOR_ENABLED` is explicitly set to `true`. This PR does not set that variable, install a secret or dispatch a run. The workflow has read-only repository permissions, uses no production/database credential and uploads evidence artifacts rather than creating issues or changing branches.
+
+One state packet awaiting review and one being prepared per lane remain the delivery model. New packets are picked up from retained NY research files and the TX manifest, not a hand-maintained monitor charge list. The monitor reports inventory additions/removals between observations. Substantive review, translations, integration and operational approval stay with their existing owners.
+
+## Remaining coverage limits
+
+This is a collector for retained evidence and enumerated navigation, not a claim that statewide change discovery is complete. In particular:
+
+- NY outside-Penal-law sections, local law and uncodified provisions are not exhaustively enumerated by the existing inventory.
+- TX outside-code and local-law discovery remains in the completion ledger. Code-universe/index observations flag changes but do not classify all new provisions.
+- Newly enacted laws not yet reflected in retained sources or navigation still need legislative-session discovery. This PR does not invent a complete enactment feed or promote publisher dates to legal commencement dates.
+- New judicial decisions, agency interpretations and unavailable court instructions still require research. Monitoring previously cited documents does not discover every new authority.
+- No automatic receipt renewal or source approval follows from unchanged text. Separate evidence and application review remain required.
+
+These limitations remain explicit work, rather than being hidden behind a successful collection count.
+
+## Preparation validation
+
+- Seven focused test files: 88 tests passed. Typecheck and production build passed. The extracted TX parser block is byte-identical to the original, and the existing importer keeps its exports.
+- A read-only TX collection attempted all 596 targets using 238 network requests: 447 statutory texts unchanged, 41 chapter inventories unchanged, 92 retained document hashes unchanged, six documents without full-document baselines, and ten incorporated federal references unavailable. No targets were omitted. The exit status was 1, not a successful currentness determination.
+- The ten federal references did not pass the existing current-release acquisition/identity validation. The collector preserves those failures without selecting a historical edition or updating authority.
+- Three NY public-navigation probes returned HTTP 403. The Senate API credential was unavailable in the preparation environment. NY transport/parser behavior has fixture coverage; a complete live NY comparison remains outstanding in an approved keyed environment.
+- A final observation-state correction, tested after the live collection, prevents a failed federal release recheck from recording a new successful observation. It changes neither source comparison nor retained evidence.
+- Full application browser/regression suites were not rerun for this tooling-only change. The preparation run creates no live monitoring, receipt or production authority.

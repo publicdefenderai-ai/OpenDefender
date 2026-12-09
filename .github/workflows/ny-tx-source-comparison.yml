@@ -1,0 +1,73 @@
+name: NY and TX source change comparison
+on:
+  workflow_dispatch:
+    inputs:
+      state:
+        description: Retained source scope
+        required: true
+        default: both
+        type: choice
+        options: [both, NY, TX]
+  schedule:
+    - cron: '15 16 * * 2'
+permissions:
+  contents: read
+concurrency:
+  group: ny-tx-source-comparison-${{ github.ref }}-${{ inputs.state || 'both' }}
+  cancel-in-progress: false
+jobs:
+  compare:
+    # Preparation does not activate scheduled monitoring. This variable stays unset.
+    if: github.event_name == 'workflow_dispatch' || vars.NY_TX_SOURCE_MONITOR_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      MONITOR_STATE: ${{ inputs.state || 'both' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --include=dev --ignore-scripts --no-audit --no-fund
+      - run: npx vitest run tests/ny-tx-source-monitor.test.ts
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/ny-tx-source-comparison/state.json
+          key: ny-tx-source-comparison-v1-${{ github.ref_name }}-${{ env.MONITOR_STATE }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ny-tx-source-comparison-v1-${{ github.ref_name }}-${{ env.MONITOR_STATE }}-
+      - name: Prepare external observation directory
+        shell: bash
+        run: |
+          monitor_root=$(mktemp -d)
+          echo "MONITOR_OUTPUT=$monitor_root/run" >> "$GITHUB_ENV"
+      - name: Compare official sources without changing retained authority
+        env:
+          NY_SENATE_API_KEY: ${{ secrets.NY_SENATE_API_KEY }}
+        shell: bash
+        run: |
+          previous=()
+          if [[ -f .cache/ny-tx-source-comparison/state.json ]]; then
+            previous=(--previous "$GITHUB_WORKSPACE/.cache/ny-tx-source-comparison/state.json")
+          fi
+          node --import tsx scripts/source-monitor/ny-tx-monitor.mjs --collect --state "$MONITOR_STATE" --output "$MONITOR_OUTPUT" "${previous[@]}"
+      - name: Retain observation state, never promote evidence
+        if: always()
+        shell: bash
+        run: |
+          if [[ -n "$MONITOR_OUTPUT" && -f "$MONITOR_OUTPUT/state.json" ]]; then
+            mkdir -p .cache/ny-tx-source-comparison
+            cp "$MONITOR_OUTPUT/state.json" .cache/ny-tx-source-comparison/state.json
+          fi
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .cache/ny-tx-source-comparison/state.json
+          key: ny-tx-source-comparison-v1-${{ github.ref_name }}-${{ env.MONITOR_STATE }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ny-tx-source-comparison-${{ env.MONITOR_STATE }}
+          path: ${{ env.MONITOR_OUTPUT }}
+          retention-days: 30
+          if-no-files-found: warn

@@ -58,6 +58,8 @@ Build comparison work around unique sources and reverse dependencies. Preserve o
 
 Unchanged evidence can support a separately reviewed renewal proposal; changed authorities require review of all affected claims. Both require the existing approval boundaries. Do not issue or extend receipts just because a deadline is near. No production activation, database operation or monitoring activation is authorized by this protocol.
 
+NY/TX maintenance preparation now has a [source comparison runner](ny-tx-source-monitoring.md) that reuses the existing retained inventories, collectors and parsers. Each new batch must retain exact source identities and dependency/subdivision bindings so shared-source changes reach its affected records. Run the offline inventory and its integration tests before handoff when adding new source shapes. Unsupported sources and discovery gaps stay explicit; comparison output does not renew receipts or authorize operations.
+
 ## Measure the actual bottleneck
 
 For each completed packet record preparation start, ready-for-review, review completion, integration and (if authorized) live verification, plus unique sources reused, independent charge scopes completed and rework caused by missed dependencies or integration errors. Unavailable historical timestamps remain unknown; do not substitute Git commit time for working hours or PR count for useful coverage.
