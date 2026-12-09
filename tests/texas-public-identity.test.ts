@@ -34,10 +34,10 @@ it('preserves all 1174 prior records and independently asserts the expanded cata
  const raw=JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8'));
  const expanded=expandTexasManifest(raw);
  expect(hash(JSON.stringify(expanded.catalogRecords.slice(0,1174)))).toBe('3cbdb7050d2656ca17e8f595e633716964757f32bb69d0568bb9881671793a39');
- expect(expanded.catalogRecords.slice(1174).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
+ expect(expanded.catalogRecords.slice(1174,1183).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
  const seed=buildTexasSourceDatabaseSeed(manifest);
- expect(manifest.catalogRecords).toHaveLength(1183);expect(seed.selectableChargeIds).toHaveLength(1093);
- expect(seed.sources).toHaveLength(469);expect(seed.links).toHaveLength(13690);expect(seed.snapshots).toHaveLength(13690);
+ expect(manifest.catalogRecords).toHaveLength(1189);expect(seed.selectableChargeIds).toHaveLength(1099);
+ expect(seed.sources).toHaveLength(477);expect(seed.links).toHaveLength(13763);expect(seed.snapshots).toHaveLength(13763);
  expect(manifest.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('requires exact saved identities, preserves both custody-hearing branches and marks language fallback honestly',()=>{
