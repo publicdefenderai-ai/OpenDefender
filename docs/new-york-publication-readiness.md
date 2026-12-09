@@ -179,3 +179,8 @@ The existing trespass/order packet now maps §215.50(5), (6) and (7), preserving
 ## Religious-property application follow-up
 
 The §155.30(9) mapping now carries four source-bound qualification groups covering property/value, ownership/intent, Religious Corporations Law filing/application limits, and Education Law charter/definition limits. Four newly retained statutory identities bring the full comparison to 126 keys; mappings remain 192. Chapter 479 of 2010 supports the current subdivision wording from August 30, 2010. This supplies research, not actual corporation-status proof, historical closure or publication approval. See [the bounded qualification packet](new-york-religious-property.md).
+
+
+## Camp prerequisite follow-up
+
+The [school/camp packet](new-york-school-camp-instructions.md) now attaches the official court reader's model-substitution instruction to each overnight/day-camp application, with exact PEN §140.10(b) and PBH §1392 definition spans. Signed 2009 chapter 439 binds the day-definition amendment to April 1, 2011; it does not establish the initial trespass offense date. The two camp qualifications remain on regulation/application hold. Direct PDF acquisition and current operative regulations remain incomplete, alongside the existing chronology, API, language and product requirements. No mapping or statutory-key count changes, no readiness promotion, and no receipt or production changes.
