@@ -7,7 +7,7 @@
     "code": "20.03(a)",
     "citation": "Tex. Penal Code §20.03(a)",
     "conduct": "Intentionally or knowingly abducting another person. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. Section 20.03(b) provides an affirmative defense only when all three conditions hold: the abduction was not coupled with intent to use or threaten deadly force; the actor was a relative as defined in §20.01(3); and the actor’s sole intent was to assume lawful control of the victim. Being a relative alone is insufficient. Under §2.04 the defendant must raise supporting evidence and prove the affirmative defense by a preponderance of the evidence. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
-    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. These are current-law summaries. Earlier conduct requires the applicable earlier version, including definitions and consequence rules. S.B.1067 (1993) applies the ordinary kidnapping revision from September 1, 1994 only if no element occurred earlier.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. A qualifying deadly-weapon finding under Code of Criminal Procedure article 42A.054(b)-(d) bars ordinary judge-ordered community supervision under article 42A.053. It requires use or exhibition during the felony or immediate flight and that the defendant used or exhibited the weapon, or was a party who knew it would be used or exhibited. For a judgment containing that affirmative finding, Government Code §508.145(d)(1)(B) and (2) requires actual time served, without good-conduct credit, of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release. These findings are not assumed from this charge; this is not a blanket statement about every form of supervision. These are current-law summaries. Earlier conduct requires the applicable earlier version, including definitions and consequence rules. S.B.1067 (1993) applies the ordinary kidnapping revision from September 1, 1994 only if no element occurred earlier.",
     "references": [
       {
         "code": "PE",
@@ -86,6 +86,18 @@
         "section": "12.42",
         "subdivision": "(a),(d)-(f)",
         "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
       }
     ]
   },

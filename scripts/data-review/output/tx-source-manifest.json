@@ -569145,6 +569145,86 @@
             "fingerprint": "c16a77589e758ace1fd9fe9cbfe281b96aed09be22cc693c0d9e5699adb4549e",
             "manifestImportedAt": "2026-12-10T05:42:51.514Z"
           }
+        },
+        {
+          "sourceKey": "tx:CR:42A.054",
+          "lawId": "CR",
+          "section": "42A.054",
+          "citation": "Tex. Code Crim. Proc. art. 42A.054",
+          "officialTitle": "LIMITATION ON JUDGE-ORDERED COMMUNITY SUPERVISION.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.054",
+          "contentRef": "eaf30a36057797a52781159c9c62f3b412372b49c5b7c2c2b0068c02c67e1a67",
+          "contentHash": "bbae2c1fabeb4e6c18908b31f2ccbd881f7dfb80471479620cbeb7ee6c32dfdd",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-18T16:45:33.123Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(b)-(d)",
+          "metadata": {
+            "chargeId": "tx-pc-20-03-kidnapping",
+            "catalogLabel": "Kidnapping: intentional or knowing abduction",
+            "catalogCode": "20.03(a)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "4c6b1066b933fe907972300246e28003b52d4240813a21b9c9821afba08e1243",
+            "manifestImportedAt": "2026-12-10T05:42:51.514Z"
+          }
+        },
+        {
+          "sourceKey": "tx:GV:508.145",
+          "lawId": "GV",
+          "section": "508.145",
+          "citation": "Tex. Gov’t Code § 508.145",
+          "officialTitle": "ELIGIBILITY FOR RELEASE ON PAROLE; COMPUTATION OF PAROLE ELIGIBILITY DATE.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/GV/htm/GV.508.htm#508.145",
+          "contentRef": "9eaff80e5cfcb6bc74804268eaa02da1855fe417c7a5254cd23a92d06cb7646c",
+          "contentHash": "472b5eb224fb49933c90494f6f459e60b89188cfb48d70c5ec4de30fb37e401c",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-12-08T16:02:21.330Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(d)(1)(B),(2)",
+          "metadata": {
+            "chargeId": "tx-pc-20-03-kidnapping",
+            "catalogLabel": "Kidnapping: intentional or knowing abduction",
+            "catalogCode": "20.03(a)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "318ff3333c5c7a557e6315b64a7fe92ea2795682c34363c066a99ce711a0b997",
+            "manifestImportedAt": "2026-12-10T05:42:51.514Z"
+          }
         }
       ],
       "apiStatus": "verified"
