@@ -110,13 +110,45 @@ for (const language of ['en', 'es', 'zh']) test(`desktop export retains confirma
   const parser = new PDFParse({ data: new Uint8Array(bytes) });
   try {
     const text = (await parser.getText()).text.replace(/\s+/g, ' ');
-    for (const urgency of ['URGENT', 'HIGH', 'MEDIUM', 'LOW']) expect(text).toContain(`> ${urgency}`);
+    const priorities = language === 'zh' ? ['紧急', '高优先级', '中优先级', '低优先级'] : ['URGENT', 'HIGH', 'MEDIUM', 'LOW'];
+    for (const urgency of priorities) expect(text).toContain(`> ${urgency}`);
+    if (language === 'zh') {
+      for (const fragment of ['您的案件路线图', '生成日期', '您的案件信息', '审前程序', '已获释', '估算时间范围说明', '尚不确定的事项', '法律资源与联系方式', '第 1 页，共']) expect(text).toContain(fragment);
+      for (const stale of ['Your Case Roadmap', 'Your Case Information', 'Areas of Uncertainty', '> MEDIUM', 'Page 1 of']) expect(text).not.toContain(stale);
+    }
     expect(text).not.toContain('%¸');
     expect(text).toContain(guidance.overview);
   } finally {
     await parser.destroy();
   }
 });
+test('Chinese PDF translates document and collateral labels without rewriting supplied case content', async ({ page }, testInfo) => {
+  await setup(page, 'zh');
+  await page.route('**/api/legal-guidance/design-results', route => route.fulfill({ json: { success: true, guidance: {
+    ...guidance,
+    caseData: { ...guidance.caseData, caseStage: 'arrest', custodyStatus: 'bail', hasAttorney: null },
+    chargeClassifications: [{ name: 'Example charge', classification: 'misdemeanor', code: '' }],
+    collateralConsequences: [{ category: 'housing', consequence: 'Saved housing qualification', timing: 'Only if the stated condition applies', actionNote: 'Saved discussion topic' }],
+    mockQA: [{ question: 'Saved practice question', suggestedResponse: 'Saved response', explanation: 'Saved qualification' }],
+  } } }));
+  await page.goto('/case-guidance?session=design-results');
+  await page.getByTestId('button-export-pdf').click();
+  const pending = page.waitForEvent('download');
+  await page.getByTestId('button-confirm-export').click();
+  const download = await pending;
+  const path = testInfo.outputPath('chinese-complete.pdf');
+  await download.saveAs(path);
+  const { readFile } = await import('node:fs/promises');
+  const parser = new PDFParse({ data: new Uint8Array(await readFile(path)) });
+  try {
+    const text = (await parser.getText()).text.replace(/\s+/g, ' ');
+    for (const fragment of ['缴纳保释金后获释', '未提供', '轻罪', '您可能收到的文件', '文件', '用途', '刑罚之外：其他可能受到影响的事项', '住房', '领域', '后果', '何时', '可采取的行动', '案件练习问题', '参考回答', '传票/罚单', '逮捕令', '财物收据', '入监文件', '米兰达权利告知书', '提审通知', 'Saved housing qualification', 'Only if the stated condition applies', 'Saved discussion topic', 'Saved practice question', 'Saved response', 'Saved qualification', 'Example charge']) expect(text).toContain(fragment);
+    for (const stale of ['Beyond the Sentence', 'Documents you may receive', 'Suggested Response', 'MISDEMEANOR', 'Not specified']) expect(text).not.toContain(stale);
+  } finally {
+    await parser.destroy();
+  }
+});
+
 test('expired session remains recoverable', async ({ page }, testInfo) => {
   await setup(page);
   await page.route('**/api/legal-guidance/expired', route => route.fulfill({ status: 403, json: { code: 'SESSION_EXPIRED', error: 'Session expired' } }));
