@@ -543,6 +543,14 @@ test('Texas perjury separates sworn and Chapter 132 conduct and preserves materi
 test('Texas kidnapping keeps conduct, safe-release punishment and registration branches distinct',async({request})=>{
  const charges=await allTexasCharges(request),family=JSON.parse(readFileSync('shared/texas-kidnapping.json','utf8'));
  expect(family).toHaveLength(9);
+ for(const group of ['Violent Crimes','Sexual Offenses']){
+  const response=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group,search:'kidnapping',limit:500}});
+  expect(response.ok()).toBe(true);const body=await response.json();expect(body.success).toBe(true);expect(body.pagination.nextOffset).toBeNull();
+  const familyIds=new Set(family.map((row:{id:string})=>row.id));
+  const actual=body.charges.filter((row:{id:string})=>familyIds.has(row.id)).map((row:{id:string})=>row.id).sort();
+  expect(actual).toEqual((group==='Violent Crimes'?family.map((row:{id:string})=>row.id):['tx-pc-20-04-sexual-abuse']).sort());
+ }
+
  for(const row of family)expect(charges.find(c=>c.id===row.id)).toMatchObject({id:row.id,name:row.name,code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
  expect(charges.find(c=>c.id==='tx-pc-20-03-kidnapping').maxPenalty).toMatch(/^Third-degree/);
  expect(charges.find(c=>c.id==='tx-pc-20-04-bodily-injury').description).toContain('injury alternative');
