@@ -27,7 +27,7 @@ The explanation source panels link Hines and Laster on all nine choices and Brow
 
 ## Integration and verification
 
-The new family preserves all 1,189 base manifest records and all 481 existing compact content objects. Offline totals become 1,198 configured records, 1,108 eligible IDs, 483 source identities and 13,907 physical bindings; all ninety holds remain. These are candidate counts, not live availability or authority to import.
+The new family preserves all 1,189 base manifest records and all 481 existing compact content objects. Offline totals become 1,198 configured records, 1,108 eligible IDs, 483 source identities and 13,909 physical bindings; all ninety holds remain. These are candidate counts, not live availability or authority to import.
 
 Saved guidance requires an exact reviewed identity for §§20.03–20.04 rather than resolving an older code-only answer to a different branch. Spanish and Chinese use the explicitly marked untranslated English fallback. Tests independently check each conduct path, affirmative-defense scope, mitigation burden/timing, sexual and age-based consequences, evidence tampering, historical prefixes, catalog totals and public selector output. The existing collector automatically inventories the statutory documents and both Acts. The six retained judicial opinions have explicit hashes and substantive checks, but judicial-context packets are not automatically discovered by that collector; periodic judicial-status review remains separately tracked in TX-03. No receipt is renewed and no production monitoring is scheduled.
 
