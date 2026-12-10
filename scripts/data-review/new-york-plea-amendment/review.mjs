@@ -7,7 +7,7 @@ const here=new URL('./',import.meta.url);
 const read=name=>fs.readFileSync(new URL(name,here));
 export const hash=value=>createHash('sha256').update(value).digest('hex');
 const pinBytes=read('pins.json');
-if(hash(pinBytes)!=='7eef2761e4d3bdae090dbf05d8554b9c17ac2f34795a67e1f5023a341142b2da')throw Error('Plea amendment pins changed');
+if(hash(pinBytes)!=='ef0ea131c8cce856ab8b10704f35b6e982c6f0dac39fa7568767c02caeea106a')throw Error('Plea amendment pins changed');
 const pins=JSON.parse(pinBytes);
 for(const [key,file] of Object.entries({baseline:'baseline.json',currentSources:'current-sources.json',enactment:'enactment.json',pdf:'S8944.pdf'}))if(hash(read(file))!==pins[key])throw Error('Plea amendment evidence changed: '+file);
 export const sources=JSON.parse(read('current-sources.json'));

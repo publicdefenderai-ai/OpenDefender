@@ -5,7 +5,7 @@
     "subdivision": "police officer; incorporated §121.11(a); resulting serious physical injury or death",
     "grade": "C felony",
     "packet": "new-york-aggravated-strangulation",
-    "parentRecordSha256": "7f2b961b55bb54aef27247afa1c6eae6f20433b9448d72f60358cde74aa9b596"
+    "parentRecordSha256": "78b374b80b8677b9d51e33308503b44c8b78ea0a73f2aaf227bc7f9ce76534f2"
   },
   {
     "id": "ny-pen-121-13-a-police-12111b",
@@ -13,7 +13,7 @@
     "subdivision": "police officer; incorporated §121.11(b); resulting serious physical injury or death",
     "grade": "C felony",
     "packet": "new-york-aggravated-strangulation",
-    "parentRecordSha256": "0c57ebb351fbad6f463c518e165a9f774c0a858711283443b3ba4bd3df49f72e"
+    "parentRecordSha256": "4e4a3571ab9b037527d2217f258a6264f559e692668b102bb75995f723e7cbb1"
   },
   {
     "id": "ny-pen-121-13-a-police-chokehold",
@@ -21,7 +21,7 @@
     "subdivision": "police officer; separate chokehold route, EXC §837-t(1)(b); resulting serious physical injury or death",
     "grade": "C felony",
     "packet": "new-york-aggravated-strangulation",
-    "parentRecordSha256": "c5787e527d9c687015d020552cba0999d5f93261a275a1ec89cfb52bf119c33b"
+    "parentRecordSha256": "12fc9c67e272a3e3c1d5188b5b862bb38dc11862ee383f84c29219b64f47f6d4"
   },
   {
     "id": "ny-pen-121-13-a-peace-12111a",
@@ -29,7 +29,7 @@
     "subdivision": "peace officer; incorporated §121.11(a); resulting serious physical injury or death",
     "grade": "C felony",
     "packet": "new-york-aggravated-strangulation",
-    "parentRecordSha256": "afd73d6d45082cc58b71c4d2431167094dfb356f46c754ea79824229c780234a"
+    "parentRecordSha256": "2892525ebecbda12001b03d8caed8015c8e13af544b1873718fbcb5c59be66ba"
   },
   {
     "id": "ny-pen-121-13-a-peace-12111b",
@@ -37,7 +37,7 @@
     "subdivision": "peace officer; incorporated §121.11(b); resulting serious physical injury or death",
     "grade": "C felony",
     "packet": "new-york-aggravated-strangulation",
-    "parentRecordSha256": "18bc5434592a783d637be7c02305672d2054fd05bd9ea2d246f223eae9ce9725"
+    "parentRecordSha256": "e87dd8193adce5347ced03b59ba8ac794cdf2f4df69a03c7ba7b3ae9d9baccc4"
   },
   {
     "id": "ny-pen-121-13-a-peace-chokehold",
@@ -45,7 +45,7 @@
     "subdivision": "peace officer; separate chokehold route, EXC §837-t(1)(b); resulting serious physical injury or death",
     "grade": "C felony",
     "packet": "new-york-aggravated-strangulation",
-    "parentRecordSha256": "4930d869a6d3e6f12415a06266ba55cb1e3c8978dc456662e1438583414d8944"
+    "parentRecordSha256": "ebf222f8dc7694ff9a6d59d91ccff240382abe9ab1fe16adf2e6177ebcc657bc"
   },
   {
     "id": "ny-pen-120-05-1",

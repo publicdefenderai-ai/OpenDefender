@@ -31,7 +31,7 @@ The sunset extension is bound specifically to Part A §17 of 2025 chapter 55, wi
 
 NY-P13 retains specific research limits for original historical variants and unretained foreign-equivalence/multiple-prior sequencing authorities. An actual disputed issue outside the captured judicial decisions needs appropriate authority and application review. Neither those limits nor unknown individual facts clears or creates a blanket new hold on all 82 mappings. Existing offense-specific holds remain.
 
-The complete inventory remains 200 mappings, 20 packets, 35 original held applications, zero publication-ready rows; it now includes 140 distinct statute keys and eight qualification profiles. The two supplemental predicate qualification limits are separately discoverable from the inventory. Official API comparison, copy/translation and product integration remain pending. No production or receipt authority is granted.
+The complete inventory remains 200 mappings, 20 packets, 37 held applications (35 historical plus two chokehold applications), zero publication-ready rows; it now includes 140 distinct statute keys and eight qualification profiles. The two supplemental predicate qualification limits are separately discoverable from the inventory. Official API comparison, copy/translation and product integration remain pending. No production or receipt authority is granted.
 
 ## Replay
 

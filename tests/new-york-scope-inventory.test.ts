@@ -38,5 +38,5 @@ describe('New York scope navigation inventory', () => {
             expect(() => build(undefined, changed)).toThrow('Unsupported or unresolved research identity');
         }
     });
-    it('preserves the full research inventory and does not add research mappings or statutory authority sources', async () => { const r = await loadResearch(), before = JSON.stringify(r.inventory); const p = build(undefined, r); expect(JSON.stringify(r.inventory)).toBe(before); expect(p.researchCounts).toMatchObject({ recordMappings: 200, heldApplications: 35, uniqueStatuteKeys: 140, publicationReady: 0 }); expect(p.sections.reduce((n: number, s: any) => n + s.researchMappingIds.length, 0)).toBe(200); });
+    it('preserves the full research inventory and does not add research mappings or statutory authority sources', async () => { const r = await loadResearch(), before = JSON.stringify(r.inventory); const p = build(undefined, r); expect(JSON.stringify(r.inventory)).toBe(before); expect(p.researchCounts).toMatchObject({ recordMappings: 200, heldApplications: 37, uniqueStatuteKeys: 140, publicationReady: 0 }); expect(p.sections.reduce((n: number, s: any) => n + s.researchMappingIds.length, 0)).toBe(200); });
 });

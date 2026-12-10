@@ -38,7 +38,7 @@ describe('NY transit role applications',()=>{
   for(const field of ['roleQualification','employerQualification','operationalDutyQualification','instruction','bindings']){const p=build();delete p.records[0][field];expect(()=>validate(p)).toThrow('candidate changed');}
  });
  it('preserves all original holds and earlier medical applications in the full inventory',async()=>{
-  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:140,publicationReady:0});
+  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,publicationReady:0});
   const h=i.holds.find((h:any)=>h.id==='ny-pen-120-05-11-held');expect(h.researchFollowups).toHaveLength(4);expect(h.researchFollowups.find((f:any)=>f.status.startsWith('partial_utility')).replacementCandidateIds).toHaveLength(2);expect(h.researchFollowups.find((f:any)=>f.status.startsWith('partial_transit')).replacementCandidateIds).toHaveLength(14);expect(h.researchFollowups.find((f:any)=>f.status.startsWith('partial_medical')).replacementCandidateIds).toHaveLength(6);
   for(const r of build().records){expect(r.publicationStatus).toMatch(/^blocked/);expect(r.translationDisposition).toEqual({en:'research_source_language',es:'untranslated',zh:'untranslated'});}
  });
