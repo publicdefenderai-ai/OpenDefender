@@ -5,18 +5,18 @@
     "penalSectionNavigationItems": 873,
     "lawDirectoryEntries": 134,
     "outsidePenalLawEntries": 133,
-    "mappedSections": 29,
+    "mappedSections": 30,
     "unclassifiedSections": 873,
     "reviewedNoncriminalSections": 0,
     "publicationReady": 0
   },
   "researchCounts": {
-    "packets": 19,
-    "recordMappings": 194,
+    "packets": 20,
+    "recordMappings": 200,
     "consequenceStatements": 13,
     "heldApplications": 35,
-    "uniqueStatuteKeys": 129,
-    "retainedTextVersions": 129,
+    "uniqueStatuteKeys": 132,
+    "retainedTextVersions": 132,
     "conflictingKeys": 0,
     "publicationReady": 0,
     "dependencyProfiles": 1,
@@ -2727,8 +2727,15 @@
       "article": 121,
       "batchId": "NY-F02",
       "classification": "unclassified_offense_dependency_or_other",
-      "researchMappingIds": [],
-      "researchStatus": "no_candidate_mapping_in_current_collector",
+      "researchMappingIds": [
+        "ny-pen-121-13-a-police-12111a",
+        "ny-pen-121-13-a-police-12111b",
+        "ny-pen-121-13-a-police-chokehold",
+        "ny-pen-121-13-a-peace-12111a",
+        "ny-pen-121-13-a-peace-12111b",
+        "ny-pen-121-13-a-peace-chokehold"
+      ],
+      "researchStatus": "some_candidate_mappings_not_full_section_clearance",
       "publicationStatus": "not_authorized"
     },
     {
