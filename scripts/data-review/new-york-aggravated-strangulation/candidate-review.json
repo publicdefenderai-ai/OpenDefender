@@ -32,6 +32,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "splitDateApplication": "A plea entered before November 20, 2026 with sentence imposed on or after that date is not treated as cleared by this packet; the enactment’s application language requires separate review for that split-date case.",
         "ordinaryPleaContext": "C violent indictment: CPL 220.10(5)(d)(ii) and 220.30(3)(b)(iv) ordinarily require at least a D violent plea in the covered dispositions, subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
@@ -44,7 +45,9 @@
             "h"
           ],
           "notListed": [
-            "e"
+            "e",
+            "g",
+            "g-1"
           ],
           "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
         },
@@ -452,6 +455,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "splitDateApplication": "A plea entered before November 20, 2026 with sentence imposed on or after that date is not treated as cleared by this packet; the enactment’s application language requires separate review for that split-date case.",
         "ordinaryPleaContext": "C violent indictment: CPL 220.10(5)(d)(ii) and 220.30(3)(b)(iv) ordinarily require at least a D violent plea in the covered dispositions, subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
@@ -464,7 +468,9 @@
             "h"
           ],
           "notListed": [
-            "e"
+            "e",
+            "g",
+            "g-1"
           ],
           "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
         },
@@ -872,6 +878,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "splitDateApplication": "A plea entered before November 20, 2026 with sentence imposed on or after that date is not treated as cleared by this packet; the enactment’s application language requires separate review for that split-date case.",
         "ordinaryPleaContext": "C violent indictment: CPL 220.10(5)(d)(ii) and 220.30(3)(b)(iv) ordinarily require at least a D violent plea in the covered dispositions, subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
@@ -884,7 +891,9 @@
             "h"
           ],
           "notListed": [
-            "e"
+            "e",
+            "g",
+            "g-1"
           ],
           "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
         },
@@ -1292,6 +1301,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "splitDateApplication": "A plea entered before November 20, 2026 with sentence imposed on or after that date is not treated as cleared by this packet; the enactment’s application language requires separate review for that split-date case.",
         "ordinaryPleaContext": "C violent indictment: CPL 220.10(5)(d)(ii) and 220.30(3)(b)(iv) ordinarily require at least a D violent plea in the covered dispositions, subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
@@ -1304,7 +1314,9 @@
             "h"
           ],
           "notListed": [
-            "e"
+            "e",
+            "g",
+            "g-1"
           ],
           "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
         },
@@ -1712,6 +1724,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "splitDateApplication": "A plea entered before November 20, 2026 with sentence imposed on or after that date is not treated as cleared by this packet; the enactment’s application language requires separate review for that split-date case.",
         "ordinaryPleaContext": "C violent indictment: CPL 220.10(5)(d)(ii) and 220.30(3)(b)(iv) ordinarily require at least a D violent plea in the covered dispositions, subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
@@ -1724,7 +1737,9 @@
             "h"
           ],
           "notListed": [
-            "e"
+            "e",
+            "g",
+            "g-1"
           ],
           "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
         },
@@ -2132,6 +2147,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "splitDateApplication": "A plea entered before November 20, 2026 with sentence imposed on or after that date is not treated as cleared by this packet; the enactment’s application language requires separate review for that split-date case.",
         "ordinaryPleaContext": "C violent indictment: CPL 220.10(5)(d)(ii) and 220.30(3)(b)(iv) ordinarily require at least a D violent plea in the covered dispositions, subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
@@ -2144,7 +2160,9 @@
             "h"
           ],
           "notListed": [
-            "e"
+            "e",
+            "g",
+            "g-1"
           ],
           "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
         },
