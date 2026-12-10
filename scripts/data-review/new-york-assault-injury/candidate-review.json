@@ -1,7 +1,7 @@
 {
   "status": "candidate_research_no_runtime_activation",
   "baseCommit": "327d0071b41a85f944c6685bf5e6f963f28f76dd",
-  "sourcePacketHash": "0d6b5f50e77fbfd1dcaa466ee35ef1bfb5f0cf1e206436619b5de1c437004787",
+  "sourcePacketHash": "cfa8974d286016322dd3a5f943ebb2083233300b183125824be370a1ea63861a",
   "counts": {
     "primarySections": 3,
     "subdivisionMappings": 18,
@@ -21,6 +21,91 @@
       "summary": "Intent to cause serious physical injury, and causing that injury to the intended person or a third person.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -152,16 +237,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -213,6 +298,91 @@
       "summary": "Intent to cause physical injury, and causing that injury to the intended person or a third person by a deadly weapon or dangerous instrument.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -344,16 +514,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -405,6 +575,91 @@
       "summary": "Recklessly causing serious physical injury by a deadly weapon or dangerous instrument; an intent to injure is not added to this branch.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -536,16 +791,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -597,6 +852,91 @@
       "summary": "Recklessly causing physical injury to a child under eighteen through intentional discharge of a firearm, rifle or shotgun. Intentional discharge and reckless injury are distinct conditions.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -728,16 +1068,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "dependency_context",
@@ -796,6 +1136,91 @@
       "summary": "For a purpose other than lawful medical or therapeutic treatment, intentionally causing stupor, unconsciousness or other physical impairment or injury by administering a capable drug, substance or preparation without consent.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -927,16 +1352,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -988,6 +1413,91 @@
       "summary": "During and in furtherance of a felony or attempted felony, or immediate flight, the actor or another participant causes physical injury to a nonparticipant. The statute excludes Article 130 felonies requiring corroboration; the exact predicate and corroboration rule still need case-specific application.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -1119,16 +1629,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "dependency_context",
@@ -1187,6 +1697,91 @@
       "summary": "Having been charged with or convicted of a crime and confined pursuant to that charge or conviction in the incorporated Correction Law 40(3) facility, intentionally causing physical injury to the intended person or a third person. The definition’s expressly article-limited secure-facility wording is not broadened.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -1318,16 +1913,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "dependency_context",
@@ -1386,6 +1981,91 @@
       "summary": "Actor at least eighteen, intending physical injury to a child under eleven, recklessly causes serious physical injury to that child. The two mental-state/injury levels are not collapsed.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -1517,16 +2197,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -1578,6 +2258,91 @@
       "summary": "Actor at least eighteen, intending physical injury to a child under seven, causes that injury to that child; serious injury is not required by this branch.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -1709,16 +2474,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -1770,6 +2535,91 @@
       "summary": "At a place known or reasonably known to be school grounds, intending physical injury and causing that injury to a school or public-school-district employee. The separate nonstudent limitation in (b) is not imposed on (a).",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -1909,16 +2759,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "dependency_context",
@@ -1977,6 +2827,91 @@
       "summary": "At a place known or reasonably known to be school grounds, intending physical injury, the actor is not a student of that school/district and injures a student attending or present for educational purposes. The incorporated grounds definition includes specified areas within 1,000 feet.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -2116,16 +3051,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "dependency_context",
@@ -2184,6 +3119,91 @@
       "summary": "Intending and causing physical injury to a person at least sixty-five, with the actor more than ten years younger. Exactly a ten-year age difference does not satisfy this paragraph.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -2315,16 +3335,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -2376,6 +3396,91 @@
       "summary": "Intending serious physical injury and causing it to the intended person or a third person by a deadly weapon or dangerous instrument.",
       "statutoryGrade": "B felony",
       "violentClassification": "B_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Ordinary adult 70.02(3)(a) determinate term 5–25 years, plus 2.5–5 years of post-release supervision under 70.45(2)(f). The publisher-labelled pre-September-2027 authorization is bound separately from scheduled text.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -2507,16 +3612,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -2560,6 +3665,91 @@
       "summary": "Intending serious and permanent disfigurement, or permanent destruction, amputation or disabling of a bodily member or organ, and causing that injury to the intended person or a third person.",
       "statutoryGrade": "B felony",
       "violentClassification": "B_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Ordinary adult 70.02(3)(a) determinate term 5–25 years, plus 2.5–5 years of post-release supervision under 70.45(2)(f). The publisher-labelled pre-September-2027 authorization is bound separately from scheduled text.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -2691,16 +3881,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -2744,6 +3934,91 @@
       "summary": "Reckless conduct creating a grave risk of death and causing serious physical injury under circumstances evincing depraved indifference to human life. Depraved indifference is not treated as ordinary recklessness; its independent judicial mental-state requirements remain a publication prerequisite.",
       "statutoryGrade": "B felony",
       "violentClassification": "B_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Ordinary adult 70.02(3)(a) determinate term 5–25 years, plus 2.5–5 years of post-release supervision under 70.45(2)(f). The publisher-labelled pre-September-2027 authorization is bound separately from scheduled text.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -2875,16 +4150,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -2928,6 +4203,91 @@
       "summary": "During and in furtherance of a felony or attempted felony, or immediate flight, the actor or another participant causes serious physical injury to a nonparticipant. This paragraph does not repeat 120.05(6)’s Article 130 corroboration exclusion; applicable predicate and judicial limitations still need review.",
       "statutoryGrade": "B felony",
       "violentClassification": "B_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Ordinary adult 70.02(3)(a) determinate term 5–25 years, plus 2.5–5 years of post-release supervision under 70.45(2)(f). The publisher-labelled pre-September-2027 authorization is bound separately from scheduled text.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -3059,16 +4419,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "violent_classification",
@@ -3112,6 +4472,91 @@
       "summary": "With intent to impede normal breathing or blood circulation, applying pressure to the throat or neck and thereby causing stupor, loss of consciousness for any period, or other physical injury or impairment. Serious injury is not required. The valid medical/dental-purpose affirmative defense in 121.14 is retained.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -3251,16 +4696,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "dependency_context",
@@ -3326,6 +4771,91 @@
       "summary": "With intent to impede normal breathing or blood circulation, blocking the nose or mouth and thereby causing stupor, loss of consciousness for any period, or other physical injury or impairment. Serious injury is not required. The valid medical/dental-purpose affirmative defense in 121.14 is retained.",
       "statutoryGrade": "D felony",
       "violentClassification": "D_violent_under_70.02",
+      "pleaQualification": {
+        "authority": "2026 chapter 404 (S8944), sections 1-4",
+        "effectiveDate": "2026-11-20",
+        "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "singleIndictment": {
+          "scope": "220.10(5)(i)",
+          "overrides": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "f",
+            "h"
+          ],
+          "notListed": [
+            "e"
+          ],
+          "conditions": "Court permission and consent of the people, with both finding the plea in the interest of justice after reviewing the nature and circumstances of the conduct, available evidence, and defendant history and character. Factors belong on the record; omission does not entitle the defendant to set aside the plea."
+        },
+        "multipleIndictments": {
+          "scope": "220.30(3)(b)(x)",
+          "overrides": [
+            "i",
+            "ii",
+            "iii",
+            "iv",
+            "v",
+            "vi",
+            "vii",
+            "ix"
+          ],
+          "notListed": [
+            "viii"
+          ],
+          "conditions": "Court permission and consent of the people, with the same statutory interest-of-justice findings and recorded factors. Failure to record factors does not entitle setting aside the plea."
+        },
+        "predicateSentence": {
+          "scope": "220.10(5)(j)(i)-(iv)",
+          "statuses": [
+            "second felony offender",
+            "second felony drug offender",
+            "second violent felony offender",
+            "persistent violent felony offender"
+          ],
+          "summary": "With court permission, consent of the people and the stated interest-of-justice findings, the plea may carry a sentence authorized for the offense without the listed predicate status. This is conditional, not an automatic reduction. The people may require predicate adjudication or waive it. If they require an adjudication not agreed to as a plea condition, the defendant may withdraw the plea before sentence is imposed. This does not change the conviction’s predicate status for other purposes beyond the lawful imposed term. Failure to record the required factors does not entitle setting aside the plea or sentence.",
+          "remainingApplication": "The procedures and individual predicate status under CPL 400.15, 400.16 and 400.21, other applicable sentencing law and judicial limits are not cleared by this source refresh. No nonviolent persistent-offender 70.10 clearance is inferred."
+        },
+        "bindings": [
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(i)",
+            "start": 9895,
+            "end": 10577,
+            "text": "(i) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of paragraphs (a), (b), (c), (d), (f) and\n(h) of this subdivision, when upon review of the nature and\ncircumstances of the criminal conduct, the available evidence and the\nhistory and character of the defendant, the prosecutor and the court are\nof the opinion that the plea permitted by this paragraph is in the\ninterest of justice. The factors warranting the plea shall be placed on\nthe record; provided, however, the failure to do so shall not entitle\nthe defendant to have the plea of guilty set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.10",
+            "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
+            "scope": "5(j)(i)-(iv)",
+            "start": 10577,
+            "end": 12827,
+            "text": "(j) (i) Notwithstanding any contrary provision of article seventy of\nthe penal law, in any case where the defendant appears to be a second\nfelony offender or a second felony drug offender pursuant to section\n400.21 of this part, a second violent felony offender pursuant to\nsection 400.15 of this part or a persistent violent felony offender\npursuant to section 400.16 of this part, the defendant may, under the\nconditions set forth in this paragraph, enter a plea of guilty to an\noffense with the sentence for such offense being any sentence authorized\nfor such offense in the case of a defendant without any such status as a\npredicate felon.  The court shall treat any such promise in the same\nmanner it would any other lawful sentence promise in connection with a\nplea of guilty.\n\n(ii) The people may require, as a condition of any such plea, that the\ndefendant be adjudicated as a second felony offender, second felony drug\noffender, second violent felony offender or persistent violent felony\noffender, as the case may be, or may waive any such adjudication;\nprovided, however, that if the people require any such adjudication and\nthe defendant has not agreed to it as a condition of the plea, the\ndefendant may withdraw such plea prior to the imposition of the\nsentence.\n\n(iii) The sentencing of a defendant pursuant to any such plea shall\nnot impact whether any conviction is considered a predicate felony or\npredicate violent felony conviction under the penal law or this chapter\nfor any reason other than the lawful term of the imposed sentence under\nthis subdivision.\n\n(iv) A plea of guilty may be entered under this paragraph, and a\nsentence authorized by this paragraph may be imposed, only with both the\npermission of the court and the consent of the people and when, upon\nreview of the nature and circumstances of the criminal conduct, the\navailable evidence and the history and character of the defendant, the\nprosecutor and the court are of the opinion that the plea and sentence\npermitted by this paragraph are in the interest of justice. The factors\nsupporting such opinion shall be placed on the record; provided,\nhowever, the failure to do so shall not entitle the defendant to have\nthe plea of guilty or the sentence set aside.\n\n"
+          },
+          {
+            "sourceKey": "ny:CPL:220.30",
+            "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
+            "scope": "3(b)(x)",
+            "start": 6545,
+            "end": 7250,
+            "text": "(x) A defendant, with both the permission of the court and the consent\nof the people, may enter a plea of guilty as authorized by this section,\nnotwithstanding the provisions of subparagraphs (i), (ii), (iii), (iv),\n(v), (vi), (vii), and (ix) of this paragraph, when upon review of the\nnature and circumstances of the criminal conduct, the available evidence\nand the history and character of the defendant, the prosecutor and the\ncourt are of the opinion that the plea permitted by this subparagraph is\nin the interest of justice. The factors warranting the plea shall be\nplaced on the record; provided, however, the failure to do so shall not\nentitle the defendant to have the plea of guilty set aside.\n\n"
+          }
+        ],
+        "commencement": {
+          "sourceKey": "ny:enactment:2026:404",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+          "rawDocumentRetained": false,
+          "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
+          "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+          "section": "4",
+          "text": "This act shall take effect immediately and shall apply to pleas entered and sentences imposed on or after such date."
+        },
+        "publicationReady": false
+      },
       "sentencingSummary": "Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.",
       "fine": "An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.",
       "limitations": "Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.",
@@ -3465,16 +4995,16 @@
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.10",
-          "contentSha256": "540259702b36aad755698df1439c79a465bfe4bbed6eeefd829416385a6432a1",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892",
           "start": 0,
-          "end": 10133
+          "end": 13065
         },
         {
           "role": "dependency_context",
           "sourceKey": "ny:CPL:220.30",
-          "contentSha256": "18e99a95d39ab35b2ee2606ce57939b997251b765339073af118a589f6f8b3eb",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440",
           "start": 0,
-          "end": 6889
+          "end": 7594
         },
         {
           "role": "dependency_context",

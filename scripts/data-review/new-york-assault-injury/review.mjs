@@ -1,3 +1,4 @@
+import {assertCurrentPleaSource,pleaQualification} from '../new-york-plea-amendment/review.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
@@ -32,6 +33,7 @@ export function validateSources(sources){
  const seen=new Set();for(const s of sources){
   const m=/^ny:(PEN|CPL|COR):([0-9]+(?:\.[0-9]+)?)$/.exec(s.sourceKey);
   if(!m||seen.has(s.sourceKey)||s.sourceUrl!==`https://www.nysenate.gov/legislation/laws/${m[1]}/${m[2]}`||s.section!==m[2])throw Error('Source identity mismatch');seen.add(s.sourceKey);
+  if(['ny:CPL:220.10','ny:CPL:220.30'].includes(s.sourceKey)){assertCurrentPleaSource(s);continue;}
   if(hash(s.text)!==s.contentSha256||!s.officialTitle||!/^[a-f0-9]{64}$/.test(s.pageSha256)||!(s.text.startsWith('§ '+s.section+' ')||s.text.startsWith('§ '+s.section+'. ')))throw Error('Source integrity mismatch');
   if(s.effectiveDateStart!==null||!Number.isFinite(Date.parse(s.retrievedAt))||s.acquisitionChannel!=='senate_human_page_research_only_not_authority_API')throw Error('Research provenance mismatch');
  }
@@ -68,6 +70,7 @@ function bindings(p,sources){
 }
 function record(p,sources){const grade=p.section==='120.10'?'B':'D';return {
  candidateId:`ny-pen-${p.section.replace('.','-')}-${p.scope.replace(/[().]/g,'')}`,section:p.section,scope:p.scope,officialTitle:sources.find(d=>d.sourceKey===key(p.section)).officialTitle,summary:p.summary,statutoryGrade:grade+' felony',violentClassification:grade+'_violent_under_70.02',
+ pleaQualification:pleaQualification(grade),
  sentencingSummary:grade==='B'?'Ordinary adult 70.02(3)(a) determinate term 5–25 years, plus 2.5–5 years of post-release supervision under 70.45(2)(f). The publisher-labelled pre-September-2027 authorization is bound separately from scheduled text.':'Sections 60.05(5) and 70.02(2)(b) govern these D violent offenses. If state-prison commitment is imposed, the ordinary determinate term under 70.02(3)(c) is 2–7 years, with 1.5–3 years of post-release supervision under 70.45(2)(e). This is not an unconditional mandatory two-year state-prison minimum; 60.05(5), the applicable 70.00/85.00 conditions, the armed-felony plea rule in 70.02(4), and multiple-offender exceptions must be considered. No probation or alternative disposition is guaranteed.',
  fine:'An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.',
  limitations:'Candidate ordinary adult framework only; multiple-offender, youth, special sentencing, offense-date chronology and applicable judicial/CJI limits remain separate. No statutory-number-only substitution for a legacy record.',
