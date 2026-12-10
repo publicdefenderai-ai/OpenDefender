@@ -17,6 +17,8 @@ describe('Official NY opinion browser captures',()=>{
    expect(validateOpinionAuthority(a)).toBe(true);expect(v.text).not.toMatch(/[【】]/u);
    expect(a.retrievedAt).toBeNull();expect(a.rawDocumentRetained).toBe(false);expect(a.domDocumentRetained).toBe(true);
    expect(a.contentSha256).toBe(hash(v.text));expect(a.capturedAt).toBe(v.capture.capturedAt);
+   expect(read(id).dom).not.toMatch(/<(?:script|iframe)\b|data-cf-beacon|_cf_chl|cloudflareinsights/i);
+   expect(a.acquisitionMethod).toBe('official_page_browser_dom_excerpt');
    expect(v.text).toContain(({Carte:'People v Johnson',Chiddick:'Matter of Philip A.',wright:'CPL 400.15',hernandez:'Penal Law',young:'Erlinger'} as Record<string,string>)[id]);
   });
   it('rejects altered text and coordinated annotation contamination before pin checks',()=>{
@@ -38,6 +40,8 @@ describe('Official NY opinion browser captures',()=>{
    for(const change of [
     (v:any)=>{v.text+=' changed';v.contentSha256=hash(v.text);},
     (v:any)=>{v.retrievedAt=v.capturedAt;},(v:any)=>{v.rawDocumentRetained=true;},
+    (v:any)=>{v.acquisitionMethod='official_page_reader_excerpt';},
+    (v:any)=>{v.publisherEdition='wrong edition';},(v:any)=>{v.court='wrong court';},(v:any)=>{v.decisionDate='1900-01-01';},
     (v:any)=>{v.domSha256='a'.repeat(64);},(v:any)=>{v.sourceUrl+='?wrong';},
     (v:any)=>{v.sourceBounds.domStart++;},(v:any)=>{v.sourceKey='ny:judicial:Other';}
    ]){const bad=structuredClone(a);change(bad);expect(()=>validateOpinionAuthority(bad)).toThrow('differs from captured source');}
@@ -62,4 +66,8 @@ describe('Official NY opinion browser captures',()=>{
   const scan=(directory:string)=>{for(const file of fs.readdirSync(directory,{withFileTypes:true})){const path=directory+'/'+file.name;if(file.isDirectory())scan(path);else if(file.name.endsWith('.json'))expect(fs.readFileSync(path,'utf8'),path).not.toMatch(/【[0-9]+†/u);}};
   for(const name of fs.readdirSync(root))if(name.startsWith('new-york-')&&fs.statSync(root+name).isDirectory())scan(root+name);
  });
+});
+
+it('rejects unsupported identities claiming a DOM capture',()=>{
+ expect(()=>validateOpinionAuthority({...authority('young'),id:'unregistered',domDocumentRetained:true})).toThrow('Unsupported opinion identity');
 });

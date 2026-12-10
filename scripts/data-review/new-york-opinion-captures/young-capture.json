@@ -2,12 +2,25 @@
   "url": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02883.shtml",
   "title": "People v Young - 2026 NYSlipOp 02883",
   "capturedAt": "2026-12-10T19:38:14.987Z",
-  "method": "Browser DOM serialization and visible text; not HTTP response bytes",
+  "method": "Sanitized browser DOM serialization and visible text; not HTTP response bytes",
   "identity": "2026 NY Slip Op 02883 [253 AD3d 190]",
   "edition": "December 2, 2026",
   "first": "We find that while the court properly sentenced defendant as a second felony offender,",
   "last": "Judgment, Supreme Court, New York County, rendered September 11, 2024, sentencing defendant, as a second felony offender, to a term of 2 to 4 years, affirmed.",
   "id": "young",
-  "domSha256": "38e1dbd0814579613a75566666f8cbc75e681012c68a496a796f9eca8ec5d765",
-  "visibleTextSha256": "cb05993b880ea9c6f4ce8834875223e7e4c8bb19876fa980e13844e1d38e7178"
+  "domSha256": "9e1f1fa3c4503a8845ca174833062315be29bf9fa6b6f6396abda749ad6ff0ec",
+  "visibleTextSha256": "cb05993b880ea9c6f4ce8834875223e7e4c8bb19876fa980e13844e1d38e7178",
+  "court": "Appellate Division, First Department",
+  "decisionDate": "2026-05-07",
+  "decisionDateText": "May 7, 2026",
+  "publisherEdition": "2026 NY Slip Op 02883 [253 AD3d 190]; publisher correction label December 2, 2026",
+  "sanitization": {
+    "removedNodes": "script and iframe",
+    "removedNodeCount": 5,
+    "removedAttributes": [
+      "data-cf-beacon"
+    ],
+    "originalDomRetained": false,
+    "opinionTextPreserved": true
+  }
 }
