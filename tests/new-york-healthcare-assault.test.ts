@@ -41,7 +41,7 @@ describe('NY healthcare assault exact specialized applications',()=>{
   const ins=read('instruction-excerpts.json');ins[2].text='No confinement element required';expect(()=>build(undefined,undefined,ins)).toThrow('excerpts changed');
  });
  it('extends the full collector without deleting the original holds or excluding unresolved worker branches',async()=>{
-  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:19,recordMappings:194,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:129,publicationReady:0});
+  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,publicationReady:0});
   for(const scope of ['3-c','11-c','13']){const h=r.inventory.holds.find((h:any)=>h.id===`ny-pen-120-05-${scope}-held`);expect(h.researchFollowups).toHaveLength(1);expect(h.researchFollowups[0].status).toContain('publication_still_blocked');}
   expect(r.inventory.holds.find((h:any)=>h.id==='ny-pen-120-05-3-held').researchFollowups.every((f:any)=>f.status.includes('still_blocked'))).toBe(true);
   expect(build().records.every((r:any)=>r.translationDisposition.es==='untranslated'&&r.publicationStatus.startsWith('blocked'))).toBe(true);

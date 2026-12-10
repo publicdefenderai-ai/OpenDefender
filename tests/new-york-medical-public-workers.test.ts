@@ -49,7 +49,7 @@ describe('NY medical/public-health assault roles',()=>{
   const j=read('judicial-excerpt.json');j.opinionPart='dissent';expect(()=>build(undefined,undefined,undefined,j)).toThrow('excerpt changed');
  });
  it('preserves full scope, original partial holds and all publication prerequisites',async()=>{
-  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:19,recordMappings:194,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:129,publicationReady:0});
+  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,publicationReady:0});
   for(const [scope,n] of [['3',7],['11',6]]){const hold=r.inventory.holds.find((h:any)=>h.id===`ny-pen-120-05-${scope}-held`);const followup=hold.researchFollowups.find((f:any)=>f.status.startsWith('partial_medical_worker'));expect(followup.replacementCandidateIds).toHaveLength(n);expect(followup.status).toContain('other_roles_and_publication_still_blocked');}
   expect(build().records.every((r:any)=>r.translationDisposition.es==='untranslated'&&r.publicationStatus.startsWith('blocked'))).toBe(true);
  });

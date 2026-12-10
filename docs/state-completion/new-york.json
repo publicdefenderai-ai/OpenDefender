@@ -1895,6 +1895,18 @@
       "nextEvidence": "Finish official section classification, identify all charge-creating provisions and subdivisions. VAT, AGR, ECL, TAX, ABC, PBH, NAV and other laws plus NYC/local offenses need explicit scope/accounting; examples are not exhaustive. CPL/COR/FCA often supply procedures/status/consequences, not automatically charge rows.",
       "owner": "Coordination/integration lane",
       "status": "remaining_requirement"
+    },
+    {
+      "id": "NY-P13",
+      "stage": "Current predicate procedures supplied; bounded historical and judicial research remains",
+      "work": "2026 chapter 404 CPL plea exceptions and conditional predicate sentencing",
+      "nextEvidence": "Review predicate profile for the same 82 mappings; retain original historical variants and published foreign-equivalence/multiple-prior interpretation where applicable. Individual history is a factual condition, not a blanket missing-source blocker. Preserve bounded judicial authority and complete API, translation and product integration.",
+      "owner": "New York research lane",
+      "status": "current_procedure_research_supplied_specific_historical_and_judicial_limits_remain",
+      "refreshEvidence": "scripts/data-review/new-york-plea-amendment/candidate-refresh.json",
+      "affectedPackets": 11,
+      "affectedMappings": 82,
+      "evidence": "docs/new-york-predicate-procedures.md"
     }
   ],
   "fullScopeFamilies": [

@@ -35,7 +35,7 @@ export function mergeSources(items) {
 function references(row, packet, id = row.candidateId ?? row.id ?? null) {
   const found = [];
   walk(row, v => { if (typeof v.sourceKey === 'string') found.push({key: v.sourceKey, dependent: {
-    id, packet, scope: row.scope ?? row.subdivision ?? null, role: v.role ?? 'research_dependency',
+    id, packet, scope: row.scope ?? row.subdivision ?? row.publisherSubdivision ?? null, role: v.role ?? 'research_dependency',
     binding: 'retained_reference', start: Number.isInteger(v.start) ? v.start : null, end: Number.isInteger(v.end) ? v.end : null,
   }}); });
   return found;
@@ -89,8 +89,8 @@ export async function newYorkInventory() {
           packetSources.push({id:v.sourceKey,state:'NY',kind:'ny-statute',url:v.sourceUrl,code,section,
             versions:[{text:v.text,title:v.officialTitle ?? v.title ?? '',sha256:v.contentSha256}],artifacts:[artifact]});
         }
-        if ((v.id || v.candidateId) && (v.scope || v.subdivision || v.bindings)) {
-          allRows.push({id:v.candidateId ?? v.id,packet:dir,scope:v.scope ?? v.subdivision ?? null,role:'packet_dependency',binding:'conservative_packet_association'});
+        if ((v.candidateId || (typeof v.id==='string' && v.id.startsWith('ny-'))) && (v.scope || v.subdivision || v.publisherSubdivision || v.bindings)) {
+          allRows.push({id:v.candidateId ?? v.id,packet:dir,scope:v.scope ?? v.subdivision ?? v.publisherSubdivision ?? null,role:'packet_dependency',binding:'conservative_packet_association'});
           refs.push(...references(v,dir));
         }
         const auxiliaryRecord=newYorkAuxiliaryRecord(v,artifact,context);

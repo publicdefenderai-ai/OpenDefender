@@ -1,3 +1,5 @@
+import {validateOpinionAuthority} from '../new-york-opinion-captures/review.mjs';
+import {assertCurrentPleaSource,pleaQualification} from '../new-york-plea-amendment/review.mjs';
 /** Research only: exact offense alternatives and separately bound instruction/history qualifications. */
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -7,7 +9,7 @@ export const hash=value=>createHash('sha256').update(value).digest('hex');
 const read=name=>fs.readFileSync(new URL(name,here),'utf8');
 const normalize=text=>text.replace(/\s+/gu,' ').trim();
 const pinBytes=read('pins.json');
-if(hash(pinBytes)!=='6077bbedddbf451dce8d7ef6ac3e35fe5bc11acfa186713b769a161114f864af')throw Error('Strangulation pins changed');
+if(hash(pinBytes)!=='f4dac5e38364b6c92055e4cdc915c98b6271642d89fccc2871a2277c56ee779a')throw Error('Strangulation pins changed');
 const pins=JSON.parse(pinBytes);
 export function evidence(sourceBytes=read('candidate-sources.json'),authorityBytes=read('authorities.json')){
  if(hash(sourceBytes)!==pins.sourceFileSha256||hash(authorityBytes)!==pins.authoritiesFileSha256)throw Error('Strangulation evidence package changed');
@@ -17,11 +19,16 @@ export function evidence(sourceBytes=read('candidate-sources.json'),authorityByt
   const match=/^ny:(PEN|CPL):([0-9]+\.[0-9]+)$/.exec(s.sourceKey);
   if(!match||s.sourceUrl!==`https://www.nysenate.gov/legislation/laws/${match[1]}/${match[2]}`||s.section!==match[2]||hash(s.text)!==pins.sources[s.sourceKey]||s.contentSha256!==pins.sources[s.sourceKey]||!Number.isFinite(Date.parse(s.retrievedAt)))throw Error('Statute identity or evidence changed');
   if(s.effectiveDateStart!==null||!s.text.startsWith('§ '+s.section+' ')||!s.officialTitle)throw Error('Statute provenance changed');
+  if(['ny:CPL:220.10','ny:CPL:220.30'].includes(s.sourceKey)){assertCurrentPleaSource(s);continue;}
   if(['121.13','35.00','35.10'].includes(s.section)){
    if(s.pageSha256!==null||s.acquisitionChannel!=='senate_official_reader_text_no_raw_page'||!s.acquisitionLimit.includes('no raw HTML hash or API verification'))throw Error('Reader provenance changed');
   }else if(!/^[a-f0-9]{64}$/.test(s.pageSha256)||s.acquisitionChannel!=='senate_human_page_research_only_not_authority_API')throw Error('Downloaded provenance changed');
  }
- for(const a of authorities)if(hash(a.text)!==a.contentSha256||a.rawDocumentRetained!==false||!Number.isFinite(Date.parse(a.retrievedAt)))throw Error('Authority evidence changed');
+ for(const a of authorities){
+  if(hash(a.text)!==a.contentSha256||a.rawDocumentRetained!==false||/[【】]/u.test(a.text))throw Error('Authority evidence changed');
+  if(a.domDocumentRetained||a.domSha256||a.acquisitionMethod==='official_page_browser_dom_excerpt'||['Carte','Chiddick'].includes(a.id))validateOpinionAuthority(a);
+  else if(!Number.isFinite(Date.parse(a.retrievedAt)))throw Error('Authority acquisition changed');
+ }
  return {sources,authorities};
 }
 function span(doc,role,start=0,end=doc.text.length){
@@ -78,7 +85,7 @@ function buildCandidate({sources,authorities}){
    translationDisposition:{en:'research_only',es:'untranslated_English_research_fallback',zh:'untranslated_English_research_fallback'},remainingRequirements:commonLimits};
  });
  const sentenceBindings=[select(get('70.02'),'C_violent_classification','(b) Class C violent','\n\n(c) Class D'),select(get('70.02'),'pre_2027_authorization','* (a) Except as provided','\n\n* (a) The sentence'),select(get('70.02'),'ordinary_C_range','(b) For a class C felony','\n\n(c) For a class D'),select(get('70.45'),'ordinary_C_PRS','(f) such period','\n\n2-a.')];
- const records=added.map(([section,scope,candidateId])=>({candidateId,lawId:'PEN',section,scope,summary:`With intent to impede normal breathing or blood circulation, ${scope.endsWith('(a)')?'applying pressure to the throat or neck':'blocking the nose or mouth'}, and thereby causing serious physical injury.`,statutoryGrade:'C felony',violentClassification:'C_violent_under_70.02',sentencingSummary:'Ordinary adult C violent determinate term: 3.5 to 15 years under 70.02(3)(b), plus 2.5 to 5 years of post-release supervision under 70.45(2)(f). The retained authorization is publisher-labelled effective until September 1, 2027; scheduled later authorization is not substituted. Multiple-offender, youth, 60.12 and other applicable sentencing rules require separate review.',fine:'An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.',defense,chronology,limitations:'Research mapping only; no actual fact-specific outcome or complete Article121 clearance. The independent aggravated-officer branch 121.13-a remains queued.',publicationStatus:'blocked_pending_API_later_law_judicial_and_product_review',bindings:[...bindings(section,scope),...sentenceBindings,...sources.filter(s=>!['121.11','121.12','121.13','121.14','15.05','25.00','35.00','35.10','10.00','70.02','70.45'].includes(s.section)).map(s=>span(s,'sentencing_dependency_context'))]}));
+ const records=added.map(([section,scope,candidateId])=>({candidateId,lawId:'PEN',section,scope,summary:`With intent to impede normal breathing or blood circulation, ${scope.endsWith('(a)')?'applying pressure to the throat or neck':'blocking the nose or mouth'}, and thereby causing serious physical injury.`,statutoryGrade:'C felony',violentClassification:'C_violent_under_70.02',pleaQualification:pleaQualification('C'),sentencingSummary:'Ordinary adult C violent determinate term: 3.5 to 15 years under 70.02(3)(b), plus 2.5 to 5 years of post-release supervision under 70.45(2)(f). The retained authorization is publisher-labelled effective until September 1, 2027; scheduled later authorization is not substituted. Multiple-offender, youth, 60.12 and other applicable sentencing rules require separate review.',fine:'An individual fine under 80.00 may be up to the greater of $5,000 or twice gain, subject to its definition and findings rules. Corporate penalties, restitution and fees are outside this summary.',defense,chronology,limitations:'Research mapping only; no actual fact-specific outcome or complete Article121 clearance. The independent aggravated-officer branch 121.13-a remains queued.',publicationStatus:'blocked_pending_API_later_law_judicial_and_product_review',bindings:[...bindings(section,scope),...sentenceBindings,...sources.filter(s=>!['121.11','121.12','121.13','121.14','15.05','25.00','35.00','35.10','10.00','70.02','70.45'].includes(s.section)).map(s=>span(s,'sentencing_dependency_context'))]}));
  return {status:'candidate_research_no_runtime_activation',sourcePacketHash:hash(JSON.stringify(sources)),authorityPackageHash:pins.authoritiesFileSha256,counts:{newMappings:2,existingQualifiedMappings:4,qualifications:6,retainedSources:21,reusedSources:18,newReaderSources:3,authorities:7,publicationReady:0},records,qualifications,authorities,remainingFamilyScopes:[{section:'121.13-a',owner:'NY research lane / NY-F02',status:'separate_aggravated_officer_branch_not_cleared',sourceUrl:'https://www.nysenate.gov/legislation/laws/PEN/121.13-A',enactmentSourceKey:'ny:enactment:2020:94',reason:'The 2020 Act is retained for the defense amendment and identifies the separate officer offense. Its police/peace status, distinct chokehold route and Executive Law837-t dependency, 2020 commencement and later-law/judicial applications require an independently bound packet. Existing 121.11 conduct and 121.14 defense must not silently stand in for that full branch.'}],scope:'Sections121.11,121.12 and121.13 alternatives with121.14 defense; not complete Article121 or publication approval.',remainingRequirements:commonLimits};
 }
 export function build(sourceBytes,authorityBytes){return buildCandidate(evidence(sourceBytes,authorityBytes));}

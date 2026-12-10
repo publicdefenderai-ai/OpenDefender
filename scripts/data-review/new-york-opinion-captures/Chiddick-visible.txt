@@ -1,0 +1,48 @@
+People v Chiddick
+2007 NY Slip Op 03757 [8 NY3d 445]
+May 1, 2007
+Smith, J.
+Court of Appeals
+Published by New York State Law Reporting Bureau pursuant to Judiciary Law § 431.
+As corrected through Wednesday, May 30, 2007
+
+
+[*1]
+The People of the State of New York, Respondent,
+v
+James Chiddick, Appellant.
+
+Argued March 22, 2007; decided May 1, 2007
+
+People v Chiddick, 29 AD3d 382, affirmed.
+
+{**8 NY3d at 446} OPINION OF THE COURT
+
+Smith, J.
+
+We hold that the evidence in this case was sufficient to support the jury's finding that defendant caused "substantial pain" and therefore "physical injury" to his victim.
+
+Defendant made the mistake of committing burglary in a building where Adrian Gentles was working. Gentles confronted him and the two scuffled, defendant trying to escape and Gentles trying to hold on to him. Defendant bit Gentles on the left ring finger and fled, but Gentles followed him in a car, eventually cornered him, and turned him over to the police. [*2]
+
+The bite caused Gentles's fingernail to crack and his finger to bleed. After defendant was captured, Gentles went to the hospital, where he received a tetanus shot and a bandage. Gentles gave the following testimony about what the bite felt like:{**8 NY3d at 447}
+
+"Q . . . And as a result of being bitten on your nail by the defendant, what happened, did you feel any pain?
+"A Sure.
+"Q All right. How much pain? A little pain, a lot of pain?
+"A In between.
+"Q Okay. So, moderate pain you felt?
+"A Yeah."
+
+A jury convicted defendant on several charges, including second degree burglary (Penal Law § 140.25) and second degree assault (Penal Law § 120.05 [6]). It is an element of both these crimes that defendant caused "physical injury" to Gentles, and defendant challenges his conviction on the ground that proof of physical injury was lacking. "Physical injury," as used in the Penal Law, means "impairment of physical condition or substantial pain" (Penal Law § 10.00 [9]). We decide that the record supports a finding of substantial pain, and do not consider whether impairment of physical condition was also established.
+
+Of course "substantial pain" cannot be defined precisely, but it can be said that it is more than slight or trivial pain. Pain need not, however, be severe or intense to be substantial. Beyond these generalizations, there are several factual aspects of a case that can be examined to decide whether enough pain was shown to support a finding of substantiality.
+
+Perhaps most important is the injury defendant inflicted, viewed objectively. Here, defendant broke Gentles's fingernail and caused him to bleed—an experience that would normally be expected to bring with it more than a little pain. Also important is the victim's subjective description of what he felt; sometimes an objective account of the injury, unaccompanied by testimony about the degree of pain the victim experienced, will be enough (People v Rojas, 61 NY2d 726 [1984]), but sometimes it will not (Matter of Philip A., 49 NY2d 198 [1980]). Here, Gentles's testimony confirms that the pain was not trivial: he said it was in between "[a] little" and "a lot." [*3]
+
+It is also relevant that Gentles sought medical treatment for the wound defendant inflicted—an indication that his pain was significant. And finally, the legislative history of the Penal Law{**8 NY3d at 448} shows that the motive of the offender may be relevant: the revisors' notes to the sections defining assault say that "petty slaps, shoves, kicks and the like delivered out of hostility, meanness and similar motives" constitute only harassment and not assault, because they do not inflict physical injury (see Staff Notes of Temp St Commn on Rev of Penal Law and Crim Code, 1964 Proposed NY Penal Law art 125, at 330, quoted in Matter of Philip A., 49 NY2d at 200). Motive is relevant because an offender more interested in displaying hostility than in inflicting pain will often not inflict much of it. Here, defendant's motive was to make Gentles let go of him: the whole point of the bite was to inflict as much pain as he could. Indeed, it seems unlikely that anything less than substantial pain would have caused Gentles, evidently a tenacious man, to release his hold.
+
+Accordingly, the order of the Appellate Division should be affirmed.
+
+Chief Judge Kaye and Judges Ciparick, Graffeo, Read, Pigott and Jones concur.
+
+Order affirmed.

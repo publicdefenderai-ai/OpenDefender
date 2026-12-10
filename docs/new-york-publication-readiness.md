@@ -187,3 +187,11 @@ The [school/camp packet](new-york-school-camp-instructions.md) now attaches the 
 ## Strangulation qualification and first-degree mapping follow-up
 
 The [strangulation packet](new-york-strangulation.md) supplies six independent alternatives: four existing obstruction/second-degree mappings gain instruction and identified chronology bindings, and two first-degree alternatives are added. Current accounting is 194 mappings, 19 packets, 129 statutory keys and seven qualification profiles; 35 original holds and zero publication-ready rows remain. §121.13-a is explicitly queued in NY-F02. Reader-only source acquisition and the first-degree CJI reader-definition discrepancy remain visible; no raw-document hash, API comparison, legal clearance or production availability is inferred.
+
+## Aggravated-officer strangulation follow-up
+
+The [§121.13-a packet](new-york-aggravated-strangulation.md) adds six independent police/peace and conduct-route research applications with serious-injury/death results. It reuses 22 statutory documents and the 2020 Act, retains three new statutory reader texts and two instructions plus one opinion, and preserves two express chokehold culpability holds. The full candidate now contains 200 mappings, 20 packets, 132 statutory keys, seven qualification profiles and 37 recorded holds (35 historical plus two chokehold applications); zero records are publication-ready. The canonical decimal-suffix API identity is separately checked. Reader-only sources have no fabricated raw-page hashes. The ordinary offense, judicial/instruction, language and product prerequisites remain.
+
+## Shared plea-rule refresh
+
+The [2026 chapter 404 dependency refresh](new-york-plea-amendment-refresh.md) replaces stale CPL §§220.10 and 220.30 in all 11 consuming packets (82 mappings), preserving original acquisitions in a historical archive. New exceptions and conditional predicate sentencing apply to pleas entered and sentences imposed on or after November 20, 2026, not the November 27 publisher revision. Each B/C/D application carries its own qualification; NY-P13 owns the remaining predicate-procedure source and application work. Inventory and publication-ready counts are unchanged.

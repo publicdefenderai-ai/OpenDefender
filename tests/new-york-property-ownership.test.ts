@@ -33,8 +33,8 @@ describe('NY shared property ownership dependency',()=>{
   const p=build(),originals=JSON.parse(fs.readFileSync('scripts/data-review/new-york-first-pass/candidate-sources.json','utf8')),s=originals.find((s:any)=>s.sourceKey==='ny:PEN:145.05');s.text+=' changed';s.contentSha256=createHash('sha256').update(s.text).digest('hex');expect(()=>build([p.definition],p.enactment,originals)).toThrow('Parent source mismatch');
   const a=structuredClone(p.enactment);a.signatureRowHtml=a.signatureRowHtml.replace('May 29','May 30');a.signatureRowSha256=createHash('sha256').update(a.signatureRowHtml).digest('hex');expect(()=>build([p.definition],a)).toThrow('Signing evidence mismatch');
  });
- it('keeps full scope counts and all35 held applications while adding exactly one source',async()=>{
-  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:19,recordMappings:194,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:129,publicationReady:0,dependencyProfiles:1});
+ it('keeps full scope counts and all 35 historical holds plus two current applications while adding exactly one source',async()=>{
+  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,publicationReady:0,dependencyProfiles:1});
   expect(i.records.filter((r:any)=>r.dependencyResearch).map((r:any)=>r.id).sort()).toEqual(['ny-pen-145-05-1','ny-pen-145-05-2','ny-vandalism']);
   expect(i.dependencyProfiles[0].otherStatutoryApplications.map((s:any)=>s.section)).toEqual(['145.10','145.12']);
  });
