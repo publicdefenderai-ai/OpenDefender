@@ -35,7 +35,7 @@ it('preserves all 1189 base records and independently checks catalog, source, bi
  expect(expanded.catalogRecords.slice(1189,1198).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
  const seed=buildTexasSourceDatabaseSeed(manifest);
  expect(manifest.catalogRecords).toHaveLength(1227);expect(seed.selectableChargeIds).toHaveLength(1137);
- expect(seed.sources).toHaveLength(485);expect(seed.links).toHaveLength(14302);expect(seed.snapshots).toHaveLength(14302);
+ expect(seed.sources).toHaveLength(485);expect(seed.links).toHaveLength(14304);expect(seed.snapshots).toHaveLength(14304);
  expect(manifest.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('covers all six aggravated purposes plus weapon use and separates injury from sexual intent',()=>{
@@ -93,7 +93,9 @@ it('applies age-based registration to every branch and sexual-specific consequen
 });
 it('bounds supervision and parole rather than promising probation or release',()=>{
  for(const row of aggravated){expect(row.penalty).toContain('ordinary judge-ordered community supervision');expect(row.penalty).toContain('not a blanket statement');expect(row.penalty).toContain('half the sentence or thirty years');expect(row.penalty).toContain('at least two years');expect(row.penalty).toContain('Eligibility does not guarantee release');}
- expect(ordinary.references.some(r=>r.section==='42A.054')).toBe(false);
+ expect(ordinary.references).toContainEqual({code:'CR',section:'42A.054',subdivision:'(b)-(d)',supportRole:'grading'});
+ expect(ordinary.references).toContainEqual({code:'GV',section:'508.145',subdivision:'(d)(1)(B),(2)',supportRole:'grading'});
+ for(const phrase of ['not assumed from this charge','party who knew','immediate flight','without good-conduct credit','half the sentence or thirty years','at least two years','Eligibility does not guarantee release'])expect(ordinary.penalty).toContain(phrase);
 });
 it('retains independently hashed primary texts, bounded case passages and applicable Act transitions',()=>{
  expect(bills.map(b=>b.bill)).toEqual(['SB01067','SB00015']);
