@@ -1,6 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import fs from 'node:fs';
-import {build,validate,hash} from '../scripts/data-review/new-york-predicate-procedures/review.mjs';
+import {gunzipSync} from 'node:zlib';
+import {build,validate,hash,assertRetainedStatute,rangeFromEvidence,extensionEvidence,pleaDateEvidence,postreleaseYears} from '../scripts/data-review/new-york-predicate-procedures/review.mjs';
 import {loadResearch} from '../scripts/data-review/new-york-readiness/review.mjs';
 const dir='scripts/data-review/new-york-predicate-procedures/';
 const read=(n:string)=>JSON.parse(fs.readFileSync(dir+n,'utf8'));
@@ -32,6 +33,72 @@ describe('NY predicate procedures and conditional sentencing',()=>{
   const p=build();expect(p.chronology.currentRangeWindowEndExclusive).toBe('2027-09-01');expect(p.chronology.extension.signedDate).toBe('2025-05-09');expect(p.chronology.pleaExceptionEffectiveDate).toBe('2026-11-20');expect(p.chronology.pleaTrigger).toBe('pleas_entered_and_sentences_imposed');
   expect(p.statements.find((s:any)=>s.id==='plea_exception_separate').text).toContain('pre-sentence plea-withdrawal');
   expect(p.gradeProfiles.B.evidence[2].text).toContain('at least twenty');expect(p.gradeProfiles.B.evidence[2].text).not.toContain('at least ten');
+ });
+ it('derives all eight complete API-format titles and text from retained statute HTML',()=>{
+  const titles={
+   'ny:CPL:400.15':'Procedure for determining whether defendant is a second violent felony offender',
+   'ny:CPL:400.16':'Procedure for determining whether defendant is a persistent violent felony offender',
+   'ny:CPL:400.21':'Procedure for determining whether defendant is a second felony offender or a second felony drug offender',
+   'ny:PEN:70.04':'Sentence of imprisonment for second violent felony offender',
+   'ny:PEN:70.06':'Sentence of imprisonment for second felony offender',
+   'ny:PEN:70.08':'Sentence of imprisonment for persistent violent felony offender; criteria',
+   'ny:PEN:70.70':'Sentence of imprisonment for felony drug offender other than a class A felony',
+   'ny:PEN:70.71':'Sentence of imprisonment for a class A felony drug offender'
+  };
+  for(const source of read('candidate-sources.json')){
+   const html=gunzipSync(fs.readFileSync(dir+source.rawArtifact)).toString();
+   expect(source.officialTitle).toBe(titles[source.sourceKey as keyof typeof titles]);
+   expect(assertRetainedStatute(source,html)).toBe(true);
+   expect(()=>assertRetainedStatute({...source,officialTitle:`§ ${source.section} ${source.officialTitle}`},html)).toThrow('title mismatch');
+   expect(()=>assertRetainedStatute({...source,officialTitle:source.officialTitle.split(' ').slice(0,5).join(' ')},html)).toThrow('title mismatch');
+   const text=source.text+' changed';
+   expect(()=>assertRetainedStatute({...source,text,contentSha256:hash(text)},html)).toThrow('text mismatch');
+   expect(()=>assertRetainedStatute({...source,section:'999'},html)).toThrow('section mismatch');
+  }
+ });
+ it('binds the actual tolling paragraph rather than the earlier cross-reference',()=>{
+  const evidence=build().statements.find((s:any)=>s.id==='printed_reference').evidence[1];
+  const source=read('candidate-sources.json').find((s:any)=>s.sourceKey==='ny:PEN:70.04');
+  expect(evidence.text.startsWith('(v) In calculating the ten year period')).toBe(true);
+  expect(evidence.start).toBe(source.text.indexOf('(v) In calculating the ten year period'));
+  expect(evidence.start).toBeGreaterThan(source.text.indexOf('(v)'));
+  expect(evidence.text).toContain('incarcerated for any reason');
+  expect(source.text.slice(evidence.start,evidence.end)).toBe(evidence.text);
+ });
+ it('calculates typed ranges from the bound current clauses and rejects unsupported values',()=>{
+  const p=build();
+  for(const grade of ['B','C','D']){
+   const g=p.gradeProfiles[grade];
+   expect(rangeFromEvidence(g.evidence[0],grade)).toEqual(g.secondViolent);
+   expect(rangeFromEvidence(g.evidence[1],grade)).toEqual(g.secondFelony);
+   expect(rangeFromEvidence(g.evidence[2],grade)).toEqual(g.persistentViolentMinimum);
+   for(const key of ['secondViolent','secondFelony','persistentViolentMinimum']){
+    const modified=structuredClone(p);modified.gradeProfiles[grade][key][0]+=1;
+    expect(()=>validate(modified)).toThrow('qualification drift');
+   }
+  }
+  const clip=p.gradeProfiles.B.evidence[0];
+  expect(()=>rangeFromEvidence({...clip,text:clip.text.replace('at least ten years','an unspecified period')},'B')).toThrow('range evidence');
+  expect(()=>rangeFromEvidence({...clip,text:clip.text+clip.text},'B')).toThrow('ambiguous');
+  expect(p.postreleaseSupervision.years).toBe(5);
+  expect(()=>postreleaseYears({...p.postreleaseSupervision.evidence,text:p.postreleaseSupervision.evidence.text.replace('shall be five years except','shall be three years except')})).toThrow('supervision evidence');
+ });
+ it('requires the exact Part A section 17 extension and the plea signing/commencement evidence',()=>{
+  const act=read('enactment.json'),extension=extensionEvidence(act);
+  expect(extension.sunset.section).toBe('17');
+  expect(extension.sunset.text).toMatch(/chapter 3 of the laws of 1995/);
+  expect(act.partAText.slice(extension.sunset.start,extension.sunset.end)).toBe(extension.sunset.text);
+  const original=extension.sunset.text;
+  const replacement=original.replace('September 1, [2025] 2027','September 1, [2025] 2029');
+  const modified={...act,partAText:act.partAText.replace(original,replacement),text:act.text.replace(original,replacement)};
+  expect(modified.partAText).toContain('September 1, [2025] 2027');
+  expect(()=>extensionEvidence(modified)).toThrow('section 17 sunset');
+  expect(()=>extensionEvidence({...act,partAText:act.partAText.replace('§  17.','§  99.')})).toThrow('Part A extraction');
+  const plea=JSON.parse(fs.readFileSync('scripts/data-review/new-york-plea-amendment/enactment.json','utf8'));
+  expect(pleaDateEvidence(plea).effectiveDate).toBe('2026-11-20');
+  expect(()=>pleaDateEvidence({...plea,signedDate:'2026-11-27',effectiveDate:'2026-11-27'})).toThrow('signing date');
+  expect(()=>pleaDateEvidence({...plea,text:plea.text.replace('sentences imposed on or after','offenses committed on or after')})).toThrow('commencement clip');
+  const profile=build();profile.chronology.pleaExceptionEffectiveDate='2026-11-27';expect(()=>validate(profile)).toThrow('qualification drift');
  });
  it('retains the actual judicial procedural limits instead of claiming statewide constitutional clearance',()=>{
   const cs=build().judicialContext;expect(cs.map((c:any)=>c.id)).toEqual(['wright','hernandez','young','gardner']);

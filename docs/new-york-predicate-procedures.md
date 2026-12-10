@@ -10,9 +10,9 @@ The profile distinguishes the prosecutor statement, personal opportunity to cont
 
 Eight actual official statute pages are retained compressed with their download times, raw-page hashes and exact text hashes. Three unchanged definitions/sentencing dependencies are reused. A3005C's passed text and signing row establish 2025 chapter 55, Part A §§17 and 24: the cited 1995 Act sunset extension and immediate commencement on May 9, 2025. Scheduled September 2027 variants are not mixed into the current ranges. The 2026 plea exception uses pleas entered and sentences imposed on or after November 20, 2026, not offense date.
 
-The 2025 extension is not a reconstruction of every original enactment or older offense-date rule. CPL400.15(2)'s printed reference to §70.04(1)(c)(v), versus the retained tolling provision at (1)(b)(v), is disclosed and left unchanged in quoted evidence.
+The 2025 extension is not a reconstruction of every original enactment or older offense-date rule. CPL 400.15(2)'s printed reference to §70.04(1)(c)(v), versus the retained tolling provision at (1)(b)(v), is disclosed and left unchanged in quoted evidence.
 
-Four official judicial reader excerpts retain exact text hashes and court/date/issue limits. Direct page acquisition failed with curl exit56; raw-page hashes are null rather than invented. They are excerpts, not complete downloaded opinions:
+Four official judicial reader excerpts retain exact text hashes and court/date/issue limits. Direct page acquisition failed with curl exit 56; raw-page hashes are null rather than invented. They are excerpts, not complete downloaded opinions:
 
 - **Wright**, Court of Appeals, October 23, 2025: personal opportunity to controvert; remittal; Erlinger merits not reached.
 - **Hernandez**, Court of Appeals, February 18, 2025: the statutory incarceration interval includes presentence custody; Erlinger claim unpreserved.
@@ -20,6 +20,12 @@ Four official judicial reader excerpts retain exact text hashes and court/date/i
 - **Gardner**, Second Department, October 7, 2026: resentence reversed; tolling/prior-conviction fact distinguished from actual conduct; no decision about authority to empanel a jury.
 
 The printed court-without-jury language is not presented as a universal constitutional rule. This bounded collection is not an exhaustive review of later authority.
+
+## Replay invariants
+
+Each of the eight statute texts and its complete normalized title is re-extracted from the retained HTML. Titles omit the section-number prefix for later API comparison; no API match is claimed. The incarceration clip begins at §70.04(1)(b)(v), rather than the reference to (v) in the preceding paragraph. Typed B/C/D ranges are calculated from their bound current statutory clauses. The five-year postrelease-supervision value and November 20 plea trigger are checked against their precise evidence.
+
+The sunset extension is bound specifically to Part A §17 of 2025 chapter 55, with §24 retained separately for commencement. Another section containing the same date cannot satisfy that check. The 82 parent fingerprints use the corrected plea-refresh records, including their B/D context citations and retained-document flags; original IDs, subdivisions, grades and all unrelated parent evidence remain unchanged.
 
 ## Remaining work
 
