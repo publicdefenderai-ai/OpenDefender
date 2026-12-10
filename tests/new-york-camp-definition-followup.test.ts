@@ -101,7 +101,7 @@ describe('NY camp definition and instruction follow-up', () => {
     // @ts-ignore offline research module
     const {loadResearch} = await import('../scripts/data-review/new-york-readiness/review.mjs');
     const {inventory} = await loadResearch();
-    expect(inventory.counts).toMatchObject({recordMappings: 200, heldApplications: 35, uniqueStatuteKeys: 132, publicationReady: 0});
+    expect(inventory.counts).toMatchObject({recordMappings: 200, heldApplications: 35, uniqueStatuteKeys: 140, publicationReady: 0});
     const row = inventory.records.find((r: any) => r.id === 'ny-trespass-after-warning');
     expect(row.researchQualifications.filter((r: any) => r.qualification.campQualification)).toHaveLength(2);
     expect(inventory.qualificationHolds.filter((r: any) => r.status === 'camp_regulation_and_application_hold')).toHaveLength(2);

@@ -1,0 +1,34 @@
+# New York predicate-procedure qualification
+
+This research profile supplies CPL §§400.15, 400.16 and 400.21 and Penal Law §§70.04, 70.06, 70.08, 70.70 and 70.71 for the **same 82 mappings in 11 packets** refreshed by the [2026 plea-amendment packet](new-york-plea-amendment-refresh.md). No mapping, grade, ordinary sentencing text, receipt or runtime record changes. Parent record hashes preserve all existing conduct subdivisions.
+
+The three shared grade profiles cover 70 class D, eight class C and four class B violent-felony mappings. Each row retains its exact parent packet, section, scope and hash. These are conditional predicate ranges, not a finding that a particular person is a predicate offender. Drug-predicate definitions require a current drug conviction and do not apply to these present assault/strangulation convictions solely because a prior conviction involved drugs.
+
+The profile distinguishes the prosecutor statement, personal opportunity to controvert, conditional hearing, requested adjournment, proof burden, constitutional prior-conviction challenge and subsequent use of a finding. It keeps those procedures separate from the discretionary §220.10(5)(j) exception, including its consent, adjudication/waiver and pre-sentence withdrawal conditions. Unknown personal history is a factual prerequisite to application, not a reason to withhold every conditional explanation.
+
+## Evidence and chronology
+
+Eight actual official statute pages are retained compressed with their download times, raw-page hashes and exact text hashes. Three unchanged definitions/sentencing dependencies are reused. A3005C's passed text and signing row establish 2025 chapter 55, Part A §§17 and 24: the cited 1995 Act sunset extension and immediate commencement on May 9, 2025. Scheduled September 2027 variants are not mixed into the current ranges. The 2026 plea exception uses pleas entered and sentences imposed on or after November 20, 2026, not offense date.
+
+The 2025 extension is not a reconstruction of every original enactment or older offense-date rule. CPL400.15(2)'s printed reference to §70.04(1)(c)(v), versus the retained tolling provision at (1)(b)(v), is disclosed and left unchanged in quoted evidence.
+
+Four official judicial reader excerpts retain exact text hashes and court/date/issue limits. Direct page acquisition failed with curl exit56; raw-page hashes are null rather than invented. They are excerpts, not complete downloaded opinions:
+
+- **Wright**, Court of Appeals, October 23, 2025: personal opportunity to controvert; remittal; Erlinger merits not reached.
+- **Hernandez**, Court of Appeals, February 18, 2025: the statutory incarceration interval includes presentence custody; Erlinger claim unpreserved.
+- **Young**, First Department, May 7, 2026: admissions/waiver and an alternative tolling holding.
+- **Gardner**, Second Department, October 7, 2026: resentence reversed; tolling/prior-conviction fact distinguished from actual conduct; no decision about authority to empanel a jury.
+
+The printed court-without-jury language is not presented as a universal constitutional rule. This bounded collection is not an exhaustive review of later authority.
+
+## Remaining work
+
+NY-P13 retains specific research limits for original historical variants and unretained foreign-equivalence/multiple-prior sequencing authorities. An actual disputed issue outside the captured judicial decisions needs appropriate authority and application review. Neither those limits nor unknown individual facts clears or creates a blanket new hold on all 82 mappings. Existing offense-specific holds remain.
+
+The complete inventory remains 200 mappings, 20 packets, 35 original held applications, zero publication-ready rows; it now includes 140 distinct statute keys and eight qualification profiles. The two supplemental predicate qualification limits are separately discoverable from the inventory. Official API comparison, copy/translation and product integration remain pending. No production or receipt authority is granted.
+
+## Replay
+
+`node scripts/data-review/new-york-predicate-procedures/review.mjs --check`
+
+`node scripts/data-review/new-york-scope-inventory/review.mjs --check`

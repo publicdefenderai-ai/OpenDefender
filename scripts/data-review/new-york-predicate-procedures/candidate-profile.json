@@ -1,0 +1,1452 @@
+{
+  "status": "qualification_research_no_publication_or_activation",
+  "scope": "82 existing mappings across 11 packets; no offense, catalog or receipt changes. Current predicate procedures and conditional ranges only, not a determination of any person’s history.",
+  "counts": {
+    "records": 82,
+    "newStatuteKeys": 8,
+    "judicialExcerpts": 4,
+    "newMappings": 0
+  },
+  "records": [
+    {
+      "id": "ny-pen-121-13-a-police-12111a",
+      "section": "121.13-A",
+      "subdivision": "police officer; incorporated §121.11(a); resulting serious physical injury or death",
+      "grade": "C felony",
+      "packet": "new-york-aggravated-strangulation",
+      "parentRecordSha256": "e720c2abe7d49de9cc8b887b0bd6f5bac2efff69a96d140c98d6e3bc94044504",
+      "profileKey": "C",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-13-a-police-12111b",
+      "section": "121.13-A",
+      "subdivision": "police officer; incorporated §121.11(b); resulting serious physical injury or death",
+      "grade": "C felony",
+      "packet": "new-york-aggravated-strangulation",
+      "parentRecordSha256": "0facd4e2c20a8ed597091bd616434cbf9be2545a84867495fec2836b4f265ac6",
+      "profileKey": "C",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-13-a-police-chokehold",
+      "section": "121.13-A",
+      "subdivision": "police officer; separate chokehold route, EXC §837-t(1)(b); resulting serious physical injury or death",
+      "grade": "C felony",
+      "packet": "new-york-aggravated-strangulation",
+      "parentRecordSha256": "c495e51824ea82b747c3f3ad1c0a7f110f208783f901812c552db0f306cb48fd",
+      "profileKey": "C",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-13-a-peace-12111a",
+      "section": "121.13-A",
+      "subdivision": "peace officer; incorporated §121.11(a); resulting serious physical injury or death",
+      "grade": "C felony",
+      "packet": "new-york-aggravated-strangulation",
+      "parentRecordSha256": "d2cd4e87ad1710beb67605b9715c5b0f501ddcafd78385a6d15e8377192aeca3",
+      "profileKey": "C",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-13-a-peace-12111b",
+      "section": "121.13-A",
+      "subdivision": "peace officer; incorporated §121.11(b); resulting serious physical injury or death",
+      "grade": "C felony",
+      "packet": "new-york-aggravated-strangulation",
+      "parentRecordSha256": "0e28e9ebd839b508f28f8300254f932fe43f8773c5b5e711ddac091670477f62",
+      "profileKey": "C",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-13-a-peace-chokehold",
+      "section": "121.13-A",
+      "subdivision": "peace officer; separate chokehold route, EXC §837-t(1)(b); resulting serious physical injury or death",
+      "grade": "C felony",
+      "packet": "new-york-aggravated-strangulation",
+      "parentRecordSha256": "96721109eb29a67cd36b794040d9b3cc2f220bd912b033739814f970ac360807",
+      "profileKey": "C",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-1",
+      "section": "120.05",
+      "subdivision": "1",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "5f2b9a4586895457e6ab0f1067c57266699448b9b2871d6113513435a30e2983",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-2",
+      "section": "120.05",
+      "subdivision": "2",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "2656f4001bcdb814f9dd95f39e4ca9ba077b70b18661e7e752ff49bccd59181e",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-4",
+      "section": "120.05",
+      "subdivision": "4",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "5168c24e9f9a44203fff121f5eb6a2ea35d233427ddda2153200df634000beee",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-4-a",
+      "section": "120.05",
+      "subdivision": "4-a",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "9cd90ef00d4b6ed66bf1b47f832535740abb9faaad228e0c2b989254347dd3ab",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-5",
+      "section": "120.05",
+      "subdivision": "5",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "9ed1a1e0d6b47a5bd5c4d5994139cdd89a3a91b5613523c9f3c65c804eee4a2f",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-6",
+      "section": "120.05",
+      "subdivision": "6",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "e0ed046cbc5b1dc84fed6babbe9439ebf71eb15a2287a5e2f2111e5a2e0b29a7",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-7",
+      "section": "120.05",
+      "subdivision": "7",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "d46aaa05682a0bab272d7bc2ed6cebf37741dd2d2f3bcd7a9999f85f793b4b28",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-8",
+      "section": "120.05",
+      "subdivision": "8",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "6b4216770e73dea166443c1378caea41ff67460cd4d20badff2bea59810607c4",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-9",
+      "section": "120.05",
+      "subdivision": "9",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "7a4001d66c3944374cb018f60ecc9c5ba8904a43f1ed8670715638c4496df325",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-10a",
+      "section": "120.05",
+      "subdivision": "10(a)",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "a5e5de0c47fb69cff1d173615b211607482cf3939120cc6cf45000a787f680f4",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-10b",
+      "section": "120.05",
+      "subdivision": "10(b)",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "80b98ed72e2a7b9f7295853eb1c3dd1207c7dc7889298bbc6f9ffda731aba978",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-12",
+      "section": "120.05",
+      "subdivision": "12",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "5902235332f8fbfb0f2419c44c8a8012a2fedd5414ce507dadaf1808b3f5ce34",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-10-1",
+      "section": "120.10",
+      "subdivision": "1",
+      "grade": "B felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "2414433ae73de416a33c62fb22bbd5adb528b2701b3a926d5a8322b3d92408fa",
+      "profileKey": "B",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-10-2",
+      "section": "120.10",
+      "subdivision": "2",
+      "grade": "B felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "190c350c708c7681bbd535f635b771a27a37d340710d5231e137031ebed00a04",
+      "profileKey": "B",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-10-3",
+      "section": "120.10",
+      "subdivision": "3",
+      "grade": "B felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "31d3911a1121ffa34c662a04fc708b7db733341465d2dc3a096d36bc3bccceb2",
+      "profileKey": "B",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-10-4",
+      "section": "120.10",
+      "subdivision": "4",
+      "grade": "B felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "d7e84b469fcce01943e84892e8064b837f1defd8dc1d4bd04cc1e99c94573ec5",
+      "profileKey": "B",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-12-12111a",
+      "section": "121.12",
+      "subdivision": "121.11(a)",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "05d8024c11595b48f1649b6e94f32db14b6f42b014926ed75abc45bbc1f83b43",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-12-12111b",
+      "section": "121.12",
+      "subdivision": "121.11(b)",
+      "grade": "D felony",
+      "packet": "new-york-assault-injury",
+      "parentRecordSha256": "590386220309d7e7610aeaca9038237adca54c10683c0ebb7eaf98626b0f197e",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-civic-prosecutor",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "3ae9b1c4913e16dd2d430a1f62d2ff9365ca39081b4c677ea9609131977d43c9",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-civic-school-crossing-guard",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "4b133e728ffb0c441927ddb3310d0d61d99dad943b8e93ba4ad95486294975af",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-civic-city-marshal",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "3b2426d1cfb226ed40fe2ad0805738f76e3b06fbe94ae0ef010037bf3acccce5",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-civic-traffic-enforcement-officer",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "82a84c49bb29661635fe596230aef0f80f27060fd9aff2fe94b93e585c51a2bf",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-civic-traffic-enforcement-agent",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "a2d12be5d835e2acde33cab7f2a9fc16b82c57829f3e6820f3e1edbe734b4e60",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-civic-prosecutor",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "f44e33a1d8616a583741391e7a1198aaf66c9b4f21f80932d260db624fd6f2bd",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-civic-school-crossing-guard",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "43c15ee73f3096f19bd87682e17c261ffd810f9abdd6376b7a6d040a5b89fc84",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-civic-city-marshal",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "8f50dfb8415e92fc7372931ba59ec4bb343e2163b5abb019227ac79e538e4ffc",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-civic-traffic-enforcement-officer",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "0f9a748b92f19f49f88f09da5038e709601b4ea6d7f6f3e2f5c0d70d1b140ae4",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-civic-traffic-enforcement-agent",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-civic-workers",
+      "parentRecordSha256": "b8d91205fb751a8f43f00441ee10a3ab596525d6bc6cc02f1efa84848b770090",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-c-healthcare",
+      "section": "120.05",
+      "subdivision": "3-c",
+      "grade": "D felony",
+      "packet": "new-york-healthcare-assault",
+      "parentRecordSha256": "ae2e96e382d7612168c3fb7a03a47c533bdb1c23838ce54dff4a21f4f43b647e",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-c-healthcare",
+      "section": "120.05",
+      "subdivision": "11-c",
+      "grade": "D felony",
+      "packet": "new-york-healthcare-assault",
+      "parentRecordSha256": "c7174b638cac5a012d0d83627d918348fdc3b7d886ff03eaf73e4554a4cbc35f",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-13-healthcare",
+      "section": "120.05",
+      "subdivision": "13",
+      "grade": "D felony",
+      "packet": "new-york-healthcare-assault",
+      "parentRecordSha256": "b99cd190f535ea10352e18c750aceab624f708f9f78869ea8958619d07f08e94",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-registered-nurse",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "76d31cf9b35019ec49ccab987da9e7fc732ee24aa7dc7a71e8ac8f7703f2b107",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-practical-nurse",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "2cfb6b2f0f0c9684a3cac2b8a56a72205fd0da905060b66e909f9f8ab880574f",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-ems-paramedic",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "1f4d15f919de92af6e2e387f50e3912effc66a5e7c96d91cc05624454a7f76ca",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-ems-technician",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "b20f0fc9a452b072740b1668a516153b5068a8615de3ecd02f4d481cf4033e2b",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "412fdd227ce6baa8064d1eaa569b276993694d651ea8ee2fbe2f7a9e7065109d",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-nyc-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "c57c197b0489ca4b624ae3b2f655e4fa9b781ee29530c9bd0485ecec22abba5e",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-hospital-emergency-personnel",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "882313e9fede0d36da2792b205626dedd258f1047892116aabf4f08e8ef1998c",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-registered-nurse",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "4d51b67736ac1f4fec68d69b2609a8db64305d7a551b3c91532cd67f14706fbd",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-practical-nurse",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "c5def57fb59ff19cb14d7c4588465a0204c60c8f24751c094fbc10d192158b4c",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-ems-paramedic",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "b5a8991199be8330b62d640e0eb343599269bf0e4173b7689d2c684598919102",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-ems-technician",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "6722727b90e8b2af92bedb112c0f203de9cc8df3023595831624c557a0aa6f3d",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "e46be07a4e1888f05ac1adba8f8772e0d67c76499870d8e764ce1bb434245f0b",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-nyc-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-medical-public-workers",
+      "parentRecordSha256": "ef0fc9f4c4e5e87190f0d09e5d2770e234f9b0efed6b60b9cf90c447253f0a99",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-officer-firefighter-police-officer",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-officer-firefighter",
+      "parentRecordSha256": "48d4a7eb589039ddfd4f99a867ac40f2861e5d897dd837e411ad18f50bd3cc2e",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-officer-firefighter-peace-officer",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-officer-firefighter",
+      "parentRecordSha256": "56e032c0c65df4f95d17f7647f32589d88e5c9aa04d6c324678baf7ed84b5eb8",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-officer-firefighter-firefighter",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-officer-firefighter",
+      "parentRecordSha256": "4150409f903779d98855a02e9d0d6392f3977ee4867b7fe6cc8fe77af715b399",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-14-obstruction",
+      "section": "120.05",
+      "subdivision": "14",
+      "grade": "D felony",
+      "packet": "new-york-process-server",
+      "parentRecordSha256": "86da9a17e4da3bb45ccd55f080093defcfc9522cff43233b44e9e0d9bd766981",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-14-retaliation",
+      "section": "120.05",
+      "subdivision": "14",
+      "grade": "D felony",
+      "packet": "new-york-process-server",
+      "parentRecordSha256": "08ea2dd47303468c1a93da1da37dfe90f5d72e835fcff856e2b321a2315e7924",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-a-investigation",
+      "section": "120.05",
+      "subdivision": "3-a",
+      "grade": "D felony",
+      "packet": "new-york-public-service-assault",
+      "parentRecordSha256": "d311f81bee6a9b3d334d9eb0d28d896067e71148976089ca2393b1feb8300488",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-a-assistance",
+      "section": "120.05",
+      "subdivision": "3-a",
+      "grade": "D felony",
+      "packet": "new-york-public-service-assault",
+      "parentRecordSha256": "ae811bd29710128ef82d4bb62836d384f721a1a6801b5c8a70e528f0e6a8d47e",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-a-investigation",
+      "section": "120.05",
+      "subdivision": "11-a",
+      "grade": "D felony",
+      "packet": "new-york-public-service-assault",
+      "parentRecordSha256": "94fc42cf2b6d5d3d57d449e1f9fc28d35545db72d7cf95ad85afe26f1f125c61",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-a-assistance",
+      "section": "120.05",
+      "subdivision": "11-a",
+      "grade": "D felony",
+      "packet": "new-york-public-service-assault",
+      "parentRecordSha256": "5aabbf44f7b93c41d3630e3ae233ec754693a77026757a79b7d95edb6923c145",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-b-nycha",
+      "section": "120.05",
+      "subdivision": "3-b",
+      "grade": "D felony",
+      "packet": "new-york-public-service-assault",
+      "parentRecordSha256": "7fc7750d5ea3fcbc8e8e8ea194e087bb4663e8b1ee65bc8685cf565c077ad9b3",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-b-nycha",
+      "section": "120.05",
+      "subdivision": "11-b",
+      "grade": "D felony",
+      "packet": "new-york-public-service-assault",
+      "parentRecordSha256": "068f2bc20371c115b8c9e61808f50cc8212003737a9a57f71eb398f40394aff7",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-13-12111a",
+      "section": "121.13",
+      "subdivision": "121.11(a)",
+      "grade": "C felony",
+      "packet": "new-york-strangulation",
+      "parentRecordSha256": "7f560bd5288ffb3bd9337fa602cdbd787e670dc0c1f1754a9056ac3662b6c306",
+      "profileKey": "C",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-121-13-12111b",
+      "section": "121.13",
+      "subdivision": "121.11(b)",
+      "grade": "C felony",
+      "packet": "new-york-strangulation",
+      "parentRecordSha256": "a7c409b941184b6e978e637ef48ee212fc7cd449a976c707f3c4a75e051e4d68",
+      "profileKey": "C",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-train-operator",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "608d6b35c03530a9a32bbbc50eca6567bcc05e5809411fa447eac97593d24fa4",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-ticket-inspector",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "3c01153c6d0151c5c12eecb42512b9a8402ae0051fbcd5ae3cde8fa5be4b9b35",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-conductor",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "cea77d396b400513a7603deb033927b8c5ea9aff0ed691ce8f60c35f0c36215a",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-signalperson",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "0946b607277f336b3058594197e74408d6a5385bb517b7ac967c00b01ed8e93d",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-bus-operator",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "5ae1743b3632945657d785cdc040b19ef196f8fc1c72d505d2164a3d85a83770",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-station-agent",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "71ece58e425977450c4bcfc5df831eaf6272e7cf1219bacf1201eb38ad348c58",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-station-cleaner",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "280ce81ae66ad5c5c2bd9829dd428da8ef4ceedb968f1215e369c6c19100e96c",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-terminal-cleaner",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "5d5094b83c1c4e10c5b68102a99310223c527e165404f2a503756f2a6253cd07",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-station-customer-assistant",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "d7ee42f770564da7e9ab32387e34b752695baf7f2d1cfa6f6953bb661d1d6159",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-traffic-checker",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "6a83def968dcf1c6eac471f6cf5371a4ff07ea97952d2162d5ad0e01a0efb71a",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-ticket-media",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "71eaa72c9373894cecb3ec968862de2959b8f599aaebfd169e0c1934e1302802",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-revenue-handler",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "b39c90d6070898952f904632af1ab2f83eea13e1dcceb90ef8ebd8feba9557c0",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-maintenance-worker",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "8f876f4744908d5c3164e7c515ae3441da76e9360d26a9ff38bfe64ca324ac40",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-transit-supervisor",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-transit-workers",
+      "parentRecordSha256": "c50458d23ff4d64ef786217690d2aa96a925817775f7c156046bc90b5da56e7a",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-utility-sanitation-sanitation-enforcement-agent",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-utility-sanitation",
+      "parentRecordSha256": "3c4deba8691e55ecdb2a46d7a868425268f2cc0e8584b30f21e41e8896434239",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-utility-sanitation-nyc-sanitation-worker",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-utility-sanitation",
+      "parentRecordSha256": "a4a5d0a85d72d3edb954ec5a66115e468b1c8604cc6c1d2009e84538adc1e217",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-utility-sanitation-utility-employee",
+      "section": "120.05",
+      "subdivision": "3",
+      "grade": "D felony",
+      "packet": "new-york-utility-sanitation",
+      "parentRecordSha256": "e640360f9182301b0161f6b75cd0281646e535717987dd8feaf16ad796012690",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-utility-sanitation-sanitation-enforcement-agent",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-utility-sanitation",
+      "parentRecordSha256": "ca77493f364d49349f596f29dbba279e4873ed4220abac347b41ebb28c18c6e5",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-utility-sanitation-nyc-sanitation-worker",
+      "section": "120.05",
+      "subdivision": "11",
+      "grade": "D felony",
+      "packet": "new-york-utility-sanitation",
+      "parentRecordSha256": "62ea26a62204aacaa36fabf80f69a75895265b7a75cd22e0bdacc514f01d1cd2",
+      "profileKey": "D",
+      "currentConvictionDrugStatus": "excluded",
+      "status": "research_supplied_conditional_application_not_clearance",
+      "publicationReady": false
+    }
+  ],
+  "gradeProfiles": {
+    "B": {
+      "grade": "B",
+      "secondFelony": [
+        8,
+        25
+      ],
+      "secondViolent": [
+        10,
+        25
+      ],
+      "persistentViolentMinimum": [
+        20,
+        25
+      ],
+      "secondFelonyTerm": "determinate_present_violent_conviction",
+      "secondViolentTerm": "determinate",
+      "persistentViolentMaximum": "life",
+      "persistentViolentTerm": "indeterminate",
+      "automaticApplication": false,
+      "evidence": [
+        {
+          "role": "current_second_violent_range",
+          "sourceKey": "ny:PEN:70.04",
+          "contentSha256": "1e6ee98ff4c8838bdcf93037cd880e83311b9edc88dbdd48445c8680fcc991a4",
+          "start": 3397,
+          "end": 3932,
+          "text": "* 3. Term of sentence. The term of a determinate sentence for a second\nviolent felony offender must be fixed by the court as follows:\n\n(a) For a class B felony, the term must be at least ten years and must\nnot exceed twenty-five years;\n\n(b) For a class C felony, the term must be at least seven years and\nmust not exceed fifteen years; and\n\n(c) For a class D felony, the term must be at least five years and\nmust not exceed seven years.\n\n(d) For a class E felony, the term must be at least three years and\nmust not exceed four years.\n\n"
+        },
+        {
+          "role": "current_second_felony_violent_range",
+          "sourceKey": "ny:PEN:70.06",
+          "contentSha256": "b55ec9e5547ed27182d19d09e672f6809f666567f48d4cdd533614ffa4617205",
+          "start": 5794,
+          "end": 6657,
+          "text": "* 6. Determinate sentence. When the court has found, pursuant to the\nprovisions of the criminal procedure law, that a person is a second\nfelony offender and the sentence to be imposed on such person is for a\nviolent felony offense, as defined in subdivision one of section 70.02,\nthe court must impose a determinate sentence of imprisonment the term of\nwhich must be fixed by the court as follows:\n\n(a) For a class B violent felony offense, the term must be at least\neight years and must not exceed twenty-five years;\n\n(b) For a class C violent felony offense, the term must be at least\nfive years and must not exceed fifteen years;\n\n(c) For a class D violent felony offense, the term must be at least\nthree years and must not exceed seven years; and\n\n(d) For a class E violent felony offense, the term must be at least\ntwo years and must not exceed four years.\n\n"
+        },
+        {
+          "role": "current_persistent_violent_range",
+          "sourceKey": "ny:PEN:70.08",
+          "contentSha256": "9c583ed3a7f0b909fa158edf31b8a6c41f43ffb99935941325f35548728a5cf8",
+          "start": 1257,
+          "end": 2060,
+          "text": "* 3. Minimum period of imprisonment. The minimum period of\nimprisonment under an indeterminate life sentence for a persistent\nviolent felony offender must be fixed by the court as follows:\n\n(a) For the class A-II felony of predatory sexual assault as defined\nin section 130.95 of this chapter or the class A-II felony of predatory\nsexual assault against a child as defined in section 130.96 of this\nchapter, the minimum period must be twenty-five years;\n\n(a-1) For a class B felony, the minimum period must be at least twenty\nyears and must not exceed twenty-five years;\n\n(b) For a class C felony, the minimum period must be at least sixteen\nyears and must not exceed twenty-five years;\n\n(c) For a class D felony, the minimum period must be at least twelve\nyears and must not exceed twenty-five years.\n\n"
+        }
+      ]
+    },
+    "C": {
+      "grade": "C",
+      "secondFelony": [
+        5,
+        15
+      ],
+      "secondViolent": [
+        7,
+        15
+      ],
+      "persistentViolentMinimum": [
+        16,
+        25
+      ],
+      "secondFelonyTerm": "determinate_present_violent_conviction",
+      "secondViolentTerm": "determinate",
+      "persistentViolentMaximum": "life",
+      "persistentViolentTerm": "indeterminate",
+      "automaticApplication": false,
+      "evidence": [
+        {
+          "role": "current_second_violent_range",
+          "sourceKey": "ny:PEN:70.04",
+          "contentSha256": "1e6ee98ff4c8838bdcf93037cd880e83311b9edc88dbdd48445c8680fcc991a4",
+          "start": 3397,
+          "end": 3932,
+          "text": "* 3. Term of sentence. The term of a determinate sentence for a second\nviolent felony offender must be fixed by the court as follows:\n\n(a) For a class B felony, the term must be at least ten years and must\nnot exceed twenty-five years;\n\n(b) For a class C felony, the term must be at least seven years and\nmust not exceed fifteen years; and\n\n(c) For a class D felony, the term must be at least five years and\nmust not exceed seven years.\n\n(d) For a class E felony, the term must be at least three years and\nmust not exceed four years.\n\n"
+        },
+        {
+          "role": "current_second_felony_violent_range",
+          "sourceKey": "ny:PEN:70.06",
+          "contentSha256": "b55ec9e5547ed27182d19d09e672f6809f666567f48d4cdd533614ffa4617205",
+          "start": 5794,
+          "end": 6657,
+          "text": "* 6. Determinate sentence. When the court has found, pursuant to the\nprovisions of the criminal procedure law, that a person is a second\nfelony offender and the sentence to be imposed on such person is for a\nviolent felony offense, as defined in subdivision one of section 70.02,\nthe court must impose a determinate sentence of imprisonment the term of\nwhich must be fixed by the court as follows:\n\n(a) For a class B violent felony offense, the term must be at least\neight years and must not exceed twenty-five years;\n\n(b) For a class C violent felony offense, the term must be at least\nfive years and must not exceed fifteen years;\n\n(c) For a class D violent felony offense, the term must be at least\nthree years and must not exceed seven years; and\n\n(d) For a class E violent felony offense, the term must be at least\ntwo years and must not exceed four years.\n\n"
+        },
+        {
+          "role": "current_persistent_violent_range",
+          "sourceKey": "ny:PEN:70.08",
+          "contentSha256": "9c583ed3a7f0b909fa158edf31b8a6c41f43ffb99935941325f35548728a5cf8",
+          "start": 1257,
+          "end": 2060,
+          "text": "* 3. Minimum period of imprisonment. The minimum period of\nimprisonment under an indeterminate life sentence for a persistent\nviolent felony offender must be fixed by the court as follows:\n\n(a) For the class A-II felony of predatory sexual assault as defined\nin section 130.95 of this chapter or the class A-II felony of predatory\nsexual assault against a child as defined in section 130.96 of this\nchapter, the minimum period must be twenty-five years;\n\n(a-1) For a class B felony, the minimum period must be at least twenty\nyears and must not exceed twenty-five years;\n\n(b) For a class C felony, the minimum period must be at least sixteen\nyears and must not exceed twenty-five years;\n\n(c) For a class D felony, the minimum period must be at least twelve\nyears and must not exceed twenty-five years.\n\n"
+        }
+      ]
+    },
+    "D": {
+      "grade": "D",
+      "secondFelony": [
+        3,
+        7
+      ],
+      "secondViolent": [
+        5,
+        7
+      ],
+      "persistentViolentMinimum": [
+        12,
+        25
+      ],
+      "secondFelonyTerm": "determinate_present_violent_conviction",
+      "secondViolentTerm": "determinate",
+      "persistentViolentMaximum": "life",
+      "persistentViolentTerm": "indeterminate",
+      "automaticApplication": false,
+      "evidence": [
+        {
+          "role": "current_second_violent_range",
+          "sourceKey": "ny:PEN:70.04",
+          "contentSha256": "1e6ee98ff4c8838bdcf93037cd880e83311b9edc88dbdd48445c8680fcc991a4",
+          "start": 3397,
+          "end": 3932,
+          "text": "* 3. Term of sentence. The term of a determinate sentence for a second\nviolent felony offender must be fixed by the court as follows:\n\n(a) For a class B felony, the term must be at least ten years and must\nnot exceed twenty-five years;\n\n(b) For a class C felony, the term must be at least seven years and\nmust not exceed fifteen years; and\n\n(c) For a class D felony, the term must be at least five years and\nmust not exceed seven years.\n\n(d) For a class E felony, the term must be at least three years and\nmust not exceed four years.\n\n"
+        },
+        {
+          "role": "current_second_felony_violent_range",
+          "sourceKey": "ny:PEN:70.06",
+          "contentSha256": "b55ec9e5547ed27182d19d09e672f6809f666567f48d4cdd533614ffa4617205",
+          "start": 5794,
+          "end": 6657,
+          "text": "* 6. Determinate sentence. When the court has found, pursuant to the\nprovisions of the criminal procedure law, that a person is a second\nfelony offender and the sentence to be imposed on such person is for a\nviolent felony offense, as defined in subdivision one of section 70.02,\nthe court must impose a determinate sentence of imprisonment the term of\nwhich must be fixed by the court as follows:\n\n(a) For a class B violent felony offense, the term must be at least\neight years and must not exceed twenty-five years;\n\n(b) For a class C violent felony offense, the term must be at least\nfive years and must not exceed fifteen years;\n\n(c) For a class D violent felony offense, the term must be at least\nthree years and must not exceed seven years; and\n\n(d) For a class E violent felony offense, the term must be at least\ntwo years and must not exceed four years.\n\n"
+        },
+        {
+          "role": "current_persistent_violent_range",
+          "sourceKey": "ny:PEN:70.08",
+          "contentSha256": "9c583ed3a7f0b909fa158edf31b8a6c41f43ffb99935941325f35548728a5cf8",
+          "start": 1257,
+          "end": 2060,
+          "text": "* 3. Minimum period of imprisonment. The minimum period of\nimprisonment under an indeterminate life sentence for a persistent\nviolent felony offender must be fixed by the court as follows:\n\n(a) For the class A-II felony of predatory sexual assault as defined\nin section 130.95 of this chapter or the class A-II felony of predatory\nsexual assault against a child as defined in section 130.96 of this\nchapter, the minimum period must be twenty-five years;\n\n(a-1) For a class B felony, the minimum period must be at least twenty\nyears and must not exceed twenty-five years;\n\n(b) For a class C felony, the minimum period must be at least sixteen\nyears and must not exceed twenty-five years;\n\n(c) For a class D felony, the minimum period must be at least twelve\nyears and must not exceed twenty-five years.\n\n"
+        }
+      ]
+    }
+  },
+  "presentViolentDefinition": {
+    "role": "current_violent_classification",
+    "sourceKey": "ny:PEN:70.02",
+    "contentSha256": "4fc58bf0fe4b45d679a2bcaa1f6c4a2c319006ba99c738a49297a5ef8a8ea292",
+    "start": 64,
+    "end": 6372,
+    "text": "1. Definition of a violent felony offense. A violent felony offense is\na class B violent felony offense, a class C violent felony offense, a\nclass D violent felony offense, or a class E violent felony offense,\ndefined as follows:\n\n(a) Class B violent felony offenses: an attempt to commit the class\nA-I felonies of murder in the second degree as defined in section\n125.25, kidnapping in the first degree as defined in section 135.25, and\narson in the first degree as defined in section 150.20; manslaughter in\nthe first degree as defined in section 125.20, aggravated manslaughter\nin the first degree as defined in section 125.22, rape in the first\ndegree as defined in section 130.35, a crime formerly defined in section\n130.50, aggravated sexual abuse in the first degree as defined in\nsection 130.70, course of sexual conduct against a child in the first\ndegree as defined in section 130.75, assault in the first degree as\ndefined in section 120.10, kidnapping in the second degree as defined in\nsection 135.20, burglary in the first degree as defined in section\n140.30, arson in the second degree as defined in section 150.15, robbery\nin the first degree as defined in section 160.15, sex trafficking as\ndefined in paragraphs (a) and (b) of subdivision five of section 230.34,\nsex trafficking of a child as defined in section 230.34-a, incest in the\nfirst degree as defined in section 255.27, criminal possession of a\nweapon in the first degree as defined in section 265.04, criminal use of\na firearm in the first degree as defined in section 265.09, criminal\nsale of a firearm in the first degree as defined in section 265.13,\naggravated assault upon a police officer or a peace officer as defined\nin section 120.11, gang assault in the first degree as defined in\nsection 120.07, intimidating a victim or witness in the first degree as\ndefined in section 215.17, hindering prosecution of terrorism in the\nfirst degree as defined in section 490.35, criminal possession of a\nchemical weapon or biological weapon in the second degree as defined in\nsection 490.40, and criminal use of a chemical weapon or biological\nweapon in the third degree as defined in section 490.47.\n\n(b) Class C violent felony offenses: an attempt to commit any of the\nclass B felonies set forth in paragraph (a) of this subdivision;\naggravated criminally negligent homicide as defined in section 125.11,\naggravated manslaughter in the second degree as defined in section\n125.21, aggravated sexual abuse in the second degree as defined in\nsection 130.67, assault on a peace officer, police officer, firefighter\nor emergency medical services professional as defined in section 120.08,\nassault on a judge as defined in section 120.09, gang assault in the\nsecond degree as defined in section 120.06, strangulation in the first\ndegree as defined in section 121.13, aggravated strangulation as defined\nin section 121.13-a, burglary in the second degree as defined in section\n140.25, robbery in the second degree as defined in section 160.10,\ncriminal possession of a weapon in the second degree as defined in\nsection 265.03, criminal use of a firearm in the second degree as\ndefined in section 265.08, criminal sale of a firearm in the second\ndegree as defined in section 265.12, criminal sale of a firearm with the\naid of a minor as defined in section 265.14, aggravated criminal\npossession of a weapon as defined in section 265.19, soliciting or\nproviding support for an act of terrorism in the first degree as defined\nin section 490.15, hindering prosecution of terrorism in the second\ndegree as defined in section 490.30, and criminal possession of a\nchemical weapon or biological weapon in the third degree as defined in\nsection 490.37.\n\n(c) Class D violent felony offenses: an attempt to commit any of the\nclass C felonies set forth in paragraph (b); reckless assault of a child\nas defined in section 120.02, assault in the second degree as defined in\nsection 120.05, menacing a police officer or peace officer as defined in\nsection 120.18, stalking in the first degree, as defined in subdivision\none of section 120.60, strangulation in the second degree as defined in\nsection 121.12, rape in the second degree as defined in section 130.30,\na crime formerly defined in section 130.45, sexual abuse in the first\ndegree as defined in section 130.65, course of sexual conduct against a\nchild in the second degree as defined in section 130.80, aggravated\nsexual abuse in the third degree as defined in section 130.66,\nfacilitating a sex offense with a controlled substance as defined in\nsection 130.90, labor trafficking as defined in paragraphs (a) and (b)\nof subdivision three of section 135.35, criminal possession of a weapon\nin the third degree as defined in subdivision five, six, seven, eight,\nnine or ten of section 265.02, criminal sale of a firearm in the third\ndegree as defined in section 265.11, intimidating a victim or witness in\nthe second degree as defined in section 215.16, soliciting or providing\nsupport for an act of terrorism in the second degree as defined in\nsection 490.10, and making a terroristic threat as defined in section\n490.20, falsely reporting an incident in the first degree as defined in\nsection 240.60, placing a false bomb or hazardous substance in the first\ndegree as defined in section 240.62, placing a false bomb or hazardous\nsubstance in a sports stadium or arena, mass transportation facility or\nenclosed shopping mall as defined in section 240.63, aggravated\nunpermitted use of indoor pyrotechnics in the first degree as defined in\nsection 405.18, and criminal manufacture, sale, or transport of an\nundetectable firearm, rifle or shotgun as defined in section 265.50.\n\n(d) Class E violent felony offenses: an attempt to commit any of the\nfelonies of criminal possession of a weapon in the third degree as\ndefined in subdivision five, six, seven or eight of section 265.02 as a\nlesser included offense of that section as defined in section 220.20 of\nthe criminal procedure law, persistent sexual abuse as defined in\nsection 130.53, aggravated sexual abuse in the fourth degree as defined\nin section 130.65-a, falsely reporting an incident in the second degree\nas defined in section 240.55 and placing a false bomb or hazardous\nsubstance in the second degree as defined in section 240.61.\n\n"
+  },
+  "specialSentence": {
+    "role": "separate_domestic_violence_sentencing",
+    "sourceKey": "ny:PEN:60.12",
+    "contentSha256": "6cf8d5b83ff78eab270a2e77a5631e36b5d748ad7259bde0fc5a2815b747c6c7",
+    "start": 0,
+    "end": 5858,
+    "text": "§ 60.12 Authorized disposition; alternative sentence; domestic violence\n\n        cases.\n\n1. Notwithstanding any other provision of law, where a court is\nimposing sentence upon a person pursuant to section 70.00, 70.02, 70.06\nor subdivision two or three of section 70.71 of this title, other than\nfor an offense defined in section 125.26, 125.27, subdivision five of\nsection 125.25, or article 490 of this chapter, or for an offense which\nwould require such person to register as a sex offender pursuant to\narticle six-C of the correction law, an attempt or conspiracy to commit\nany such offense, and is authorized or required pursuant to sections\n70.00, 70.02, 70.06 or subdivision two or three of section 70.71 of this\ntitle to impose a sentence of imprisonment, the court, upon a\ndetermination following a hearing that (a) at the time of the instant\noffense, the defendant was a victim of domestic violence subjected to\nsubstantial physical, sexual or psychological abuse inflicted by a\nmember of the same family or household as the defendant as such term is\ndefined in subdivision one of section 530.11 of the criminal procedure\nlaw; (b) such abuse was a significant contributing factor to the\ndefendant's criminal behavior; (c) having regard for the nature and\ncircumstances of the crime and the history, character and condition of\nthe defendant, that a sentence of imprisonment pursuant to section\n70.00, 70.02, 70.06 or subdivision two or three of section 70.71 of this\ntitle would be unduly harsh may instead impose a sentence in accordance\nwith this section.\n\nA court may determine that such abuse constitutes a significant\ncontributing factor pursuant to paragraph (b) of this subdivision\nregardless of whether the defendant raised a defense pursuant to article\nthirty-five, article forty, or subdivision one of section 125.25 of this\nchapter.\n\nAt the hearing to determine whether the defendant should be sentenced\npursuant to this section, the court shall consider oral and written\narguments, take testimony from witnesses offered by either party, and\nconsider relevant evidence to assist in making its determination.\nReliable hearsay shall be admissible at such hearings.\n\n2. Where a court would otherwise be required to impose a sentence\npursuant to section 70.02 of this title, the court may impose a definite\nsentence of imprisonment of one year or less, or probation in accordance\nwith the provisions of section 65.00 of this title, or may fix a\ndeterminate term of imprisonment as follows:\n\n(a) For a class B felony, the term must be at least one year and must\nnot exceed five years;\n\n(b) For a class C felony, the term must be at least one year and must\nnot exceed three and one-half years;\n\n(c) For a class D felony, the term must be at least one year and must\nnot exceed two years; and\n\n(d) For a class E felony, the term must be one year and must not\nexceed one and one-half years.\n\n3. Where a court would otherwise be required to impose a sentence for\na class A felony offense pursuant to section 70.00 of this title, the\ncourt may fix a determinate term of imprisonment of at least five years\nand not to exceed fifteen years.\n\n4. Where a court would otherwise be required to impose a sentence for\na class A felony offense pursuant to subparagraph (i) of paragraph (b)\nof subdivision two of section 70.71 of this title, the court may fix a\ndeterminate term of imprisonment of at least five years and not to\nexceed eight years.\n\n5. Where a court would otherwise be required to impose a sentence for\na class A felony offense pursuant to subparagraph (i) of paragraph (b)\nof subdivision three of section 70.71 of this title, the court may fix a\ndeterminate term of imprisonment of at least five years and not to\nexceed twelve years.\n\n6. Where a court would otherwise be required to impose a sentence for\na class A felony offense pursuant to subparagraph (ii) of paragraph (b)\nof subdivision two of section 70.71 of this title, the court may fix a\ndeterminate term of imprisonment of at least one year and not to exceed\nthree years.\n\n7. Where a court would otherwise be required to impose a sentence for\na class A felony offense pursuant to subparagraph (ii) of paragraph (b)\nof subdivision three of section 70.71 of this title, the court may fix a\ndeterminate term of imprisonment of at least three years and not to\nexceed six years.\n\n8. Where a court would otherwise be required to impose a sentence\npursuant to subdivision six of section 70.06 of this title, the court\nmay fix a term of imprisonment as follows:\n\n(a) For a class B felony, the term must be at least three years and\nmust not exceed eight years;\n\n(b) For a class C felony, the term must be at least two and one-half\nyears and must not exceed five years;\n\n(c) For a class D felony, the term must be at least two years and must\nnot exceed three years;\n\n(d) For a class E felony, the term must be at least one and one-half\nyears and must not exceed two years.\n\n9. Where a court would otherwise be required to impose a sentence for\na class B, C, D or E felony offense pursuant to section 70.00 of this\ntitle, the court may impose a sentence in accordance with the provisions\nof subdivision two of section 70.70 of this title.\n\n10. Except as provided in subdivision seven of this section, where a\ncourt would otherwise be required to impose a sentence pursuant to\nsubdivision three of section 70.06 of this title, the court may impose a\nsentence in accordance with the provisions of subdivision three of\nsection 70.70 of this title.\n\n11. Where a court would otherwise be required to impose a sentence\npursuant to subdivision three of section 70.06 of this title, where the\nprior felony conviction was for a felony offense defined in section\n70.02 of this title, the court may impose a sentence in accordance with\nthe provisions of subdivision four of section 70.70 of this title."
+  },
+  "sourceBindings": [
+    {
+      "sourceKey": "ny:CPL:400.15",
+      "contentSha256": "1e1dfcf3e052970bd2cb3ad2972f3952e6becff4d99aa8466a75eb201e450372"
+    },
+    {
+      "sourceKey": "ny:CPL:400.16",
+      "contentSha256": "77817e49cda28153dad2ccfa8530f2f8a0c5f561f5ec14a2f99b01e2834c0cf0"
+    },
+    {
+      "sourceKey": "ny:CPL:400.21",
+      "contentSha256": "f798a012a23daed8ad1e160cec5397d4e4b92f6314ef56b79295a6a720080a7e"
+    },
+    {
+      "sourceKey": "ny:PEN:70.04",
+      "contentSha256": "1e6ee98ff4c8838bdcf93037cd880e83311b9edc88dbdd48445c8680fcc991a4"
+    },
+    {
+      "sourceKey": "ny:PEN:70.06",
+      "contentSha256": "b55ec9e5547ed27182d19d09e672f6809f666567f48d4cdd533614ffa4617205"
+    },
+    {
+      "sourceKey": "ny:PEN:70.08",
+      "contentSha256": "9c583ed3a7f0b909fa158edf31b8a6c41f43ffb99935941325f35548728a5cf8"
+    },
+    {
+      "sourceKey": "ny:PEN:70.70",
+      "contentSha256": "398861600b95a8344a2f6996bad39b0cd0434aae008ec2148df45e255740f3d1"
+    },
+    {
+      "sourceKey": "ny:PEN:70.71",
+      "contentSha256": "070d51eb1d85fc95223cf53f10249483594d130b2ac757a17ff1f0e1bdb19b62"
+    },
+    {
+      "sourceKey": "ny:PEN:60.12",
+      "contentSha256": "6cf8d5b83ff78eab270a2e77a5631e36b5d748ad7259bde0fc5a2815b747c6c7"
+    },
+    {
+      "sourceKey": "ny:PEN:70.02",
+      "contentSha256": "4fc58bf0fe4b45d679a2bcaa1f6c4a2c319006ba99c738a49297a5ef8a8ea292"
+    },
+    {
+      "sourceKey": "ny:PEN:70.45",
+      "contentSha256": "e753bfba545c95bdc9d54f8842003f74666beff25b55d1e0fd75efb8842f46b1"
+    }
+  ],
+  "statements": [
+    {
+      "id": "predicate_status",
+      "text": "The present conviction and qualifying prior convictions determine which predicate statute can apply. Section 70.04 requires a current violent felony and a qualifying predicate violent conviction; section 70.06 covers a second felony offender other than a second violent felony offender; section 70.08 requires the specified present conviction and two or more qualifying predicate violent convictions. The date of the prior sentence, commission dates, ten-year rule, incarceration exclusions, qualifying elements and statutory exclusions matter. A count of arrests or convictions alone does not establish the status. Foreign equivalence and multiple-prior sequencing are not resolved for a particular record here.",
+      "evidence": [
+        {
+          "role": "second_violent_definition",
+          "sourceKey": "ny:PEN:70.04",
+          "contentSha256": "1e6ee98ff4c8838bdcf93037cd880e83311b9edc88dbdd48445c8680fcc991a4",
+          "start": 70,
+          "end": 2327,
+          "text": "1. Definition of second violent felony offender.\n\n(a) A second violent felony offender is a person who stands convicted\nof a violent felony offense as defined in subdivision one of section\n70.02 after having previously been subjected to a predicate violent\nfelony conviction as defined in paragraph (b) of this subdivision.\n\n(b) For the purpose of determining whether a prior conviction is a\npredicate violent felony conviction the following criteria shall apply:\n\n(i) The conviction must have been in this state of a class A felony\n(other than one defined in article two hundred twenty) or of a violent\nfelony offense as defined in subdivision one of section 70.02, or of an\noffense defined by the penal law in effect prior to September first,\nnineteen hundred sixty-seven, which includes all of the essential\nelements of any such felony, or in any other jurisdiction of an offense\nwhich includes all of the essential elements of any such felony for\nwhich a sentence to a term of imprisonment in excess of one year or a\nsentence of death was authorized and is authorized in this state\nirrespective of whether such sentence was imposed;\n\n(ii) Sentence upon such prior conviction must have been imposed before\ncommission of the present felony;\n\n(iii) Suspended sentence, suspended execution of sentence, a sentence\nof probation, a sentence of conditional discharge or of unconditional\ndischarge, and a sentence of certification to the care and custody of\nthe division of substance abuse services, shall be deemed to be a\nsentence;\n\n(iv) Except as provided in subparagraph (v) of this paragraph,\nsentence must have been imposed not more than ten years before\ncommission of the felony of which the defendant presently stands\nconvicted;\n\n(v) In calculating the ten year period under subparagraph (iv), any\nperiod of time during which the person was incarcerated for any reason\nbetween the time of commission of the previous felony and the time of\ncommission of the present felony shall be excluded and such ten year\nperiod shall be extended by a period or periods equal to the time served\nunder such incarceration;\n\n(vi) An offense for which the defendant has been pardoned on the\nground of innocence shall not be deemed a predicate violent felony\nconviction.\n\n"
+        },
+        {
+          "role": "second_felony_definition",
+          "sourceKey": "ny:PEN:70.06",
+          "contentSha256": "b55ec9e5547ed27182d19d09e672f6809f666567f48d4cdd533614ffa4617205",
+          "start": 62,
+          "end": 1981,
+          "text": "1. Definition of second felony offender.\n\n(a) A second felony offender is a person, other than a second violent\nfelony offender as defined in section 70.04, who stands convicted of a\nfelony defined in this chapter, other than a class A-I felony, after\nhaving previously been subjected to one or more predicate felony\nconvictions as defined in paragraph (b) of this subdivision.\n\n(b) For the purpose of determining whether a prior conviction is a\npredicate felony conviction the following criteria shall apply:\n\n(i) The conviction must have been in this state of a felony, or in any\nother jurisdiction of an offense for which a sentence to a term of\nimprisonment in excess of one year or a sentence of death was authorized\nand is authorized in this state irrespective of whether such sentence\nwas imposed;\n\n(ii) Sentence upon such prior conviction must have been imposed before\ncommission of the present felony;\n\n(iii) Suspended sentence, suspended execution of sentence, a sentence\nof probation, a sentence of conditional discharge or of unconditional\ndischarge, and a sentence of certification to the care and custody of\nthe division of substance abuse services, shall be deemed to be a\nsentence;\n\n(iv) Except as provided in subparagraph (v) of this paragraph,\nsentence must have been imposed not more than ten years before\ncommission of the felony of which the defendant presently stands\nconvicted;\n\n(v) In calculating the ten year period under subparagraph (iv), any\nperiod of time during which the person was incarcerated for any reason\nbetween the time of commission of the previous felony and the time of\ncommission of the present felony shall be excluded and such ten year\nperiod shall be extended by a period or periods equal to the time served\nunder such incarceration;\n\n(vi) An offense for which the defendant has been pardoned on the\nground of innocence shall not be deemed a predicate felony conviction.\n\n* "
+        },
+        {
+          "role": "persistent_violent_definition",
+          "sourceKey": "ny:PEN:70.08",
+          "contentSha256": "9c583ed3a7f0b909fa158edf31b8a6c41f43ffb99935941325f35548728a5cf8",
+          "start": 93,
+          "end": 858,
+          "text": "1. Definition of persistent violent felony offender.\n\n(a) A persistent violent felony offender is a person who stands\nconvicted of a violent felony offense as defined in subdivision one of\nsection 70.02 or the offense of predatory sexual assault as defined in\nsection 130.95 of this chapter or the offense of predatory sexual\nassault against a child as defined in section 130.96 of this chapter,\nafter having previously been subjected to two or more predicate violent\nfelony convictions as defined in paragraph (b) of subdivision one of\nsection 70.04 of this article.\n\n(b) For the purpose of determining whether a person has two or more\npredicate violent felony convictions, the criteria set forth in\nparagraph (b) of subdivision one of section 70.04 shall apply.\n\n"
+        }
+      ]
+    },
+    {
+      "id": "notice_and_hearing",
+      "text": "The prosecutor files the specified predicate statement before sentence. The defendant receives it and is asked whether particular allegations are controverted; uncontroverted allegations are deemed admitted. Sufficient uncontroverted allegations permit the finding without a further hearing. A hearing is required when an allegation is controverted and the uncontroverted allegations are insufficient. The at-least-two-day adjournment applies on the defendant’s request when the statement was received less than two days before the preliminary examination, not as a universal objection deadline. Section 400.16 incorporates subdivisions 2 through 8 of section 400.15 for persistent violent status.",
+      "evidence": [
+        {
+          "role": "second_violent_notice_hearing",
+          "sourceKey": "ny:CPL:400.15",
+          "contentSha256": "1e1dfcf3e052970bd2cb3ad2972f3952e6becff4d99aa8466a75eb201e450372",
+          "start": 555,
+          "end": 2757,
+          "text": "2.  Statement to be filed.  When information available to the court or\nto the people prior to sentencing for a violent felony offense indicates\nthat the defendant may have previously been subjected to a predicate\nviolent felony conviction, a statement must be filed by the prosecutor\nbefore sentence is imposed setting forth the date and place of each\nalleged predicate violent felony conviction.  Where the provisions of\nsubparagraph (v) of paragraph (c) of subdivision one of section 70.04 of\nthe penal law apply, such statement also shall set forth the date of\ncommencement and the date of termination as well as the place of\nimprisonment for each period of incarceration to be used for tolling of\nthe ten year limitation set forth in subparagraph (iv) of paragraph (b)\nof such subdivision.\n\n3.  Preliminary examination.  The defendant must be given a copy of\nsuch statement and the court must ask him whether he wishes to\ncontrovert any allegation made therein.  If the defendant wishes to\ncontrovert any allegation in the statement, he must specify the\nparticular allegation or allegations he wishes to controvert.\nUncontroverted allegations in the statement shall be deemed to have been\nadmitted by the defendant.\n\n4.  Cases where further hearing is not required.  Where the\nuncontroverted allegations in the statement are sufficient to support a\nfinding that the defendant has been subjected to a predicate violent\nfelony conviction the court must enter such finding and when imposing\nsentence must sentence the defendant in accordance with the provisions\nof section 70.04 of the penal law.\n\n5.  Cases where further hearing is required.  Where the defendant\ncontroverts an allegation in the statement and the uncontroverted\nallegations in such statement are not sufficient to support a finding\nthat the defendant has been subjected to a predicate violent felony\nconviction the court must proceed to hold a hearing.\n\n6.  Time for hearing.  In any case where a copy of the statement was\nnot received by the defendant at least two days prior to the preliminary\nexamination, the court must upon request of the defendant grant an\nadjournment of at least two days before proceeding with the hearing.\n\n"
+        },
+        {
+          "role": "persistent_violent_incorporation",
+          "sourceKey": "ny:CPL:400.16",
+          "contentSha256": "77817e49cda28153dad2ccfa8530f2f8a0c5f561f5ec14a2f99b01e2834c0cf0",
+          "start": 0,
+          "end": 1184,
+          "text": "§ 400.16 Procedure for determining whether defendant is a persistent\n\n           violent felony offender.\n\n1. Applicability. The provisions of this section govern the procedure\nthat must be followed in any case where it appears that a defendant who\nstands convicted of a violent felony offense as defined in subdivision\none of section 70.02 of the penal law has previously been subjected to\ntwo or more predicate violent felony convictions as defined in paragraph\n(b) of subdivision one of section 70.04, and may be a persistent violent\nfelony offender as defined in section 70.08 of the penal law.\n\n2. Statement; preliminary examination; hearing; subsequent use of\npredicate violent felony conviction finding. The requirements set forth\nin subdivisions two, three, four, five, six, seven and eight of section\n400.15 with respect to the statement to be filed, preliminary\nexamination, hearing and subsequent use of a predicate violent felony\nconviction finding in the case of a second violent felony offender,\nshall also apply to a determination of whether a defendant has been\nsubjected to two or more violent predicate felony convictions and is a\npersistent violent felony offender."
+        },
+        {
+          "role": "second_felony_notice_hearing",
+          "sourceKey": "ny:CPL:400.21",
+          "contentSha256": "f798a012a23daed8ad1e160cec5397d4e4b92f6314ef56b79295a6a720080a7e",
+          "start": 626,
+          "end": 3692,
+          "text": "2. Statement to be filed. When information available to the court or\nto the people prior to sentencing for a felony indicates that the\ndefendant may have previously been subjected to a predicate felony\nconviction, a statement must be filed by the prosecutor before sentence\nis imposed setting forth the date and place of each alleged predicate\nfelony conviction and whether the predicate felony conviction was a\nviolent felony as that term is defined in subdivision one of section\n70.02 of the penal law, or in any other jurisdiction of an offense which\nincludes all of the essential elements of any such felony for which a\nsentence to a term of imprisonment in excess of one year or death was\nauthorized and is authorized in this state regardless of whether such\nsentence was imposed. Where the provisions of subparagraph (v) of\nparagraph (b) of subdivision one of section 70.06 of the penal law\napply, such statement also shall set forth the date of commencement and\nthe date of termination as well as the state or local incarcerating\nagency for each period of incarceration to be used for tolling of the\nten year limitation set forth in subparagraph (iv) of paragraph (b) of\nsuch subdivision.\n\n3. Preliminary examination. The defendant must be given a copy of such\nstatement and the court must ask him or her whether he or she wishes to\ncontrovert any allegation made therein. If the defendant wishes to\ncontrovert any allegation in the statement, he must specify the\nparticular allegation or allegations he wishes to controvert.\nUncontroverted allegations in the statement shall be deemed to have been\nadmitted by the defendant.\n\n4. Cases where further hearing is not required. Where the\nuncontroverted allegations in the statement are sufficient to support a\nfinding that the defendant has been subjected to a predicate felony\nconviction the court must enter such finding, including a finding that\nthe predicate felony conviction was of a violent felony as that term is\ndefined in subdivision one of section 70.02 of the penal law, or in any\nother jurisdiction of an offense which includes all of the essential\nelements of any such felony for which a sentence to a term of\nimprisonment in excess of one year or death was authorized and is\nauthorized in this state regardless of whether such sentence was\nimposed, and when imposing sentence must sentence the defendant in\naccordance with the applicable provisions of section 70.06, 70.70 or\n70.71 of the penal law.\n\n5. Cases where further hearing is required. Where the defendant\ncontroverts an allegation in the statement and the uncontroverted\nallegations in such statement are not sufficient to support a finding\nthat the defendant has been subjected to such a predicate felony\nconviction the court must proceed to hold a hearing.\n\n6. Time for hearing. In any case where a copy of the statement was not\nreceived by the defendant at least two days prior to the preliminary\nexamination, the court must upon request of the defendant grant an\nadjournment of at least two days before proceeding with the hearing.\n\n"
+        }
+      ]
+    },
+    {
+      "id": "proof_and_judicial_limits",
+      "text": "The statutes place the predicate burden on the People beyond a reasonable doubt using trial-admissible evidence, address challenges to unconstitutional convictions, and make the resulting predicate finding binding in later proceedings. Their printed court-without-jury language is not treated here as a universal constitutional answer after Erlinger. The retained opinions distinguish the prior-conviction fact and tolling calculation from findings about actual conduct; their issue, court and procedural limits remain attached. Wright preserves the defendant’s personal opportunity to controvert a predicate statement even when counsel declines to do so.",
+      "evidence": [
+        {
+          "role": "proof_challenges_future_use",
+          "sourceKey": "ny:CPL:400.15",
+          "contentSha256": "1e1dfcf3e052970bd2cb3ad2972f3952e6becff4d99aa8466a75eb201e450372",
+          "start": 2757,
+          "end": 4305,
+          "text": "7.  Manner of conducting hearing.\n\n(a)  A hearing pursuant to this section must be before the court\nwithout jury.  The burden of proof is upon the people and a finding that\nthe defendant has been subjected to a predicate violent felony\nconviction must be based upon proof beyond a reasonable doubt by\nevidence admissible under the rules applicable to a trial of the issue\nof guilt.\n\n(b)  A previous conviction in this or any other jurisdiction which was\nobtained in violation of the rights of the defendant under the\napplicable provisions of the constitution of the United States must not\nbe counted in determining whether the defendant has been subjected to a\npredicate violent felony conviction.  The defendant may, at any time\nduring the course of the hearing hereunder controvert an allegation with\nrespect to such conviction in the statement on the grounds that the\nconviction was unconstitutionally obtained.  Failure to challenge the\nprevious conviction in the manner provided herein constitutes a waiver\non the part of the defendant of any allegation of unconstitutionality\nunless good cause be shown for such failure to make timely challenge.\n\n(c)  At the conclusion of the hearing the court must make a finding as\nto whether or not the defendant has been subjected to a predicate\nviolent felony conviction.\n\n8.  Subsequent use of predicate violent felony conviction finding.\nWhere a finding has been entered pursuant to this section, such finding\nshall be binding upon that defendant in any future proceeding in which\nthe issue may arise."
+        },
+        {
+          "role": "proof_challenges_future_use",
+          "sourceKey": "ny:CPL:400.21",
+          "contentSha256": "f798a012a23daed8ad1e160cec5397d4e4b92f6314ef56b79295a6a720080a7e",
+          "start": 3692,
+          "end": 5665,
+          "text": "7. Manner of conducting hearing. (a) A hearing pursuant to this\nsection must be before the court without jury. The burden of proof is\nupon the people and a finding that the defendant has been subjected to\nsuch a predicate felony conviction must be based upon proof beyond a\nreasonable doubt by evidence admissible under the rules applicable to a\ntrial of the issue of guilt.\n\n(b) A previous conviction in this or any other jurisdiction which was\nobtained in violation of the rights of the defendant under the\napplicable provisions of the constitution of the United States must not\nbe counted in determining whether the defendant has been subjected to\nsuch a predicate felony conviction. The defendant may, at any time\nduring the course of the hearing hereunder controvert an allegation with\nrespect to such conviction in the statement on the grounds that the\nconviction was unconstitutionally obtained. Failure to challenge the\nprevious conviction in the manner provided herein constitutes a waiver\non the part of the defendant of any allegation of unconstitutionality\nunless good cause be shown for such failure to make timely challenge.\n\n(c) At the conclusion of the hearing the court must make a finding as\nto whether or not the defendant has been subjected to a predicate felony\nconviction, including a finding as to whether or not the predicate\nfelony conviction was of a violent felony as that term is defined in\nsubdivision one of section 70.02 of the penal law, or in any other\njurisdiction of an offense which includes all of the essential elements\nof any such felony for which a sentence to a term of imprisonment in\nexcess of one year or death was authorized and is authorized in this\nstate regardless of whether such sentence was imposed.\n\n8. Subsequent use of predicate felony conviction finding. Where a\nfinding has been entered pursuant to this section, such finding shall be\nbinding upon that defendant in any future proceeding in which the issue\nmay arise."
+        }
+      ],
+      "judicialAuthorities": [
+        "wright",
+        "hernandez",
+        "young",
+        "gardner"
+      ]
+    },
+    {
+      "id": "drug_exclusion",
+      "text": "None of these 82 present assault or strangulation convictions is a current Article 220 or 222 drug felony. The second-felony-drug definitions in sections 70.70(1)(b) and 70.71(1)(b) therefore do not apply to the present conviction merely because a prior conviction involved drugs. Qualifying prior drug convictions can still matter under the separately applicable predicate rules.",
+      "evidence": [
+        {
+          "role": "current_nonclassA_drug_definition",
+          "sourceKey": "ny:PEN:70.70",
+          "contentSha256": "398861600b95a8344a2f6996bad39b0cd0434aae008ec2148df45e255740f3d1",
+          "start": 97,
+          "end": 773,
+          "text": "1. For the purposes of this section, the following terms shall mean:\n\n(a) \"Felony drug offender\" means a defendant who stands convicted of\nany felony, defined in article two hundred twenty or two hundred\ntwenty-two of this chapter other than a class A felony.\n\n(b) \"Second felony drug offender\" means a second felony offender as\nthat term is defined in subdivision one of section 70.06 of this\narticle, who stands convicted of any felony, defined in article two\nhundred twenty or two hundred twenty-two of this chapter other than a\nclass A felony.\n\n(c) \"Violent felony\" shall have the same meaning as that term is\ndefined in subdivision one of section 70.02 of this article.\n\n"
+        },
+        {
+          "role": "current_classA_drug_definition",
+          "sourceKey": "ny:PEN:70.71",
+          "contentSha256": "070d51eb1d85fc95223cf53f10249483594d130b2ac757a17ff1f0e1bdb19b62",
+          "start": 70,
+          "end": 693,
+          "text": "1. For the purposes of this section, the following terms shall mean:\n\n(a) \"Felony drug offender\" means a defendant who stands convicted of\nany class A felony as defined in article two hundred twenty of this\nchapter.\n\n(b) \"Second felony drug offender\" means a second felony offender as\nthat term is defined in subdivision one of section 70.06 of this\narticle, who stands convicted of and is to be sentenced for any class A\nfelony as defined in article two hundred twenty of this chapter.\n\n(c) \"Violent felony offense\" shall have the same meaning as that term\nis defined in subdivision one of section 70.02 of this article.\n\n"
+        }
+      ]
+    },
+    {
+      "id": "plea_exception_separate",
+      "text": "The 2026 chapter 404 exceptions remain conditional on their court permission, People’s consent, findings and date requirements. Section 220.10(5)(j) can authorize a nonpredicate sentence for the listed statuses; it does not erase the prior convictions or automatically waive predicate adjudication. Its consent/waiver and pre-sentence plea-withdrawal provisions remain distinct from proof and hearing rules when adjudication is required. The temporal trigger is pleas entered and sentences imposed on or after November 20, 2026, not the date of the offense. Section 70.10 nonviolent persistent-offender applications remain outside this profile.",
+      "reusedPacket": "new-york-plea-amendment",
+      "reusedPacketSha256": "6d72b411f477ec0a63fc1634870459f6cdbd5207be8c8b2b072b35b0f554b921",
+      "enactmentSha256": "de5fed493c63f6753aba91dd5d23cb070365394228ca34ed5dbcd002863525c3"
+    },
+    {
+      "id": "printed_reference",
+      "text": "The retained CPL 400.15(2) page prints section 70.04(1)(c)(v); the retained section 70.04 places the incarceration provision at (1)(b)(v). The source text is preserved unchanged. This discrepancy is visible rather than silently repaired in an evidence quotation.",
+      "evidence": [
+        {
+          "role": "printed_cross_reference",
+          "sourceKey": "ny:CPL:400.15",
+          "contentSha256": "1e1dfcf3e052970bd2cb3ad2972f3952e6becff4d99aa8466a75eb201e450372",
+          "start": 555,
+          "end": 1350,
+          "text": "2.  Statement to be filed.  When information available to the court or\nto the people prior to sentencing for a violent felony offense indicates\nthat the defendant may have previously been subjected to a predicate\nviolent felony conviction, a statement must be filed by the prosecutor\nbefore sentence is imposed setting forth the date and place of each\nalleged predicate violent felony conviction.  Where the provisions of\nsubparagraph (v) of paragraph (c) of subdivision one of section 70.04 of\nthe penal law apply, such statement also shall set forth the date of\ncommencement and the date of termination as well as the place of\nimprisonment for each period of incarceration to be used for tolling of\nthe ten year limitation set forth in subparagraph (iv) of paragraph (b)\nof such subdivision.\n\n"
+        },
+        {
+          "role": "actual_tolling_location",
+          "sourceKey": "ny:PEN:70.04",
+          "contentSha256": "1e6ee98ff4c8838bdcf93037cd880e83311b9edc88dbdd48445c8680fcc991a4",
+          "start": 1641,
+          "end": 2182,
+          "text": "(v) of this paragraph,\nsentence must have been imposed not more than ten years before\ncommission of the felony of which the defendant presently stands\nconvicted;\n\n(v) In calculating the ten year period under subparagraph (iv), any\nperiod of time during which the person was incarcerated for any reason\nbetween the time of commission of the previous felony and the time of\ncommission of the present felony shall be excluded and such ten year\nperiod shall be extended by a period or periods equal to the time served\nunder such incarceration;\n\n"
+        }
+      ]
+    }
+  ],
+  "postreleaseSupervision": {
+    "text": "For these ordinary determinate predicate sentences, section 70.45(2) specifies five years of postrelease supervision. The section’s exceptions, special sentencing provisions and actual sentence must be assessed separately. The persistent-violent life sentence is indeterminate, not this determinate PRS profile.",
+    "evidence": {
+      "role": "postrelease_supervision",
+      "sourceKey": "ny:PEN:70.45",
+      "contentSha256": "e753bfba545c95bdc9d54f8842003f74666beff25b55d1e0fd75efb8842f46b1",
+      "start": 2106,
+      "end": 4382,
+      "text": "2. Period of post-release supervision for other than felony sex\noffenses. The period of post-release supervision for a determinate\nsentence, other than a determinate sentence imposed for a felony sex\noffense as defined in paragraph (a) of subdivision one of section 70.80\nof this article, shall be five years except that:\n\n(a) such period shall be one year whenever a determinate sentence of\nimprisonment is imposed pursuant to subdivision two of section 70.70 of\nthis article or subdivision nine of section 60.12 of this title upon a\nconviction of a class D or class E felony offense;\n\n(b) such period shall be not less than one year nor more than two\nyears whenever a determinate sentence of imprisonment is imposed\npursuant to subdivision two of section 70.70 of this article or\nsubdivision nine of section 60.12 of this title upon a conviction of a\nclass B or class C felony offense;\n\n(c) such period shall be not less than one year nor more than two\nyears whenever a determinate sentence of imprisonment is imposed\npursuant to subdivision three or four of section 70.70 of this article\nupon conviction of a class D or class E felony offense or subdivision\nten of section 60.12 of this title;\n\n(d) such period shall be not less than one and one-half years nor more\nthan three years whenever a determinate sentence of imprisonment is\nimposed pursuant to subdivision three or four of section 70.70 of this\narticle upon conviction of a class B felony or class C felony offense or\nsubdivision eleven of section 60.12 of this title;\n\n(e) such period shall be not less than one and one-half years nor more\nthan three years whenever a determinate sentence of imprisonment is\nimposed pursuant to subdivision three of section 70.02 of this article\nor subdivision two or eight of section 60.12 of this title upon a\nconviction of a class D or class E violent felony offense or subdivision\nfour, five, six, or seven of section 60.12 of this title;\n\n(f) such period shall be not less than two and one-half years nor more\nthan five years whenever a determinate sentence of imprisonment is\nimposed pursuant to subdivision three of section 70.02 of this article\nor subdivision two or eight of section 60.12 of this title upon a\nconviction of a class B or class C violent felony offense.\n\n"
+    }
+  },
+  "judicialContext": [
+    {
+      "id": "wright",
+      "caseName": "People v Wright",
+      "court": "Court of Appeals",
+      "decisionDate": "2025-10-23",
+      "sourceUrl": "https://www.nycourts.gov/reporter/3dseries/2025/2025_05869.shtml",
+      "text": "Turning to defendant's challenge to his sentence, \"[t]he primary consideration of courts in interpreting a statute is to 'ascertain and give effect to the intention of the [l]egislature' \" (Riley v County of Broome, 95 NY2d 455, 463 [2000], quoting McKinney's Cons Laws of NY, Book 1, Statutes § 92 [a]). \"Generally, the plain meaning of the statutory text is the best evidence of legislative intent\" (People v Galindo, 【27†38 NY3d 199】, 203 [2022] [internal quotation marks and citations omitted]).\nWe must also construe statutes \"as a whole\" and read their various provisions \"together and with reference to each other\" (People v Mobil Oil Corp., 48 NY2d 192, 199 [1979]). When the text is ambiguous, a statutory title may help clarify the legislature's intent (see Squadrito v Griebsch, 1 NY2d 471, 475 [1956]; see also McKinney's Cons Laws of NY, Book 1, Statutes § 123 [a]).\nCPL 400.15 is titled \"Procedure for determining whether defendant is a second violent felony offender.\" A court must follow the procedure set forth in that provision in any case where it appears the defendant \"has previously been subjected to a predicate violent felony conviction . . . and may be a second violent felony offender\" (CPL 400.15 [1]).\nIn such cases, the prosecution must file a statement \"setting forth the date and place of each alleged predicate violent felony conviction [and, where applicable,] also shall set forth the date of commencement and the date of termination as well as the place of imprisonment for each period of incarceration to be used for tolling of the ten year limitation set forth\" in Penal Law § 70.04 (1) (b) (iv) and (v) (CPL 400.15 [2]).^{【28†FN1】} CPL 400.15 (3), titled \"Preliminary examination,\" further states that\n\"[t]he defendant must be given a copy of [the alleged predicate felony conviction] statement and the court must ask [them] whether [they] wish[ ] to controvert any allegation made therein. If the defendant wishes to controvert any allegation in the statement, [they] must specify the particular allegation or allegations [they] wish[ ] to controvert. Uncontroverted allegations in the statement shall be deemed to have been admitted by the defendant.\"\nThe statute mandates a hearing \"[w]here the defendant controverts an allegation in the statement and the uncontroverted allegations in such statement are not sufficient to support a finding that the defendant has been subjected to a predicate violent felony conviction\" (CPL 400.15 [5]).\n[2] By its terms, CPL 400.15 establishes a procedure that the sentencing court must follow to determine a defendant's predicate felon status. Based on the full text of CPL 400.15 (3) and its placement in the predicate sentencing statutory scheme, we conclude that a court must ask the defendant personally if they wish to controvert any allegations in the prosecution's statement. A totality of factors support this conclusion.\nFirst, CPL 400.15 (3) requires that the defendant receive a copy of the statement and that the court ask them if they wish to controvert any allegation contained therein. This procedure thus mandates that the defendant personally has notice of the allegations against them and a corresponding opportunity to be heard. Second, CPL 400.15 (3) refers to the defendant using personal pronouns, which is a deviation from the rest of the statute's impersonal diction (see id.\n[\"The defendant [*7]must be given a copy of such statement and the court must ask him whether he wishes to controvert any allegation made therein\" (emphasis added)]).\nThird, given the significant consequences of the decision to controvert and the information relevant to making that decision, it is unlikely that the legislature intended for defense counsel to be able to refuse to controvert in the face of the defendant's opposition, without any further inquiry by the court.\nIndeed, the failure to controvert results in an automatic sentence enhancement in the present case and in any future sentences and therefore has lifetime ramifications (see CPL 400.15 [8] [\"Where a finding has been entered pursuant to this section, such finding shall be binding upon that defendant in any future proceeding in which the issue may arise\"]). Further, sentence enhancements can be severe.\nFor example, Supreme Court's conclusion that the prosecution established defendant's prior felony conviction, and its acceptance of the prosecution's proffered tolling calculations, subjected defendant to double the minimum term of incarceration. Relatedly, it is the defendant who has knowledge of the facts regarding their convictions and prior terms of incarceration essential to challenging the predicate felony allegations, including the periods that toll the 10-year lookback period.\nThese factors, considered together, make clear that the term \"defendant,\" as written in CPL 400.15 (3), refers to the defendant personally. In these key ways, CPL 400.15 (3) differs from provisions of the CPL that refer to the \"defendant\" interchangeably with \"the defense,\" without additional language suggesting that the legislature requires a court to direct its inquiry to the defendant.\nAdditionally, the Model Colloquy refers to the procedure in CPL 400.15 as an arraignment of the defendant and proposes a \"script\" for the court's direct inquiry to the defendant as to whether they wish to challenge the prosecution's predicate statement.^{【29†FN2】} Although not controlling, the Model Colloquy aligns with our interpretation of CPL 400.15's procedural mandate.\nAs the right to controvert set forth in CPL 400.15 is personal to the defendant, the court erred in refusing to hear defendant on the matter, where he expressly objected to defense counsel's statement that he did not want to be heard. Defendant is entitled to an opportunity to explain his objection, and to a hearing, if appropriate, under CPL 400.15 (5).^{【30†FN3】}\nFinally, we do not consider defendant's argument that, in light of the intervening decision in Erlinger, he was constitutionally entitled to have a jury determine the tolling calculation. He will have an opportunity to raise that claim upon remittal if he so chooses, and, therefore, we decline to address it here.\n\nAccordingly, the order of the Appellate Division should be modified by remitting to Supreme Court for further proceedings in accordance with this opinion and, as so modified, affirmed.\nChief Judge Wilson and Judges Garcia, Singas, Cannataro, Troutman and Halligan concur.\n\nOrder modified by remitting to Supreme Court, New York County, for further proceedings in accordance with the opinion herein and, as so modified, affirmed.",
+      "contentSha256": "708ce5a3e40d8f3daa5588bff7ca1675b4e1b5766b629202def40415cc88c8ad",
+      "rawDocumentRetained": false,
+      "pageSha256": null,
+      "acquisitionMethod": "official_page_reader_excerpt",
+      "acquisitionLimitation": "Direct raw-page requests failed with curl exit 56; excerpt is not a downloaded opinion page or PDF.",
+      "scope": "personal_objection_right_erlinger_not_decided",
+      "result": "Remittal to afford the defendant the personal opportunity to explain the predicate challenge; Erlinger merits expressly not reached."
+    },
+    {
+      "id": "hernandez",
+      "caseName": "People v Hernandez",
+      "court": "Court of Appeals",
+      "decisionDate": "2025-02-18",
+      "sourceUrl": "https://www.nycourts.gov/reporter/3dseries/2025/2025_00904.htm",
+      "text": "A person convicted of a violent felony offense is a \"persistent violent felony offender\" for sentencing purposes if that person has \"two or more predicate violent felony convictions\" (Penal Law § 70.08 [1] [a], [b]). Those potentially qualifying felony convictions must satisfy the timing requirement set forth in Penal Law § 70.04, namely that the sentence on the prior crime must have been imposed not more than 10 years before the commission of the current felony (Penal Law § 70.04 [1] [b] [iv]).\nThis 10-year lookback period is extended by any period of incarceration between commission of the prior felony and commission of the current felony (Penal Law § 70.04 [1] [b] [v]). Defendant challenges any extension of the 10-year lookback period using time he spent in presentence incarceration on his earliest qualifying felony conviction.\nWe now hold that pursuant to Penal Law § 70.04, defendant's presentence incarceration time did extend the 10-year period and therefore defendant was properly sentenced as a persistent violent felony offender.\nIn 2015, defendant robbed a Manhattan convenience store at gunpoint and assaulted the proprietor. A jury convicted him of that robbery in 2017. Prior to sentencing, the People filed a predicate felony statement (see CPL 400.16) listing two prior violent felony convictions, the dates of conviction and sentence on those crimes, and detailing the relevant dates of incarceration that extended the 10-year period described in{**43 NY3d at 595} Penal Law § 70.04 (1) (b) (iv).\nFor a first qualifying felony, the People asserted that defendant was convicted of first-degree robbery and first-degree burglary in April 1997 and was sentenced for those crimes in May 1997. According to the People, that conviction resulted from a home invasion where defendant forced his way into a Bronx apartment occupied by a woman and her two children and robbed and sexually assaulted the woman.\nThe second qualifying felony was a May 1990 second-degree robbery conviction that stemmed from the robbery and assault of passengers on a New York City subway.\nDefendant was arrested for that crime in April of 1990, pleaded guilty the following month, and was then incarcerated beginning in January 1991, prior to his October 1991 sentencing.^{【18†[FN1]】} According to the People's calculations, defendant was incarcerated for nearly 14 years (5,049 days) during the relevant period (see Penal Law § 70.04 [1] [b] [v]).\nWhen given the opportunity to controvert the People's statement at his sentencing hearing (see CPL 400.15), defendant did not challenge the People's account of his prior convictions or the amount of time spent incarcerated for each crime. Rather, he made a purely legal argument, namely the one he presses here, that under the terms of Penal Law § 70.04, the time he served in presentence incarceration for the 1990 felony should not be excluded from the 10-year lookback period.\nThe parties agreed that if the period of presentence incarceration did not factor into the calculation for determining persistent offender status, the sentence on the 1990 offense would be outside of the 10-year limitations period and the conviction could not serve as a predicate for a persistent violent felony offender sentence.\nSupreme Court held instead that under the plain language of the statute, the period of presentence incarceration must be excluded, and the relevant lookback period tolled, and sentenced defendant as a persistent violent felony offender pursuant to Penal Law § 70.08. After noting that defendant had \"a long history of violence\" and stood convicted of \"a particularly violent crime,\" the court imposed the minimum available sentence of 20 years to life in prison.\nThe Appellate{**43 NY3d at 596} Division affirmed, agreeing that the period of presentence incarceration on the 1990 conviction tolled the 10-year lookback period (213 AD3d 425, 426 [1st Dept 2023]). A Judge of this Court granted leave to appeal and we now affirm.\nRepeat offender statutes are intended \"to deter recidivism by enhancing the punishments of those who, having been convicted of felonies, violate the norms of civil society and commit felonies again\" (People v Walker, 81 NY2d 661, 665 [1993]). We are asked to interpret one of the statutes enacted by the legislature to accomplish that public safety goal, Penal Law § 70.04, which establishes the 10-year lookback period and the method for extending that period.\n\"Where a statute is plain on its face, we need only apply it in accordance with its meaning\" (id. at 666; 【6†see People v Talluto, 39 NY3d 306】, 310-311 [2022]). The text at issue here is plain and the meaning clear.\nFor a prior violent felony conviction to qualify as a predicate, \"[e]xcept as provided in subparagraph (v) of this paragraph, sentence must have been imposed not more than ten years before commission of the felony of which the defendant presently stands convicted\" (Penal Law § 70.04 [1] [b] [iv]). The \"[e]xcept as provided\" language expressly requires that the 10-year period be determined as set out in the subsequent subparagraph, which explains that\n> \"[i]n calculating the ten year period under subparagraph (iv), any period of time during which the person was incarcerated for any reason between the time of commission of the previous felony and the time of commission of the present felony shall be excluded and such ten year period shall be extended by a period or periods equal to the time served under such incarceration\" (Penal Law § 70.04 [1] [b] [v]).\nThe plain text of this subparagraph unambiguously requires that the 10-year lookback period be extended by any period of incarceration \"between the time of commission of the previous felony and the time of commission of the present felony,\" including any period of presentence incarceration for the prior crime (id.).\nThat is, the first part of the phrase mandates that such time \"shall be excluded\" and the second clause requires that the 10-year period \"be extended\" by that period of incarceration {**43 NY3d at 597}(id.). Unsurprisingly, each department of the Appellate Division to consider the issue has concluded that section 70.04 means what it says (【19†see People v Holman, 53 AD3d 775】, 776 [3d Dept [*2]2008]; People v McEachern, 275 AD2d 330, 331 [2d Dept 2000]; People v Cortez, 231 AD2d 450, 451 [1st Dept 1996]).\nOther statutes demonstrate that the legislature chooses this same formula when warranted (see CPL 500.10 [21] [providing a five-year lookback period to determine whether an individual qualifies for electronic monitoring and excluding periods of incarceration between the time of commission of the previous crime and commission of the present crime]; Penal Law § 240.75 [1] [providing a five-year lookback to determine whether an individual is guilty of an aggravated family offense and excluding periods of incarceration between the time of commission of the previous crime and commission of the present crime]), and when it intends a different result, it makes that clear (see CPL 160.59 [5] [providing a 10-year lookback for sealing criminal records from \"imposition of the sentence\" but with tolling for incarceration \"after . . .\nconviction\" of the previous crime rather than the date of its commission]).^{【20†[FN2]】} We cannot avoid the deliberate legislative choice made here by accepting defendant's invitation to rewrite the statute's reference to \"commission of the previous felony\" (Penal Law § 70.04 [1] [b] [v] [emphasis added]) to read \"sentence imposed\" for that crime (see People v Boston, 75 NY2d 585, 589 [1990]).\nThere is no ambiguity in the text requiring resort to legislative history or interpretive aids for statutory construction (【21†see Matter of Walsh v New York State Comptroller, 34 NY3d 520】, 524 [2019]). Nor may we manufacture an ambiguity in the service of a preferred policy goal (see dissenting op at 600-606).\nDefendant's argument that the United States Supreme Court's holding in Erlinger v United States (602 US 821 [2024]) renders unconstitutional the recidivist sentencing regime is unpreserved. As a threshold matter, defendant did not contest his criminal history, including the relevant periods of incarceration, and therefore we need not consider whether, had he done so, {**43 NY3d at 598}preservation would otherwise be required (【9†see People v Cabrera, 41 NY3d 35】 [2023]).\nAccordingly, the order of the Appellate Division insofar as appealed from should be affirmed.\n",
+      "contentSha256": "1d0bd9eba19b81458f4634b47d1fd1d5bdaca132d931d07ff8b8a082e707ba39",
+      "rawDocumentRetained": false,
+      "pageSha256": null,
+      "acquisitionMethod": "official_page_reader_excerpt",
+      "acquisitionLimitation": "Direct raw-page requests failed with curl exit 56; excerpt is not a downloaded opinion page or PDF.",
+      "scope": "presentence_tolling_erlinger_unpreserved",
+      "result": "Majority includes incarceration between commission of the prior and present felonies, including presentence incarceration; Erlinger claim unpreserved. No constitutional merits holding."
+    },
+    {
+      "id": "young",
+      "caseName": "People v Young",
+      "court": "Appellate Division First Department",
+      "decisionDate": "2026-05-07",
+      "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_02883.shtml",
+      "text": "We find that while the court properly sentenced defendant as a second felony offender, it erroneously concluded that Erlinger applies to the tolling determination required to bring defendant's prior felony conviction within the 10-year lookback period.\nTo begin, the People's argument that defendant failed to preserve his present argument has merit.\nAs stated above, when defendant was read the predicate felony statement, which included a list of defendant's four prior felony convictions and a statement that \"[t]he ten-year period referred to in Penal Law 70.06\" was extended by four periods of incarceration set forth in the statement, defendant did not controvert {** 253 AD3d at 197}the prior felony conviction, and admitted the periods of incarceration that constituted the tolling period.\nGiven this, the argument can certainly be made that defendant's failure to contest his criminal history and relevant periods of incarceration precludes his now raising an Erlinger challenge (see People v Hernandez, 【7†43 NY3d 591】, 597-598 [2025]). Moreover, as stated above, at the time of the plea, defendant stated that he was waiving any constitutional challenges to the tolling provision under Erlinger.\nThus, the argument can also be made that defendant expressly waived the issue he now argues on appeal.\nEven assuming defendant preserved the issue and also did not expressly waive it, we find that Erlinger does not apply to the tolling provision (see Penal Law § 70.06 [1] [b] [v]).\n\n[*7]\nAt its core, the ACCA substantially increases the sentencing exposure for certain firearms offenders. A person convicted of possessing a firearm after having sustained a felony conviction \"in any court\" (18 USC § 922 [g] [1]) faces a maximum sentence of 15 years of imprisonment (18 USC § 924 [a] [8]). Imprisonment is not required, however, as there is no mandatory minimum (id.).\nIf the defendant is subject to the ACCA, which means that he has sustained three prior convictions \"in any court\" for a violent felony or a serious drug offense, or both, \"committed on occasions different from one another\" (18 USC § 924 [e] [1]), he faces a mandatory minimum sentence of 15 years' imprisonment and a maximum of life. The determination necessarily requires evidence regarding the times, locations, purpose and character of those prior crimes (see Erlinger, 602 US at 835).\nIn order to trigger the ACCA and therefore exposure to a longer term of incarceration, the prosecution would have to prove that the defendant sustained three prior convictions for \"violent felon[ies]\" or \"serious drug offense[s]\" which were \"committed on occasions different from one another\" (id. at 834).\nIn contrast to Erlinger, New York's tolling provision requires a determination of whether the defendant was incarcerated and, if so, the dates of incarceration (see Penal Law §§ 70.06 [1] [b] [iv], [v]; 70.08 [1] [b]). Thus, the tolling provision requires \"rote arithmetic calculation to be made based on certified public records\" (People v Moore, 【17†246 AD3d 528】, 540 [1st Dept 2026, Friedman, J., dissenting]). The determination is completely objective.\nThere is no assessment of defendant's conduct or culpability. Rather, it is a determination of the amount of time a defendant was incarcerated between a previous conviction and the instant offense. There need only be a review of the official records of incarceration—i.e., when the defendant was admitted into the facility, when the defendant was released, and any time in between.\nIn declining to reverse Almendarez-Torres and Apprendi, Erlinger specifically left to the sentencing court this narrow, ministerial task of calculating the tolling period. Accordingly, we conclude that the tolling provision under Penal Law § 70.06 (1) (b) (v) has not been rendered unconstitutional by Erlinger. We find that defendant's plea was voluntary, knowing, and intelligent and that defendant was properly sentenced as a second felony offender.\nAccordingly, the judgment of the Supreme Court, New York County (Robert Mandelbaum, J., at plea; Marisol Martinez Alonso, J., at sentencing), rendered September 11, 2024, convicting defendant of robbery in the third degree, and sentencing him, as a second felony offender, to a term of 2 to 4 years, should be affirmed.\n\nFriedman, Mendez, Shulman and Hagler, JJ., concur.\n\n[*8]\nJudgment, Supreme Court, New York County, rendered September 11, 2024, sentencing defendant, as a second felony offender, to a term of 2 to 4 years, affirmed.",
+      "contentSha256": "fadaee0cfa60a75af0ae6505edf3742e6ef13ba1f9b267c1c4213975ac0a5376",
+      "rawDocumentRetained": false,
+      "pageSha256": null,
+      "acquisitionMethod": "official_page_reader_excerpt",
+      "acquisitionLimitation": "Direct raw-page requests failed with curl exit 56; excerpt is not a downloaded opinion page or PDF.",
+      "scope": "waiver_and_alternative_tolling_holding",
+      "result": "First Department rejected the claim after admissions/waiver and, alternatively, held the tolling determination outside Erlinger’s ACCA occasions inquiry. This is not a Court of Appeals resolution of every disputed fact."
+    },
+    {
+      "id": "gardner",
+      "caseName": "People v Gardner",
+      "court": "Appellate Division Second Department",
+      "decisionDate": "2026-10-07",
+      "sourceUrl": "https://www.nycourts.gov/reporter/current/3dseries/2026/2026_05809.shtml",
+      "text": "The Court reasoned that the question of whether predicate offenses were committed on different occasions is a \"fact-laden task,\" requiring the factfinder to grapple with factors such as whether the crimes were \"committed close in time,\" \"the proximity of their locations,\" and whether the offenses were \"similar or intertwined in purpose and character\" (id. at 834 [alterations and internal quotation marks omitted]). The Court also noted that its decision was \"on all fours with Apprendi\" (id.).\nRecognizing that there is a narrow exception to the Apprendi rule, the Erlinger Court explained that, under the Almendarez-Torres exception,\n\"a court may need to know the jurisdiction in which the defendant's crime occurred and its date in order to ascertain what legal elements the government had to prove to secure a conviction in that place at that time.\nAnd to answer those questions, a sentencing court may sometimes consult 'a restricted set of materials,' often called Shepard documents, that include judicial records, plea agreements, and colloquies between a judge and the defendant\" (Erlinger v United States, 602 US at 839, quoting Descamps v United States, 570 US 254, 262).\nHowever, \"a judge may not use information in Shepard documents to decide 'what the defendant . . . actually d[id],' or the 'means' or 'manner' in which he committed his offense in order to increase the punishment to which he might be exposed\" (id. at 839-840, quoting Mathis v United States, 579 US 500, 510-511).\nContrary to the defendant's contention and the determination in the order dated November 21, 2024, the decision in Erlinger does not alter the landscape of New York's predicate felony offender statutes, the constitutionality of which is well-settled. The defendant in this case was not constitutionally entitled to have a jury determine the length of the previous period of incarceration for the purposes of tolling the 10-year lookback period (see Penal Law §§ 70.04[1][b][v], 70.06[1][b][v]).\nThe provision of the ACCA at issue in Erlinger is fundamentally different than any provision of New York's second felony and second violent felony offender statutes in that the ACCA requires a factual determination about the defendant's actions and the circumstances surrounding the manner in which the predicate offenses were committed.\nBecause the ACCA requires that predicate offenses were \"committed on occasions different from one another\" (18 USC § 924[e][1]), the specific circumstances under which the predicate crimes were committed are necessarily placed at issue. \"Presented with evidence about the times, locations, [*5]purpose, and character of those crimes, a jury might have concluded that some or all occurred on different occasions\" (Erlinger v United States, 602 US at 834, 835).\nConversely, the tolling calculation under the subject predicate felony offender statutes does not involve an inquiry into the underlying facts that led to the predicate convictions. Rather, the court is required to determine the dates that a defendant entered and was discharged from a correctional facility upon serving a prior sentence (see People v Young, __AD3d__, 2026 NY Slip Op 02883).\nThese ministerial calculations do not implicate any factual determination as to the defendant's actions during a prior crime of conviction and are akin to the \"fact of prior conviction\" (Apprendi v New Jersey, 530 US at 490).\nTo the extent that a sentencing court must divine the date of the commission of the present offense in order to determine the bounds of the 10-year lookback period, it is constitutionally permitted to use Shepard documents to ascertain \"the jurisdiction in which the defendant's crime occurred and its date\" (Erlinger v United States, 602 US at 839).\nSuch an inquiry certainly does not impermissibly invite the sentencing court to \"try to discern what a trial showed, or a plea proceeding revealed, about the defendant's underlying conduct\" (Descamps v United States, 570 US at 269). A jury is not required to resolve an inquiry that \"does not relate to the commission of the offense itself\" (Apprendi v New Jersey, 530 US at 496 [internal quotation marks omitted]).\nTo protect the rights of a defendant during sentencing as a predicate felony offender, New York's procedural rules provide for a hearing before the judge when the defendant \"controverts an allegation\" in the predicate felony statement (CPL 400.21).\nThat is all that is required—the Constitution does not entitle a defendant to a jury determination on the issue of whether a predicate offense was committed within 10 years of the commission of the instant offense, including any calculation regarding the periods during which the defendant was incarcerated.\n\"Unlike juries, judges have the competency, wherewithal, and flexibility to assess facts related to defendants' past crimes and to handle, in a balanced way, the various practical problems that reliance on that kind of evidence raises\" (Erlinger v United States, 602 US at 897 [Jackson, J., dissenting]).\nAnd \"it is wildly inefficient for our system to try to fit the square peg of factfinding related to past criminality for sentencing purposes into the round hole of the existing processes that govern jury determinations\" (id. at 893 [Jackson, J., dissenting]). However, it must be noted that this decision is not based on the interests of judicial economy or any other practical considerations.\nRather, it is grounded entirely on constitutional theory as interpreted by the Sixth Amendment jurisprudence of the United States Supreme Court. As discussed at length above, a plain reading of Apprendi and its progeny, including Erlinger, allows a judge to make the requisite findings under the second felony and second violent felony offender statutes without a jury.\nAs such, the Supreme Court here erred in holding that a jury was required to make a finding as to whether the prior \"sentence [was] imposed not more than ten years before commission of the felony of which the defendant presently stands convicted\" (Penal Law § 70.06[1][b][iv]; see People v Young, __AD3d__, 2026 NY Slip Op 02883).\nIn light of this determination, we need not consider the parties' contentions as to whether the Supreme Court would have been empowered to empanel a jury to make a tolling calculation under CPL 400.15(7)(a).\n\nAccordingly, the resentence is reversed, on the law, and the matter is remitted to the Supreme Court, Queens County, for further proceedings.\n\nDUFFY, J.P., CHRISTOPHER and LOVE, JJ., concur.\nORDERED that the resentence is reversed, on the law, and the matter is remitted to the Supreme Court, Queens County, for further proceedings.",
+      "contentSha256": "7f964a8c12e7dae94b7a7bc9b69a9dafd707e9e7c874a6c51dfce06d2d0fce69",
+      "rawDocumentRetained": false,
+      "pageSha256": null,
+      "acquisitionMethod": "official_page_reader_excerpt",
+      "acquisitionLimitation": "Direct raw-page requests failed with curl exit 56; excerpt is not a downloaded opinion page or PDF.",
+      "scope": "resentence_reversed_tolling_prior_fact_boundary",
+      "result": "Second Department reversed the resentence and remitted. Tolling calculation did not require a jury in that case; prior-conviction records cannot establish actual conduct or means to increase exposure. The opinion distinguishes second felony from second violent status and does not decide authority to empanel a jury."
+    }
+  ],
+  "chronology": {
+    "extension": {
+      "sourceKey": "ny:act:2025:55:part-A",
+      "contentSha256": "3b33c2411a1ac137a5cfa5d2a04b4b50de3eca17bf1e234996e287130329b9a1",
+      "signedDate": "2025-05-09",
+      "part": "A",
+      "sections": [
+        "17",
+        "24"
+      ],
+      "scheduledSunset": "2027-09-01"
+    },
+    "meaning": "Part A section 17 extends the cited 1995 Act sunset; section 24 takes effect immediately. Current and scheduled September 2027 statutory variants remain separate. This extension alone does not reconstruct every original commencement or older offense-date rule.",
+    "pleaExceptionEffectiveDate": "2026-11-20",
+    "pleaTrigger": "pleas_entered_and_sentences_imposed",
+    "currentRangeWindowEndExclusive": "2027-09-01"
+  },
+  "holds": [
+    {
+      "id": "predicate_historical_and_equivalence",
+      "status": "source_and_application_review_remaining",
+      "scope": "Original commencement and intervening historical variants are not fully retained; published interpretive authorities governing foreign essential-element equivalence and multiple-prior sequencing are not supplied in this packet. These specific research gaps do not turn unknown individual facts into a blanket source hold.",
+      "owner": "NY research lane",
+      "clearsHold": false
+    },
+    {
+      "id": "predicate_jury_scope",
+      "status": "bounded_judicial_authority_no_universal_clearance",
+      "scope": "Disputed facts outside the retained tolling/prior-conviction decisions and any controlling later authority; no exhaustive subsequent-authority review claimed",
+      "owner": "NY research lane",
+      "clearsHold": false
+    }
+  ],
+  "remainingRequirements": [
+    "Official API comparison",
+    "Resolve any applicable historical, foreign-equivalence or sequencing question using the actual prior record",
+    "Apply judicial limits to the issue and forum; retain any unresolved constitutional application",
+    "Case-specific history, consent, findings and dates are application predicates, not missing-source blockers for a conditional explanation",
+    "Independent copy and Spanish/Chinese review, then product integration and behavior checks; all current publication holds remain"
+  ]
+}

@@ -125,7 +125,7 @@ describe('New York aggravated strangulation independent routes and publication l
   const p=build();if(mutation==='lost route')p.records.pop();if(mutation==='result')p.records[0].resultAlternatives=['physical_injury'];if(mutation==='burden')p.records[0].defense='No defenses';if(mutation==='hold')p.records[2].additionalDependencyHold=null;if(mutation==='publication')p.records[0].publicationStatus='ready';expect(()=>validate(p)).toThrow('candidate mismatch');
  });
  it('integrates six mappings and three new exact source identities while keeping every publication hold',async()=>{
-  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:20,recordMappings:200,heldApplications:35,uniqueStatuteKeys:132,retainedTextVersions:132,qualificationProfiles:7,publicationReady:0});
+  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:20,recordMappings:200,heldApplications:35,uniqueStatuteKeys:140,retainedTextVersions:140,qualificationProfiles:8,publicationReady:0});
   const rows=r.inventory.records.filter((x:any)=>x.packet==='new-york-aggravated-strangulation');expect(rows).toHaveLength(6);expect(rows.filter((x:any)=>x.additionalDependencyHold)).toHaveLength(2);
   expect(mappedPenalRecords(r,'121.13-A')).toHaveLength(6);expect(mappedPenalRecords(r,'121.13')).toHaveLength(2);
   const scope=scopeInventory(undefined,r);expect(scope.counts.mappedSections).toBe(30);expect(scope.sections.find((s:any)=>s.id==='121.13-A').researchMappingIds).toEqual(build().records.map((r:any)=>r.candidateId));
