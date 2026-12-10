@@ -9,7 +9,7 @@ See the [coordinated plan and forecast](../state-completion-ledger.md). This is 
 - 200 research mappings, 20 packets, 13 consequence statements and 132 unique statutory keys in this candidate; the historical JSON snapshot remains unchanged. Mappings are applications, not a count of distinct offenses.
 - The mappings touch 30 Penal Law sections in 13 articles. No article is certified complete.
 - The official hierarchy has 49 specific-offense articles, plus 15 general/sentencing and 11 Part 4 articles. Thirty-six specific-offense articles have no mapping in the collector.
-- The six new aggravated-officer mappings include two additional explicit culpability holds, outside the historical 35-row hold account.
+- The six new aggravated-officer mappings include two additional explicit culpability holds. The research collector now records all 37 holds: the unchanged 35 historical rows plus these two applications.
 - All 35 historical held rows now have some research follow-up, including the three contempt alternatives. This does not count resolved holds or the total remaining work; scope-specific limitations remain.
 - The legacy catalog's 121 identities and title/alias classifications are not substantive clearance. No reviewed replacement package is publication-ready; no current live count was checked here.
 - The historical snapshot’s partial crawl had 318 section links. The integrated PR 387 inventory supplies all 873 Penal Law section navigation identities and 134 law-directory entries, including 133 outside Penal Law. These are source/navigation inventories, not classified statewide offenses or publication clearance.
@@ -91,4 +91,4 @@ Official [Penal Law hierarchy](https://www.nysenate.gov/legislation/laws/PEN), [
 
 All research, language, product and operational states remain separate. No receipt or production change is made by this ledger.
 
-Current candidate update: the three contempt alternatives now have research follow-ups, so all 35 historical hold records have some follow-up evidence. This is not a count of resolved holds; the scope-specific application and publication limits remain. PR 390 remains a separate parent review dependency.
+Current candidate update: the three contempt alternatives now have research follow-ups, so all 35 historical hold records have some follow-up evidence. This is not a count of resolved holds; the scope-specific application and publication limits remain. The existing contempt research remains in the current baseline.

@@ -8,7 +8,7 @@ describe('withheld NY property presentation',()=>{
   const p=await build();expect(await validate(p)).toBe(true);
   expect(p.records.map((r:any)=>[r.id,r.section])).toEqual([
    ['ny-petit-larceny','155.25'],['ny-criminal-possession-of-stolen-property','165.40'],['ny-vandalism','145.00'],['ny-trespass-after-warning','140.10']]);
-  expect(p.fullStateCounts).toMatchObject({recordMappings:200,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:132,publicationReady:0});
+  expect(p.fullStateCounts).toMatchObject({recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:132,publicationReady:0});
   expect(p.records.every((r:any)=>!r.runtimeSelectable&&!r.publicationReady&&r.requiresFreshSelectionOnFutureIntegration)).toBe(true);
   expect(p.fullStateHolds).toEqual((await loadResearch()).inventory.holds);
  });

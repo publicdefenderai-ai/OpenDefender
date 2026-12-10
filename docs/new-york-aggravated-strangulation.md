@@ -32,17 +32,17 @@ The current statute and enacted Act classify §121.13-a as a **class C violent f
 
 The reused **2020 chapter 94, ACTIVE A06144B**, records June 12, 2020 signing and immediate commencement. Section 2 adds the offense, §3 extends the medical-purpose defense, and §4 adds class C violent classification. The new offense text matches the retained current statute after whitespace and enacted capitalization normalization. No earlier unpassed bill version is used. This is an identified enacted chain, not complete later-law or dependency-currentness certification.
 
-The package has **25 statutory documents: 22 reused exactly and three new official-reader acquisitions** (§121.13-a, §35.30 and Executive Law §837-t). New acquisitions preserve exact text hashes and null raw-page hashes; their direct downloads returned HTTP 403. The existing raw/download and reader-only provenance of reused sources remains unchanged. Four auxiliary authorities consist of the reused enacted Act, two new CJI reader texts and the new official opinion reader text. No raw HTML/PDF hash is fabricated from reader output.
+The package has **25 statutory documents: 22 reused exactly and three new official-reader acquisitions** (§121.13-a, §35.30 and Executive Law §837-t). New acquisitions preserve exact text hashes and null raw-page hashes; their direct downloads returned HTTP 403. The existing raw/download and reader-only provenance of reused sources remains unchanged. Four auxiliary authorities consist of the reused enacted Act, two CJI reader texts and a fresh official-opinion browser capture. The opinion retains the full serialized DOM, independently captured visible text, exact extraction bounds and their separate hashes. Browser DOM bytes are not labelled as HTTP response bytes; no raw PDF was acquired. The corrected January 17, 2024 publisher page itself contains anomalous reporter labels 14 and 17 in lower-court references. These are retained faithfully and explicitly excluded as PBA opinion pinpoints; no page numbers are invented. The newly captured text contains no AI-reader citation markers. No raw HTML/PDF hash is fabricated from reader output.
 
 The API collector now accepts a canonical uppercase suffix after a decimal section number, such as `121.13-A`, while retaining the law allowlist and exact URL and response-identity checks. Lowercase suffixes, extra path/query components and wrong response law/section identities fail. The scope inventory and source monitor keep this identity separate from `121.13`. The pending Senate-bill monitoring adapter treats the reused reader-only Act as an incomplete signing-page baseline; this packet does not manufacture missing signing HTML or authorize currentness.
 
 ## Accounting and boundaries
 
-The full candidate now has **200 research mappings, 20 research packets, 13 consequence statements, 35 original historical holds, 132 statutory keys and seven qualification profiles**. There are additionally two explicit new chokehold culpability holds on the six new records. The historical 35-hold count is not the total remaining-work count. All records remain nonselectable research, with **zero publication-ready records**.
+The full candidate now has **200 research mappings, 20 research packets, 13 consequence statements, 37 recorded holds (35 historical and two chokehold applications), 132 statutory keys and seven qualification profiles**. The two chokehold culpability holds now appear in the same collector inventory as the 35 historical holds. Their inclusion does not clear any earlier hold. All records remain nonselectable research, with **zero publication-ready records**.
 
 API comparison, instruction/judicial reconciliation, applicable chronology and consequences, exact legacy/citation reconciliation, language review and product integration remain separate prerequisites. Spanish and Chinese remain expressly untranslated English research fallback. No runtime charge catalog, receipt, importer, database or production setting changes.
 
-Preparation began December 9, 2026 Pacific. Merge the parent strangulation PR first, then retarget this stacked draft to main. Exact heads and validation results are recorded in the PR handoff.
+Preparation began December 9, 2026 Pacific. The parent strangulation research is already on main, and this draft targets main. The corrected foundation must precede dependent plea-research updates; exact heads and validation results are recorded in their handoffs.
 
 ## Reproduction
 
@@ -52,3 +52,9 @@ node scripts/data-review/new-york-scope-inventory/review.mjs --check
 node --import tsx scripts/source-monitor/ny-tx-monitor.mjs --inventory --state NY
 npx vitest run tests/new-york-*.test.ts tests/ny-tx-source-monitor.test.ts --maxWorkers 1
 ```
+
+## Acquisition timing and validation boundaries
+
+The three added statute reader texts and two instruction reader texts were recorded with one batch-capture timestamp. That timestamp is retained as `batchCapturedAt`; individual `retrievedAt` values are unknown and therefore null. This is a provenance correction, not a new source verification. Reused source objects and the reused enacted Act retain their original acquisition metadata. The inventory exposes this timing limitation instead of treating the batch timestamp as five separate successful retrievals.
+
+Whole-file integrity and semantic validators are tested separately. An unchanged control must pass the semantic validator before each targeted identity, provenance, instruction or enactment mutation. Independent whole-inventory assertions enumerate all 37 hold IDs, and exact boundary checks cover commencement and offense text without relying on a serialization mismatch.
