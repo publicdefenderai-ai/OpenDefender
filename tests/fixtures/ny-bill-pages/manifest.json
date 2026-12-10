@@ -1,0 +1,525 @@
+[
+  {
+    "file": "00.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=A02395&term=2021&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:01.976843+00:00",
+    "rawSha256": "7a34128b8a2e00469e9b56c783b18dfaaa10664f10ae230f6a27439790ad03d1",
+    "rawBytes": 838968,
+    "expectedVersions": [
+      "A2395"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "c634b7f53f2b4579cf8fb0f6ccc1e7784e44911f0223a05512be8e60e562ccc3"
+  },
+  {
+    "file": "01.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=A06011&term=2007&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:02.577442+00:00",
+    "rawSha256": "f2db293577019a7a8a1cd2f33a16b0ec5c4050ba026283a881567171057d3128",
+    "rawBytes": 19907,
+    "expectedVersions": [
+      "A6011D"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "aa6c1817bc0ada597fb2f405a8419591d79871d250f4a6a36538baea4cbe5353"
+  },
+  {
+    "file": "02.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=A06062&term=2011&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:03.195054+00:00",
+    "rawSha256": "25dad1d249a0ec34ca8c65f7b191c90430fe7e42a4ded6eeaa942475aee0995f",
+    "rawBytes": 19496,
+    "expectedVersions": [
+      "A6062A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "3b6ed28fe3d52bb4f54472586de7381d60fe8c545ac96ed250dc26eafbed414c"
+  },
+  {
+    "file": "03.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=A08351&term=2005&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:03.822528+00:00",
+    "rawSha256": "795fc2f79fdcf32cd07f3a296c4a51d857266bf8f90ca36799ccbccd3b50e4ce",
+    "rawBytes": 17190,
+    "expectedVersions": [
+      "A8351"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "0cb94c15944d36bc88dab7fc0744c84abf61b0c201dea7c3de2f25d285450fed"
+  },
+  {
+    "file": "04.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=A09186&term=2009&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:04.438105+00:00",
+    "rawSha256": "586d379d04cd3254962d9eddf4f937daea7d38e08036986760ed17777401bcb5",
+    "rawBytes": 19269,
+    "expectedVersions": [
+      "A9186B"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "0851d809357af5becc27e428ec0943a90ddcaf4295a17a9026627d0f9e2b5e27"
+  },
+  {
+    "file": "05.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=A09505D&term=2017&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:05.409296+00:00",
+    "rawSha256": "87b73493509dcbab5218ed129cefaab47862c717bc1acb2a97cdef4dc5083cf9",
+    "rawBytes": 153441,
+    "expectedVersions": [
+      "A9505D"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "20f09947975e702abf651a9be5b09d218168bbc868b80e6e0c00c9dcc25ec54d"
+  },
+  {
+    "file": "06.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=A11756&term=2001&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:06.032251+00:00",
+    "rawSha256": "f4c1318fa7f92bdbedfab57e93d42b131f2fc345830d21633ab12aa9a03f999a",
+    "rawBytes": 18449,
+    "expectedVersions": [
+      "A11756"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "f6149db4d3b3b29bb93c3c4430e20f1a8608a038a9026b0665255d7ab7baee15"
+  },
+  {
+    "file": "07.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=S02251&term=2015&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:06.681103+00:00",
+    "rawSha256": "e49c17ebdd132b02c4734c489671eb8f3bda2851f333ed4fc80fc162089386db",
+    "rawBytes": 20171,
+    "expectedVersions": [
+      "S2251A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "25637196835f12b446744e74427f9a196a67e2804f1efeb08e4fe2097e97c1b1"
+  },
+  {
+    "file": "08.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=S02812C&term=2011&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:07.735068+00:00",
+    "rawSha256": "4b3141a8ec8782d90e38c5d0ef839a94117ae8e302f04c640c5968c4e1f0dc12",
+    "rawBytes": 1003730,
+    "expectedVersions": [
+      "S2812C"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "915a96c83cde959e6ce90c5f2bcece7d7a7a1c3c20b56c16a3f8907a8372e4a2"
+  },
+  {
+    "file": "09.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=S02922&term=2023&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:08.412633+00:00",
+    "rawSha256": "2afcac520ed62100cb417254c41b6bf23e21f538ccb4202d800666ffd704a062",
+    "rawBytes": 18493,
+    "expectedVersions": [
+      "S2922"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "dde0a7e1072f82b77af1b116723804d98a8aca76b9fe7c752659227ae2018f24"
+  },
+  {
+    "file": "10.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=S03479&term=2003&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:09.078369+00:00",
+    "rawSha256": "c7ff833a59ccb97ad19606abaef4e7553778feda750962436cea088f750481ff",
+    "rawBytes": 18540,
+    "expectedVersions": [
+      "S3479A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "3927b898ee4f2aa0ce0acbeac038596ddb697067a67e901a078786b8f020145b"
+  },
+  {
+    "file": "11.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=S05012A&term=2007&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:09.721345+00:00",
+    "rawSha256": "80ceaab214b10b46fe8592afe6fc383fd06864327b120de416ba4aac18c9f984",
+    "rawBytes": 19507,
+    "expectedVersions": [
+      "S5012A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "c4f4dfdf314bf8b552b259393a10732949da14eed48fb5281e44c8aefdb96180"
+  },
+  {
+    "file": "12.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=S05455B&term=2011&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:10.371702+00:00",
+    "rawSha256": "38f183c63b7c61b651dc11980298f1eaa8b68bc6859b479e503f544f71b8d8c0",
+    "rawBytes": 21530,
+    "expectedVersions": [
+      "S5455B"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "a4c5b3898257e03a23129d267009a7a72d23055ff594c7c41925385e981279d5"
+  },
+  {
+    "file": "13.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=S07749&term=2011&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:11.342156+00:00",
+    "rawSha256": "841ba1d6573d8880ad6c1610d7756a4943cf7833a896736e63fff64d8ef63365",
+    "rawBytes": 463199,
+    "expectedVersions": [
+      "S7749"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "2bad3a2925e38f14985b50cce348e89ef46a02d03dc1fe50fec9c8402e0f8935"
+  },
+  {
+    "file": "14.html.gz",
+    "url": "https://nyassembly.gov/leg/?bn=S08238&term=1999&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:12.144214+00:00",
+    "rawSha256": "16a98ca3a0d2f130f93a7161e9835c228573f0fc93a1d3c0751a584befcfe526",
+    "rawBytes": 110625,
+    "expectedVersions": [
+      "S8238"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "5259c9292b35364cc72b7b915850dc733deaf7692dfe3b383fceaa1dc0fbf7fa"
+  },
+  {
+    "file": "15.html.gz",
+    "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08175&term=2009&Summary=Y&Actions=Y&Text=Y",
+    "retrievedAt": "2026-12-10T06:19:12.754668+00:00",
+    "rawSha256": "edcfd654b0ea5f326053f2adb7b0bea2c7257edef0e79cb3a1d4167e45c3974b",
+    "rawBytes": 15892,
+    "expectedVersions": [
+      "S8175"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "6379978ee1213e861aad0505bd024603c465445640faaaca6cce323d286969da"
+  },
+  {
+    "file": "16.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2009/a2006",
+    "retrievedAt": "2026-12-10T06:19:44.066506+00:00",
+    "rawSha256": "9e4ff3fd6f079631a574dd967daf9457d0515beea109ece422f56ef6680dcd55",
+    "rawBytes": 77977,
+    "expectedVersions": [
+      "A2006"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "bd37b6d8d6272b1c27b80ea3fa9a4e22f098ca274b01c0055ef28b778493c634"
+  },
+  {
+    "file": "17.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2009/a3103",
+    "retrievedAt": "2026-12-10T06:19:44.167704+00:00",
+    "rawSha256": "c542ec403e23d25cf19d50c2faf9779bec8c4534baa748e8305d7989b8f0bb91",
+    "rawBytes": 130449,
+    "expectedVersions": [
+      "A3103",
+      "A3103A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "fae0703648ef7c42711f6b1276f31b3b29dcd7c7d472b0264c01ff389ef21452"
+  },
+  {
+    "file": "18.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2009/A6772/amendment/A",
+    "retrievedAt": "2026-12-10T06:19:44.280509+00:00",
+    "rawSha256": "fba60ce7b31691f73a8145fc5a1c75ba46368cd6ef00280fb326ec533e77fe51",
+    "rawBytes": 93520,
+    "expectedVersions": [
+      "A6772",
+      "A6772A"
+    ],
+    "expectedStatus": "bill_text_changed",
+    "semanticSha256": "67c1ed460030f20cb6cf00cd10b3c613fdb84c1224f93e6ba96f09c5819e2a5d"
+  },
+  {
+    "file": "19.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2009/S6987/amendment/original",
+    "retrievedAt": "2026-12-10T06:19:44.433907+00:00",
+    "rawSha256": "06bc7e9958f491c426632c26534b002c0d7ba0dff5dc08523f2bdbbfa8efb151",
+    "rawBytes": 186596,
+    "expectedVersions": [
+      "S6987",
+      "S6987A"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "3606530d459f258f02a1565715c601058f08b1b4005f095fdeb75e471c107c71"
+  },
+  {
+    "file": "20.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2011/s7720",
+    "retrievedAt": "2026-12-10T06:19:44.563338+00:00",
+    "rawSha256": "2106b70e6e9cf21d7deaedfd40e1a5cc84810eb3660ded3f585f8d29c0cb18ee",
+    "rawBytes": 95850,
+    "expectedVersions": [
+      "S7720"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "519d185126324e2c8885e4dcfaca87d116adb04edf0f08a5b0c8be90eff0fff9"
+  },
+  {
+    "file": "21.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2013/2013-s122b",
+    "retrievedAt": "2026-12-10T06:19:44.686153+00:00",
+    "rawSha256": "f7437541aadcb2e3aaf11925876ca08cca68bca066a43e4e4060853bb26bd0ab",
+    "rawBytes": 181322,
+    "expectedVersions": [
+      "S122",
+      "S122A",
+      "S122B"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "0cf1c4ce1fcddb212be2cea727a04e67edf68ef6099f201799a14ba950b40981"
+  },
+  {
+    "file": "22.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2013/2013-s3965a",
+    "retrievedAt": "2026-12-10T06:19:44.806810+00:00",
+    "rawSha256": "ccf5fd6f556b6b27536cf82f24e2d13df2bd4b08d62cabf92a572c7569ae55d0",
+    "rawBytes": 182453,
+    "expectedVersions": [
+      "S3965",
+      "S3965A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "82c01258c6db46e6f471bf00466e36041ba46dc617d1c24b6c5feaf1e9dd4622"
+  },
+  {
+    "file": "23.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2013/2013-s4160a",
+    "retrievedAt": "2026-12-10T06:19:44.924396+00:00",
+    "rawSha256": "a9c9fdd65c26b9f6ae33b70b6c5e0096a5d0b6ad1ca3a68af8c6a70449161135",
+    "rawBytes": 120046,
+    "expectedVersions": [
+      "S4160",
+      "S4160A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "6a5212855515a10fb986e7f83c80a383b18d3307afc2a8e75aade7558047b8e7"
+  },
+  {
+    "file": "24.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2015/2015-a1034a",
+    "retrievedAt": "2026-12-10T06:19:45.055765+00:00",
+    "rawSha256": "35fa312e053dd11bcc7ff18f4c670958ab6cb83c9fd7e385eeba3058d24237e3",
+    "rawBytes": 114272,
+    "expectedVersions": [
+      "A1034",
+      "A1034A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "9efa8a8165c4eba39ffbf8f04fb715bba80dce9f389c5b23c633c9e88b64c77a"
+  },
+  {
+    "file": "25.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2015/2015-s2991a",
+    "retrievedAt": "2026-12-10T06:19:45.263893+00:00",
+    "rawSha256": "b84c24fe51a0b68786c51dadc079e054ce45c5f0d3f741f711a0fc77c133d36a",
+    "rawBytes": 158568,
+    "expectedVersions": [
+      "S2991",
+      "S2991A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "2641064cd67cb95fc5965429a85c1efc6e299b0767e7cfafe3b828afe09d7d37"
+  },
+  {
+    "file": "26.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2015/2015-s3343",
+    "retrievedAt": "2026-12-10T06:19:45.397250+00:00",
+    "rawSha256": "445692458eab5782a10d4920437db491a69d5346f376f983aa0b5ba976f55471",
+    "rawBytes": 96764,
+    "expectedVersions": [
+      "S3343"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "be276d9d988115861256ebbc828520db773a292ccfd75dba882c154783105034"
+  },
+  {
+    "file": "27.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2015/2015-s3913a",
+    "retrievedAt": "2026-12-10T06:19:45.523324+00:00",
+    "rawSha256": "802104fdd1efe25096f9443002fea2ab61b7fa3fc29b9848602a22c1c2b5fe51",
+    "rawBytes": 102156,
+    "expectedVersions": [
+      "S3913",
+      "S3913A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "3bb1c24dadd19e56c3ba6c6ab7f92f62215b41fb81999715399d2609d4c06ab0"
+  },
+  {
+    "file": "28.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2015/2015-s4839",
+    "retrievedAt": "2026-12-10T06:19:45.662586+00:00",
+    "rawSha256": "326799fdbaa820d380c49297f4a5398b1f1f4ae9b937666bb6c1af7104310986",
+    "rawBytes": 98202,
+    "expectedVersions": [
+      "S4839"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "7ee6ac864a421710fa33ecc77ce18e6da72986645948136a6f34208898d8761c"
+  },
+  {
+    "file": "29.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2015/S8104",
+    "retrievedAt": "2026-12-10T06:19:45.852497+00:00",
+    "rawSha256": "3156d344f45a13986183bc2b3153849378ff76585893ca3f4ac1649600fea822",
+    "rawBytes": 121217,
+    "expectedVersions": [
+      "S8104",
+      "S8104A"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "a4a8e7253ae0e02922e62256e4f76233f829ad82756f90b5f4089679d239ffcf"
+  },
+  {
+    "file": "30.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2017/S367/amendment/B",
+    "retrievedAt": "2026-12-10T06:19:46.011476+00:00",
+    "rawSha256": "77eebccafc8a911c4507b84260a396ba82341750d753a4b256c91fe33d770a3f",
+    "rawBytes": 191034,
+    "expectedVersions": [
+      "S367",
+      "S367A",
+      "S367B"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "02c557d362fdc277db10928937a127d857ddd58347331a5058139f8c41e8f60e"
+  },
+  {
+    "file": "31.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2019/A2005",
+    "retrievedAt": "2026-12-10T06:19:46.196171+00:00",
+    "rawSha256": "2b5731007eba77c01777346348374ebcf6ebe214f4d45effb8a83a3443a8dc03",
+    "rawBytes": 2360251,
+    "expectedVersions": [
+      "A2005",
+      "A2005A",
+      "A2005B",
+      "A2005C"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "f4407e3ad8a49eaa55f81fdac0dfbed2175fb900c5eb423e813e005770f3547c"
+  },
+  {
+    "file": "32.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2019/A2009",
+    "retrievedAt": "2026-12-10T06:19:46.396552+00:00",
+    "rawSha256": "5f61da4441a5a9aa5a7777d5af85ec9ba2d639ef3f9cde516ed6a96002b0aa6a",
+    "rawBytes": 3078327,
+    "expectedVersions": [
+      "A2009",
+      "A2009A",
+      "A2009B",
+      "A2009C"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "3b5827352b8a319f84f04143e60fb90d579d88adc30c78035c3f86ffc495d817"
+  },
+  {
+    "file": "33.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2019/A6144/amendment/B",
+    "retrievedAt": "2026-12-10T06:19:46.534476+00:00",
+    "rawSha256": "4cf29143c61afa7280aa04d9c4e1abc4bb3a45a8a260b69831d3ded2f224d851",
+    "rawBytes": 125082,
+    "expectedVersions": [
+      "A6144",
+      "A6144A",
+      "A6144B"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "6d6d640867171fe7b636af5ff0a44f8fae9dbb5b50335ac083eb1af1af51575d"
+  },
+  {
+    "file": "34.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2021/A10491",
+    "retrievedAt": "2026-12-10T06:19:46.641640+00:00",
+    "rawSha256": "81ced7dbda903ee87f71b5c673f4a5c6b6a58dce984883c57c6912666461c510",
+    "rawBytes": 81841,
+    "expectedVersions": [
+      "A10491"
+    ],
+    "expectedStatus": "bill_evidence_unchanged",
+    "semanticSha256": "886f3dd94c7758101af2d7784fcc8635bca7bf3261c017df6c285e010e42589b"
+  },
+  {
+    "file": "35.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2023/A8805/amendment/C",
+    "retrievedAt": "2026-12-10T06:19:46.825705+00:00",
+    "rawSha256": "869634f9a0c830f5c5e8dfd96b393fb99d4c81d4e1e420121eedb60e0e383929",
+    "rawBytes": 1510261,
+    "expectedVersions": [
+      "A8805",
+      "A8805A",
+      "A8805B",
+      "A8805C"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "bff828ad98de4588b34932e7d1f1a5c57f06d0c0e917aa72405edc8a2eab0733"
+  },
+  {
+    "file": "36.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2023/A8806/amendment/C",
+    "retrievedAt": "2026-12-10T06:19:47.076814+00:00",
+    "rawSha256": "5fe738e0bd2af476d32ab1c404a196595dd2c6e303d04b81f7451449245950d6",
+    "rawBytes": 1744320,
+    "expectedVersions": [
+      "A8806",
+      "A8806A",
+      "A8806B",
+      "A8806C"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "098a91035f866f9d5bde9527cec3233426a2dd589d5a4aa6c0030f8c8f640478"
+  },
+  {
+    "file": "37.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2023/S3161",
+    "retrievedAt": "2026-12-10T06:19:47.243504+00:00",
+    "rawSha256": "1db06f65a5126b686c8d149456b31c2e6baf282b040d1dfd9df5981ebe785dc8",
+    "rawBytes": 189137,
+    "expectedVersions": [
+      "S3161"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "862bca02780b9c4ee08bb38d035c1e9a3ae3b3b67f224d794d223a1a8fb2e2ae"
+  },
+  {
+    "file": "38.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2023/S8008",
+    "retrievedAt": "2026-12-10T06:19:47.396915+00:00",
+    "rawSha256": "90223189cfea2608951e013ded6c42183186fb3ef1deb817896a2ec7a18df825",
+    "rawBytes": 187039,
+    "expectedVersions": [
+      "S8008"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "7828683182494dff06f7d2a4107fc427e7eb6812dc6284edfe97134937b2ebe1"
+  },
+  {
+    "file": "39.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2023/S8305/amendment/C",
+    "retrievedAt": "2026-12-10T06:19:47.581082+00:00",
+    "rawSha256": "1655cd8d50c0207a886e594eac9dae7b25d90ac23e7e3c26e7f724777572416f",
+    "rawBytes": 2065041,
+    "expectedVersions": [
+      "S8305",
+      "S8305A",
+      "S8305B",
+      "S8305C"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "635dd8a29a4bb7b4ab33cfa51ad8e8e2ba2d601913b1fd0fd80173df8021b2ed"
+  },
+  {
+    "file": "40.html.gz",
+    "url": "https://www.nysenate.gov/legislation/bills/2025/S8944",
+    "retrievedAt": "2026-12-10T06:26:14.355Z",
+    "rawSha256": "c3495c69d3050bf6cd4fb79662f3b6c64752518f4ee5f5c3a4fd2a310c27d778",
+    "rawBytes": 101738,
+    "expectedVersions": [
+      "S8944"
+    ],
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "390787bb0f855e2a3cfa3ab703119f01c8ab3fa12970f685efbaffeba9519c3d",
+    "scope": "CPL_refresh_compatibility"
+  }
+]

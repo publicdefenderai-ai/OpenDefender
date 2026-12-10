@@ -8,12 +8,12 @@ export function isSenateBillPage(value) {
 }
 export function senateBillIdentity(value) {
   const url = new URL(value);
-  if (url.protocol !== 'https:' || url.hostname !== 'www.nysenate.gov' || url.search || url.hash) return null;
-  const match = /^\/legislation\/bills\/(\d{4})\/(?:\d{4}-)?([as])(0*\d+)([a-z]?)(?:\/amendment\/([a-z]))?\/?$/i.exec(url.pathname);
+  if (url.protocol !== 'https:' || url.hostname !== 'www.nysenate.gov' || url.search || url.hash || url.username || url.password || url.port) return null;
+  const match = /^\/legislation\/bills\/(\d{4})\/(?:\d{4}-)?([as])(0*\d+)([a-z]?)(?:\/amendment\/([a-z]|original))?\/?$/i.exec(url.pathname);
   if (!match || (match[4] && match[5] && match[4].toUpperCase() !== match[5].toUpperCase())) return null;
   const prefixedYear = /\/bills\/\d{4}\/(\d{4})-/.exec(url.pathname)?.[1];
   if (prefixedYear && prefixedYear !== match[1]) return null;
-  return {year:match[1], bill:match[2].toUpperCase()+Number(match[3]), amendment:(match[5]||match[4]).toUpperCase()};
+  return {year:match[1], bill:match[2].toUpperCase()+Number(match[3]), amendment:(match[5]?.toLowerCase()==='original'?'':match[5]||match[4]).toUpperCase()};
 }
 function decode(value) {
   const entities = {amp:'&',quot:'"',apos:"'",nbsp:' ',lt:'<',gt:'>',sect:'§',ndash:'–',mdash:'—',lsquo:'‘',rsquo:'’',ldquo:'“',rdquo:'”',hellip:'…'};
@@ -30,60 +30,150 @@ function decode(value) {
 export function billHtmlText(html) {
   return decode(html.replace(/<br\s*\/?\s*>/gi,'\n').replace(/<\/(?:td|th)>/gi,' ').replace(/<[^>]*>/g,'')).trim();
 }
-function header(text) {
-  if (!/^S\s+T\s+A\s+T\s+E\s+O\s+F\s+N\s+E\s+W\s+Y\s+O\s+R\s+K\b/.test(text.trim())) return null;
-  const prefix = text.slice(0,1400), number = /^\s*(\d+)(?:--([A-Z]))?\s*$/m.exec(prefix);
-  const chamber = /^[ \t]*I[ \t]+N[ \t]+S[ \t]+E[ \t]+N[ \t]+A[ \t]+T[ \t]+E[ \t]*$/m.test(prefix)?'S':/^[ \t]*I[ \t]+N[ \t]+A[ \t]+S[ \t]+S[ \t]+E[ \t]+M[ \t]+B[ \t]+L[ \t]+Y[ \t]*$/m.test(prefix)?'A':null;
-  if (!number || !chamber) throw Error('Ambiguous bill header');
-  return chamber+Number(number[1])+(number[2]??'');
+export function isAssemblyBillPage(value) {
+  const url=new URL(value);
+  return ['nyassembly.gov','www.nyassembly.gov'].includes(url.hostname)&&url.pathname==='/leg/';
 }
+export function assemblyBillIdentity(value) {
+  const url=new URL(value);
+  if(url.protocol!=='https:'||!isAssemblyBillPage(value)||url.hash||url.username||url.password||url.port)return null;
+  const allowed=new Set(['bn','term','Summary','Actions','Text','default_fld','leg_video']);
+  if([...url.searchParams.keys()].some(k=>!allowed.has(k)||url.searchParams.getAll(k).length!==1))return null;
+  if(['Summary','Actions','Text'].some(k=>url.searchParams.get(k)!=='Y'))return null;
+  if(['default_fld','leg_video'].some(k=>url.searchParams.has(k)&&url.searchParams.get(k)!==''))return null;
+  const m=/^([AS])0*(\d+)([A-Z]?)$/.exec(url.searchParams.get('bn')??''),year=url.searchParams.get('term');
+  return m&&/^\d{4}$/.test(year)?{year,bill:m[1]+Number(m[2]),amendment:m[3]}:null;
+}
+function header(text, identity) {
+  if(!/^STATEOFNEWYORK/.test(text.trim().slice(0,90).replace(/\s+/g,'')))return null;
+  const lines=text.split('\n').slice(0,15), joint=lines.find(l=>/^\s*S\.\s*\d+(?:--[A-Z])?\s+A\.\s*\d+(?:--[A-Z])?\s*$/.test(l));
+  if(joint){
+    const versions=[...joint.matchAll(/([SA])\.\s*(\d+)(?:--([A-Z]))?/g)].map(m=>m[1]+Number(m[2])+(m[3]??''));
+    const matches=versions.filter(v=>identity&&baseBill(v)===identity.bill);
+    if(matches.length!==1)throw Error('Ambiguous joint bill header');
+    return matches[0];
+  }
+  const numbers=lines.filter(l=>/^\s*\d+(?:--[A-Z])?\s*$/.test(l));
+  const chambers=lines.map(l=>l.replace(/\s/g,'')).filter(l=>['INSENATE','INASSEMBLY'].includes(l));
+  if(numbers.length!==1||chambers.length!==1)throw Error('Ambiguous bill header');
+  const m=/^\s*(\d+)(?:--([A-Z]))?\s*$/.exec(numbers[0]);
+  return (chambers[0]==='INSENATE'?'S':'A')+Number(m[1])+(m[2]??'');
+}
+const baseBill=version=>version.replace(/^([AS]\d+)[A-Z]?$/,'$1');
+const identityFor=url=>url?(senateBillIdentity(url)??assemblyBillIdentity(url)):null;
 export function retainedBillBaseline(record) {
   if (typeof record.text!=='string' || !record.contentSha256) return null;
   if (hash(record.text)!==record.contentSha256) throw Error('Retained bill text hash mismatch');
-  if (record.signatureRowHtml && record.signatureRowSha256 && hash(record.signatureRowHtml)!==record.signatureRowSha256) throw Error('Retained signing hash mismatch');
+  if (record.signatureRowHtml && (!record.signatureRowSha256 || hash(record.signatureRowHtml)!==record.signatureRowSha256)) throw Error('Retained signing hash mismatch');
   const signature = record.signatureRowHtml ? normalizeBillText(billHtmlText(record.signatureRowHtml)) : null;
-  const version = header(record.text);
-  const identity=record.sourceUrl?senateBillIdentity(record.sourceUrl):null;
-  if(version&&identity&&version!==identity.bill&&version.replace(/[A-Z]$/,'')!==identity.bill)throw Error('Retained bill identity mismatch');
+  const identity=identityFor(record.sourceUrl);
+  const version = header(record.text,identity);
+  if(version&&identity&&baseBill(version)!==identity.bill)throw Error('Retained bill identity mismatch');
   return {text:record.text,sha256:record.contentSha256,version,signature,
     complete:!!version&&!record.part&&!!signature,
     limitation:version&&!record.part&&signature?null:'Only partial text, a mixed excerpt, or no independently retained signing row; raw page hashes do not supply a semantic baseline.'};
 }
 function attribute(tag, name) {
-  const match = new RegExp(`\\b${name}\\s*=\\s*(["'])(.*?)\\1`,'i').exec(tag);
+  const match = new RegExp(`(?:^|[\\s<])${name}\\s*=\\s*(["'])(.*?)\\1`,'i').exec(tag);
   return match ? decode(match[2]) : null;
 }
-export function extractBillPage(html, sourceUrl) {
-  const identity = senateBillIdentity(sourceUrl);
-  if (!identity) throw Error('Unsupported Senate bill URL');
-  const canonicals = [...html.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attribute(t,'rel')?.toLowerCase()==='canonical');
-  if (canonicals.length!==1) throw Error('Missing or ambiguous bill canonical identity');
-  const canonical = senateBillIdentity(attribute(canonicals[0],'href'));
-  if (!canonical || canonical.year!==identity.year || canonical.bill!==identity.bill || (identity.amendment&&canonical.amendment!==identity.amendment)) throw Error('Wrong bill page identity');
-  const blocks = [...html.matchAll(/<pre\b[^>]*>([\s\S]*?)<\/pre\s*>/gi)];
-  if (!blocks.length || blocks.length!==[...html.matchAll(/<pre\b/gi)].length) throw Error('Incomplete bill text blocks');
-  const versions=[]; let active=null;
-  for (const block of blocks) {
-    const text=billHtmlText(block[1]);
-    if (!text) continue;
-    if (/^BILL\s+NUMBER\s*:/i.test(text)) { active=null;continue; }
-    const version=header(text);
-    if (version) {
-      if (version.replace(/[A-Z]$/,'')!==identity.bill && version!==identity.bill) throw Error('Wrong bill text identity');
-      if (versions.some(v=>v.version===version)) throw Error('Duplicate bill version');
-      active={version,text};versions.push(active);
-    } else {
-      const page=/^([SA])\.\s*(\d+)(?:--([A-Z]))?\s+(\d+)\b/.exec(text);
-      if (!active||!page||page[1]+Number(page[2])+(page[3]??'')!==active.version) throw Error('Unbound bill continuation');
-      active.text+='\n\n'+text;
+// Senate text containers are authoritative boundaries. Their IDs sometimes repeat the
+// active version on historical panels, so actual headers and expand IDs bind each version.
+function senateGroups(html, identity) {
+  const stack=[],groups=[],loose=[];
+  const cleaned=html.replace(/<!--[^]*?-->|<script\b[^>]*>[^]*?<\/script\s*>|<style\b[^>]*>[^]*?<\/style\s*>/gi,'');
+  let preCount=0;
+  for(const m of cleaned.matchAll(/<pre\b[^>]*>([^]*?)<\/pre\s*>|<\/?div\b[^>]*>/gi)){
+    const tag=m[0];
+    if(/^<pre\b/i.test(tag)){
+      preCount++;const text=billHtmlText(m[1]);if(!text)continue;
+      const group=stack.findLast(x=>x.kind==='text'),memo=stack.some(x=>x.kind==='memo');
+      if(memo){if(group)throw Error('Memo nested inside bill text');continue;}
+      const expand=stack.findLast(x=>x.id?.startsWith('expand-'));
+      if(group)group.blocks.push({text,expand:expand?.id});else loose.push(text);
+    }else if(/^<\//.test(tag)){if(!stack.length)throw Error('Unbalanced bill containers');stack.pop();}
+    else{
+      const id=attribute(tag,'id'),entry={id,kind:id?.startsWith('full-text-')?'text':id?.startsWith('sponsor-memo-')?'memo':null,blocks:[]};
+      if(entry.kind==='text'){
+        if(stack.some(x=>x.kind==='text'||x.kind==='memo'))throw Error('Nested bill text containers');
+        const m=/^full-text-(\d{4})-([AS]\d+)[A-Z]?$/.exec(id);
+        if(!m||m[1]!==identity.year||m[2]!==identity.bill)throw Error('Wrong bill container identity');
+        groups.push(entry);
+      }
+      stack.push(entry);
     }
   }
-  if (!versions.length) throw Error('No legislative bill text');
-  const signingRows=[...html.matchAll(/<tr\b[^>]*>[\s\S]*?<\/tr\s*>/gi)].filter(m=>/c-bill--actions-table--row/.test(m[0]))
-    .map(m=>normalizeBillText(billHtmlText(m[0]))).filter(t=>/\bsigned\s+chap\.\s*\d+/i.test(t));
-  return {identity,versions:versions.map(v=>({...v,text:normalizeBillText(v.text)})).sort((a,b)=>a.version.localeCompare(b.version)),
-    signingRows:[...new Set(signingRows)].sort()};
+  if(preCount!==[...cleaned.matchAll(/<pre\b/gi)].length||stack.length)throw Error('Incomplete bill text containers');
+  if(groups.length){if(loose.length)throw Error('Unbound bill text outside containers');return groups;}
+  // Small legacy pages may expose pre blocks directly; bind continuations explicitly.
+  let active=null,memo=false;
+  for(const text of loose){
+    if(/^BILL\s+NUMBER\s*:/i.test(text)){memo=true;active=null;continue;}
+    const version=header(text,identity);
+    if(version){active={legacy:true,blocks:[{text}]};groups.push(active);memo=false;}
+    else if(memo)throw Error('Unbound memorandum continuation');
+    else{
+      const m=/^([SA])\.\s*(\d+)(?:--([A-Z]))?\s+\d+\b/.exec(text);
+      if(!active||!m||m[1]+Number(m[2])+(m[3]??'')!==header(active.blocks[0].text,identity))throw Error('Unbound bill continuation');
+      active.blocks.push({text});
+    }
+  }
+  return groups;
 }
+function checkPrintedPageIdentities(text,version){
+  for(const line of text.split('\n')){
+    if(!/^\s*[SA]\.\s*\d+(?:--[A-Z])?\s+\d+(?:\s+[SA]\.\s*\d+(?:--[A-Z])?)?\s*$/.test(line))continue;
+    const identities=[...line.matchAll(/([SA])\.\s*(\d+)(?:--([A-Z]))?/g)].map(m=>m[1]+Number(m[2])+(m[3]??''));
+    if(!identities.includes(version))throw Error('Wrong printed bill continuation identity');
+  }
+}
+function senatePage(html,sourceUrl) {
+  const identity=senateBillIdentity(sourceUrl);
+  if(!identity)throw Error('Unsupported Senate bill URL');
+  const canonicals=[...html.matchAll(/<link\b[^>]*>/gi)].map(m=>m[0]).filter(t=>attribute(t,'rel')?.toLowerCase()==='canonical');
+  if(canonicals.length!==1)throw Error('Missing or ambiguous bill canonical identity');
+  const canonical=senateBillIdentity(attribute(canonicals[0],'href'));
+  if(!canonical||canonical.year!==identity.year||canonical.bill!==identity.bill||((identity.amendment||/\/amendment\/original\/?$/i.test(sourceUrl))&&canonical.amendment!==identity.amendment))throw Error('Wrong bill page identity');
+  const versions=[];
+  for(const group of senateGroups(html,identity)){
+    if(!group.blocks.length)throw Error('Empty bill text container');
+    const version=header(group.blocks[0].text,identity);
+    if(!version||baseBill(version)!==identity.bill||versions.some(v=>v.version===version))throw Error('Wrong or duplicate bill text identity');
+    for(const block of group.blocks.slice(1)){
+      if(header(block.text,identity))throw Error('New header inside bill continuation');
+      if(!group.legacy&&(!block.expand||block.expand!==`expand-${identity.year}-${version}`))throw Error('Unbound bill continuation');
+    }
+    for(const block of group.blocks)checkPrintedPageIdentities(block.text,version);
+    versions.push({version,text:normalizeBillText(group.blocks.map(b=>b.text).join('\n\n'))});
+  }
+  if(!versions.length||((identity.amendment||/\/amendment\/original\/?$/i.test(sourceUrl))&&!versions.some(v=>v.version===identity.bill+identity.amendment)))throw Error('Missing requested bill text');
+  const signingRows=[...html.matchAll(/<tr\b[^>]*>[^]*?<\/tr\s*>/gi)].filter(m=>/c-bill--actions-table--row/.test(m[0])).map(m=>normalizeBillText(billHtmlText(m[0]))).filter(t=>/\bsigned\s+chap\.\s*\d+/i.test(t));
+  return {identity,versions:versions.sort((a,b)=>a.version.localeCompare(b.version)),signingRows:[...new Set(signingRows)].sort()};
+}
+function assemblyPage(html,sourceUrl){
+  const identity=assemblyBillIdentity(sourceUrl);if(!identity)throw Error('Unsupported Assembly bill URL');
+  const inputs=[...html.matchAll(/<input\b[^>]*>/gi)].map(m=>m[0]);
+  const values=name=>inputs.filter(t=>attribute(t,'name')===name).map(t=>attribute(t,'value'));
+  if(values('term').length!==1||values('term')[0]!==identity.year||values('bn').length!==1)throw Error('Wrong Assembly session identity');
+  const bn=/^([AS])0*(\d+)([A-Z]?)$/.exec(values('bn')[0]??'');
+  if(!bn||bn[1]+Number(bn[2])!==identity.bill||(bn[3]&&identity.amendment&&bn[3]!==identity.amendment))throw Error('Wrong Assembly bill identity');
+  const headings=[...html.matchAll(/<h3\b[^>]*>([^]*?)<\/h3\s*>/gi)];
+  const section=name=>{const found=headings.filter(m=>attribute(m[0].slice(0,m[0].indexOf('>')+1),'id')===`jump_to_${name}`);if(found.length!==1)throw Error('Missing Assembly '+name+' section');const m=found[0];if(!new RegExp('^'+bn[1]+'0*'+Number(bn[2])+bn[3]+' '+name+':$').test(billHtmlText(m[1])))throw Error('Wrong Assembly section identity');const end=headings.find(h=>h.index>m.index)?.index??html.length;return html.slice(m.index+m[0].length,end);};
+  const body=section('Text'),stack=[],leaves=[];
+  // Assembly wraps the page-sized PRE elements in one outer PRE. Retain leaf blocks
+  // and reject unmatched tags rather than parsing the CSS or navigation as legislation.
+  for(const m of body.matchAll(/<\/?pre\b[^>]*>/gi)){
+    if(/^<\//.test(m[0])){const prior=stack.pop();if(!prior)throw Error('Unbalanced Assembly PRE');if(!prior.hasChild)leaves.push(body.slice(prior.start,m.index));else{const outside=prior.direct+body.slice(prior.cursor,m.index);if(billHtmlText(outside.replace(/<style\b[^>]*>[^]*?<\/style\s*>/gi,'')))throw Error('Unbound Assembly text between pages');}if(stack.length)stack.at(-1).cursor=m.index+m[0].length;}
+    else{if(stack.length){const parent=stack.at(-1);parent.direct+=body.slice(parent.cursor,m.index);parent.hasChild=true;}stack.push({start:m.index+m[0].length,cursor:m.index+m[0].length,direct:'',hasChild:false});}
+  }
+  if(stack.length||!leaves.length)throw Error('Incomplete Assembly bill text');
+  const text=leaves.map(b=>billHtmlText(b)).join('\n\n'),version=header(text,identity);
+  if(!version||baseBill(version)!==identity.bill||(identity.amendment&&version!==identity.bill+identity.amendment))throw Error('Wrong Assembly legislative text');
+  for(const leaf of leaves.slice(1)){const t=billHtmlText(leaf),m=/^([SA])\.\s*(\d+)(?:--([A-Z]))?\s+\d+\b/.exec(t);if(!m||![...t.split('\n')[0].matchAll(/([SA])\.\s*(\d+)(?:--([A-Z]))?/g)].some(x=>x[1]+Number(x[2])+(x[3]??'')===version))throw Error('Wrong Assembly continuation');}
+  const signingRows=[...section('Actions').matchAll(/<tr\b[^>]*>[^]*?<\/tr\s*>/gi)].map(m=>normalizeBillText(billHtmlText(m[0]))).filter(t=>/\bsigned\s+chap\.\s*\d+/i.test(t));
+  return {identity,versions:[{version,text:normalizeBillText(text)}],signingRows:[...new Set(signingRows)].sort()};
+}
+export function extractBillPage(html,sourceUrl){return isAssemblyBillPage(sourceUrl)?assemblyPage(html,sourceUrl):senatePage(html,sourceUrl);}
 export function compareBillPage(source, html) {
   const extracted=extractBillPage(html,source.url), baselines=source.billBaselines??[];
   const complete=baselines.filter(b=>b.complete), signatures=[...new Set(complete.map(b=>b.signature))];

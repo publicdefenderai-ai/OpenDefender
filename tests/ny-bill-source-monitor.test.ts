@@ -42,7 +42,7 @@ describe('NY Senate stable bill comparison',()=>{
   const earlier=bill.replaceAll('4160--A','4160').replace('not guilty','guilty');
   const text=page().replace('<pre>BILL NUMBER',`<pre>${escape(earlier)}</pre><pre>BILL NUMBER`);
   expect(compareBillPage(source(),text).status).toBe('bill_evidence_unchanged');
-  expect(compareBillPage(source(),page(earlier)).status).toBe('bill_text_changed');
+  expect(()=>compareBillPage(source(),page(earlier))).toThrow('Missing requested bill text');
  });
  it('preserves multi-page text and rejects wrong or duplicate version continuations',()=>{
   const extra='S. 4160--A 2\nSection 2. This act shall take effect immediately.';

@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {expandTexasManifest} from '../../server/data/texas-manifest-format.ts';
 import {loadResearch} from '../data-review/new-york-readiness/review.mjs';
-import {isSenateBillPage,retainedBillBaseline} from './ny-bill-compare.mjs';
+import {isSenateBillPage,isAssemblyBillPage,retainedBillBaseline} from './ny-bill-compare.mjs';
 import {parseAnchor} from '../data-review/new-york-scope-inventory/review.mjs';
 export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const hash = value => createHash('sha256').update(value).digest('hex');
@@ -66,7 +66,7 @@ export async function newYorkInventory() {
         }
         const url = v.sourceUrl ?? v.url;
         if (typeof url === 'string' && /^https?:/.test(url) && !url.includes('/legislation/laws/')) {
-          const bill=isSenateBillPage(url),baseline=bill?retainedBillBaseline(v):null;
+          const bill=isSenateBillPage(url)||isAssemblyBillPage(url),baseline=bill?retainedBillBaseline(v):null;
           auxiliary.push({id:`NY:document:${url}`,state:'NY',kind:bill?'ny-bill':'document',url,artifacts:[artifact],billBaselines:baseline?[baseline]:[],
             rawHashes:v.rawDocumentRetained === false ? [] : v.pageSha256 ? [v.pageSha256] : [], dependents:[]});
         }
