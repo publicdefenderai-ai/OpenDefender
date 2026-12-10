@@ -33,7 +33,7 @@ function BrokenPage(): never {
 
 for (const language of ["en", "es", "zh"] as const) {
   it(`recovers from a render failure without the app providers in ${language}`, async () => {
-    await i18n.init({ lng: language, resources: { en, es, zh }, initImmediate: false });
+    await i18n.init({ lng: language, resources: { en, es, zh }, initAsync: false });
     await act(() => root.render(createElement(ErrorBoundary, null, createElement(BrokenPage))));
     const copy = { en, es, zh }[language].translation.errorRecovery;
     expect(container.querySelectorAll("main")).toHaveLength(1);
