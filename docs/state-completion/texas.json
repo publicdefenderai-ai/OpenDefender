@@ -3800,12 +3800,12 @@
       "family": "Kidnapping, smuggling and trafficking",
       "scope": "Chapters20/20A remaining §§20.03–20.07,20A.02–20A.03",
       "packetEquivalentRange": [
-        2,
-        4
+        1,
+        3
       ],
-      "nextAction": "Separate ordinary kidnapping from immigration-linked applicability; Chapter51 issue does not stop unrelated supported conduct.",
+      "nextAction": "Kidnapping §§20.03–20.04 prepared as nine choices; smuggling and continuous smuggling §§20.05–20.06 prepared as twenty-nine subdivision-bound choices with kinship/cooperation conditions, disaster-area punishment and judicial limits. Remaining acquisition/review: §20.07 and §§20A.02–20A.03; Chapter51 applicability remains separate. Maintenance: retained kidnapping and smuggling opinions have substantive checks and hashes; periodic judicial-status review remains separate because the collector does not discover judicial-context packets.",
       "owner": "Texas research lane",
-      "status": "remaining_scope_review"
+      "status": "partially_prepared_remaining_scope_review"
     },
     {
       "id": "TX-04",
@@ -3911,9 +3911,37 @@
         2,
         3
       ],
-      "nextAction": "Perjury, missing-child/port reports, impersonation and identification with exact defenses.",
+      "nextAction": "Independently review the public-identity and perjury packets, then integrate in stack order. All listed TX-12 sections now have prepared subdivision-bound content; this is not legal approval, statewide completion or production authority.",
       "owner": "Texas research lane",
-      "status": "remaining_scope_review"
+      "status": "family_packets_prepared",
+      "preparedPacket": {
+        "path": "docs/texas-public-identity.md",
+        "sections": [
+          "37.081",
+          "37.082",
+          "37.11",
+          "37.12",
+          "37.14"
+        ],
+        "choices": 9,
+        "remainingSections": [],
+        "stage": "prepared_for_independent_review",
+        "publicationAuthority": false
+      },
+      "perjuryPacket": {
+        "path": "docs/texas-perjury.md",
+        "sections": [
+          "37.02",
+          "37.03",
+          "37.04",
+          "37.05",
+          "37.06",
+          "37.07"
+        ],
+        "choices": 6,
+        "stage": "prepared_for_independent_review",
+        "publicationAuthority": false
+      }
     },
     {
       "id": "TX-13",
@@ -4404,8 +4432,8 @@
   ],
   "forecast": {
     "penalPacketEquivalents": [
-      43,
-      83
+      42,
+      82
     ],
     "outsideInitialPacketEquivalents": [
       25,

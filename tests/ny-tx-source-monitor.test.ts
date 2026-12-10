@@ -83,7 +83,7 @@ describe('bounded collectors',()=>{
     expect((await observe(source,echo,{apiKey:key})).status).toBe('unavailable');expect(written).toBe(false);
     expect((await observe(source,t,{})).failure).toBe('NY_SENATE_API_KEY_missing');
   });
-  it('uses the current federal edition and invalidates rollover without rewriting retained URLs',async()=>{
+  it('uses advancing acquisition timestamps and invalidates rollover without rewriting retained URLs',async()=>{
     vi.useFakeTimers();vi.setSystemTime(new Date('2026-12-03T12:00:00Z'));
     try {
       const source=texasInventory().find(s=>s.kind==='tx-federal')!;
@@ -92,15 +92,29 @@ describe('bounded collectors',()=>{
       const baseline=source.versions[0];const heading=`§${source.section}. ${baseline.title}`;
       const body=`<html>Text contains those laws in effect through ${release}.<h3 class="section-head">${heading}</h3><div class="statutory-body-container">${baseline.text.slice(heading.length+1)}</div></html>`;
       const urls:string[]=[];let indexCalls=0;
-      const t=createTransport({wait:async()=>{},fetcher:async(url:string)=>{urls.push(url);return response(url.endsWith('download.html')?(++indexCalls===1?index:index.replaceAll('119-150','119-151')):body);}});
+      const t=createTransport({wait:async()=>{},fetcher:async(url:string)=>{urls.push(url);vi.advanceTimersByTime(1000);return response(url.endsWith('download.html')?(++indexCalls<=2?index:index.replaceAll('119-150','119-151')):body);}});
       const r:any={kind:'tx-federal',...await observe(source,t)};
       expect(r.status).toBe('publisher_metadata_changed');expect(r.current.sha256).toBe(baseline.sha256);
+      expect(indexCalls).toBe(2);expect(r.retrievedAt).toBe('2026-12-03T12:00:02.000Z');
       expect(r.observedUrl).toContain('/119-150/');expect(source.url).toContain('/119-149/');
       expect(urls.some(url=>url.includes('/119-149/'))).toBe(false);
       const prior=nextState(r);
       await recheckFederalRelease([r],t);expect(r.status).toBe('unavailable');expect(r.failure).toBe('federal_release_changed_or_recheck_failed');
       expect(nextState(r).lastSuccess).toBeNull();
       expect(nextState(r,prior).lastSuccess).toEqual(prior.lastSuccess);
+      for(const mode of ['changed','unavailable']) {
+        let checks=0;
+        const changed=createTransport({wait:async()=>{},fetcher:async(url:string)=>{
+          vi.advanceTimersByTime(1000);
+          if(!url.endsWith('download.html'))return response(body);
+          if(++checks===1)return response(index);
+          return mode==='changed'?response(index.replaceAll('119-150','119-151')):new Response('',{status:503});
+        }});
+        const failed=await observe(source,changed);
+        expect(failed.status).toBe('unavailable');
+        expect(failed.failure).toBe(mode==='changed'?'federal_release_changed_during_acquisition':'http_503');
+        expect(nextState(failed).lastSuccess).toBeNull();
+      }
     }finally{vi.useRealTimers();}
   });
   it('does not mistake repeated cross-reference headings for extra physical section anchors',async()=>{
@@ -182,4 +196,15 @@ it('associates predicate evidence with charge mappings rather than opinion IDs',
  }
  const ids=new Set(predicate.flatMap(s=>s.dependents.filter(d=>d.packet==='new-york-predicate-procedures'&&d.id).map(d=>d.id)));
  expect(ids.size).toBe(82);
+});
+
+it('keeps every retained NY hold and its publisher subdivision in source dependencies',async()=>{
+ const {loadResearch}=await import('../scripts/data-review/new-york-readiness/review.mjs');
+ const research=await loadResearch(), inventory=await buildInventory('NY');
+ const dependents=inventory.sources.flatMap(s=>s.dependents);
+ expect(research.inventory.holds).toHaveLength(37);
+ for(const hold of research.inventory.holds){
+  expect(dependents.some(d=>d.id===hold.id&&d.packet===hold.packet&&d.scope===hold.scope),hold.id).toBe(true);
+ }
+ expect(dependents.some(d=>['wright','hernandez','young','gardner'].includes(d.id))).toBe(false);
 });

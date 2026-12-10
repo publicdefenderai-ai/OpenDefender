@@ -1,3 +1,5 @@
+import { guidancePdfLabels, chinesePdfCaseValue } from "../locales/guidance-pdf";
+import zh from "../locales/zh";
 import { hasHeldTexasBaseline, TexasBaselineConfirmationError } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, NewYorkPlaceholderConfirmationError } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../locales/guidance-reader";
@@ -204,16 +206,16 @@ function getDocumentDescription(docId: string, isSpanish: boolean): string {
   return isSpanish ? labels.es.description : labels.en.description;
 }
 
-function formatSentenceLength(months: number): string {
-  if (months === 0) return 'No jail time';
-  if (months < 1) return 'Fine only';
-  if (months < 12) return `${months} months`;
-  const years = Math.floor(months / 12);
-  const remainingMonths = months % 12;
-  if (remainingMonths === 0) {
-    return years === 1 ? '1 year' : `${years} years`;
-  }
-  return `${years}y ${remainingMonths}m`;
+function chinesePriority(priority: string): string {
+  const labels: Record<string, string> = { URGENT: '紧急', CRITICAL: '关键', HIGH: '高优先级', MEDIUM: '中优先级', LOW: '低优先级' };
+  return labels[priority.toUpperCase()] ?? priority;
+}
+
+function chineseDocumentText(key: string): string {
+  const value = key.split('.').reduce<unknown>((node, part) =>
+    node && typeof node === 'object' ? (node as Record<string, unknown>)[part] : undefined,
+    zh.translation);
+  return typeof value === 'string' ? value : '';
 }
 
 /**
@@ -273,153 +275,13 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   };
 
   // Localized labels
-  const labels = isSpanish ? {
-    title: 'Hoja de Ruta del Caso',
-    generated: 'Generado',
-    privacy: 'PRIVADO: Este documento contiene su información legal personal. No lo comparta sin consultar primero con un abogado.',
-    caseInfo: 'Información de su Caso',
-    yourState: 'Su Estado',
-    processStage: 'Etapa del Proceso',
-    inJail: '¿Está Detenido?',
-    hasLawyer: '¿Tiene Abogado?',
-    charges: 'Cargos',
-    yes: 'Sí',
-    no: 'No',
-    overview: 'Resumen',
-    understandingCharges: 'Entendiendo sus Cargos',
-    chargesSubtitle: 'Esto es lo que significan estos términos legales en lenguaje sencillo.',
-    keyTerms: 'Términos legales clave que la fiscalía debe probar:',
-    chargeDisclaimer: 'Recuerde: La fiscalía debe probar cada elemento de estos cargos más allá de una duda razonable. Su abogado puede ayudar a identificar qué elementos pueden ser cuestionados basándose en la evidencia. Los rangos de sentencia anteriores son estimaciones generales y no son específicos de su estado ni de su caso. Las penas reales dependen del estatuto de su jurisdicción y de los hechos de su caso, lo cual su abogado puede confirmar.',
-    urgentTakeaways: 'Alertas Urgentes',
-    immediateActions: 'Lo Que Importa Ahora',
-    practicalSteps: 'Pasos Prácticos que Puede Realizar',
-    practicalStepsIntro: 'Pasos cotidianos que puede realizar y controlar.',
-    legalInformation: 'Información del Caso para Revisar',
-    legalInformationIntro: 'Estos son temas legales generales, no instrucciones personales. Un abogado puede explicarle cómo se aplican a su situación.',
-    importantDates: 'Fechas Importantes',
-    event: 'Evento',
-    timeframe: 'Plazo',
-    priority: 'Prioridad',
-    description: 'Descripción',
-    yourRights: 'Sus Derechos Legales',
-    nextSteps: 'Próximos Pasos Recomendados',
-    evidenceToGather: 'Evidencia a Reunir',
-    courtPrep: 'Lista de Preparación para la Corte',
-    actionsToAvoid: '! Acciones a Evitar',
-    warnings: 'Advertencias Importantes',
-    resources: 'Recursos Legales y Contactos',
-    type: 'Tipo',
-    contact: 'Contacto',
-    hours: 'Horario',
-    website: 'Sitio Web',
-    timeline: 'Cronología y Proceso del Caso',
-    status: 'Estado',
-    stage: 'Etapa',
-    practiceQA: 'Preguntas de Práctica para su Caso',
-    practiceQASubtitle: 'Preguntas que le pueden hacer y respuestas sugeridas',
-    suggestedResponse: 'Respuesta Sugerida',
-    explanation: 'Por Qué Esto Importa',
-    footer: 'Información educativa general; no es asesoría legal. Puede ser incompleta, estimada, desactualizada o generada por IA. Verifique plazos y citas.',
-    page: 'Página',
-    of: 'de',
-    na: 'N/D',
-    felonyFallback: 'Este es un cargo de delito mayor, que es un delito penal más grave. Los delitos mayores pueden llevar penas significativas incluyendo tiempo en prisión. Su abogado puede explicar los elementos específicos que la fiscalía debe probar.',
-    misdemeanorFallback: 'Este es un cargo de delito menor, que generalmente es menos grave que un delito mayor. Los delitos menores aún pueden resultar en tiempo en la cárcel, multas y antecedentes penales. Su abogado puede explicar lo que la fiscalía necesita probar.',
-    howDegreesDiffer: 'Cómo difieren los grados:',
-    example: 'Ejemplo:',
-    documentsYouNeed: 'Documentos que podría recibir',
-    documentsSubtitle: 'Estos documentos son importantes para su etapa actual del proceso legal.',
-    documentName: 'Documento',
-    documentDescription: 'Para Qué Sirve',
-    /** Shown before charge explanations flagged pendingAttorneyReview: true */
-    pendingReviewWarning: '⚠ Nota: Esta explicación aún no ha sido revisada por un abogado defensor penal autorizado. Trátela solo como un punto de partida general.',
-    /** Shown before charge explanations whose translation is machine-assisted and not yet reviewed */
-    translationDraftWarning: '⚠ Traducción provisional: Esta traducción fue generada automáticamente y aún no ha sido revisada por un profesional legal bilingüe. Verifique términos críticos con su abogado.',
-     jurisdictionCoverageWarning: '⚠ Detalle específico del estado aún no verificado: Esta es información general sobre el cargo. Pida a un abogado autorizado que confirme la regla, los plazos y las penas de su caso.',
-     chargeReselectionWarning: '⚠ Se necesita confirmar la selección del cargo: este registro histórico no coincide con un cargo de California verificable. Seleccione el cargo exacto de la lista actual o pida ayuda a un abogado.',
-  } : {
-    title: 'Your Case Roadmap',
-    generated: 'Generated',
-    privacy: 'PRIVATE: This document has your personal legal information. Don\'t share it without talking to a lawyer first.',
-    caseInfo: 'Your Case Information',
-    yourState: 'Your State',
-    processStage: 'Where You Are in the Process',
-    inJail: 'Are You in Jail',
-    hasLawyer: 'Do You Have a Lawyer',
-    charges: 'Charges',
-    yes: 'Yes',
-    no: 'No',
-    overview: 'Overview',
-    understandingCharges: 'Understanding Your Charges',
-    chargesSubtitle: "Here's what these legal terms actually mean in plain English.",
-    keyTerms: 'Key legal terms the prosecution must prove:',
-    chargeDisclaimer: 'Remember: The prosecution must prove every element of these charges beyond a reasonable doubt. Your attorney can help identify which elements may be challenged based on the evidence. The sentencing ranges above are general estimates and are not specific to your state or your case. Actual penalties depend on your jurisdiction\'s statute and the facts of your case, which your attorney can confirm.',
-    urgentTakeaways: 'Urgent Takeaways',
-    immediateActions: 'What Matters Now',
-    practicalSteps: 'Practical Steps You Can Take',
-    practicalStepsIntro: 'Everyday steps you can take and control.',
-    legalInformation: 'Case Information to Review',
-    legalInformationIntro: 'These are general legal topics, not personal instructions. A lawyer can explain how they apply to your situation.',
-    importantDates: 'Important Dates',
-    event: 'Event',
-    timeframe: 'Timeframe',
-    priority: 'Priority',
-    description: 'Description',
-    yourRights: 'Your Legal Rights',
-    nextSteps: 'Recommended Next Steps',
-    evidenceToGather: 'Evidence to Gather',
-    courtPrep: 'Court Preparation Checklist',
-    actionsToAvoid: '! Actions to Avoid',
-    warnings: 'Important Warnings',
-    resources: 'Legal Resources & Contacts',
-    type: 'Type',
-    contact: 'Contact',
-    hours: 'Hours',
-    website: 'Website',
-    timeline: 'Case Timeline & Process',
-    status: 'Status',
-    stage: 'Stage',
-    practiceQA: 'Practice Questions for Your Case',
-    practiceQASubtitle: 'Questions you may be asked and suggested responses',
-    suggestedResponse: 'Suggested Response',
-    explanation: 'Why This Matters',
-    footer: 'General educational information; not legal advice. May be incomplete, estimated, outdated, or AI-generated. Verify deadlines and citations.',
-    page: 'Page',
-    of: 'of',
-    na: 'N/A',
-    felonyFallback: 'This is a felony charge, which is a more serious criminal offense. Felonies can carry significant penalties including potential prison time. Your attorney can explain the specific elements the prosecution must prove.',
-    misdemeanorFallback: 'This is a misdemeanor charge, which is generally less serious than a felony. Misdemeanors can still result in jail time, fines, and a criminal record. Your attorney can explain what the prosecution needs to prove.',
-    howDegreesDiffer: 'How degrees differ:',
-    example: 'Example:',
-    documentsYouNeed: 'Documents you may receive',
-    documentsSubtitle: 'These documents are important for your current stage in the legal process.',
-    documentName: 'Document',
-    documentDescription: 'What It\'s For',
-    /** Shown before charge explanations flagged pendingAttorneyReview: true */
-    pendingReviewWarning: '⚠ Note: This explanation has not yet been reviewed by a licensed criminal defense attorney. Treat it as a general starting point only.',
-    /** Shown before charge explanations whose translation is machine-assisted and not yet reviewed */
-    translationDraftWarning: '⚠ Draft translation: This translation was machine-assisted and has not yet been reviewed by a bilingual legal professional. Verify critical terms with your attorney.',
-     jurisdictionCoverageWarning: '⚠ State-specific detail not yet verified: This is general charge information. Ask a licensed attorney to confirm the rule, deadlines, and penalties for your case.',
-     chargeReselectionWarning: '⚠ Charge selection needs to be confirmed: this historical record does not match a verified California charge. Choose the exact charge from the current list or ask an attorney for help.',
-  };
+  const labels = guidancePdfLabels[isChinese ? 'zh' : isSpanish ? 'es' : 'en'];
 
-  // Chinese requires separate overrides for warning strings because the labels
-  // object above only branches on Spanish vs. English.
-  const pendingReviewWarningLocalized: string = isChinese
-    ? '⚠ 注意：此说明尚未经持牌刑事辩护律师审查。请仅将其视为一般起点。'
-    : labels.pendingReviewWarning;
-  const translationDraftWarningLocalized: string = isChinese
-    ? '⚠ 暂定翻译：此翻译由机器辅助生成，尚未经双语法律专业人士审核。请与您的律师核实关键术语。'
-    : labels.translationDraftWarning;
-  const jurisdictionCoverageWarningLocalized: string = isChinese
-    ? '⚠ 州级具体信息尚未核实：这是一般性的罪名信息。请向持牌律师确认您案件适用的规则、期限和刑罚。'
-    : labels.jurisdictionCoverageWarning;
-  const chargeReselectionWarningLocalized: string = isChinese
-    ? '⚠ 需要确认所选指控：此历史记录无法与可核实的加州罪名匹配。请从当前列表中选择确切罪名，或向律师寻求帮助。'
-    : labels.chargeReselectionWarning;
-  const disclosureFooter = isChinese
-    ? '一般教育信息；并非法律建议。内容可能不完整、属于估算、已过时或由AI生成。请核实截止日期和引证。'
-    : labels.footer;
+  const pendingReviewWarningLocalized = labels.pendingReviewWarning;
+  const translationDraftWarningLocalized = labels.translationDraftWarning;
+  const jurisdictionCoverageWarningLocalized = labels.jurisdictionCoverageWarning;
+  const chargeReselectionWarningLocalized = labels.chargeReselectionWarning;
+  const disclosureFooter = labels.footer;
   const actionLabels = isChinese ? {
     practicalSteps: '您可以采取的实用步骤',
     practicalStepsIntro: '您可以自主完成和掌控的日常步骤。',
@@ -492,7 +354,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   doc.setFontSize(10);
   doc.setFont(FONT_NAME, 'normal');
   doc.setTextColor(100, 100, 100);
-  const currentDate = new Date().toLocaleDateString(isSpanish ? 'es-ES' : 'en-US', { 
+  const currentDate = new Date().toLocaleDateString(isChinese ? 'zh-CN' : isSpanish ? 'es-ES' : 'en-US', {
     year: 'numeric', 
     month: 'long', 
     day: 'numeric' 
@@ -517,9 +379,9 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   doc.setFont(FONT_NAME, 'normal');
   
   const summaryData = [
-    [labels.yourState, (caseData.jurisdiction || 'Unknown').toUpperCase()],
-    [labels.processStage, caseData.caseStage || 'Not specified'],
-    [labels.inJail, caseData.custodyStatus || 'Not specified'],
+    [labels.yourState, caseData.jurisdiction ? caseData.jurisdiction.toUpperCase() : (isChinese ? '未知' : 'Unknown')],
+    [labels.processStage, isChinese ? chinesePdfCaseValue(caseData.caseStage, 'stage') : caseData.caseStage || 'Not specified'],
+    [labels.inJail, isChinese ? chinesePdfCaseValue(caseData.custodyStatus, 'custody') : caseData.custodyStatus || 'Not specified'],
     [labels.hasLawyer, caseData.hasAttorney == null ? (isChinese ? "未提供" : isSpanish ? "Sin especificar" : "Not specified") : caseData.hasAttorney ? labels.yes : labels.no],
   ];
 
@@ -528,12 +390,12 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       summaryData.push([
         idx === 0 ? labels.charges : '',
         needsTexasChargeReselection(charge, caseData.jurisdiction) ? formatChargeName(charge.name) : charge.verifiedCitation
-          ? `${formatChargeName(charge.name)} (${charge.verifiedCitation}) - ${charge.classification.toUpperCase()}`
-          : `${formatChargeName(charge.name)} - ${charge.classification.toUpperCase()}`
+          ? `${formatChargeName(charge.name)} (${charge.verifiedCitation}) - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`
+          : `${formatChargeName(charge.name)} - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`
       ]);
     });
   } else {
-    summaryData.push([labels.charges, caseData.charges || 'Not specified']);
+    summaryData.push([labels.charges, caseData.charges || (isChinese ? '未提供' : 'Not specified')]);
   }
 
   autoTable(doc, {
@@ -636,7 +498,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       else if (urgency === 'HIGH') doc.setTextColor(180, 100, 0);
       else doc.setTextColor(80, 80, 80);
       // Keep the marker encodable by both the built-in Latin and embedded CJK fonts.
-      doc.text(`> ${urgency}`, margin + 5, yPosition);
+      doc.text(`> ${isChinese ? chinesePriority(urgency) : urgency}`, margin + 5, yPosition);
       yPosition += 5;
       // Action text — markdown stripped so **bold** never appears raw
       doc.setFontSize(10);
@@ -719,11 +581,13 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       doc.setFontSize(9);
       doc.setFont(FONT_NAME, 'bold');
       doc.setTextColor(180, 100, 0);
-      const estimateLabel = isSpanish ? '⚠ Nota sobre plazos estimados' : '⚠ Note on estimated timeframes';
+      const estimateLabel = isChinese ? '估算时间范围说明' : isSpanish ? '⚠ Nota sobre plazos estimados' : '⚠ Note on estimated timeframes';
       doc.text(estimateLabel, margin, yPosition);
       yPosition += 5;
       doc.setFont(FONT_NAME, 'normal');
-      const estimateNotice = isSpanish
+      const estimateNotice = isChinese
+        ? '这些时间范围属于一般估算，您所在州的确切期限可能不同。请查看法庭文件或所在州法院网站，核实您案件的实际日期。'
+        : isSpanish
         ? 'Estos plazos son estimados generales: los plazos exactos de su estado pueden variar. Verifique con sus documentos del tribunal o el sitio web del tribunal de su estado las fechas reales de su caso.'
         : "These timeframes are general estimates: your state's exact deadlines may differ. Check your court paperwork or your state court's website for the actual dates in your case.";
       yPosition = addText(estimateNotice, margin, yPosition);
@@ -734,7 +598,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     const deadlineData = safe.deadlines.map(deadline => [
        pdfText(deadline.event),
        deadline.isEstimate ? `~${pdfText(deadline.timeframe)}` : pdfText(deadline.timeframe),
-      deadline.priority.toUpperCase(),
+      isChinese ? chinesePriority(deadline.priority) : deadline.priority.toUpperCase(),
        pdfText(deadline.description)
     ]);
 
@@ -852,7 +716,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
         yPosition = addText(notice[isChinese ? "zh" : isSpanish ? "es" : "en"], margin, yPosition + 6) + 6;
         return;
       }
-      const chargeHeader = `${formatChargeName(charge.name)} - ${charge.classification.toUpperCase()}`;
+      const chargeHeader = `${formatChargeName(charge.name)} - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`;
       doc.text(chargeHeader, margin, yPosition);
       yPosition += 8;
 
@@ -1052,8 +916,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 8;
 
     const documentData = legalDocuments.map(legalDoc => [
-      getDocumentTitle(legalDoc.id, isSpanish),
-      getDocumentDescription(legalDoc.id, isSpanish)
+      isChinese ? chineseDocumentText(legalDoc.titleKey) : getDocumentTitle(legalDoc.id, isSpanish),
+      isChinese ? chineseDocumentText(legalDoc.descriptionKey) : getDocumentDescription(legalDoc.id, isSpanish)
     ]);
 
     autoTable(doc, {
@@ -1146,7 +1010,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(200, 100, 0);
-    doc.text(`${labels.warnings} & ${actionLabels.courtTitle}`, margin, yPosition);
+    doc.text(`${labels.warnings}${isChinese ? "与" : " & "}${actionLabels.courtTitle}`, margin, yPosition);
     yPosition += 8;
     doc.setFontSize(10);
     doc.setFont(FONT_NAME, 'normal');
@@ -1219,8 +1083,9 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       supervision_revocation: 'Probatoria / Libertad Condicional',
       other: 'Otra Consecuencia',
     };
+    const categoryLabelsZh: Record<string, string> = { drivers_license: '驾驶执照', immigration: '移民身份', housing: '住房', employment: '就业与职业许可', custody: '子女监护权', benefits: '公共福利', firearms: '枪支相关权利', registry: '性犯罪者登记', supervision_revocation: '缓刑／假释', other: '其他后果' };
     const catLabel = (cat: string) =>
-      isSpanish
+      isChinese ? (categoryLabelsZh[cat] || cat) : isSpanish
         ? (categoryLabelsEs[cat] || cat)
         : (categoryLabels[cat] || cat);
 
@@ -1229,7 +1094,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(180, 90, 0);
     doc.text(
-      isSpanish ? 'Más Allá de la Sentencia: Qué Más Puede Estar en Riesgo' : 'Beyond the Sentence: What Else May Be at Risk',
+      isChinese ? '刑罚之外：其他可能受到影响的事项' : isSpanish ? 'Más Allá de la Sentencia: Qué Más Puede Estar en Riesgo' : 'Beyond the Sentence: What Else May Be at Risk',
       margin, yPosition
     );
     yPosition += 6;
@@ -1238,7 +1103,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     doc.setFont(FONT_NAME, isChinese ? 'normal' : 'italic');
     doc.setTextColor(100, 100, 100);
     yPosition = addText(
-      isSpanish
+      isChinese ? '时间和具体情况很重要。认罪前，请与律师讨论可能产生的影响。' : isSpanish
         ? 'El momento y las circunstancias importan. Consulte estos posibles efectos con su abogado antes de declararse culpable.'
         : 'Timing and circumstances matter. Discuss possible effects with counsel before a plea.',
       margin, yPosition
@@ -1255,10 +1120,10 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     autoTable(doc, {
       startY: yPosition,
       head: [[
-        isSpanish ? 'Área' : 'Area',
-        isSpanish ? 'Consecuencia' : 'Consequence',
-        isSpanish ? 'Cuándo' : 'When',
-        isSpanish ? 'Acción a Tomar' : 'Action to Take',
+        isChinese ? '领域' : isSpanish ? 'Área' : 'Area',
+        isChinese ? '后果' : isSpanish ? 'Consecuencia' : 'Consequence',
+        isChinese ? '何时' : isSpanish ? 'Cuándo' : 'When',
+        isChinese ? '可采取的行动' : isSpanish ? 'Acción a Tomar' : 'Action to Take',
       ]],
       body: collateralData,
       theme: 'striped',
@@ -1278,7 +1143,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     doc.setFont(FONT_NAME, isChinese ? 'normal' : 'italic');
     doc.setTextColor(120, 120, 120);
     yPosition = addText(
-      isSpanish
+      isChinese ? '这些风险因州和指控而异。请与您的律师核实。' : isSpanish
         ? 'Estos riesgos varían por estado y cargo. Verifique con su abogado.'
         : 'These risks vary by state and charge. Verify with your attorney.',
       margin, yPosition
@@ -1341,7 +1206,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(180, 140, 0);
-    doc.text(isSpanish ? 'Áreas de Incertidumbre' : 'Areas of Uncertainty', margin, yPosition);
+    doc.text(isChinese ? '尚不确定的事项' : isSpanish ? 'Áreas de Incertidumbre' : 'Areas of Uncertainty', margin, yPosition);
     yPosition += 8;
 
     doc.setFontSize(10);
@@ -1366,7 +1231,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     doc.setFont(FONT_NAME, isChinese ? 'normal' : 'italic');
     doc.setTextColor(120, 120, 120);
     yPosition = addText(
-      isSpanish
+      isChinese ? '这些事项尚未针对您的具体管辖区得到确认。在依赖这些信息之前，请向持牌律师核实。' : isSpanish
         ? 'Estas áreas no pudieron confirmarse para su jurisdicción específica. Verifique con un abogado antes de actuar.'
         : 'These areas could not be confirmed for your specific jurisdiction. Verify with a licensed attorney before relying on them.',
       margin, yPosition
@@ -1453,7 +1318,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       dataSourcesUrl
     );
     doc.text(
-      `${labels.page} ${i} ${labels.of} ${pageCount}`,
+      isChinese ? `第 ${i} 页，共 ${pageCount} 页` : `${labels.page} ${i} ${labels.of} ${pageCount}`,
       pageWidth - margin,
       doc.internal.pageSize.getHeight() - 8,
       { align: 'right' }
