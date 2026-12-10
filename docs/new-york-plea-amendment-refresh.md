@@ -20,7 +20,7 @@ The historical source objects and retrieval times remain in `scripts/data-review
 
 ## Three additions and independent applicability
 
-- CPL §220.10(5)(i): court permission, consent of the people and the specified interest-of-justice finding may permit a plea notwithstanding paragraphs (a), (b), (c), (d), (f) and (h). Paragraph (e) is not added to that list.
+- CPL §220.10(5)(i): court permission, consent of the people and the specified interest-of-justice finding may permit a plea notwithstanding paragraphs (a), (b), (c), (d), (f) and (h). Paragraphs (e), (g) and (g-1) are not added to that list.
 - CPL §220.30(3)(b)(x): the analogous multiple-indictment exception lists (i), (ii), (iii), (iv), (v), (vi), (vii) and (ix), not (viii).
 - CPL §220.10(5)(j)(i)-(iv): a conditional sentencing provision covers the enumerated second-felony, second-felony-drug, second-violent and persistent-violent statuses. It preserves the consent/findings requirements, the people's choice about predicate adjudication, conditional withdrawal before sentence, the conviction's predicate significance for other purposes and the recorded-factor limitation. It does not grant automatic first-offender sentencing or clear nonviolent persistent-offender §70.10 treatment.
 
@@ -42,3 +42,5 @@ npx vitest run tests/new-york-plea-amendment.test.ts --maxWorkers=1
 The tests independently check the exact packet/grade denominator, statutory override lists, B/C/D applicability, commencement trigger, consent/withdrawal limits, preserved source and record cores, current-versus-historical version accounting, raw-PDF identity and rejection of altered source provenance.
 
 The preservation check is derived from the unchanged historical base named in `baseline.json`. It retains each record and every unrelated binding, including order, role and metadata. Only the two refreshed CPL payloads and the added plea qualification are excluded from that unchanged comparison; separate assertions require the exact current CPL hashes, full bounds and any retained text. Independent mutations of offense/sentencing bindings, CPL roles and duplicate bindings are rejected.
+
+Split-date applications, with a plea before November 20, 2026 and sentencing on or after that date, remain separately flagged rather than treated as cleared by this packet.
