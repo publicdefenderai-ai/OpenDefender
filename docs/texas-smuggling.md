@@ -32,7 +32,7 @@ The source monitor discovers the statutory documents and enrolled Acts. Judicial
 
 ## Candidate integration
 
-The packet preserves all 1,198 base records and all existing compact content objects. Offline totals are 1,227 configured records, 1,137 eligible IDs, 485 source identities and 14,302 physical bindings. Exactly twenty-nine records, two source identities and 395 bindings are added. All ninety existing holds remain. Each charge/source/role binding is unique even when several statutory subdivisions share that source.
+The packet preserves all 1,198 base records and all existing compact content objects. Offline totals are 1,227 configured records, 1,137 eligible IDs, 485 source identities and 14,304 physical bindings. Exactly twenty-nine records, two source identities and 395 bindings are added. All ninety existing holds remain. Each charge/source/role binding is unique even when several statutory subdivisions share that source.
 
 Saved guidance requires exact reviewed identities for §§20.05–20.06. Spanish and Chinese use marked untranslated English fallback. Independent tests cover every route and grade, defense/reduction exclusions, different continuous minima, evidence tampering, historical prefixes, exact seed totals, conditional consequences and public output.
 
