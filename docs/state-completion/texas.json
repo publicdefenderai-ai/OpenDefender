@@ -3800,10 +3800,10 @@
       "family": "Kidnapping, smuggling and trafficking",
       "scope": "Chapters20/20A remaining §§20.03–20.07,20A.02–20A.03",
       "packetEquivalentRange": [
-        2,
-        4
+        1,
+        3
       ],
-      "nextAction": "Kidnapping §§20.03–20.04 prepared as nine subdivision-bound choices, including sexual/injury distinctions and safe-release punishment. Remaining acquisition/review: §§20.05–20.07 and 20A.02–20A.03; Chapter51 applicability remains separate and does not hold supported kidnapping conduct. Maintenance: the six retained kidnapping opinions were reviewed; periodic judicial-status review remains separate because the current collector does not discover judicial-context packets.",
+      "nextAction": "Kidnapping §§20.03–20.04 prepared as nine choices; smuggling and continuous smuggling §§20.05–20.06 prepared as twenty-nine subdivision-bound choices with kinship/cooperation conditions, disaster-area punishment and judicial limits. Remaining acquisition/review: §20.07 and §§20A.02–20A.03; Chapter51 applicability remains separate. Maintenance: retained kidnapping and smuggling opinions have substantive checks and hashes; periodic judicial-status review remains separate because the collector does not discover judicial-context packets.",
       "owner": "Texas research lane",
       "status": "partially_prepared_remaining_scope_review"
     },

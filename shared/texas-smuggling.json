@@ -1,0 +1,2720 @@
+[
+  {
+    "id": "tx-pc-20-05-conceal-ordinary",
+    "name": "Smuggling: transport to conceal, ordinary",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(A)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(A); (b)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to conceal that individual from a peace officer or special investigator. The individual need not have a particular nationality or immigration status, and a border crossing is not an element. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. Gutierrez’s 2025 en banc opinion rejected federal preemption as applied to its transport-concealment facts; it did not decide every smuggling application.",
+    "penalty": "Third-degree felony: a ten-year prison term, subject to the specific reductions below, and a possible fine up to $10,000 under §12.34.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. For an offense punishable as a third-degree felony, §20.05(b-1) reduces the minimum to five years only when the prosecutor certifies significant cooperation to the court in writing and describes it at punishment or when entering a plea agreement. The resulting ordinary range is five to ten years. The certification is sealed and confidential, with access for the prosecutor’s office, defense attorney and court. Cooperation alone is not a guaranteed reduction. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. The ordinary branch assumes none of §20.05(b)(1) or (b)(2)’s higher-grade conditions is established.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-conceal-danger",
+    "name": "Smuggling: transport to conceal, substantial danger",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(A)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(A); (b)(1)(A)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to conceal that individual from a peace officer or special investigator. The individual need not have a particular nationality or immigration status, and a border crossing is not an element. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. Gutierrez’s 2025 en banc opinion rejected federal preemption as applied to its transport-concealment facts; it did not decide every smuggling application. The manner of commission creates a substantial likelihood that the smuggled individual will suffer serious bodily injury or death; actual injury is not required for this branch.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(A), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-conceal-child",
+    "name": "Smuggling: transport to conceal, child younger than 18",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(A)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(A); (b)(1)(B)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to conceal that individual from a peace officer or special investigator. The individual need not have a particular nationality or immigration status, and a border crossing is not an element. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. Gutierrez’s 2025 en banc opinion rejected federal preemption as applied to its transport-concealment facts; it did not decide every smuggling application. The smuggled individual is younger than eighteen at the time of the offense.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(B), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-conceal-benefit",
+    "name": "Smuggling: transport to conceal, intent to obtain financial benefit",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(A)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(A); (b)(1)(C)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to conceal that individual from a peace officer or special investigator. The individual need not have a particular nationality or immigration status, and a border crossing is not an element. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. Gutierrez’s 2025 en banc opinion rejected federal preemption as applied to its transport-concealment facts; it did not decide every smuggling application. The offense is committed with intent to obtain a pecuniary benefit; actual receipt is not required by this branch.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(C), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-conceal-firearm",
+    "name": "Smuggling: transport to conceal, knowing firearm possession",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(A)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(A); (b)(1)(D)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to conceal that individual from a peace officer or special investigator. The individual need not have a particular nationality or immigration status, and a border crossing is not an element. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. Gutierrez’s 2025 en banc opinion rejected federal preemption as applied to its transport-concealment facts; it did not decide every smuggling application. During commission the actor, another party to the offense, or an individual assisted, guided or directed by the actor knowingly possesses a firearm. Section 46.01(3) supplies the firearm definition, including its antique/curio exclusions; mere association with a firearm is insufficient.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(D), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8); (7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-conceal-sexual",
+    "name": "Smuggling: transport to conceal, resulting sexual assault",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(A)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(A); (b)(2)(A)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to conceal that individual from a peace officer or special investigator. The individual need not have a particular nationality or immigration status, and a border crossing is not an element. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. Gutierrez’s 2025 en banc opinion rejected federal preemption as applied to its transport-concealment facts; it did not decide every smuggling application. It is shown at trial that, as a direct result of the offense, the smuggled individual became a victim of sexual assault under §22.011 or aggravated sexual assault under §22.021. Those statutory offenses, not merely a descriptive allegation, supply this condition.",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(2)(A), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-conceal-injury-death",
+    "name": "Smuggling: transport to conceal, serious injury or death",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(A)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(A); (b)(2)(B)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to conceal that individual from a peace officer or special investigator. The individual need not have a particular nationality or immigration status, and a border crossing is not an element. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. Gutierrez’s 2025 en banc opinion rejected federal preemption as applied to its transport-concealment facts; it did not decide every smuggling application. The smuggled individual suffered serious bodily injury or death. Serious bodily injury has the substantial-risk-of-death, permanent-disfigurement or protracted-loss/impairment meaning in §1.07(a)(46).",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(2)(B), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-harbor-ordinary",
+    "name": "Smuggling: concealment or harboring, ordinary",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(2)",
+    "citation": "Tex. Penal Code §20.05(a)(2); (b)",
+    "conduct": "Knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. The federal-law violation and the prohibited conduct must be established; nationality, immigration status or mere provision of food or shelter alone does not establish this offense. In State v. Annunciation House (2025), the Texas Supreme Court required knowing efforts to thwart detection and distinguished ordinary assistance with the essentials of life. It allowed the civil quo warranto case to be filed, without deciding whether the allegations were true or resolving every factual, constitutional or religious-freedom defense.",
+    "penalty": "Third-degree felony: a ten-year prison term, subject to the specific reductions below, and a possible fine up to $10,000 under §12.34.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. For an offense punishable as a third-degree felony, §20.05(b-1) reduces the minimum to five years only when the prosecutor certifies significant cooperation to the court in writing and describes it at punishment or when entering a plea agreement. The resulting ordinary range is five to ten years. The certification is sealed and confidential, with access for the prosecutor’s office, defense attorney and court. Cooperation alone is not a guaranteed reduction. Section 3.03(d) permits consecutive sentences between the harboring offense and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. The ordinary branch assumes none of §20.05(b)(1) or (b)(2)’s higher-grade conditions is established.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-harbor-danger",
+    "name": "Smuggling: concealment or harboring, substantial danger",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(2)",
+    "citation": "Tex. Penal Code §20.05(a)(2); (b)(1)(A)",
+    "conduct": "Knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. The federal-law violation and the prohibited conduct must be established; nationality, immigration status or mere provision of food or shelter alone does not establish this offense. In State v. Annunciation House (2025), the Texas Supreme Court required knowing efforts to thwart detection and distinguished ordinary assistance with the essentials of life. It allowed the civil quo warranto case to be filed, without deciding whether the allegations were true or resolving every factual, constitutional or religious-freedom defense. The manner of commission creates a substantial likelihood that the smuggled individual will suffer serious bodily injury or death; actual injury is not required for this branch.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Section 3.03(d) permits consecutive sentences between the harboring offense and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(A), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-harbor-child",
+    "name": "Smuggling: concealment or harboring, child younger than 18",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(2)",
+    "citation": "Tex. Penal Code §20.05(a)(2); (b)(1)(B)",
+    "conduct": "Knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. The federal-law violation and the prohibited conduct must be established; nationality, immigration status or mere provision of food or shelter alone does not establish this offense. In State v. Annunciation House (2025), the Texas Supreme Court required knowing efforts to thwart detection and distinguished ordinary assistance with the essentials of life. It allowed the civil quo warranto case to be filed, without deciding whether the allegations were true or resolving every factual, constitutional or religious-freedom defense. The smuggled individual is younger than eighteen at the time of the offense.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Section 3.03(d) permits consecutive sentences between the harboring offense and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(B), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-harbor-benefit",
+    "name": "Smuggling: concealment or harboring, intent to obtain financial benefit",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(2)",
+    "citation": "Tex. Penal Code §20.05(a)(2); (b)(1)(C)",
+    "conduct": "Knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. The federal-law violation and the prohibited conduct must be established; nationality, immigration status or mere provision of food or shelter alone does not establish this offense. In State v. Annunciation House (2025), the Texas Supreme Court required knowing efforts to thwart detection and distinguished ordinary assistance with the essentials of life. It allowed the civil quo warranto case to be filed, without deciding whether the allegations were true or resolving every factual, constitutional or religious-freedom defense. The offense is committed with intent to obtain a pecuniary benefit; actual receipt is not required by this branch.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Section 3.03(d) permits consecutive sentences between the harboring offense and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(C), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-harbor-firearm",
+    "name": "Smuggling: concealment or harboring, knowing firearm possession",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(2)",
+    "citation": "Tex. Penal Code §20.05(a)(2); (b)(1)(D)",
+    "conduct": "Knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. The federal-law violation and the prohibited conduct must be established; nationality, immigration status or mere provision of food or shelter alone does not establish this offense. In State v. Annunciation House (2025), the Texas Supreme Court required knowing efforts to thwart detection and distinguished ordinary assistance with the essentials of life. It allowed the civil quo warranto case to be filed, without deciding whether the allegations were true or resolving every factual, constitutional or religious-freedom defense. During commission the actor, another party to the offense, or an individual assisted, guided or directed by the actor knowingly possesses a firearm. Section 46.01(3) supplies the firearm definition, including its antique/curio exclusions; mere association with a firearm is insufficient.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Section 3.03(d) permits consecutive sentences between the harboring offense and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(D), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8); (7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-harbor-sexual",
+    "name": "Smuggling: concealment or harboring, resulting sexual assault",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(2)",
+    "citation": "Tex. Penal Code §20.05(a)(2); (b)(2)(A)",
+    "conduct": "Knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. The federal-law violation and the prohibited conduct must be established; nationality, immigration status or mere provision of food or shelter alone does not establish this offense. In State v. Annunciation House (2025), the Texas Supreme Court required knowing efforts to thwart detection and distinguished ordinary assistance with the essentials of life. It allowed the civil quo warranto case to be filed, without deciding whether the allegations were true or resolving every factual, constitutional or religious-freedom defense. It is shown at trial that, as a direct result of the offense, the smuggled individual became a victim of sexual assault under §22.011 or aggravated sexual assault under §22.021. Those statutory offenses, not merely a descriptive allegation, supply this condition.",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Section 3.03(d) permits consecutive sentences between the harboring offense and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(2)(A), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-harbor-injury-death",
+    "name": "Smuggling: concealment or harboring, serious injury or death",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(2)",
+    "citation": "Tex. Penal Code §20.05(a)(2); (b)(2)(B)",
+    "conduct": "Knowingly encouraging or inducing a person to enter or remain in this country in violation of federal law by concealing, harboring or shielding that person from detection. The federal-law violation and the prohibited conduct must be established; nationality, immigration status or mere provision of food or shelter alone does not establish this offense. In State v. Annunciation House (2025), the Texas Supreme Court required knowing efforts to thwart detection and distinguished ordinary assistance with the essentials of life. It allowed the civil quo warranto case to be filed, without deciding whether the allegations were true or resolving every factual, constitutional or religious-freedom defense. The smuggled individual suffered serious bodily injury or death. Serious bodily injury has the substantial-risk-of-death, permanent-disfigurement or protracted-loss/impairment meaning in §1.07(a)(46).",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Section 3.03(d) permits consecutive sentences between the harboring offense and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(2)(B), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-land-ordinary",
+    "name": "Smuggling: agricultural-land assistance, ordinary",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(3)",
+    "citation": "Tex. Penal Code §20.05(a)(3); (b)",
+    "conduct": "Knowingly assisting, guiding or directing two or more individuals to enter or remain on agricultural land without the owner’s effective consent. Agricultural land means Texas land suitable for the plant, forestry or farm/ranch-animal uses listed in Civil Practice and Remedies Code §75.001(1); current cultivation is not required by that definition. Effective consent includes legally authorized consent and excludes the circumstances listed in §1.07(a)(19), including force, threat, fraud, known lack of authority or known inability to make reasonable decisions. A single assisted individual does not satisfy this conduct branch.",
+    "penalty": "Third-degree felony: a ten-year prison term, subject to the specific reductions below, and a possible fine up to $10,000 under §12.34.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. For an offense punishable as a third-degree felony, §20.05(b-1) reduces the minimum to five years only when the prosecutor certifies significant cooperation to the court in writing and describes it at punishment or when entering a plea agreement. The resulting ordinary range is five to ten years. The certification is sealed and confidential, with access for the prosecutor’s office, defense attorney and court. Cooperation alone is not a guaranteed reduction. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. The ordinary branch assumes none of §20.05(b)(1) or (b)(2)’s higher-grade conditions is established.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(6),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-land-danger",
+    "name": "Smuggling: agricultural-land assistance, substantial danger",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(3)",
+    "citation": "Tex. Penal Code §20.05(a)(3); (b)(1)(A)",
+    "conduct": "Knowingly assisting, guiding or directing two or more individuals to enter or remain on agricultural land without the owner’s effective consent. Agricultural land means Texas land suitable for the plant, forestry or farm/ranch-animal uses listed in Civil Practice and Remedies Code §75.001(1); current cultivation is not required by that definition. Effective consent includes legally authorized consent and excludes the circumstances listed in §1.07(a)(19), including force, threat, fraud, known lack of authority or known inability to make reasonable decisions. A single assisted individual does not satisfy this conduct branch. The manner of commission creates a substantial likelihood that the smuggled individual will suffer serious bodily injury or death; actual injury is not required for this branch.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(A), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(6),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-land-child",
+    "name": "Smuggling: agricultural-land assistance, child younger than 18",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(3)",
+    "citation": "Tex. Penal Code §20.05(a)(3); (b)(1)(B)",
+    "conduct": "Knowingly assisting, guiding or directing two or more individuals to enter or remain on agricultural land without the owner’s effective consent. Agricultural land means Texas land suitable for the plant, forestry or farm/ranch-animal uses listed in Civil Practice and Remedies Code §75.001(1); current cultivation is not required by that definition. Effective consent includes legally authorized consent and excludes the circumstances listed in §1.07(a)(19), including force, threat, fraud, known lack of authority or known inability to make reasonable decisions. A single assisted individual does not satisfy this conduct branch. The smuggled individual is younger than eighteen at the time of the offense.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(B), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(6),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-land-benefit",
+    "name": "Smuggling: agricultural-land assistance, intent to obtain financial benefit",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(3)",
+    "citation": "Tex. Penal Code §20.05(a)(3); (b)(1)(C)",
+    "conduct": "Knowingly assisting, guiding or directing two or more individuals to enter or remain on agricultural land without the owner’s effective consent. Agricultural land means Texas land suitable for the plant, forestry or farm/ranch-animal uses listed in Civil Practice and Remedies Code §75.001(1); current cultivation is not required by that definition. Effective consent includes legally authorized consent and excludes the circumstances listed in §1.07(a)(19), including force, threat, fraud, known lack of authority or known inability to make reasonable decisions. A single assisted individual does not satisfy this conduct branch. The offense is committed with intent to obtain a pecuniary benefit; actual receipt is not required by this branch.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(C), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(6),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-land-firearm",
+    "name": "Smuggling: agricultural-land assistance, knowing firearm possession",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(3)",
+    "citation": "Tex. Penal Code §20.05(a)(3); (b)(1)(D)",
+    "conduct": "Knowingly assisting, guiding or directing two or more individuals to enter or remain on agricultural land without the owner’s effective consent. Agricultural land means Texas land suitable for the plant, forestry or farm/ranch-animal uses listed in Civil Practice and Remedies Code §75.001(1); current cultivation is not required by that definition. Effective consent includes legally authorized consent and excludes the circumstances listed in §1.07(a)(19), including force, threat, fraud, known lack of authority or known inability to make reasonable decisions. A single assisted individual does not satisfy this conduct branch. During commission the actor, another party to the offense, or an individual assisted, guided or directed by the actor knowingly possesses a firearm. Section 46.01(3) supplies the firearm definition, including its antique/curio exclusions; mere association with a firearm is insufficient.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(D), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(6),(8); (7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-land-sexual",
+    "name": "Smuggling: agricultural-land assistance, resulting sexual assault",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(3)",
+    "citation": "Tex. Penal Code §20.05(a)(3); (b)(2)(A)",
+    "conduct": "Knowingly assisting, guiding or directing two or more individuals to enter or remain on agricultural land without the owner’s effective consent. Agricultural land means Texas land suitable for the plant, forestry or farm/ranch-animal uses listed in Civil Practice and Remedies Code §75.001(1); current cultivation is not required by that definition. Effective consent includes legally authorized consent and excludes the circumstances listed in §1.07(a)(19), including force, threat, fraud, known lack of authority or known inability to make reasonable decisions. A single assisted individual does not satisfy this conduct branch. It is shown at trial that, as a direct result of the offense, the smuggled individual became a victim of sexual assault under §22.011 or aggravated sexual assault under §22.021. Those statutory offenses, not merely a descriptive allegation, supply this condition.",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(2)(A), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(6),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-land-injury-death",
+    "name": "Smuggling: agricultural-land assistance, serious injury or death",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(3)",
+    "citation": "Tex. Penal Code §20.05(a)(3); (b)(2)(B)",
+    "conduct": "Knowingly assisting, guiding or directing two or more individuals to enter or remain on agricultural land without the owner’s effective consent. Agricultural land means Texas land suitable for the plant, forestry or farm/ranch-animal uses listed in Civil Practice and Remedies Code §75.001(1); current cultivation is not required by that definition. Effective consent includes legally authorized consent and excludes the circumstances listed in §1.07(a)(19), including force, threat, fraud, known lack of authority or known inability to make reasonable decisions. A single assisted individual does not satisfy this conduct branch. The smuggled individual suffered serious bodily injury or death. Serious bodily injury has the substantial-risk-of-death, permanent-disfigurement or protracted-loss/impairment meaning in §1.07(a)(46).",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(2)(B), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(6),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-flight-flight",
+    "name": "Smuggling: transport while fleeing lawful arrest, ordinary flight branch",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(B)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(B); (b)(1)(E)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to flee a person the actor knows is a peace officer or special investigator attempting to lawfully arrest or detain the actor. The arrest or detention must be lawful and directed at the actor; mere travel or an officer’s presence is insufficient. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. This flight route is itself second-degree under §20.05(b)(1)(E); the first-degree conditions take priority when present.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation. If either §20.05(b)(2) condition is established, the first-degree branch applies instead.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(1)(E), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-flight-sexual",
+    "name": "Smuggling: transport while fleeing lawful arrest, resulting sexual assault",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(B)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(B); (b)(2)(A)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to flee a person the actor knows is a peace officer or special investigator attempting to lawfully arrest or detain the actor. The arrest or detention must be lawful and directed at the actor; mere travel or an officer’s presence is insufficient. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. It is shown at trial that, as a direct result of the offense, the smuggled individual became a victim of sexual assault under §22.011 or aggravated sexual assault under §22.021. Those statutory offenses, not merely a descriptive allegation, supply this condition.",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(2)(A), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-05-flight-injury-death",
+    "name": "Smuggling: transport while fleeing lawful arrest, serious injury or death",
+    "officialTitle": "SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.05(a)(1)(B)",
+    "citation": "Tex. Penal Code §20.05(a)(1)(B); (b)(2)(B)",
+    "conduct": "Knowingly using a motor vehicle, aircraft, watercraft or other means of conveyance to transport an individual with intent to flee a person the actor knows is a peace officer or special investigator attempting to lawfully arrest or detain the actor. The arrest or detention must be lawful and directed at the actor; mere travel or an officer’s presence is insufficient. Section 20.01(8) includes a U.S. Department of Homeland Security agent within special investigator. The smuggled individual suffered serious bodily injury or death. Serious bodily injury has the substantial-risk-of-death, permanent-disfigurement or protracted-loss/impairment meaning in §1.07(a)(46).",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32.  Section 20.05(c) provides an affirmative defense for a relationship within the second degree by blood or, at the time of the offense, marriage, except where the offense is punishable under the substantial-danger branch (b)(1)(A) or either first-degree branch (b)(2). Under §2.04 the defendant must raise supporting evidence and prove the defense by a preponderance. The separate punishment-stage rule in §20.05(b-2) concerns a relationship in the third degree by blood or, at the time of the offense, marriage. It requires proof by a preponderance and yields third-degree punishment with a five-year minimum and ten-year maximum. That reduction does not apply to the danger, benefit, firearm or flight branches, or either first-degree branch; a child-only second-degree branch is not excluded. The second-degree relationship defense and third-degree relationship reduction have different conditions. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(b)(2)(B), (b-1)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(5),(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-06-ordinary",
+    "name": "Continuous smuggling: ordinary course",
+    "officialTitle": "CONTINUOUS SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.06(a)",
+    "citation": "Tex. Penal Code §20.06(a), (e)",
+    "conduct": "During a period ten or more days in duration, engaging two or more times in conduct constituting an offense under §20.05. Each underlying act must satisfy an actual §20.05 conduct branch: transport with concealment intent; transport with intent to flee a known officer’s lawful arrest or detention of the actor; the federal-law harboring branch; or assistance to two or more individuals on agricultural land without effective consent. The course can include different qualifying branches. Mere food or shelter does not establish harboring under Annunciation House. If a jury decides the case, it must unanimously find the required repeated conduct during the ten-or-more-day period, but need not agree on the particular acts or exact dates. Section 20.06(c) restricts a same-victim §20.05 conviction in the same criminal action, with its stated alternative-charge, outside-period and lesser-included exceptions. Under (d), no more than one continuous-smuggling count may be charged when all the predicate conduct concerns the same victim. No subsection (f) or (g) aggravating condition is established.",
+    "penalty": "Second-degree felony: ten to twenty years in prison, with a possible fine up to $10,000 under §12.33. Section 20.05’s five-year cooperation and third-degree-relationship reductions are written for offenses under that section; §20.06 does not provide those reductions for the continuous offense. The underlying acts and any applicable defenses still require their own analysis. If either subsection (g) condition is established, the twenty-five-year minimum applies instead.  Section 3.03(d) permits consecutive sentences between a continuous offense involving §20.05(a)(2) harboring and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(b)-(d), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-06-danger",
+    "name": "Continuous smuggling: substantial danger",
+    "officialTitle": "CONTINUOUS SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.06(a)",
+    "citation": "Tex. Penal Code §20.06(a), (f)(1)",
+    "conduct": "During a period ten or more days in duration, engaging two or more times in conduct constituting an offense under §20.05. Each underlying act must satisfy an actual §20.05 conduct branch: transport with concealment intent; transport with intent to flee a known officer’s lawful arrest or detention of the actor; the federal-law harboring branch; or assistance to two or more individuals on agricultural land without effective consent. The course can include different qualifying branches. Mere food or shelter does not establish harboring under Annunciation House. If a jury decides the case, it must unanimously find the required repeated conduct during the ten-or-more-day period, but need not agree on the particular acts or exact dates. Section 20.06(c) restricts a same-victim §20.05 conviction in the same criminal action, with its stated alternative-charge, outside-period and lesser-included exceptions. Under (d), no more than one continuous-smuggling count may be charged when all the predicate conduct concerns the same victim. The predicate smuggling conduct creates a substantial likelihood that the smuggled individual will suffer serious bodily injury or death.",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Section 20.05’s five-year cooperation and third-degree-relationship reductions are written for offenses under that section; §20.06 does not provide those reductions for the continuous offense. The underlying acts and any applicable defenses still require their own analysis. If either subsection (g) condition is established, the twenty-five-year minimum applies instead.  Section 3.03(d) permits consecutive sentences between a continuous offense involving §20.05(a)(2) harboring and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(b)-(d), (f)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-06-child",
+    "name": "Continuous smuggling: child younger than 18",
+    "officialTitle": "CONTINUOUS SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.06(a)",
+    "citation": "Tex. Penal Code §20.06(a), (f)(2)",
+    "conduct": "During a period ten or more days in duration, engaging two or more times in conduct constituting an offense under §20.05. Each underlying act must satisfy an actual §20.05 conduct branch: transport with concealment intent; transport with intent to flee a known officer’s lawful arrest or detention of the actor; the federal-law harboring branch; or assistance to two or more individuals on agricultural land without effective consent. The course can include different qualifying branches. Mere food or shelter does not establish harboring under Annunciation House. If a jury decides the case, it must unanimously find the required repeated conduct during the ten-or-more-day period, but need not agree on the particular acts or exact dates. Section 20.06(c) restricts a same-victim §20.05 conviction in the same criminal action, with its stated alternative-charge, outside-period and lesser-included exceptions. Under (d), no more than one continuous-smuggling count may be charged when all the predicate conduct concerns the same victim. The smuggled individual is younger than eighteen at the time of the offense.",
+    "penalty": "First-degree felony: ten to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Section 20.05’s five-year cooperation and third-degree-relationship reductions are written for offenses under that section; §20.06 does not provide those reductions for the continuous offense. The underlying acts and any applicable defenses still require their own analysis. If either subsection (g) condition is established, the twenty-five-year minimum applies instead.  Section 3.03(d) permits consecutive sentences between a continuous offense involving §20.05(a)(2) harboring and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(b)-(d), (f)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-06-sexual",
+    "name": "Continuous smuggling: resulting sexual assault",
+    "officialTitle": "CONTINUOUS SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.06(a)",
+    "citation": "Tex. Penal Code §20.06(a), (g)(1)",
+    "conduct": "During a period ten or more days in duration, engaging two or more times in conduct constituting an offense under §20.05. Each underlying act must satisfy an actual §20.05 conduct branch: transport with concealment intent; transport with intent to flee a known officer’s lawful arrest or detention of the actor; the federal-law harboring branch; or assistance to two or more individuals on agricultural land without effective consent. The course can include different qualifying branches. Mere food or shelter does not establish harboring under Annunciation House. If a jury decides the case, it must unanimously find the required repeated conduct during the ten-or-more-day period, but need not agree on the particular acts or exact dates. Section 20.06(c) restricts a same-victim §20.05 conviction in the same criminal action, with its stated alternative-charge, outside-period and lesser-included exceptions. Under (d), no more than one continuous-smuggling count may be charged when all the predicate conduct concerns the same victim. It is shown at trial that, as a direct result of the offense, the smuggled individual became a victim of sexual assault under §22.011 or aggravated sexual assault under §22.021.",
+    "penalty": "First-degree felony: twenty-five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Section 20.05’s five-year cooperation and third-degree-relationship reductions are written for offenses under that section; §20.06 does not provide those reductions for the continuous offense. The underlying acts and any applicable defenses still require their own analysis.  Section 3.03(d) permits consecutive sentences between a continuous offense involving §20.05(a)(2) harboring and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(b)-(d), (g)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-06-injury-death",
+    "name": "Continuous smuggling: serious injury or death",
+    "officialTitle": "CONTINUOUS SMUGGLING OF PERSONS.",
+    "category": "felony",
+    "code": "20.06(a)",
+    "citation": "Tex. Penal Code §20.06(a), (g)(2)",
+    "conduct": "During a period ten or more days in duration, engaging two or more times in conduct constituting an offense under §20.05. Each underlying act must satisfy an actual §20.05 conduct branch: transport with concealment intent; transport with intent to flee a known officer’s lawful arrest or detention of the actor; the federal-law harboring branch; or assistance to two or more individuals on agricultural land without effective consent. The course can include different qualifying branches. Mere food or shelter does not establish harboring under Annunciation House. If a jury decides the case, it must unanimously find the required repeated conduct during the ten-or-more-day period, but need not agree on the particular acts or exact dates. Section 20.06(c) restricts a same-victim §20.05 conviction in the same criminal action, with its stated alternative-charge, outside-period and lesser-included exceptions. Under (d), no more than one continuous-smuggling count may be charged when all the predicate conduct concerns the same victim. The smuggled individual suffered serious bodily injury or death, with serious bodily injury defined by §1.07(a)(46).",
+    "penalty": "First-degree felony: twenty-five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Section 20.05’s five-year cooperation and third-degree-relationship reductions are written for offenses under that section; §20.06 does not provide those reductions for the continuous offense. The underlying acts and any applicable defenses still require their own analysis.  Section 3.03(d) permits consecutive sentences between a continuous offense involving §20.05(a)(2) harboring and the specified enhanced companion offenses from the same criminal episode in a single action; multiple harboring/qualifying continuous-smuggling sentences described in (d)(1)(A) must run concurrently with each other. Subsection (e) separately addresses qualifying plea-agreement cases. It does not mandate consecutive sentences for every harboring charge. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Section 12.50 can increase punishment for an offense committed in an area then covered by a qualifying disaster declaration or emergency evacuation order: third-degree punishment increases to second-degree with a ten-year minimum; second-degree punishment increases to first-degree with a ten-year minimum; first-degree punishment has a fifteen-year minimum unless another applicable provision already requires at least fifteen years. Chapter 59 separately permits civil forfeiture of qualifying property used or intended for use in the offense and qualifying proceeds. The state must prove forfeiture by a preponderance; statutory owner protections apply, and forfeiture is not an automatic part of this sentence. These are current-law summaries. S.B.4, 88th Legislature, third called session (2023), §§12–13, applies the revised penalties from February 6, 2024 only if no element occurred earlier. Earlier conduct requires its applicable earlier law. This is a different Act from the fourth-called-session border-entry legislation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(b)-(d), (g)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(19),(35)-(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(1)-(2),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "3.03",
+        "subdivision": "(a),(d)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
