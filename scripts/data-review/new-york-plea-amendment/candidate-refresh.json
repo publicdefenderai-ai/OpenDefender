@@ -1,0 +1,520 @@
+{
+  "status": "candidate_dependency_refresh_no_activation",
+  "historicalBase": "79c78481bc1b565ecabcf42d469a307c619daf5a",
+  "counts": {
+    "packets": 11,
+    "affectedMappings": 82,
+    "newMappings": 0,
+    "refreshedUniqueStatutes": 2,
+    "enactments": 1
+  },
+  "effectiveDate": "2026-11-20",
+  "publisherRevisionDate": "2026-11-27",
+  "temporalTrigger": "pleas_entered_and_sentences_imposed",
+  "consumers": [
+    {
+      "packet": "new-york-aggravated-strangulation",
+      "records": [
+        {
+          "id": "ny-pen-121-13-a-police-12111a",
+          "grade": "C felony"
+        },
+        {
+          "id": "ny-pen-121-13-a-police-12111b",
+          "grade": "C felony"
+        },
+        {
+          "id": "ny-pen-121-13-a-police-chokehold",
+          "grade": "C felony"
+        },
+        {
+          "id": "ny-pen-121-13-a-peace-12111a",
+          "grade": "C felony"
+        },
+        {
+          "id": "ny-pen-121-13-a-peace-12111b",
+          "grade": "C felony"
+        },
+        {
+          "id": "ny-pen-121-13-a-peace-chokehold",
+          "grade": "C felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-assault-injury",
+      "records": [
+        {
+          "id": "ny-pen-120-05-1",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-2",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-4",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-4-a",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-5",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-6",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-7",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-8",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-9",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-10a",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-10b",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-12",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-10-1",
+          "grade": "B felony"
+        },
+        {
+          "id": "ny-pen-120-10-2",
+          "grade": "B felony"
+        },
+        {
+          "id": "ny-pen-120-10-3",
+          "grade": "B felony"
+        },
+        {
+          "id": "ny-pen-120-10-4",
+          "grade": "B felony"
+        },
+        {
+          "id": "ny-pen-121-12-12111a",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-121-12-12111b",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-civic-workers",
+      "records": [
+        {
+          "id": "ny-pen-120-05-3-civic-prosecutor",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-civic-school-crossing-guard",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-civic-city-marshal",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-civic-traffic-enforcement-officer",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-civic-traffic-enforcement-agent",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-civic-prosecutor",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-civic-school-crossing-guard",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-civic-city-marshal",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-civic-traffic-enforcement-officer",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-civic-traffic-enforcement-agent",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-healthcare-assault",
+      "records": [
+        {
+          "id": "ny-pen-120-05-3-c-healthcare",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-c-healthcare",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-13-healthcare",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-medical-public-workers",
+      "records": [
+        {
+          "id": "ny-pen-120-05-3-registered-nurse",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-practical-nurse",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-ems-paramedic",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-ems-technician",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-public-health-sanitarian",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-nyc-public-health-sanitarian",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-hospital-emergency-personnel",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-registered-nurse",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-practical-nurse",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-ems-paramedic",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-ems-technician",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-public-health-sanitarian",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-nyc-public-health-sanitarian",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-officer-firefighter",
+      "records": [
+        {
+          "id": "ny-pen-120-05-3-officer-firefighter-police-officer",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-officer-firefighter-peace-officer",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-officer-firefighter-firefighter",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-process-server",
+      "records": [
+        {
+          "id": "ny-pen-120-05-14-obstruction",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-14-retaliation",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-public-service-assault",
+      "records": [
+        {
+          "id": "ny-pen-120-05-3-a-investigation",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-a-assistance",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-a-investigation",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-a-assistance",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-b-nycha",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-b-nycha",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-strangulation",
+      "records": [
+        {
+          "id": "ny-pen-121-13-12111a",
+          "grade": "C felony"
+        },
+        {
+          "id": "ny-pen-121-13-12111b",
+          "grade": "C felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-transit-workers",
+      "records": [
+        {
+          "id": "ny-pen-120-05-11-transit-train-operator",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-ticket-inspector",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-conductor",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-signalperson",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-bus-operator",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-station-agent",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-station-cleaner",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-terminal-cleaner",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-station-customer-assistant",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-traffic-checker",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-ticket-media",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-revenue-handler",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-maintenance-worker",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-transit-supervisor",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    },
+    {
+      "packet": "new-york-utility-sanitation",
+      "records": [
+        {
+          "id": "ny-pen-120-05-3-utility-sanitation-sanitation-enforcement-agent",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-utility-sanitation-nyc-sanitation-worker",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-3-utility-sanitation-utility-employee",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-utility-sanitation-sanitation-enforcement-agent",
+          "grade": "D felony"
+        },
+        {
+          "id": "ny-pen-120-05-11-utility-sanitation-nyc-sanitation-worker",
+          "grade": "D felony"
+        }
+      ],
+      "sourceHashes": [
+        {
+          "sourceKey": "ny:CPL:220.10",
+          "contentSha256": "5ad057616faa2f0e98706acc06a728028c4838b3b5bfcc8ab44dfc5d42236892"
+        },
+        {
+          "sourceKey": "ny:CPL:220.30",
+          "contentSha256": "d9de2de0ec1e0049915cd2cfe1f9b26e77cfb53f1866a51a585665b935c6b440"
+        }
+      ]
+    }
+  ],
+  "remainingRequirements": [
+    "official_API_comparison",
+    "predicate_procedure_and_individual_application",
+    "existing_publication_prerequisites"
+  ],
+  "evidence": {
+    "currentSources": "4a8a86ce7b7f3820c5d48d8c55fe53b315f7cde2e38429587b5fcbee05522210",
+    "enactment": "de5fed493c63f6753aba91dd5d23cb070365394228ca34ed5dbcd002863525c3",
+    "retainedPdf": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
+    "historicalArchive": "c3ca5894cf9625936efc08cc96788615d875ee9ef47883e5bf613297ad630a82"
+  }
+}
