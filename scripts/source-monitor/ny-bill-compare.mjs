@@ -52,7 +52,12 @@ export function legislativeHtml(html){
     const name=tag[2].toLowerCase(),closing=!!tag[1];
     if(closing){
       const i=stack.findLastIndex(t=>t.name===name);
-      if(i>=0){if(i!==stack.length-1)throw Error('Unbalanced legislative markup');stack.pop();}
+      if(i>=0){
+        // Publisher HTML can omit formatting end tags inside an amendment marker.
+        // Close those implicitly, but never cross another active legal marker.
+        if(stack.slice(i+1).some(t=>t.kinds.length))throw Error('Crossed legislative markers');
+        stack.splice(i);
+      }
       // The Assembly printer emits redundant closing S/B tags at some page breaks.
       // An unmatched close has no active range to end, matching HTML behavior.
       continue;
@@ -66,7 +71,7 @@ export function legislativeHtml(html){
     else if(stack.length&&!/^(?:area|base|basefont|br|col|embed|hr|img|input|link|meta|param|source|track|wbr)$/.test(name)&&!token.endsWith('/>'))stack.push({name,kinds:[]});
   }
   if(consumed!==clean.length)throw Error('Malformed legislative markup');
-  if(stack.length)throw Error('Unclosed legislative markup');
+  if(stack.some(t=>t.kinds.length))throw Error('Unclosed legislative markup');
   return {text,markup:markers};
 }
 function joinLegislative(blocks){

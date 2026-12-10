@@ -18,12 +18,15 @@ export function allowedUrl(value) {
 // These phrases can occur inside statutes and bills. Treat them as access failures
 // only in a page-level denial/challenge surface, never by scanning legislative bodies.
 export function accessBlockedPage(text,contentType=''){
-  const denial=/^(?:access denied|403 forbidden|forbidden|verify you are human|just a moment(?:\.\.\.)?|attention required!?|captcha)(?:\s*[.!:]?\s*)$/i;
-  if(!/<[a-z][^>]*>/i.test(text))return text.length<1000&&denial.test(text.trim());
-  const surfaces=[...text.matchAll(/<(title|h1)\b[^>]*>([^]*?)<\/\1\s*>/gi)].map(m=>m[2].replace(/<[^>]*>/g,'').trim());
-  const denialPrefix=/^(?:access denied|403 forbidden|forbidden|verify you are human|just a moment|attention required|captcha)(?=$|[\s.!:|])/i;
-  if(surfaces.some(s=>denialPrefix.test(s)))return true;
-  return /<(?:form|div)\b[^>]*(?:id|class)=["'][^"']*(?:challenge-form|cf-challenge|g-recaptcha|h-captcha)[^"']*["']/i.test(text)&&/verify you are human|just a moment|captcha/i.test(text);
+  if(text.startsWith('%PDF-'))return false;
+  const denial=/^(?:access denied|403 forbidden|forbidden|verify you are human|just a moment(?:\.\.\.)?|attention required!?|captcha|sorry, you have been blocked)[.!:]?$/i;
+  if(!/<[a-z][^>]*>/i.test(text)){
+    const parts=text.trim().split(/\r?\n|:\s*/,2);
+    return text.length<1000&&denial.test(parts[0].trim())&&/\b(?:request blocked|reference\s*(?:#|id)|ref\s*#|ray id|captcha|challenge)\b/i.test(text.slice(parts[0].length));
+  }
+  const headings=[...text.matchAll(/<(title|h1)\b[^>]*>([^]*?)<\/\1\s*>/gi)].map(m=>m[2].replace(/<[^>]*>/g,'').trim());
+  const challenge=/<(?:form|div)\b[^>]*(?:id|class)=["'][^"']*(?:challenge-form|cf-challenge|cf-error-details|g-recaptcha|h-captcha)[^"']*["']|\/cdn-cgi\/challenge-platform\//i.test(text);
+  return headings.some(s=>denial.test(s))&&challenge;
 }
 
 export function createTransport({fetcher=fetch, apiKey, wait=ms=>new Promise(r=>setTimeout(r,ms)), onResponse=()=>{}, maxBytes=12_000_000, timeoutMs=20_000}={}) {
@@ -40,7 +43,7 @@ export function createTransport({fetcher=fetch, apiKey, wait=ms=>new Promise(r=>
       try {while(true){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>maxBytes)throw new CollectionError('response_too_large');chunks.push(value);}}
       finally {await reader.cancel().catch(()=>{});reader.releaseLock();}
       const body=Buffer.concat(chunks), text=body.toString('utf8'),contentType=response.headers.get('content-type')??'';
-      if (!bytes || accessBlockedPage(text,contentType)) throw new CollectionError('empty_or_access_blocked');
+      if (!bytes) throw new CollectionError('empty_or_access_blocked');
       if (apiKey && [apiKey,encodeURIComponent(apiKey)].some(key=>text.includes(key))) throw new CollectionError('credential_echo');
       if (/html/i.test(contentType) && !/<\/html\s*>/i.test(text)) throw new CollectionError('incomplete_html');
       const rawSha256=hash(body),result={body,text,rawSha256,contentType,retrievedAt:new Date().toISOString()};
@@ -145,6 +148,9 @@ export async function observe(source, transport, {apiKey, previous}={}) {
       } else if(source.entries) {
         const current=navigationEntries(source,raw.text);result=compareEntries(source,current.entries,current.printedOccurrences);
       } else {
+        // Structured sources above validate their own expected identity/container.
+        // Phrase heuristics apply only to unstructured document observations.
+        if(accessBlockedPage(raw.text,raw.contentType))throw new CollectionError('empty_or_access_blocked');
         const pdf=raw.body.subarray(0,5).toString()==='%PDF-';
         if(/\.pdf(?:$|[?#])/i.test(source.url)&&!pdf) throw Error('Expected PDF content');
         if(!pdf&&!/text\/|json|xml/i.test(raw.contentType)) throw Error('Unexpected document type');
@@ -163,8 +169,11 @@ export async function observe(source, transport, {apiKey, previous}={}) {
   }
 }
 export function nextState(result, previous) {
-  const fingerprint=hash(JSON.stringify([result.retainedComparisonStatus??result.status,result.current?.sha256,result.current?.title,result.publisherMetadata,result.entries,
-    result.status.startsWith('document')?result.rawSha256:null,result.failure,result.retainedErrors]));
+  const fields=[result.retainedComparisonStatus??result.status,result.current?.sha256,result.current?.title,result.publisherMetadata,result.entries,
+    result.status.startsWith('document')?result.rawSha256:null,result.failure];
+  // Preserve pre-existing fingerprints unless quarantined evidence actually exists.
+  if(result.retainedErrors?.length)fields.push(result.retainedErrors);
+  const fingerprint=hash(JSON.stringify(fields));
   const failures=result.status==='unavailable'?(previous?.failures??0)+1:0;
   return {status:result.status,fingerprint,failures,
     notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : result.reviewRequired&&previous?.fingerprint!==fingerprint,

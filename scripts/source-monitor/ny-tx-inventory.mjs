@@ -11,10 +11,11 @@ export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '
 export const hash = value => createHash('sha256').update(value).digest('hex');
 const read = file => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
 const unique = items => [...new Map(items.map(x => [JSON.stringify(x), x])).values()];
-export function walk(value, visit) {
+export function walk(value, visit, inheritedUrl) {
   if (!value || typeof value !== 'object') return;
-  if (!Array.isArray(value)) visit(value);
-  for (const child of Object.values(value)) walk(child, visit);
+  if (!Array.isArray(value)) visit(value,{inheritedUrl});
+  const ownUrl=value.sourceUrl??value.url;
+  for (const child of Object.values(value)) walk(child, visit,typeof ownUrl==='string'?ownUrl:inheritedUrl);
 }
 export function mergeSources(items) {
   const sources = new Map();
@@ -41,8 +42,12 @@ function references(row, packet, id = row.candidateId ?? row.id ?? null) {
 }
 // Auxiliary evidence is independently quarantined. Canonical research replay remains
 // strict, while one malformed bill record cannot discard unrelated NY observations.
-export function newYorkAuxiliaryRecord(record,artifact){
-  const url=record.sourceUrl??record.url;
+export function newYorkAuxiliaryRecord(record,artifact,{inheritedUrl}={}){
+  const hasOwnUrl=Object.hasOwn(record,'sourceUrl')||Object.hasOwn(record,'url');
+  const billText=typeof record.text==='string'&&/^STATEOFNEWYORK/.test(record.text.trim().slice(0,90).replace(/\s+/g,''));
+  // Version objects inherit their enclosing record's identity. Unrelated nested
+  // objects do not become independent document sources merely through ancestry.
+  const url=hasOwnUrl?(record.sourceUrl??record.url):billText?inheritedUrl:undefined;
   if(typeof url!=='string'||!/^https?:/.test(url)){
     if(typeof record.text!=='string'||!/^STATEOFNEWYORK/.test(record.text.trim().slice(0,90).replace(/\s+/g,'')))return null;
     const recordSha256=hash(JSON.stringify(record));
@@ -55,7 +60,7 @@ export function newYorkAuxiliaryRecord(record,artifact){
     const bill=isSenateBillPage(url)||isAssemblyBillPage(url);if(bill)item.kind='ny-bill';
     const raw=record.rawDocumentRetained===false?null:record.pageSha256??null;
     if(raw!==null&&!/^[a-f0-9]{64}$/.test(raw))throw Error('Invalid retained document hash');
-    const baseline=bill?retainedBillBaseline(record):null;
+    const baseline=bill?retainedBillBaseline(hasOwnUrl?record:{...record,sourceUrl:url}):null;
     if(baseline)item.billBaselines.push(baseline);if(raw)item.rawHashes.push(raw);
   }catch{
     item.rawHashes=[];item.billBaselines=[];
@@ -77,7 +82,7 @@ export async function newYorkInventory() {
     const packetSources = [], refs = [], allRows = [], auxiliary = [];
     for (const file of files) {
       const artifact = `${directory}/${file}`, value = read(artifact);
-      walk(value, v => {
+      walk(value, (v,context) => {
         if (typeof v.sourceKey === 'string' && /^ny:[A-Z]+:[0-9]/.test(v.sourceKey) && typeof v.sourceUrl === 'string' && typeof v.text === 'string' && v.contentSha256 && v.start === undefined) {
           const [,code,section] = v.sourceKey.split(':');
           if (v.sourceUrl !== `https://www.nysenate.gov/legislation/laws/${code}/${section}`) throw Error('NY retained URL identity mismatch');
@@ -88,7 +93,7 @@ export async function newYorkInventory() {
           allRows.push({id:v.candidateId ?? v.id,packet:dir,scope:v.scope ?? v.subdivision ?? null,role:'packet_dependency',binding:'conservative_packet_association'});
           refs.push(...references(v,dir));
         }
-        const auxiliaryRecord=newYorkAuxiliaryRecord(v,artifact);
+        const auxiliaryRecord=newYorkAuxiliaryRecord(v,artifact,context);
         if(auxiliaryRecord)auxiliary.push(auxiliaryRecord);
       });
     }

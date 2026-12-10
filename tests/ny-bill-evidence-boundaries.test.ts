@@ -4,8 +4,9 @@ import path from 'node:path';
 import {gunzipSync} from 'node:zlib';
 import {describe,it,expect} from 'vitest';
 import manifest from './fixtures/ny-bill-pages/manifest.json';
+import denials from './fixtures/source-denials/manifest.json';
 import {retainedBillBaseline,compareBillPage,legislativeHtml,billHtmlText} from '../scripts/source-monitor/ny-bill-compare.mjs';
-import {buildInventory,hash,newYorkAuxiliaryRecord,mergeSources} from '../scripts/source-monitor/ny-tx-inventory.mjs';
+import {buildInventory,hash,newYorkAuxiliaryRecord,mergeSources,walk} from '../scripts/source-monitor/ny-tx-inventory.mjs';
 import {observe,nextState,createTransport,accessBlockedPage} from '../scripts/source-monitor/ny-tx-compare.mjs';
 import {collect} from '../scripts/source-monitor/ny-tx-monitor.mjs';
 const folder=new URL('./fixtures/ny-bill-pages/',import.meta.url);
@@ -106,7 +107,98 @@ describe('independent bill evidence boundaries',()=>{
   const legal=html(2).replace('AN ACT','AN ACT concerning access denied, 403 forbidden, CAPTCHA and verify you are human');
   expect(accessBlockedPage(legal,'text/html')).toBe(false);expect((await observe(source(2),transport(legal))).status).toBe('bill_text_changed');
   for(const page of ['Access denied','<html><title>Just a moment...</title><body>Check</body></html>','<html><h1>403 Forbidden</h1></html>','<html><form id="challenge-form">Verify you are human</form></html>']){
-   expect(accessBlockedPage(page)).toBe(true);expect((await observe(source(2),transport(page))).status).toBe('unavailable');
+   expect((await observe(source(2),transport(page))).status).toBe('unavailable');
+  }
+ });
+});
+
+
+describe('source comparison regression boundaries',()=>{
+ it('replays captured HTTP denials and separately labels synthetic successful-status challenge checks',async()=>{
+  for(const capture of denials){
+   const bytes=fs.readFileSync(new URL(`./fixtures/source-denials/${capture.file}`,import.meta.url));
+   expect(hash(bytes)).toBe(capture.fixtureSha256);
+   const t=createTransport({fetcher:async()=>new Response(bytes,{status:capture.status,headers:{'content-type':capture.contentType}}),wait:async()=>{}});
+   expect(await observe(source(2),t)).toMatchObject({status:'unavailable',failure:'http_403'});
+   if(capture.retention==='complete_response_body')expect(hash(bytes)).toBe(capture.sha256);
+   else {
+    expect(bytes.toString()).not.toMatch(/__cf_chl|cRay|cH:|cN:|\?ray=/);
+    const simulated=createTransport({fetcher:async()=>new Response(bytes,{status:200,headers:{'content-type':capture.contentType}}),wait:async()=>{}});
+    expect((await observe({id:'raw',kind:'document',url:capture.url,rawHashes:[]},simulated)).status).toBe('unavailable');
+   }
+  }
+ });
+ it('keeps every retained statutory title free of raw-document denial false positives',async()=>{
+  const both=await buildInventory('both');let checked=0;
+  for(const s of both.sources.filter(s=>['ny-statute','tx-statute'].includes(s.kind)))for(const v of s.versions){
+   const escaped=v.title.replaceAll('&','&amp;').replaceAll('<','&lt;');
+   expect(accessBlockedPage(`<html><title>${escaped}</title><body>Statutory text.</body></html>`),v.title).toBe(false);checked++;
+  }
+  expect(checked).toBeGreaterThan(500);
+ });
+ it('lets statutory parsers accept valid structured content with denial-like titles',async()=>{
+  const title='Forbidden weapons; possession',text='Sec. 1.01. '+title+' (a) A person commits an offense. Acts 2025, eff. September 1, 2025.';
+  const source={id:'tx:PE:1.01',kind:'tx-statute',url:'https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.01',code:'PE',section:'1.01',versions:[{text,title,sha256:hash(text)}]};
+  const page=`<html><title>${title}</title><body><h1>Access denied</h1><p class="left"><a name="1.01"></a><a>Sec. 1.01. ${title}</a> (a) A person commits an offense. Acts 2025, eff. September 1, 2025.</p><p class="left"><a name="1.02"></a>Next</p></body></html>`;
+  expect((await observe(source,transport(page))).status).toBe('text_unchanged');
+  const api=createTransport({fetcher:async()=>new Response(JSON.stringify({success:true,result:{lawId:'PEN',docLevelId:'1.01',title,text,activeDate:'2026-12-01',publishedDates:[]}}),{headers:{'content-type':'application/json'}}),wait:async()=>{}});
+  expect((await observe({...source,id:'ny:PEN:1.01',kind:'ny-statute'},api,{apiKey:'synthetic'})).status).toBe('text_unchanged');
+ });
+ it('preserves all seven-field legacy fingerprints when no retained error exists',()=>{
+  for(const r of <any[]>[
+   {status:'text_changed',current:{sha256:'a',title:'Title'},reviewRequired:true},
+   {status:'document_bytes_changed',rawSha256:'b',reviewRequired:true},
+   {status:'unavailable',failure:'http_403',reviewRequired:true},
+   {status:'inventory_changed',entries:[{id:'1'}],reviewRequired:true}
+  ]){
+   const old=hash(JSON.stringify([r.status,r.current?.sha256,r.current?.title,r.publisherMetadata,r.entries,r.status.startsWith('document')?r.rawSha256:null,r.failure]));
+   const previous={fingerprint:old,failures:3};
+   for(const retainedErrors of [undefined,[]]){
+    const next=nextState({...r,retainedErrors},previous);expect(next.fingerprint).toBe(old);expect(next.notify).toBe(false);
+   }
+  }
+ });
+ it('inherits bill identity through nested version arrays without creating quarantined phantom sources',()=>{
+  const r=record(2),{url,...version}=r;
+  const parent={url,versions:[version,{versions:[structuredClone(version)]}]};
+  const collected:any[]=[];
+  walk(parent,(v:any,context:any)=>{const item=newYorkAuxiliaryRecord(v,'nested.json',context);if(item)collected.push(item);});
+  const merged=mergeSources(collected);
+  expect(merged).toHaveLength(1);expect(merged[0].url).toBe(url);expect(merged[0].retainedErrors).toEqual([]);
+  expect(merged[0].billBaselines).toHaveLength(1);expect(merged[0].billBaselines[0].text).toBe(version.text);
+  const wrong={...version,text:record(1).text,contentSha256:hash(record(1).text)};
+  expect(newYorkAuxiliaryRecord(wrong,'nested.json',{inheritedUrl:url}).retainedErrors).toHaveLength(1);
+  expect(newYorkAuxiliaryRecord({...version,url:'invalid'},'nested.json',{inheritedUrl:url}).retainedErrors).toHaveLength(1);
+  expect(newYorkAuxiliaryRecord(version,'orphan.json').retainedErrors).toHaveLength(1);
+ });
+ it('implicitly closes ordinary formatting while rejecting crossed or unclosed legal markers',()=>{
+  const expected=legislativeHtml('One <U>added words</U> then <S>old words</S>.');
+  for(const formatting of ['font','p','b','i','span']){
+   expect(legislativeHtml(`One <U><${formatting}>added words</U> then <S><${formatting}>old words</S>.`)).toEqual(expected);
+  }
+  expect(legislativeHtml('<U><font><p>added</U> plain')).toEqual(legislativeHtml('<U>added</U> plain'));
+  for(const bad of ['<U><S>crossed</U></S>','<U><font>unclosed','<span style="text-decoration:underline"><s>crossed</span></s>'])expect(()=>legislativeHtml(bad)).toThrow();
+  const body=html(2),omitted=body.replace('<U>','<U><font>');expect(omitted).not.toBe(body);
+  expect(compareBillPage(source(2),omitted).current).toEqual(compareBillPage(source(2),body).current);
+ });
+ it('validates bill containers before interpreting denial-like titles or headings',async()=>{
+  const original=html(2);
+  for(const title of ['Forbidden weapons; possession','Access denied to confidential records','Attention required for permits']){
+   const legal=original.replace(/<title>[^]*?<\/title>/i,`<title>${title}</title>`).replace('</body>','<h1>Access denied</h1><div id="challenge-form">Publisher widget</div></body>');
+   expect((await observe(source(2),transport(legal))).status).toBe('bill_evidence_unchanged');
+  }
+  for(const page of ['Access denied: request blocked (ref #123)','A differently branded gateway error','<html><title>Temporary service issue</title></html>'])expect((await observe(source(2),transport(page))).status).toBe('unavailable');
+ });
+ it('requires a complete denial heading and independent challenge evidence only for raw documents',async()=>{
+  const raw={id:'raw',kind:'document',url:'https://www.nysenate.gov/document',rawHashes:[]};
+  const plain='Access denied: request blocked (ref #123)';
+  expect(accessBlockedPage(plain,'text/plain')).toBe(true);
+  const t=createTransport({fetcher:async()=>new Response(plain,{headers:{'content-type':'text/plain'}}),wait:async()=>{}});
+  expect((await observe(raw,t)).status).toBe('unavailable');
+  const challenge='<html><h1>Access denied</h1><div id="challenge-form">Check</div></html>';
+  expect((await observe(raw,transport(challenge))).status).toBe('unavailable');
+  for(const legal of ['<html><title>Forbidden weapons; possession</title><div id="challenge-form">Widget</div></html>','<html><h1>Access denied</h1><p>A legal discussion.</p></html>']){
+   expect(accessBlockedPage(legal)).toBe(false);expect((await observe(raw,transport(legal))).status).toBe('document_baseline_missing');
   }
  });
 });

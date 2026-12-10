@@ -145,5 +145,5 @@ it('accepts either chamber order in a joint header and rejects a duplicate chamb
 });
 it.each(['Attention Required! | Cloudflare','Access Denied | Publisher','403 Forbidden - Gateway','Just a moment... | Security'])('classifies a branded block title as unavailable: %s',async title=>{
  const r=await observe(source(),transport(`<html><title>${title}</title><body>Request blocked.</body></html>`));
- expect(r.status).toBe('unavailable');expect(r.failure).toBe('empty_or_access_blocked');
+ expect(r.status).toBe('unavailable');expect(r.failure).toBe('acquisition_or_identity_validation_failed');
 });
