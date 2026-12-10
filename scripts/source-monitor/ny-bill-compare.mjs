@@ -30,6 +30,49 @@ function decode(value) {
 export function billHtmlText(html) {
   return decode(html.replace(/<br\s*\/?\s*>/gi,'\n').replace(/<\/(?:td|th)>/gi,' ').replace(/<[^>]*>/g,'')).trim();
 }
+
+// Keep legal added/deleted ranges independently from flat text. Whitespace is not
+// legislative content, and adjacent equivalent tags therefore produce the same ranges.
+export function legislativeHtml(html){
+  const clean=html.replace(/<!--[^]*?-->|<style\b[^>]*>[^]*?<\/style\s*>/gi,'');
+  const markers=[],stack=[];let text='',pendingSpace=false;
+  const append=value=>{for(const ch of decode(value)){
+    if(/\s/u.test(ch)){pendingSpace=!!text;continue;}
+    if(pendingSpace){text+=' ';pendingSpace=false;}
+    const kinds=[...new Set(stack.flatMap(t=>t.kinds))].sort(),start=text.length;text+=ch;
+    if(kinds.length){const kind=kinds.join('+'),last=markers.at(-1);if(last&&last.kind===kind&&last.end===start)last.end=text.length;else markers.push({kind,start,end:text.length});}
+  }};
+  let consumed=0;
+  for(const match of clean.matchAll(/<[^>]*>|[^<]+/g)){
+    if(match.index!==consumed)throw Error('Malformed legislative markup');consumed+=match[0].length;
+    const token=match[0];if(!token.startsWith('<')){append(token);continue;}
+    const tag=/^<\s*(\/?)\s*([a-z][a-z0-9]*)\b([^>]*)>/i.exec(token);if(!tag)throw Error('Malformed legislative markup');
+    const name=tag[2].toLowerCase(),closing=!!tag[1];
+    if(closing){
+      const i=stack.findLastIndex(t=>t.name===name);
+      if(i>=0){if(i!==stack.length-1)throw Error('Unbalanced legislative markup');stack.pop();}
+      // The Assembly printer emits redundant closing S/B tags at some page breaks.
+      // An unmatched close has no active range to end, matching HTML behavior.
+      continue;
+    }
+    if(name==='br'){append(' ');continue;}
+    const kinds=[];if(['u','ins'].includes(name))kinds.push('added');if(['s','strike','del'].includes(name))kinds.push('deleted');
+    const decoration=/text-decoration(?:-line)?\s*:\s*([^;]+)/i.exec(attribute(token,'style')??'')?.[1]??'';
+    if(/\bunderline\b/i.test(decoration))kinds.push('added');if(/\bline-through\b/i.test(decoration))kinds.push('deleted');
+    if(kinds.length)stack.push({name,kinds});
+    // Ordinary formatting can sit inside a marked span; it is not itself legal markup.
+    else if(stack.length&&!/^(?:area|base|basefont|br|col|embed|hr|img|input|link|meta|param|source|track|wbr)$/.test(name)&&!token.endsWith('/>'))stack.push({name,kinds:[]});
+  }
+  if(consumed!==clean.length)throw Error('Malformed legislative markup');
+  if(stack.length)throw Error('Unclosed legislative markup');
+  return {text,markup:markers};
+}
+function joinLegislative(blocks){
+  let text='';const markup=[];
+  for(const block of blocks){if(!block.text)continue;const offset=text.length+(text?1:0);if(text)text+=' ';text+=block.text;for(const m of block.markup)markup.push({...m,start:m.start+offset,end:m.end+offset});}
+  return {text,markup};
+}
+
 export function isAssemblyBillPage(value) {
   const url=new URL(value);
   return ['nyassembly.gov','www.nyassembly.gov'].includes(url.hostname)&&url.pathname==='/leg/';
@@ -66,12 +109,25 @@ export function retainedBillBaseline(record) {
   if (hash(record.text)!==record.contentSha256) throw Error('Retained bill text hash mismatch');
   if (record.signatureRowHtml && (!record.signatureRowSha256 || hash(record.signatureRowHtml)!==record.signatureRowSha256)) throw Error('Retained signing hash mismatch');
   const signature = record.signatureRowHtml ? normalizeBillText(billHtmlText(record.signatureRowHtml)) : null;
-  const identity=identityFor(record.sourceUrl);
+  const url=record.sourceUrl??record.url,identity=identityFor(url);
+  if(!identity||record.sourceUrl&&record.url&&record.sourceUrl!==record.url)throw Error('Missing or invalid retained bill URL identity');
   const version = header(record.text,identity);
-  if(version&&identity&&baseBill(version)!==identity.bill)throw Error('Retained bill identity mismatch');
-  return {text:record.text,sha256:record.contentSha256,version,signature,
-    complete:!!version&&!record.part&&!!signature,
-    limitation:version&&!record.part&&signature?null:'Only partial text, a mixed excerpt, or no independently retained signing row; raw page hashes do not supply a semantic baseline.'};
+  if(version&&baseBill(version)!==identity.bill)throw Error('Retained bill identity mismatch');
+  let markup=null;
+  if(record.selectedBlockHtml!==undefined){
+    if(typeof record.selectedBlockHtml!=='string')throw Error('Unsupported retained bill HTML');
+    const expected=record.selectedBlockSha256??(record.blockHashes?.length===1?record.blockHashes[0]:null);
+    if(!expected||hash(record.selectedBlockHtml)!==expected)throw Error('Retained bill HTML hash mismatch');
+    const semantic=legislativeHtml(record.selectedBlockHtml);
+    if(semantic.text!==normalizeBillText(record.text))throw Error('Retained bill text/HTML mismatch');
+    markup=semantic.markup;
+  }
+  const requestedVersion=identity.amendment||/\/amendment\/original\/?$/i.test(url)?identity.bill+identity.amendment:null;
+  const versionRelation=!requestedVersion?'bill_page_version_bound_by_retained_header':version===requestedVersion?'matches_requested_version':'other_exact_retained_version_on_same_bill_page';
+  const textComplete=!!version&&!record.part,signingComplete=!!signature,markupComplete=markup!==null;
+  return {text:record.text,sha256:record.contentSha256,version,requestedVersion,versionRelation,signature,markup,textComplete,signingComplete,markupComplete,
+    complete:textComplete&&signingComplete&&markupComplete,
+    limitation:textComplete&&signingComplete&&markupComplete?null:'Partial/mixed text, signing evidence or original legislative markup is missing; raw page hashes and new downloads do not supply a historic semantic baseline.'};
 }
 function attribute(tag, name) {
   const match = new RegExp(`(?:^|[\\s<])${name}\\s*=\\s*(["'])(.*?)\\1`,'i').exec(tag);
@@ -90,7 +146,7 @@ function senateGroups(html, identity) {
       const group=stack.findLast(x=>x.kind==='text'),memo=stack.some(x=>x.kind==='memo');
       if(memo){if(group)throw Error('Memo nested inside bill text');continue;}
       const expand=stack.findLast(x=>x.id?.startsWith('expand-'));
-      if(group)group.blocks.push({text,expand:expand?.id});else loose.push(text);
+      if(group)group.blocks.push({text,semantic:legislativeHtml(m[1]),expand:expand?.id});else loose.push({text,semantic:legislativeHtml(m[1])});
     }else if(/^<\//.test(tag)){if(!stack.length)throw Error('Unbalanced bill containers');stack.pop();}
     else{
       const id=attribute(tag,'id'),entry={id,kind:id?.startsWith('full-text-')?'text':id?.startsWith('sponsor-memo-')?'memo':null,blocks:[]};
@@ -107,15 +163,16 @@ function senateGroups(html, identity) {
   if(groups.length){if(loose.length)throw Error('Unbound bill text outside containers');return groups;}
   // Small legacy pages may expose pre blocks directly; bind continuations explicitly.
   let active=null,memo=false;
-  for(const text of loose){
+  for(const block of loose){
+    const {text}=block;
     if(/^BILL\s+NUMBER\s*:/i.test(text)){memo=true;active=null;continue;}
     const version=header(text,identity);
-    if(version){active={legacy:true,blocks:[{text}]};groups.push(active);memo=false;}
+    if(version){active={legacy:true,blocks:[block]};groups.push(active);memo=false;}
     else if(memo)throw Error('Unbound memorandum continuation');
     else{
       const m=/^([SA])\.\s*(\d+)(?:--([A-Z]))?\s+\d+\b/.exec(text);
       if(!active||!m||m[1]+Number(m[2])+(m[3]??'')!==header(active.blocks[0].text,identity))throw Error('Unbound bill continuation');
-      active.blocks.push({text});
+      active.blocks.push(block);
     }
   }
   return groups;
@@ -144,7 +201,7 @@ function senatePage(html,sourceUrl) {
       if(!group.legacy&&(!block.expand||block.expand!==`expand-${identity.year}-${version}`))throw Error('Unbound bill continuation');
     }
     for(const block of group.blocks)checkPrintedPageIdentities(block.text,version);
-    versions.push({version,text:normalizeBillText(group.blocks.map(b=>b.text).join('\n\n'))});
+    versions.push({version,...joinLegislative(group.blocks.map(b=>b.semantic))});
   }
   if(!versions.length||((identity.amendment||/\/amendment\/original\/?$/i.test(sourceUrl))&&!versions.some(v=>v.version===identity.bill+identity.amendment)))throw Error('Missing requested bill text');
   const signingRows=[...html.matchAll(/<tr\b[^>]*>[^]*?<\/tr\s*>/gi)].filter(m=>/c-bill--actions-table--row/.test(m[0])).map(m=>normalizeBillText(billHtmlText(m[0]))).filter(t=>/\bsigned\s+chap\.\s*\d+/i.test(t));
@@ -171,20 +228,23 @@ function assemblyPage(html,sourceUrl){
   if(!version||baseBill(version)!==identity.bill||(identity.amendment&&version!==identity.bill+identity.amendment))throw Error('Wrong Assembly legislative text');
   for(const leaf of leaves.slice(1)){const t=billHtmlText(leaf),m=/^([SA])\.\s*(\d+)(?:--([A-Z]))?\s+\d+\b/.exec(t);if(!m||![...t.split('\n')[0].matchAll(/([SA])\.\s*(\d+)(?:--([A-Z]))?/g)].some(x=>x[1]+Number(x[2])+(x[3]??'')===version))throw Error('Wrong Assembly continuation');}
   const signingRows=[...section('Actions').matchAll(/<tr\b[^>]*>[^]*?<\/tr\s*>/gi)].map(m=>normalizeBillText(billHtmlText(m[0]))).filter(t=>/\bsigned\s+chap\.\s*\d+/i.test(t));
-  return {identity,versions:[{version,text:normalizeBillText(text)}],signingRows:[...new Set(signingRows)].sort()};
+  return {identity,versions:[{version,...joinLegislative(leaves.map(legislativeHtml))}],signingRows:[...new Set(signingRows)].sort()};
 }
 export function extractBillPage(html,sourceUrl){return isAssemblyBillPage(sourceUrl)?assemblyPage(html,sourceUrl):senatePage(html,sourceUrl);}
 export function compareBillPage(source, html) {
-  const extracted=extractBillPage(html,source.url), baselines=source.billBaselines??[];
-  const complete=baselines.filter(b=>b.complete), signatures=[...new Set(complete.map(b=>b.signature))];
-  const conflicts=complete.some(a=>complete.some(b=>a.version===b.version&&normalizeBillText(a.text)!==normalizeBillText(b.text)))||signatures.length>1;
-  const comparisons=complete.map(b=>({version:b.version,before:b.text,after:extracted.versions.find(v=>v.version===b.version)?.text??null,
-    matches:normalizeBillText(b.text)===extracted.versions.find(v=>v.version===b.version)?.text}));
-  const textChanged=comparisons.some(c=>!c.matches);
+  const extracted=extractBillPage(html,source.url),baselines=source.billBaselines??[];
+  const texts=baselines.filter(b=>b.textComplete),signed=baselines.filter(b=>b.signingComplete),signatures=[...new Set(signed.map(b=>b.signature))];
+  const conflicts=texts.some(a=>texts.some(b=>a.version===b.version&&(normalizeBillText(a.text)!==normalizeBillText(b.text)||(a.markupComplete&&b.markupComplete&&JSON.stringify(a.markup)!==JSON.stringify(b.markup)))))||signatures.length>1;
+  const comparisons=texts.map(b=>{const current=extracted.versions.find(v=>v.version===b.version);return {
+    version:b.version,requestedVersion:b.requestedVersion,versionRelation:b.versionRelation,before:b.text,after:current?.text??null,matches:normalizeBillText(b.text)===current?.text,
+    markupStatus:!b.markupComplete?'not_retained':JSON.stringify(b.markup)===JSON.stringify(current?.markup)?'same':'changed',
+    beforeMarkup:b.markup,afterMarkup:current?.markup??null};});
+  const textChanged=comparisons.some(c=>!c.matches),markupChanged=comparisons.some(c=>c.markupStatus==='changed');
   const signingChanged=!!signatures.length&&JSON.stringify(signatures.sort())!==JSON.stringify(extracted.signingRows);
-  const status=conflicts?'retained_conflict':textChanged&&signingChanged?'bill_text_and_signing_changed':textChanged?'bill_text_changed':signingChanged?'bill_signing_changed':
-    !complete.length||baselines.some(b=>!b.complete)?'bill_baseline_incomplete':'bill_evidence_unchanged';
-  return {status,current:{...extracted,sha256:hash(JSON.stringify(extracted))},comparisons,
-    signingComparison:{before:signatures,after:extracted.signingRows},comparisonBasis:'bill_text_and_signing_rows_not_raw_page_bytes',
+  const changedComponents=[...(textChanged?['text']:[]),...(markupChanged?['markup']:[]),...(signingChanged?['signing']:[])];
+  const status=conflicts?'retained_conflict':textChanged&&signingChanged?'bill_text_and_signing_changed':textChanged?'bill_text_changed':markupChanged?'bill_markup_changed':signingChanged?'bill_signing_changed':
+    !baselines.length||baselines.some(b=>!b.complete)?'bill_baseline_incomplete':'bill_evidence_unchanged';
+  return {status,current:{...extracted,sha256:hash(JSON.stringify(extracted))},comparisons,changedComponents,
+    signingComparison:{before:signatures,after:extracted.signingRows},comparisonBasis:'bill_text_legislative_markup_and_signing_rows_not_raw_page_bytes',
     incompleteBaselines:baselines.filter(b=>!b.complete),reviewRequired:status!=='bill_evidence_unchanged'};
 }

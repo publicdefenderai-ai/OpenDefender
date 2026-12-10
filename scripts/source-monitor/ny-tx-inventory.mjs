@@ -21,13 +21,13 @@ export function mergeSources(items) {
   for (const item of items) {
     const previous = sources.get(item.id);
     if (previous && ['state','kind','url','code','section'].some(k => previous[k] !== item[k])) throw Error('Conflicting source identity');
-    if (!previous) sources.set(item.id, {...item, versions: [], dependents: [], artifacts: [], rawHashes: [], billBaselines: []});
+    if (!previous) sources.set(item.id, {...item, versions: [], dependents: [], artifacts: [], rawHashes: [], billBaselines: [], retainedErrors: []});
     const s = sources.get(item.id);
     if ((item.rawHashes ?? []).some(h => !/^[a-f0-9]{64}$/.test(h))) throw Error('Invalid retained raw-document hash');
     for (const v of item.versions ?? []) {
       if (typeof v.text !== 'string' || hash(v.text) !== v.sha256) throw Error('Retained source hash mismatch');
     }
-    for (const field of ['versions','dependents','artifacts','rawHashes','billBaselines']) s[field] = unique([...s[field], ...(item[field] ?? [])]);
+    for (const field of ['versions','dependents','artifacts','rawHashes','billBaselines','retainedErrors']) s[field] = unique([...s[field], ...(item[field] ?? [])]);
   }
   return [...sources.values()].sort((a,b) => a.id.localeCompare(b.id));
 }
@@ -38,6 +38,30 @@ function references(row, packet, id = row.candidateId ?? row.id ?? null) {
     binding: 'retained_reference', start: Number.isInteger(v.start) ? v.start : null, end: Number.isInteger(v.end) ? v.end : null,
   }}); });
   return found;
+}
+// Auxiliary evidence is independently quarantined. Canonical research replay remains
+// strict, while one malformed bill record cannot discard unrelated NY observations.
+export function newYorkAuxiliaryRecord(record,artifact){
+  const url=record.sourceUrl??record.url;
+  if(typeof url!=='string'||!/^https?:/.test(url)){
+    if(typeof record.text!=='string'||!/^STATEOFNEWYORK/.test(record.text.trim().slice(0,90).replace(/\s+/g,'')))return null;
+    const recordSha256=hash(JSON.stringify(record));
+    return {id:`NY:invalid-bill:${recordSha256}`,state:'NY',kind:'ny-bill',url:typeof url==='string'?url:null,artifacts:[artifact],billBaselines:[],rawHashes:[],dependents:[],
+      retainedErrors:[{artifact,recordSha256,code:'retained_auxiliary_evidence_invalid'}]};
+  }
+  if(url.includes('/legislation/laws/'))return null;
+  const item={id:`NY:document:${url}`,state:'NY',kind:'document',url,artifacts:[artifact],billBaselines:[],rawHashes:[],retainedErrors:[],dependents:[]};
+  try{
+    const bill=isSenateBillPage(url)||isAssemblyBillPage(url);if(bill)item.kind='ny-bill';
+    const raw=record.rawDocumentRetained===false?null:record.pageSha256??null;
+    if(raw!==null&&!/^[a-f0-9]{64}$/.test(raw))throw Error('Invalid retained document hash');
+    const baseline=bill?retainedBillBaseline(record):null;
+    if(baseline)item.billBaselines.push(baseline);if(raw)item.rawHashes.push(raw);
+  }catch{
+    item.rawHashes=[];item.billBaselines=[];
+    item.retainedErrors.push({artifact,recordSha256:hash(JSON.stringify(record)),code:'retained_auxiliary_evidence_invalid'});
+  }
+  return item;
 }
 export async function newYorkInventory() {
   // Reuse the full research replay and its deduplicated, conflict-preserving inventory.
@@ -64,12 +88,8 @@ export async function newYorkInventory() {
           allRows.push({id:v.candidateId ?? v.id,packet:dir,scope:v.scope ?? v.subdivision ?? null,role:'packet_dependency',binding:'conservative_packet_association'});
           refs.push(...references(v,dir));
         }
-        const url = v.sourceUrl ?? v.url;
-        if (typeof url === 'string' && /^https?:/.test(url) && !url.includes('/legislation/laws/')) {
-          const bill=isSenateBillPage(url)||isAssemblyBillPage(url),baseline=bill?retainedBillBaseline(v):null;
-          auxiliary.push({id:`NY:document:${url}`,state:'NY',kind:bill?'ny-bill':'document',url,artifacts:[artifact],billBaselines:baseline?[baseline]:[],
-            rawHashes:v.rawDocumentRetained === false ? [] : v.pageSha256 ? [v.pageSha256] : [], dependents:[]});
-        }
+        const auxiliaryRecord=newYorkAuxiliaryRecord(v,artifact);
+        if(auxiliaryRecord)auxiliary.push(auxiliaryRecord);
       });
     }
     for (const s of packetSources) {

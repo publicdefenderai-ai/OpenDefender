@@ -9,7 +9,7 @@ import {createTransport,observe,nextState} from '../scripts/source-monitor/ny-tx
 const url='https://www.nysenate.gov/legislation/bills/2013/2013-s4160a';
 const bill='S T A T E   O F   N E W   Y O R K\n_______\n4160--A\n2013-2014 Regular Sessions\nI N S E N A T E\nAn act: a person is not guilty under § 1.';
 const signing='<tr class="c-bill--actions-table--row"><td>Jul 31, 2013</td><td>signed chap.259</td></tr>';
-const record={text:bill,contentSha256:hash(bill),signatureRowHtml:signing,signatureRowSha256:hash(signing)};
+const record={sourceUrl:url,text:bill,contentSha256:hash(bill),signatureRowHtml:signing,signatureRowSha256:hash(signing),selectedBlockHtml:bill,selectedBlockSha256:hash(bill)};
 const source=(overrides:any={})=>({id:`NY:document:${url}`,state:'NY',kind:'ny-bill',url,billBaselines:[retainedBillBaseline(record)],...overrides});
 const escape=(s:string)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const page=(text=bill,row=signing,token='one')=>`<html><head><link rel="canonical" href="${url}"></head><body><script>window._cf_chl_opt={token:'${token}'}</script><div>Navigation ${token}</div><pre>BILL NUMBER:S4160A\nMemorandum.</pre><pre>${escape(text)}</pre><table>${row}</table></body></html>`;
@@ -46,7 +46,7 @@ describe('NY Senate stable bill comparison',()=>{
  });
  it('preserves multi-page text and rejects wrong or duplicate version continuations',()=>{
   const extra='S. 4160--A 2\nSection 2. This act shall take effect immediately.';
-  const s=source({billBaselines:[retainedBillBaseline({...record,text:bill+'\n\n'+extra,contentSha256:hash(bill+'\n\n'+extra)})]});
+  const s=source({billBaselines:[retainedBillBaseline({...record,text:bill+'\n\n'+extra,contentSha256:hash(bill+'\n\n'+extra),selectedBlockHtml:bill+'\n\n'+extra,selectedBlockSha256:hash(bill+'\n\n'+extra)})]});
   expect(compareBillPage(s,page().replace('</pre><table>',`</pre><pre>${escape(extra)}</pre><table>`)).status).toBe('bill_evidence_unchanged');
   expect(()=>extractBillPage(page().replace('</pre><table>',`</pre><pre>${extra.replace('4160','9999')}</pre><table>`),url)).toThrow();
   expect(()=>extractBillPage(page().replace('</pre><table>',`</pre><pre>${escape(bill)}</pre><table>`),url)).toThrow();
@@ -61,7 +61,7 @@ describe('NY Senate stable bill comparison',()=>{
   expect(()=>extractBillPage(html,url)).toThrow();
  });
  it('never uses a raw hash or partial excerpt as a complete bill baseline',async()=>{
-  const partial=retainedBillBaseline({...record,text:'PART OO\nAn excerpt.',contentSha256:hash('PART OO\nAn excerpt.'),part:'OO'});
+  const partial=retainedBillBaseline({...record,text:'PART OO\nAn excerpt.',contentSha256:hash('PART OO\nAn excerpt.'),part:'OO',selectedBlockHtml:undefined,selectedBlockSha256:undefined});
   const s=source({billBaselines:[partial],rawHashes:[hash(page())]});
   const a=await observe(s,transport(page()));const b=await observe(s,transport(page(bill,signing,'two')),{previous:nextState(a)});
   expect(a.status).toBe('bill_baseline_incomplete');expect(b.reviewRequired).toBe(true);expect(nextState(b,nextState(a)).notify).toBe(false);
@@ -72,7 +72,7 @@ describe('NY Senate stable bill comparison',()=>{
   expect(()=>retainedBillBaseline({...record,sourceUrl:url.replace('s4160','a4160')})).toThrow();
   expect(()=>retainedBillBaseline({...record,signatureRowHtml:signing+'x'})).toThrow();
   const changed=bill.replace('not guilty','guilty');
-  expect(compareBillPage(source({billBaselines:[retainedBillBaseline(record),retainedBillBaseline({...record,text:changed,contentSha256:hash(changed)})]}),page()).status).toBe('retained_conflict');
+  expect(compareBillPage(source({billBaselines:[retainedBillBaseline(record),retainedBillBaseline({...record,text:changed,contentSha256:hash(changed),selectedBlockHtml:changed,selectedBlockSha256:hash(changed)})]}),page()).status).toBe('retained_conflict');
  });
  it('alerts on a real change in other observed bill text, without promoting it to reviewed evidence',async()=>{
   const earlier=bill.replaceAll('4160--A','4160');
@@ -106,10 +106,11 @@ describe('NY Senate stable bill comparison',()=>{
   const i=await buildInventory('NY');const bills=i.sources.filter(s=>s.url.includes('www.nysenate.gov/legislation/bills/'));
   expect(bills.length).toBeGreaterThanOrEqual(22);
   for(const s of bills){expect(s.kind).toBe('ny-bill');expect(s.dependents.length).toBeGreaterThan(0);}
-  const complete=bills.filter(s=>s.billBaselines.some(b=>b.complete));expect(complete.length).toBeGreaterThanOrEqual(15);
-  for(const s of complete)for(const b of s.billBaselines.filter(b=>b.complete)){
-    const sample=`<html><link rel="canonical" href="${s.url}"><pre>${escape(b.text)}</pre><tr class="c-bill--actions-table--row"><td>${escape(b.signature)}</td></tr></html>`;
-    expect(compareBillPage({...s,billBaselines:[b]},sample).status).toBe('bill_evidence_unchanged');
+  const complete=bills.filter(s=>s.billBaselines.some(b=>b.textComplete));expect(complete.length).toBeGreaterThanOrEqual(15);
+  for(const s of complete)for(const b of s.billBaselines.filter(b=>b.textComplete)){
+    const url=s.url.replace(/\/amendment\/(?:original|[a-z])$/i,'');
+    const sample=`<html><link rel="canonical" href="${url}"><pre>${escape(b.text)}</pre><tr class="c-bill--actions-table--row"><td>${escape(b.signature??'')}</td></tr></html>`;
+    const compared=compareBillPage({...s,url,billBaselines:[b]},sample);expect(compared.comparisons.every(c=>c.matches)).toBe(true);expect(compared.status).toBe('bill_baseline_incomplete');
   }
   expect(mergeSources([source(),source()])[0].billBaselines).toHaveLength(1);
  });

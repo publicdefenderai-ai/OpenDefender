@@ -8,8 +8,8 @@
     "expectedVersions": [
       "A2395"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "c634b7f53f2b4579cf8fb0f6ccc1e7784e44911f0223a05512be8e60e562ccc3"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "5bb73d2b86d79944cbb75002bec5e302d3b48de84ec0813c0240f3f975eb7fa6"
   },
   {
     "file": "01.html.gz",
@@ -20,8 +20,8 @@
     "expectedVersions": [
       "A6011D"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "aa6c1817bc0ada597fb2f405a8419591d79871d250f4a6a36538baea4cbe5353"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "6913d5d9f6d990ee565a7a62c9f18c2b5b0452c8cb2611198d1315928a05482e"
   },
   {
     "file": "02.html.gz",
@@ -33,7 +33,7 @@
       "A6062A"
     ],
     "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "3b6ed28fe3d52bb4f54472586de7381d60fe8c545ac96ed250dc26eafbed414c"
+    "semanticSha256": "8e8b9bf6090f1ad7399de8239526fb72472d5a9884e18f6fff63eb70a8fa12e3"
   },
   {
     "file": "03.html.gz",
@@ -44,8 +44,8 @@
     "expectedVersions": [
       "A8351"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "0cb94c15944d36bc88dab7fc0744c84abf61b0c201dea7c3de2f25d285450fed"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "192454eaaa349b93351151e0a893cfe6f75fa61f408bf5ba3b94ca441211a268"
   },
   {
     "file": "04.html.gz",
@@ -57,7 +57,7 @@
       "A9186B"
     ],
     "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "0851d809357af5becc27e428ec0943a90ddcaf4295a17a9026627d0f9e2b5e27"
+    "semanticSha256": "dbcb025becac2845f5e3895612b14abace17c26920a51604ead6d3ebbb3bef2b"
   },
   {
     "file": "05.html.gz",
@@ -69,7 +69,7 @@
       "A9505D"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "20f09947975e702abf651a9be5b09d218168bbc868b80e6e0c00c9dcc25ec54d"
+    "semanticSha256": "9912f5de6506afa7b761c69d60dd9d25a4d5d38d9a469d20a273f9ab8d210172"
   },
   {
     "file": "06.html.gz",
@@ -80,8 +80,8 @@
     "expectedVersions": [
       "A11756"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "f6149db4d3b3b29bb93c3c4430e20f1a8608a038a9026b0665255d7ab7baee15"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "a05af4bd99a8ad917c669d71271c1566109fe149868f06a9909d9e3aa2b48c93"
   },
   {
     "file": "07.html.gz",
@@ -93,7 +93,7 @@
       "S2251A"
     ],
     "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "25637196835f12b446744e74427f9a196a67e2804f1efeb08e4fe2097e97c1b1"
+    "semanticSha256": "6ae601b7a0dac826b77baffa86e40e2e986b67b467437167b4c90a873f8a9d94"
   },
   {
     "file": "08.html.gz",
@@ -104,8 +104,8 @@
     "expectedVersions": [
       "S2812C"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "915a96c83cde959e6ce90c5f2bcece7d7a7a1c3c20b56c16a3f8907a8372e4a2"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "bdbfc9879aa06382f2fb2c059a995a25e8e0eb42f67b7f2d0dfb7f653a90a069"
   },
   {
     "file": "09.html.gz",
@@ -117,7 +117,7 @@
       "S2922"
     ],
     "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "dde0a7e1072f82b77af1b116723804d98a8aca76b9fe7c752659227ae2018f24"
+    "semanticSha256": "4471b7be9cfdbef7cd85156c2ff9e1f1aeb0c317a6de74baf0dde929afa6df47"
   },
   {
     "file": "10.html.gz",
@@ -128,8 +128,8 @@
     "expectedVersions": [
       "S3479A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "3927b898ee4f2aa0ce0acbeac038596ddb697067a67e901a078786b8f020145b"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "8e8b384f55dfc6cbadadf18d70b4065625518d1e266659bfe42eb444fd85224f"
   },
   {
     "file": "11.html.gz",
@@ -140,8 +140,8 @@
     "expectedVersions": [
       "S5012A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "c4f4dfdf314bf8b552b259393a10732949da14eed48fb5281e44c8aefdb96180"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "083ea9ff20be5264a13aa19dcb64572be3c91997f8cb7cac79b0a570abcc12a2"
   },
   {
     "file": "12.html.gz",
@@ -152,8 +152,8 @@
     "expectedVersions": [
       "S5455B"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "a4c5b3898257e03a23129d267009a7a72d23055ff594c7c41925385e981279d5"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "e1b4241cdaa16e10b1ec41b53f1cc2f15c20201041de126a0c21e0c96855f614"
   },
   {
     "file": "13.html.gz",
@@ -165,7 +165,7 @@
       "S7749"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "2bad3a2925e38f14985b50cce348e89ef46a02d03dc1fe50fec9c8402e0f8935"
+    "semanticSha256": "72bf51a9227d1372ac871648a436334e842c7a6871a6ab000c8b02957a57b9ab"
   },
   {
     "file": "14.html.gz",
@@ -176,8 +176,8 @@
     "expectedVersions": [
       "S8238"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "5259c9292b35364cc72b7b915850dc733deaf7692dfe3b383fceaa1dc0fbf7fa"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "4f60bf36f0207e5f166be056e6bcf593f0a64a40ed061214829939528774f7d4"
   },
   {
     "file": "15.html.gz",
@@ -188,8 +188,8 @@
     "expectedVersions": [
       "S8175"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "6379978ee1213e861aad0505bd024603c465445640faaaca6cce323d286969da"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "1c5fb66a1c8b0b63ae70621d4f3bea7d68053e404ece5941a22ec05d0d99f742"
   },
   {
     "file": "16.html.gz",
@@ -200,8 +200,8 @@
     "expectedVersions": [
       "A2006"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "bd37b6d8d6272b1c27b80ea3fa9a4e22f098ca274b01c0055ef28b778493c634"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "522f4fa02ca847430a155eca80662e941051987f5bc07e4863aff76de1c079f9"
   },
   {
     "file": "17.html.gz",
@@ -213,8 +213,8 @@
       "A3103",
       "A3103A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "fae0703648ef7c42711f6b1276f31b3b29dcd7c7d472b0264c01ff389ef21452"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "e18d0d7697b69d8fad8831271c06001adfa443fcecaae77d1f6c1fb0e0923349"
   },
   {
     "file": "18.html.gz",
@@ -227,7 +227,7 @@
       "A6772A"
     ],
     "expectedStatus": "bill_text_changed",
-    "semanticSha256": "67c1ed460030f20cb6cf00cd10b3c613fdb84c1224f93e6ba96f09c5819e2a5d"
+    "semanticSha256": "12283e708b1f5de6fdb2e23ff752b1051ccd52355a14c63ca77c78cf0ea1703a"
   },
   {
     "file": "19.html.gz",
@@ -240,7 +240,7 @@
       "S6987A"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "3606530d459f258f02a1565715c601058f08b1b4005f095fdeb75e471c107c71"
+    "semanticSha256": "c49b9ee74e35fc3ac20011c60b96eb17bb14548cb1c5769ca5a7d3f8da4d555b"
   },
   {
     "file": "20.html.gz",
@@ -251,8 +251,8 @@
     "expectedVersions": [
       "S7720"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "519d185126324e2c8885e4dcfaca87d116adb04edf0f08a5b0c8be90eff0fff9"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "86b44ca06d3b98d84d4ca550014bae7eb8c40a158ac5e115b28632c708fc64ce"
   },
   {
     "file": "21.html.gz",
@@ -265,8 +265,8 @@
       "S122A",
       "S122B"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "0cf1c4ce1fcddb212be2cea727a04e67edf68ef6099f201799a14ba950b40981"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "2ca8865ca0b39d3e1e0e3454569c40190415a22bf1fe0ee366645c2798f699e4"
   },
   {
     "file": "22.html.gz",
@@ -278,8 +278,8 @@
       "S3965",
       "S3965A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "82c01258c6db46e6f471bf00466e36041ba46dc617d1c24b6c5feaf1e9dd4622"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "66b06b140b91d9be6d183c33b87685420cdd7ae6b69535ec0b9db57555c854a1"
   },
   {
     "file": "23.html.gz",
@@ -291,8 +291,8 @@
       "S4160",
       "S4160A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "6a5212855515a10fb986e7f83c80a383b18d3307afc2a8e75aade7558047b8e7"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "efbb254addd32d5b1c8927c8dbb4ab566ba9a0431b866cb31a76e3723cefc6ce"
   },
   {
     "file": "24.html.gz",
@@ -304,8 +304,8 @@
       "A1034",
       "A1034A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "9efa8a8165c4eba39ffbf8f04fb715bba80dce9f389c5b23c633c9e88b64c77a"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "bba6b953237531c1a194bcaaa2960f028d144c735f96931d058d292f269822f5"
   },
   {
     "file": "25.html.gz",
@@ -317,8 +317,8 @@
       "S2991",
       "S2991A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "2641064cd67cb95fc5965429a85c1efc6e299b0767e7cfafe3b828afe09d7d37"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "f25035e86a4968675012fca74934a36ba456ee57a7ebdab1f7b7b6d294ff3d02"
   },
   {
     "file": "26.html.gz",
@@ -329,8 +329,8 @@
     "expectedVersions": [
       "S3343"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "be276d9d988115861256ebbc828520db773a292ccfd75dba882c154783105034"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "c19b07c59c244b374abfded76ecbdeadb272aa2a7d4239160626cc9f2e279913"
   },
   {
     "file": "27.html.gz",
@@ -342,8 +342,8 @@
       "S3913",
       "S3913A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "3bb1c24dadd19e56c3ba6c6ab7f92f62215b41fb81999715399d2609d4c06ab0"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "e5a6bb51854b4722d935ca6ea3aeb40e6c19fdd420d70252b24ff5a8c41ff9f0"
   },
   {
     "file": "28.html.gz",
@@ -354,8 +354,8 @@
     "expectedVersions": [
       "S4839"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "7ee6ac864a421710fa33ecc77ce18e6da72986645948136a6f34208898d8761c"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "2f4bb3461d72661601b8cc90c57402437e0b518d08a006940c4e89b8fd631d0c"
   },
   {
     "file": "29.html.gz",
@@ -367,8 +367,8 @@
       "S8104",
       "S8104A"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "a4a8e7253ae0e02922e62256e4f76233f829ad82756f90b5f4089679d239ffcf"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "a3c3838e5838049123ec0252db6a8836458138714954248e1bff7852cd4ee91a"
   },
   {
     "file": "30.html.gz",
@@ -381,8 +381,8 @@
       "S367A",
       "S367B"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "02c557d362fdc277db10928937a127d857ddd58347331a5058139f8c41e8f60e"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "705765744eb08563d4839540be2d4798d46aa60537e6131e607d689b580aa0fa"
   },
   {
     "file": "31.html.gz",
@@ -397,7 +397,7 @@
       "A2005C"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "f4407e3ad8a49eaa55f81fdac0dfbed2175fb900c5eb423e813e005770f3547c"
+    "semanticSha256": "3afa796fb594c4f7a8a26ab190a1b0bd1c62ba5d13e3be6f85411dd77c7b3e1c"
   },
   {
     "file": "32.html.gz",
@@ -412,7 +412,7 @@
       "A2009C"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "3b5827352b8a319f84f04143e60fb90d579d88adc30c78035c3f86ffc495d817"
+    "semanticSha256": "0ddc22540da0790846880e3d9192169752b1fb8ed637f92f0130d26248686b5e"
   },
   {
     "file": "33.html.gz",
@@ -426,7 +426,7 @@
       "A6144B"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "6d6d640867171fe7b636af5ff0a44f8fae9dbb5b50335ac083eb1af1af51575d"
+    "semanticSha256": "7afbb9996582afba778aeb484018a80b80549d79fc5fe57bf03d7a2d1df8b627"
   },
   {
     "file": "34.html.gz",
@@ -437,8 +437,8 @@
     "expectedVersions": [
       "A10491"
     ],
-    "expectedStatus": "bill_evidence_unchanged",
-    "semanticSha256": "886f3dd94c7758101af2d7784fcc8635bca7bf3261c017df6c285e010e42589b"
+    "expectedStatus": "bill_baseline_incomplete",
+    "semanticSha256": "8c0cfe23c6815326a7f9e0d9b955b26d0c7fb11a3019807b981414f938b34fc3"
   },
   {
     "file": "35.html.gz",
@@ -453,7 +453,7 @@
       "A8805C"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "bff828ad98de4588b34932e7d1f1a5c57f06d0c0e917aa72405edc8a2eab0733"
+    "semanticSha256": "140729162a912f620380b6ff940679847e48d5ce7c529feb297edcd43e5d23fa"
   },
   {
     "file": "36.html.gz",
@@ -468,7 +468,7 @@
       "A8806C"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "098a91035f866f9d5bde9527cec3233426a2dd589d5a4aa6c0030f8c8f640478"
+    "semanticSha256": "a732caecd5fae0d6605bdca29c1d80c09909b8f2924f4919e5f427768d7add00"
   },
   {
     "file": "37.html.gz",
@@ -480,7 +480,7 @@
       "S3161"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "862bca02780b9c4ee08bb38d035c1e9a3ae3b3b67f224d794d223a1a8fb2e2ae"
+    "semanticSha256": "5ea7c71aa0b9226e534eb9eb2331ec2e62b5e2051605a304b7185b5d8d94cfc1"
   },
   {
     "file": "38.html.gz",
@@ -492,7 +492,7 @@
       "S8008"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "7828683182494dff06f7d2a4107fc427e7eb6812dc6284edfe97134937b2ebe1"
+    "semanticSha256": "3120563d8db4aad210d4cce0f61e7cac50878a286f2f674b17b7d08279c4dda6"
   },
   {
     "file": "39.html.gz",
@@ -507,7 +507,7 @@
       "S8305C"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "635dd8a29a4bb7b4ab33cfa51ad8e8e2ba2d601913b1fd0fd80173df8021b2ed"
+    "semanticSha256": "786ffbec7b8aa4c573fd1a099708196480b10e798d2cf13686cea654c6cfe651"
   },
   {
     "file": "40.html.gz",
@@ -519,7 +519,7 @@
       "S8944"
     ],
     "expectedStatus": "bill_baseline_incomplete",
-    "semanticSha256": "390787bb0f855e2a3cfa3ab703119f01c8ab3fa12970f685efbaffeba9519c3d",
+    "semanticSha256": "1d147a8b3449a6123b2efb59b3a23fd0d87a0e497acb75f373e0bcc4ba74601b",
     "scope": "CPL_refresh_compatibility"
   }
 ]

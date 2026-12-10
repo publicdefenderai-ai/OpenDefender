@@ -15,6 +15,16 @@ export function allowedUrl(value) {
   if (url.protocol !== 'https:' || !safeHosts.has(url.hostname) || url.username || url.password || url.port) throw new CollectionError('unapproved_source_host');
   url.hash='';return url.href;
 }
+// These phrases can occur inside statutes and bills. Treat them as access failures
+// only in a page-level denial/challenge surface, never by scanning legislative bodies.
+export function accessBlockedPage(text,contentType=''){
+  const denial=/^(?:access denied|403 forbidden|forbidden|verify you are human|just a moment(?:\.\.\.)?|attention required!?|captcha)(?:\s*[.!:]?\s*)$/i;
+  if(!/<[a-z][^>]*>/i.test(text))return text.length<1000&&denial.test(text.trim());
+  const surfaces=[...text.matchAll(/<(title|h1)\b[^>]*>([^]*?)<\/\1\s*>/gi)].map(m=>m[2].replace(/<[^>]*>/g,'').trim());
+  if(surfaces.some(s=>denial.test(s)))return true;
+  return /<(?:form|div)\b[^>]*(?:id|class)=["'][^"']*(?:challenge-form|cf-challenge|g-recaptcha|h-captcha)[^"']*["']/i.test(text)&&/verify you are human|just a moment|captcha/i.test(text);
+}
+
 export function createTransport({fetcher=fetch, apiKey, wait=ms=>new Promise(r=>setTimeout(r,ms)), onResponse=()=>{}, maxBytes=12_000_000, timeoutMs=20_000}={}) {
   const cache = new Map();let requests=0;
   async function get(value,{refresh=false}={}) {
@@ -29,7 +39,7 @@ export function createTransport({fetcher=fetch, apiKey, wait=ms=>new Promise(r=>
       try {while(true){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>maxBytes)throw new CollectionError('response_too_large');chunks.push(value);}}
       finally {await reader.cancel().catch(()=>{});reader.releaseLock();}
       const body=Buffer.concat(chunks), text=body.toString('utf8'),contentType=response.headers.get('content-type')??'';
-      if (!bytes || /access denied|403 forbidden|verify you are human|captcha|just a moment/i.test(text)) throw new CollectionError('empty_or_access_blocked');
+      if (!bytes || accessBlockedPage(text,contentType)) throw new CollectionError('empty_or_access_blocked');
       if (apiKey && [apiKey,encodeURIComponent(apiKey)].some(key=>text.includes(key))) throw new CollectionError('credential_echo');
       if (/html/i.test(contentType) && !/<\/html\s*>/i.test(text)) throw new CollectionError('incomplete_html');
       const rawSha256=hash(body),result={body,text,rawSha256,contentType,retrievedAt:new Date().toISOString()};
@@ -80,6 +90,7 @@ export function navigationEntries(source, html) {
 }
 export async function observe(source, transport, {apiKey, previous}={}) {
   try {
+    if(source.retainedErrors?.length)return {status:'unavailable',failure:'retained_auxiliary_evidence_invalid',retainedErrors:source.retainedErrors,reviewRequired:true};
     let result, raw;
     if(source.kind==='ny-statute') {
       if(!apiKey) return {status:'unavailable',failure:'NY_SENATE_API_KEY_missing',reviewRequired:true};
@@ -118,7 +129,7 @@ export async function observe(source, transport, {apiKey, previous}={}) {
         result.billContentSha256=result.current.sha256;
         const prior=previous?.lastSuccess?.billContentSha256;
         result.observationStatus=!prior?'no_prior_semantic_observation':prior===result.billContentSha256?'same':'changed';
-        if(result.status==='bill_evidence_unchanged'&&result.observationStatus==='changed')result.status='bill_observed_content_changed';
+        if(['bill_evidence_unchanged','bill_baseline_incomplete'].includes(result.status)&&result.observationStatus==='changed')result.status='bill_observed_content_changed';
       } else if(source.kind==='tx-statute') {
         const url=new URL(source.url);
         if(url.hash!==`#${source.section}`||!url.pathname.startsWith(`/resources/${source.code}/`)) throw Error('Texas source identity mismatch');
@@ -151,7 +162,7 @@ export async function observe(source, transport, {apiKey, previous}={}) {
 }
 export function nextState(result, previous) {
   const fingerprint=hash(JSON.stringify([result.status,result.current?.sha256,result.current?.title,result.publisherMetadata,result.entries,
-    result.status.startsWith('document')?result.rawSha256:null,result.failure]));
+    result.status.startsWith('document')?result.rawSha256:null,result.failure,result.retainedErrors]));
   const failures=result.status==='unavailable'?(previous?.failures??0)+1:0;
   return {status:result.status,fingerprint,failures,
     notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : result.reviewRequired&&previous?.fingerprint!==fingerprint,

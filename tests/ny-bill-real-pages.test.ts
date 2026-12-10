@@ -94,7 +94,7 @@ describe('retained official Senate and Assembly page corpus',()=>{
  it('compares Assembly semantic text/signing and never raw bytes or timestamps',async()=>{
   const original=html(1),noise=original.replace('</head>','<script>window.dynamic="changed"</script></head>');
   const a=await observe(source(1),transport(original)),b=await observe(source(1),transport(noise),{previous:nextState(a)});
-  expect(a.status).toBe('bill_evidence_unchanged');expect(b.status).toBe('bill_evidence_unchanged');expect(a.rawSha256).not.toBe(b.rawSha256);expect(nextState(b,nextState(a)).notify).toBe(false);
+  expect(a.status).toBe('bill_baseline_incomplete');expect(b.status).toBe('bill_baseline_incomplete');expect(a.rawSha256).not.toBe(b.rawSha256);expect(nextState(b,nextState(a)).notify).toBe(false);
   expect(compareBillPage(source(1),original.replace('Section 1.','Section 999.')).status).toBe('bill_text_changed');
   expect(compareBillPage(source(1),original.replace('signed chap.45','signed chap.46')).status).toBe('bill_signing_changed');
  });
