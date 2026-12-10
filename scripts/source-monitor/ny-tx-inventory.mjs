@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {expandTexasManifest} from '../../server/data/texas-manifest-format.ts';
 import {loadResearch} from '../data-review/new-york-readiness/review.mjs';
-import {isSenateBillPage,isAssemblyBillPage,retainedBillBaseline} from './ny-bill-compare.mjs';
+import {isSenateBillPage,isAssemblyBillPage,retainedBillBaseline,normalizeBillText} from './ny-bill-compare.mjs';
 import {parseAnchor} from '../data-review/new-york-scope-inventory/review.mjs';
 export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const hash = value => createHash('sha256').update(value).digest('hex');
@@ -22,13 +22,20 @@ export function mergeSources(items) {
   for (const item of items) {
     const previous = sources.get(item.id);
     if (previous && ['state','kind','url','code','section'].some(k => previous[k] !== item[k])) throw Error('Conflicting source identity');
-    if (!previous) sources.set(item.id, {...item, versions: [], dependents: [], artifacts: [], rawHashes: [], billBaselines: [], retainedErrors: []});
+    if (!previous) sources.set(item.id, {...item, versions: [], dependents: [], artifacts: [], rawHashes: [], billBaselines: [], billReferences: [], retainedErrors: []});
     const s = sources.get(item.id);
     if ((item.rawHashes ?? []).some(h => !/^[a-f0-9]{64}$/.test(h))) throw Error('Invalid retained raw-document hash');
     for (const v of item.versions ?? []) {
       if (typeof v.text !== 'string' || hash(v.text) !== v.sha256) throw Error('Retained source hash mismatch');
     }
-    for (const field of ['versions','dependents','artifacts','rawHashes','billBaselines','retainedErrors']) s[field] = unique([...s[field], ...(item[field] ?? [])]);
+    for (const field of ['versions','dependents','artifacts','rawHashes','billBaselines','billReferences','retainedErrors']) s[field] = unique([...s[field], ...(item[field] ?? [])]);
+  }
+  // A bound excerpt carries its parent's hash, not the hash of the excerpt.
+  // Resolve it against the independently validated full baseline after collection.
+  for(const s of sources.values())for(const ref of s.billReferences){
+    if(!s.billBaselines.some(b=>b.sha256===ref.contentSha256&&normalizeBillText(b.text).includes(normalizeBillText(ref.text)))){
+      s.retainedErrors=unique([...s.retainedErrors,{artifact:ref.artifact,recordSha256:ref.recordSha256,code:'unresolved_retained_bill_reference'}]);
+    }
   }
   return [...sources.values()].sort((a,b) => a.id.localeCompare(b.id));
 }
@@ -55,12 +62,17 @@ export function newYorkAuxiliaryRecord(record,artifact,{inheritedUrl}={}){
       retainedErrors:[{artifact,recordSha256,code:'retained_auxiliary_evidence_invalid'}]};
   }
   if(url.includes('/legislation/laws/'))return null;
-  const item={id:`NY:document:${url}`,state:'NY',kind:'document',url,artifacts:[artifact],billBaselines:[],rawHashes:[],retainedErrors:[],dependents:[]};
+  const item={id:`NY:document:${url}`,state:'NY',kind:'document',url,artifacts:[artifact],billBaselines:[],billReferences:[],rawHashes:[],retainedErrors:[],dependents:[]};
   try{
     const bill=isSenateBillPage(url)||isAssemblyBillPage(url);if(bill)item.kind='ny-bill';
     const raw=record.rawDocumentRetained===false?null:record.pageSha256??null;
     if(raw!==null&&!/^[a-f0-9]{64}$/.test(raw))throw Error('Invalid retained document hash');
-    const baseline=bill?retainedBillBaseline(hasOwnUrl?record:{...record,sourceUrl:url}):null;
+    const reference=bill&&!billText&&typeof record.section==='string'&&typeof record.text==='string'&&record.text.trim()&&record.contentSha256;
+    if(reference){
+      if(!/^[a-f0-9]{64}$/.test(record.contentSha256))throw Error('Invalid bill reference hash');
+      item.billReferences.push({artifact,recordSha256:hash(JSON.stringify(record)),contentSha256:record.contentSha256,text:record.text,section:record.section});
+    }
+    const baseline=bill&&!reference?retainedBillBaseline(hasOwnUrl?record:{...record,sourceUrl:url}):null;
     if(baseline)item.billBaselines.push(baseline);if(raw)item.rawHashes.push(raw);
   }catch{
     item.rawHashes=[];item.billBaselines=[];

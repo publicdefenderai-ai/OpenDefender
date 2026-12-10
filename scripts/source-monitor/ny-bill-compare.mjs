@@ -53,6 +53,7 @@ export function legislativeHtml(html){
     if(closing){
       const i=stack.findLastIndex(t=>t.name===name);
       if(i>=0){
+        if(!stack[i].kinds.length){stack.splice(i,1);continue;}
         // Publisher HTML can omit formatting end tags inside an amendment marker.
         // Close those implicitly, but never cross another active legal marker.
         if(stack.slice(i+1).some(t=>t.kinds.length))throw Error('Crossed legislative markers');

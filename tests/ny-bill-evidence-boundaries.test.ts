@@ -114,6 +114,20 @@ describe('independent bill evidence boundaries',()=>{
 
 
 describe('source comparison regression boundaries',()=>{
+ it('resolves nested section excerpts against full bill evidence without mistaking the parent hash for an excerpt hash',()=>{
+  const parent=record(2),excerpt={url:parent.url,section:'1',text:'AN ACT',contentSha256:parent.contentSha256};
+  const full=newYorkAuxiliaryRecord(parent,'full.json'),ref=newYorkAuxiliaryRecord(excerpt,'reference.json');
+  const resolved=mergeSources([full,ref])[0];expect(resolved.retainedErrors).toEqual([]);expect(resolved.billBaselines).toHaveLength(1);expect(resolved.billReferences).toHaveLength(1);
+  expect(mergeSources([ref])[0].retainedErrors[0].code).toBe('unresolved_retained_bill_reference');
+  for(const patch of [{text:'Not a real retained passage'},{contentSha256:'0'.repeat(64)}]){
+   const changed=newYorkAuxiliaryRecord({...excerpt,...patch},'reference.json');
+   expect(mergeSources([full,changed])[0].retainedErrors[0].code).toBe('unresolved_retained_bill_reference');
+  }
+ });
+ it('keeps the complete current inventory free of phantom or unresolved auxiliary records',()=>{
+  expect(inventory.sources.filter(s=>s.retainedErrors.length)).toEqual([]);
+  expect(inventory.sources.some(s=>s.id.startsWith('NY:invalid-bill:'))).toBe(false);
+ });
  it('replays captured HTTP denials and separately labels synthetic successful-status challenge checks',async()=>{
   for(const capture of denials){
    const bytes=fs.readFileSync(new URL(`./fixtures/source-denials/${capture.file}`,import.meta.url));
@@ -177,6 +191,7 @@ describe('source comparison regression boundaries',()=>{
    expect(legislativeHtml(`One <U><${formatting}>added words</U> then <S><${formatting}>old words</S>.`)).toEqual(expected);
   }
   expect(legislativeHtml('<U><font><p>added</U> plain')).toEqual(legislativeHtml('<U>added</U> plain'));
+  expect(legislativeHtml('<u><font>new <s>both</font> still both</s></u>')).toEqual(legislativeHtml('<u>new <s>both still both</s></u>'));
   for(const bad of ['<U><S>crossed</U></S>','<U><font>unclosed','<span style="text-decoration:underline"><s>crossed</span></s>'])expect(()=>legislativeHtml(bad)).toThrow();
   const body=html(2),omitted=body.replace('<U>','<U><font>');expect(omitted).not.toBe(body);
   expect(compareBillPage(source(2),omitted).current).toEqual(compareBillPage(source(2),body).current);
