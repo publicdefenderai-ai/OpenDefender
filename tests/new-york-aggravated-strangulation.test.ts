@@ -162,7 +162,7 @@ describe('New York aggravated strangulation independent routes and publication l
   const p=build();if(mutation==='lost route')p.records.pop();if(mutation==='result')p.records[0].resultAlternatives=['physical_injury'];if(mutation==='burden')p.records[0].defense='No defenses';if(mutation==='hold')p.records[2].additionalDependencyHold=null;if(mutation==='publication')p.records[0].publicationStatus='ready';expect(()=>validate(p)).toThrow('candidate mismatch');
  });
  it('integrates six mappings and three new exact source identities while keeping every publication hold',async()=>{
-  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:20,recordMappings:200,heldApplications:37,uniqueStatuteKeys:132,retainedTextVersions:132,qualificationProfiles:7,publicationReady:0});
+  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:20,recordMappings:200,heldApplications:37,uniqueStatuteKeys:140,retainedTextVersions:140,qualificationProfiles:8,publicationReady:0});
   const historical=[...['3','3-a','3-b','3-c','11','11-a','11-b','11-c','13','14'].map(s=>'ny-pen-120-05-'+s+'-held'),...['155-35','155-40'].flatMap(s=>['retail','deed'].map(k=>'ny-pen-'+s+'-3-'+k)),...['1','2','3'].flatMap(n=>['e','f','g','i','j','k'].map(k=>'ny-pen-130-20-'+n+'-institution-'+k+'-held')),...['5','6','7'].map(s=>'ny-pen-215-50-'+s+'-held')];
   const added=['ny-pen-121-13-a-police-chokehold','ny-pen-121-13-a-peace-chokehold'];
   expect(historical).toHaveLength(35);expect(r.inventory.holds.map((h:any)=>h.id).sort()).toEqual([...historical,...added].sort());

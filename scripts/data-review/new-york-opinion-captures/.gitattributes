@@ -1,0 +1,3 @@
+# Evidence hashes use exact bytes on every checkout, including Windows.
+* -text
+*-visible.txt whitespace=-blank-at-eol,-blank-at-eof

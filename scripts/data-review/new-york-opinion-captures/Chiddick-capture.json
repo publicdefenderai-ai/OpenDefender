@@ -1,0 +1,26 @@
+{
+  "url": "https://www.nycourts.gov/Reporter/3dseries/2007/2007_03757.htm",
+  "title": "People v Chiddick (2007 NY Slip Op 03757)",
+  "capturedAt": "2026-12-10T19:34:45.713Z",
+  "method": "Sanitized browser DOM serialization and visible text; not HTTP response bytes",
+  "identity": "2007 NY Slip Op 03757 [8 NY3d 445]",
+  "edition": "May 30, 2007",
+  "first": "{**8 NY3d at 446}",
+  "last": "Order affirmed.",
+  "id": "Chiddick",
+  "domSha256": "2c711698753b6ef0d60c12d3353324858f45cd57deb1bdb089b24a8b3f275367",
+  "visibleTextSha256": "dafc944604057005b04a7dc0b22eca7b31f6674a6ecc331f2b4c67f06ed3cc57",
+  "court": "Court of Appeals",
+  "decisionDate": "2007-05-01",
+  "decisionDateText": "May 1, 2007",
+  "publisherEdition": "2007 NY Slip Op 03757 [8 NY3d 445]; publisher correction label May 30, 2007",
+  "sanitization": {
+    "removedNodes": "script and iframe",
+    "removedNodeCount": 1,
+    "removedAttributes": [
+      "data-cf-beacon"
+    ],
+    "originalDomRetained": false,
+    "opinionTextPreserved": true
+  }
+}

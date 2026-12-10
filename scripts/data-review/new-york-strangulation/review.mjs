@@ -1,3 +1,4 @@
+import {validateOpinionAuthority} from '../new-york-opinion-captures/review.mjs';
 import {assertCurrentPleaSource,pleaQualification} from '../new-york-plea-amendment/review.mjs';
 /** Research only: exact offense alternatives and separately bound instruction/history qualifications. */
 import fs from 'node:fs';
@@ -8,7 +9,7 @@ export const hash=value=>createHash('sha256').update(value).digest('hex');
 const read=name=>fs.readFileSync(new URL(name,here),'utf8');
 const normalize=text=>text.replace(/\s+/gu,' ').trim();
 const pinBytes=read('pins.json');
-if(hash(pinBytes)!=='bb6d9e23a4b34fe340989218c6e759891aca989ca1462fd1150f78b19661c3c8')throw Error('Strangulation pins changed');
+if(hash(pinBytes)!=='f4dac5e38364b6c92055e4cdc915c98b6271642d89fccc2871a2277c56ee779a')throw Error('Strangulation pins changed');
 const pins=JSON.parse(pinBytes);
 export function evidence(sourceBytes=read('candidate-sources.json'),authorityBytes=read('authorities.json')){
  if(hash(sourceBytes)!==pins.sourceFileSha256||hash(authorityBytes)!==pins.authoritiesFileSha256)throw Error('Strangulation evidence package changed');
@@ -23,7 +24,11 @@ export function evidence(sourceBytes=read('candidate-sources.json'),authorityByt
    if(s.pageSha256!==null||s.acquisitionChannel!=='senate_official_reader_text_no_raw_page'||!s.acquisitionLimit.includes('no raw HTML hash or API verification'))throw Error('Reader provenance changed');
   }else if(!/^[a-f0-9]{64}$/.test(s.pageSha256)||s.acquisitionChannel!=='senate_human_page_research_only_not_authority_API')throw Error('Downloaded provenance changed');
  }
- for(const a of authorities)if(hash(a.text)!==a.contentSha256||a.rawDocumentRetained!==false||!Number.isFinite(Date.parse(a.retrievedAt)))throw Error('Authority evidence changed');
+ for(const a of authorities){
+  if(hash(a.text)!==a.contentSha256||a.rawDocumentRetained!==false||/[【】]/u.test(a.text))throw Error('Authority evidence changed');
+  if(a.domDocumentRetained||a.domSha256||a.acquisitionMethod==='official_page_browser_dom_excerpt'||['Carte','Chiddick'].includes(a.id))validateOpinionAuthority(a);
+  else if(!Number.isFinite(Date.parse(a.retrievedAt)))throw Error('Authority acquisition changed');
+ }
  return {sources,authorities};
 }
 function span(doc,role,start=0,end=doc.text.length){

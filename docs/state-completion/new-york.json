@@ -1898,14 +1898,15 @@
     },
     {
       "id": "NY-P13",
-      "stage": "Source refresh supplied; predicate-procedure research",
+      "stage": "Current predicate procedures supplied; bounded historical and judicial research remains",
       "work": "2026 chapter 404 CPL plea exceptions and conditional predicate sentencing",
-      "nextEvidence": "Retain CPL 400.15, 400.16 and 400.21, precise sentencing cross-references and applicable chronology; independently bind their application to the 82 refreshed mappings. Consent, findings, temporal trigger and judicial limits remain conditional.",
+      "nextEvidence": "Review predicate profile for the same 82 mappings; retain original historical variants and published foreign-equivalence/multiple-prior interpretation where applicable. Individual history is a factual condition, not a blanket missing-source blocker. Preserve bounded judicial authority and complete API, translation and product integration.",
       "owner": "New York research lane",
-      "status": "remaining_requirement",
+      "status": "current_procedure_research_supplied_specific_historical_and_judicial_limits_remain",
       "refreshEvidence": "scripts/data-review/new-york-plea-amendment/candidate-refresh.json",
       "affectedPackets": 11,
-      "affectedMappings": 82
+      "affectedMappings": 82,
+      "evidence": "docs/new-york-predicate-procedures.md"
     }
   ],
   "fullScopeFamilies": [
