@@ -74,3 +74,11 @@ These limitations remain explicit work, rather than being hidden behind a succes
 - Three NY public-navigation probes returned HTTP 403. The Senate API credential was unavailable in the preparation environment. NY transport/parser behavior has fixture coverage; a complete live NY comparison remains outstanding in an approved keyed environment.
 - A final observation-state correction, tested after the live collection, prevents a failed federal release recheck from recording a new successful observation. It changes neither source comparison nor retained evidence.
 - Full application browser/regression suites were not rerun for this tooling-only change. The preparation run creates no live monitoring, receipt or production authority.
+
+## Federal acquisition-order follow-up
+
+The first live collection's ten federal failures exposed an ordering defect: the monitor used the initial index timestamp when validating a document acquired later. The existing authority validator intentionally requires a same-day index check at or after document acquisition. A frozen-clock fixture had masked that difference.
+
+The monitor now selects the URL using the actual initial observation time, acquires the document, and fetches the index again before validation. It rejects an index change or failed recheck, preserves the actual document acquisition timestamp, and retains the final batch recheck. The authority validator and reviewed source package are unchanged.
+
+Validation: 28 monitor/currentness tests pass with advancing acquisition times, changed-index rejection, unavailable post-fetch index rejection and final rollover rejection. A bounded live check of all ten federal references used 22 requests: every statutory text matched the retained baseline, and every result was `publisher_metadata_changed`. Those are review conditions, not unchanged-currentness approvals. No receipt, retained source or database was updated. This check supersedes only the ten acquisition failures; it does not repeat or replace the earlier full TX collection or the outstanding NY keyed comparison.
