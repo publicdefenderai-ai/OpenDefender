@@ -33,7 +33,7 @@ The current generic individual punishment ranges do not replace independently ap
 
 ## Evidence and judicial context
 
-Forty-four statutory documents support 315 unique charge/source/role bindings. Thirty-seven exact retained objects are reused with their original acquisition dates. Seven source identities are newly admitted: §§20.07, 20A.03, 43.031, 43.041, 43.251 12.47 and Occupations Code §455.001. The comparison file independently records current official-page comparison times and raw chapter hashes. Full operative statute text remains separate from enrolled amendment markup.
+Forty-four statutory documents support 315 unique charge/source/role bindings. Thirty-seven exact retained objects are reused with their original acquisition dates. Seven source identities are newly admitted: §§20.07, 20A.03, 43.031, 43.041, 43.251, 12.47 and Occupations Code §455.001. The comparison file independently records current official-page comparison times and raw chapter hashes. Full operative statute text remains separate from enrolled amendment markup.
 
 The context index points to the exact already-retained *State v. Annunciation House* opinion and docket in the smuggling packet, with their original retrieval times and text hashes. Its conditional harboring explanation is linked in each choice's public source panel. The May 30, 2025 Supreme Court decision allowed a civil quo warranto action to proceed; it did not find a criminal violation or resolve all factual, constitutional or religious-freedom defenses. The opinion distinguishes mere shelter or essentials from knowing efforts to thwart detection. No brief or reversed trial order is presented as the controlling holding.
 
