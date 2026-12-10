@@ -38,3 +38,9 @@ The complete inventory remains 200 mappings, 20 packets, 37 held applications (3
 `node scripts/data-review/new-york-predicate-procedures/review.mjs --check`
 
 `node scripts/data-review/new-york-scope-inventory/review.mjs --check`
+
+## Opinion capture integrity
+
+Wright, Hernandez and Young now use bounded excerpts extracted from retained official-page browser DOM captures, with separate visible-text agreement and individual capture times. The capture artifacts include the surrounding opinions; Hernandez remains explicitly bounded to the majority passage, and the existing court, issue, disposition and application limits are unchanged. Gardner's already marker-free retained excerpt is unchanged.
+
+The publisher's Wright correction label predates its displayed decision date. Both are preserved as displayed; that correction label is not used as chronological proof. Browser capture hashes are not raw-response hashes, and these replacements neither certify subsequent history nor authorize publication.

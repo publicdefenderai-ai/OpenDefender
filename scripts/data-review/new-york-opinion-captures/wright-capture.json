@@ -1,0 +1,13 @@
+{
+  "url": "https://www.nycourts.gov/reporter/3dseries/2025/2025_05869.shtml",
+  "title": "People v Wright - 2025 NYSlipOp 05869",
+  "capturedAt": "2026-12-10T19:38:00.166Z",
+  "method": "Browser DOM serialization and visible text; not HTTP response bytes",
+  "identity": "2025 NY Slip Op 05869 [45 NY3d 125]",
+  "edition": "April 29, 2025",
+  "first": "Turning to defendant's challenge to his sentence,",
+  "last": "Order modified by remitting to Supreme Court, New York County, for further proceedings in accordance with the opinion herein and, as so modified, affirmed.",
+  "id": "wright",
+  "domSha256": "5c7c3c4bb79afa4e351c693428328ad9ce4110033d58cf822e1cd3b68e553399",
+  "visibleTextSha256": "74a19220f91e50544fcffcd9d463b710a04c072048de5947713cdabf33dd6c2f"
+}

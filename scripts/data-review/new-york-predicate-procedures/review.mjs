@@ -1,3 +1,4 @@
+import {validateOpinionAuthority} from '../new-york-opinion-captures/review.mjs';
 /** Bounded predicate-procedure qualifications; no sentencing determination or activation. */
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -77,7 +78,7 @@ export function build(sources=read('candidate-sources.json'),cases=read('judicia
  const page=gunzipSync(fs.readFileSync(new URL('A3005C.html.gz',here))).toString();
  if(hash(page)!==act.pageSha256||hash(act.text)!==act.contentSha256||hash(act.partAText)!==act.partASha256||hash(act.signatureRowHtml)!==act.signatureRowSha256||!page.includes(act.signatureRowHtml)||!act.signatureRowHtml.includes('May 09, 2025')||!act.signatureRowHtml.includes('signed chap.55'))throw Error('Enacted provenance mismatch');
  const extension=extensionEvidence(act),pleaCommencement=pleaDateEvidence(read('../new-york-plea-amendment/enactment.json'));
- for(const c of cases)if(hash(c.text)!==c.contentSha256||c.rawDocumentRetained!==false||c.pageSha256!==null||!c.sourceUrl.startsWith('https://www.nycourts.gov/reporter/')||!c.acquisitionLimitation)throw Error('Judicial excerpt provenance mismatch');
+ for(const c of cases){if(hash(c.text)!==c.contentSha256||c.rawDocumentRetained!==false||c.pageSha256!==null||!c.sourceUrl.startsWith('https://www.nycourts.gov/reporter/')||!c.acquisitionLimitation||/[【】]/u.test(c.text))throw Error('Judicial excerpt provenance mismatch');if(['wright','hernandez','young'].includes(c.id))validateOpinionAuthority(c);}
  const all=[...sources,...values['reused-sources.json']],byKey=new Map(all.map(s=>[s.sourceKey,s]));
  const bind=(key,role,startText,endText)=>{
   const s=byKey.get(key);if(!s)throw Error('Missing statutory dependency');

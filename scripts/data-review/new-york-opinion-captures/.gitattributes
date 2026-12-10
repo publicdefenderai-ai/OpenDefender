@@ -1,0 +1,2 @@
+# Preserve whitespace in the independently captured browser-visible evidence.
+*-visible.txt whitespace=-blank-at-eol,-blank-at-eof

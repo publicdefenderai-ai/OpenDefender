@@ -1,0 +1,13 @@
+{
+  "url": "https://www.nycourts.gov/Reporter/3dseries/2007/2007_03757.htm",
+  "title": "People v Chiddick (2007 NY Slip Op 03757)",
+  "capturedAt": "2026-12-10T19:34:45.713Z",
+  "method": "Browser DOM serialization and visible text; not HTTP response bytes",
+  "identity": "2007 NY Slip Op 03757 [8 NY3d 445]",
+  "edition": "May 30, 2007",
+  "first": "{**8 NY3d at 446}",
+  "last": "Order affirmed.",
+  "id": "Chiddick",
+  "domSha256": "41f0a30b61803b4cda012141815384ec26f538c2f4840df04fe89dcc3dd858fe",
+  "visibleTextSha256": "dafc944604057005b04a7dc0b22eca7b31f6674a6ecc331f2b4c67f06ed3cc57"
+}

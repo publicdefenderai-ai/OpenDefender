@@ -103,7 +103,9 @@ describe('NY predicate procedures and conditional sentencing',()=>{
  it('retains the actual judicial procedural limits instead of claiming statewide constitutional clearance',()=>{
   const cs=build().judicialContext;expect(cs.map((c:any)=>c.id)).toEqual(['wright','hernandez','young','gardner']);
   expect(cs[0].result).toContain('not reached');expect(cs[1].result).toContain('unpreserved');expect(cs[2].result).toContain('alternatively');expect(cs[3].result).toContain('does not decide authority');
-  expect(cs.every((c:any)=>c.rawDocumentRetained===false&&c.pageSha256===null&&c.acquisitionLimitation.includes('exit 56'))).toBe(true);
+  expect(cs.every((c:any)=>c.rawDocumentRetained===false&&c.pageSha256===null)).toBe(true);
+  expect(cs.slice(0,3).every((c:any)=>c.domDocumentRetained===true&&c.retrievedAt===null&&c.capturedAt&&c.domSha256&&c.visibleTextSha256)).toBe(true);
+  expect(cs[3].acquisitionLimitation).toContain('exit 56');
   expect(build().statements.find((s:any)=>s.id==='printed_reference').text).toContain('(1)(c)(v)');
  });
  it('rejects mutated evidence identities, contents, court metadata and enacted timing',()=>{
