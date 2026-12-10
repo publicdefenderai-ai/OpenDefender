@@ -5,12 +5,13 @@ import rows from '../shared/texas-kidnapping.json';
 import evidence from '../scripts/data-review/output/texas-kidnapping-evidence.json';
 import bills from '../scripts/data-review/output/texas-kidnapping-enactments.json';
 import context from '../scripts/data-review/output/texas-kidnapping-context.json';
-import {getChargeById} from '../shared/criminal-charges';
+import {getChargeById,chargeCategories} from '../shared/criminal-charges';
 import {getChargeExplanation} from '../shared/charge-explanations';
 import {resolveGuidanceCharge} from '../shared/guidance-charge-resolution';
 import {buildTexasManifestRecord,buildTexasSourceDatabaseSeed} from '../server/data/texas-source-database-seed';
 import {loadTexasAuthorityManifest} from '../server/data/texas-manifest-loader';
 import {expandTexasManifest} from '../server/data/texas-manifest-format';
+const primarySourceUrl=/^https:\/\/(?:(?:www\.|search\.)?txcourts\.gov|capitol\.texas\.gov)\//;
 const hash=(s:string)=>createHash('sha256').update(s).digest('hex');
 const sources=new Map<string,any>(Object.entries(evidence));
 const manifest=loadTexasAuthorityManifest();
@@ -97,10 +98,33 @@ it('bounds supervision and parole rather than promising probation or release',()
 it('retains independently hashed primary texts, bounded case passages and applicable Act transitions',()=>{
  expect(bills.map(b=>b.bill)).toEqual(['SB01067','SB00015']);
  for(const b of bills){expect(hash(b.text)).toBe(b.textSha256);for(const s of b.spans){expect(b.text.slice(s.start,s.end)).toBe(s.text);expect(hash(s.text)).toBe(s.sha256);}}
- for(const c of context){expect(c.sourceUrl).toMatch(/^https:\/\/(?:(?:www\.|search\.)?txcourts.gov|capitol.texas.gov)\//);expect(hash(c.text)).toBe(c.textSha256);for(const s of c.spans){expect(c.text.slice(s.start,s.end)).toBe(s.text);expect(hash(s.text)).toBe(s.sha256);}}
+ for(const c of context){expect(c.sourceUrl).toMatch(primarySourceUrl);expect(hash(c.text)).toBe(c.textSha256);for(const s of c.spans){expect(c.text.slice(s.start,s.end)).toBe(s.text);expect(hash(s.text)).toBe(s.sha256);}}
  expect(context.slice(0,6).every(c=>c.spans.length>0)).toBe(true);
  expect(context.find(c=>c.id==='butcher-docket')!.text).toContain('03/18/2015 MANDATE ISSD');
  expect(context.find(c=>c.id==='laster')!.scope).toContain('attempted aggravated kidnapping');
  expect(ordinary.penalty).toContain('September 1, 1994 only if no element occurred earlier');
  for(const row of aggravated)expect(row.penalty).toContain('September 1, 1995 only if no element occurred earlier');
+});
+
+it('classifies all kidnapping choices as violent and only the sexual-intent choice as sexual',()=>{
+ for(const row of rows){expect(chargeCategories['Violent Crimes']).toContain(row.id);expect(chargeCategories['Sexual Offenses'].includes(row.id)).toBe(row.id==='tx-pc-20-04-sexual-abuse');}
+});
+it('preserves both statutory deadly-weapon alternatives and binds their retained source',()=>{
+ const weapon=rows.find(row=>row.id==='tx-pc-20-04-deadly-weapon')!;
+ for(const phrase of ['a firearm or anything manifestly designed, made, or adapted for the purpose of inflicting death or serious bodily injury','anything that in the manner of its use or intended use is capable of causing death or serious bodily injury']){
+  expect(weapon.conduct).toContain(phrase);expect(evidence['PE:1.07'].text).toContain(phrase);
+ }
+ expect(weapon.references).toContainEqual({code:'PE',section:'1.07',subdivision:'(a)(17)',supportRole:'grading'});
+ for(const row of rows){expect(row.penalty).toBe(row.penalty.trim());expect(row.conduct).toBe(row.conduct.trim());}
+});
+it('links each named case to its retained official opinion in all explanation languages',()=>{
+ const names={hines:'Hines v. State, 75 S.W.3d 444',laster:'Laster v. State, 275 S.W.3d 512',brown:'Brown v. State, 98 S.W.3d 180',butcher:'Butcher v. State, 454 S.W.3d 13'};
+ for(const row of rows)for(const lang of ['en','es','zh']){
+  const explanation=getChargeExplanation(row.name,'TX',lang,row.id)!;
+  const cases=explanation.sources.filter(source=>source.url?.includes('txcourts.gov'));
+  const expected=row.id==='tx-pc-20-03-kidnapping'?['hines','laster']:['hines','laster','brown','butcher'];
+  expect(cases).toHaveLength(expected.length);
+  for(const id of expected){const retained=context.find(c=>c.id===id)!;expect(cases).toContainEqual(expect.objectContaining({citation:expect.stringContaining(names[id as keyof typeof names]),url:retained.sourceUrl,jurisdiction:'TX'}));}
+ }
+ for(const url of ['https://txcourtsxgov/opinion','https://capitolxtexasxgov/bill'])expect(url).not.toMatch(primarySourceUrl);
 });

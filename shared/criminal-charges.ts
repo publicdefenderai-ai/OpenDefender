@@ -94886,6 +94886,11 @@ for (const group of ["Violent Crimes", "Public Order"]) {
   const ids = texasReviewedRecords.filter(row => ["22.07", "42.06", "42.0601"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
 }
+// Kidnapping is violent conduct; only the exact sexual-intent branch joins sexual offenses.
+chargeCategories["Violent Crimes"] = [...new Set([...chargeCategories["Violent Crimes"],
+  ...texasReviewedRecords.filter(row => ["20.03", "20.04"].includes(row.references[0].section)).map(row => row.id),
+])];
+chargeCategories["Sexual Offenses"] = [...new Set([...chargeCategories["Sexual Offenses"], "tx-pc-20-04-sexual-abuse"])];
 for (const group of ["Violent Crimes", "Theft & Property"]) {
   const ids = texasReviewedRecords.filter(row => ["29.02", "29.03", "29.04", "20.02"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
