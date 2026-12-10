@@ -1,0 +1,195 @@
+[
+  {
+    "bill": "HB00605",
+    "session": "76R",
+    "url": "https://capitol.texas.gov/tlodocs/76R/billtext/html/HB00605F.htm",
+    "retrievedAt": "2026-12-09T06:48:59.115951+00:00",
+    "acquisition": "Official enrolled HTML decoded UTF-8 when valid, otherwise Windows-1252; tags removed, entities decoded, whitespace collapsed. Amendment markup remains text; current law is separately retained.",
+    "htmlSha256": "e798c5a7d4613ae3aa57feec019945dc257da16caec4b41e14eaaff6c2dbc2c9",
+    "text": "76(R) HB 605 Enrolled version - Bill Text 1-1 AN ACT 1-2 relating to reports regarding a missing child or missing person and 1-3 to the responsibility of local law enforcement to investigate 1-4 certain missing person reports; creating an offense. 1-5 BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: 1-6 SECTION 1. Article 62.009(a), Code of Criminal Procedure 1-7 (formerly Section 79.008(a), Human Resources Code, redesignated as 1-8 Article 62.009(a) by Chapter 1427, Acts of the 75th Legislature, 1-9 Regular Session, 1997), is amended and reenacted to conform to 1-10 Chapters 51 and 771, Acts of the 75th Legislature, Regular Session, 1-11 1997, to read as follows: 1-12 (a) Local law enforcement agencies, on receiving a report of 1-13 a missing child or a missing person, shall: 1-14 (1) if the subject of the report is a child and the 1-15 well-being of the child is in danger or if the subject of the 1-16 report is a person who is known by the agency to have or is 1-17 reported to have chronic dementia, including Alzheimer's dementia, 1-18 whether caused by illness, brain defect, or brain injury , 1-19 immediately start an investigation in order to determine the 1-20 present location of the child or person ; 1-21 (2) if the subject of the report is a child or person 1-22 other than a child or person described by Subdivision (1) [ if the 1-23 subject of the report is a child whose well-being is not considered 1-24 to be in danger ], start an investigation with due diligence in 2-1 order to determine the present location of the child or person; 2-2 (3) immediately enter the name of the child or person 2-3 into the clearinghouse , [ and ] the national crime information center 2-4 missing person file if the child or person meets the center's 2-5 criteria , and the Alzheimer's Association Safe Return crisis 2-6 number, if applicable, with all available identifying features such 2-7 as dental records, fingerprints, other physical characteristics, 2-8 and a description of the clothing worn when last seen, and all 2-9 available information describing any person reasonably believed to 2-10 have taken or retained the missing child or missing person; and 2-11 [ (4) on determining the location of a child under 2-12 Subdivision (1) or (2), other than a child who is subject to the 2-13 continuing jurisdiction of a district court, an officer may take 2-14 possession of the child and shall deliver or arrange for the 2-15 delivery of the child to a person entitled to possession of the 2-16 child. If the person entitled to possession of the child is not 2-17 immediately available, the law enforcement officer shall deliver 2-18 the child to the Department of Protective and Regulatory Services. ] 2-19 (4) inform the person who filed the report of the 2-20 missing child or missing person that the information will be 2-21 entered into the clearinghouse , [ and ] the national crime 2-22 information center missing person file , and the Alzheimer's 2-23 Association Safe Return crisis number, if applicable . 2-24 SECTION 2. Article 62.009, Code of Criminal Procedure 2-25 (formerly Section 79.008, Human Resources Code, redesignated as 2-26 Article 62.009 by Chapter 1427, Acts of the 75th Legislature, 2-27 Regular Session, 1997), is amended to read as follows to conform to 3-1 Chapter 51, Acts of the 75th Legislature, Regular Session, 1997, by 3-2 adding Subsection (g) to relocate language enacted by that chapter: 3-3 (g) On determining the location of a child under Subsection 3-4 (a)(1) or (2), other than a child who is subject to the continuing 3-5 jurisdiction of a district court, an officer may take possession of 3-6 the child and shall deliver or arrange for the delivery of the 3-7 child to a person entitled to possession of the child. If the 3-8 person entitled to possession of the child is not immediately 3-9 available, the law enforcement officer shall deliver the child to 3-10 the Department of Protective and Regulatory Services. 3-11 SECTION 3. Chapter 37, Penal Code, is amended by adding 3-12 Section 37.081 to read as follows: 3-13 Sec. 37.081. FALSE REPORT REGARDING MISSING CHILD OR MISSING 3-14 PERSON. (a) A person commits an offense if, with intent to 3-15 deceive, the person knowingly: 3-16 (1) files a false report of a missing child or missing 3-17 person with a law enforcement officer or agency; or 3-18 (2) makes a false statement to a law enforcement 3-19 officer or other employee of a law enforcement agency relating to a 3-20 missing child or missing person. 3-21 (b) An offense under this section is a Class C misdemeanor. 3-22 SECTION 4. This Act takes effect September 1, 1999. 3-23 SECTION 5. The importance of this legislation and the 3-24 crowded condition of the calendars in both houses create an 3-25 emergency and an imperative public necessity that the 3-26 constitutional rule requiring bills to be read on three several 3-27 days in each house be suspended, and this rule is hereby suspended. _______________________________ _______________________________ President of the Senate Speaker of the House I certify that H.B. No. 605 was passed by the House on March 30, 1999, by a non-record vote. _______________________________ Chief Clerk of the House I certify that H.B. No. 605 was passed by the Senate on May 10, 1999, by the following vote: Yeas 30, Nays 0. _______________________________ Secretary of the Senate APPROVED: _____________________ Date _____________________ Governor",
+    "textSha256": "738933dcc86ed96221a2b22b5f140ae193c6d5d6c584324add05610ba0664055",
+    "spans": [
+      {
+        "section": "1",
+        "start": 312,
+        "end": 3047,
+        "text": "SECTION 1. Article 62.009(a), Code of Criminal Procedure 1-7 (formerly Section 79.008(a), Human Resources Code, redesignated as 1-8 Article 62.009(a) by Chapter 1427, Acts of the 75th Legislature, 1-9 Regular Session, 1997), is amended and reenacted to conform to 1-10 Chapters 51 and 771, Acts of the 75th Legislature, Regular Session, 1-11 1997, to read as follows: 1-12 (a) Local law enforcement agencies, on receiving a report of 1-13 a missing child or a missing person, shall: 1-14 (1) if the subject of the report is a child and the 1-15 well-being of the child is in danger or if the subject of the 1-16 report is a person who is known by the agency to have or is 1-17 reported to have chronic dementia, including Alzheimer's dementia, 1-18 whether caused by illness, brain defect, or brain injury , 1-19 immediately start an investigation in order to determine the 1-20 present location of the child or person ; 1-21 (2) if the subject of the report is a child or person 1-22 other than a child or person described by Subdivision (1) [ if the 1-23 subject of the report is a child whose well-being is not considered 1-24 to be in danger ], start an investigation with due diligence in 2-1 order to determine the present location of the child or person; 2-2 (3) immediately enter the name of the child or person 2-3 into the clearinghouse , [ and ] the national crime information center 2-4 missing person file if the child or person meets the center's 2-5 criteria , and the Alzheimer's Association Safe Return crisis 2-6 number, if applicable, with all available identifying features such 2-7 as dental records, fingerprints, other physical characteristics, 2-8 and a description of the clothing worn when last seen, and all 2-9 available information describing any person reasonably believed to 2-10 have taken or retained the missing child or missing person; and 2-11 [ (4) on determining the location of a child under 2-12 Subdivision (1) or (2), other than a child who is subject to the 2-13 continuing jurisdiction of a district court, an officer may take 2-14 possession of the child and shall deliver or arrange for the 2-15 delivery of the child to a person entitled to possession of the 2-16 child. If the person entitled to possession of the child is not 2-17 immediately available, the law enforcement officer shall deliver 2-18 the child to the Department of Protective and Regulatory Services. ] 2-19 (4) inform the person who filed the report of the 2-20 missing child or missing person that the information will be 2-21 entered into the clearinghouse , [ and ] the national crime 2-22 information center missing person file , and the Alzheimer's 2-23 Association Safe Return crisis number, if applicable . 2-24",
+        "sha256": "bd5b4410ac09427a46d081294eb8e21ff00165c96a775515690710e8d4ec9f80"
+      },
+      {
+        "section": "2",
+        "start": 3048,
+        "end": 3994,
+        "text": "SECTION 2. Article 62.009, Code of Criminal Procedure 2-25 (formerly Section 79.008, Human Resources Code, redesignated as 2-26 Article 62.009 by Chapter 1427, Acts of the 75th Legislature, 2-27 Regular Session, 1997), is amended to read as follows to conform to 3-1 Chapter 51, Acts of the 75th Legislature, Regular Session, 1997, by 3-2 adding Subsection (g) to relocate language enacted by that chapter: 3-3 (g) On determining the location of a child under Subsection 3-4 (a)(1) or (2), other than a child who is subject to the continuing 3-5 jurisdiction of a district court, an officer may take possession of 3-6 the child and shall deliver or arrange for the delivery of the 3-7 child to a person entitled to possession of the child. If the 3-8 person entitled to possession of the child is not immediately 3-9 available, the law enforcement officer shall deliver the child to 3-10 the Department of Protective and Regulatory Services. 3-11",
+        "sha256": "056f5f476c69b5ad60376cb6dedf67194acc28a9598efbdd684353a90bbd7b68"
+      },
+      {
+        "section": "3",
+        "start": 3995,
+        "end": 4608,
+        "text": "SECTION 3. Chapter 37, Penal Code, is amended by adding 3-12 Section 37.081 to read as follows: 3-13 Sec. 37.081. FALSE REPORT REGARDING MISSING CHILD OR MISSING 3-14 PERSON. (a) A person commits an offense if, with intent to 3-15 deceive, the person knowingly: 3-16 (1) files a false report of a missing child or missing 3-17 person with a law enforcement officer or agency; or 3-18 (2) makes a false statement to a law enforcement 3-19 officer or other employee of a law enforcement agency relating to a 3-20 missing child or missing person. 3-21 (b) An offense under this section is a Class C misdemeanor. 3-22",
+        "sha256": "01e9d4488305aa956d0c583494704eec43e76f82384d1a77acc3979b3aaf2585"
+      },
+      {
+        "section": "4",
+        "start": 4609,
+        "end": 4665,
+        "text": "SECTION 4. This Act takes effect September 1, 1999. 3-23",
+        "sha256": "d0c4e6acfde58eddb6666e3e1c479e31a42b3a56ba32ddca4011257ac7af431c"
+      },
+      {
+        "section": "5",
+        "start": 4666,
+        "end": 4985,
+        "text": "SECTION 5. The importance of this legislation and the 3-24 crowded condition of the calendars in both houses create an 3-25 emergency and an imperative public necessity that the 3-26 constitutional rule requiring bills to be read on three several 3-27 days in each house be suspended, and this rule is hereby suspended.",
+        "sha256": "25b63a0af8417f8058a2acb009c1b75b4ac809da1c16bcb39d535609e73d4ec5"
+      }
+    ]
+  },
+  {
+    "bill": "HB00888",
+    "session": "86R",
+    "url": "https://capitol.texas.gov/tlodocs/86R/billtext/html/HB00888F.htm",
+    "retrievedAt": "2026-12-09T06:48:59.357927+00:00",
+    "acquisition": "Official enrolled HTML decoded UTF-8 when valid, otherwise Windows-1252; tags removed, entities decoded, whitespace collapsed. Amendment markup remains text; current law is separately retained.",
+    "htmlSha256": "cc7e152a166c54a79fa7b67e9603f3ba27e4e22d03926f9ffc58157ba0136ae6",
+    "text": "86(R) HB 888 - Enrolled version - Bill Text td { font-family: Courier, Arial, sans-serif; font-size: 10pt; } table { empty-cells:show; } H.B. No. 888 AN ACT relating to creating the criminal offense of misrepresenting a child as a family member at a port of entry. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. Chapter 37, Penal Code, is amended by adding Section 37.082 to read as follows: Sec. 37.082. MISREPRESENTING CHILD AS FAMILY MEMBER AT PORT OF ENTRY. (a) In this section: (1) \"Child\" means a person younger than 18 years of age. (2) \"Family member\" means a person who is related to another person by consanguinity or affinity. (3) \"Port of entry\" means a place designated by executive order of the president of the United States, by order of the United States secretary of the treasury, or by act of the United States Congress at which a customs officer is authorized to enforce customs laws. (b) A person commits an offense if the person, with intent to commit an offense under Section 20A.02, knowingly misrepresents a child as a family member of the person to a peace officer or federal special investigator at a port of entry. (c) An offense under this section is a Class B misdemeanor. (d) If conduct that constitutes an offense under this section also constitutes an offense under another law, the actor may be prosecuted under this section, the other law, or both. SECTION 2. This Act takes effect September 1, 2019. ______________________________ ______________________________ President of the Senate Speaker of the House I certify that H.B. No. 888 was passed by the House on May 2, 2019, by the following vote: Yeas 94, Nays 46, 2 present, not voting; and that the House concurred in Senate amendments to H.B. No. 888 on May 23, 2019, by the following vote: Yeas 100, Nays 43, 1 present, not voting. ______________________________ Chief Clerk of the House I certify that H.B. No. 888 was passed by the Senate, with amendments, on May 21, 2019, by the following vote: Yeas 30, Nays 1. ______________________________ Secretary of the Senate APPROVED: __________________ Date __________________ Governor",
+    "textSha256": "9c3a0651490608d3f3fd09941925c9aa79bf2cf25e401d2022d5bd274a00f2f5",
+    "spans": [
+      {
+        "section": "1",
+        "start": 321,
+        "end": 1402,
+        "text": "SECTION 1. Chapter 37, Penal Code, is amended by adding Section 37.082 to read as follows: Sec. 37.082. MISREPRESENTING CHILD AS FAMILY MEMBER AT PORT OF ENTRY. (a) In this section: (1) \"Child\" means a person younger than 18 years of age. (2) \"Family member\" means a person who is related to another person by consanguinity or affinity. (3) \"Port of entry\" means a place designated by executive order of the president of the United States, by order of the United States secretary of the treasury, or by act of the United States Congress at which a customs officer is authorized to enforce customs laws. (b) A person commits an offense if the person, with intent to commit an offense under Section 20A.02, knowingly misrepresents a child as a family member of the person to a peace officer or federal special investigator at a port of entry. (c) An offense under this section is a Class B misdemeanor. (d) If conduct that constitutes an offense under this section also constitutes an offense under another law, the actor may be prosecuted under this section, the other law, or both.",
+        "sha256": "37dd826e88a7d9308216835cdf7d483a28b64e658d095782480be0bb52767d1f"
+      },
+      {
+        "section": "2",
+        "start": 1403,
+        "end": 1454,
+        "text": "SECTION 2. This Act takes effect September 1, 2019.",
+        "sha256": "d4e400b6c1d0c7c71eddf9d3ff91d0c89accd8ff286bcd1e16884bf0dd3502c0"
+      }
+    ]
+  },
+  {
+    "bill": "SB01820",
+    "session": "86R",
+    "url": "https://capitol.texas.gov/tlodocs/86R/billtext/html/SB01820F.htm",
+    "retrievedAt": "2026-12-09T06:48:59.575611+00:00",
+    "acquisition": "Official enrolled HTML decoded UTF-8 when valid, otherwise Windows-1252; tags removed, entities decoded, whitespace collapsed. Amendment markup remains text; current law is separately retained.",
+    "htmlSha256": "58a1074057e7f5caf48e9b08f2533937b9e36d0b6c5aa34683ac7f4d3afe136a",
+    "text": "86(R) SB 1820 - Enrolled version - Bill Text td { font-family: Courier, Arial, sans-serif; font-size: 10pt; } table { empty-cells:show; } S.B. No. 1820 AN ACT relating to the prosecution of the criminal offense of impersonating a public servant. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. Section 37.11(a), Penal Code, is amended to read as follows: (a) A person commits an offense if the person [ he ]: (1) impersonates a public servant with intent to induce another to submit to the person's [ his ] pretended official authority or to rely on the person's [ his ] pretended official acts; or (2) knowingly purports to exercise , without legal authority, any function of a public servant or of a public office, including that of a judge and court[ , and the position or office through which he purports to exercise a function of a public servant or public office has no lawful existence under the constitution or laws of this state or of the United States ]. SECTION 2. The change in law made by this Act applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 3. This Act takes effect September 1, 2019. ______________________________ ______________________________ President of the Senate Speaker of the House I hereby certify that S.B. No. 1820 passed the Senate on April 17, 2019, by the following vote: Yeas 31, Nays 0. ______________________________ Secretary of the Senate I hereby certify that S.B. No. 1820 passed the House on May 14, 2019, by the following vote: Yeas 140, Nays 1, two present not voting. ______________________________ Chief Clerk of the House Approved: ______________________________ Date ______________________________ Governor",
+    "textSha256": "e959332241a32d6614015359c941c7ede329d9a96af91d81dd23d70f654c70f8",
+    "spans": [
+      {
+        "section": "1",
+        "start": 302,
+        "end": 983,
+        "text": "SECTION 1. Section 37.11(a), Penal Code, is amended to read as follows: (a) A person commits an offense if the person [ he ]: (1) impersonates a public servant with intent to induce another to submit to the person's [ his ] pretended official authority or to rely on the person's [ his ] pretended official acts; or (2) knowingly purports to exercise , without legal authority, any function of a public servant or of a public office, including that of a judge and court[ , and the position or office through which he purports to exercise a function of a public servant or public office has no lawful existence under the constitution or laws of this state or of the United States ].",
+        "sha256": "9e83c64a5ba74f1a3517cb3ce80ea29c4969ed35a5412c2eba3c2db8220f967e"
+      },
+      {
+        "section": "2",
+        "start": 984,
+        "end": 1451,
+        "text": "SECTION 2. The change in law made by this Act applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date.",
+        "sha256": "00cfcd65b4101cc6c9eb57a00d7ef094ffb99f35189295a0ac52f3a9d30d90dc"
+      },
+      {
+        "section": "3",
+        "start": 1452,
+        "end": 1503,
+        "text": "SECTION 3. This Act takes effect September 1, 2019.",
+        "sha256": "45e4d24437b67cc99141910820bad8ee5fc5a4e84ac22c1d2315b122e1a9b82b"
+      }
+    ]
+  },
+  {
+    "bill": "HB00683",
+    "session": "85R",
+    "url": "https://capitol.texas.gov/tlodocs/85R/billtext/html/HB00683F.htm",
+    "retrievedAt": "2026-12-09T06:48:59.845403+00:00",
+    "acquisition": "Official enrolled HTML decoded UTF-8 when valid, otherwise Windows-1252; tags removed, entities decoded, whitespace collapsed. Amendment markup remains text; current law is separately retained.",
+    "htmlSha256": "19830da3a275d39ac281079d23531d967b5c6721a6836e5347a9c90ba7e423d0",
+    "text": "85(R) HB 683 - Enrolled version - Bill Text td { font-family: Courier, Arial, sans-serif; font-size: 10pt; } table { empty-cells:show; } H.B. No. 683 AN ACT relating to the prosecution of the offense of possession or use of law enforcement identification, insignia, or vehicles in a municipality and the clarification of the offenses of false identification as a peace officer and misrepresentation of property. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. The heading to Section 341.904, Local Government Code, is amended to read as follows: Sec. 341.904. POSSESSION OR USE OF LAW ENFORCEMENT IDENTIFICATION, INSIGNIA, OR VEHICLE IN A [ POPULOUS ] MUNICIPALITY. SECTION 2. Section 341.904(b), Local Government Code, is amended to read as follows: (b) A [ In a municipality with a population of 1.18 million or more located primarily in a county with a population of 2 million or more, a ] person commits an offense if in a municipality the person intentionally or knowingly: (1) uses, possesses, or wears: (A) a police identification item of the municipal police department; (B) an item bearing the insignia or design prescribed by the police chief of the municipality for officers and employees of the municipal police department to use while engaged in official activities; or (C) within the municipal police department's jurisdiction, an item that is deceptively similar to a police identification item of the department; (2) uses, within the municipal police department's jurisdiction, the name of the department in connection with an object to create the appearance that the object belongs to or is used by the department; or (3) uses, possesses, or operates, within the municipal police department's jurisdiction, a marked patrol vehicle that is deceptively similar to a department patrol vehicle. SECTION 3. Section 37.12, Penal Code, is amended by amending Subsections (a), (b), and (d) and adding Subsections (b-1) and (c-1) to read as follows: (a) A person commits an offense if: (1) the person makes, provides to another person, or possesses a card, document, badge, insignia, shoulder emblem, or other item , including a vehicle, bearing an insignia of a law enforcement agency that identifies a person as a peace officer or a reserve law enforcement officer; and (2) the person who makes, provides, or possesses the item bearing the insignia knows that the person so identified by the item is not commissioned as a peace officer or reserve law enforcement officer as indicated on the item. (b) It is a defense to prosecution under this section that: (1) the card, document, badge, insignia, shoulder emblem, or other item bearing an insignia of a law enforcement agency clearly identifies the person as an honorary or junior peace officer or reserve law enforcement officer, or as a member of a junior posse; or (2) the person identified as a peace officer or reserve law enforcement officer by the item bearing the insignia was commissioned in that capacity when the item was made . (b-1) It is an exception to the application of this section that [ ; or [ (3) ] the item was used or intended for use exclusively for decorative purposes or in an artistic or dramatic presentation. (c-1) For purposes of this section, an item bearing an insignia of a law enforcement agency includes an item that contains the word \"police,\" \"sheriff,\" \"constable,\" or \"trooper.\" (d) A person commits an offense if the person intentionally or knowingly misrepresents an object , including a vehicle, as property belonging to a law enforcement agency. For purposes of this subsection, intentionally or knowingly misrepresenting an object as property belonging to a law enforcement agency includes intentionally or knowingly displaying an item bearing an insignia of a law enforcement agency in a manner that would lead a reasonable person to interpret the item as property belonging to a law enforcement agency. SECTION 4. This Act takes effect September 1, 2017. ______________________________ ______________________________ President of the Senate Speaker of the House I certify that H.B. No. 683 was passed by the House on May 2, 2017, by the following vote: Yeas 134, Nays 11, 1 present, not voting. ______________________________ Chief Clerk of the House I certify that H.B. No. 683 was passed by the Senate on May 24, 2017, by the following vote: Yeas 30, Nays 1. ______________________________ Secretary of the Senate APPROVED: _____________________ Date _____________________ Governor",
+    "textSha256": "aef362591581f0dce92d8bfb9c6d5b538b6040f609d10a1520c7648a57833360",
+    "spans": [
+      {
+        "section": "1",
+        "start": 468,
+        "end": 684,
+        "text": "SECTION 1. The heading to Section 341.904, Local Government Code, is amended to read as follows: Sec. 341.904. POSSESSION OR USE OF LAW ENFORCEMENT IDENTIFICATION, INSIGNIA, OR VEHICLE IN A [ POPULOUS ] MUNICIPALITY.",
+        "sha256": "506fb7eed584dcac349e23f3a969dbe2f44f70e61eb53581c20886d7cb4d406c"
+      },
+      {
+        "section": "2",
+        "start": 685,
+        "end": 1826,
+        "text": "SECTION 2. Section 341.904(b), Local Government Code, is amended to read as follows: (b) A [ In a municipality with a population of 1.18 million or more located primarily in a county with a population of 2 million or more, a ] person commits an offense if in a municipality the person intentionally or knowingly: (1) uses, possesses, or wears: (A) a police identification item of the municipal police department; (B) an item bearing the insignia or design prescribed by the police chief of the municipality for officers and employees of the municipal police department to use while engaged in official activities; or (C) within the municipal police department's jurisdiction, an item that is deceptively similar to a police identification item of the department; (2) uses, within the municipal police department's jurisdiction, the name of the department in connection with an object to create the appearance that the object belongs to or is used by the department; or (3) uses, possesses, or operates, within the municipal police department's jurisdiction, a marked patrol vehicle that is deceptively similar to a department patrol vehicle.",
+        "sha256": "42230ff0d160fa01a8d305faac58d0dad5d98d8dbc61bd0054a4539df48ba1ac"
+      },
+      {
+        "section": "3",
+        "start": 1827,
+        "end": 3928,
+        "text": "SECTION 3. Section 37.12, Penal Code, is amended by amending Subsections (a), (b), and (d) and adding Subsections (b-1) and (c-1) to read as follows: (a) A person commits an offense if: (1) the person makes, provides to another person, or possesses a card, document, badge, insignia, shoulder emblem, or other item , including a vehicle, bearing an insignia of a law enforcement agency that identifies a person as a peace officer or a reserve law enforcement officer; and (2) the person who makes, provides, or possesses the item bearing the insignia knows that the person so identified by the item is not commissioned as a peace officer or reserve law enforcement officer as indicated on the item. (b) It is a defense to prosecution under this section that: (1) the card, document, badge, insignia, shoulder emblem, or other item bearing an insignia of a law enforcement agency clearly identifies the person as an honorary or junior peace officer or reserve law enforcement officer, or as a member of a junior posse; or (2) the person identified as a peace officer or reserve law enforcement officer by the item bearing the insignia was commissioned in that capacity when the item was made . (b-1) It is an exception to the application of this section that [ ; or [ (3) ] the item was used or intended for use exclusively for decorative purposes or in an artistic or dramatic presentation. (c-1) For purposes of this section, an item bearing an insignia of a law enforcement agency includes an item that contains the word \"police,\" \"sheriff,\" \"constable,\" or \"trooper.\" (d) A person commits an offense if the person intentionally or knowingly misrepresents an object , including a vehicle, as property belonging to a law enforcement agency. For purposes of this subsection, intentionally or knowingly misrepresenting an object as property belonging to a law enforcement agency includes intentionally or knowingly displaying an item bearing an insignia of a law enforcement agency in a manner that would lead a reasonable person to interpret the item as property belonging to a law enforcement agency.",
+        "sha256": "5bb1c185d8c21fc234ae4f8f9b4ca514a763aec8b4846b4ef9a905c2caa4999e"
+      },
+      {
+        "section": "4",
+        "start": 3929,
+        "end": 3980,
+        "text": "SECTION 4. This Act takes effect September 1, 2017.",
+        "sha256": "fd7296a9fde9f19a97c8c038aa5ac97da351c90bf16b33a90bfae6e1a96ed2d4"
+      }
+    ]
+  },
+  {
+    "bill": "SB01490",
+    "session": "82R",
+    "url": "https://capitol.texas.gov/tlodocs/82R/billtext/html/SB01490F.htm",
+    "retrievedAt": "2026-12-09T06:49:00.155578+00:00",
+    "acquisition": "Official enrolled HTML decoded UTF-8 when valid, otherwise Windows-1252; tags removed, entities decoded, whitespace collapsed. Amendment markup remains text; current law is separately retained.",
+    "htmlSha256": "d3fd2947d83c2516fcb9046e99ae95a17f5ca0ea167e9f7f26ced400ca778d1b",
+    "text": "82(R) SB 1490 - Enrolled version - Bill Text td { font-family: Courier, Arial, sans-serif; font-size: 10pt; } table { empty-cells:show; } S.B. No. 1490 AN ACT relating to the recording of proceedings and the issuance of a warrant to take physical custody of a child in certain suits affecting the parent-child relationship; creating an offense. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. Section 152.105, Family Code, is amended by adding Subsection (d) to read as follows: (d) A record of all of the proceedings under this chapter relating to a child custody determination made in a foreign country or to the enforcement of an order for the return of the child made under the Hague Convention on the Civil Aspects of International Child Abduction shall be made by a court reporter or as provided by Section 201.009. SECTION 2. Section 152.311, Family Code, is amended by amending Subsection (c) and adding Subsection (c-1) to read as follows: (c) A warrant to take physical custody of a child must: (1) recite the facts upon which a conclusion of imminent serious physical harm or removal from the jurisdiction is based; (2) direct law enforcement officers to take physical custody of the child immediately; [ and ] (3) state the date for the hearing on the petition; and (4) provide for the safe interim placement of the child pending further order of the court and impose conditions on placement of the child to ensure the appearance of the child and the child's custodian [ provide for the placement of the child pending final relief ]. (c-1) If the petition seeks to enforce a child custody determination made in a foreign country or an order for the return of the child made under the Hague Convention on the Civil Aspects of International Child Abduction, the court may place a child with a parent or family member in accordance with Subsection (c)(4) only if the parent or family member has significant ties to the jurisdiction of the court. If a parent or family member of the child does not have significant ties to the jurisdiction of the court, the court shall provide for the delivery of the child to the Department of Family and Protective Services in the manner provided for the delivery of a missing child by Section 262.007(c). SECTION 3. Chapter 37, Penal Code, is amended by adding Section 37.14 to read as follows: Sec. 37.14. FALSE STATEMENT REGARDING CHILD CUSTODY DETERMINATION MADE IN FOREIGN COUNTRY. (a) For purposes of this section, \"child custody determination\" has the meaning assigned by Section 152.102, Family Code. (b) A person commits an offense if the person knowingly makes or causes to be made a false statement relating to a child custody determination made in a foreign country during a hearing held under Chapter 152 or Subchapter I, Chapter 153, Family Code. (c) An offense under this section is a felony of the third degree. SECTION 4. Subsection (f), Section 152.311, Family Code, is repealed. SECTION 5. This Act takes effect September 1, 2011. ______________________________ ______________________________ President of the Senate Speaker of the House I hereby certify that S.B. No. 1490 passed the Senate on April 12, 2011, by the following vote: Yeas 31, Nays 0. ______________________________ Secretary of the Senate I hereby certify that S.B. No. 1490 passed the House on May 5, 2011, by the following vote: Yeas 144, Nays 1, two present not voting. ______________________________ Chief Clerk of the House Approved: ______________________________ Date ______________________________ Governor",
+    "textSha256": "ba5be3643e1b4ef107e1ac1478d959dc1ee408c39aa74fa6854f47bd259b5c46",
+    "spans": [
+      {
+        "section": "1",
+        "start": 401,
+        "end": 840,
+        "text": "SECTION 1. Section 152.105, Family Code, is amended by adding Subsection (d) to read as follows: (d) A record of all of the proceedings under this chapter relating to a child custody determination made in a foreign country or to the enforcement of an order for the return of the child made under the Hague Convention on the Civil Aspects of International Child Abduction shall be made by a court reporter or as provided by Section 201.009.",
+        "sha256": "1c13a8f2e1c37d2fceba4b42b13cba8b0e7bbedf82b7b52538059df62f3ce5d9"
+      },
+      {
+        "section": "2",
+        "start": 841,
+        "end": 2268,
+        "text": "SECTION 2. Section 152.311, Family Code, is amended by amending Subsection (c) and adding Subsection (c-1) to read as follows: (c) A warrant to take physical custody of a child must: (1) recite the facts upon which a conclusion of imminent serious physical harm or removal from the jurisdiction is based; (2) direct law enforcement officers to take physical custody of the child immediately; [ and ] (3) state the date for the hearing on the petition; and (4) provide for the safe interim placement of the child pending further order of the court and impose conditions on placement of the child to ensure the appearance of the child and the child's custodian [ provide for the placement of the child pending final relief ]. (c-1) If the petition seeks to enforce a child custody determination made in a foreign country or an order for the return of the child made under the Hague Convention on the Civil Aspects of International Child Abduction, the court may place a child with a parent or family member in accordance with Subsection (c)(4) only if the parent or family member has significant ties to the jurisdiction of the court. If a parent or family member of the child does not have significant ties to the jurisdiction of the court, the court shall provide for the delivery of the child to the Department of Family and Protective Services in the manner provided for the delivery of a missing child by Section 262.007(c).",
+        "sha256": "91d3123a89ebe030b54e1999b4e464cda570f4aa9b6c9b2a37e426f4626572e3"
+      },
+      {
+        "section": "3",
+        "start": 2269,
+        "end": 2890,
+        "text": "SECTION 3. Chapter 37, Penal Code, is amended by adding Section 37.14 to read as follows: Sec. 37.14. FALSE STATEMENT REGARDING CHILD CUSTODY DETERMINATION MADE IN FOREIGN COUNTRY. (a) For purposes of this section, \"child custody determination\" has the meaning assigned by Section 152.102, Family Code. (b) A person commits an offense if the person knowingly makes or causes to be made a false statement relating to a child custody determination made in a foreign country during a hearing held under Chapter 152 or Subchapter I, Chapter 153, Family Code. (c) An offense under this section is a felony of the third degree.",
+        "sha256": "5409d9dddfee4e7d3053e4ca3bea1df10db79986fa75ae2dd9935790151496d8"
+      },
+      {
+        "section": "4",
+        "start": 2891,
+        "end": 2960,
+        "text": "SECTION 4. Subsection (f), Section 152.311, Family Code, is repealed.",
+        "sha256": "3b222122e905bdcb2df97c23b3d9180261776905056e705b3f316cf1ebfb09c1"
+      },
+      {
+        "section": "5",
+        "start": 2961,
+        "end": 3012,
+        "text": "SECTION 5. This Act takes effect September 1, 2011.",
+        "sha256": "11117e4b97967763e8d9b373c6709e03a3a98d72aad76627062f33b7c98afbb3"
+      }
+    ]
+  }
+]

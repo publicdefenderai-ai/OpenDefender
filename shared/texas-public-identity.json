@@ -1,0 +1,530 @@
+[
+  {
+    "id": "tx-pc-37-081-report",
+    "name": "False missing-person report",
+    "officialTitle": "FALSE REPORT REGARDING MISSING CHILD OR MISSING PERSON.",
+    "category": "misdemeanor",
+    "code": "37.081(a)(1)",
+    "citation": "Tex. Penal Code §37.081(a)(1)",
+    "conduct": "With intent to deceive, knowingly filing a false report of a missing child or missing person with a law enforcement officer or agency. The prosecution must establish both knowing falsity and intent to deceive; an honestly mistaken report is not enough under these elements. This is the missing-person provision, not the separate material-criminal-investigation offense in §37.08. A statement means a representation of fact under §37.01(3).",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500 under §12.23. The repeat rule in §12.43(c) covers only §§42.01 and 49.02 and does not increase this offense’s punishment. H.B.605 (1999), §4, made the new offense effective September 1, 1999; this choice does not apply it to earlier conduct.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.081",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.081",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-081-statement",
+    "name": "False missing-person statement",
+    "officialTitle": "FALSE REPORT REGARDING MISSING CHILD OR MISSING PERSON.",
+    "category": "misdemeanor",
+    "code": "37.081(a)(2)",
+    "citation": "Tex. Penal Code §37.081(a)(2)",
+    "conduct": "With intent to deceive, knowingly making a false statement to a law enforcement officer or another employee of a law enforcement agency relating to a missing child or missing person. The prosecution must establish both knowing falsity and intent to deceive; an honestly mistaken report is not enough under these elements. This is the missing-person provision, not the separate material-criminal-investigation offense in §37.08. A statement means a representation of fact under §37.01(3).",
+    "penalty": "Class C misdemeanor: ordinarily a fine up to $500 under §12.23. The repeat rule in §12.43(c) covers only §§42.01 and 49.02 and does not increase this offense’s punishment. H.B.605 (1999), §4, made the new offense effective September 1, 1999; this choice does not apply it to earlier conduct.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.081",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.081",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-082-port-entry",
+    "name": "Misrepresenting a child as family at a port of entry",
+    "officialTitle": "MISREPRESENTING CHILD AS FAMILY MEMBER AT PORT OF ENTRY.",
+    "category": "misdemeanor",
+    "code": "37.082(b)",
+    "citation": "Tex. Penal Code §37.082(b)",
+    "conduct": "With intent to commit a trafficking offense under §20A.02, knowingly misrepresenting a child as the actor’s family member to a peace officer or federal special investigator at a qualifying port of entry. A child is younger than 18; family membership means relation by consanguinity or affinity. The port must be a place designated by the President, Treasury Secretary or Congress where a customs officer is authorized to enforce customs laws. The trafficking-intent element is essential: a false family claim, immigration status or presence at a border does not by itself establish this offense. The intended §20A.02 trafficking route must be identified and supported; its force, fraud, coercion, age, disability or prohibited-conduct conditions are not interchangeable. Peace-officer and federal-special-investigator status follow the incorporated statutory definitions, not any person’s badge or job label. Subsection (d) permits prosecution here, under another law covering the same conduct, or both; it does not establish guilt of another offense.",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. If a qualifying prior Class A or Class B misdemeanor or felony conviction is shown at trial, §12.43(b) provides a fine-only alternative up to $2,000 or, if confinement is imposed, 30 to 180 days, with or without that fine. The prior does not change this offense to a Class A misdemeanor. H.B.888 (2019), §2, made this offense effective September 1, 2019; it does not authorize retroactive application.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.082",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.082",
+        "subdivision": "(a),(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(36),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2A.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2A.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-11-pretended-authority",
+    "name": "Impersonating a public servant: pretended authority or acts",
+    "officialTitle": "IMPERSONATING PUBLIC SERVANT.",
+    "category": "felony",
+    "code": "37.11(a)(1)",
+    "citation": "Tex. Penal Code §37.11(a)(1)",
+    "conduct": "Falsely representing oneself as a public servant with intent to induce another to submit to the pretended official authority or rely on the pretended official acts. Public servant has the broader §1.07(a)(41) definition, including specified government officers or employees, jurors, arbitrators and other listed roles; it is not limited to police. In State v. Coleman (Tex. Crim. App. 2026), the court explained that an actual public servant alleged to impersonate a different type of public servant must falsely represent being that different type. Truthfully identifying oneself as a cattle ranger did not become impersonation merely because the investigation allegedly exceeded the ranger’s statutory scope. That case-specific holding does not exempt all conduct by an actual official or replace the intent element.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony convictions may change punishment under §12.42; the ordinary range does not assume those findings. S.B.1820 (2019), §§2–3, applies the amended text from September 1, 2019 only when no element occurred earlier. Earlier-element conduct remains governed by the earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.11",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.11",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-11-unauthorized-function",
+    "name": "Impersonating a public servant: unauthorized official function",
+    "officialTitle": "IMPERSONATING PUBLIC SERVANT.",
+    "category": "felony",
+    "code": "37.11(a)(2)",
+    "citation": "Tex. Penal Code §37.11(a)(2)",
+    "conduct": "Knowingly purporting to exercise, without legal authority, a function of a public servant or public office, including a judge or court. Public servant has the broader §1.07(a)(41) definition, including specified government officers or employees, jurors, arbitrators and other listed roles; it is not limited to police. This branch requires the purported exercise of an official function; it does not automatically criminalize every act outside an official’s assigned duties. State v. Coleman (Tex. Crim. App. 2026) held that the supported consensual interview there did not purport to exercise official authority under this branch. The court expressly did not decide whether taking the phone violated this branch. The current text no longer requires that the claimed office itself have no lawful existence.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony convictions may change punishment under §12.42; the ordinary range does not assume those findings. S.B.1820 (2019), §§2–3, applies the amended text from September 1, 2019 only when no element occurred earlier. Earlier-element conduct remains governed by the earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.11",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.11",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-12-false-officer-item",
+    "name": "False officer identification: making, providing or possessing an item",
+    "officialTitle": "FALSE IDENTIFICATION AS PEACE OFFICER; MISREPRESENTATION OF PROPERTY.",
+    "category": "misdemeanor",
+    "code": "37.12(a)",
+    "citation": "Tex. Penal Code §37.12(a)",
+    "conduct": "Making, providing to another person, or possessing an item, including a vehicle, bearing law-enforcement insignia that identifies a person as a peace officer or reserve law enforcement officer, while knowing that person is not commissioned as indicated. Possessing a law-enforcement-themed object alone does not dispense with the identification and knowledge conditions. Commissioned status and the reserve designation incorporated through Occupations Code §1701.001(6) must be established for the relevant person and item. Subsection (b) supplies alternative defenses when the item clearly identifies honorary/junior status or junior-posse membership, or when the person was commissioned in the indicated capacity when the item was made. These are defenses with the §2.03 burden framework, not blanket permission for every displayed badge. Subsection (b-1) is a separate exception for an item used or intended exclusively for decorative purposes or an artistic or dramatic presentation; under §2.02 the accusation and proof must negate an applicable statutory exception. Insignia include the words police, sheriff, constable and trooper. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. If a qualifying prior Class A or Class B misdemeanor or felony conviction is shown at trial, §12.43(b) provides a fine-only alternative up to $2,000 or, if confinement is imposed, 30 to 180 days, with or without that fine. The prior does not change this offense to a Class A misdemeanor. The current vehicle, words-as-insignia and property-misrepresentation text reflects H.B.683 (2017), effective September 1, 2017; earlier conduct requires the applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.12",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.12",
+        "subdivision": "(b)-(c-1),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2A.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-12-agency-property",
+    "name": "Misrepresenting an object as law-enforcement property",
+    "officialTitle": "FALSE IDENTIFICATION AS PEACE OFFICER; MISREPRESENTATION OF PROPERTY.",
+    "category": "misdemeanor",
+    "code": "37.12(d)",
+    "citation": "Tex. Penal Code §37.12(d)",
+    "conduct": "Intentionally or knowingly misrepresenting an object, including a vehicle, as property belonging to a law enforcement agency. This includes intentionally or knowingly displaying law-enforcement insignia in a manner that would lead a reasonable person to interpret the item as agency property. This is a separate agency-property branch; it does not require pretending to hold a particular officer’s commission. Subsection (b) supplies alternative defenses when the item clearly identifies honorary/junior status or junior-posse membership, or when the person was commissioned in the indicated capacity when the item was made. These are defenses with the §2.03 burden framework, not blanket permission for every displayed badge. Subsection (b-1) is a separate exception for an item used or intended exclusively for decorative purposes or an artistic or dramatic presentation; under §2.02 the accusation and proof must negate an applicable statutory exception. Insignia include the words police, sheriff, constable and trooper. ",
+    "penalty": "Class B misdemeanor: ordinarily up to 180 days in jail, a fine up to $2,000, or both under §12.22. If a qualifying prior Class A or Class B misdemeanor or felony conviction is shown at trial, §12.43(b) provides a fine-only alternative up to $2,000 or, if confinement is imposed, 30 to 180 days, with or without that fine. The prior does not change this offense to a Class A misdemeanor. The current vehicle, words-as-insignia and property-misrepresentation text reflects H.B.683 (2017), effective September 1, 2017; earlier conduct requires the applicable earlier text.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.12",
+        "subdivision": "(d)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.12",
+        "subdivision": "(b)-(c-1),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "2A.001",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-14-chapter-152",
+    "name": "False foreign-custody statement: Chapter 152 hearing",
+    "officialTitle": "FALSE STATEMENT REGARDING CHILD CUSTODY DETERMINATION MADE IN FOREIGN COUNTRY.",
+    "category": "felony",
+    "code": "37.14(b)",
+    "citation": "Tex. Penal Code §37.14(b)",
+    "conduct": "Knowingly making or causing a false statement relating to a child custody determination made in a foreign country during a hearing under Family Code Chapter 152. The referenced determination must concern legal custody, physical custody or visitation, including permanent, temporary, initial or modified orders. An order only for child support or another monetary obligation is excluded from that definition. A statement means a representation of fact. The required hearing setting and foreign determination cannot be replaced by any family disagreement or any court appearance. This choice describes falsification during the specified hearing; it does not decide whether a foreign order is enforceable, whether abduction occurred, or whether a parenting measure should be imposed.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony convictions may change punishment under §12.42; the ordinary range does not assume those findings. S.B.1490 (2011), §5, made the new offense effective September 1, 2011; this choice does not apply it to earlier conduct.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.14",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.14",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "152.102",
+        "subdivision": "(2)-(3),(6),(11)-(12),(14),(16)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "152.105",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-14-abduction-hearing",
+    "name": "False foreign-custody statement: abduction-prevention hearing",
+    "officialTitle": "FALSE STATEMENT REGARDING CHILD CUSTODY DETERMINATION MADE IN FOREIGN COUNTRY.",
+    "category": "felony",
+    "code": "37.14(b)",
+    "citation": "Tex. Penal Code §37.14(b)",
+    "conduct": "Knowingly making or causing a false statement relating to a child custody determination made in a foreign country during a hearing under Family Code Chapter 153, Subchapter I. The referenced determination must concern legal custody, physical custody or visitation, including permanent, temporary, initial or modified orders. An order only for child support or another monetary obligation is excluded from that definition. A statement means a representation of fact. The required hearing setting and foreign determination cannot be replaced by any family disagreement or any court appearance. This choice describes falsification during the specified hearing; it does not decide whether a foreign order is enforceable, whether abduction occurred, or whether a parenting measure should be imposed.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony convictions may change punishment under §12.42; the ordinary range does not assume those findings. S.B.1490 (2011), §5, made the new offense effective September 1, 2011; this choice does not apply it to earlier conduct.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.14",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.14",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "152.102",
+        "subdivision": "(2)-(3),(6),(11)-(12),(14),(16)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "153.501",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "153.502",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "153.503",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
