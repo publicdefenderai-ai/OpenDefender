@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(1093);
+  expect(charges).toHaveLength(1099);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -526,4 +526,15 @@ test('public identity and false reports keep exact recipient, hearing and defens
  expect(charges.find(c=>c.id==='tx-pc-37-12-agency-property').description).toContain('separate exception');
  expect(charges.find(c=>c.id==='tx-pc-37-14-chapter-152').description).toContain('hearing under Family Code Chapter 152');
  expect(charges.find(c=>c.id==='tx-pc-37-14-abduction-hearing').description).toContain('Chapter 153, Subchapter I');
+});
+
+test('Texas perjury separates sworn and Chapter 132 conduct and preserves materiality safeguards', async ({request}) => {
+ const charges=await allTexasCharges(request),family=JSON.parse(readFileSync('shared/texas-perjury.json','utf8'));
+ expect(family).toHaveLength(6);
+ for(const row of family)expect(charges.find(c=>c.id===row.id)).toMatchObject({id:row.id,name:row.name,code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==='tx-pc-37-02-declaration').description).toContain('actual Chapter 132 declaration');
+ expect(charges.find(c=>c.id==='tx-pc-37-02-prior-statement').maxPenalty).toMatch(/^Class A/);
+ expect(charges.find(c=>c.id==='tx-pc-37-03-false-oath').description).toContain('jury in a jury trial');
+ expect(charges.find(c=>c.id==='tx-pc-37-03-prior-statement').description).toContain('not merely one true material statement');
+ expect(charges.find(c=>c.id==='tx-pc-37-03-declaration').description).toContain('before it became manifest');
 });

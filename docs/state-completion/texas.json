@@ -3911,9 +3911,9 @@
         2,
         3
       ],
-      "nextAction": "Review the public-identity/false-report packet; remaining substantive research covers §§37.02–37.07 perjury, materiality, retraction, inconsistent statements and oath irregularities. Preserve all existing holds and separate production approval.",
+      "nextAction": "Independently review the public-identity and perjury packets, then integrate in stack order. All listed TX-12 sections now have prepared subdivision-bound content; this is not legal approval, statewide completion or production authority.",
       "owner": "Texas research lane",
-      "status": "partial_packet_prepared",
+      "status": "family_packets_prepared",
       "preparedPacket": {
         "path": "docs/texas-public-identity.md",
         "sections": [
@@ -3924,7 +3924,13 @@
           "37.14"
         ],
         "choices": 9,
-        "remainingSections": [
+        "remainingSections": [],
+        "stage": "prepared_for_independent_review",
+        "publicationAuthority": false
+      },
+      "perjuryPacket": {
+        "path": "docs/texas-perjury.md",
+        "sections": [
           "37.02",
           "37.03",
           "37.04",
@@ -3932,6 +3938,7 @@
           "37.06",
           "37.07"
         ],
+        "choices": 6,
         "stage": "prepared_for_independent_review",
         "publicationAuthority": false
       }
