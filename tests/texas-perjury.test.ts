@@ -30,10 +30,10 @@ it('replays all six choices and rejects every altered, missing or wrong-identity
 it('keeps the entire 1183-record base and independent catalog, seed and hold counts',()=>{
  const expanded=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8')));
  expect(hash(JSON.stringify(expanded.catalogRecords.slice(0,1183)))).toBe('8f6c24efbc3b405e5aa22300e066922e8ba2424f45de1bf316f658df5db55131');
- expect(expanded.catalogRecords.slice(1183).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
+ expect(expanded.catalogRecords.slice(1183,1189).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
  const seed=buildTexasSourceDatabaseSeed(manifest);
- expect(manifest.catalogRecords).toHaveLength(1189);expect(seed.selectableChargeIds).toHaveLength(1099);
- expect(seed.sources).toHaveLength(477);expect(seed.links).toHaveLength(13763);expect(seed.snapshots).toHaveLength(13763);
+ expect(manifest.catalogRecords).toHaveLength(1198);expect(seed.selectableChargeIds).toHaveLength(1108);
+ expect(seed.sources).toHaveLength(483);expect(seed.links).toHaveLength(13907);expect(seed.snapshots).toHaveLength(13907);
  expect(manifest.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('preserves exact conduct bindings and saved identities, with honest language fallback',()=>{

@@ -1,0 +1,974 @@
+[
+  {
+    "id": "tx-pc-20-03-kidnapping",
+    "name": "Kidnapping: intentional or knowing abduction",
+    "officialTitle": "KIDNAPPING.",
+    "category": "felony",
+    "code": "20.03(a)",
+    "citation": "Tex. Penal Code §20.03(a)",
+    "conduct": "Intentionally or knowingly abducting another person. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. Section 20.03(b) provides an affirmative defense only when all three conditions hold: the abduction was not coupled with intent to use or threaten deadly force; the actor was a relative as defined in §20.01(3); and the actor’s sole intent was to assume lawful control of the victim. Being a relative alone is insufficient. Under §2.04 the defendant must raise supporting evidence and prove the affirmative defense by a preponderance of the evidence. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route. ",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. These are current-law summaries. Earlier conduct requires the applicable earlier version, including definitions and consequence rules. S.B.1067 (1993) applies the ordinary kidnapping revision from September 1, 1994 only if no element occurred earlier. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d)-(f)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-04-ransom",
+    "name": "Aggravated kidnapping: ransom or reward",
+    "officialTitle": "AGGRAVATED KIDNAPPING.",
+    "category": "felony",
+    "code": "20.04(a)(1)",
+    "citation": "Tex. Penal Code §20.04(a)(1)",
+    "conduct": "Intentionally or knowingly abducting another person with intent to hold the person for ransom or reward. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. The relative/sole-lawful-control affirmative defense in §20.03(b) is confined to ordinary kidnapping; it is not an aggravated-kidnapping defense. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Under §20.04(d), at the punishment stage the defendant must prove voluntary release in a safe place by a preponderance of the evidence. If proved, the statute makes the offense a second-degree felony for punishment: ordinarily two to twenty years and a possible fine up to $10,000 under §12.33. This is a punishment-stage reduction, not a separate conduct choice or an element the prosecution must disprove to establish guilt. Brown holds that the victim’s persuasion does not itself defeat voluntary release; rescue by others or escape is different. Butcher requires safety to be decided from the particular circumstances, not merely because the release location is where the abduction began. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. Article 42A.054(a)(4) excludes ordinary judge-ordered community supervision under article 42A.053; it is not a blanket statement about every form of supervision. For an ordinary aggravated-kidnapping sentence, §508.145(d) generally requires actual time of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release; a life-without-parole sentence or special repeat-sex-offense sentence has different rules. The current aggravated-kidnapping structure, including the deadly-weapon route and §20.04(d) numbering, comes from S.B.15 (1995), §4. Sections 84–85 apply it from September 1, 1995 only if no element occurred earlier. Earlier conduct and earlier consequence rules require their applicable versions. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(2),(4)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(c)(1),(d)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-04-hostage",
+    "name": "Aggravated kidnapping: shield or hostage",
+    "officialTitle": "AGGRAVATED KIDNAPPING.",
+    "category": "felony",
+    "code": "20.04(a)(2)",
+    "citation": "Tex. Penal Code §20.04(a)(2)",
+    "conduct": "Intentionally or knowingly abducting another person with intent to use the person as a shield or hostage. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. The relative/sole-lawful-control affirmative defense in §20.03(b) is confined to ordinary kidnapping; it is not an aggravated-kidnapping defense. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Under §20.04(d), at the punishment stage the defendant must prove voluntary release in a safe place by a preponderance of the evidence. If proved, the statute makes the offense a second-degree felony for punishment: ordinarily two to twenty years and a possible fine up to $10,000 under §12.33. This is a punishment-stage reduction, not a separate conduct choice or an element the prosecution must disprove to establish guilt. Brown holds that the victim’s persuasion does not itself defeat voluntary release; rescue by others or escape is different. Butcher requires safety to be decided from the particular circumstances, not merely because the release location is where the abduction began. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. Article 42A.054(a)(4) excludes ordinary judge-ordered community supervision under article 42A.053; it is not a blanket statement about every form of supervision. For an ordinary aggravated-kidnapping sentence, §508.145(d) generally requires actual time of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release; a life-without-parole sentence or special repeat-sex-offense sentence has different rules. The current aggravated-kidnapping structure, including the deadly-weapon route and §20.04(d) numbering, comes from S.B.15 (1995), §4. Sections 84–85 apply it from September 1, 1995 only if no element occurred earlier. Earlier conduct and earlier consequence rules require their applicable versions. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(2),(4)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(c)(1),(d)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-04-felony-flight",
+    "name": "Aggravated kidnapping: felony facilitation or flight",
+    "officialTitle": "AGGRAVATED KIDNAPPING.",
+    "category": "felony",
+    "code": "20.04(a)(3)",
+    "citation": "Tex. Penal Code §20.04(a)(3)",
+    "conduct": "Intentionally or knowingly abducting another person with intent to facilitate commission of a felony, or flight after the attempt or commission of a felony. The flight alternative includes an attempted felony; a completed felony is not required for that alternative. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. The relative/sole-lawful-control affirmative defense in §20.03(b) is confined to ordinary kidnapping; it is not an aggravated-kidnapping defense. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Under §20.04(d), at the punishment stage the defendant must prove voluntary release in a safe place by a preponderance of the evidence. If proved, the statute makes the offense a second-degree felony for punishment: ordinarily two to twenty years and a possible fine up to $10,000 under §12.33. This is a punishment-stage reduction, not a separate conduct choice or an element the prosecution must disprove to establish guilt. Brown holds that the victim’s persuasion does not itself defeat voluntary release; rescue by others or escape is different. Butcher requires safety to be decided from the particular circumstances, not merely because the release location is where the abduction began. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. Article 42A.054(a)(4) excludes ordinary judge-ordered community supervision under article 42A.053; it is not a blanket statement about every form of supervision. For an ordinary aggravated-kidnapping sentence, §508.145(d) generally requires actual time of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release; a life-without-parole sentence or special repeat-sex-offense sentence has different rules. The current aggravated-kidnapping structure, including the deadly-weapon route and §20.04(d) numbering, comes from S.B.15 (1995), §4. Sections 84–85 apply it from September 1, 1995 only if no element occurred earlier. Earlier conduct and earlier consequence rules require their applicable versions. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(2),(4)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(c)(1),(d)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(23)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-04-bodily-injury",
+    "name": "Aggravated kidnapping: intent to inflict bodily injury",
+    "officialTitle": "AGGRAVATED KIDNAPPING.",
+    "category": "felony",
+    "code": "20.04(a)(4)",
+    "citation": "Tex. Penal Code §20.04(a)(4)",
+    "conduct": "Intentionally or knowingly abducting another person with intent to inflict bodily injury on the abducted person. Bodily injury includes physical pain, illness or impairment of physical condition under §1.07(a)(8). This choice covers the injury alternative, not the separately labelled sexual-intent alternative. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. The relative/sole-lawful-control affirmative defense in §20.03(b) is confined to ordinary kidnapping; it is not an aggravated-kidnapping defense. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Under §20.04(d), at the punishment stage the defendant must prove voluntary release in a safe place by a preponderance of the evidence. If proved, the statute makes the offense a second-degree felony for punishment: ordinarily two to twenty years and a possible fine up to $10,000 under §12.33. This is a punishment-stage reduction, not a separate conduct choice or an element the prosecution must disprove to establish guilt. Brown holds that the victim’s persuasion does not itself defeat voluntary release; rescue by others or escape is different. Butcher requires safety to be decided from the particular circumstances, not merely because the release location is where the abduction began. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. Article 42A.054(a)(4) excludes ordinary judge-ordered community supervision under article 42A.053; it is not a blanket statement about every form of supervision. For an ordinary aggravated-kidnapping sentence, §508.145(d) generally requires actual time of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release; a life-without-parole sentence or special repeat-sex-offense sentence has different rules. The current aggravated-kidnapping structure, including the deadly-weapon route and §20.04(d) numbering, comes from S.B.15 (1995), §4. Sections 84–85 apply it from September 1, 1995 only if no element occurred earlier. Earlier conduct and earlier consequence rules require their applicable versions. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(2),(4)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(c)(1),(d)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(8)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-04-sexual-abuse",
+    "name": "Aggravated kidnapping: intent to violate or abuse sexually",
+    "officialTitle": "AGGRAVATED KIDNAPPING.",
+    "category": "felony",
+    "code": "20.04(a)(4)",
+    "citation": "Tex. Penal Code §20.04(a)(4)",
+    "conduct": "Intentionally or knowingly abducting another person with intent to violate or abuse the abducted person sexually. This is the sexual-intent alternative, separate from intent to inflict bodily injury. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. The relative/sole-lawful-control affirmative defense in §20.03(b) is confined to ordinary kidnapping; it is not an aggravated-kidnapping defense. Article 62.001(5)(C) separately makes this sexual-intent branch reportable for Chapter 62 registration, without an under-17 victim condition. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Under §20.04(d), at the punishment stage the defendant must prove voluntary release in a safe place by a preponderance of the evidence. If proved, the statute makes the offense a second-degree felony for punishment: ordinarily two to twenty years and a possible fine up to $10,000 under §12.33. This is a punishment-stage reduction, not a separate conduct choice or an element the prosecution must disprove to establish guilt. Brown holds that the victim’s persuasion does not itself defeat voluntary release; rescue by others or escape is different. Butcher requires safety to be decided from the particular circumstances, not merely because the release location is where the abduction began. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. Article 42A.054(a)(4) excludes ordinary judge-ordered community supervision under article 42A.053; it is not a blanket statement about every form of supervision. For an ordinary aggravated-kidnapping sentence, §508.145(d) generally requires actual time of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release; a life-without-parole sentence or special repeat-sex-offense sentence has different rules. Subject to the separate life-without-parole rule, for this sexual-intent branch §12.42(c)(2),(g) mandates life imprisonment when its listed prior-offense predicate is established; §508.145(c) then requires thirty-five actual years before parole eligibility. The separate §12.42(c)(4),(h) life-without-parole rule requires the current offense to have been committed at age 18 or older, the qualifying under-14 victim finding for this offense, and a qualifying prior under that rule. Its prior-offense and finding requirements are not interchangeable with the broader §12.42(c)(2) list. The current aggravated-kidnapping structure, including the deadly-weapon route and §20.04(d) numbering, comes from S.B.15 (1995), §4. Sections 84–85 apply it from September 1, 1995 only if no element occurred earlier. Earlier conduct and earlier consequence rules require their applicable versions. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(2),(4)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(C),(E),(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(h)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(a),(c),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-04-terrorize",
+    "name": "Aggravated kidnapping: intent to terrorize",
+    "officialTitle": "AGGRAVATED KIDNAPPING.",
+    "category": "felony",
+    "code": "20.04(a)(5)",
+    "citation": "Tex. Penal Code §20.04(a)(5)",
+    "conduct": "Intentionally or knowingly abducting another person with intent to terrorize the abducted person or a third person. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. The relative/sole-lawful-control affirmative defense in §20.03(b) is confined to ordinary kidnapping; it is not an aggravated-kidnapping defense. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Under §20.04(d), at the punishment stage the defendant must prove voluntary release in a safe place by a preponderance of the evidence. If proved, the statute makes the offense a second-degree felony for punishment: ordinarily two to twenty years and a possible fine up to $10,000 under §12.33. This is a punishment-stage reduction, not a separate conduct choice or an element the prosecution must disprove to establish guilt. Brown holds that the victim’s persuasion does not itself defeat voluntary release; rescue by others or escape is different. Butcher requires safety to be decided from the particular circumstances, not merely because the release location is where the abduction began. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. Article 42A.054(a)(4) excludes ordinary judge-ordered community supervision under article 42A.053; it is not a blanket statement about every form of supervision. For an ordinary aggravated-kidnapping sentence, §508.145(d) generally requires actual time of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release; a life-without-parole sentence or special repeat-sex-offense sentence has different rules. The current aggravated-kidnapping structure, including the deadly-weapon route and §20.04(d) numbering, comes from S.B.15 (1995), §4. Sections 84–85 apply it from September 1, 1995 only if no element occurred earlier. Earlier conduct and earlier consequence rules require their applicable versions. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(a)(5)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(2),(4)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(c)(1),(d)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-04-government",
+    "name": "Aggravated kidnapping: governmental or political function",
+    "officialTitle": "AGGRAVATED KIDNAPPING.",
+    "category": "felony",
+    "code": "20.04(a)(6)",
+    "citation": "Tex. Penal Code §20.04(a)(6)",
+    "conduct": "Intentionally or knowingly abducting another person with intent to interfere with the performance of a governmental or political function. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. The relative/sole-lawful-control affirmative defense in §20.03(b) is confined to ordinary kidnapping; it is not an aggravated-kidnapping defense. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Under §20.04(d), at the punishment stage the defendant must prove voluntary release in a safe place by a preponderance of the evidence. If proved, the statute makes the offense a second-degree felony for punishment: ordinarily two to twenty years and a possible fine up to $10,000 under §12.33. This is a punishment-stage reduction, not a separate conduct choice or an element the prosecution must disprove to establish guilt. Brown holds that the victim’s persuasion does not itself defeat voluntary release; rescue by others or escape is different. Butcher requires safety to be decided from the particular circumstances, not merely because the release location is where the abduction began. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. Article 42A.054(a)(4) excludes ordinary judge-ordered community supervision under article 42A.053; it is not a blanket statement about every form of supervision. For an ordinary aggravated-kidnapping sentence, §508.145(d) generally requires actual time of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release; a life-without-parole sentence or special repeat-sex-offense sentence has different rules. The current aggravated-kidnapping structure, including the deadly-weapon route and §20.04(d) numbering, comes from S.B.15 (1995), §4. Sections 84–85 apply it from September 1, 1995 only if no element occurred earlier. Earlier conduct and earlier consequence rules require their applicable versions. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(a)(6)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(2),(4)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(c)(1),(d)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-04-deadly-weapon",
+    "name": "Aggravated kidnapping: use or exhibition of a deadly weapon",
+    "officialTitle": "AGGRAVATED KIDNAPPING.",
+    "category": "felony",
+    "code": "20.04(b)",
+    "citation": "Tex. Penal Code §20.04(b)",
+    "conduct": "Intentionally or knowingly abducting another person and using or exhibiting a deadly weapon during the offense. This route does not require one of subsection (a)’s six additional purposes. Under §1.07(a)(17), a deadly weapon includes a firearm or an item designed, made or adapted to inflict death or serious bodily injury, or anything capable of doing so in its manner of use or intended use. Abduction requires restraint plus intent to prevent liberation by secreting or holding the person where the person is unlikely to be found, or by using or threatening deadly force. Restraint means movement or confinement without consent that substantially interferes with liberty. Force, intimidation or deception can establish lack of consent. Under §20.01(1)(B), acquiescence does not supply consent for a child under 14 or an incompetent person when the parent, guardian, or person or institution acting in their place has not acquiesced; for a child aged 14–16, the separate rule requires movement both outside Texas and outside a 120-mile radius from home without the responsible person’s acquiescence. Deadly force is force intended or known to cause death or serious bodily injury, or capable of doing so in its use or intended use. Hines requires substantial interference but sets no fixed distance or duration and no automatic exemption for restraint incidental to another offense. Laster distinguishes actual restraint from the intent to prevent liberation: actual completed concealment is not required. The relative/sole-lawful-control affirmative defense in §20.03(b) is confined to ordinary kidnapping; it is not an aggravated-kidnapping defense. A victim or intended victim under 17 can make the conviction or adjudication reportable under Code of Criminal Procedure article 62.001(5)(E) when the required affirmative finding is entered under article 42.015 or in the case papers. Article 42A.105(b) addresses deferred adjudication findings. Chapter 62 registration is a separate consequence, subject to its applicability and registration provisions; a sexual motive is not required for this age-based route.",
+    "penalty": "First-degree felony: ordinarily five to ninety-nine years or life in prison, with a possible fine up to $10,000 under §12.32. Under §20.04(d), at the punishment stage the defendant must prove voluntary release in a safe place by a preponderance of the evidence. If proved, the statute makes the offense a second-degree felony for punishment: ordinarily two to twenty years and a possible fine up to $10,000 under §12.33. This is a punishment-stage reduction, not a separate conduct choice or an element the prosecution must disprove to establish guilt. Brown holds that the victim’s persuasion does not itself defeat voluntary release; rescue by others or escape is different. Butcher requires safety to be decided from the particular circumstances, not merely because the release location is where the abduction began. Qualifying prior felony convictions or a finding of civil commitment as a sexually violent predator at the time of the offense can increase punishment under §12.42; those predicates are not assumed from this charge. Article 42A.054(a)(4) excludes ordinary judge-ordered community supervision under article 42A.053; it is not a blanket statement about every form of supervision. For an ordinary aggravated-kidnapping sentence, §508.145(d) generally requires actual time of half the sentence or thirty years, whichever is less, with at least two years before parole eligibility. Eligibility does not guarantee release; a life-without-parole sentence or special repeat-sex-offense sentence has different rules. The current aggravated-kidnapping structure, including the deadly-weapon route and §20.04(d) numbering, comes from S.B.15 (1995), §4. Sections 84–85 apply it from September 1, 1995 only if no element occurred earlier. Earlier conduct and earlier consequence rules require their applicable versions. ",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.04",
+        "subdivision": "(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(2),(4)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "9.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.015",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.105",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.051",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(c)(1),(d)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(17)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]

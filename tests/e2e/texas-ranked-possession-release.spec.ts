@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(1099);
+  expect(charges).toHaveLength(1108);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -537,4 +537,16 @@ test('Texas perjury separates sworn and Chapter 132 conduct and preserves materi
  expect(charges.find(c=>c.id==='tx-pc-37-03-false-oath').description).toContain('jury in a jury trial');
  expect(charges.find(c=>c.id==='tx-pc-37-03-prior-statement').description).toContain('not merely one true material statement');
  expect(charges.find(c=>c.id==='tx-pc-37-03-declaration').description).toContain('before it became manifest');
+});
+
+
+test('Texas kidnapping keeps conduct, safe-release punishment and registration branches distinct',async({request})=>{
+ const charges=await allTexasCharges(request),family=JSON.parse(readFileSync('shared/texas-kidnapping.json','utf8'));
+ expect(family).toHaveLength(9);
+ for(const row of family)expect(charges.find(c=>c.id===row.id)).toMatchObject({id:row.id,name:row.name,code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==='tx-pc-20-03-kidnapping').maxPenalty).toMatch(/^Third-degree/);
+ expect(charges.find(c=>c.id==='tx-pc-20-04-bodily-injury').description).toContain('injury alternative');
+ expect(charges.find(c=>c.id==='tx-pc-20-04-sexual-abuse').description).toContain('without an under-17 victim condition');
+ expect(charges.find(c=>c.id==='tx-pc-20-04-deadly-weapon').maxPenalty).toContain('at the punishment stage');
+ expect(charges.find(c=>c.id==='tx-pc-20-04-hostage').description).toContain('not an aggravated-kidnapping defense');
 });

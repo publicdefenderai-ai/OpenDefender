@@ -1,0 +1,34 @@
+# Texas kidnapping family
+
+This packet advances TX-03 with nine current-law choices: ordinary kidnapping under §20.03(a), all six aggravated purposes under §20.04(a), and the independent deadly-weapon route under §20.04(b). The bodily-injury and sexual-intent alternatives within §20.04(a)(4) have separate identities because registration and special repeat-offender rules differ. Safe release remains a conditional punishment issue, not another conduct choice. Smuggling, continuous smuggling, operation of a stash house, trafficking and continuous trafficking remain in TX-03; Chapter 51 applicability remains separately owned.
+
+## Independent applicability
+
+| Rule | Application and boundary |
+|---|---|
+| Restraint and abduction | Every choice binds §20.01(1)–(2). Substantial interference with liberty, lack of consent and intent to prevent liberation are separate requirements. The under-14/incompetence rule and the age-14–16 interstate/120-mile rule are not interchangeable. |
+| Concealment and duration | *Laster* distinguishes actual restraint from the intent to prevent liberation; completed concealment is not required. *Hines* imposes no fixed distance or duration and no categorical exemption for restraint incidental to another offense. Substantial interference is still required. |
+| Deadly force and weapon | The incorporated abduction definition uses deadly force. The retained §9.01(3) definition is supported by *Nino*'s kidnapping application. The separate §20.04(b) route binds §1.07(a)(17) and actual use or exhibition during the offense; it does not require a subsection (a) purpose. |
+| Relative defense | Only ordinary kidnapping receives §20.03(b)'s three conjunctive conditions and §2.04's evidence/burden rule. Being a relative alone is insufficient. *Rue* expressly distinguishes this defense from aggravated kidnapping. Its actual appeal concerned aggravated assault and a defensive-force instruction, not a kidnapping acquittal. |
+| Safe release | All aggravated branches bind §20.04(c)–(d): the defendant raises and proves voluntary release in a safe place at punishment by a preponderance. Ordinary F1 punishment is five to ninety-nine years or life, with a possible fine up to $10,000. Successful mitigation yields F2 punishment, ordinarily two to twenty years with that fine ceiling. Prior-offense rules remain conditional. |
+| Voluntary and safe | *Brown* rejects a definition that automatically disqualifies release induced by the victim's persuasion and distinguishes rescue/escape. *Butcher* uses the total circumstances and nonexclusive factors; returning a child to the original location is not automatically safe. Neither case promises a favorable finding. |
+| Age-based registration | Every branch binds article 62.001(5)(E), the under-17 victim/intended-victim findings under articles 42.015(a) and 42A.105(b), and articles 62.002/62.051. Sexual motivation is not required for this separate registration route. |
+| Sexual-intent branch | Only the sexual alternative receives article 62.001(5)(C), without an under-17 victim condition, and the particular §12.42(c)(2),(g) prior-offense rule. The distinct life-without-parole rule in §12.42(c)(4),(h) preserves the current-offense age-18 requirement, qualifying victim-age finding and separate prior predicate. The two rules are not collapsed. |
+| Supervision and parole | Aggravated branches bind article 42A.054(a)(4) and §508.145. The judge-ordered-supervision limitation is not described as a prohibition on every form of supervision. Ordinary parole eligibility is distinguished from release, the special thirty-five-year rule, and life without parole. |
+| Earlier conduct | The product identifies current-law treatment and requires applicable earlier law for earlier conduct and consequences. The 1994 and 1995 transitions use the any-earlier-element rule, not merely the arrest or charging date. |
+
+## Retained primary evidence
+
+The statutory packet contains eighteen unique documents. Twelve exact existing evidence objects are reused without changing their acquisition dates; six are new acquisitions. The comparison report records the current official-page comparison separately from retained retrieval times. Every consuming choice has its own subdivision-bound dependencies. The seed adds six source identities and 144 physical bindings; evidence-object reuse does not imply that an identity was already present in the seed.
+
+The enactment packet retains S.B.1067 (1993), §1.01's kidnapping text and §§1.18–1.19, and S.B.15 (1995), §4 and §§84–85. The former takes effect September 1, 1994; the latter adds the weapon route and renumbers the mitigation provision from September 1, 1995. Both preserve earlier law if an element occurred earlier. S.B.1067's contingency and the retained official S.B.532 history remain available. Printed line numbers and amendment markup in enrolled text are not substituted for the separately retained current statute.
+
+Official judicial texts and bounded passages are retained for *Brown*, *Butcher*, *Laster*, *Hines*, *Rue* and *Nino*. The first four are Court of Criminal Appeals opinions; the latter two are intermediate-court opinions with their actual procedural scope identified. *Laster* reviewed attempted aggravated kidnapping; its completed-offense definition does not convert an attempt into a completed offense. Docket rows retain provenance and disposition separately from holdings. No counsel filing or restricted instruction is represented as a judicial holding.
+
+## Integration and verification
+
+This draft is stacked on the unchanged PR 401 head `46d8e9938349fcdb7f14cfbadd4e834685209f78` (`codex/texas-perjury`). Merge 401 first, then retarget this draft to main. The new family preserves all 1,189 base manifest records and all 481 existing compact content objects. Offline totals become 1,198 configured records, 1,108 eligible IDs, 483 source identities and 13,907 physical bindings; all ninety holds remain. These are candidate counts, not live availability or authority to import.
+
+Saved guidance requires an exact reviewed identity for §§20.03–20.04 rather than resolving an older code-only answer to a different branch. Spanish and Chinese use the explicitly marked untranslated English fallback. Tests independently check each conduct path, affirmative-defense scope, mitigation burden/timing, sexual and age-based consequences, evidence tampering, historical prefixes, catalog totals and public selector output. Source-monitor inventory coverage is checked using the existing collector, without renewing receipts or scheduling production monitoring.
+
+Preparation began December 9, 2026 Pacific; an exact start time was not recorded. The draft PR records readiness and exact validation results. Independent legal review, merge, operational approval and live verification remain separate. No publication, production import, database write, receipt renewal or activation is performed.

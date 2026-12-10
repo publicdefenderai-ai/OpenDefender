@@ -1,0 +1,164 @@
+[
+  {
+    "key": "PE:20.01",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:33.894Z",
+    "htmlSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5",
+    "textSha256": "cfe8ee8da497ba9b75754da26a143f88494bb18862210e116b49ff56721feca4",
+    "retainedRetrievedAt": "2026-11-18T16:45:24.832Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-robbery-restraint-evidence.json"
+  },
+  {
+    "key": "PE:20.03",
+    "status": "new_source",
+    "comparedAt": "2026-12-10T05:38:33.894Z",
+    "htmlSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5",
+    "textSha256": "14bae85f47f9ec2bfe41a0f5dca76c93a2921a392bff0a5b4ac8cc8a1afc8485",
+    "retainedRetrievedAt": "2026-12-10T05:35:24.537Z",
+    "retainedSourceFile": null
+  },
+  {
+    "key": "PE:20.04",
+    "status": "new_source",
+    "comparedAt": "2026-12-10T05:38:33.894Z",
+    "htmlSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5",
+    "textSha256": "c6c304b78d7c896a7c5a00ad9dc1f134ddd30465a3cd787d9165b456c598afd4",
+    "retainedRetrievedAt": "2026-12-10T05:35:24.537Z",
+    "retainedSourceFile": null
+  },
+  {
+    "key": "PE:1.07",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:33.986Z",
+    "htmlSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+    "textSha256": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+    "retainedRetrievedAt": "2026-11-19T06:29:05.205Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-animal-cruelty-evidence.json"
+  },
+  {
+    "key": "PE:2.04",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.076Z",
+    "htmlSha256": "433e47cf57d777a65318997d4780da50460edf5f46f93ce0994df26cb2671d86",
+    "textSha256": "3f39e8d4e5dc0e34834791cd829a4f2448f2a9a6947f4783fcadeb3e1a660c44",
+    "retainedRetrievedAt": "2026-11-19T16:54:35.147Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-child-sexual-evidence.json"
+  },
+  {
+    "key": "PE:6.03",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.159Z",
+    "htmlSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+    "textSha256": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+    "retainedRetrievedAt": "2026-11-19T06:29:05.837Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-animal-cruelty-evidence.json"
+  },
+  {
+    "key": "PE:9.01",
+    "status": "new_source",
+    "comparedAt": "2026-12-10T05:38:34.246Z",
+    "htmlSha256": "1f7d415f4f4fdc684819a37764ced3b38f6cd5d1f92c514fdb95abe0c075b422",
+    "textSha256": "3591ac21645f94374bc2cb8a6b77d00ee57ee89681005acd1608a12894247f27",
+    "retainedRetrievedAt": "2026-12-10T05:35:24.908Z",
+    "retainedSourceFile": null
+  },
+  {
+    "key": "PE:12.32",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.335Z",
+    "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "textSha256": "d11c9f9ce33f4c00280fb1724fe68b4ea56fe2bba437767a3418fad7e75dc0cd",
+    "retainedRetrievedAt": "2026-11-18T16:45:27.874Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-arson-damage-evidence.json"
+  },
+  {
+    "key": "PE:12.33",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.335Z",
+    "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "textSha256": "90f9a341c0ce34fc3ffdcf97b4b8b8d42173b742b366a41e43a463a0ef43d826",
+    "retainedRetrievedAt": "2026-11-18T16:45:27.874Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-animal-cruelty-evidence.json"
+  },
+  {
+    "key": "PE:12.34",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.335Z",
+    "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "textSha256": "89b416ee03ce94492a136fad127b94a3a9df33b69958383ffe40e87f707f9dee",
+    "retainedRetrievedAt": "2026-11-19T06:29:06.547Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-animal-cruelty-evidence.json"
+  },
+  {
+    "key": "PE:12.42",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.335Z",
+    "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "textSha256": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+    "retainedRetrievedAt": "2026-11-19T06:29:06.547Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-animal-cruelty-evidence.json"
+  },
+  {
+    "key": "CR:62.001",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.451Z",
+    "htmlSha256": "83b2ca7c0f61c38319a06ac827286ecf52175b01b870a4b79866e2d8aef783cd",
+    "textSha256": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
+    "retainedRetrievedAt": "2026-11-19T21:54:18.758Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-child-sexual-evidence.json"
+  },
+  {
+    "key": "CR:42A.054",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.557Z",
+    "htmlSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+    "textSha256": "eaf30a36057797a52781159c9c62f3b412372b49c5b7c2c2b0068c02c67e1a67",
+    "retainedRetrievedAt": "2026-11-18T16:45:33.123Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-homicide-replacements-evidence.json"
+  },
+  {
+    "key": "GV:508.145",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.652Z",
+    "htmlSha256": "93811a30eb6af47263d2ff0804cd0531db4dd043ad2964bdf524896fbd3e414c",
+    "textSha256": "9eaff80e5cfcb6bc74804268eaa02da1855fe417c7a5254cd23a92d06cb7646c",
+    "retainedRetrievedAt": "2026-12-08T16:02:21.330Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-preparatory-offenses-evidence.json"
+  },
+  {
+    "key": "CR:42.015",
+    "status": "new_source",
+    "comparedAt": "2026-12-10T05:38:34.746Z",
+    "htmlSha256": "d8e6a07328658e88f8c8b04db2d42f95bcab64629ac4a4a916d5d9850a61a2fb",
+    "textSha256": "0ab41c4d20604bfeab9cf7eaf68a80c33f57bab82b5533760af4b63fc1fcc7cd",
+    "retainedRetrievedAt": "2026-12-10T05:38:34.746Z",
+    "retainedSourceFile": null
+  },
+  {
+    "key": "CR:42A.105",
+    "status": "new_source",
+    "comparedAt": "2026-12-10T05:38:34.557Z",
+    "htmlSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+    "textSha256": "a8dd3a5cd9059e564e3a92e2acc8e32e1423407100b5125c27e8af06c75f2f13",
+    "retainedRetrievedAt": "2026-12-10T05:38:34.557Z",
+    "retainedSourceFile": null
+  },
+  {
+    "key": "CR:62.002",
+    "status": "new_source",
+    "comparedAt": "2026-12-10T05:38:34.451Z",
+    "htmlSha256": "83b2ca7c0f61c38319a06ac827286ecf52175b01b870a4b79866e2d8aef783cd",
+    "textSha256": "8e86c24231f011a65bd99b1421ad82bbeecca9fe10c37464845cdf4135e5acbd",
+    "retainedRetrievedAt": "2026-12-10T05:38:34.451Z",
+    "retainedSourceFile": null
+  },
+  {
+    "key": "CR:62.051",
+    "status": "retained_text_matches",
+    "comparedAt": "2026-12-10T05:38:34.451Z",
+    "htmlSha256": "83b2ca7c0f61c38319a06ac827286ecf52175b01b870a4b79866e2d8aef783cd",
+    "textSha256": "6763b099e302938c0abb60517c7482953fc9163c5f8286241a2812140cbd83e7",
+    "retainedRetrievedAt": "2026-11-19T21:54:18.758Z",
+    "retainedSourceFile": "scripts/data-review/output/texas-child-sexual-evidence.json"
+  }
+]
