@@ -15,7 +15,7 @@ export function readPrevious(file, scope) {
     state.sourceIds.some(id=>typeof id!=='string')||!state.observations||typeof state.observations!=='object'||Array.isArray(state.observations)) throw Error('Invalid previous observation state');
   for(const [id,value]of Object.entries(state.observations)) {
     if(!state.sourceIds.includes(id)||!Number.isSafeInteger(value.failures)||value.failures<0||typeof value.status!=='string'||
-      !/^[a-f0-9]{64}$/.test(value.fingerprint)||value.lastSuccess&&(!/^[a-f0-9]{64}$/.test(value.lastSuccess.rawSha256)||!Number.isFinite(Date.parse(value.lastSuccess.retrievedAt)))) throw Error('Invalid prior observation');
+      !/^[a-f0-9]{64}$/.test(value.fingerprint)||value.lastSuccess&&((value.lastSuccess.billContentSha256!==undefined&&!/^[a-f0-9]{64}$/.test(value.lastSuccess.billContentSha256))||!/^[a-f0-9]{64}$/.test(value.lastSuccess.rawSha256)||!Number.isFinite(Date.parse(value.lastSuccess.retrievedAt)))) throw Error('Invalid prior observation');
   }
   return state;
 }
@@ -44,7 +44,7 @@ export async function collect({directory,state='both',previousFile,limit,prepare
   const sourceIds=sources.map(s=>s.id),removedSources=(previous.sourceIds??[]).filter(id=>!sourceIds.includes(id));
   const newSources=previous.sourceIds?.length?sourceIds.filter(id=>!previous.sourceIds.includes(id)):[];
   let revision='unavailable';try{revision=execFileSync('git',['rev-parse','HEAD'],{cwd:root,encoding:'utf8'}).trim();}catch{}
-  const collectorHashes=Object.fromEntries(['ny-tx-inventory.mjs','ny-tx-compare.mjs','ny-tx-monitor.mjs'].map(name=>[name,hash(fs.readFileSync(new URL(name,import.meta.url)))]));
+  const collectorHashes=Object.fromEntries(['ny-tx-inventory.mjs','ny-tx-compare.mjs','ny-tx-monitor.mjs','ny-bill-compare.mjs'].map(name=>[name,hash(fs.readFileSync(new URL(name,import.meta.url)))]));
   const report={schemaVersion:1,collectorHashes,status:'comparison_only_no_legal_approval',revision,scope:state,startedAt,finishedAt:new Date().toISOString(),
     inventorySha256:inventory.inventorySha256,counts:{inventory:sources.length,attempted:results.length,unexamined:unexamined.length,
       unavailable:results.filter(r=>r.status==='unavailable').length,reviewRequired:results.filter(r=>r.reviewRequired).length,

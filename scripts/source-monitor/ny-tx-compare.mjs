@@ -1,4 +1,5 @@
 /** Conservative source comparison. None of these outcomes grants freshness or eligibility. */
+import {compareBillPage} from './ny-bill-compare.mjs';
 import {hash} from './ny-tx-inventory.mjs';
 import {fetchDocument} from '../data-review/new-york-readiness/review.mjs';
 import {parseAnchor} from '../data-review/new-york-scope-inventory/review.mjs';
@@ -112,7 +113,13 @@ export async function observe(source, transport, {apiKey, previous}={}) {
       if(result.metadataStatus==='changed'&&['text_unchanged','whitespace_only'].includes(result.status))result.status='publisher_metadata_changed';
     } else {
       raw=await transport.get(source.url);
-      if(source.kind==='tx-statute') {
+      if(source.kind==='ny-bill') {
+        result=compareBillPage(source,raw.text);
+        result.billContentSha256=result.current.sha256;
+        const prior=previous?.lastSuccess?.billContentSha256;
+        result.observationStatus=!prior?'no_prior_semantic_observation':prior===result.billContentSha256?'same':'changed';
+        if(result.status==='bill_evidence_unchanged'&&result.observationStatus==='changed')result.status='bill_observed_content_changed';
+      } else if(source.kind==='tx-statute') {
         const url=new URL(source.url);
         if(url.hash!==`#${source.section}`||!url.pathname.startsWith(`/resources/${source.code}/`)) throw Error('Texas source identity mismatch');
         // Reject non-adjacent repeated anchors rather than accepting extractDocument's first group.
@@ -136,7 +143,7 @@ export async function observe(source, transport, {apiKey, previous}={}) {
           limitation:source.limitation??'Raw bytes only: extracted excerpts, legal interpretation and effective dates are not verified'};
       }
     }
-    return {...result,rawSha256:raw.rawSha256,retrievedAt:raw.retrievedAt,reviewRequired:!['text_unchanged','whitespace_only','inventory_unchanged','document_bytes_unchanged'].includes(result.status)};
+    return {...result,rawSha256:raw.rawSha256,retrievedAt:raw.retrievedAt,reviewRequired:!['text_unchanged','whitespace_only','inventory_unchanged','document_bytes_unchanged','bill_evidence_unchanged'].includes(result.status)};
   } catch (error) {
     // Do not propagate network/JSON errors that may contain an API key or source content.
     return {status:'unavailable',failure:error instanceof CollectionError?error.code:error?.name==='TimeoutError'?'transport_timeout':'acquisition_or_identity_validation_failed',reviewRequired:true};
@@ -148,7 +155,7 @@ export function nextState(result, previous) {
   const failures=result.status==='unavailable'?(previous?.failures??0)+1:0;
   return {status:result.status,fingerprint,failures,
     notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : result.reviewRequired&&previous?.fingerprint!==fingerprint,
-    lastSuccess:result.status!=='unavailable'&&result.rawSha256?{rawSha256:result.rawSha256,...(result.publisherMetadata?{publisherMetadata:result.publisherMetadata}:{}),retrievedAt:result.retrievedAt}:previous?.lastSuccess??null};
+    lastSuccess:result.status!=='unavailable'&&result.rawSha256?{rawSha256:result.rawSha256,...(result.billContentSha256?{billContentSha256:result.billContentSha256}:{}),...(result.publisherMetadata?{publisherMetadata:result.publisherMetadata}:{}),retrievedAt:result.retrievedAt}:previous?.lastSuccess??null};
 }
 
 /** A release rollover or failed second index check invalidates all affected federal observations. */
