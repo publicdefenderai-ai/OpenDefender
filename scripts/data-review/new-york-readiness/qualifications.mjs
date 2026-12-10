@@ -6,6 +6,7 @@ import {createHash} from 'node:crypto';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const hash=x=>createHash('sha256').update(x).digest('hex');
 export const qualificationSpecs=[
+ ['new-york-strangulation','candidate-review.json','qualifications','strangulation_instruction_and_chronology',['authorities.json','pins.json','candidate-sources.json']],
  ['new-york-religious-property','candidate-profile.json','records','religious_property_incorporation_and_application',['enactment.json','pins.json','candidate-sources.json']],
  ['new-york-informational-copy','candidate-copy.json','rows','informational_copy',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
  ['new-york-misdemeanor-chronology','candidate-chronology.json','records','2019_misdemeanor_imprisonment_chronology',['enactments.json']],
