@@ -94886,6 +94886,14 @@ for (const group of ["Violent Crimes", "Public Order"]) {
   const ids = texasReviewedRecords.filter(row => ["22.07", "42.06", "42.0601"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
 }
+// Stash-house conduct stays discoverable without treating every predicate as sexual or violent.
+chargeCategories["Public Order"] = [...new Set([...chargeCategories["Public Order"],
+  ...texasReviewedRecords.filter(row => row.references[0].section === "20.07").map(row => row.id),
+])];
+for (const group of ["Violent Crimes", "Sexual Offenses"]) {
+  const suffixes = group === "Sexual Offenses" ? ["use-sexual-assault", "rent-sexual-assault"] : ["use-sexual-assault", "rent-sexual-assault", "use-injury-death", "rent-injury-death"];
+  chargeCategories[group] = [...new Set([...chargeCategories[group], ...suffixes.map(suffix => `tx-pc-20-07-${suffix}`)])];
+}
 // Kidnapping is violent conduct; only the exact sexual-intent branch joins sexual offenses.
 chargeCategories["Violent Crimes"] = [...new Set([...chargeCategories["Violent Crimes"],
   ...texasReviewedRecords.filter(row => ["20.03", "20.04"].includes(row.references[0].section)).map(row => row.id),

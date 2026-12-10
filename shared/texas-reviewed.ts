@@ -1,3 +1,4 @@
+import stashHouse from "./texas-stash-house.json";
 import smuggling from "./texas-smuggling.json";
 import kidnapping from "./texas-kidnapping.json";
 import perjury from "./texas-perjury.json";
@@ -80,6 +81,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...stashHouse,
   ...smuggling,
   ...kidnapping,
   ...perjury,

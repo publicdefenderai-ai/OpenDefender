@@ -574,3 +574,15 @@ test('Texas smuggling preserves all conduct routes, conditional minima and conti
  expect(ordinary.maxPenalty).toContain('younger than 18 at the time of the offense');
  expect(ordinary.maxPenalty).toContain('Actual injury is not required');
 });
+
+
+test("Texas stash-house choices preserve both conduct routes and conditional higher grades", async ({request}) => {
+  const charges = await allTexasCharges(request);
+  const packet = JSON.parse(readFileSync("shared/texas-stash-house.json", "utf8"));
+  for (const row of packet) {
+    const selected = charges.find((charge: {id:string}) => charge.id === row.id);
+    expect(selected).toMatchObject({id:row.id,name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty});
+  }
+  expect(charges.find((charge:{id:string}) => charge.id === "tx-pc-20-07-rent-ordinary").maxPenalty).toContain("Third-degree felony: five to ten");
+  expect(charges.find((charge:{id:string}) => charge.id === "tx-pc-20-07-use-continuous-or-compelling").maxPenalty).toContain("Second-degree felony: five to twenty");
+});
