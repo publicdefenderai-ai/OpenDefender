@@ -48,8 +48,8 @@
         "ny-pen-121-13-a-peace-12111b": "C felony",
         "ny-pen-121-13-a-peace-chokehold": "C felony"
       },
-      "unchangedRecordCoreSha256": "d2cb7be531179abac60229a98cd665d88dde31a2651d15fc49c8cc8b4276356f",
-      "otherSourceObjectsSha256": "712a2b751a4f45cd5d26906b4644003bc0e1b4c6ed19d6a2d38888cda6382ab0"
+      "otherSourceObjectsSha256": "712a2b751a4f45cd5d26906b4644003bc0e1b4c6ed19d6a2d38888cda6382ab0",
+      "preservedRecordCoreSha256": "cdbb2818b59c0702e9281207e124ad78dcc315986ab2aa0de577674efc0a0d5a"
     },
     {
       "packet": "new-york-assault-injury",
@@ -93,8 +93,8 @@
         "ny-pen-121-12-12111a": "D felony",
         "ny-pen-121-12-12111b": "D felony"
       },
-      "unchangedRecordCoreSha256": "a45e42876f41f5077b8edda730ce4e02edc92622d89dbdeec40f7dc81d797953",
-      "otherSourceObjectsSha256": "9c4130686a9507c8e5704be362d017e22870117023bff299bf4d60be84aa9fae"
+      "otherSourceObjectsSha256": "9c4130686a9507c8e5704be362d017e22870117023bff299bf4d60be84aa9fae",
+      "preservedRecordCoreSha256": "38fd4b6c36af1b27b8fe7924b8d9d45f143efc39ac5cac2aa39732cfd1fd638d"
     },
     {
       "packet": "new-york-civic-workers",
@@ -122,8 +122,8 @@
         "ny-pen-120-05-11-civic-traffic-enforcement-officer": "D felony",
         "ny-pen-120-05-11-civic-traffic-enforcement-agent": "D felony"
       },
-      "unchangedRecordCoreSha256": "0bc6c72d0354893defb62562c24214ee26f57f1f79a01e264586cce65f306ba9",
-      "otherSourceObjectsSha256": "e067a604738992e3355989586277c08a5b2e36e88b313455dc07767d0fa4b502"
+      "otherSourceObjectsSha256": "e067a604738992e3355989586277c08a5b2e36e88b313455dc07767d0fa4b502",
+      "preservedRecordCoreSha256": "88d26874d7e399520e8eb99c9e46c84ac39b595a110df4ff389a6501666ae98d"
     },
     {
       "packet": "new-york-healthcare-assault",
@@ -137,8 +137,8 @@
         "ny-pen-120-05-11-c-healthcare": "D felony",
         "ny-pen-120-05-13-healthcare": "D felony"
       },
-      "unchangedRecordCoreSha256": "3f09c6bedd36c90e1a636055e4ce6aa72e87f1b8d4d4664f03db7a464cd4e5d2",
-      "otherSourceObjectsSha256": "6810aef9452101cec31aa7e4202fbb325e24df0200948f7bcf74cd11c1d61a97"
+      "otherSourceObjectsSha256": "6810aef9452101cec31aa7e4202fbb325e24df0200948f7bcf74cd11c1d61a97",
+      "preservedRecordCoreSha256": "1809fbe9873c2a82d8f35d07be35562d8fc1c10dfab41ca0374179c8afdaef19"
     },
     {
       "packet": "new-york-medical-public-workers",
@@ -172,8 +172,8 @@
         "ny-pen-120-05-11-public-health-sanitarian": "D felony",
         "ny-pen-120-05-11-nyc-public-health-sanitarian": "D felony"
       },
-      "unchangedRecordCoreSha256": "bbc4ee53b3daf2769bf680f19b0f4c0508ef37260307a0e0a0810e1a2f93ef63",
-      "otherSourceObjectsSha256": "08cc7ddc4795b4cfaad0db9f3cda1d5f85bdb681ac94bf299121c872f719d531"
+      "otherSourceObjectsSha256": "08cc7ddc4795b4cfaad0db9f3cda1d5f85bdb681ac94bf299121c872f719d531",
+      "preservedRecordCoreSha256": "59eb6f2d28dce17fc56d15d906746d9e4aa5a538115317b990eaffc7c7853caa"
     },
     {
       "packet": "new-york-officer-firefighter",
@@ -187,8 +187,8 @@
         "ny-pen-120-05-3-officer-firefighter-peace-officer": "D felony",
         "ny-pen-120-05-3-officer-firefighter-firefighter": "D felony"
       },
-      "unchangedRecordCoreSha256": "9cea0bf6ba461b3a85c1a5dc31660337059c010ad0b61b3b2f2fdb0efe1c08c3",
-      "otherSourceObjectsSha256": "85c049b46cabff1b4ba04e181aeabae9a75bef6690b537eb7508d2d03dc9c28c"
+      "otherSourceObjectsSha256": "85c049b46cabff1b4ba04e181aeabae9a75bef6690b537eb7508d2d03dc9c28c",
+      "preservedRecordCoreSha256": "b840e64b565030a83933ebc40327b6a2ab98f9f1829b5f0ec457b40b2ec44b8b"
     },
     {
       "packet": "new-york-process-server",
@@ -200,8 +200,8 @@
         "ny-pen-120-05-14-obstruction": "D felony",
         "ny-pen-120-05-14-retaliation": "D felony"
       },
-      "unchangedRecordCoreSha256": "658fbd9d848cba3400015721df6d59b95e19953d95f8ecce69375fc55b9ad611",
-      "otherSourceObjectsSha256": "9aacd682688ec8402f9b64f40d2563365b87c7a2c521549b7fb2611650d9f1ae"
+      "otherSourceObjectsSha256": "9aacd682688ec8402f9b64f40d2563365b87c7a2c521549b7fb2611650d9f1ae",
+      "preservedRecordCoreSha256": "a384ae2ee01173b6615d723579d5b61f314cd25302c028936b31b0a78ce9e441"
     },
     {
       "packet": "new-york-public-service-assault",
@@ -221,8 +221,8 @@
         "ny-pen-120-05-3-b-nycha": "D felony",
         "ny-pen-120-05-11-b-nycha": "D felony"
       },
-      "unchangedRecordCoreSha256": "4f027cddc7162b746a3bd9e1aa92be632c3e61ae18dc3ab9779250b588c11903",
-      "otherSourceObjectsSha256": "8b678eec69c05b5b764617599608c64426bb40a4e17991d5cd541cbb4a2ab066"
+      "otherSourceObjectsSha256": "8b678eec69c05b5b764617599608c64426bb40a4e17991d5cd541cbb4a2ab066",
+      "preservedRecordCoreSha256": "2cc0507acf829f386fe8cc6ba47df644c110ba4580810e60c1f6b1d557698887"
     },
     {
       "packet": "new-york-strangulation",
@@ -234,8 +234,8 @@
         "ny-pen-121-13-12111a": "C felony",
         "ny-pen-121-13-12111b": "C felony"
       },
-      "unchangedRecordCoreSha256": "8ec1449880f7ef2e273880442c63c248c29343fd9d5eb7f331f18de5c9f7ed83",
-      "otherSourceObjectsSha256": "1127cdf7a4e164ee5b9c1b7735ba685c83658782e9a4246ef2a20b1e8b3bce62"
+      "otherSourceObjectsSha256": "1127cdf7a4e164ee5b9c1b7735ba685c83658782e9a4246ef2a20b1e8b3bce62",
+      "preservedRecordCoreSha256": "31abd42d4408c7f699b025648d7ba3de9a89c2f8748bf73eb09befa4bd773271"
     },
     {
       "packet": "new-york-transit-workers",
@@ -271,8 +271,8 @@
         "ny-pen-120-05-11-transit-maintenance-worker": "D felony",
         "ny-pen-120-05-11-transit-supervisor": "D felony"
       },
-      "unchangedRecordCoreSha256": "647f94b7822e8f73e6c0862ba2b2cd19e6aa6f690517b37b7dc303c3d6869e09",
-      "otherSourceObjectsSha256": "e6dc91840533e9f03ec6960312f7fd7eddf5edf6a602567e4ea336851adf1722"
+      "otherSourceObjectsSha256": "e6dc91840533e9f03ec6960312f7fd7eddf5edf6a602567e4ea336851adf1722",
+      "preservedRecordCoreSha256": "16268eb709bdcaed20feef0c2e2f17726250eb3722c6ddaf87e7c5963908f04d"
     },
     {
       "packet": "new-york-utility-sanitation",
@@ -290,8 +290,8 @@
         "ny-pen-120-05-11-utility-sanitation-sanitation-enforcement-agent": "D felony",
         "ny-pen-120-05-11-utility-sanitation-nyc-sanitation-worker": "D felony"
       },
-      "unchangedRecordCoreSha256": "831c09c61686884a04041694bcd8739c1afb3fb54980566e28ba9e87d93b2408",
-      "otherSourceObjectsSha256": "5c8223bfc4598981d350423b7a7835e61e5ea6b29489dddd4c073536a33c6dd4"
+      "otherSourceObjectsSha256": "5c8223bfc4598981d350423b7a7835e61e5ea6b29489dddd4c073536a33c6dd4",
+      "preservedRecordCoreSha256": "b80ed9906deaa3f8f907a246b2e13c627652abf24ec528b7e3abd19c13b57d75"
     }
   ],
   "limitation": "Original November23 acquisitions retain their bytes and timestamps. Their absence of the November20 enactment is not evidence that the law had not yet changed."

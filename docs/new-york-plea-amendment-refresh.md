@@ -6,7 +6,7 @@ Research only. This refresh changes no runtime charge, grade, receipt, eligibili
 
 CPL §§220.10 and 220.30 were retained before the publisher incorporated the latest enactment. Eleven packets contain those shared sources. All 82 affected mappings retain their IDs, conduct, grades and ordinary sentencing text: 70 D violent, 8 C violent and 4 B violent alternatives. All other source objects remain identical to the prior packet versions. The replay pins those comparisons against the retained baseline.
 
-The packets are assault/injury, public-service assault, healthcare assault, medical/public workers, civic workers, transit workers, utility/sanitation workers, officers/firefighters, process servers, strangulation and aggravated-officer strangulation. The last depends on PR405; merge that first and then retarget this refresh to main.
+The packets are assault/injury, public-service assault, healthcare assault, medical/public workers, civic workers, transit workers, utility/sanitation workers, officers/firefighters, process servers, strangulation and aggravated-officer strangulation. The aggravated-officer packet is included in this same refresh.
 
 The full research inventory remains 20 packets, 200 mappings, 132 unique statute keys, 7 qualification profiles and zero publication-ready records. This work is a shared-rule correction, not 82 new charges or statewide completion.
 
@@ -40,3 +40,5 @@ npx vitest run tests/new-york-plea-amendment.test.ts --maxWorkers=1
 ```
 
 The tests independently check the exact packet/grade denominator, statutory override lists, B/C/D applicability, commencement trigger, consent/withdrawal limits, preserved source and record cores, current-versus-historical version accounting, raw-PDF identity and rejection of altered source provenance.
+
+The preservation check is derived from the unchanged historical base named in `baseline.json`. It retains each record and every unrelated binding, including order, role and metadata. Only the two refreshed CPL payloads and the added plea qualification are excluded from that unchanged comparison; separate assertions require the exact current CPL hashes, full bounds and any retained text. Independent mutations of offense/sentencing bindings, CPL roles and duplicate bindings are rejected.

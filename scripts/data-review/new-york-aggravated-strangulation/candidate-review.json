@@ -105,7 +105,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -511,7 +511,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -917,7 +917,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -1323,7 +1323,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -1729,7 +1729,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -2135,7 +2135,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",

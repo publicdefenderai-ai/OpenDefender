@@ -25,7 +25,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -98,7 +98,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -302,7 +302,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -375,7 +375,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -579,7 +579,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -652,7 +652,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -856,7 +856,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -929,7 +929,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -1140,7 +1140,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -1213,7 +1213,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -1417,7 +1417,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -1490,7 +1490,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -1701,7 +1701,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -1774,7 +1774,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -1985,7 +1985,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -2058,7 +2058,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -2262,7 +2262,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -2335,7 +2335,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -2539,7 +2539,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -2612,7 +2612,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -2831,7 +2831,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -2904,7 +2904,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -3123,7 +3123,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -3196,7 +3196,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -3400,7 +3400,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
+        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iii)-(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -3473,7 +3473,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -3669,7 +3669,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
+        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iii)-(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -3742,7 +3742,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -3938,7 +3938,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
+        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iii)-(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -4011,7 +4011,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -4207,7 +4207,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
+        "ordinaryPleaContext": "B violent indictment: CPL 220.10(5)(d)(i)-(ii) and 220.30(3)(b)(iii)-(iv) distinguish the armed-felony C violent floor from the otherwise applicable D violent floor. Armed-felony status is an additional condition, not inferred from grade. These floors are subject to the new enumerated interest-of-justice exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -4280,7 +4280,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -4476,7 +4476,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -4549,7 +4549,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",
@@ -4775,7 +4775,7 @@
         "authority": "2026 chapter 404 (S8944), sections 1-4",
         "effectiveDate": "2026-11-20",
         "temporalTrigger": "Pleas entered and sentences imposed on or after the effective date; not the offense date or November 27 publisher revision.",
-        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(iii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
+        "ordinaryPleaContext": "These D violent assault/strangulation applications are not the specified weapons offenses in CPL 220.10(5)(d)(iii)-(iv). The general predicate-felony plea rules in 220.10(5)(c) and 220.30(3)(b)(ii) apply only when their prior-conviction conditions are met, subject to the new enumerated exceptions.",
         "singleIndictment": {
           "scope": "220.10(5)(i)",
           "overrides": [
@@ -4848,7 +4848,7 @@
         "commencement": {
           "sourceKey": "ny:enactment:2026:404",
           "sourceUrl": "https://www.nysenate.gov/legislation/bills/2025/S8944",
-          "rawDocumentRetained": false,
+          "rawDocumentRetained": true,
           "contentSha256": "b187877da6313dff6975e86459edaf6122cb347dec5cfca1f8720ad286ee0725",
           "pdfSha256": "38044e02ec72bdf8010500283c43e6aa5060f3fd49d9ef35c58a45cc362aa776",
           "section": "4",

@@ -1,7 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import fs from 'node:fs';
 // @ts-ignore research-only module
-import {build,sources,baseline,enactment,amendments,pleaQualification,assertCurrentPleaSource,hash} from '../scripts/data-review/new-york-plea-amendment/review.mjs';
+import {build,sources,baseline,enactment,amendments,pleaQualification,assertCurrentPleaSource,assertUnchangedRecords,hash} from '../scripts/data-review/new-york-plea-amendment/review.mjs';
 // @ts-ignore research-only module
 import {validateSources} from '../scripts/data-review/new-york-assault-injury/review.mjs';
 const folder='scripts/data-review/new-york-plea-amendment/';
@@ -27,6 +27,27 @@ describe('2026 chapter404 exact plea dependency refresh',()=>{
  });
  it('independently distinguishes B/C floors from the D assault and strangulation applications',()=>{
   expect(pleaQualification('B').ordinaryPleaContext).toContain('armed-felony C violent floor');expect(pleaQualification('B').ordinaryPleaContext).toContain('additional condition');expect(pleaQualification('C').ordinaryPleaContext).toContain('at least a D violent plea');expect(pleaQualification('D').ordinaryPleaContext).toContain('not the specified weapons offenses');expect(pleaQualification('D').ordinaryPleaContext).toContain('only when their prior-conviction conditions are met');expect(()=>pleaQualification('A')).toThrow();
+ });
+ it('binds the predicate and armed/nonarmed plea contexts to their actual subparagraphs',()=>{
+  const text=sources.find((s:any)=>s.sourceKey==='ny:CPL:220.30').text;
+  const predicate=text.slice(text.indexOf('(ii) Where it appears'),text.indexOf('(iii) A plea'));
+  const armed=text.slice(text.indexOf('(iii) A plea'),text.indexOf('(iv) Except'));
+  const ordinary=text.slice(text.indexOf('(iv) Except'),text.indexOf('(v) A plea'));
+  expect(predicate).toContain('predicate felony conviction');expect(armed).toContain('also an armed felony');expect(ordinary).toContain('Except as provided in subparagraph (iii)');
+  expect(pleaQualification('D').ordinaryPleaContext).toContain('220.30(3)(b)(ii)');expect(pleaQualification('D').ordinaryPleaContext).not.toContain('(b)(iii)');
+  expect(pleaQualification('B').ordinaryPleaContext).toContain('220.30(3)(b)(iii)-(iv)');
+  for(const grade of ['B','C','D'])expect(pleaQualification(grade).commencement.rawDocumentRetained).toBe(true);
+ });
+ it('rejects changes to unrelated offense and sentencing bindings while accepting only the exact CPL refresh',()=>{
+  const consumer=baseline.consumers.find((c:any)=>c.packet==='new-york-assault-injury');
+  const records=JSON.parse(fs.readFileSync('scripts/data-review/'+consumer.packet+'/candidate-review.json','utf8')).records;
+  expect(assertUnchangedRecords(records,consumer)).toBe(true);
+  for(const key of ['ny:PEN:120.05','ny:PEN:70.02'])for(const mode of ['text','hash','role','drop']){
+   const altered=structuredClone(records),list=altered[0].bindings,index=list.findIndex((b:any)=>b.sourceKey===key);expect(index).toBeGreaterThanOrEqual(0);
+   if(mode==='drop')list.splice(index,1);else if(mode==='text')list[index].text+=' changed';else if(mode==='hash')list[index].contentSha256='0'.repeat(64);else list[index].role='wrong_role';
+   expect(()=>assertUnchangedRecords(altered,consumer)).toThrow('Unrelated record or binding');
+  }
+  for(const mode of ['text','duplicate','role']){const altered=structuredClone(records),b=altered[0].bindings.find((b:any)=>b.sourceKey==='ny:CPL:220.10');if(mode==='text')b.text+=' changed';else if(mode==='duplicate')altered[0].bindings.push({...b});else b.role='wrong';expect(()=>assertUnchangedRecords(altered,consumer)).toThrow();}
  });
  it('retains consent, findings, conditional withdrawal and future-predicate limits, with unreviewed procedures still assigned',()=>{
   const q=pleaQualification('D');expect(q.predicateSentence.statuses).toEqual(['second felony offender','second felony drug offender','second violent felony offender','persistent violent felony offender']);expect(q.predicateSentence.summary).toContain('court permission, consent of the people');expect(q.predicateSentence.summary).toContain('not an automatic reduction');expect(q.predicateSentence.summary).toContain('not agreed to as a plea condition');expect(q.predicateSentence.summary).toContain('before sentence is imposed');expect(q.predicateSentence.summary).toContain('does not change the conviction’s predicate status');expect(q.predicateSentence.summary).toContain('does not entitle');expect(q.predicateSentence.remainingApplication).toContain('400.15, 400.16 and 400.21');expect(q.predicateSentence.remainingApplication).toContain('No nonviolent persistent-offender 70.10 clearance');
