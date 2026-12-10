@@ -1,0 +1,512 @@
+[
+  {
+    "id": "tx-pc-37-02-false-oath",
+    "name": "Perjury: making a false statement under oath",
+    "officialTitle": "PERJURY.",
+    "category": "misdemeanor",
+    "code": "37.02(a)(1)",
+    "citation": "Tex. Penal Code §37.02(a)(1)",
+    "conduct": "Making a false statement under oath with intent to deceive and knowledge of the statement’s meaning. The statement must be required or authorized by law to be made under oath; a casual false statement is not enough. Oath includes affirmation under §1.07(a)(32). Under §37.07(a), an irregular manner of administering or taking the oath, or an irregular appointment or qualification of the person administering it, is not a defense. Under §37.07(b), lack of an actual oath is not a defense to a document charge only if the document recites that it was made under oath, the signer knew of that recital when signing, and it contains the signed jurat of a public servant authorized to administer oaths. Those three conditions must be established; a signature alone is insufficient. Article 38.18(a) bars conviction when proof of falsity rests solely on one witness other than the defendant; it does not impose a universal requirement for two eyewitnesses. For a prosecution alleging two sworn statements that cannot both be true, §37.06 permits the State to leave unspecified which is false, and article 38.18(b) removes that particular one-witness restriction. This does not dispense with intent to deceive, knowledge of the statements’ meaning or other offense elements. Section 37.02 does not require the official-proceeding and materiality findings needed for aggravated perjury. The special retraction defense in §37.05 applies to aggravated perjury, not this misdemeanor.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A qualifying prior Class A misdemeanor or felony conviction shown at trial invokes §12.43(a): a fine-only alternative up to $4,000 or, if confinement is imposed, 90 days to one year, with or without that fine. A prior Class B misdemeanor alone does not trigger that Class A repeat rule. S.B.1067 (1993), §§1.18–1.19, applies this version from September 1, 1994 only when no element occurred earlier; earlier-element conduct remains governed by the earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(32)-(33),(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.07",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "38.18",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.05",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-02-prior-statement",
+    "name": "Perjury: swearing to a prior false statement",
+    "officialTitle": "PERJURY.",
+    "category": "misdemeanor",
+    "code": "37.02(a)(1)",
+    "citation": "Tex. Penal Code §37.02(a)(1)",
+    "conduct": "Swearing to the truth of a false statement previously made, with intent to deceive and knowledge of the statement’s meaning. The statement must be required or authorized by law to be made under oath; a casual false statement is not enough. Oath includes affirmation under §1.07(a)(32). Under §37.07(a), an irregular manner of administering or taking the oath, or an irregular appointment or qualification of the person administering it, is not a defense. Under §37.07(b), lack of an actual oath is not a defense to a document charge only if the document recites that it was made under oath, the signer knew of that recital when signing, and it contains the signed jurat of a public servant authorized to administer oaths. Those three conditions must be established; a signature alone is insufficient. Article 38.18(a) bars conviction when proof of falsity rests solely on one witness other than the defendant; it does not impose a universal requirement for two eyewitnesses. For a prosecution alleging two sworn statements that cannot both be true, §37.06 permits the State to leave unspecified which is false, and article 38.18(b) removes that particular one-witness restriction. This does not dispense with intent to deceive, knowledge of the statements’ meaning or other offense elements. Section 37.02 does not require the official-proceeding and materiality findings needed for aggravated perjury. The special retraction defense in §37.05 applies to aggravated perjury, not this misdemeanor.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A qualifying prior Class A misdemeanor or felony conviction shown at trial invokes §12.43(a): a fine-only alternative up to $4,000 or, if confinement is imposed, 90 days to one year, with or without that fine. A prior Class B misdemeanor alone does not trigger that Class A repeat rule. S.B.1067 (1993), §§1.18–1.19, applies this version from September 1, 1994 only when no element occurred earlier; earlier-element conduct remains governed by the earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(32)-(33),(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.07",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "38.18",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.05",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-02-declaration",
+    "name": "Perjury: false Chapter 132 declaration",
+    "officialTitle": "PERJURY.",
+    "category": "misdemeanor",
+    "code": "37.02(a)(2)",
+    "citation": "Tex. Penal Code §37.02(a)(2)",
+    "conduct": "Making a false unsworn declaration under Civil Practice and Remedies Code Chapter 132 with intent to deceive and knowledge of the statement’s meaning. This route requires an actual Chapter 132 declaration, not every unsworn lie. Civil Practice and Remedies Code §132.001 requires a writing subscribed as true under penalty of perjury and a jurat substantially in the applicable statutory form. It provides different forms for general declarants, inmates, and government employees acting in their job duties. The substitution does not apply to county-clerk-filed liens or property instruments, oaths of office, or oaths required before a specified official other than a notary. The declaration’s date and applicable version matter; the current general availability is not restricted to inmates. The oath-irregularity and inconsistent-sworn-statement rules do not automatically turn an ordinary unsworn statement into a Chapter 132 declaration. Article 38.18(a)’s one-witness limit on proof of falsity applies; no inconsistent-sworn-statement exception is presumed for this route. Section 37.02 does not require the official-proceeding and materiality findings needed for aggravated perjury. The special retraction defense in §37.05 applies to aggravated perjury, not this misdemeanor.",
+    "penalty": "Class A misdemeanor: ordinarily up to one year in jail, a fine up to $4,000, or both under §12.21. A qualifying prior Class A misdemeanor or felony conviction shown at trial invokes §12.43(a): a fine-only alternative up to $4,000 or, if confinement is imposed, 90 days to one year, with or without that fine. A prior Class B misdemeanor alone does not trigger that Class A repeat rule. S.B.1067 (1993), §§1.18–1.19, applies this version from September 1, 1994 only when no element occurred earlier; earlier-element conduct remains governed by the earlier law. The general Chapter 132 declaration route reflects H.B.3674 (2011), effective September 1, 2011 for declarations executed on or after that date. The property-filing exclusions took effect June 14, 2013; the government-employee form applies to declarations executed on or after September 1, 2013. Earlier declarations require their applicable earlier version.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(33),(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "132.001",
+        "subdivision": "(a)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "38.18",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.05",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-03-false-oath",
+    "name": "Aggravated perjury: making a false statement under oath",
+    "officialTitle": "AGGRAVATED PERJURY.",
+    "category": "felony",
+    "code": "37.03(a)",
+    "citation": "Tex. Penal Code §37.03(a)",
+    "conduct": "Making a false statement under oath with intent to deceive and knowledge of the statement’s meaning. The statement must be required or authorized by law to be made under oath; a casual false statement is not enough. Oath includes affirmation under §1.07(a)(32). Under §37.07(a), an irregular manner of administering or taking the oath, or an irregular appointment or qualification of the person administering it, is not a defense. Under §37.07(b), lack of an actual oath is not a defense to a document charge only if the document recites that it was made under oath, the signer knew of that recital when signing, and it contains the signed jurat of a public servant authorized to administer oaths. Those three conditions must be established; a signature alone is insufficient. Article 38.18(a) bars conviction when proof of falsity rests solely on one witness other than the defendant; it does not impose a universal requirement for two eyewitnesses. For a prosecution alleging two sworn statements that cannot both be true, §37.06 permits the State to leave unspecified which is false, and article 38.18(b) removes that particular one-witness restriction. This does not dispense with intent to deceive, knowledge of the statements’ meaning or other offense elements. The false statement must also be made during or in connection with an official proceeding and be material. Official proceeding includes administrative, executive, legislative or judicial proceedings that may be conducted before a public servant as defined in §1.07(a)(33),(41); it is not limited to a courtroom trial. Materiality means the statement could have affected the course or outcome, regardless of admissibility; actual effect is not required. Mistaken belief that the statement was immaterial is not a defense under §37.04(b). Although §37.04(c) calls materiality a question of law, Gaudin and Dodson require that element to be decided by the jury in a jury trial; a judge’s declaration that it is material does not replace the jury finding. Section 37.05 supplies a defense only if the false statement was retracted both before completion of the testimony at the official proceeding and before it became manifest that the falsity would be exposed. Under §2.03, evidence must raise the defense, and a reasonable doubt on the submitted defense requires acquittal. This is not an automatic cure for any later correction. The inconsistent-statement rule does not remove materiality: the prosecution must still prove a false statement satisfying the aggravated elements, not merely one true material statement and a different false immaterial statement.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony findings may change punishment under §12.42(a),(d); they are not assumed from the charge alone. S.B.1067 (1993), §§1.18–1.19, applies this version from September 1, 1994 only when no element occurred earlier; earlier-element conduct remains governed by the earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.03",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(a)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(32)-(33),(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.07",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "38.18",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.04",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.05",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-03-prior-statement",
+    "name": "Aggravated perjury: swearing to a prior false statement",
+    "officialTitle": "AGGRAVATED PERJURY.",
+    "category": "felony",
+    "code": "37.03(a)",
+    "citation": "Tex. Penal Code §37.03(a)",
+    "conduct": "Swearing to the truth of a false statement previously made, with intent to deceive and knowledge of the statement’s meaning. The statement must be required or authorized by law to be made under oath; a casual false statement is not enough. Oath includes affirmation under §1.07(a)(32). Under §37.07(a), an irregular manner of administering or taking the oath, or an irregular appointment or qualification of the person administering it, is not a defense. Under §37.07(b), lack of an actual oath is not a defense to a document charge only if the document recites that it was made under oath, the signer knew of that recital when signing, and it contains the signed jurat of a public servant authorized to administer oaths. Those three conditions must be established; a signature alone is insufficient. Article 38.18(a) bars conviction when proof of falsity rests solely on one witness other than the defendant; it does not impose a universal requirement for two eyewitnesses. For a prosecution alleging two sworn statements that cannot both be true, §37.06 permits the State to leave unspecified which is false, and article 38.18(b) removes that particular one-witness restriction. This does not dispense with intent to deceive, knowledge of the statements’ meaning or other offense elements. The false statement must also be made during or in connection with an official proceeding and be material. Official proceeding includes administrative, executive, legislative or judicial proceedings that may be conducted before a public servant as defined in §1.07(a)(33),(41); it is not limited to a courtroom trial. Materiality means the statement could have affected the course or outcome, regardless of admissibility; actual effect is not required. Mistaken belief that the statement was immaterial is not a defense under §37.04(b). Although §37.04(c) calls materiality a question of law, Gaudin and Dodson require that element to be decided by the jury in a jury trial; a judge’s declaration that it is material does not replace the jury finding. Section 37.05 supplies a defense only if the false statement was retracted both before completion of the testimony at the official proceeding and before it became manifest that the falsity would be exposed. Under §2.03, evidence must raise the defense, and a reasonable doubt on the submitted defense requires acquittal. This is not an automatic cure for any later correction. The inconsistent-statement rule does not remove materiality: the prosecution must still prove a false statement satisfying the aggravated elements, not merely one true material statement and a different false immaterial statement.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony findings may change punishment under §12.42(a),(d); they are not assumed from the charge alone. S.B.1067 (1993), §§1.18–1.19, applies this version from September 1, 1994 only when no element occurred earlier; earlier-element conduct remains governed by the earlier law.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.03",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(a)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(32)-(33),(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.06",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.07",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "38.18",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.04",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.05",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-37-03-declaration",
+    "name": "Aggravated perjury: false Chapter 132 declaration",
+    "officialTitle": "AGGRAVATED PERJURY.",
+    "category": "felony",
+    "code": "37.03(a)",
+    "citation": "Tex. Penal Code §37.03(a)",
+    "conduct": "Making a false unsworn declaration under Civil Practice and Remedies Code Chapter 132 with intent to deceive and knowledge of the statement’s meaning. This route requires an actual Chapter 132 declaration, not every unsworn lie. Civil Practice and Remedies Code §132.001 requires a writing subscribed as true under penalty of perjury and a jurat substantially in the applicable statutory form. It provides different forms for general declarants, inmates, and government employees acting in their job duties. The substitution does not apply to county-clerk-filed liens or property instruments, oaths of office, or oaths required before a specified official other than a notary. The declaration’s date and applicable version matter; the current general availability is not restricted to inmates. The oath-irregularity and inconsistent-sworn-statement rules do not automatically turn an ordinary unsworn statement into a Chapter 132 declaration. Article 38.18(a)’s one-witness limit on proof of falsity applies; no inconsistent-sworn-statement exception is presumed for this route. The false statement must also be made during or in connection with an official proceeding and be material. Official proceeding includes administrative, executive, legislative or judicial proceedings that may be conducted before a public servant as defined in §1.07(a)(33),(41); it is not limited to a courtroom trial. Materiality means the statement could have affected the course or outcome, regardless of admissibility; actual effect is not required. Mistaken belief that the statement was immaterial is not a defense under §37.04(b). Although §37.04(c) calls materiality a question of law, Gaudin and Dodson require that element to be decided by the jury in a jury trial; a judge’s declaration that it is material does not replace the jury finding. Section 37.05 supplies a defense only if the false statement was retracted both before completion of the testimony at the official proceeding and before it became manifest that the falsity would be exposed. Under §2.03, evidence must raise the defense, and a reasonable doubt on the submitted defense requires acquittal. This is not an automatic cure for any later correction.",
+    "penalty": "Third-degree felony: ordinarily two to ten years in prison and a possible fine up to $10,000 under §12.34. Qualifying prior felony findings may change punishment under §12.42(a),(d); they are not assumed from the charge alone. S.B.1067 (1993), §§1.18–1.19, applies this version from September 1, 1994 only when no element occurred earlier; earlier-element conduct remains governed by the earlier law. The general Chapter 132 declaration route reflects H.B.3674 (2011), effective September 1, 2011 for declarations executed on or after that date. The property-filing exclusions took effect June 14, 2013; the government-employee form applies to declarations executed on or after September 1, 2013. Earlier declarations require their applicable earlier version.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "37.03",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "37.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.02",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(33),(41)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "132.001",
+        "subdivision": "(a)-(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "38.18",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.04",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "37.05",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]

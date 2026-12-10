@@ -10,8 +10,8 @@ describe("committed Texas deployment seed", () => {
     expect(manifest.source).toBe(
       "Official Texas statutes and enrolled Acts; incorporated U.S. Code definitions from OLRC",
     );
-    expect(manifest.catalogRecords).toHaveLength(1183);
-    expect(seed.selectableChargeIds).toHaveLength(1093);
+    expect(manifest.catalogRecords).toHaveLength(1189);
+    expect(seed.selectableChargeIds).toHaveLength(1099);
     expect(seed.sources.every((source) =>
       ["tx:incorporated:USC38:101", "tx:incorporated:USC38:4215", "tx:incorporated:USC36:220506", "tx:incorporated:USC47:153", "tx:incorporated:USC47:230", "tx:incorporated:USC10:1044", "tx:incorporated:USC10:1044a", "tx:incorporated:USC10:1044b", "tx:incorporated:USC10:1044d", "tx:incorporated:USC10:801"].includes(source.sourceKey)
         ? source.canonicalUrl === `https://uscode.house.gov/us/usc/119-149/t${source.sourceKey.split(":")[2].slice(3)}/s${source.sourceKey.split(":").at(-1)}/`
