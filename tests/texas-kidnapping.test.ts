@@ -11,6 +11,7 @@ import {resolveGuidanceCharge} from '../shared/guidance-charge-resolution';
 import {buildTexasManifestRecord,buildTexasSourceDatabaseSeed} from '../server/data/texas-source-database-seed';
 import {loadTexasAuthorityManifest} from '../server/data/texas-manifest-loader';
 import {expandTexasManifest} from '../server/data/texas-manifest-format';
+const primarySourceUrl=/^https:\/\/(?:(?:www\.|search\.)?txcourts\.gov|capitol\.texas\.gov)\//;
 const hash=(s:string)=>createHash('sha256').update(s).digest('hex');
 const sources=new Map<string,any>(Object.entries(evidence));
 const manifest=loadTexasAuthorityManifest();
@@ -97,7 +98,8 @@ it('bounds supervision and parole rather than promising probation or release',()
 it('retains independently hashed primary texts, bounded case passages and applicable Act transitions',()=>{
  expect(bills.map(b=>b.bill)).toEqual(['SB01067','SB00015']);
  for(const b of bills){expect(hash(b.text)).toBe(b.textSha256);for(const s of b.spans){expect(b.text.slice(s.start,s.end)).toBe(s.text);expect(hash(s.text)).toBe(s.sha256);}}
- for(const c of context){expect(c.sourceUrl).toMatch(/^https:\/\/(?:(?:www\.|search\.)?txcourts.gov|capitol.texas.gov)\//);expect(hash(c.text)).toBe(c.textSha256);for(const s of c.spans){expect(c.text.slice(s.start,s.end)).toBe(s.text);expect(hash(s.text)).toBe(s.sha256);}}
+ for(const url of ['https://txcourtsxgov/opinion','https://capitolxtexasxgov/bill'])expect(url).not.toMatch(primarySourceUrl);
+ for(const c of context){expect(c.sourceUrl).toMatch(primarySourceUrl);expect(hash(c.text)).toBe(c.textSha256);for(const s of c.spans){expect(c.text.slice(s.start,s.end)).toBe(s.text);expect(hash(s.text)).toBe(s.sha256);}}
  expect(context.slice(0,6).every(c=>c.spans.length>0)).toBe(true);
  expect(context.find(c=>c.id==='butcher-docket')!.text).toContain('03/18/2015 MANDATE ISSD');
  expect(context.find(c=>c.id==='laster')!.scope).toContain('attempted aggravated kidnapping');

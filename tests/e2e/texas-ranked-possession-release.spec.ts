@@ -560,4 +560,9 @@ test('Texas smuggling preserves all conduct routes, conditional minima and conti
  expect(charges.find(c=>c.id==='tx-pc-20-05-harbor-ordinary').description).toContain('mere provision of food or shelter alone');
  expect(charges.find(c=>c.id==='tx-pc-20-06-sexual').maxPenalty).toMatch(/^First-degree felony: twenty-five/);
  expect(charges.find(c=>c.id==='tx-pc-20-06-ordinary').description).toContain('must unanimously find');
+ const ordinary=charges.find(c=>c.id==='tx-pc-20-06-ordinary');
+ expect(ordinary.maxPenalty).toContain('Under subsection (f), the offense instead becomes a first-degree felony with a ten-year minimum');
+ expect(ordinary.maxPenalty).toContain('substantial likelihood that the smuggled individual will suffer serious bodily injury or death');
+ expect(ordinary.maxPenalty).toContain('younger than 18 at the time of the offense');
+ expect(ordinary.maxPenalty).toContain('Actual injury is not required');
 });
