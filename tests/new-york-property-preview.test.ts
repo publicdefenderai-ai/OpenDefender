@@ -67,6 +67,6 @@ describe('withheld NY property presentation',()=>{
   const p=await build();p.records[0].officialTitle='<script>unsafe</script>';p.records[0].presentation.en.title.text='<script>unsafe</script>';
   const rendered=html(p);expect(rendered).not.toContain('<script>');expect(rendered).toContain('&lt;script&gt;');
   expect(rendered).toContain('all four identities withheld');expect(rendered).toContain('[English fallback]');expect(rendered).toContain('[Draft translation]');
-  expect(rendered).toContain('Ownership qualifications');expect(rendered).toContain('camp_instruction_and_regulation_hold');
+  expect(rendered).toContain('Ownership qualifications');expect(rendered).toContain('camp_regulation_and_application_hold');
  });
 });

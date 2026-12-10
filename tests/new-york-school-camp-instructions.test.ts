@@ -11,10 +11,10 @@ describe('NY school/camp instruction boundaries',()=>{
   expect(p.records.map((r:any)=>r.scope)).toEqual(['school-posted','school-city-request','school-outside-city-request','overnight-camp-posted','day-camp-posted']);
   expect(p.records.every((r:any)=>r.id==='ny-trespass-after-warning'&&!r.publicationReady)).toBe(true);
  });
- it('keeps three school qualifications separate from two unavailable camp instructions',()=>{
+ it('keeps three school qualifications separate from two still-held camp applications',()=>{
   const p=build();expect(p.records.map((r:any)=>r.subdivision)).toEqual(['(b)','(c)','(d)','(b)','(b)']);
   expect(p.records.slice(0,3).every((r:any)=>r.instructionEvidence&&r.status==='instruction_qualification_only')).toBe(true);
-  expect(p.records.slice(3).every((r:any)=>r.instructionEvidence===null&&r.status==='camp_instruction_and_regulation_hold')).toBe(true);
+  expect(p.records.slice(3).every((r:any)=>r.instructionEvidence?.text.includes('use the previous charge as a model')&&r.status==='camp_regulation_and_application_hold')).toBe(true);
   expect(instructions().campInstruction.sourceUrl).toContain('140-10(b)_2.pdf');
  });
  it('preserves posted rules versus personal requests, and exact requester differences',()=>{
