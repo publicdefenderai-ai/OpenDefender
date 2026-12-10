@@ -574868,7 +574868,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-conceal-ordinary",
             "catalogLabel": "Smuggling: transport to conceal, ordinary",
@@ -575360,7 +575360,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-conceal-danger",
             "catalogLabel": "Smuggling: transport to conceal, substantial danger",
@@ -575852,7 +575852,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-conceal-child",
             "catalogLabel": "Smuggling: transport to conceal, child younger than 18",
@@ -576344,7 +576344,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-conceal-benefit",
             "catalogLabel": "Smuggling: transport to conceal, intent to obtain financial benefit",
@@ -576836,7 +576836,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-conceal-firearm",
             "catalogLabel": "Smuggling: transport to conceal, knowing firearm possession",
@@ -577368,7 +577368,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-conceal-sexual",
             "catalogLabel": "Smuggling: transport to conceal, resulting sexual assault",
@@ -577940,7 +577940,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-conceal-injury-death",
             "catalogLabel": "Smuggling: transport to conceal, serious injury or death",
@@ -578432,7 +578432,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-harbor-ordinary",
             "catalogLabel": "Smuggling: concealment or harboring, ordinary",
@@ -578964,7 +578964,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-harbor-danger",
             "catalogLabel": "Smuggling: concealment or harboring, substantial danger",
@@ -579496,7 +579496,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-harbor-child",
             "catalogLabel": "Smuggling: concealment or harboring, child younger than 18",
@@ -580028,7 +580028,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-harbor-benefit",
             "catalogLabel": "Smuggling: concealment or harboring, intent to obtain financial benefit",
@@ -580560,7 +580560,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-harbor-firearm",
             "catalogLabel": "Smuggling: concealment or harboring, knowing firearm possession",
@@ -581132,7 +581132,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-harbor-sexual",
             "catalogLabel": "Smuggling: concealment or harboring, resulting sexual assault",
@@ -581744,7 +581744,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-harbor-injury-death",
             "catalogLabel": "Smuggling: concealment or harboring, serious injury or death",
@@ -582276,7 +582276,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-land-ordinary",
             "catalogLabel": "Smuggling: agricultural-land assistance, ordinary",
@@ -582808,7 +582808,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-land-danger",
             "catalogLabel": "Smuggling: agricultural-land assistance, substantial danger",
@@ -583340,7 +583340,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-land-child",
             "catalogLabel": "Smuggling: agricultural-land assistance, child younger than 18",
@@ -583872,7 +583872,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-land-benefit",
             "catalogLabel": "Smuggling: agricultural-land assistance, intent to obtain financial benefit",
@@ -584404,7 +584404,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-land-firearm",
             "catalogLabel": "Smuggling: agricultural-land assistance, knowing firearm possession",
@@ -584976,7 +584976,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-land-sexual",
             "catalogLabel": "Smuggling: agricultural-land assistance, resulting sexual assault",
@@ -585588,7 +585588,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-land-injury-death",
             "catalogLabel": "Smuggling: agricultural-land assistance, serious injury or death",
@@ -586120,7 +586120,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-flight-flight",
             "catalogLabel": "Smuggling: transport while fleeing lawful arrest, ordinary flight branch",
@@ -586612,7 +586612,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-flight-sexual",
             "catalogLabel": "Smuggling: transport while fleeing lawful arrest, resulting sexual assault",
@@ -587184,7 +587184,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-05-flight-injury-death",
             "catalogLabel": "Smuggling: transport while fleeing lawful arrest, serious injury or death",
@@ -587716,7 +587716,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-06-ordinary",
             "catalogLabel": "Continuous smuggling: ordinary course",
@@ -588368,7 +588368,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-06-danger",
             "catalogLabel": "Continuous smuggling: substantial danger",
@@ -589020,7 +589020,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-06-child",
             "catalogLabel": "Continuous smuggling: child younger than 18",
@@ -589672,7 +589672,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-06-sexual",
             "catalogLabel": "Continuous smuggling: resulting sexual assault",
@@ -590404,7 +590404,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(2)(B)(xii),(C)",
+          "subdivision": "(2)(B)(xii),(C),(D),(F)",
           "metadata": {
             "chargeId": "tx-pc-20-06-injury-death",
             "catalogLabel": "Continuous smuggling: serious injury or death",

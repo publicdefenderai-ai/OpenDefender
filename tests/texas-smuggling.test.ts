@@ -32,11 +32,11 @@ it('replays all 395 unique physical bindings and fails closed on altered, missin
 });
 it('preserves all 1198 historical records and independently counts the new catalog and seed',()=>{
  const expanded=expandTexasManifest(JSON.parse(readFileSync('scripts/data-review/output/tx-source-manifest.json','utf8')));
- expect(hash(JSON.stringify(expanded.catalogRecords.slice(0,1198)))).toBe('6ad94fc8678174a53bc8695c8b5f55b8e7dd0ddeb0f3f2e4d4e020a8b51d87bc');
+ expect(hash(JSON.stringify(expanded.catalogRecords.slice(0,1198)))).toBe('8c24dce462b99013a7f683f26e5231462e07b3b55b0e9f5c328452fedceba682');
  expect(expanded.catalogRecords.slice(1198).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
  const seed=buildTexasSourceDatabaseSeed(manifest);
  expect(manifest.catalogRecords).toHaveLength(1227);expect(seed.selectableChargeIds).toHaveLength(1137);
- expect(seed.sources).toHaveLength(485);expect(seed.links).toHaveLength(14302);expect(seed.snapshots).toHaveLength(14302);
+ expect(seed.sources).toHaveLength(485);expect(seed.links).toHaveLength(14304);expect(seed.snapshots).toHaveLength(14304);
  expect(manifest.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('covers all four conduct routes without giving lawful-flight conduct an ordinary F3 alternative',()=>{
@@ -81,7 +81,7 @@ it('retains continuous-course unanimity, same-victim restrictions and separate 2
  for(const r of continuous.slice(3))expect(r.penalty).toMatch(/^First-degree felony: twenty-five to ninety-nine/);
 });
 it('independently binds disaster-area increases, limited consecutive sentences and civil forfeiture',()=>{
- for(const r of rows){expect(r.references.some(d=>d.section==='12.50')).toBe(true);expect(r.penalty).toContain('then covered');expect(r.penalty).toContain('first-degree punishment has a fifteen-year minimum unless');expect(r.penalty).toContain('not an automatic part of this sentence');expect(r.penalty).toContain('state must prove forfeiture by a preponderance');}
+ for(const r of rows){expect(r.references.some(d=>d.section==='12.50')).toBe(true);expect(r.penalty).toContain('then covered');expect(r.penalty).toContain('first-degree punishment has a fifteen-year minimum unless');expect(r.penalty).toContain('property acquired with those proceeds');expect(r.penalty).toContain('property used or intended to facilitate');expect(r.references).toContainEqual({code:'CR',section:'59.01',subdivision:'(2)(B)(xii),(C),(D),(F)',supportRole:'penalty'});expect(r.penalty).toContain('not an automatic part of this sentence');expect(r.penalty).toContain('state must prove forfeiture by a preponderance');}
  const stacking=rows.filter(r=>r.references.some(d=>d.section==='3.03'));
  expect(stacking).toHaveLength(12);
  for(const r of stacking){expect(r.penalty).toContain('permits consecutive');expect(r.penalty).toContain('must run concurrently with each other');expect(r.penalty).toContain('plea-agreement');}

@@ -19,9 +19,9 @@
     "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20.htm#20.06",
     "retrievedAt": "2026-12-10T06:20:09.547Z",
     "effectiveDateStart": "February 6, 2024",
-    "htmlSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5",
     "textSha256": "c562077c20e83ff71d3218d471720ada3f89854922b753dac96eb98565f7f36a",
-    "snapshotHash": "4281a1e238ec891c62b70ad383e6ebacc6fe10d08afbb9975e967f32d2b96468"
+    "snapshotHash": "4281a1e238ec891c62b70ad383e6ebacc6fe10d08afbb9975e967f32d2b96468",
+    "chapterSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5"
   },
   "PE:20.01": {
     "code": "PE",
@@ -163,9 +163,9 @@
     "sourceUrl": "https://tcss.legis.texas.gov/resources/CP/htm/CP.75.htm#75.001",
     "retrievedAt": "2026-12-10T06:20:10.170Z",
     "effectiveDateStart": "June 14, 2019",
-    "htmlSha256": "8097d6ab54ea43c651909a8937dc38ce2faf21ade03127b8a3d37d7802716665",
     "textSha256": "22e302f17e1609277c258bc6678b2c1ba23053c2b8c4fdb90ba1c47b5bff05e4",
-    "snapshotHash": "6219e2904c306a5d54ff63e5a7b4ef73d9c3cd6a36709230191e66669c2bc32f"
+    "snapshotHash": "6219e2904c306a5d54ff63e5a7b4ef73d9c3cd6a36709230191e66669c2bc32f",
+    "chapterSha256": "8097d6ab54ea43c651909a8937dc38ce2faf21ade03127b8a3d37d7802716665"
   },
   "PE:12.50": {
     "code": "PE",

@@ -56,7 +56,7 @@ These are coherent work groups; many require more than one review PR. The sectio
 | TX-21 | General-rule completion audit: Chapters1–3,6–9,12 across all consumers | Definitions/sentencing/general defenses already heavily reused, but per-consumer applicability and newer enhancements need independent coverage accounting. | 1–3 |
 | TX-22 | Chapter 51 and dependent applications: Chapter 51; H.B. 2017 dependent enhancement/application, including relevant intoxication predicates | Bind current controlling judicial status, exact dates and dependent charge applications. A supported hold/exclusion can be the correct present disposition; the planning allowance does not predict future court decisions or authorize activation. | 1–3 |
 
-The Penal Code allowance totals **43–83** additional review packets. Existing retained family evidence is reused rather than counted as new research. Shared sentencing/definitions and all remaining applications must still be checked; the arithmetic is a planning allowance, not a validated remaining-offense census.
+The Penal Code allowance totals **42–82** additional review packets. Existing retained family evidence is reused rather than counted as new research. Shared sentencing/definitions and all remaining applications must still be checked; the arithmetic is a planning allowance, not a validated remaining-offense census.
 
 ## Outside-Penal-Code discovery
 
