@@ -85,9 +85,9 @@ describe('NY Senate stable bill comparison',()=>{
   const t=createTransport({fetcher:async()=>new Response('Forbidden',{status:403}),wait:async()=>{}});
   const r=await observe(source(),t);expect(r.status).toBe('unavailable');expect(r.failure).toBe('http_403');
  });
- it('decodes legal entities without erasing punctuation and rejects unsupported entities',()=>{
+ it('decodes legal entities without erasing punctuation or unknown literal references',()=>{
   expect(billHtmlText('§ 1 &amp; 2 &sect; &#167; &#xA7; &quot;not&quot;')).toBe('§ 1 & 2 § § § "not"');
-  expect(()=>billHtmlText('&unknown;')).toThrow();
+  expect(billHtmlText('&copy; &frac12; &NotEqualTilde; &unknown;')).toBe('© ½ ≂̸ &unknown;');
  });
  it('persists semantic observation state across collector runs and retains both raw pages',async()=>{
   const dir=fs.mkdtempSync(path.join(os.tmpdir(),'od-bill-monitor-'));
@@ -114,4 +114,36 @@ describe('NY Senate stable bill comparison',()=>{
   }
   expect(mergeSources([source(),source()])[0].billBaselines).toHaveLength(1);
  });
+});
+
+it('decodes named bill entities and ignores unrelated link attributes without access alerts',async()=>{
+ const text=bill+' Copyright ©; one half ½; not equal ≂̸.';
+ const named=page(text).replace('©','&copy;').replace('½','&frac12;').replace('≂̸','&NotEqualTilde;').replace('<head>','<head><link rel="alternate" href="https://example.com/&copy;">');
+ const baseline=retainedBillBaseline({...record,text,contentSha256:hash(text),selectedBlockHtml:text,selectedBlockSha256:hash(text)});
+ const s=source({billBaselines:[baseline]});const a=await observe(s,transport(named)),b=await observe(s,transport(named),{previous:nextState(a)});
+ expect(a.status).toBe('bill_evidence_unchanged');expect(b.status).toBe('bill_evidence_unchanged');expect(nextState(b,nextState(a)).notify).toBe(false);
+ expect(compareBillPage(s,named.replace('&frac12;','&frac14;')).status).toBe('bill_text_changed');
+});
+it('alerts once per semantic change across incomplete-baseline status transitions',async()=>{
+ const s=source({billBaselines:[]});let previous:any;const notices:boolean[]=[];
+ for(const text of [bill,bill+' New.',bill+' New.',bill+' New.',bill+' Other.',bill+' Other.']){
+  const r=await observe(s,transport(page(text)),{previous});previous=nextState(r,previous);notices.push(previous.notify);
+  expect(r.reviewRequired).toBe(true);expect(r.incompleteBaselines).toEqual([]);
+ }
+ expect(notices).toEqual([true,true,false,false,true,false]);expect(s.billBaselines).toEqual([]);
+});
+it('accepts either chamber order in a joint header and rejects a duplicate chamber',()=>{
+ const a=bill.replace('4160--A\n2013-2014 Regular Sessions\nI N S E N A T E','A. 123--B    S. 4160--A\n2013-2014 Regular Sessions');
+ const b=a.replace('A. 123--B    S. 4160--A','S. 4160--A    A. 123--B');
+ expect(extractBillPage(page(a),url).versions[0].version).toBe('S4160A');
+ expect(extractBillPage(page(b),url).versions[0].version).toBe('S4160A');
+ expect(()=>extractBillPage(page(a.replace('A. 123--B','S. 123--B')),url)).toThrow('Ambiguous');
+ const assemblyUrl='https://www.nyassembly.gov/leg/?bn=A00123B&term=2013&Summary=Y&Actions=Y&Text=Y';
+ expect(retainedBillBaseline({url:assemblyUrl,text:a,contentSha256:hash(a)}).version).toBe('A123B');
+ const changed=a.replace('A. 123--B','A. 123--C');
+ expect(()=>retainedBillBaseline({url:assemblyUrl,text:changed,contentSha256:hash(changed)})).toThrow('amendment');
+});
+it.each(['Attention Required! | Cloudflare','Access Denied | Publisher','403 Forbidden - Gateway','Just a moment... | Security'])('classifies a branded block title as unavailable: %s',async title=>{
+ const r=await observe(source(),transport(`<html><title>${title}</title><body>Request blocked.</body></html>`));
+ expect(r.status).toBe('unavailable');expect(r.failure).toBe('empty_or_access_blocked');
 });

@@ -21,7 +21,8 @@ export function accessBlockedPage(text,contentType=''){
   const denial=/^(?:access denied|403 forbidden|forbidden|verify you are human|just a moment(?:\.\.\.)?|attention required!?|captcha)(?:\s*[.!:]?\s*)$/i;
   if(!/<[a-z][^>]*>/i.test(text))return text.length<1000&&denial.test(text.trim());
   const surfaces=[...text.matchAll(/<(title|h1)\b[^>]*>([^]*?)<\/\1\s*>/gi)].map(m=>m[2].replace(/<[^>]*>/g,'').trim());
-  if(surfaces.some(s=>denial.test(s)))return true;
+  const denialPrefix=/^(?:access denied|403 forbidden|forbidden|verify you are human|just a moment|attention required|captcha)(?=$|[\s.!:|])/i;
+  if(surfaces.some(s=>denialPrefix.test(s)))return true;
   return /<(?:form|div)\b[^>]*(?:id|class)=["'][^"']*(?:challenge-form|cf-challenge|g-recaptcha|h-captcha)[^"']*["']/i.test(text)&&/verify you are human|just a moment|captcha/i.test(text);
 }
 
@@ -127,6 +128,7 @@ export async function observe(source, transport, {apiKey, previous}={}) {
       if(source.kind==='ny-bill') {
         result=compareBillPage(source,raw.text);
         result.billContentSha256=result.current.sha256;
+        result.retainedComparisonStatus=result.status;
         const prior=previous?.lastSuccess?.billContentSha256;
         result.observationStatus=!prior?'no_prior_semantic_observation':prior===result.billContentSha256?'same':'changed';
         if(['bill_evidence_unchanged','bill_baseline_incomplete'].includes(result.status)&&result.observationStatus==='changed')result.status='bill_observed_content_changed';
@@ -161,7 +163,7 @@ export async function observe(source, transport, {apiKey, previous}={}) {
   }
 }
 export function nextState(result, previous) {
-  const fingerprint=hash(JSON.stringify([result.status,result.current?.sha256,result.current?.title,result.publisherMetadata,result.entries,
+  const fingerprint=hash(JSON.stringify([result.retainedComparisonStatus??result.status,result.current?.sha256,result.current?.title,result.publisherMetadata,result.entries,
     result.status.startsWith('document')?result.rawSha256:null,result.failure,result.retainedErrors]));
   const failures=result.status==='unavailable'?(previous?.failures??0)+1:0;
   return {status:result.status,fingerprint,failures,

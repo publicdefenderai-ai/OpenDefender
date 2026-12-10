@@ -1,5 +1,6 @@
 /** Compare legislative evidence, not dynamic Senate page furniture. No authority updates. */
 import {createHash} from 'node:crypto';
+import {JSDOM} from 'jsdom';
 const hash = value => createHash('sha256').update(value).digest('hex');
 export const normalizeBillText = value => value.replace(/\s+/gu, ' ').trim();
 export function isSenateBillPage(value) {
@@ -15,18 +16,19 @@ export function senateBillIdentity(value) {
   if (prefixedYear && prefixedYear !== match[1]) return null;
   return {year:match[1], bill:match[2].toUpperCase()+Number(match[3]), amendment:(match[5]?.toLowerCase()==='original'?'':match[5]||match[4]).toUpperCase()};
 }
+// Decode named references using the existing inert HTML parser, including the
+// full HTML entity set. Unknown names stay literal, as in a browser; no text is erased.
 function decode(value) {
-  const entities = {amp:'&',quot:'"',apos:"'",nbsp:' ',lt:'<',gt:'>',sect:'§',ndash:'–',mdash:'—',lsquo:'‘',rsquo:'’',ldquo:'“',rdquo:'”',hellip:'…'};
-  return value.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (whole, key) => {
+  return value.replace(/&(#x[0-9a-f]+|#\d+|[a-z][a-z0-9]+);/gi, (whole, key) => {
     if (key[0] === '#') {
       const n = key[1].toLowerCase()==='x' ? parseInt(key.slice(2),16) : Number(key.slice(1));
       if (!Number.isInteger(n)||n<1||n>0x10ffff||(n>=0xd800&&n<=0xdfff)) throw Error('Unsupported bill entity');
       return String.fromCodePoint(n);
     }
-    if (!(key in entities)) throw Error('Unsupported bill entity');
-    return entities[key];
+    return JSDOM.fragment(whole).textContent;
   });
 }
+
 export function billHtmlText(html) {
   return decode(html.replace(/<br\s*\/?\s*>/gi,'\n').replace(/<\/(?:td|th)>/gi,' ').replace(/<[^>]*>/g,'')).trim();
 }
@@ -89,9 +91,10 @@ export function assemblyBillIdentity(value) {
 }
 function header(text, identity) {
   if(!/^STATEOFNEWYORK/.test(text.trim().slice(0,90).replace(/\s+/g,'')))return null;
-  const lines=text.split('\n').slice(0,15), joint=lines.find(l=>/^\s*S\.\s*\d+(?:--[A-Z])?\s+A\.\s*\d+(?:--[A-Z])?\s*$/.test(l));
+  const lines=text.split('\n').slice(0,15), joint=lines.find(l=>/^\s*[SA]\.\s*\d+(?:--[A-Z])?\s+[SA]\.\s*\d+(?:--[A-Z])?\s*$/.test(l));
   if(joint){
     const versions=[...joint.matchAll(/([SA])\.\s*(\d+)(?:--([A-Z]))?/g)].map(m=>m[1]+Number(m[2])+(m[3]??''));
+    if(new Set(versions.map(v=>v[0])).size!==2)throw Error('Ambiguous joint bill header');
     const matches=versions.filter(v=>identity&&baseBill(v)===identity.bill);
     if(matches.length!==1)throw Error('Ambiguous joint bill header');
     return matches[0];
@@ -113,6 +116,7 @@ export function retainedBillBaseline(record) {
   if(!identity||record.sourceUrl&&record.url&&record.sourceUrl!==record.url)throw Error('Missing or invalid retained bill URL identity');
   const version = header(record.text,identity);
   if(version&&baseBill(version)!==identity.bill)throw Error('Retained bill identity mismatch');
+  if(isAssemblyBillPage(url)&&identity.amendment&&version!==identity.bill+identity.amendment)throw Error('Retained Assembly amendment mismatch');
   let markup=null;
   if(record.selectedBlockHtml!==undefined){
     if(typeof record.selectedBlockHtml!=='string')throw Error('Unsupported retained bill HTML');
