@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(1108);
+  expect(charges).toHaveLength(1137);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -557,4 +557,20 @@ test('Texas kidnapping keeps conduct, safe-release punishment and registration b
  expect(charges.find(c=>c.id==='tx-pc-20-04-sexual-abuse').description).toContain('without an under-17 victim condition');
  expect(charges.find(c=>c.id==='tx-pc-20-04-deadly-weapon').maxPenalty).toContain('at the punishment stage');
  expect(charges.find(c=>c.id==='tx-pc-20-04-hostage').description).toContain('not an aggravated-kidnapping defense');
+});
+
+test('Texas smuggling preserves all conduct routes, conditional minima and continuous-course safeguards',async({request})=>{
+ const charges=await allTexasCharges(request),family=JSON.parse(readFileSync('shared/texas-smuggling.json','utf8'));
+ expect(family).toHaveLength(29);
+ for(const row of family)expect(charges.find(c=>c.id===row.id)).toMatchObject({id:row.id,name:row.name,code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+ expect(charges.find(c=>c.id==='tx-pc-20-05-conceal-ordinary').maxPenalty).toMatch(/^Third-degree felony: a ten-year/);
+ expect(charges.find(c=>c.id==='tx-pc-20-05-flight-flight').maxPenalty).toMatch(/^Second-degree felony: ten to twenty/);
+ expect(charges.find(c=>c.id==='tx-pc-20-05-harbor-ordinary').description).toContain('mere provision of food or shelter alone');
+ expect(charges.find(c=>c.id==='tx-pc-20-06-sexual').maxPenalty).toMatch(/^First-degree felony: twenty-five/);
+ expect(charges.find(c=>c.id==='tx-pc-20-06-ordinary').description).toContain('must unanimously find');
+ const ordinary=charges.find(c=>c.id==='tx-pc-20-06-ordinary');
+ expect(ordinary.maxPenalty).toContain('Under subsection (f), the offense instead becomes a first-degree felony with a ten-year minimum');
+ expect(ordinary.maxPenalty).toContain('substantial likelihood that the smuggled individual will suffer serious bodily injury or death');
+ expect(ordinary.maxPenalty).toContain('younger than 18 at the time of the offense');
+ expect(ordinary.maxPenalty).toContain('Actual injury is not required');
 });

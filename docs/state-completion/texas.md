@@ -35,7 +35,7 @@ These are coherent work groups; many require more than one review PR. The sectio
 |---|---|---|---|
 | TX-01 | Baseline identities and common liability: 15 eligible baseline/DWI identities; §§7.02,15.01–15.03,19.04–19.05,34.02,35.02,43.25,46.05 and DWI bindings | Identity/readiness triage only: distinguish the four reviewed DWI-module identities from 11 older baseline records. Substantive work is counted in its owning family: §§34.02/35.02 in TX-10, §43.25 in TX-15, §46.05 in TX-16, DWI conditions in TX-19, and liability in TX-21. Do not double-count that research here. | 2–4 |
 | TX-02 | Homicide and preparatory offenses: §§19.02–19.03,15.031–15.032 and applicable attempt/solicitation/conspiracy applications | Murder/capital murder, grooming, and condition-specific grading; preserve unconstitutional or repealed provisions as excluded where required. | 2–4 |
-| TX-03 | Kidnapping, smuggling and trafficking: Chapters20/20A remaining §§20.03–20.07,20A.02–20A.03 | Kidnapping §§20.03–20.04 prepared in [nine choices](../texas-kidnapping.md); §§20.05–20.07 and 20A.02–20A.03 remain. Chapter51 applicability is separate. | 2–4 |
+| TX-03 | Kidnapping, smuggling and trafficking: Chapters20/20A remaining §§20.03–20.07,20A.02–20A.03 | Kidnapping §§20.03–20.04 prepared in [nine choices](../texas-kidnapping.md), and §§20.05–20.06 in [twenty-nine choices](../texas-smuggling.md). §20.07 and §§20A.02–20A.03 remain. Chapter51 applicability is separate. | 1–3 |
 | TX-04 | Remaining sexual offenses and recording: §§21.02–21.03,21.09,21.12,21.15–21.19 | Full consent/age/educator/media boundaries and constitutional exclusions, including unenforceable§21.06 as no-choice disposition. | 3–5 |
 | TX-05 | Child/family custody and support: §§25.01–25.06,25.08–25.10 | Bigamy, prohibited sexual conduct, custody interference, nonsupport and placement/guardian offenses. | 2–4 |
 | TX-06 | Remaining assault/public danger: §§22.08–22.10 and uncovered current assault branches | Do not treat existing section-wide rows as every subsection cleared. | 1–2 |
@@ -56,7 +56,7 @@ These are coherent work groups; many require more than one review PR. The sectio
 | TX-21 | General-rule completion audit: Chapters1–3,6–9,12 across all consumers | Definitions/sentencing/general defenses already heavily reused, but per-consumer applicability and newer enhancements need independent coverage accounting. | 1–3 |
 | TX-22 | Chapter 51 and dependent applications: Chapter 51; H.B. 2017 dependent enhancement/application, including relevant intoxication predicates | Bind current controlling judicial status, exact dates and dependent charge applications. A supported hold/exclusion can be the correct present disposition; the planning allowance does not predict future court decisions or authorize activation. | 1–3 |
 
-The Penal Code allowance totals **43–83** additional review packets. Existing retained family evidence is reused rather than counted as new research. Shared sentencing/definitions and all remaining applications must still be checked; the arithmetic is a planning allowance, not a validated remaining-offense census.
+The Penal Code allowance totals **42–82** additional review packets. Existing retained family evidence is reused rather than counted as new research. Shared sentencing/definitions and all remaining applications must still be checked; the arithmetic is a planning allowance, not a validated remaining-offense census.
 
 ## Outside-Penal-Code discovery
 

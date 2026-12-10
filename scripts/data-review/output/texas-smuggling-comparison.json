@@ -1,0 +1,162 @@
+{
+  "preparedAt": "2026-12-10T06:29:27.297075+00:00",
+  "baseCommit": "878e45f4b31aa2e198f33a68171559543b8ce97a",
+  "documents": [
+    {
+      "key": "PE:20.05",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.549Z",
+      "htmlSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5",
+      "textSha256": "cf54fff0de8fb5433f2b650be5cec11f2f60939d6d70b59425e5548980ab32f3",
+      "retainedRetrievedAt": "2026-11-17T06:30:57.169Z"
+    },
+    {
+      "key": "PE:20.06",
+      "status": "new_source",
+      "comparedAt": "2026-12-10T06:20:09.549Z",
+      "htmlSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5",
+      "textSha256": "c562077c20e83ff71d3218d471720ada3f89854922b753dac96eb98565f7f36a",
+      "retainedRetrievedAt": "2026-12-10T06:20:09.547Z"
+    },
+    {
+      "key": "PE:20.01",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.549Z",
+      "htmlSha256": "5a61eb9ca2dd93843227f75e883c5628cae66ad0d34392008333f86ca3ad6ab5",
+      "textSha256": "cfe8ee8da497ba9b75754da26a143f88494bb18862210e116b49ff56721feca4",
+      "retainedRetrievedAt": "2026-11-18T16:45:24.832Z"
+    },
+    {
+      "key": "PE:1.07",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.640Z",
+      "htmlSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+      "textSha256": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+      "retainedRetrievedAt": "2026-11-19T06:29:05.205Z"
+    },
+    {
+      "key": "PE:2.04",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.723Z",
+      "htmlSha256": "433e47cf57d777a65318997d4780da50460edf5f46f93ce0994df26cb2671d86",
+      "textSha256": "3f39e8d4e5dc0e34834791cd829a4f2448f2a9a6947f4783fcadeb3e1a660c44",
+      "retainedRetrievedAt": "2026-11-19T16:54:35.147Z"
+    },
+    {
+      "key": "PE:6.03",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.811Z",
+      "htmlSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+      "textSha256": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+      "retainedRetrievedAt": "2026-11-19T06:29:05.837Z"
+    },
+    {
+      "key": "PE:12.32",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.896Z",
+      "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "d11c9f9ce33f4c00280fb1724fe68b4ea56fe2bba437767a3418fad7e75dc0cd",
+      "retainedRetrievedAt": "2026-11-18T16:45:27.874Z"
+    },
+    {
+      "key": "PE:12.33",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.896Z",
+      "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "90f9a341c0ce34fc3ffdcf97b4b8b8d42173b742b366a41e43a463a0ef43d826",
+      "retainedRetrievedAt": "2026-11-18T16:45:27.874Z"
+    },
+    {
+      "key": "PE:12.34",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.896Z",
+      "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "89b416ee03ce94492a136fad127b94a3a9df33b69958383ffe40e87f707f9dee",
+      "retainedRetrievedAt": "2026-11-19T06:29:06.547Z"
+    },
+    {
+      "key": "PE:12.42",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.896Z",
+      "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+      "retainedRetrievedAt": "2026-11-19T06:29:06.547Z"
+    },
+    {
+      "key": "PE:22.011",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.988Z",
+      "htmlSha256": "003a726b550541141c252164fec707bc4e043554afc873ec01df2b53e31a5ebf",
+      "textSha256": "0d74dddf58d485032f2ccb18853868aaadc6c1b9ac8081ba310664ecec3f3649",
+      "retainedRetrievedAt": "2026-11-19T21:52:56.628Z"
+    },
+    {
+      "key": "PE:22.021",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.988Z",
+      "htmlSha256": "003a726b550541141c252164fec707bc4e043554afc873ec01df2b53e31a5ebf",
+      "textSha256": "8648d948cb3a21f8cee1298bdce93fee683697d8a14c276ae2d6a955538f1536",
+      "retainedRetrievedAt": "2026-11-19T21:52:56.628Z"
+    },
+    {
+      "key": "PE:46.01",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:10.081Z",
+      "htmlSha256": "f1942ec9af6b0f90041d32c0653b18432d8290564e5a77b0ea6546bdae1adbd3",
+      "textSha256": "2323822d30b2ccf8f957688fab780dbcd46127b22a8aa49ae6205f11e6e8e6f5",
+      "retainedRetrievedAt": "2026-11-16T22:45:21.886Z"
+    },
+    {
+      "key": "CP:75.001",
+      "status": "new_source",
+      "comparedAt": "2026-12-10T06:20:10.171Z",
+      "htmlSha256": "8097d6ab54ea43c651909a8937dc38ce2faf21ade03127b8a3d37d7802716665",
+      "textSha256": "22e302f17e1609277c258bc6678b2c1ba23053c2b8c4fdb90ba1c47b5bff05e4",
+      "retainedRetrievedAt": "2026-12-10T06:20:10.170Z"
+    },
+    {
+      "key": "PE:12.50",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:20:09.896Z",
+      "htmlSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "75635372e6b5e57924c92747d4722d377d8891c257b1b511abc57f4ea4083c1e",
+      "retainedRetrievedAt": "2026-11-16T06:45:09.073Z"
+    },
+    {
+      "key": "PE:3.03",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:26:16.233Z",
+      "htmlSha256": "031c804625144d3d05a0d2b78f825e9b98ece4530505c75f387bf8114ef6d007",
+      "textSha256": "e3216624646dcaa3625fd43c500b8a30ab71dc6d2b6e742cdf30fcc1779fbfcf",
+      "retainedRetrievedAt": "2026-11-19T18:30:05.960Z"
+    },
+    {
+      "key": "CR:59.01",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:26:16.367Z",
+      "htmlSha256": "4659c7b61c19c5c172790bdcab3e81918ed98ff3170bc1786a7d7e0e3fc29d44",
+      "textSha256": "053748993b98710248d3d40bf5d465aa49be497c97ab670adbe23acbb9cbda00",
+      "retainedRetrievedAt": "2026-11-21T07:36:57.882Z"
+    },
+    {
+      "key": "CR:59.02",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:26:16.367Z",
+      "htmlSha256": "4659c7b61c19c5c172790bdcab3e81918ed98ff3170bc1786a7d7e0e3fc29d44",
+      "textSha256": "71a6d016a89fbeb51713eda8f36d48961824d957b31fed75641bf99d5def787c",
+      "retainedRetrievedAt": "2026-11-21T07:36:57.882Z"
+    },
+    {
+      "key": "CR:59.05",
+      "status": "reused_exact_object",
+      "comparedAt": "2026-12-10T06:26:16.367Z",
+      "htmlSha256": "4659c7b61c19c5c172790bdcab3e81918ed98ff3170bc1786a7d7e0e3fc29d44",
+      "textSha256": "9b067ea66d7e14e2b04bb61d0b38e5c6e2c4f2c68a82f0d1abac187930cb2cfa",
+      "retainedRetrievedAt": "2026-11-21T07:36:57.882Z"
+    }
+  ],
+  "reused": 17,
+  "new": 2,
+  "receiptRenewal": false,
+  "productionChange": false
+}
