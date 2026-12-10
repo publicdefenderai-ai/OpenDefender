@@ -6,7 +6,7 @@ import {loadQualifications,attachQualifications} from '../scripts/data-review/ne
 describe('NY full-state qualification accounting',()=>{
  it('preserves full research scope, existing holds and all nonqualification prerequisites',async()=>{
   const {inventory:i}=await loadResearch();
-  expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,qualificationProfiles:8,publicationReady:0});
+  expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,qualificationProfiles:9,publicationReady:0});
   expect(i.records.every((r:any)=>r.remainingRequirements.includes('API_source_comparison')&&r.readiness==='not_publication_ready')).toBe(true);
   expect(i.holds).toHaveLength(37);
   expect(i.registrationPrerequisite.researchStatements).toHaveLength(13);

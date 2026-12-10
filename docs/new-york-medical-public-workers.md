@@ -1,6 +1,6 @@
 # New York medical and public-health worker assault research
 
-This packet supplies 13 separately identified role applications within Penal Law §120.05(3) and (11). It is stacked on PR 355 solely to keep the shared inventory and count assertions consistent; merge 355 first. It changes no runtime data, receipt, eligibility, import or production setting.
+This packet supplies 13 separately identified role applications within Penal Law §120.05(3) and (11). It changes no runtime data, receipt, eligibility, import or production setting.
 
 ## Scope and exact distinctions
 
@@ -14,7 +14,7 @@ The optional animal means in (3) retain obstruction intent. The emergency-depart
 
 - Nursing: EDN §§6902 and 6903 retain the different practice/title rules. The registered-nurse applications bind §6905 and practical-nurse applications bind §6906. These sources do not establish an individual's license or actual duties.
 - EMS: PBH §§3001 and 3002 provide Article 30 and training-rule context. They do not themselves supply every current certification rule or independently define the paramedic title. A first responder or ambulance driver is not automatically substituted. Current regulatory and factual qualification remains necessary.
-- Sanitarians: all four applications retain explicit holds for authoritative 10 NYCRR §§11.110–11.111 and actual title qualification. The CJI points to those provisions when status is disputed and identifies no separate NYC-title definition. A bounded official-regulation access attempt did not supply the text. County job postings and third-party copies are not substituted as authoritative regulations.
+- Sanitarians: all four applications retain explicit holds for authoritative 10 NYCRR §§11.110–11.111 and actual title qualification. The CJI points to those provisions when status is disputed and identifies no separate NYC-title definition. A bounded official-regulation access attempt did not supply the text. County job postings and third-party copies are not substituted as authoritative regulations. The [sanitarian title supplement](new-york-sanitarian-qualifications.md) now supplies official state and NYC employment evidence, tied separately to all four applications. It does not clear the operative-regulation hold or infer historical applicability from title/exam dates.
 - Emergency department: PBH §2801 is bounded context, not an automatic Penal Law definition of every hospital worker. The express emergency-department location and medical/related-personnel status remain necessary. Generic employment elsewhere in a healthcare setting is insufficient to supply that location.
 
 All rows reuse the existing conditional class D violent-felony sentencing evidence, including postrelease supervision and exceptions. No unconditional prison minimum is newly asserted.
@@ -39,7 +39,7 @@ Initial commencement for the two subdivision (3) EMS applications and its emerge
 
 The packet uses 23 statutory sources: 19 reused unchanged and four new sections. Three enacted chapters include one reused unchanged. It adds 13 mappings while retaining both original subdivision holds as **partial** follow-ups. Other public-servant and transit roles remain unresolved. No existing statewide hold is deleted.
 
-The full inventory now contains 13 packets, 139 mappings, 13 consequence statements, 35 original held applications and 107 statutory keys/versions, with no conflicts and zero publication-ready records. Spanish and Chinese remain explicitly untranslated. API comparison, unresolved role/date/instruction application, language and actual product integration remain required.
+At original packet preparation, the full inventory contained 13 packets, 139 mappings, 13 consequence statements, 35 original held applications and 107 statutory keys/versions, with no conflicts and zero publication-ready records. Spanish and Chinese remain explicitly untranslated. API comparison, unresolved role/date/instruction application, language and actual product integration remain required.
 
 ```sh
 node scripts/data-review/new-york-medical-public-workers/review.mjs --check

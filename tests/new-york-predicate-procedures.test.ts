@@ -115,7 +115,7 @@ describe('NY predicate procedures and conditional sentencing',()=>{
   const p=build();p.gradeProfiles.C.secondViolent=[5,15];expect(()=>validate(p)).toThrow('qualification drift');
  });
  it('adds exactly eight unique keys and attaches the profile to only the affected mappings',async()=>{
-  const {inventory:i,sources}=await loadResearch();expect(i.counts).toMatchObject({packets:20,recordMappings:200,heldApplications:37,uniqueStatuteKeys:140,qualificationProfiles:8,publicationReady:0});
+  const {inventory:i,sources}=await loadResearch();expect(i.counts).toMatchObject({packets:20,recordMappings:200,heldApplications:37,uniqueStatuteKeys:140,qualificationProfiles:9,publicationReady:0});
   for(const key of ['ny:CPL:400.15','ny:CPL:400.16','ny:CPL:400.21','ny:PEN:70.04','ny:PEN:70.06','ny:PEN:70.08','ny:PEN:70.70','ny:PEN:70.71'])expect(sources.filter((s:any)=>s.sourceKey===key)).toHaveLength(1);
   const attached=i.records.filter((r:any)=>r.researchQualifications?.some((q:any)=>q.profile==='new-york-predicate-procedures'));expect(attached.map((r:any)=>r.id).sort()).toEqual(build().records.map((r:any)=>r.id).sort());
   expect(i.qualificationHolds.filter((h:any)=>h.profile==='new-york-predicate-procedures').map((h:any)=>h.id)).toEqual(['predicate_historical_and_equivalence','predicate_jury_scope']);
