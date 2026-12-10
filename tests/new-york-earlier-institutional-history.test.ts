@@ -46,6 +46,6 @@ describe('earlier institutional ground history',()=>{
   for(const key of ['ny:PEN:130.05','ny:PEN:130.10']){const s=JSON.parse(fs.readFileSync(new URL('../scripts/data-review/new-york-institutional-consent/candidate-sources.json',import.meta.url),'utf8'));const x=s.find((x:any)=>x.sourceKey===key);x.text+=' changed';x.contentSha256=hash(x.text);expect(()=>build(undefined,s)).toThrow();}
  });
  it('keeps the whole-state inventory and every original institutional hold',async()=>{
-  const {inventory}=await loadResearch();expect(inventory.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:132,retainedTextVersions:132,publicationReady:0});for(const r of applications().records)expect(inventory.holds.some((h:any)=>h.id===r.candidateId+'-held')).toBe(true);
+  const {inventory}=await loadResearch();expect(inventory.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:132,retainedTextVersions:132,publicationReady:0});for(const r of applications().records)expect(inventory.holds.some((h:any)=>h.id===r.candidateId+'-held')).toBe(true);
  });
 });
