@@ -16,8 +16,8 @@ Four official judicial reader excerpts retain exact text hashes and court/date/i
 
 - **Wright**, Court of Appeals, October 23, 2025: personal opportunity to controvert; remittal; Erlinger merits not reached.
 - **Hernandez**, Court of Appeals, February 18, 2025: the statutory incarceration interval includes presentence custody; Erlinger claim unpreserved.
-- **Young**, First Department, May 7, 2026: admissions/waiver and an alternative tolling holding.
-- **Gardner**, Second Department, October 7, 2026: resentence reversed; tolling/prior-conviction fact distinguished from actual conduct; no decision about authority to empanel a jury.
+- **Young**, First Department, May 7, 2026: discussed preservation and waiver, then assumed preservation and no express waiver and decided the tolling issue on its merits; affirmed the judgment.
+- **Gardner**, Second Department, October 7, 2026: resentence reversed; no constitutional jury right on the ten-year lookback and incarceration-tolling determinations under the second felony and second violent felony offender statutes. This differs from factfinding about underlying conduct or means; the court did not decide authority to empanel a jury.
 
 The printed court-without-jury language is not presented as a universal constitutional rule. This bounded collection is not an exhaustive review of later authority.
 

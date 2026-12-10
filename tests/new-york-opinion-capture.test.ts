@@ -44,7 +44,8 @@ describe('Official NY opinion browser captures',()=>{
   });
  });
  it('preserves every charge record and all qualification wording outside the replaced evidence',()=>{
-  const p=build();expect(hash(JSON.stringify(p.records))).toBe('b5b68a89a9314e2203a53e7e0d10c67c43ac970b470acdf766ac164e9c0bdbf6');
+  // Baseline includes #407's explicit omitted-paragraph and split-date clarification.
+  const p=build();expect(hash(JSON.stringify(p.records))).toBe('af3d5d511112fe55fcbeda81602ce4614bea74cb50268056a45a5f7813d8ad7a');
   expect(hash(JSON.stringify(p.qualifications.map(({judicial,...q}:any)=>q)))).toBe('16cdba74738336089552fb21062037671f5a53b5def7c55b8bcf7f396bfcc3a4');
   expect(p.qualifications.every((q:any)=>q.publicationReady===false)).toBe(true);
   const authorities=new Map(p.authorities.map((a:any)=>[a.sourceKey,a]));
@@ -53,7 +54,7 @@ describe('Official NY opinion browser captures',()=>{
 
  it('preserves the complete predicate profile outside the reacquired judicial context',()=>{
   const {judicialContext,...profile}=JSON.parse(fs.readFileSync('scripts/data-review/new-york-predicate-procedures/candidate-profile.json','utf8'));
-  expect(hash(JSON.stringify(profile))).toBe('1e4862349a00d819570aebaff9ed91aa53235ef4147a055203ec7f565741b6ea');
+  expect(hash(JSON.stringify(profile))).toBe('5fc5d4fe256e15cb543e3bb7b6c44c19811f5e0169b7cb82c448c4741d919594');
   expect(judicialContext.map((c:any)=>c.id)).toEqual(['wright','hernandez','young','gardner']);
  });
  it('contains no known reader citation markers in the NY JSON evidence packets',()=>{

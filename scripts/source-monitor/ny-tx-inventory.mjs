@@ -59,7 +59,7 @@ export async function newYorkInventory() {
           packetSources.push({id:v.sourceKey,state:'NY',kind:'ny-statute',url:v.sourceUrl,code,section,
             versions:[{text:v.text,title:v.officialTitle ?? v.title ?? '',sha256:v.contentSha256}],artifacts:[artifact]});
         }
-        if ((v.id || v.candidateId) && (v.scope || v.subdivision || v.bindings)) {
+        if ((v.candidateId || (typeof v.id==='string' && v.id.startsWith('ny-'))) && (v.scope || v.subdivision || v.bindings)) {
           allRows.push({id:v.candidateId ?? v.id,packet:dir,scope:v.scope ?? v.subdivision ?? null,role:'packet_dependency',binding:'conservative_packet_association'});
           refs.push(...references(v,dir));
         }

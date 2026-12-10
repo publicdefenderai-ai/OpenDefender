@@ -1,7 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import fs from 'node:fs';
 import {gunzipSync} from 'node:zlib';
-import {build,validate,hash,assertRetainedStatute,rangeFromEvidence,extensionEvidence,pleaDateEvidence,postreleaseYears} from '../scripts/data-review/new-york-predicate-procedures/review.mjs';
+import {build,validate,hash,assertRetainedStatute,rangeFromEvidence,extensionEvidence,pleaDateEvidence,postreleaseYears,validateReusedSources} from '../scripts/data-review/new-york-predicate-procedures/review.mjs';
 import {loadResearch} from '../scripts/data-review/new-york-readiness/review.mjs';
 const dir='scripts/data-review/new-york-predicate-procedures/';
 const read=(n:string)=>JSON.parse(fs.readFileSync(dir+n,'utf8'));
@@ -102,7 +102,7 @@ describe('NY predicate procedures and conditional sentencing',()=>{
  });
  it('retains the actual judicial procedural limits instead of claiming statewide constitutional clearance',()=>{
   const cs=build().judicialContext;expect(cs.map((c:any)=>c.id)).toEqual(['wright','hernandez','young','gardner']);
-  expect(cs[0].result).toContain('not reached');expect(cs[1].result).toContain('unpreserved');expect(cs[2].result).toContain('alternatively');expect(cs[3].result).toContain('does not decide authority');
+  expect(cs[0].result).toContain('not reached');expect(cs[1].result).toContain('unpreserved');expect(cs[2].result).toContain('reached the merits');expect(cs[2].scope).toBe('tolling_merits_assuming_preservation_and_no_waiver');expect(cs[2].text).toContain('Even assuming defendant preserved the issue');expect(cs[3].result).toContain('second felony and second violent felony');expect(cs[3].result).toContain('ten-year lookback period, including incarceration tolling');expect(cs[3].result).toContain('does not decide authority');
   expect(cs.every((c:any)=>c.rawDocumentRetained===false&&c.pageSha256===null)).toBe(true);
   expect(cs.slice(0,3).every((c:any)=>c.domDocumentRetained===true&&c.retrievedAt===null&&c.capturedAt&&c.domSha256&&c.visibleTextSha256)).toBe(true);
   expect(cs[3].acquisitionLimitation).toContain('exit 56');
@@ -125,4 +125,13 @@ describe('NY predicate procedures and conditional sentencing',()=>{
   const bill=sources.find((s:any)=>s.url==='https://www.nysenate.gov/legislation/bills/2025/A3005/amendment/C');expect(bill).toBeDefined();expect(bill.rawHashes).toHaveLength(1);
   const s=sources.find((s:any)=>s.id==='ny:CPL:400.15');expect(s.dependents.filter((d:any)=>d.packet==='new-york-predicate-procedures'&&d.id?.startsWith('ny-pen-'))).toHaveLength(82);
  });
+});
+
+it('validates reused statute content and identities independently of file pins',()=>{
+ const sources=read('reused-sources.json');expect(validateReusedSources(sources)).toBe(true);
+ for(let i=0;i<sources.length;i++){
+  const bad=structuredClone(sources);bad[i].text+=' altered';expect(()=>validateReusedSources(bad)).toThrow('Reused statute');
+  const wrong=structuredClone(sources);wrong[i].sourceUrl+='wrong';expect(()=>validateReusedSources(wrong)).toThrow('Reused statute');
+ }
+ expect(()=>validateReusedSources(sources.slice(1))).toThrow('Reused statute');
 });

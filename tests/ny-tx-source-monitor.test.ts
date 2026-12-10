@@ -172,3 +172,14 @@ describe('output and existing-inventory integration',()=>{
     expect(i.sources.some((s:any)=>s.id==='NY:penal-root')).toBe(true);
   });
 });
+
+it('associates predicate evidence with charge mappings rather than opinion IDs',async()=>{
+ const inventory=await buildInventory('NY');
+ const predicate=inventory.sources.filter(s=>s.dependents.some(d=>d.packet==='new-york-predicate-procedures'));
+ expect(predicate.length).toBeGreaterThan(0);
+ for(const source of predicate)for(const dependent of source.dependents){
+  expect(['wright','hernandez','young','gardner']).not.toContain(dependent.id);
+ }
+ const ids=new Set(predicate.flatMap(s=>s.dependents.filter(d=>d.packet==='new-york-predicate-procedures'&&d.id).map(d=>d.id)));
+ expect(ids.size).toBe(82);
+});
