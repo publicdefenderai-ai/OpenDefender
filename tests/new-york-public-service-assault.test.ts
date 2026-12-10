@@ -49,7 +49,7 @@ describe('NY social-services and NYCHA assault alternatives',()=>{
   const ins=read('instruction-excerpts.json');ins[0].text='All theories require intent to injure';expect(()=>build(undefined,undefined,ins)).toThrow('excerpts changed');
  });
  it('retains all original holds, exact follow-up identities and the full state inventory',async()=>{
-  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:19,recordMappings:194,consequenceStatements:13,heldApplications:35,uniqueStatuteKeys:129,publicationReady:0});
+  const r=await loadResearch();expect(r.inventory.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:132,publicationReady:0});
   for(const scope of ['3-a','11-a','3-b','11-b']){const hold=r.inventory.holds.find((h:any)=>h.id===`ny-pen-120-05-${scope}-held`);expect(hold.researchFollowups).toHaveLength(1);expect(hold.researchFollowups[0].replacementCandidateIds).toHaveLength(scope.endsWith('a')?2:1);}
   expect(r.inventory.holds.find((h:any)=>h.id==='ny-pen-120-05-3-held').researchFollowups.every((f:any)=>f.status.includes('still_blocked'))).toBe(true);
   for(const key of ['ny:SOS:2','ny:PBG:401']){const s=r.sources.find((s:any)=>s.sourceKey===key);const d=await fetchDocument(s,'fixture',async()=>new Response(JSON.stringify({success:true,result:{lawId:s.lawId,docLevelId:s.section,title:s.versions[0].officialTitles[0],text:s.versions[0].text}}),{status:200}));expect(d.sourceKey).toBe(key);}

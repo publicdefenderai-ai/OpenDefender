@@ -125,7 +125,7 @@ describe('New York strangulation conduct, instructions and enacted chronology',(
  });
  it('integrates two new mappings, six qualifications and three new statutory comparisons without clearing holds',async()=>{
   const {inventory:i,sources}=await loadResearch();
-  expect(i.counts).toMatchObject({packets:19,recordMappings:194,heldApplications:35,uniqueStatuteKeys:129,retainedTextVersions:129,conflictingKeys:0,qualificationProfiles:7,publicationReady:0});
+  expect(i.counts).toMatchObject({packets:20,recordMappings:200,heldApplications:37,uniqueStatuteKeys:132,retainedTextVersions:132,conflictingKeys:0,qualificationProfiles:7,publicationReady:0});
   expect(i.records.filter((r:any)=>r.researchQualifications?.some((q:any)=>q.profile==='new-york-strangulation'))).toHaveLength(6);
   for(const key of ['ny:PEN:121.13','ny:PEN:35.00','ny:PEN:35.10']){const s=sources.find((s:any)=>s.sourceKey===key);expect(s).toBeDefined();const text=s.versions[0].text;expect(compareDocument(s,{sourceKey:key,text,contentSha256:hash(text),title:s.versions[0].officialTitles[0]}).status).toBe('text_comparison_only');}
   expect(i.records.every((r:any)=>r.readiness==='not_publication_ready')).toBe(true);
