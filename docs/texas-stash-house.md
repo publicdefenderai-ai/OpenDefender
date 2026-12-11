@@ -6,10 +6,10 @@ This packet advances TX-03 with seven current-law choices under Penal Code §20.
 |---|---|---|
 | (a)(1): knowing use or permission, owned or controlled property | §20.05, §20A.02 or §43.04, with neither result enhancement | (b): F3, five to ten years; possible fine up to $10,000 |
 | (a)(1) | §20.06, §20A.03 or §43.05 | (b)(1): F2, five to twenty years; possible fine up to $10,000 |
-| (a)(1) | Sexual assault as a direct result | (b)(2)(A): F2, five to twenty years; possible fine up to $10,000 |
+| (a)(1) | Sexual assault (§22.011) or aggravated sexual assault (§22.021) as a direct result | (b)(2)(A): F2, five to twenty years; possible fine up to $10,000 |
 | (a)(1) | Serious bodily injury or death as a direct result | (b)(2)(B): F2, five to twenty years; possible fine up to $10,000 |
 | (a)(2): knowing rental or lease with the specified intended use | Any listed predicate, with neither result enhancement | (b): F3, five to ten years; possible fine up to $10,000 |
-| (a)(2) | Sexual assault as a direct result | (b)(2)(A): F2, five to twenty years; possible fine up to $10,000 |
+| (a)(2) | Sexual assault (§22.011) or aggravated sexual assault (§22.021) as a direct result | (b)(2)(A): F2, five to twenty years; possible fine up to $10,000 |
 | (a)(2) | Serious bodily injury or death as a direct result | (b)(2)(B): F2, five to twenty years; possible fine up to $10,000 |
 
 Section 20.07(b) supplies the five-year minimum. Sections 12.33 and 12.34 supply the respective maxima and fine ceilings. The (b)(1) increase expressly requires (a)(1); the rental route does not acquire that grade merely because its intended predicate is continuous conduct or compelling prostitution. Both result branches retain direct causation. The terms real estate, building, room, tent, vehicle, boat and other property remain in the conduct text.
