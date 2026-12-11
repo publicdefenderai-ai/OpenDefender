@@ -1,3 +1,4 @@
+import { texasStashHouseCaseSources } from "./texas-stash-house-sources";
 import { texasKidnappingCaseSources } from "./texas-kidnapping-sources";
 import { isHeldTexasBaseline } from "./texas-baseline-hold";
 import { texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedById, texasReviewedRecords, texasReviewedCitation, texasReviewedUrl } from "./texas-reviewed";
@@ -3834,6 +3835,7 @@ export function getChargeExplanation(
       sources: [
         ...reviewed.references.map(ref => ({ citation: texasReviewedCitation(ref), url: texasReviewedUrl(ref), jurisdiction: "TX" })),
         ...texasKidnappingCaseSources(reviewed.id),
+        ...texasStashHouseCaseSources(reviewed.id),
         ...(reviewed.id === "tx-pc-38-04-vehicle" ? [{
           citation: "Fuller v. State, No. 03-18-00709-CR, pp. 7-10 (Tex. App. Austin, June 25, 2020), applying Adetomiwa v. State, 421 S.W.3d 922",
           url: "https://www.txcourts.gov/media/1448063/03-18-00709-cr-opinion.pdf", jurisdiction: "TX",
