@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import {describe,it,expect} from 'vitest';
 // @ts-ignore research module
-import {loadEvidence,qualify,build as profileBuild,validate,hash,cityTitle,cityExam,stateTitle} from '../scripts/data-review/new-york-sanitarian-qualifications/review.mjs';
+import {loadEvidence,pageBinding,qualify,build as profileBuild,validate,hash,cityTitle,cityExam,stateTitle} from '../scripts/data-review/new-york-sanitarian-qualifications/review.mjs';
 // @ts-ignore research module
 import {build} from '../scripts/data-review/new-york-medical-public-workers/review.mjs';
 // @ts-ignore research collector
@@ -59,6 +59,25 @@ describe('NY sanitarian title qualification evidence',()=>{
    expect(b.contentSha256).toBe(page.contentSha256);expect(b.text).toBe(page.text.slice(b.start,b.end));
   }
  });
+ it('bounds exam qualifications before the footer and supports an end marker without a start marker',()=>{
+  const evidence=loadEvidence(), page=evidence.find((d:any)=>d.sourceKey===cityExam).pages[0];
+  const footer='READ CAREFULLY AND SAVE FOR FUTURE REFERENCE';
+  expect(page.text).toContain(footer);
+  const prefix=pageBinding(evidence,cityExam,1,'prefix',undefined,footer);
+  expect(prefix.start).toBe(0);expect(prefix.text).toBe(page.text.slice(0,page.text.indexOf(footer)));
+  expect(()=>pageBinding(evidence,cityExam,1,'missing',undefined,'NONEXISTENT END MARKER')).toThrow('span missing');
+  for(const r of rows().filter((r:any)=>r.workerRole==='nyc-public-health-sanitarian')){
+   const b=r.roleQualification.titleEvidence.find((b:any)=>b.role==='dated_exam_baccalaureate_alternative');
+   expect(b.text).toContain('EDUCATION AND EXPERIENCE REQUIREMENTS:');expect(b.text).not.toContain(footer);
+  }
+ });
+ it('does not mutate parent records or alias their statutory bindings',()=>{
+  const parent=packet(), before=JSON.stringify(parent);
+  const profile=profileBuild(loadEvidence(),parent);
+  expect(JSON.stringify(parent)).toBe(before);
+  profile.records[0].qualification.statutoryEvidence[0].text='changed returned qualification';
+  expect(JSON.stringify(parent)).toBe(before);
+ });
  it('rejects wrong source identity, acquisition claims, missing pages, coordinated text/hash changes and raw PDF changes independently',()=>{
   const e=loadEvidence();const identity=structuredClone(e);identity[0].sourceUrl+='?substitute';expect(()=>loadEvidence(identity)).toThrow('identity');
   const date=structuredClone(e);date[0].dateMeaning='Effective statute date';expect(()=>loadEvidence(date)).toThrow('date meaning');
@@ -84,13 +103,16 @@ describe('NY sanitarian title qualification evidence',()=>{
   const r=await loadResearch();expect(r.inventory.counts.publicationReady).toBe(0);
   expect(r.inventory.records.every((row:any)=>row.readiness==='not_publication_ready')).toBe(true);
   expect(r.inventory.holds.filter((hold:any)=>['ny-pen-120-05-3-held','ny-pen-120-05-11-held'].includes(hold.id)).map((hold:any)=>hold.id).sort()).toEqual(['ny-pen-120-05-11-held','ny-pen-120-05-3-held']);
+  const regulatory=r.inventory.qualificationHolds.filter((h:any)=>h.profile==='new-york-sanitarian-qualifications');
+  expect(regulatory.map((h:any)=>h.id).sort()).toEqual([
+   'ny-pen-120-05-3-public-health-sanitarian','ny-pen-120-05-3-nyc-public-health-sanitarian',
+   'ny-pen-120-05-11-public-health-sanitarian','ny-pen-120-05-11-nyc-public-health-sanitarian'].sort());
+  for(const hold of regulatory)expect(hold).toMatchObject({section:'120.05',status:'operative_regulatory_application_hold',clearsHold:false,publicationReady:false,requiredAuthorities:['10 NYCRR 11.0','10 NYCRR 11.110','10 NYCRR 11.111']});
   const qualified=r.inventory.records.filter((row:any)=>row.researchQualifications?.some((q:any)=>q.kind==='sanitarian_title_qualification'));
   expect(qualified.map((row:any)=>row.id)).toEqual(rows().map((row:any)=>row.candidateId));
   for(const row of qualified){
    const q=row.researchQualifications.find((q:any)=>q.kind==='sanitarian_title_qualification');
    expect(q.publicationReady).toBe(false);expect(q.qualification.qualification.publicationReady).toBe(false);
-   const source=packet().records.find((p:any)=>p.candidateId===row.id);
-   expect(source.roleQualification).toBeUndefined();
   }
  });
  it('includes each new PDF baseline and the affected application IDs in the disabled monitor inventory',async()=>{

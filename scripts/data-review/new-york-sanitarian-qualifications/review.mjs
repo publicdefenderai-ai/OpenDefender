@@ -29,7 +29,7 @@ export function pageBinding(evidence, key, page, role, startText, endText) {
   const d = evidence.find(d => d.sourceKey === key), p = d?.pages.find(p => p.page === page);
   if (!p) throw Error('Sanitarian evidence page missing');
   const start = startText ? p.text.indexOf(startText) : 0;
-  const end = endText ? p.text.indexOf(endText, start + startText.length) : p.text.length;
+  const end = endText ? p.text.indexOf(endText, start + (startText?.length ?? 0)) : p.text.length;
   if (start < 0 || end <= start) throw Error('Sanitarian evidence span missing');
   return {role,sourceKey:key,sourceUrl:d.sourceUrl,documentSha256:d.documentSha256,pageSha256:d.pageSha256,rawDocumentRetained:true,retrievedAt:d.retrievedAt,page,contentSha256:p.contentSha256,start,end,text:p.text.slice(start,end)};
 }
@@ -45,7 +45,7 @@ export function qualify(record, enactment, evidence = loadEvidence()) {
     bind(cityTitle,1,'nyc_title_and_duties'),
     bind(cityTitle,5,'nyc_title_qualification_alternatives','Qualification Requirements','Direct Lines of Promotion'),
     bind(cityTitle,5,'distinct_promotion_title_and_training','Direct Lines of Promotion'),
-    bind(cityExam,1,'dated_exam_baccalaureate_alternative','EDUCATION AND EXPERIENCE REQUIREMENTS:'),
+    bind(cityExam,1,'dated_exam_baccalaureate_alternative','EDUCATION AND EXPERIENCE REQUIREMENTS:','READ CAREFULLY AND SAVE FOR FUTURE REFERENCE'),
     bind(cityExam,2,'dated_exam_technician_alternative','2. An associate degree','Note:'),
     bind(cityExam,2,'exam_specific_cutoffs_not_commencement','The education requirement must be met by January 31, 2025.','The college or university must be accredited'),
     bind(cityExam,6,'exam_title_identity','Title Code No. 31215;')
@@ -70,7 +70,7 @@ export function qualify(record, enactment, evidence = loadEvidence()) {
       'Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.',
       'Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.',
       'The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.',
-      'Complete source/API, instruction/judicial, language and product review. Facts needed for conditional application do not by themselves prevent publishing a properly reviewed conditional explanation.'
+      'Complete source/API, instruction/judicial, language and product review.'
     ]
   };
 }
@@ -83,7 +83,12 @@ export function build(evidence = loadEvidence(), packet = read('../new-york-medi
   const records = sourceRows.map(row => ({id:row.candidateId,section:row.section,subdivision:`(${row.scope})`,scope:row.scope,
     status:'official_title_research_supplied_regulatory_application_pending',publicationReady:false,
     qualification:qualify(row,act,evidence)}));
-  return {status:'title_qualification_research_not_publication_clearance',counts:{applications:4,officialDocuments:3,newChargeMappings:0,publicationReady:0},records,
+  const holds = records.map(row => ({id:row.id,section:row.section,subdivision:row.subdivision,scope:row.scope,
+    status:'operative_regulatory_application_hold',
+    requiredAuthorities:['10 NYCRR 11.0','10 NYCRR 11.110','10 NYCRR 11.111'],
+    reason:'Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.',
+    publicationReady:false}));
+  return {holds,status:'title_qualification_research_not_publication_clearance',counts:{applications:4,officialDocuments:3,newChargeMappings:0,publicationReady:0},records,
     remainingRequirements:['Operative authoritative state sanitary-code rules and applicable historical versions remain unacquired.',
       'City/state employment documents support title context only; their dates are not offense commencement or proof of present regulatory requirements.',
       'Official API comparison, judicial/instruction application, translations and runtime integration remain required.'],

@@ -1,4 +1,62 @@
 {
+  "holds": [
+    {
+      "id": "ny-pen-120-05-3-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(3)",
+      "scope": "3",
+      "status": "operative_regulatory_application_hold",
+      "requiredAuthorities": [
+        "10 NYCRR 11.0",
+        "10 NYCRR 11.110",
+        "10 NYCRR 11.111"
+      ],
+      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-nyc-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(3)",
+      "scope": "3",
+      "status": "operative_regulatory_application_hold",
+      "requiredAuthorities": [
+        "10 NYCRR 11.0",
+        "10 NYCRR 11.110",
+        "10 NYCRR 11.111"
+      ],
+      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(11)",
+      "scope": "11",
+      "status": "operative_regulatory_application_hold",
+      "requiredAuthorities": [
+        "10 NYCRR 11.0",
+        "10 NYCRR 11.110",
+        "10 NYCRR 11.111"
+      ],
+      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-nyc-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(11)",
+      "scope": "11",
+      "status": "operative_regulatory_application_hold",
+      "requiredAuthorities": [
+        "10 NYCRR 11.0",
+        "10 NYCRR 11.110",
+        "10 NYCRR 11.111"
+      ],
+      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "publicationReady": false
+    }
+  ],
   "status": "title_qualification_research_not_publication_clearance",
   "counts": {
     "applications": 4,
@@ -127,7 +185,7 @@
           "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
           "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
           "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
-          "Complete source/API, instruction/judicial, language and product review. Facts needed for conditional application do not by themselves prevent publishing a properly reviewed conditional explanation."
+          "Complete source/API, instruction/judicial, language and product review."
         ]
       }
     },
@@ -226,8 +284,8 @@
             "page": 1,
             "contentSha256": "7e69082464d4a08e047d4b539f5f3544a469ef84d2d1d4723683e31cebba83ed",
             "start": 3249,
-            "end": 3751,
-            "text": "EDUCATION AND EXPERIENCE REQUIREMENTS: \n1. A baccalaureate degree from an accredited college or university, with 30 semester credits in the physical\nand/or biological sciences, i.e., biology, botany, chemistry, geology, physics, physiology, and zoology; of\nwhich not more than 12 semester credits may be in the applied sciences, i.e., environmental technology,\nsanitation technology, medical technology, public health, infection control or food science; or\nREAD CAREFULLY AND SAVE FOR FUTURE REFERENCE\n"
+            "end": 3706,
+            "text": "EDUCATION AND EXPERIENCE REQUIREMENTS: \n1. A baccalaureate degree from an accredited college or university, with 30 semester credits in the physical\nand/or biological sciences, i.e., biology, botany, chemistry, geology, physics, physiology, and zoology; of\nwhich not more than 12 semester credits may be in the applied sciences, i.e., environmental technology,\nsanitation technology, medical technology, public health, infection control or food science; or\n"
           },
           {
             "role": "dated_exam_technician_alternative",
@@ -279,7 +337,7 @@
           "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
           "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
           "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
-          "Complete source/API, instruction/judicial, language and product review. Facts needed for conditional application do not by themselves prevent publishing a properly reviewed conditional explanation."
+          "Complete source/API, instruction/judicial, language and product review."
         ]
       }
     },
@@ -403,7 +461,7 @@
           "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
           "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
           "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
-          "Complete source/API, instruction/judicial, language and product review. Facts needed for conditional application do not by themselves prevent publishing a properly reviewed conditional explanation."
+          "Complete source/API, instruction/judicial, language and product review."
         ]
       }
     },
@@ -502,8 +560,8 @@
             "page": 1,
             "contentSha256": "7e69082464d4a08e047d4b539f5f3544a469ef84d2d1d4723683e31cebba83ed",
             "start": 3249,
-            "end": 3751,
-            "text": "EDUCATION AND EXPERIENCE REQUIREMENTS: \n1. A baccalaureate degree from an accredited college or university, with 30 semester credits in the physical\nand/or biological sciences, i.e., biology, botany, chemistry, geology, physics, physiology, and zoology; of\nwhich not more than 12 semester credits may be in the applied sciences, i.e., environmental technology,\nsanitation technology, medical technology, public health, infection control or food science; or\nREAD CAREFULLY AND SAVE FOR FUTURE REFERENCE\n"
+            "end": 3706,
+            "text": "EDUCATION AND EXPERIENCE REQUIREMENTS: \n1. A baccalaureate degree from an accredited college or university, with 30 semester credits in the physical\nand/or biological sciences, i.e., biology, botany, chemistry, geology, physics, physiology, and zoology; of\nwhich not more than 12 semester credits may be in the applied sciences, i.e., environmental technology,\nsanitation technology, medical technology, public health, infection control or food science; or\n"
           },
           {
             "role": "dated_exam_technician_alternative",
@@ -555,7 +613,7 @@
           "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
           "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
           "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
-          "Complete source/API, instruction/judicial, language and product review. Facts needed for conditional application do not by themselves prevent publishing a properly reviewed conditional explanation."
+          "Complete source/API, instruction/judicial, language and product review."
         ]
       }
     }

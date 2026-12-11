@@ -14,13 +14,13 @@ The city specification and exam are retained separately. In particular, the exam
 
 Each application retains its exact statutory role and subdivision span. Subdivision (3) keeps obstruction intent, lawful duty and physical injury without adding a separate injury intent. Subdivision (11) keeps injury intent, physical injury and assigned duty without importing (3)'s obstruction requirement. Illustrative employment duties do not establish the charged duty or prove an individual's title.
 
-The existing chapter 472 evidence continues to supply the initial November 1, 2016 commencement for these labels. None of the employment-document dates changes that commencement. A properly reviewed conditional explanation can describe factual predicates without knowing a future user's facts; missing operative source evidence is a separate publication prerequisite.
+The existing chapter 472 evidence continues to supply the initial November 1, 2016 commencement for these labels. None of the employment-document dates changes that commencement.
 
 ## Remaining source boundary
 
 Authoritative operative 10 NYCRR §§11.0, 11.110 and 11.111, applicable historical versions, grandfathering/exceptions and training rules remain required. Direct health-regulation requests returned HTTP 403; the browser was unavailable. No third-party job posting, secondary regulation copy or proposed November 2026 rule is substituted for operative law. The title-evidence acquisition component is supplied; NY-P03 remains open for regulatory and applicable-date work.
 
-The original 13 medical/public-health mappings remain byte-identical. A separate qualification profile attaches the four source-bound applications to readiness; it does not rewrite the historical packet or relax its independently pinned plea-refresh baseline. Full-state accounting preserves 20 research packets, 200 mappings, 37 original held applications, 140 statutory keys and nine qualification profiles with the predicate-procedure prerequisite included. No API key, receipt, source approval, runtime selector, production data or monitor setting changes.
+The original 13 medical/public-health mappings remain byte-identical. A separate qualification profile attaches the four source-bound applications to readiness; it does not rewrite the historical packet or relax its independently pinned plea-refresh baseline. Full-state accounting preserves 20 research packets, 200 mappings, 37 original held applications, 140 statutory keys and nine qualification profiles with the predicate-procedure prerequisite included. Four additional supplemental qualification holds identify the missing operative 10 NYCRR §§11.0, 11.110 and 11.111 evidence separately for each sanitarian application; they do not replace the 37 original held applications. No API key, receipt, source approval, runtime selector, production data or monitor setting changes.
 
 ## Reproduction
 
@@ -32,4 +32,4 @@ node scripts/data-review/new-york-medical-public-workers/review.mjs --check
 npx vitest run tests/new-york-sanitarian-qualifications.test.ts tests/new-york-medical-public-workers.test.ts tests/new-york-qualified-readiness.test.ts
 ```
 
-Preparation began December 10, 2026 Pacific. Actual acquisition times are retained per response. This branch targets PR409 at f312dfa0c77a5315d24d13f9d508f68c24bfc7db. Merge 409 first, then retarget this draft to main. The monitor PR remains independent; no monitor setting changes.
+Preparation began December 10, 2026 Pacific. Actual acquisition times are retained per response. The monitor PR remains independent; no monitor setting changes.
