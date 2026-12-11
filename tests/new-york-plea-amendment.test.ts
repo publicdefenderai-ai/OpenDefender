@@ -58,7 +58,7 @@ describe('2026 chapter404 exact plea dependency refresh',()=>{
  });
  it('exposes qualifications in the read-only readiness inventory and does not treat historical evidence as current',async()=>{
   // @ts-ignore research module
-  const {loadResearch}=await import('../scripts/data-review/new-york-readiness/review.mjs');const r=await loadResearch();expect(r.inventory.counts).toMatchObject({recordMappings:200,uniqueStatuteKeys:132,conflictingKeys:0,publicationReady:0});
+  const {loadResearch}=await import('../scripts/data-review/new-york-readiness/review.mjs');const r=await loadResearch();expect(r.inventory.counts).toMatchObject({recordMappings:200,uniqueStatuteKeys:140,conflictingKeys:0,publicationReady:0});
   const rows=r.inventory.records;expect(rows.filter((x:any)=>x.retainedLimits.pleaQualification)).toHaveLength(82);
   // @ts-ignore monitor module
   const {newYorkInventory}=await import('../scripts/source-monitor/ny-tx-inventory.mjs');const inventory=await newYorkInventory();

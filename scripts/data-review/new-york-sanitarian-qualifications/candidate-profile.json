@@ -1,0 +1,627 @@
+{
+  "holds": [
+    {
+      "id": "ny-pen-120-05-3-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(3)",
+      "scope": "3",
+      "status": "operative_regulatory_application_hold",
+      "requiredAuthorities": [
+        "10 NYCRR 11.0",
+        "10 NYCRR 11.110",
+        "10 NYCRR 11.111"
+      ],
+      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-3-nyc-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(3)",
+      "scope": "3",
+      "status": "operative_regulatory_application_hold",
+      "requiredAuthorities": [
+        "10 NYCRR 11.0",
+        "10 NYCRR 11.110",
+        "10 NYCRR 11.111"
+      ],
+      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(11)",
+      "scope": "11",
+      "status": "operative_regulatory_application_hold",
+      "requiredAuthorities": [
+        "10 NYCRR 11.0",
+        "10 NYCRR 11.110",
+        "10 NYCRR 11.111"
+      ],
+      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "publicationReady": false
+    },
+    {
+      "id": "ny-pen-120-05-11-nyc-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(11)",
+      "scope": "11",
+      "status": "operative_regulatory_application_hold",
+      "requiredAuthorities": [
+        "10 NYCRR 11.0",
+        "10 NYCRR 11.110",
+        "10 NYCRR 11.111"
+      ],
+      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "publicationReady": false
+    }
+  ],
+  "status": "title_qualification_research_not_publication_clearance",
+  "counts": {
+    "applications": 4,
+    "officialDocuments": 3,
+    "newChargeMappings": 0,
+    "publicationReady": 0
+  },
+  "records": [
+    {
+      "id": "ny-pen-120-05-3-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(3)",
+      "scope": "3",
+      "status": "official_title_research_supplied_regulatory_application_pending",
+      "publicationReady": false,
+      "qualification": {
+        "status": "official_title_evidence_supplied_operative_regulatory_application_still_held",
+        "publicationReady": false,
+        "identity": {
+          "id": "ny-pen-120-05-3-public-health-sanitarian",
+          "section": "120.05",
+          "subdivision": "(3)",
+          "workerRole": "public-health-sanitarian"
+        },
+        "statutoryEvidence": [
+          {
+            "role": "held_conduct",
+            "sourceKey": "ny:PEN:120.05",
+            "contentSha256": "b3f3fd7c19157b42aa4782aa536a8142438ffe1907141109fec621659dac18f4",
+            "start": 404,
+            "end": 2702,
+            "text": "3. With intent to prevent a peace officer, a police officer,\nprosecutor as defined in subdivision thirty-one of section 1.20 of the\ncriminal procedure law, registered nurse, licensed practical nurse,\npublic health sanitarian, New York city public health sanitarian,\nsanitation enforcement agent, New York city sanitation worker, a\nfirefighter, including a firefighter acting as a paramedic or emergency\nmedical technician administering first aid in the course of performance\nof duty as such firefighter, an emergency medical service paramedic or\nemergency medical service technician, or medical or related personnel in\na hospital emergency department, a city marshal, a school crossing guard\nappointed pursuant to section two hundred eight-a of the general\nmunicipal law, a traffic enforcement officer, traffic enforcement agent\nor employee of any entity governed by the public service law in the\ncourse of performing an essential service, from performing a lawful\nduty, by means including releasing or failing to control an animal under\ncircumstances evincing the actor's intent that the animal obstruct the\nlawful activity of such peace officer, police officer, prosecutor as\ndefined in subdivision thirty-one of section 1.20 of the criminal\nprocedure law, registered nurse, licensed practical nurse, public health\nsanitarian, New York city public health sanitarian, sanitation\nenforcement agent, New York city sanitation worker, firefighter,\nparamedic, technician, city marshal, school crossing guard appointed\npursuant to section two hundred eight-a of the general municipal law,\ntraffic enforcement officer, traffic enforcement agent or employee of an\nentity governed by the public service law, he or she causes physical\ninjury to such peace officer, police officer, prosecutor as defined in\nsubdivision thirty-one of section 1.20 of the criminal procedure law,\nregistered nurse, licensed practical nurse, public health sanitarian,\nNew York city public health sanitarian, sanitation enforcement agent,\nNew York city sanitation worker, firefighter, paramedic, technician or\nmedical or related personnel in a hospital emergency department, city\nmarshal, school crossing guard, traffic enforcement officer, traffic\nenforcement agent or employee of an entity governed by the public\nservice law; or"
+          },
+          {
+            "role": "exact_role_label",
+            "sourceKey": "ny:PEN:120.05",
+            "contentSha256": "b3f3fd7c19157b42aa4782aa536a8142438ffe1907141109fec621659dac18f4",
+            "start": 604,
+            "end": 628,
+            "text": "public health sanitarian"
+          }
+        ],
+        "offenseChronology": {
+          "sourceKey": "ny:enactment:2015:472",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2015/2015-s3343",
+          "contentSha256": "616e4c2580371211f87fef0022243952c06522e56c4266fcb8d7762722d9de3c",
+          "effectiveDate": "2016-11-01",
+          "meaning": "Initial addition of these role labels by chapter 472. Civil-service revision dates and examination deadlines do not change this offense commencement or resolve later historical application."
+        },
+        "titleEvidence": [
+          {
+            "role": "state_classification_title_and_role",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 1,
+            "contentSha256": "98ae52653ba844b98272d0c09cc21587eea646026e3ee46c531ab397cdcfa40b",
+            "start": 0,
+            "end": 2140,
+            "text": " \n \n \n- 1 - \n \nNew York State Department of Civil Service \nDIVISION OF CLASSIFICATION & COMPENSATION \n \nClassification Standard \n \nOcc. Code 4412200 \n \nPublic Health Sanitarian, Grade 14      4412200 \nSenior Sanitarian, Grade 18      4410300 \nPrincipal Sanitarian, Grade 23      4410500 \nChief Sanitarian, Grade 27      4410700 \n \n \nBrief Description of Class Series  \n \n \nSanitarians enforce the provisions of Public Health Law (PHL); New York Codes, \nRules, and Regulations (NYCRR); and other State and federal laws, rules, and \nregulations relating to community environmental health, sanitation, safety, and \nhealthcare facilities. Incumbents conduct on-site inspections and surveys to evaluate \nenvironmental health conditions and/or regulatory and code compliance to improve the \nhealth, safety, and wellbeing of individuals and the public; and to provide technical \nassistance to local health departments/units (LHU), healthcare facilities, and other \norganizations. \n \nSanitarians are primarily classified in regional and Central Office settings within \nthe Department of Health’s (DOH) Office of Public Health (OPH), and Office of Primary \nCare and Health Systems Management (OPCHSM).  \n \n \nDistinguishing Characteristics \n \n \nPublic Health Sanitarian: entry level; under the supervision of a higher-level \nSanitarian, performs routine environmental inspection and survey functions.  \n \n \nSenior Sanitarian: full performance level; independently performs inspection \nand/or survey duties requiring in-depth knowledge of laws, rules, and regulations; and \nmay supervise Public Health Sanitarians, Sanitarian Trainees, and other staff. \n \nPrincipal Sanitarian: supervisory level; supervises Senior Sanitarians and other \nprofessional staff; and plans, directs, and reviews work. \n \nChief Sanitarian: section head; classified in the Bureau of Community \nEnvironmental Health & Food Protection; directs community environmental health, \nsanitation, and safety programs; develops, implements, and evaluates programs \npolicies, procedures, and priorities; and supervises Principal Sanitarians, and other \nprofessional and clerical staff. \n"
+          },
+          {
+            "role": "state_entry_qualifications_as_written",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 5,
+            "contentSha256": "83195653f561e4e564addb7cb2cf27168c06e1cf5fc096ab737d06d8e0f96ac5",
+            "start": 42,
+            "end": 430,
+            "text": "Public Health Sanitarian \n \nOpen Competitive: bachelor’s degree including or supplemented by 30 qualifying* \nsemester credit hours and either: satisfactory completion of a one-year traineeship or \none year of experience in environmental health protection**. A master’s degree \nincluding or supplemented by 30 qualifying* semester credit hours substitutes for one \nyear of experience.  \n \n"
+          },
+          {
+            "role": "state_qualifying_credit_and_experience_definitions",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 5,
+            "contentSha256": "83195653f561e4e564addb7cb2cf27168c06e1cf5fc096ab737d06d8e0f96ac5",
+            "start": 712,
+            "end": 2165,
+            "text": "*Qualifying semester credit hours include: animal science, biochemical engineering, \nbiochemistry, biological sciences, biology, biophysics, chemical engineering, chemical \nscience, chemistry, civil engineering technology, conservation biology, earth science, \necohydrology, electrical engineering, electrical science, engineering science, \nengineering technology, environmental biology, environmental engineering, \nenvironmental health, environmental science, environmental studies, geochemistry, \ngeology, health physics, health science, industrial hygiene, mechanical engineering, \nmedical science, medical technology, microbiology, natural sciences, nursing, \noccupational health, physical science, physics, pre-med, structural engineering, \ntoxicology, water resources engineering, water resource management, water resources, \noccupation health and safety, Fire Science, Emergency management \n \n**Experience in environmental health protection is defined as conducting inspections to \ndetermine compliance with federal, state, or local environmental laws, regulations, and \nestablished public health standards; or experience in the identification and notification of \npublic health environmental hazards and the development of methods to eliminate or \ncontrol such hazards and/or the spread of disease and other environmental factors \nimpacting the heath of individuals and/or the public, such as in hospitals and long term \ncare facilities. \n \n \n \n"
+          },
+          {
+            "role": "state_standard_scope_caution",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 5,
+            "contentSha256": "83195653f561e4e564addb7cb2cf27168c06e1cf5fc096ab737d06d8e0f96ac5",
+            "start": 2165,
+            "end": 2441,
+            "text": "Note: Classification Standards illustrate the nature, extent and scope of duties and \nresponsibilities of the classes they describe.  Standards cannot and do not include all of the \nwork that might be appropriately performed by a class.  The minimum qualifications above are \n"
+          },
+          {
+            "role": "state_standard_date_and_currentness_caution",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 6,
+            "contentSha256": "0b4c0f8ca5bfd386be3a516f52c05fbca3969a5278fb69b93346879f69e71a10",
+            "start": 0,
+            "end": 286,
+            "text": " \n \n \n- 6 - \n \nthose which were required for appointment at the time the Classification Standard was written.  \nPlease contact the Division of Staffing Services for current information on minimum qualification \nrequirements for appointment or examination. \n \n \n \nDate: 7/2023 \n \n \nLJC \n"
+          }
+        ],
+        "titleScope": "State Civil Service occupation 4412200 identifies Public Health Sanitarian and distinguishes Senior, Principal and Chief Sanitarians. The July 2023 standard describes state positions and qualifications as written. It does not substitute for the State Sanitary Code, establish local-government qualifications or prove that any employee occupies the statutory role.",
+        "qualificationSummary": "The July 2023 state standard lists a bachelor’s degree with 30 qualifying semester credits plus either a satisfactory one-year traineeship or one year of specified environmental-health-protection experience. A master’s degree with the qualifying credits substitutes for one year of experience. Its own qualifying-course and experience definitions apply to that standard; it does not import NYC credit caps or supply 10 NYCRR 11.110/.111.",
+        "dutyAndIntent": "Subdivision (3) still requires intent to prevent performance of a lawful duty and resulting physical injury. Neither title credentials nor the listed illustrative tasks prove the lawful duty or obstruction intent, and no separate intent-to-injure element is added.",
+        "remainingRequirements": [
+          "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
+          "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
+          "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
+          "Complete source/API, instruction/judicial, language and product review."
+        ]
+      }
+    },
+    {
+      "id": "ny-pen-120-05-3-nyc-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(3)",
+      "scope": "3",
+      "status": "official_title_research_supplied_regulatory_application_pending",
+      "publicationReady": false,
+      "qualification": {
+        "status": "official_title_evidence_supplied_operative_regulatory_application_still_held",
+        "publicationReady": false,
+        "identity": {
+          "id": "ny-pen-120-05-3-nyc-public-health-sanitarian",
+          "section": "120.05",
+          "subdivision": "(3)",
+          "workerRole": "nyc-public-health-sanitarian"
+        },
+        "statutoryEvidence": [
+          {
+            "role": "held_conduct",
+            "sourceKey": "ny:PEN:120.05",
+            "contentSha256": "b3f3fd7c19157b42aa4782aa536a8142438ffe1907141109fec621659dac18f4",
+            "start": 404,
+            "end": 2702,
+            "text": "3. With intent to prevent a peace officer, a police officer,\nprosecutor as defined in subdivision thirty-one of section 1.20 of the\ncriminal procedure law, registered nurse, licensed practical nurse,\npublic health sanitarian, New York city public health sanitarian,\nsanitation enforcement agent, New York city sanitation worker, a\nfirefighter, including a firefighter acting as a paramedic or emergency\nmedical technician administering first aid in the course of performance\nof duty as such firefighter, an emergency medical service paramedic or\nemergency medical service technician, or medical or related personnel in\na hospital emergency department, a city marshal, a school crossing guard\nappointed pursuant to section two hundred eight-a of the general\nmunicipal law, a traffic enforcement officer, traffic enforcement agent\nor employee of any entity governed by the public service law in the\ncourse of performing an essential service, from performing a lawful\nduty, by means including releasing or failing to control an animal under\ncircumstances evincing the actor's intent that the animal obstruct the\nlawful activity of such peace officer, police officer, prosecutor as\ndefined in subdivision thirty-one of section 1.20 of the criminal\nprocedure law, registered nurse, licensed practical nurse, public health\nsanitarian, New York city public health sanitarian, sanitation\nenforcement agent, New York city sanitation worker, firefighter,\nparamedic, technician, city marshal, school crossing guard appointed\npursuant to section two hundred eight-a of the general municipal law,\ntraffic enforcement officer, traffic enforcement agent or employee of an\nentity governed by the public service law, he or she causes physical\ninjury to such peace officer, police officer, prosecutor as defined in\nsubdivision thirty-one of section 1.20 of the criminal procedure law,\nregistered nurse, licensed practical nurse, public health sanitarian,\nNew York city public health sanitarian, sanitation enforcement agent,\nNew York city sanitation worker, firefighter, paramedic, technician or\nmedical or related personnel in a hospital emergency department, city\nmarshal, school crossing guard, traffic enforcement officer, traffic\nenforcement agent or employee of an entity governed by the public\nservice law; or"
+          },
+          {
+            "role": "exact_role_label",
+            "sourceKey": "ny:PEN:120.05",
+            "contentSha256": "b3f3fd7c19157b42aa4782aa536a8142438ffe1907141109fec621659dac18f4",
+            "start": 630,
+            "end": 668,
+            "text": "New York city public health sanitarian"
+          }
+        ],
+        "offenseChronology": {
+          "sourceKey": "ny:enactment:2015:472",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2015/2015-s3343",
+          "contentSha256": "616e4c2580371211f87fef0022243952c06522e56c4266fcb8d7762722d9de3c",
+          "effectiveDate": "2016-11-01",
+          "meaning": "Initial addition of these role labels by chapter 472. Civil-service revision dates and examination deadlines do not change this offense commencement or resolve later historical application."
+        },
+        "titleEvidence": [
+          {
+            "role": "nyc_title_and_duties",
+            "sourceKey": "ny:dcas:31215:2015",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/31215.pdf",
+            "documentSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "pageSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.103Z",
+            "page": 1,
+            "contentSha256": "0e2ce522fe8cff3b8b2f91f2fc8288cf9b0621c9a452fc5103dec84826ed5824",
+            "start": 0,
+            "end": 1622,
+            "text": "C - XI \nCODE  NO.   31215 \nPUBLIC  HEALTH  AND  SAFETY \nINSPECTIONAL  OCCUPATIONAL  GROUP   [225] \n \nR 8.26.2015 \nPage 1 of 5 \n \n \n \nPUBLIC  HEALTH  SANITARIAN \n \n \nGeneral Statement of Duties and Responsibilities \n \nThis class of positions encompasses training for and performing professional \nresponsibilities involving inspections to assure compliance with pertinent laws, rules \nand regulations governing food and general environmental sanitation, safety and health. \nThere are two assignment levels within this class of positions.  All personnel perform \nrelated work.  The following are typical assignments within this class of positions. \n \n \nAssignment Level I \n \nUnder close supervision, is trained in and performs beginning level professional work in \npublic health inspection and environmental sanitation such as the following: \n \nExamples of Typical Tasks \n \nMakes periodic inspections of food processing and manufacturing establishments, \nwarehouses, and wholesale and retail food establishments to ensure a pure food supply \nand to enforce pertinent laws, rules and regulations. \n \nInspects business establishments, multiple dwellings, stores, schools, NYC correctional \nfacilities, institutions, Fulton Fish Market, day camps, day care facilities, recreational and \nother areas for environmental hazards, defective plumbing, inadequate water supply, \noverflowing cesspools, condition of sewers, condition of gas heating equipment, animals \nnot properly controlled or housed, lead poisoning danger, window guards, insect or \nrodent infestation, noxious odors, or other unsanitary or hazardous conditions. \n \n"
+          },
+          {
+            "role": "nyc_title_qualification_alternatives",
+            "sourceKey": "ny:dcas:31215:2015",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/31215.pdf",
+            "documentSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "pageSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.103Z",
+            "page": 5,
+            "contentSha256": "ac2f03e97f668cf8ccf4cc2e65882c335579a04aa40d18b730f7180801f02a45",
+            "start": 177,
+            "end": 1038,
+            "text": "Qualification Requirements \n \n1. \nA baccalaureate degree from an accredited college, including or supplemented by  \n30 semester credits in the physical and/or biological sciences, i.e., biology, botany, \nchemistry, geology, physics, physiology, and zoology; of which not more than 12 \ncredit hours may be in the applied sciences, i.e., environmental technology, \nsanitation technology, medical technology, public health, infection control or food \nservice; or \n \n2. \nAn associate degree from an accredited college, with 15 semester credits in the \nphysical and/or biological sciences, of which not more than 6 credit hours may be \nin the applied sciences, and five years of experience as a public health technician \nassisting sanitarians and engineers in carrying out the various elements of \nprevention and control programs affecting the public's health. \n \n \n"
+          },
+          {
+            "role": "distinct_promotion_title_and_training",
+            "sourceKey": "ny:dcas:31215:2015",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/31215.pdf",
+            "documentSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "pageSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.103Z",
+            "page": 5,
+            "contentSha256": "ac2f03e97f668cf8ccf4cc2e65882c335579a04aa40d18b730f7180801f02a45",
+            "start": 1038,
+            "end": 1777,
+            "text": "Direct Lines of Promotion \n \nFrom: \nNone \nTo: \n# Associate Public Health \n  Sanitarian (31220) \n     \n# \nTo be eligible for appointment to the title of Associate Public Health Sanitarian, \ncandidates must have at least two years of experience as a public health \nsanitarian, as required by the Compilation of the Rules and Regulations of the \nState of New York (NYCRR) – Title 10 (Health) (Section 11.112). \n \nSpecial Note \n \nAt the end of one year of satisfactory service in Assignment Level I, and completion of \nany training required under the Compilation of the Rules and Regulations of the State of \nNew York (NYCRR) – Title 10 (Health), incumbents will be assigned to Assignment \nLevel II subject to a one year probationary period. \n"
+          },
+          {
+            "role": "dated_exam_baccalaureate_alternative",
+            "sourceKey": "ny:dcas:exam:5142",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+            "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "pageSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.291Z",
+            "page": 1,
+            "contentSha256": "7e69082464d4a08e047d4b539f5f3544a469ef84d2d1d4723683e31cebba83ed",
+            "start": 3249,
+            "end": 3706,
+            "text": "EDUCATION AND EXPERIENCE REQUIREMENTS: \n1. A baccalaureate degree from an accredited college or university, with 30 semester credits in the physical\nand/or biological sciences, i.e., biology, botany, chemistry, geology, physics, physiology, and zoology; of\nwhich not more than 12 semester credits may be in the applied sciences, i.e., environmental technology,\nsanitation technology, medical technology, public health, infection control or food science; or\n"
+          },
+          {
+            "role": "dated_exam_technician_alternative",
+            "sourceKey": "ny:dcas:exam:5142",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+            "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "pageSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.291Z",
+            "page": 2,
+            "contentSha256": "cd31e5dca77abd92093f649fa15e713bd2f0e81afc43eb120c282a6aaf540046",
+            "start": 0,
+            "end": 554,
+            "text": "2. An associate degree from an accredited college or university, with 15 semester credits in the physical\nand/or biological sciences, of which not more than 6 semester credits may be in the applied\nsciences,  and five  years  of  satisfactory, full-time  experience  as  a  public  health  technician  assisting\nsanitarians and engineers in carrying out the various elements of prevention and control programs affecting\nthe public’s health and satisfactory completion of a public health training course approved by the New York\nState Health Department. \n"
+          },
+          {
+            "role": "exam_specific_cutoffs_not_commencement",
+            "sourceKey": "ny:dcas:exam:5142",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+            "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "pageSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.291Z",
+            "page": 2,
+            "contentSha256": "cd31e5dca77abd92093f649fa15e713bd2f0e81afc43eb120c282a6aaf540046",
+            "start": 1015,
+            "end": 1177,
+            "text": "The education requirement must be met by January 31, 2025. The experience requirement must be\nmet by the last day of the Application Period (September 24, 2024).\n"
+          },
+          {
+            "role": "exam_title_identity",
+            "sourceKey": "ny:dcas:exam:5142",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+            "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "pageSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.291Z",
+            "page": 6,
+            "contentSha256": "562c132843fd510fc785a448000a78df471e7d92ce2b168a5d270f4935566bb4",
+            "start": 5456,
+            "end": 5646,
+            "text": "Title Code No. 31215; Public Health and Safety Inspectional Occupational Group.\nFor information about other exams, and your exam or list status, call 212-669-1357. \nInternet: nyc.gov/dcas\n \n"
+          }
+        ],
+        "titleScope": "DCAS title 31215 is Public Health Sanitarian, with two assignment levels. The 2015 specification and exam 5142 are city employment/title evidence, not a new Penal Law definition or proof that any inspector has the statutory role. Associate Public Health Sanitarian 31220 is a separate promotion title; a shared occupational group is not automatic offense coverage.",
+        "qualificationSummary": "The 2015 title specification lists a baccalaureate route with 30 physical/biological-science semester credits, at most 12 applied-science credits, or an associate-degree route with 15 physical/biological-science credits, at most 6 applied credits, plus five years as the specified public-health technician. Its training/promotion notes remain separate. Exam 5142 adds satisfactory completion of a State Health Department-approved public-health training course to its associate-degree/technician route; that dated exam requirement is not silently deleted or generalized to every appointment date.",
+        "dutyAndIntent": "Subdivision (3) still requires intent to prevent performance of a lawful duty and resulting physical injury. Neither title credentials nor the listed illustrative tasks prove the lawful duty or obstruction intent, and no separate intent-to-injure element is added.",
+        "remainingRequirements": [
+          "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
+          "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
+          "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
+          "Complete source/API, instruction/judicial, language and product review."
+        ]
+      }
+    },
+    {
+      "id": "ny-pen-120-05-11-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(11)",
+      "scope": "11",
+      "status": "official_title_research_supplied_regulatory_application_pending",
+      "publicationReady": false,
+      "qualification": {
+        "status": "official_title_evidence_supplied_operative_regulatory_application_still_held",
+        "publicationReady": false,
+        "identity": {
+          "id": "ny-pen-120-05-11-public-health-sanitarian",
+          "section": "120.05",
+          "subdivision": "(11)",
+          "workerRole": "public-health-sanitarian"
+        },
+        "statutoryEvidence": [
+          {
+            "role": "held_conduct",
+            "sourceKey": "ny:PEN:120.05",
+            "contentSha256": "b3f3fd7c19157b42aa4782aa536a8142438ffe1907141109fec621659dac18f4",
+            "start": 6604,
+            "end": 10807,
+            "text": "11. With intent to cause physical injury to a train operator, ticket\ninspector, conductor, signalperson, bus operator, station agent, station\ncleaner, terminal cleaner, station customer assistant, traffic checker;\nperson whose official duties include the sale or collection of tickets,\npasses, vouchers, or other revenue payment media for use on a train,\nbus, or ferry the collection or handling of revenues therefrom; a person\nwhose official duties include the maintenance, repair, inspection,\ntroubleshooting, testing or cleaning of buses or ferries, a transit\nsignal system, elevated or underground subway tracks, transit station\nstructure, including fare equipment, escalators, elevators and other\nequipment necessary to passenger service, commuter rail tracks or\nstations, train yard, revenue train in passenger service, a ferry\nstation, or a train or bus station or terminal; or a supervisor of such\npersonnel, employed by any transit or commuter rail agency, authority or\ncompany, public or private, whose operation is authorized by New York\nstate or any of its political subdivisions, a city marshal, a school\ncrossing guard appointed pursuant to section two hundred eight-a of the\ngeneral municipal law, a traffic enforcement officer, traffic\nenforcement agent, prosecutor as defined in subdivision thirty-one of\nsection 1.20 of the criminal procedure law, sanitation enforcement\nagent, New York city sanitation worker, public health sanitarian, New\nYork city public health sanitarian, registered nurse, licensed practical\nnurse, emergency medical service paramedic, or emergency medical service\ntechnician, he or she causes physical injury to such train operator,\nticket inspector, conductor, signalperson, bus operator, station agent,\nstation cleaner, terminal cleaner, station customer assistant, traffic\nchecker; person whose official duties include the sale or collection of\ntickets, passes, vouchers or other revenue payment media for use on a\ntrain, bus, or ferry or the collection or handling of revenues\ntherefrom; a person whose official duties include the maintenance,\nrepair, inspection, troubleshooting, testing or cleaning of buses or\nferries, a transit signal system, elevated or underground subway tracks,\ntransit station structure, including fare equipment, escalators,\nelevators and other equipment necessary to passenger service, commuter\nrail tracks or stations, train yard, revenue train in passenger service,\na ferry station, or a train or bus station or terminal; or a supervisor\nof such personnel, city marshal, school crossing guard appointed\npursuant to section two hundred eight-a of the general municipal law,\ntraffic enforcement officer, traffic enforcement agent, prosecutor as\ndefined in subdivision thirty-one of section 1.20 of the criminal\nprocedure law, registered nurse, licensed practical nurse, public health\nsanitarian, New York city public health sanitarian, sanitation\nenforcement agent, New York city sanitation worker, emergency medical\nservice paramedic, or emergency medical service technician, while such\nemployee is performing an assigned duty on, or directly related to, the\noperation of a train or bus, cleaning of a train or bus station or\nterminal, assisting customers, checking traffic, the sale or collection\nof tickets, passes, vouchers, or other revenue media for use on a train,\nbus, or ferry or maintenance or cleaning of a train, a bus, a ferry, or\nbus station or terminal, signal system, elevated or underground subway\ntracks, transit station structure, including fare equipment, escalators,\nelevators and other equipment necessary to passenger service, commuter\nrail tracks or stations, train yard or revenue train in passenger\nservice, a ferry station, or such city marshal, school crossing guard,\ntraffic enforcement officer, traffic enforcement agent, prosecutor as\ndefined in subdivision thirty-one of section 1.20 of the criminal\nprocedure law, registered nurse, licensed practical nurse, public health\nsanitarian, New York city public health sanitarian, sanitation\nenforcement agent, New York city sanitation worker, emergency medical\nservice paramedic, or emergency medical service technician is performing\nan assigned duty; or"
+          },
+          {
+            "role": "exact_role_label",
+            "sourceKey": "ny:PEN:120.05",
+            "contentSha256": "b3f3fd7c19157b42aa4782aa536a8142438ffe1907141109fec621659dac18f4",
+            "start": 8033,
+            "end": 8057,
+            "text": "public health sanitarian"
+          }
+        ],
+        "offenseChronology": {
+          "sourceKey": "ny:enactment:2015:472",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2015/2015-s3343",
+          "contentSha256": "616e4c2580371211f87fef0022243952c06522e56c4266fcb8d7762722d9de3c",
+          "effectiveDate": "2016-11-01",
+          "meaning": "Initial addition of these role labels by chapter 472. Civil-service revision dates and examination deadlines do not change this offense commencement or resolve later historical application."
+        },
+        "titleEvidence": [
+          {
+            "role": "state_classification_title_and_role",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 1,
+            "contentSha256": "98ae52653ba844b98272d0c09cc21587eea646026e3ee46c531ab397cdcfa40b",
+            "start": 0,
+            "end": 2140,
+            "text": " \n \n \n- 1 - \n \nNew York State Department of Civil Service \nDIVISION OF CLASSIFICATION & COMPENSATION \n \nClassification Standard \n \nOcc. Code 4412200 \n \nPublic Health Sanitarian, Grade 14      4412200 \nSenior Sanitarian, Grade 18      4410300 \nPrincipal Sanitarian, Grade 23      4410500 \nChief Sanitarian, Grade 27      4410700 \n \n \nBrief Description of Class Series  \n \n \nSanitarians enforce the provisions of Public Health Law (PHL); New York Codes, \nRules, and Regulations (NYCRR); and other State and federal laws, rules, and \nregulations relating to community environmental health, sanitation, safety, and \nhealthcare facilities. Incumbents conduct on-site inspections and surveys to evaluate \nenvironmental health conditions and/or regulatory and code compliance to improve the \nhealth, safety, and wellbeing of individuals and the public; and to provide technical \nassistance to local health departments/units (LHU), healthcare facilities, and other \norganizations. \n \nSanitarians are primarily classified in regional and Central Office settings within \nthe Department of Health’s (DOH) Office of Public Health (OPH), and Office of Primary \nCare and Health Systems Management (OPCHSM).  \n \n \nDistinguishing Characteristics \n \n \nPublic Health Sanitarian: entry level; under the supervision of a higher-level \nSanitarian, performs routine environmental inspection and survey functions.  \n \n \nSenior Sanitarian: full performance level; independently performs inspection \nand/or survey duties requiring in-depth knowledge of laws, rules, and regulations; and \nmay supervise Public Health Sanitarians, Sanitarian Trainees, and other staff. \n \nPrincipal Sanitarian: supervisory level; supervises Senior Sanitarians and other \nprofessional staff; and plans, directs, and reviews work. \n \nChief Sanitarian: section head; classified in the Bureau of Community \nEnvironmental Health & Food Protection; directs community environmental health, \nsanitation, and safety programs; develops, implements, and evaluates programs \npolicies, procedures, and priorities; and supervises Principal Sanitarians, and other \nprofessional and clerical staff. \n"
+          },
+          {
+            "role": "state_entry_qualifications_as_written",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 5,
+            "contentSha256": "83195653f561e4e564addb7cb2cf27168c06e1cf5fc096ab737d06d8e0f96ac5",
+            "start": 42,
+            "end": 430,
+            "text": "Public Health Sanitarian \n \nOpen Competitive: bachelor’s degree including or supplemented by 30 qualifying* \nsemester credit hours and either: satisfactory completion of a one-year traineeship or \none year of experience in environmental health protection**. A master’s degree \nincluding or supplemented by 30 qualifying* semester credit hours substitutes for one \nyear of experience.  \n \n"
+          },
+          {
+            "role": "state_qualifying_credit_and_experience_definitions",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 5,
+            "contentSha256": "83195653f561e4e564addb7cb2cf27168c06e1cf5fc096ab737d06d8e0f96ac5",
+            "start": 712,
+            "end": 2165,
+            "text": "*Qualifying semester credit hours include: animal science, biochemical engineering, \nbiochemistry, biological sciences, biology, biophysics, chemical engineering, chemical \nscience, chemistry, civil engineering technology, conservation biology, earth science, \necohydrology, electrical engineering, electrical science, engineering science, \nengineering technology, environmental biology, environmental engineering, \nenvironmental health, environmental science, environmental studies, geochemistry, \ngeology, health physics, health science, industrial hygiene, mechanical engineering, \nmedical science, medical technology, microbiology, natural sciences, nursing, \noccupational health, physical science, physics, pre-med, structural engineering, \ntoxicology, water resources engineering, water resource management, water resources, \noccupation health and safety, Fire Science, Emergency management \n \n**Experience in environmental health protection is defined as conducting inspections to \ndetermine compliance with federal, state, or local environmental laws, regulations, and \nestablished public health standards; or experience in the identification and notification of \npublic health environmental hazards and the development of methods to eliminate or \ncontrol such hazards and/or the spread of disease and other environmental factors \nimpacting the heath of individuals and/or the public, such as in hospitals and long term \ncare facilities. \n \n \n \n"
+          },
+          {
+            "role": "state_standard_scope_caution",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 5,
+            "contentSha256": "83195653f561e4e564addb7cb2cf27168c06e1cf5fc096ab737d06d8e0f96ac5",
+            "start": 2165,
+            "end": 2441,
+            "text": "Note: Classification Standards illustrate the nature, extent and scope of duties and \nresponsibilities of the classes they describe.  Standards cannot and do not include all of the \nwork that might be appropriately performed by a class.  The minimum qualifications above are \n"
+          },
+          {
+            "role": "state_standard_date_and_currentness_caution",
+            "sourceKey": "ny:civil-service:4412200:2023",
+            "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+            "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "pageSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.938Z",
+            "page": 6,
+            "contentSha256": "0b4c0f8ca5bfd386be3a516f52c05fbca3969a5278fb69b93346879f69e71a10",
+            "start": 0,
+            "end": 286,
+            "text": " \n \n \n- 6 - \n \nthose which were required for appointment at the time the Classification Standard was written.  \nPlease contact the Division of Staffing Services for current information on minimum qualification \nrequirements for appointment or examination. \n \n \n \nDate: 7/2023 \n \n \nLJC \n"
+          }
+        ],
+        "titleScope": "State Civil Service occupation 4412200 identifies Public Health Sanitarian and distinguishes Senior, Principal and Chief Sanitarians. The July 2023 standard describes state positions and qualifications as written. It does not substitute for the State Sanitary Code, establish local-government qualifications or prove that any employee occupies the statutory role.",
+        "qualificationSummary": "The July 2023 state standard lists a bachelor’s degree with 30 qualifying semester credits plus either a satisfactory one-year traineeship or one year of specified environmental-health-protection experience. A master’s degree with the qualifying credits substitutes for one year of experience. Its own qualifying-course and experience definitions apply to that standard; it does not import NYC credit caps or supply 10 NYCRR 11.110/.111.",
+        "dutyAndIntent": "Subdivision (11) still requires intent to cause physical injury, resulting injury and performance of an assigned duty. Title credentials do not prove those elements. Subdivision (3)’s distinct intent-to-prevent-lawful-duty requirement is not imported.",
+        "remainingRequirements": [
+          "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
+          "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
+          "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
+          "Complete source/API, instruction/judicial, language and product review."
+        ]
+      }
+    },
+    {
+      "id": "ny-pen-120-05-11-nyc-public-health-sanitarian",
+      "section": "120.05",
+      "subdivision": "(11)",
+      "scope": "11",
+      "status": "official_title_research_supplied_regulatory_application_pending",
+      "publicationReady": false,
+      "qualification": {
+        "status": "official_title_evidence_supplied_operative_regulatory_application_still_held",
+        "publicationReady": false,
+        "identity": {
+          "id": "ny-pen-120-05-11-nyc-public-health-sanitarian",
+          "section": "120.05",
+          "subdivision": "(11)",
+          "workerRole": "nyc-public-health-sanitarian"
+        },
+        "statutoryEvidence": [
+          {
+            "role": "held_conduct",
+            "sourceKey": "ny:PEN:120.05",
+            "contentSha256": "b3f3fd7c19157b42aa4782aa536a8142438ffe1907141109fec621659dac18f4",
+            "start": 6604,
+            "end": 10807,
+            "text": "11. With intent to cause physical injury to a train operator, ticket\ninspector, conductor, signalperson, bus operator, station agent, station\ncleaner, terminal cleaner, station customer assistant, traffic checker;\nperson whose official duties include the sale or collection of tickets,\npasses, vouchers, or other revenue payment media for use on a train,\nbus, or ferry the collection or handling of revenues therefrom; a person\nwhose official duties include the maintenance, repair, inspection,\ntroubleshooting, testing or cleaning of buses or ferries, a transit\nsignal system, elevated or underground subway tracks, transit station\nstructure, including fare equipment, escalators, elevators and other\nequipment necessary to passenger service, commuter rail tracks or\nstations, train yard, revenue train in passenger service, a ferry\nstation, or a train or bus station or terminal; or a supervisor of such\npersonnel, employed by any transit or commuter rail agency, authority or\ncompany, public or private, whose operation is authorized by New York\nstate or any of its political subdivisions, a city marshal, a school\ncrossing guard appointed pursuant to section two hundred eight-a of the\ngeneral municipal law, a traffic enforcement officer, traffic\nenforcement agent, prosecutor as defined in subdivision thirty-one of\nsection 1.20 of the criminal procedure law, sanitation enforcement\nagent, New York city sanitation worker, public health sanitarian, New\nYork city public health sanitarian, registered nurse, licensed practical\nnurse, emergency medical service paramedic, or emergency medical service\ntechnician, he or she causes physical injury to such train operator,\nticket inspector, conductor, signalperson, bus operator, station agent,\nstation cleaner, terminal cleaner, station customer assistant, traffic\nchecker; person whose official duties include the sale or collection of\ntickets, passes, vouchers or other revenue payment media for use on a\ntrain, bus, or ferry or the collection or handling of revenues\ntherefrom; a person whose official duties include the maintenance,\nrepair, inspection, troubleshooting, testing or cleaning of buses or\nferries, a transit signal system, elevated or underground subway tracks,\ntransit station structure, including fare equipment, escalators,\nelevators and other equipment necessary to passenger service, commuter\nrail tracks or stations, train yard, revenue train in passenger service,\na ferry station, or a train or bus station or terminal; or a supervisor\nof such personnel, city marshal, school crossing guard appointed\npursuant to section two hundred eight-a of the general municipal law,\ntraffic enforcement officer, traffic enforcement agent, prosecutor as\ndefined in subdivision thirty-one of section 1.20 of the criminal\nprocedure law, registered nurse, licensed practical nurse, public health\nsanitarian, New York city public health sanitarian, sanitation\nenforcement agent, New York city sanitation worker, emergency medical\nservice paramedic, or emergency medical service technician, while such\nemployee is performing an assigned duty on, or directly related to, the\noperation of a train or bus, cleaning of a train or bus station or\nterminal, assisting customers, checking traffic, the sale or collection\nof tickets, passes, vouchers, or other revenue media for use on a train,\nbus, or ferry or maintenance or cleaning of a train, a bus, a ferry, or\nbus station or terminal, signal system, elevated or underground subway\ntracks, transit station structure, including fare equipment, escalators,\nelevators and other equipment necessary to passenger service, commuter\nrail tracks or stations, train yard or revenue train in passenger\nservice, a ferry station, or such city marshal, school crossing guard,\ntraffic enforcement officer, traffic enforcement agent, prosecutor as\ndefined in subdivision thirty-one of section 1.20 of the criminal\nprocedure law, registered nurse, licensed practical nurse, public health\nsanitarian, New York city public health sanitarian, sanitation\nenforcement agent, New York city sanitation worker, emergency medical\nservice paramedic, or emergency medical service technician is performing\nan assigned duty; or"
+          },
+          {
+            "role": "exact_role_label",
+            "sourceKey": "ny:PEN:120.05",
+            "contentSha256": "b3f3fd7c19157b42aa4782aa536a8142438ffe1907141109fec621659dac18f4",
+            "start": 8059,
+            "end": 8097,
+            "text": "New\nYork city public health sanitarian"
+          }
+        ],
+        "offenseChronology": {
+          "sourceKey": "ny:enactment:2015:472",
+          "sourceUrl": "https://www.nysenate.gov/legislation/bills/2015/2015-s3343",
+          "contentSha256": "616e4c2580371211f87fef0022243952c06522e56c4266fcb8d7762722d9de3c",
+          "effectiveDate": "2016-11-01",
+          "meaning": "Initial addition of these role labels by chapter 472. Civil-service revision dates and examination deadlines do not change this offense commencement or resolve later historical application."
+        },
+        "titleEvidence": [
+          {
+            "role": "nyc_title_and_duties",
+            "sourceKey": "ny:dcas:31215:2015",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/31215.pdf",
+            "documentSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "pageSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.103Z",
+            "page": 1,
+            "contentSha256": "0e2ce522fe8cff3b8b2f91f2fc8288cf9b0621c9a452fc5103dec84826ed5824",
+            "start": 0,
+            "end": 1622,
+            "text": "C - XI \nCODE  NO.   31215 \nPUBLIC  HEALTH  AND  SAFETY \nINSPECTIONAL  OCCUPATIONAL  GROUP   [225] \n \nR 8.26.2015 \nPage 1 of 5 \n \n \n \nPUBLIC  HEALTH  SANITARIAN \n \n \nGeneral Statement of Duties and Responsibilities \n \nThis class of positions encompasses training for and performing professional \nresponsibilities involving inspections to assure compliance with pertinent laws, rules \nand regulations governing food and general environmental sanitation, safety and health. \nThere are two assignment levels within this class of positions.  All personnel perform \nrelated work.  The following are typical assignments within this class of positions. \n \n \nAssignment Level I \n \nUnder close supervision, is trained in and performs beginning level professional work in \npublic health inspection and environmental sanitation such as the following: \n \nExamples of Typical Tasks \n \nMakes periodic inspections of food processing and manufacturing establishments, \nwarehouses, and wholesale and retail food establishments to ensure a pure food supply \nand to enforce pertinent laws, rules and regulations. \n \nInspects business establishments, multiple dwellings, stores, schools, NYC correctional \nfacilities, institutions, Fulton Fish Market, day camps, day care facilities, recreational and \nother areas for environmental hazards, defective plumbing, inadequate water supply, \noverflowing cesspools, condition of sewers, condition of gas heating equipment, animals \nnot properly controlled or housed, lead poisoning danger, window guards, insect or \nrodent infestation, noxious odors, or other unsanitary or hazardous conditions. \n \n"
+          },
+          {
+            "role": "nyc_title_qualification_alternatives",
+            "sourceKey": "ny:dcas:31215:2015",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/31215.pdf",
+            "documentSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "pageSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.103Z",
+            "page": 5,
+            "contentSha256": "ac2f03e97f668cf8ccf4cc2e65882c335579a04aa40d18b730f7180801f02a45",
+            "start": 177,
+            "end": 1038,
+            "text": "Qualification Requirements \n \n1. \nA baccalaureate degree from an accredited college, including or supplemented by  \n30 semester credits in the physical and/or biological sciences, i.e., biology, botany, \nchemistry, geology, physics, physiology, and zoology; of which not more than 12 \ncredit hours may be in the applied sciences, i.e., environmental technology, \nsanitation technology, medical technology, public health, infection control or food \nservice; or \n \n2. \nAn associate degree from an accredited college, with 15 semester credits in the \nphysical and/or biological sciences, of which not more than 6 credit hours may be \nin the applied sciences, and five years of experience as a public health technician \nassisting sanitarians and engineers in carrying out the various elements of \nprevention and control programs affecting the public's health. \n \n \n"
+          },
+          {
+            "role": "distinct_promotion_title_and_training",
+            "sourceKey": "ny:dcas:31215:2015",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/31215.pdf",
+            "documentSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "pageSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.103Z",
+            "page": 5,
+            "contentSha256": "ac2f03e97f668cf8ccf4cc2e65882c335579a04aa40d18b730f7180801f02a45",
+            "start": 1038,
+            "end": 1777,
+            "text": "Direct Lines of Promotion \n \nFrom: \nNone \nTo: \n# Associate Public Health \n  Sanitarian (31220) \n     \n# \nTo be eligible for appointment to the title of Associate Public Health Sanitarian, \ncandidates must have at least two years of experience as a public health \nsanitarian, as required by the Compilation of the Rules and Regulations of the \nState of New York (NYCRR) – Title 10 (Health) (Section 11.112). \n \nSpecial Note \n \nAt the end of one year of satisfactory service in Assignment Level I, and completion of \nany training required under the Compilation of the Rules and Regulations of the State of \nNew York (NYCRR) – Title 10 (Health), incumbents will be assigned to Assignment \nLevel II subject to a one year probationary period. \n"
+          },
+          {
+            "role": "dated_exam_baccalaureate_alternative",
+            "sourceKey": "ny:dcas:exam:5142",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+            "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "pageSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.291Z",
+            "page": 1,
+            "contentSha256": "7e69082464d4a08e047d4b539f5f3544a469ef84d2d1d4723683e31cebba83ed",
+            "start": 3249,
+            "end": 3706,
+            "text": "EDUCATION AND EXPERIENCE REQUIREMENTS: \n1. A baccalaureate degree from an accredited college or university, with 30 semester credits in the physical\nand/or biological sciences, i.e., biology, botany, chemistry, geology, physics, physiology, and zoology; of\nwhich not more than 12 semester credits may be in the applied sciences, i.e., environmental technology,\nsanitation technology, medical technology, public health, infection control or food science; or\n"
+          },
+          {
+            "role": "dated_exam_technician_alternative",
+            "sourceKey": "ny:dcas:exam:5142",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+            "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "pageSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.291Z",
+            "page": 2,
+            "contentSha256": "cd31e5dca77abd92093f649fa15e713bd2f0e81afc43eb120c282a6aaf540046",
+            "start": 0,
+            "end": 554,
+            "text": "2. An associate degree from an accredited college or university, with 15 semester credits in the physical\nand/or biological sciences, of which not more than 6 semester credits may be in the applied\nsciences,  and five  years  of  satisfactory, full-time  experience  as  a  public  health  technician  assisting\nsanitarians and engineers in carrying out the various elements of prevention and control programs affecting\nthe public’s health and satisfactory completion of a public health training course approved by the New York\nState Health Department. \n"
+          },
+          {
+            "role": "exam_specific_cutoffs_not_commencement",
+            "sourceKey": "ny:dcas:exam:5142",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+            "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "pageSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.291Z",
+            "page": 2,
+            "contentSha256": "cd31e5dca77abd92093f649fa15e713bd2f0e81afc43eb120c282a6aaf540046",
+            "start": 1015,
+            "end": 1177,
+            "text": "The education requirement must be met by January 31, 2025. The experience requirement must be\nmet by the last day of the Application Period (September 24, 2024).\n"
+          },
+          {
+            "role": "exam_title_identity",
+            "sourceKey": "ny:dcas:exam:5142",
+            "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+            "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "pageSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+            "rawDocumentRetained": true,
+            "retrievedAt": "2026-12-10T22:31:25.291Z",
+            "page": 6,
+            "contentSha256": "562c132843fd510fc785a448000a78df471e7d92ce2b168a5d270f4935566bb4",
+            "start": 5456,
+            "end": 5646,
+            "text": "Title Code No. 31215; Public Health and Safety Inspectional Occupational Group.\nFor information about other exams, and your exam or list status, call 212-669-1357. \nInternet: nyc.gov/dcas\n \n"
+          }
+        ],
+        "titleScope": "DCAS title 31215 is Public Health Sanitarian, with two assignment levels. The 2015 specification and exam 5142 are city employment/title evidence, not a new Penal Law definition or proof that any inspector has the statutory role. Associate Public Health Sanitarian 31220 is a separate promotion title; a shared occupational group is not automatic offense coverage.",
+        "qualificationSummary": "The 2015 title specification lists a baccalaureate route with 30 physical/biological-science semester credits, at most 12 applied-science credits, or an associate-degree route with 15 physical/biological-science credits, at most 6 applied credits, plus five years as the specified public-health technician. Its training/promotion notes remain separate. Exam 5142 adds satisfactory completion of a State Health Department-approved public-health training course to its associate-degree/technician route; that dated exam requirement is not silently deleted or generalized to every appointment date.",
+        "dutyAndIntent": "Subdivision (11) still requires intent to cause physical injury, resulting injury and performance of an assigned duty. Title credentials do not prove those elements. Subdivision (3)’s distinct intent-to-prevent-lawful-duty requirement is not imported.",
+        "remainingRequirements": [
+          "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
+          "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
+          "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
+          "Complete source/API, instruction/judicial, language and product review."
+        ]
+      }
+    }
+  ],
+  "remainingRequirements": [
+    "Operative authoritative state sanitary-code rules and applicable historical versions remain unacquired.",
+    "City/state employment documents support title context only; their dates are not offense commencement or proof of present regulatory requirements.",
+    "Official API comparison, judicial/instruction application, translations and runtime integration remain required."
+  ],
+  "scope": "Four existing sanitarian applications; no new identities, no substitute sanitation-worker or generic-inspector classification, no publication/receipt/monitor authority."
+}

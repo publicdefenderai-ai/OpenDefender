@@ -39,7 +39,7 @@ describe('NY civic-worker applications',()=>{
   for(const field of ['roleQualification','summary','instruction','bindings']){const p=build();delete p.records[1][field];expect(()=>validate(p)).toThrow('candidate changed');}
  });
  it('adds one exact GMU identity while preserving all prior holds and partial follow-ups',async()=>{
-  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:132,publicationReady:0});
+  const {inventory:i}=await loadResearch();expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,publicationReady:0});
   for(const scope of ['3','11']){const h=i.holds.find((h:any)=>h.id===`ny-pen-120-05-${scope}-held`);expect(h.researchFollowups.find((f:any)=>f.status.startsWith('partial_civic')).replacementCandidateIds).toHaveLength(5);expect(h.researchFollowups.find((f:any)=>f.status.startsWith('partial_medical'))).toBeDefined();}
   expect(i.holds.find((h:any)=>h.id==='ny-pen-120-05-11-held').researchFollowups.find((f:any)=>f.status.startsWith('partial_transit')).replacementCandidateIds).toHaveLength(14);
   for(const r of build().records){expect(r.publicationStatus).toMatch(/^blocked/);expect(r.translationDisposition.es).toBe('untranslated');}

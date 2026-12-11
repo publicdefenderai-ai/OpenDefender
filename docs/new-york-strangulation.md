@@ -45,3 +45,11 @@ npx vitest run tests/new-york-strangulation.test.ts tests/new-york-qualified-rea
 ```
 
 Preparation started December 8, 2026 Pacific. Checks and review-head details are recorded in the PR handoff. The existing source monitor discovers the new statutory identities and auxiliary authorities with affected-record associations; it does not authorize activation or receipt renewal.
+
+## Retained opinion capture correction
+
+Carte and Chiddick now retain fresh official-page browser DOM captures and separately captured visible text. Exact bounded extraction agrees across both artifacts, with capture times, hashes and publisher editions retained. These artifacts are browser serializations, not raw HTTP responses or PDFs. The opinion text and judicial evidence spans have been regenerated from the captures instead of deleting annotations from the old reader output. Carte includes its footnotes. Publisher citations, punctuation and page markers remain intact.
+
+The correction changes no charge IDs, grades, statutory bindings, qualification wording, holds or publication status. It does not certify later judicial history or clear the separate API, instruction, language and product prerequisites. Tamper checks reject reader annotations, changed text, wrong identities, shifted boundaries and false raw-acquisition claims.
+
+Retained DOM captures are sanitized derivatives: non-opinion script/iframe nodes and analytics attributes are removed, and the original unsanitized DOM is not retained in this packet. The separately captured visible text and all five bounded opinion texts are unchanged. Capture hashes and bounds are regenerated for the sanitized bytes. Acquisition method, court, decision date and publisher edition are checked against the retained capture metadata and official-page labels; capture files disable Git text conversion so their hashes remain portable.

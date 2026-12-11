@@ -1,0 +1,26 @@
+{
+  "url": "https://www.nycourts.gov/reporter/3dseries/2025/2025_00904.htm",
+  "title": "People v Hernandez (2025 NY Slip Op 00904)",
+  "capturedAt": "2026-12-10T19:38:07.243Z",
+  "method": "Sanitized browser DOM serialization and visible text; not HTTP response bytes",
+  "identity": "2025 NY Slip Op 00904 [43 NY3d 591]",
+  "edition": "September 17, 2025",
+  "first": "A person convicted of a violent felony offense is a",
+  "last": "Accordingly, the order of the Appellate Division insofar as appealed from should be affirmed.",
+  "id": "hernandez",
+  "domSha256": "48cda0bb6592f4b64dd57557309f0ceffe3a4741e2cf66fcf900993a556bdae9",
+  "visibleTextSha256": "7728ec72cacc62f38410397b6bb565b2b846f2104cff8ce05dc1eb500e404234",
+  "court": "Court of Appeals",
+  "decisionDate": "2025-02-18",
+  "decisionDateText": "February 18, 2025",
+  "publisherEdition": "2025 NY Slip Op 00904 [43 NY3d 591]; publisher correction label September 17, 2025",
+  "sanitization": {
+    "removedNodes": "script and iframe",
+    "removedNodeCount": 1,
+    "removedAttributes": [
+      "data-cf-beacon"
+    ],
+    "originalDomRetained": false,
+    "opinionTextPreserved": true
+  }
+}
