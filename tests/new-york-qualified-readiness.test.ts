@@ -6,7 +6,7 @@ import {loadQualifications,attachQualifications} from '../scripts/data-review/ne
 describe('NY full-state qualification accounting',()=>{
  it('preserves full research scope, existing holds and all nonqualification prerequisites',async()=>{
   const {inventory:i}=await loadResearch();
-  expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,qualificationProfiles:8,publicationReady:0});
+  expect(i.counts).toMatchObject({packets:20,recordMappings:200,consequenceStatements:13,heldApplications:37,uniqueStatuteKeys:140,qualificationProfiles:9,publicationReady:0});
   expect(i.records.every((r:any)=>r.remainingRequirements.includes('API_source_comparison')&&r.readiness==='not_publication_ready')).toBe(true);
   expect(i.holds).toHaveLength(37);
   expect(i.registrationPrerequisite.researchStatements).toHaveLength(13);
@@ -19,7 +19,7 @@ describe('NY full-state qualification accounting',()=>{
   const trespass=q('ny-trespass-after-warning');expect(trespass).toHaveLength(9);
   expect([...new Set(trespass.map((r:any)=>r.subdivision))].sort()).toEqual(['(a)','(b)','(c)','(d)','(e)','(f)','(g)']);
   expect(trespass.filter((r:any)=>r.status==='camp_regulation_and_application_hold').map((r:any)=>r.scope)).toEqual(['overnight-camp-posted','day-camp-posted']);
-  expect(i.qualificationHolds.filter((h:any)=>h.profile!=='new-york-predicate-procedures').map((h:any)=>h.scope).sort()).toEqual(['140.10(g)','day-camp-posted','overnight-camp-posted']);
+  expect(i.qualificationHolds.filter((h:any)=>!['new-york-predicate-procedures','new-york-sanitarian-qualifications'].includes(h.profile)).map((h:any)=>h.scope).sort()).toEqual(['140.10(g)','day-camp-posted','overnight-camp-posted']);
   expect(i.qualificationHolds.every((h:any)=>h.clearsHold===false)).toBe(true);
  });
  it('retains exact qualified copy and narrow chronology instead of generic research-complete flags',async()=>{
