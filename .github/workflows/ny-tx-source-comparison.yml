@@ -30,7 +30,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --include=dev --ignore-scripts --no-audit --no-fund
-      - run: npx vitest run tests/ny-tx-source-monitor.test.ts
+      - run: npx vitest run tests/ny-tx-source-monitor.test.ts tests/ny-bill-source-monitor.test.ts tests/ny-bill-real-pages.test.ts tests/ny-bill-evidence-boundaries.test.ts
       - uses: actions/cache/restore@v4
         with:
           path: .cache/ny-tx-source-comparison/state.json

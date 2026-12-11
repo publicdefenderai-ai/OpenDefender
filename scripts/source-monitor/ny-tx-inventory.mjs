@@ -5,28 +5,37 @@ import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {expandTexasManifest} from '../../server/data/texas-manifest-format.ts';
 import {loadResearch} from '../data-review/new-york-readiness/review.mjs';
+import {isSenateBillPage,isAssemblyBillPage,retainedBillBaseline,normalizeBillText} from './ny-bill-compare.mjs';
 import {parseAnchor} from '../data-review/new-york-scope-inventory/review.mjs';
 export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const hash = value => createHash('sha256').update(value).digest('hex');
 const read = file => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
 const unique = items => [...new Map(items.map(x => [JSON.stringify(x), x])).values()];
-export function walk(value, visit) {
+export function walk(value, visit, inheritedUrl) {
   if (!value || typeof value !== 'object') return;
-  if (!Array.isArray(value)) visit(value);
-  for (const child of Object.values(value)) walk(child, visit);
+  if (!Array.isArray(value)) visit(value,{inheritedUrl});
+  const ownUrl=value.sourceUrl??value.url;
+  for (const child of Object.values(value)) walk(child, visit,typeof ownUrl==='string'?ownUrl:inheritedUrl);
 }
 export function mergeSources(items) {
   const sources = new Map();
   for (const item of items) {
     const previous = sources.get(item.id);
     if (previous && ['state','kind','url','code','section'].some(k => previous[k] !== item[k])) throw Error('Conflicting source identity');
-    if (!previous) sources.set(item.id, {...item, versions: [], dependents: [], artifacts: [], rawHashes: []});
+    if (!previous) sources.set(item.id, {...item, versions: [], dependents: [], artifacts: [], rawHashes: [], billBaselines: [], billReferences: [], retainedErrors: []});
     const s = sources.get(item.id);
     if ((item.rawHashes ?? []).some(h => !/^[a-f0-9]{64}$/.test(h))) throw Error('Invalid retained raw-document hash');
     for (const v of item.versions ?? []) {
       if (typeof v.text !== 'string' || hash(v.text) !== v.sha256) throw Error('Retained source hash mismatch');
     }
-    for (const field of ['versions','dependents','artifacts','rawHashes']) s[field] = unique([...s[field], ...(item[field] ?? [])]);
+    for (const field of ['versions','dependents','artifacts','rawHashes','billBaselines','billReferences','retainedErrors']) s[field] = unique([...s[field], ...(item[field] ?? [])]);
+  }
+  // A bound excerpt carries its parent's hash, not the hash of the excerpt.
+  // Resolve it against the independently validated full baseline after collection.
+  for(const s of sources.values())for(const ref of s.billReferences){
+    if(!s.billBaselines.some(b=>b.sha256===ref.contentSha256&&normalizeBillText(b.text).includes(normalizeBillText(ref.text)))){
+      s.retainedErrors=unique([...s.retainedErrors,{artifact:ref.artifact,recordSha256:ref.recordSha256,code:'unresolved_retained_bill_reference'}]);
+    }
   }
   return [...sources.values()].sort((a,b) => a.id.localeCompare(b.id));
 }
@@ -37,6 +46,39 @@ function references(row, packet, id = row.candidateId ?? row.id ?? null) {
     binding: 'retained_reference', start: Number.isInteger(v.start) ? v.start : null, end: Number.isInteger(v.end) ? v.end : null,
   }}); });
   return found;
+}
+// Auxiliary evidence is independently quarantined. Canonical research replay remains
+// strict, while one malformed bill record cannot discard unrelated NY observations.
+export function newYorkAuxiliaryRecord(record,artifact,{inheritedUrl}={}){
+  const hasOwnUrl=Object.hasOwn(record,'sourceUrl')||Object.hasOwn(record,'url');
+  const billText=typeof record.text==='string'&&/^STATEOFNEWYORK/.test(record.text.trim().slice(0,90).replace(/\s+/g,''));
+  // Version objects inherit their enclosing record's identity. Unrelated nested
+  // objects do not become independent document sources merely through ancestry.
+  const url=hasOwnUrl?(record.sourceUrl??record.url):billText?inheritedUrl:undefined;
+  if(typeof url!=='string'||!/^https?:/.test(url)){
+    if(typeof record.text!=='string'||!/^STATEOFNEWYORK/.test(record.text.trim().slice(0,90).replace(/\s+/g,'')))return null;
+    const recordSha256=hash(JSON.stringify(record));
+    return {id:`NY:invalid-bill:${recordSha256}`,state:'NY',kind:'ny-bill',url:typeof url==='string'?url:null,artifacts:[artifact],billBaselines:[],rawHashes:[],dependents:[],
+      retainedErrors:[{artifact,recordSha256,code:'retained_auxiliary_evidence_invalid'}]};
+  }
+  if(url.includes('/legislation/laws/'))return null;
+  const item={id:`NY:document:${url}`,state:'NY',kind:'document',url,artifacts:[artifact],billBaselines:[],billReferences:[],rawHashes:[],retainedErrors:[],dependents:[]};
+  try{
+    const bill=isSenateBillPage(url)||isAssemblyBillPage(url);if(bill)item.kind='ny-bill';
+    const raw=record.rawDocumentRetained===false?null:record.pageSha256??null;
+    if(raw!==null&&!/^[a-f0-9]{64}$/.test(raw))throw Error('Invalid retained document hash');
+    const reference=bill&&!billText&&typeof record.section==='string'&&typeof record.text==='string'&&record.text.trim()&&record.contentSha256;
+    if(reference){
+      if(!/^[a-f0-9]{64}$/.test(record.contentSha256))throw Error('Invalid bill reference hash');
+      item.billReferences.push({artifact,recordSha256:hash(JSON.stringify(record)),contentSha256:record.contentSha256,text:record.text,section:record.section});
+    }
+    const baseline=bill&&!reference?retainedBillBaseline(hasOwnUrl?record:{...record,sourceUrl:url}):null;
+    if(baseline)item.billBaselines.push(baseline);if(raw)item.rawHashes.push(raw);
+  }catch{
+    item.rawHashes=[];item.billBaselines=[];
+    item.retainedErrors.push({artifact,recordSha256:hash(JSON.stringify(record)),code:'retained_auxiliary_evidence_invalid'});
+  }
+  return item;
 }
 export async function newYorkInventory() {
   // Reuse the full research replay and its deduplicated, conflict-preserving inventory.
@@ -52,7 +94,7 @@ export async function newYorkInventory() {
     const packetSources = [], refs = [], allRows = [], auxiliary = [];
     for (const file of files) {
       const artifact = `${directory}/${file}`, value = read(artifact);
-      walk(value, v => {
+      walk(value, (v,context) => {
         if (typeof v.sourceKey === 'string' && /^ny:[A-Z]+:[0-9]/.test(v.sourceKey) && typeof v.sourceUrl === 'string' && typeof v.text === 'string' && v.contentSha256 && v.start === undefined) {
           const [,code,section] = v.sourceKey.split(':');
           if (v.sourceUrl !== `https://www.nysenate.gov/legislation/laws/${code}/${section}`) throw Error('NY retained URL identity mismatch');
@@ -63,11 +105,8 @@ export async function newYorkInventory() {
           allRows.push({id:v.candidateId ?? v.id,packet:dir,scope:v.scope ?? v.subdivision ?? v.publisherSubdivision ?? null,role:'packet_dependency',binding:'conservative_packet_association'});
           refs.push(...references(v,dir));
         }
-        const url = v.sourceUrl ?? v.url;
-        if (typeof url === 'string' && /^https?:/.test(url) && !url.includes('/legislation/laws/')) {
-          auxiliary.push({id:`NY:document:${url}`,state:'NY',kind:'document',url,artifacts:[artifact],
-            rawHashes:v.rawDocumentRetained === false ? [] : v.pageSha256 ? [v.pageSha256] : [], dependents:[]});
-        }
+        const auxiliaryRecord=newYorkAuxiliaryRecord(v,artifact,context);
+        if(auxiliaryRecord)auxiliary.push(auxiliaryRecord);
       });
     }
     for (const s of packetSources) {

@@ -1,0 +1,25 @@
+[
+  {
+    "url": "https://regs.health.ny.gov/content/section-11110-public-health-sanitarian-definition",
+    "status": 403,
+    "retrievedAt": "2026-12-10T23:01:55.972371+00:00",
+    "sha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4",
+    "contentType": "text/html",
+    "bytes": 118,
+    "retention": "complete_response_body",
+    "file": "0.html",
+    "fixtureSha256": "58bf2215b395dcac74c009aa98701854e43cbe54a1cd3a95fee6a647ca9910d4"
+  },
+  {
+    "url": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140.10.pdf",
+    "status": 403,
+    "retrievedAt": "2026-12-10T23:01:56.376294+00:00",
+    "sha256": "48eda2d2ad4cf0f348368ce54ab4f4aa3804493b4114d50ebebcc44e2c2be475",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 5410,
+    "retention": "selected_title_and_challenge_script_path_in_synthetic_html_wrapper",
+    "omitted": "Original inline script, per-request query values and other response content are not retained.",
+    "file": "1.html",
+    "fixtureSha256": "ff7a309d041809ff2a2f77aaad0a1726aaead3ab5c7c2720f6d21eeb2c04507e"
+  }
+]
