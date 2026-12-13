@@ -15,7 +15,8 @@ for (const language of ['en', 'es', 'zh'] as const) for (const theme of ['light'
     for (const letterType of letterTypes) {
       await page.getByTestId(`letter-type-${letterType}`).click();
       await expect(page.getByTestId('letter-generate')).toBeDisabled();
-      await expect(page.locator('.letter-intake input,.letter-intake textarea')).toHaveCount(0);
+      await expect(page.locator('.letter-intake textarea')).toHaveCount(0);
+      await page.locator('#letter-request').selectOption('0');
       await page.locator('#letter-response').selectOption('written');
       await page.getByTestId('letter-generate').click();
       const expected = buildLetter({ letterType, language, answers: { response: 'written' } });
@@ -37,3 +38,27 @@ for (const language of ['en', 'es', 'zh'] as const) for (const theme of ['light'
     expect(submissions).toEqual([]);
   });
 }
+
+test('personal details stay local and reset between drafts', async ({ page }) => {
+  await page.goto('/letter-generator');
+  await page.getByTestId('letter-type-employer-court-dates').click();
+  const sent: string[] = [];
+  page.on('request', r => sent.push(r.url(), r.postData() ?? ''));
+  await page.locator('#letter-request').selectOption('0');
+  await page.locator('#letter-date').fill('2030-02-07');
+  await page.locator('#letter-request').selectOption('1');
+  await expect(page.locator('#letter-date')).toHaveCount(0);
+  await page.locator('#letter-request').selectOption('0');
+  await expect(page.locator('#letter-date')).toHaveValue('');
+  await page.locator('#letter-date').fill('2030-02-07');
+  await page.locator('#letter-recipient').fill('Jordan Example');
+  await page.locator('#letter-employer').fill('Fictional & Co.');
+  await page.locator('#letter-response').selectOption('written');
+  await page.getByTestId('letter-generate').click();
+  const draft = page.getByTestId('letter-draft');
+  for (const value of ['Jordan Example', 'Fictional & Co.', 'February 7, 2030']) await expect(draft).toContainText(value);
+  await page.getByTestId('letter-reset').click();
+  await page.getByTestId('letter-type-landlord-payment-plan').click();
+  await expect(page.locator('#letter-recipient')).toHaveValue('');
+  expect(sent.join(' ')).not.toMatch(/Jordan|Fictional|2030-02-07|generate-letter/);
+});

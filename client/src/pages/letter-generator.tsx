@@ -1,4 +1,4 @@
-import { buildLetter, letterCopy, letterTypes } from '@shared/neutral-letter-templates';
+import { buildLetter, letterCopy, letterTypes, type LetterType } from '@shared/neutral-letter-templates';
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { BrandShieldIcon } from "@/components/brand-logo";
@@ -20,36 +20,11 @@ import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
-type LetterType =
-  | "employer-court-dates"
-  | "employer-explain-absence"
-  | "employer-record-disclosure"
-  | "landlord-payment-plan"
-  | "landlord-situation-notice"
-  | "utility-hardship";
+type PageState = "select" | "intake" | "result";
+const fieldStyle = "w-full min-w-0 min-h-[44px] rounded-md border border-input bg-background px-3 py-2 text-sm";
+const hasDate = (type: LetterType, choice: string) =>
+  type === 'employer-explain-absence' || (type === 'employer-court-dates' && choice === '0');
 
-type FieldType = "select";
-
-/** Fixed choices assembled locally; no narrative or identifying input. */
-interface FieldDef {
-  key: string;
-  type: FieldType;
-  i18nKey: string;
-  optionCount?: number;
-  optional?: boolean;
-}
-
-interface LetterTypeDef {
-  id: LetterType;
-  i18nKey: string;
-  fields: FieldDef[];
-}
-
-type PageState = "select" | "intake" | "loading" | "result";
-
-// ── Letter type definitions (structural — text comes from i18n) ───────────────
-
-const LETTER_TYPES: LetterTypeDef[] = letterTypes.map((id, index) => ({ id, i18nKey: ['employerCourtDates', 'employerExplainAbsence', 'employerRecordDisclosure', 'landlordPaymentPlan', 'landlordSituationNotice', 'utilityHardship'][index], fields: [{ key: 'response', type: 'select', i18nKey: 'response', optionCount: 2 }] }));
 function useLetterCopy() {
   const { i18n } = useTranslation();
   return letterCopy[i18n.language.startsWith('es') ? 'es' : i18n.language.startsWith('zh') ? 'zh' : 'en'];
@@ -61,20 +36,20 @@ function TypeCard({
   def,
   onSelect,
 }: {
-  def: LetterTypeDef;
+  def: LetterType;
   onSelect: (id: LetterType) => void;
 }) {
   const { t } = useTranslation();
   const copy = useLetterCopy();
   return (
     <button
-      onClick={() => onSelect(def.id)}
+      onClick={() => onSelect(def)}
       className="letter-purpose"
-      data-testid={`letter-type-${def.id}`}
+      data-testid={`letter-type-${def}`}
     >
       <div className="flex items-start gap-3">
         <div className="flex-1 min-w-0">
-          <p className="font-semibold text-foreground text-base mb-2">{copy.titles[letterTypes.indexOf(def.id)]}</p>
+          <p className="font-semibold text-foreground text-base mb-2">{copy.titles[letterTypes.indexOf(def)]}</p>
 
         </div>
       </div>
@@ -84,52 +59,28 @@ function TypeCard({
 
 // ── Field renderer ────────────────────────────────────────────────────────────
 
-function IntakeField({
-  typeKey,
-  field,
-  value,
-  onChange,
-}: {
-  typeKey: string;
-  field: FieldDef;
-  value: string;
-  onChange: (key: string, value: string) => void;
-}) {
-  const copy = useLetterCopy();
-  const { t } = useTranslation();
-  return <div><label htmlFor="letter-response" className="block text-sm font-medium mb-2">{copy.label}</label>
-    <select id="letter-response" value={value || ''} onChange={e => onChange('response', e.target.value)} className="w-full min-h-[44px] rounded-md border border-input bg-background px-3 py-2">
-      <option value="">{t('letterGenerator.selectPlaceholder')}</option>
-      <option value="written">{copy.options[0]}</option><option value="conversation">{copy.options[1]}</option>
-    </select></div>;
-}
-
-// ── Intake form ───────────────────────────────────────────────────────────────
-
 function IntakeForm({
   def,
   answers,
   onChange,
   onSubmit,
   onBack,
-  loading,
 }: {
-  def: LetterTypeDef;
+  def: LetterType;
   answers: Record<string, string>;
   onChange: (key: string, value: string) => void;
   onSubmit: () => void;
   onBack: () => void;
-  loading: boolean;
 }) {
   const { t } = useTranslation();
   const copy = useLetterCopy();
-  const requiredFields = def.fields.filter((f) => !f.optional);
-  const allRequiredFilled = requiredFields.every(
-    (f) => answers[f.key] && answers[f.key].trim()
-  );
-
-  const isDisclosure = def.id === "employer-record-disclosure";
-  const isEmployerLetter = def.id.startsWith("employer-");
+  const choices = copy.choices[letterTypes.indexOf(def)];
+  const employer = def.startsWith('employer-');
+  const fields = [
+    ['recipient', copy.recipient],
+    ...(employer ? [['employer', copy.employer]] : []),
+    ...(hasDate(def, answers.choice) ? [['date', copy.date]] : []),
+  ];
 
   return (
     <div className="space-y-6">
@@ -143,50 +94,43 @@ function IntakeForm({
           {t("letterGenerator.back")}
         </button>
         <div className="min-w-0 flex items-center gap-2">
-            <h2 data-letter-heading tabIndex={-1} className="font-semibold text-foreground">{copy.titles[letterTypes.indexOf(def.id)]}</h2>
+            <h2 data-letter-heading tabIndex={-1} className="font-semibold text-foreground">{copy.titles[letterTypes.indexOf(def)]}</h2>
         </div>
       </div>
 
-      {isDisclosure ? (
-        <Alert className="border-amber-200 bg-amber-50 dark:bg-amber-900/20 dark:border-amber-700">
-          <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400" />
-          <AlertDescription className="text-amber-800 dark:text-amber-200 text-sm">
-            {copy.tip}
-          </AlertDescription>
-        </Alert>
-      ) : (
-        <Alert className="border-border bg-muted">
-          <AlertDescription className="text-foreground text-sm">
-            <strong>{t("letterGenerator.generalNoteBold")}</strong> {copy.tip}
-          </AlertDescription>
-        </Alert>
-      )}
-
-      {isEmployerLetter && (
-        <Alert className="border-orange-200 bg-orange-50 dark:bg-orange-900/20 dark:border-orange-700">
-          <AlertTriangle className="h-4 w-4 text-orange-600 dark:text-orange-400" />
-          <AlertDescription className="text-orange-800 dark:text-orange-200 text-sm">
-            <strong>{t("letterGenerator.employerHandbookBold")}</strong> {t("letterGenerator.employerHandbookRest")}
-          </AlertDescription>
-        </Alert>
-      )}
-
-      <div className="space-y-4">
-        {def.fields.map((field) => (
-          <IntakeField
-            key={field.key}
-            typeKey={def.i18nKey}
-            field={field}
-            value={answers[field.key]}
-            onChange={onChange}
-          />
-        ))}
+      <div className="grid gap-4 sm:grid-cols-2">
+        <label className="grid gap-2 text-sm font-medium">{copy.request}
+          <select id="letter-request" className={fieldStyle} value={answers.choice ?? ''} onChange={e => onChange('choice', e.target.value)}>
+            <option value="">{t('letterGenerator.selectPlaceholder')}</option>
+            {choices.map((option, index) => <option key={index} value={index}>{option.label}</option>)}
+          </select>
+        </label>
+        <label className="grid gap-2 text-sm font-medium">{copy.label}
+          <select id="letter-response" className={fieldStyle} value={answers.response ?? ''} onChange={e => onChange('response', e.target.value)}>
+            <option value="">{t('letterGenerator.selectPlaceholder')}</option>
+            <option value="written">{copy.options[0]}</option>
+            <option value="conversation">{copy.options[1]}</option>
+          </select>
+        </label>
       </div>
-
+      <fieldset className="min-w-0 space-y-3">
+        <legend className="font-semibold">{copy.optional}</legend>
+        <p className="text-sm text-muted-foreground">{copy.hint}</p>
+        <div className="grid gap-4 sm:grid-cols-3">
+          {fields.map(([key, label]) => <label key={key} className="grid min-w-0 gap-2 text-sm font-medium">{label}
+            <input id={'letter-' + key} autoComplete="off" spellCheck={false} className={fieldStyle}
+              type={key === 'date' ? 'date' : 'text'} maxLength={60}
+              value={answers[key] ?? ''} onChange={e => onChange(key, e.target.value)} />
+          </label>)}
+        </div>
+      </fieldset>
+      {employer && def !== 'employer-record-disclosure' && <p className="text-sm text-muted-foreground">
+        <strong>{t('letterGenerator.employerHandbookBold')}</strong> {t('letterGenerator.employerHandbookRest')}
+      </p>}
       <Button
         onClick={onSubmit}
         data-testid="letter-generate"
-        disabled={!allRequiredFilled || loading}
+        disabled={!answers.choice || !answers.response}
         className="w-full gap-2"
       >
         {t("letterGenerator.generateButton")}
@@ -327,7 +271,7 @@ export default function LetterGenerator() {
   const workspace = useRef<HTMLDivElement>(null);
   const previousState = useRef(state);
   useEffect(() => {
-    if (previousState.current !== state && state !== "loading") workspace.current?.querySelector<HTMLElement>('[data-letter-heading]')?.focus();
+    if (previousState.current !== state) workspace.current?.querySelector<HTMLElement>('[data-letter-heading]')?.focus();
     previousState.current = state;
   }, [state]);
   const [selectedType, setSelectedType] = useState<LetterType | null>(null);
@@ -339,7 +283,7 @@ export default function LetterGenerator() {
   } | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  const selectedDef = LETTER_TYPES.find((t) => t.id === selectedType) ?? null;
+  const selectedDef = selectedType;
 
   const handleSelect = (id: LetterType) => {
     setSelectedType(id);
@@ -349,15 +293,26 @@ export default function LetterGenerator() {
   };
 
   const handleChange = (key: string, value: string) => {
-    setAnswers((prev) => ({ ...prev, [key]: value }));
+    setAnswers((prev) => ({ ...prev, ...(key === 'choice' ? { date: '' } : {}), [key]: value }));
   };
 
-  const handleSubmit = async () => {
+  const handleSubmit = () => {
     if (!selectedType) return;
     setError(null);
     try {
       const language = i18n.language.startsWith('es') ? 'es' : i18n.language.startsWith('zh') ? 'zh' : 'en';
-      setResult(buildLetter({ letterType: selectedType, answers, language }));
+      const draft = buildLetter({
+        letterType: selectedType, answers: { response: answers.response }, language,
+      }, Number(answers.choice));
+      // Personal details are inserted only here, after resolving the fixed template.
+      const date = hasDate(selectedType, answers.choice) && answers.date
+        ? new Intl.DateTimeFormat(language, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(answers.date))
+        : '';
+      const letter = draft.letter
+        .replace(/\[(DATE|FECHA|日期)\]/g, original => date || original)
+        .replace(/\[(RECIPIENT|DESTINATARIO|收件人)\]/, original => answers.recipient?.trim() || original);
+      const employer = selectedType.startsWith('employer-') && answers.employer?.trim();
+      setResult({ ...draft, letter: employer ? employer + '\n' + letter : letter });
       setState("result");
     } catch (err) {
       setError(err instanceof Error ? err.message : t("letterGenerator.genericError"));
@@ -394,7 +349,7 @@ export default function LetterGenerator() {
           <div className="flex items-start gap-2.5 mb-8">
             <BrandShieldIcon size={16} className="flex-shrink-0 mt-0.5" />
             <p className="text-sm text-muted-foreground leading-relaxed">
-              <strong className="text-foreground">{t("letterGenerator.privacyNotice.bold")}</strong> {copy.privacy}
+              {copy.privacy}
             </p>
           </div>
 
@@ -416,15 +371,15 @@ export default function LetterGenerator() {
                 {t("letterGenerator.select.templatesPost")}
               </p>
               <div className="letter-purpose-list">
-                {LETTER_TYPES.map((def) => (
-                  <TypeCard key={def.id} def={def} onSelect={handleSelect} />
+                {letterTypes.map((def) => (
+                  <TypeCard key={def} def={def} onSelect={handleSelect} />
                 ))}
               </div>
             </>
           )}
 
           {/* State: intake */}
-          {(state === "intake" || (state === "loading" && selectedDef)) && selectedDef && (
+          {state === "intake" && selectedDef && (
             <>
               <div className="letter-intake">
                   {error && (
@@ -441,29 +396,13 @@ export default function LetterGenerator() {
                     onChange={handleChange}
                     onSubmit={handleSubmit}
                     onBack={handleReset}
-                    loading={state === "loading"}
+
 
                   />
               </div>
             </>
           )}
 
-          {/* State: loading */}
-          {state === "loading" && !selectedDef && (
-            <div className="text-center py-16">
-              <div className="animate-spin rounded-full h-8 w-8 border-2 border-primary border-t-transparent mx-auto mb-4" />
-              <p className="text-sm text-muted-foreground">{t("letterGenerator.writingLetter")}</p>
-            </div>
-          )}
-
-          {/* Generating overlay when selectedDef exists */}
-          {state === "loading" && selectedDef && (
-            <div className="mt-4 text-center" role="status">
-              <p className="text-sm text-muted-foreground animate-pulse">{t("letterGenerator.writingLetter")}</p>
-            </div>
-          )}
-
-          {/* State: result */}
           {state === "result" && result && (
             <>
               <LetterResult

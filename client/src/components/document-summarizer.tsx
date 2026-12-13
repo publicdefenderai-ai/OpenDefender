@@ -143,10 +143,11 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
         return;
       }
 
+      if (selectedFile) setPermittedConfirmed(false);
       setSelectedFile(file);
       setError(null);
     }
-  }, []);
+  }, [selectedFile]);
 
   const handleDrop = useCallback((e: React.DragEvent) => {
     e.preventDefault();
@@ -166,10 +167,11 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
         setError(`File is too large. Maximum size is ${limitMB}MB.`);
         return;
       }
+      if (selectedFile) setPermittedConfirmed(false);
       setSelectedFile(file);
       setError(null);
     }
-  }, []);
+  }, [selectedFile]);
 
   const handleDragOver = useCallback((e: React.DragEvent) => {
     e.preventDefault();
@@ -398,15 +400,9 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                     <p><strong>{t('privacyPolicy.documentSummarizer.tool.consentHeading')}</strong></p>
                   </div>
                   <ul className="list-disc list-inside space-y-2 text-sm">
-                    <li>{t('privacyPolicy.documentSummarizer.tool.memoryProcessing')}</li>
+                    <li>{privacyCopy.memory}</li>
                     <li>
-                      {t('privacyPolicy.documentSummarizer.tool.summaryLibrary')}
-                    </li>
-                    <li>
-                      {t('privacyPolicy.documentSummarizer.tool.aiProcessing')}
-                    </li>
-                    <li>
-                      {privacyCopy.warning} <a className="underline" href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" target="_blank" rel="noopener noreferrer">{privacyCopy.more}</a>
+                      {t('privacyPolicy.documentSummarizer.tool.providerRetention')} <a className="underline" href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" target="_blank" rel="noopener noreferrer">{privacyCopy.more}</a>
                     </li>
                     <li>
                       {t('privacyPolicy.documentSummarizer.tool.courtProceedings')}
@@ -469,9 +465,9 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
               <p className="text-sm text-muted-foreground" data-testid="summary-image-text-note">{t('privacyPolicy.documentSummarizer.tool.imageTextNote')}</p>
               {/* Document Type Selection */}
               <div className="space-y-2">
-                <Label>{t('privacyPolicy.documentSummarizer.tool.documentType')}</Label>
-                <Select value={documentType} onValueChange={value => { setDocumentType(value); setPermittedConfirmed(false); }}>
-                  <SelectTrigger data-testid="summary-document-type">
+                <Label htmlFor="summary-category">{privacyCopy.choose}</Label>
+                <Select value={documentType} onValueChange={value => { setDocumentType(value); setPermittedConfirmed(false); setSelectedFile(null); if (fileInputRef.current) fileInputRef.current.value = ""; }}>
+                  <SelectTrigger id="summary-category" data-testid="summary-document-type">
                     <SelectValue placeholder={privacyCopy.choose} />
                   </SelectTrigger>
                   <SelectContent>
@@ -484,7 +480,12 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                 </Select>
               </div>
 
-              {documentType === 'unsure' ? <p><a href="/document-library" className="underline">{privacyCopy.help}</a></p> : <label className="flex items-start gap-2 text-sm"><input type="checkbox" checked={permittedConfirmed} onChange={e => setPermittedConfirmed(e.target.checked)} />{privacyCopy.confirm}</label>}
+              {documentType === 'unsure' ? <p><a href="/document-library" className="underline">{privacyCopy.help}</a></p> : <div className="rounded-lg bg-muted p-4 text-sm space-y-3">
+                <strong>{privacyCopy.avoid}</strong>
+                <ul className="list-disc pl-5 space-y-1">{privacyCopy.excluded.map(item => <li key={item}>{item}</li>)}</ul>
+                <p>{privacyCopy.police}</p>
+                <label className="flex items-start gap-2 font-medium"><input className="mt-1" type="checkbox" checked={permittedConfirmed} onChange={e => setPermittedConfirmed(e.target.checked)} />{privacyCopy.confirm}</label></div>}
+              {documentType !== 'unsure' && <>
               {/* File Drop Zone */}
               <div
                 onClick={(event) => {
@@ -518,6 +519,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                       size="sm"
                       onClick={(e) => {
                         e.stopPropagation();
+                        setPermittedConfirmed(false);
                         setSelectedFile(null);
                       }}
                     >
@@ -547,6 +549,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                 )}
               </div>
 
+              </>}
               {/* Supported formats info */}
               <div className="flex flex-wrap gap-2">
                 <span className="text-sm text-muted-foreground">{t('privacyPolicy.documentSummarizer.tool.supported')}</span>

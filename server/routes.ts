@@ -3146,8 +3146,13 @@ export async function registerRoutes(
     '/api/generate-letter',
     // Local template compatibility endpoint: only fixed choices are accepted.
     aiBodySizeLimit(TEN_KB),
-    aiRateLimiter,
-    aiDailyLimiter,
+    rateLimit({
+      windowMs: 60_000,
+      max: 30,
+      standardHeaders: true,
+      legacyHeaders: false,
+      message: { success: false, error: 'Please wait a minute before creating another letter.' },
+    }),
     async (req: Request, res: Response) => {
       try {
         const bodySchema = letterRequestSchema;
@@ -3454,10 +3459,10 @@ export async function registerRoutes(
         const { language } = selection.data;
         const summaryType = summaryMode(selection.data.summaryType);
 
-        const documents = files.map((f) => ({
+        const documents = files.map((f, index) => ({
           file: f.buffer,
           mimeType: f.mimetype,
-          filename: 'Uploaded document',
+          filename: `Document ${index + 1}`,
           language,
           summaryType,
         }));
@@ -3542,7 +3547,7 @@ export async function registerRoutes(
         }
 
         const language = (req.body.language as 'en' | 'es') || 'en';
-        const summaryType = ['notice', 'charging_document', 'court_order', 'police_report'].includes(req.body.summaryType) ? summaryMode(req.body.summaryType) : req.body.summaryType || 'legal_document';
+        const summaryType = req.body.summaryType || 'legal_document';
 
         const documents = files.map((f) => ({
           file: f.buffer,

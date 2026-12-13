@@ -20,7 +20,7 @@ describe('private input at actual SDK boundaries',()=>{
   const result=await summarizeDocument({file:Buffer.from(privateText),mimeType:'text/plain',filename:'Avery-Exampleton-123-45-6789.txt'});
   assertSanitized();expect(JSON.stringify(mocks.create.mock.calls)).not.toContain('Avery-Exampleton');expect(result.extractedText).toBeUndefined();
  });
- it('redacts letter answers and arbitrary answer keys inside the service',async()=>{
+ it('rejects arbitrary letter answers and renders fixed choices without an SDK call',async()=>{
   await expect(generateLetter({letterType:'utility-hardship',answers:{[privateText]:privateText}})).rejects.toThrow();
   await generateLetter({letterType:'utility-hardship',answers:{response:'written'}});
   expect(mocks.create).not.toHaveBeenCalled();
