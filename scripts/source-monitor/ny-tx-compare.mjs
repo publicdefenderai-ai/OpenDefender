@@ -8,7 +8,7 @@ import {extractOlrcReleaseEvidence,texasIncorporatedFetchUrl,extractTexasIncorpo
 const normalize = text => text.replace(/\s+/gu,' ').trim();
 const safeHosts = new Set(['www.nysenate.gov','legislation.nysenate.gov','www.nycourts.gov','nycourts.gov','www.courts.state.ny.us',
   'tcss.legis.texas.gov','statutes.capitol.texas.gov','capitol.texas.gov','uscode.house.gov','www.nysenate.gov','www.nyassembly.gov',
-  'nyassembly.gov','legistar.council.nyc.gov','www.nyc.gov','regs.health.ny.gov','www.op.nysed.gov','www.nysed.gov','dos.ny.gov']);
+  'nyassembly.gov','legistar.council.nyc.gov','www.nyc.gov','regs.health.ny.gov','www.tompkinscountyny.gov','healthweb-back.health.ny.gov','www.op.nysed.gov','www.nysed.gov','dos.ny.gov']);
 export function allowedUrl(value) {
   const url = new URL(value);
   if (url.protocol !== 'https:' || !safeHosts.has(url.hostname) || url.username || url.password || url.port) throw new CollectionError('unapproved_source_host');
