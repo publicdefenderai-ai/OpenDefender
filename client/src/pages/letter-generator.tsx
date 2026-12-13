@@ -1,3 +1,4 @@
+import { buildLetter, letterCopy, letterTypes } from '@shared/neutral-letter-templates';
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { BrandShieldIcon } from "@/components/brand-logo";
@@ -15,7 +16,7 @@ import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
-import { TurnstileCaptcha, useCaptcha } from "@/components/captcha/turnstile";
+
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -27,11 +28,9 @@ type LetterType =
   | "landlord-situation-notice"
   | "utility-hardship";
 
-type FieldType = "select" | "text" | "textarea";
+type FieldType = "select";
 
-/** Structural definition — translated label/placeholder/options come from i18n
- *  at render time via the `key`, which is also the (untranslated, stable)
- *  identifier sent to the backend as the answers record's key. */
+/** Fixed choices assembled locally; no narrative or identifying input. */
 interface FieldDef {
   key: string;
   type: FieldType;
@@ -50,84 +49,10 @@ type PageState = "select" | "intake" | "loading" | "result";
 
 // ── Letter type definitions (structural — text comes from i18n) ───────────────
 
-const LETTER_TYPES: LetterTypeDef[] = [
-  {
-    id: "employer-court-dates",
-    i18nKey: "employerCourtDates",
-    fields: [
-      { key: "Frequency", type: "select", i18nKey: "frequency", optionCount: 4 },
-      { key: "Whose case", type: "select", i18nKey: "whoseCase", optionCount: 2 },
-      { key: "Documentation", type: "select", i18nKey: "documentation", optionCount: 3 },
-      { key: "Additional context", type: "textarea", i18nKey: "additionalContext", optional: true },
-    ],
-  },
-  {
-    id: "employer-explain-absence",
-    i18nKey: "employerExplainAbsence",
-    fields: [
-      { key: "Duration", type: "select", i18nKey: "duration", optionCount: 4 },
-      { key: "Reason to share", type: "select", i18nKey: "reasonToShare", optionCount: 4 },
-      { key: "Current status", type: "select", i18nKey: "currentStatus", optionCount: 3 },
-      { key: "Additional context", type: "textarea", i18nKey: "additionalContext", optional: true },
-    ],
-  },
-  {
-    id: "employer-record-disclosure",
-    i18nKey: "employerRecordDisclosure",
-    fields: [
-      { key: "Type of role", type: "text", i18nKey: "typeOfRole" },
-      { key: "Time since offense", type: "select", i18nKey: "timeSinceOffense", optionCount: 4 },
-      { key: "General category", type: "select", i18nKey: "generalCategory", optionCount: 5 },
-      { key: "Steps since then", type: "select", i18nKey: "stepsSinceThen", optionCount: 4 },
-    ],
-  },
-  {
-    id: "landlord-payment-plan",
-    i18nKey: "landlordPaymentPlan",
-    fields: [
-      { key: "How far behind", type: "select", i18nKey: "howFarBehind", optionCount: 4 },
-      { key: "Reason", type: "select", i18nKey: "reason", optionCount: 4 },
-      { key: "Partial payment", type: "select", i18nKey: "partialPayment", optionCount: 3 },
-      { key: "Catch-up plan", type: "text", i18nKey: "catchUpPlan" },
-    ],
-  },
-  {
-    id: "landlord-situation-notice",
-    i18nKey: "landlordSituationNotice",
-    fields: [
-      { key: "What to communicate", type: "select", i18nKey: "whatToCommunicate", optionCount: 4 },
-      { key: "Current status", type: "select", i18nKey: "currentStatus", optionCount: 3 },
-      { key: "What you are asking", type: "select", i18nKey: "whatYouAreAsking", optionCount: 3 },
-      { key: "Additional context", type: "textarea", i18nKey: "additionalContext", optional: true },
-    ],
-  },
-  {
-    id: "utility-hardship",
-    i18nKey: "utilityHardship",
-    fields: [
-      { key: "Utility type", type: "select", i18nKey: "utilityType", optionCount: 5 },
-      { key: "Current situation", type: "select", i18nKey: "currentSituation", optionCount: 4 },
-      { key: "Reason", type: "select", i18nKey: "reason", optionCount: 4 },
-      { key: "What I am requesting", type: "select", i18nKey: "whatIAmRequesting", optionCount: 4 },
-    ],
-  },
-];
-
-const LETTER_TYPE_NS = "letterGenerator.types";
-
-function useTypeText(typeKey: string, fieldKey?: string) {
-  const { t } = useTranslation();
-  const base = fieldKey ? `${LETTER_TYPE_NS}.${typeKey}.fields.${fieldKey}` : `${LETTER_TYPE_NS}.${typeKey}`;
-  return (suffix: string) => t(`${base}.${suffix}`);
-}
-
-function useOptions(typeKey: string, fieldKey: string, count: number): string[] {
-  const { t } = useTranslation();
-  const options: string[] = [];
-  for (let i = 0; i < count; i++) {
-    options.push(t(`${LETTER_TYPE_NS}.${typeKey}.fields.${fieldKey}.options.${i}`));
-  }
-  return options;
+const LETTER_TYPES: LetterTypeDef[] = letterTypes.map((id, index) => ({ id, i18nKey: ['employerCourtDates', 'employerExplainAbsence', 'employerRecordDisclosure', 'landlordPaymentPlan', 'landlordSituationNotice', 'utilityHardship'][index], fields: [{ key: 'response', type: 'select', i18nKey: 'response', optionCount: 2 }] }));
+function useLetterCopy() {
+  const { i18n } = useTranslation();
+  return letterCopy[i18n.language.startsWith('es') ? 'es' : i18n.language.startsWith('zh') ? 'zh' : 'en'];
 }
 
 // ── Selection card ────────────────────────────────────────────────────────────
@@ -140,6 +65,7 @@ function TypeCard({
   onSelect: (id: LetterType) => void;
 }) {
   const { t } = useTranslation();
+  const copy = useLetterCopy();
   return (
     <button
       onClick={() => onSelect(def.id)}
@@ -148,8 +74,8 @@ function TypeCard({
     >
       <div className="flex items-start gap-3">
         <div className="flex-1 min-w-0">
-          <p className="font-semibold text-foreground text-base mb-2">{t(`${LETTER_TYPE_NS}.${def.i18nKey}.title`)}</p>
-          <p className="text-sm text-muted-foreground leading-relaxed">{t(`${LETTER_TYPE_NS}.${def.i18nKey}.description`)}</p>
+          <p className="font-semibold text-foreground text-base mb-2">{copy.titles[letterTypes.indexOf(def.id)]}</p>
+
         </div>
       </div>
     </button>
@@ -169,56 +95,13 @@ function IntakeField({
   value: string;
   onChange: (key: string, value: string) => void;
 }) {
+  const copy = useLetterCopy();
   const { t } = useTranslation();
-  const text = useTypeText(typeKey, field.i18nKey);
-  const options = useOptions(typeKey, field.i18nKey, field.optionCount ?? 0);
-  const fieldId = `letter-${typeKey}-${field.i18nKey}`;
-
-  return (
-    <div>
-      <label htmlFor={fieldId} className="block text-sm font-medium text-foreground mb-1.5">
-        {text("label")}
-        {field.optional && (
-          <span className="text-muted-foreground font-normal ml-1">{t("letterGenerator.optionalTag")}</span>
-        )}
-      </label>
-      {field.type === "select" ? (
-        <select
-          id={fieldId}
-          value={value ?? ""}
-          onChange={(e) => onChange(field.key, e.target.value)}
-          className="w-full min-h-[44px] rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-ring"
-        >
-          <option value="">{t("letterGenerator.selectPlaceholder")}</option>
-          {options.map((opt, i) => (
-            <option key={i} value={opt}>
-              {opt}
-            </option>
-          ))}
-        </select>
-      ) : field.type === "textarea" ? (
-        <textarea
-          id={fieldId}
-          value={value ?? ""}
-          onChange={(e) => onChange(field.key, e.target.value)}
-          placeholder={text("placeholder")}
-          rows={3}
-          maxLength={400}
-          className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-ring resize-none"
-        />
-      ) : (
-        <input
-          id={fieldId}
-          type="text"
-          value={value ?? ""}
-          onChange={(e) => onChange(field.key, e.target.value)}
-          placeholder={text("placeholder")}
-          maxLength={200}
-          className="w-full rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-ring"
-        />
-      )}
-    </div>
-  );
+  return <div><label htmlFor="letter-response" className="block text-sm font-medium mb-2">{copy.label}</label>
+    <select id="letter-response" value={value || ''} onChange={e => onChange('response', e.target.value)} className="w-full min-h-[44px] rounded-md border border-input bg-background px-3 py-2">
+      <option value="">{t('letterGenerator.selectPlaceholder')}</option>
+      <option value="written">{copy.options[0]}</option><option value="conversation">{copy.options[1]}</option>
+    </select></div>;
 }
 
 // ── Intake form ───────────────────────────────────────────────────────────────
@@ -230,10 +113,6 @@ function IntakeForm({
   onSubmit,
   onBack,
   loading,
-  captchaRequired,
-  captchaToken,
-  captchaAttempt,
-  onCaptchaVerify,
 }: {
   def: LetterTypeDef;
   answers: Record<string, string>;
@@ -241,12 +120,9 @@ function IntakeForm({
   onSubmit: () => void;
   onBack: () => void;
   loading: boolean;
-  captchaRequired: boolean;
-  captchaToken: string | null;
-  captchaAttempt: number;
-  onCaptchaVerify: (token: string) => void;
 }) {
   const { t } = useTranslation();
+  const copy = useLetterCopy();
   const requiredFields = def.fields.filter((f) => !f.optional);
   const allRequiredFilled = requiredFields.every(
     (f) => answers[f.key] && answers[f.key].trim()
@@ -267,7 +143,7 @@ function IntakeForm({
           {t("letterGenerator.back")}
         </button>
         <div className="min-w-0 flex items-center gap-2">
-            <h2 data-letter-heading tabIndex={-1} className="font-semibold text-foreground">{t(`${LETTER_TYPE_NS}.${def.i18nKey}.title`)}</h2>
+            <h2 data-letter-heading tabIndex={-1} className="font-semibold text-foreground">{copy.titles[letterTypes.indexOf(def.id)]}</h2>
         </div>
       </div>
 
@@ -275,13 +151,13 @@ function IntakeForm({
         <Alert className="border-amber-200 bg-amber-50 dark:bg-amber-900/20 dark:border-amber-700">
           <AlertTriangle className="h-4 w-4 text-amber-600 dark:text-amber-400" />
           <AlertDescription className="text-amber-800 dark:text-amber-200 text-sm">
-            {t("letterGenerator.disclosureAlert")}
+            {copy.tip}
           </AlertDescription>
         </Alert>
       ) : (
         <Alert className="border-border bg-muted">
           <AlertDescription className="text-foreground text-sm">
-            <strong>{t("letterGenerator.generalNoteBold")}</strong> {t("letterGenerator.generalNoteRest")}
+            <strong>{t("letterGenerator.generalNoteBold")}</strong> {copy.tip}
           </AlertDescription>
         </Alert>
       )}
@@ -307,16 +183,10 @@ function IntakeForm({
         ))}
       </div>
 
-      {captchaRequired && (
-        <div className="flex justify-center">
-          <TurnstileCaptcha key={captchaAttempt} onVerify={onCaptchaVerify} />
-        </div>
-      )}
-
       <Button
         onClick={onSubmit}
         data-testid="letter-generate"
-        disabled={!allRequiredFilled || loading || (captchaRequired && !captchaToken)}
+        disabled={!allRequiredFilled || loading}
         className="w-full gap-2"
       >
         {t("letterGenerator.generateButton")}
@@ -374,6 +244,7 @@ function LetterResult({
         ${subject ? `<p class="subject">${escapeText(subjectLabelText)} ${escapeText(subject)}</p>` : ""}
         <div class="body">${escapeText(letter)}</div>
         <p class="note">${escapeText(printNote)}</p>
+        ${tips.map(tip => `<p class="note">${escapeText(tip)}</p>`).join('')}
         </body></html>`);
       win.document.close();
       win.print();
@@ -448,6 +319,7 @@ function LetterResult({
 // ── Main page ─────────────────────────────────────────────────────────────────
 
 export default function LetterGenerator() {
+  const copy = useLetterCopy();
   useScrollToTop();
   const { t, i18n } = useTranslation();
 
@@ -467,13 +339,6 @@ export default function LetterGenerator() {
   } | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  const { token: captchaToken, setToken: setCaptchaToken, isRequired: captchaRequired, reset: resetCaptcha } = useCaptcha();
-  // Bumped whenever the CAPTCHA needs to be redone (e.g. after a failed submit) —
-  // used as the widget's React key to force a fresh Turnstile challenge, since
-  // a token is single-use and silently retrying with a spent one would just
-  // reproduce the "CAPTCHA verification required" error indefinitely.
-  const [captchaAttempt, setCaptchaAttempt] = useState(0);
-
   const selectedDef = LETTER_TYPES.find((t) => t.id === selectedType) ?? null;
 
   const handleSelect = (id: LetterType) => {
@@ -489,41 +354,14 @@ export default function LetterGenerator() {
 
   const handleSubmit = async () => {
     if (!selectedType) return;
-    if (captchaRequired && !captchaToken) {
-      setError(t("letterGenerator.captchaRequiredError"));
-      return;
-    }
-    setState("loading");
     setError(null);
-
     try {
-      const res = await fetch("/api/generate-letter", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          letterType: selectedType,
-          answers,
-          language: i18n.language,
-          ...(captchaToken && captchaToken !== "not-required" ? { captchaToken } : {}),
-        }),
-      });
-
-      const data = await res.json();
-
-      if (!res.ok || !data.success) {
-        throw new Error(data.error ?? t("letterGenerator.genericError"));
-      }
-
-      setResult({ letter: data.letter, subject: data.subject, tips: data.tips });
+      const language = i18n.language.startsWith('es') ? 'es' : i18n.language.startsWith('zh') ? 'zh' : 'en';
+      setResult(buildLetter({ letterType: selectedType, answers, language }));
       setState("result");
     } catch (err) {
       setError(err instanceof Error ? err.message : t("letterGenerator.genericError"));
       setState("intake");
-      // The Turnstile token is single-use — after any failed attempt (including
-      // a CAPTCHA rejection), force a fresh widget rather than let the user
-      // retry with an already-spent token and hit the same error again.
-      resetCaptcha();
-      setCaptchaAttempt((n) => n + 1);
     }
   };
 
@@ -546,7 +384,7 @@ export default function LetterGenerator() {
           <p className="document-tool-description">{t("design.letterDescription")}</p>
           <aside className="document-tool-advisory" aria-label={t("design.beforeSharing")}>
             <strong>{t("design.beforeSharing")}</strong>
-            <p>{t("design.aiSharingNotice")}</p>
+            <p>{t("letterGenerator.result.disclaimer")}</p>
           </aside>
         </div>
       </section>
@@ -556,7 +394,7 @@ export default function LetterGenerator() {
           <div className="flex items-start gap-2.5 mb-8">
             <BrandShieldIcon size={16} className="flex-shrink-0 mt-0.5" />
             <p className="text-sm text-muted-foreground leading-relaxed">
-              <strong className="text-foreground">{t("letterGenerator.privacyNotice.bold")}</strong> {t("letterGenerator.privacyNotice.rest")}
+              <strong className="text-foreground">{t("letterGenerator.privacyNotice.bold")}</strong> {copy.privacy}
             </p>
           </div>
 
@@ -604,10 +442,7 @@ export default function LetterGenerator() {
                     onSubmit={handleSubmit}
                     onBack={handleReset}
                     loading={state === "loading"}
-                    captchaRequired={!!captchaRequired}
-                    captchaToken={captchaToken}
-                    captchaAttempt={captchaAttempt}
-                    onCaptchaVerify={setCaptchaToken}
+
                   />
               </div>
             </>

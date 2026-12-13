@@ -41,6 +41,9 @@ for (const language of ['en', 'es', 'zh']) for (const theme of ['light', 'dark']
     await page.screenshot({ path: testInfo.outputPath('consent-mobile.png'), fullPage: true });
     await page.getByRole('checkbox').check();
     await page.getByTestId('summary-consent-continue').click();
+    await page.getByTestId('summary-document-type').click();
+    await page.getByRole('option').nth(3).click();
+    await page.getByRole('checkbox').check();
     await expect(page.getByTestId('summary-submit')).toBeDisabled();
     await expect(page.getByTestId('summary-image-text-note')).toBeVisible();
     const input = page.locator('input[type=file]');
@@ -76,17 +79,20 @@ test('summary keeps upload, result warnings and download without free-form quest
       importantDates: [{ date: '2030-01-10', description: 'Fictional test deadline', isDeadline: true }],
       legalTermsExplained: [{ term: 'Notice', explanation: 'Written information.' }],
       potentialConcerns: ['Confirm the address.'], recommendedActions: ['Review the original.'],
-      documentType: 'general', pageCount: 1, extractedText: 'Fictional meeting note.',
+      documentType: 'general', pageCount: 1,
       usageMetrics: { inputTokens: 1, outputTokens: 1, estimatedCost: 0 },
     } } });
   });
   await page.goto('/document-summarizer');
   await page.getByRole('checkbox').check();
   await page.getByTestId('summary-consent-continue').click();
+    await page.getByTestId('summary-document-type').click();
+    await page.getByRole('option').nth(3).click();
+    await page.getByRole('checkbox').check();
   await page.locator('input[type=file]').setInputFiles({ name: 'fictional-meeting.txt', mimeType: 'text/plain', buffer: Buffer.from('Fictional meeting note.') });
   await page.getByTestId('summary-submit').click();
   await expect(page.getByText('A fictional meeting is scheduled.')).toBeVisible();
-  for (const field of ['document', 'consentGiven', 'language', 'summaryType']) expect(uploadBody).toContain(`name="${field}"`);
+  for (const field of ['document', 'consentGiven', 'language', 'summaryType', 'permittedDocumentConfirmed']) expect(uploadBody).toContain(`name="${field}"`);
   expect(uploadBody).toContain('Fictional meeting note.');
   await expect(page.getByText('Fictional test deadline')).toBeVisible();
   await expect(page.getByText('Confirm the address.')).toBeVisible();
@@ -114,6 +120,9 @@ test('image upload accepts WebP and rejects files above their format limits', as
   await page.goto('/document-summarizer');
   await page.getByRole('checkbox').check();
   await page.getByTestId('summary-consent-continue').click();
+  await page.getByTestId('summary-document-type').click();
+  await page.getByRole('option').first().click();
+  await page.getByRole('checkbox').check();
   const input = page.locator('input[type=file]');
   await input.setInputFiles({ name: 'oversized.png', mimeType: 'image/png', buffer: Buffer.alloc(5 * 1024 * 1024 + 1) });
   await expect(page.getByRole('alert')).toContainText('Maximum size is 5MB');

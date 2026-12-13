@@ -15,7 +15,7 @@ export default {
   translation: {
   design: {
     letterHeadline: "Encuentre las palabras que necesita.",
-    letterDescription: "Redacte una carta para su empleador, arrendador o compañía de servicios públicos. Elija un propósito, añada contexto y luego revise y edite.",
+    letterDescription: "Elija un propósito y cómo recibir la respuesta; luego copie o imprima una plantilla neutral.",
 
     summaryHeadline: "Comprenda el documento que tiene delante.",
     summaryDescription: "Convierta un documento en un resumen en lenguaje sencillo, con detalles importantes que debe comprobar en el original.",
@@ -5599,7 +5599,7 @@ export default {
         "memoryProcessing": "OpenDefender no escribe su documento en una base de datos permanente. Se procesa en memoria temporal del servidor mientras se genera el resumen.",
         "summaryLibrary": "OpenDefender no crea una biblioteca permanente de resúmenes. El resultado se devuelve a este navegador; descargue una copia si desea conservarlo.",
         "aiProcessing": "Claude, un servicio de IA de Anthropic, analizará su documento.",
-        "providerRetention": "Anthropic procesa el texto del documento. Según sus términos estándar de API comercial, las entradas y salidas pueden conservarse hasta 30 días por motivos operativos y de seguridad y, de forma predeterminada, no se usan para entrenar modelos. OpenDefender no afirma que se apliquen condiciones de retención cero.",
+        "providerRetention": "El texto y las imágenes del documento se envían a Anthropic para crear el resumen. Anthropic puede conservar las entradas y respuestas hasta 30 días y, en ciertos casos, por más tiempo según sus términos. Este servicio no es un abogado y usarlo no crea privilegio abogado-cliente.",
         "courtProceedings": "Si participa en un caso legal, podrían preguntarle en el tribunal qué recursos usó para entender documentos legales, incluida esta herramienta.",
         "notLegalAdvice": "Esta herramienta ofrece resúmenes informativos, no asesoramiento legal. La IA puede cometer errores u omitir detalles importantes. Pida a un abogado que revise los documentos legales importantes.",
         "reviewLinks": "Revise:",
@@ -5632,7 +5632,7 @@ export default {
         "disclaimerTitle": "Aviso",
         "disclaimerBody": "Este resumen generado por IA es solo informativo, no asesoramiento legal. Puede contener errores u omitir detalles importantes. Pida a un abogado que revise el documento original.",
         "privacyTitle": "Privacidad y retención",
-        "privacyBody": "OpenDefender no guarda una biblioteca permanente de documentos o resúmenes. Se aplican el procesamiento temporal en memoria del servidor y la posible retención de API de Anthropic de hasta 30 días. Descargue una copia si desea conservarla.",
+        "privacyBody": "El texto y las imágenes del documento se envían a Anthropic para crear el resumen. Anthropic puede conservar las entradas y respuestas hasta 30 días y, en ciertos casos, por más tiempo según sus términos. Este servicio no es un abogado y usarlo no crea privilegio abogado-cliente.",
         "downloadSummary": "Descargar Resumen",
         "another": "Resumir Otro Documento"
       }

@@ -15,7 +15,7 @@ export default {
   translation: {
   design: {
     letterHeadline: "找到表达需求的合适措辞。",
-    letterDescription: "为雇主、房东或公用事业公司起草信件。选择用途，补充背景，然后审阅并修改。",
+    letterDescription: "选择用途和回复方式，然后复制或打印中性信函模板。",
 
     summaryHeadline: "读懂您面前的文件。",
     summaryDescription: "将文件转为通俗易懂的概述，并对照原文核实重要细节。",
@@ -5599,7 +5599,7 @@ export default {
         "memoryProcessing": "OpenDefender 不会将您的文件写入永久文件数据库。生成摘要时，文件会在服务器内存中临时处理。",
         "summaryLibrary": "OpenDefender 不会建立永久摘要库。结果会返回到此浏览器；如需保留，请下载副本。",
         "aiProcessing": "您的文件将由 Anthropic 的 AI 服务 Claude 分析。",
-        "providerRetention": "Anthropic 会处理文件文字。根据其标准商业 API 条款，输入和输出可能因运营和安全目的保留最多30天，且默认不用于模型训练。OpenDefender 不声称适用零数据保留条款。",
+        "providerRetention": "文件的文字和图片将发送给 Anthropic 以生成摘要。Anthropic 可能将输入和输出保留最多30天，某些情况下根据其条款保留更长时间。本服务不是律师，使用本服务不会产生律师与客户之间的保密特权。",
         "courtProceedings": "如果您涉及法律案件，法庭可能会询问您曾使用哪些资源理解法律文件，包括本工具。",
         "notLegalAdvice": "本工具仅提供信息性摘要，并非法律建议。AI 可能出错或遗漏重要细节。重要法律文件应由律师审查。",
         "reviewLinks": "请查看：",
@@ -5632,7 +5632,7 @@ export default {
         "disclaimerTitle": "免责声明",
         "disclaimerBody": "此 AI 生成的摘要仅供参考，并非法律建议。摘要可能有错误或遗漏重要细节。请让律师审查原始文件。",
         "privacyTitle": "隐私与保留",
-        "privacyBody": "OpenDefender 不会保存永久文件或摘要库。文件会在服务器内存中临时处理，Anthropic 的 API 也可能保留数据最多30天。如需保存，请下载副本。",
+        "privacyBody": "文件的文字和图片将发送给 Anthropic 以生成摘要。Anthropic 可能将输入和输出保留最多30天，某些情况下根据其条款保留更长时间。本服务不是律师，使用本服务不会产生律师与客户之间的保密特权。",
         "downloadSummary": "下载摘要",
         "another": "总结另一份文件"
       }
