@@ -99,6 +99,7 @@ vi.mock('../server/storage', () => ({
       caseStore[record.sessionId] = record;
       return record;
     }),
+    deleteSessionData: vi.fn(),
     getLegalCase: vi.fn().mockImplementation(async (sessionId: string) => caseStore[sessionId] ?? null),
     getLegalCasesBySession: vi.fn().mockResolvedValue([]),
     updateLegalCaseGuidance: vi.fn().mockImplementation(async (sessionId: string, guidance: unknown) => {
@@ -1009,6 +1010,7 @@ describe('questionnaire answers in the returned plan', () => {
   it.each([true, false, null, undefined])('preserves attorney answer %s and unknown stage', async answer => {
     const res = await request(testApp).post('/api/legal-guidance/rules')
       .send({ ...VALID_BODY, hasAttorney: answer, caseStage: '', custodyStatus: 'released' }).expect(200);
+    expect(res.headers['cache-control']).toBe('no-store');
     expect(res.body.guidance.caseData).toMatchObject({ hasAttorney: answer ?? null, caseStage: 'unsure' });
   });
 });
@@ -1018,7 +1020,11 @@ describe('public document and letter privacy HTTP boundaries', () => {
   let privacyServer: import('node:http').Server;
   beforeAll(async () => {
     const { createServer } = await import('node:http');
-    privacyServer = createServer(testApp);
+    const session = (await import('express-session')).default;
+    const app = express();
+    app.use(session({ secret: 'synthetic-http-test-session', resave: false, saveUninitialized: true }));
+    app.use(testApp);
+    privacyServer = createServer(app);
     await new Promise<void>(resolve => privacyServer.listen(0, '127.0.0.1', resolve));
   });
   afterAll(async () => { if (privacyServer?.listening) await new Promise<void>(resolve => privacyServer.close(() => resolve())); });
@@ -1035,23 +1041,48 @@ describe('public document and letter privacy HTTP boundaries', () => {
     expect(service.summarizeDocument).not.toHaveBeenCalled();
     expect(service.createSummaryBatch).not.toHaveBeenCalled();
   });
-  it('accepts a confirmed police report without forwarding the original filename', async () => {
+  it('keeps generated document types and flag text out of operational logs', async () => {
     const service = await import('../server/services/document-summarizer');
-    vi.mocked(service.summarizeDocument).mockResolvedValueOnce({ documentType: 'Police report', extractedText: 'A fictional report attributes an allegation to a witness.', summary: 'Fictional summary', usageMetrics: { inputTokens: 1, outputTokens: 1 } } as any);
-    const response = await request(privacyServer).post('/api/document-summary/summarize')
-      .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
-      .attach('document', Buffer.from('Fictional report.'), 'report.txt');
-    expect(response.status).toBe(200);
-    expect(service.summarizeDocument).toHaveBeenLastCalledWith(expect.objectContaining({ summaryType: 'police_report', filename: 'Uploaded document' }));
+    const log = vi.spyOn(console, 'log').mockImplementation(() => {});
+    try {
+      vi.mocked(service.summarizeDocument).mockResolvedValueOnce({
+        documentType: 'SYNTHETIC_PRIVATE_TYPE', usageMetrics: { inputTokens: 1, outputTokens: 1 },
+      } as any);
+      await request(privacyServer).post('/api/document-summary/summarize')
+        .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
+        .attach('document', Buffer.from('Fictional report.'), 'report.txt')
+        .expect(200).expect('Cache-Control', 'no-store');
+      expect(service.summarizeDocument).toHaveBeenLastCalledWith(expect.objectContaining({
+        summaryType: 'police_report', filename: 'Uploaded document',
+      }));
+      await request(privacyServer).post('/api/guidance/flag')
+        .send({ flagReason: 'unclear', jurisdiction: 'SYNTHETIC_PRIVATE_FLAG' })
+        .expect(200).expect('Cache-Control', 'no-store');
+      expect(JSON.stringify(log.mock.calls)).not.toContain('SYNTHETIC_PRIVATE');
+    } finally {
+      log.mockRestore();
+    }
   });
   it('keeps the existing batch provider path for permitted police reports', async () => {
     const service = await import('../server/services/document-summarizer');
     vi.mocked(service.createSummaryBatch).mockResolvedValueOnce({ batchId: 'synthetic-batch' } as any);
-    const response = await request(privacyServer).post('/api/document-summary/batch')
+    const owner = request.agent(privacyServer);
+    const response = await owner.post('/api/document-summary/batch')
       .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
       .attach('documents', Buffer.from('Fictional report.'), 'report.txt');
     expect(response.status).toBe(200);
     expect(service.createSummaryBatch).toHaveBeenLastCalledWith([expect.objectContaining({ summaryType: 'police_report' })]);
+    expect(response.headers['cache-control']).toBe('no-store');
+    const path = '/api/document-summary/batch/synthetic-batch';
+    const lookup = vi.mocked(service.getSummaryBatchStatus);
+    lookup.mockClear().mockResolvedValue({ batchId: 'synthetic-batch' } as any);
+    await request(privacyServer).get(path).expect(404).expect('Cache-Control', 'no-store');
+    await owner.get(path + '-other').expect(404);
+    expect(lookup).not.toHaveBeenCalled();
+    await owner.get(path).expect(200).expect('Cache-Control', 'no-store');
+    await owner.post('/api/session/clear').send({}).expect(200);
+    await owner.get(path).expect(404);
+    expect(lookup).toHaveBeenCalledTimes(1);
   });
   it('rejects old narrative letter requests and serves fixed templates', async () => {
     expect((await request(privacyServer).post('/api/generate-letter').send({ letterType: 'utility-hardship', answers: { 'Additional context': 'My account of events' } })).status).toBe(400);

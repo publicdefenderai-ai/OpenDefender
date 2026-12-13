@@ -1,3 +1,7 @@
+import {
+  GUIDANCE_RECOVERY_STORAGE_KEY, RECOVERY_TTL_MS, clearStoredGuidanceRecovery,
+  readStoredGuidanceRecovery, scheduleRecoveryExpiry, type StoredGuidanceRecovery,
+} from '@/lib/guidance-recovery-storage';
 import { BrandShieldIcon } from "@/components/brand-logo";
 import { useState, useEffect, useCallback, useRef } from "react";
 import { useTranslation } from "react-i18next";
@@ -46,58 +50,6 @@ import {
 } from "@/lib/case-guidance-retry";
 
 type EnhancedGuidanceResult = GuidanceViewModel;
-
-const GUIDANCE_RECOVERY_STORAGE_KEY = 'open-defender:case-guidance-recovery';
-
-interface StoredGuidanceRecovery {
-  expiresAt: number;
-  pendingGuidanceData: any;
-  guidanceTimedOut: boolean;
-  guidanceRecoveryError: boolean;
-  guidanceRecoveryOffline: boolean;
-  reviewingTimedOutAnswers: boolean;
-}
-
-function readStoredGuidanceRecovery(): StoredGuidanceRecovery | null {
-  if (typeof window === 'undefined') return null;
-
-  try {
-    const stored = window.sessionStorage.getItem(GUIDANCE_RECOVERY_STORAGE_KEY);
-    if (!stored) return null;
-
-    const parsed = JSON.parse(stored) as Partial<StoredGuidanceRecovery>;
-    if (!Number.isFinite(parsed.expiresAt) || parsed.expiresAt! <= Date.now()) {
-      clearStoredGuidanceRecovery();
-      return null;
-    }
-    if (
-      !parsed.pendingGuidanceData ||
-      typeof parsed.pendingGuidanceData !== 'object' ||
-      (!parsed.guidanceTimedOut && !parsed.reviewingTimedOutAnswers)
-    ) {
-      return null;
-    }
-
-    return {
-      expiresAt: parsed.expiresAt!,
-      pendingGuidanceData: parsed.pendingGuidanceData as Record<string, unknown>,
-      guidanceTimedOut: parsed.guidanceTimedOut === true,
-      guidanceRecoveryError: parsed.guidanceRecoveryError === true,
-      guidanceRecoveryOffline: parsed.guidanceRecoveryOffline === true,
-      reviewingTimedOutAnswers: parsed.reviewingTimedOutAnswers === true,
-    };
-  } catch {
-    return null;
-  }
-}
-
-function clearStoredGuidanceRecovery() {
-  try {
-    window.sessionStorage.removeItem(GUIDANCE_RECOVERY_STORAGE_KEY);
-  } catch {
-    // Session storage may be unavailable in privacy-restricted browsers.
-  }
-}
 
 function PublicDefenderOfficeCard({ office }: { office: PublicDefenderOffice }) {
   const { t } = useTranslation();
@@ -297,6 +249,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   const { t, i18n } = useTranslation();
   const { toast } = useToast();
   const [storedGuidanceRecovery] = useState(readStoredGuidanceRecovery);
+  const recoveryDeadline = useRef(storedGuidanceRecovery?.expiresAt);
   const [showQAFlow, setShowQAFlow] = useState(
     () => presentation === "conversation" || storedGuidanceRecovery?.reviewingTimedOutAnswers === true,
   );
@@ -339,15 +292,22 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       // rules request fails (or the tab reloads before it finishes), the
       // answers must still be available for recovery.
       if (guidanceAttemptInFlightRef.current && pendingGuidanceData) return;
+      recoveryDeadline.current = undefined;
       clearStoredGuidanceRecovery();
       return;
     }
 
     try {
+      // Editing or retrying an expired recovery must not grant it another six hours.
+      recoveryDeadline.current ??= Date.now() + RECOVERY_TTL_MS;
+      if (recoveryDeadline.current <= Date.now()) {
+        clearStoredGuidanceRecovery();
+        return;
+      }
       window.sessionStorage.setItem(
         GUIDANCE_RECOVERY_STORAGE_KEY,
         JSON.stringify({
-          expiresAt: readStoredGuidanceRecovery()?.expiresAt ?? Date.now() + 6 * 60 * 60 * 1000,
+          expiresAt: recoveryDeadline.current,
           pendingGuidanceData,
           guidanceTimedOut,
           guidanceRecoveryError,
@@ -355,6 +315,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           reviewingTimedOutAnswers,
         } satisfies StoredGuidanceRecovery),
       );
+      scheduleRecoveryExpiry();
     } catch {
       // Session storage may be unavailable in privacy-restricted browsers.
     }
@@ -464,11 +425,6 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   // Source checks intentionally run after the core roadmap is returned. Refresh
   // the saved session briefly so optional results become visible without making
   // initial guidance wait on an external provider.
-  useEffect(() => {
-    const timer = window.setInterval(() => { readStoredGuidanceRecovery(); }, 60_000);
-    return () => window.clearInterval(timer);
-  }, []);
-
   const pendingEnrichmentSessionId = guidanceResult?.validation?.sourceEnrichment?.status === 'pending'
     ? guidanceResult.sessionId
     : null;
@@ -813,6 +769,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       // still open and there is no local result yet.
       await legalDataApi.clearSession(guidanceResult?.sessionId);
       // Reset all local state
+      clearStoredGuidanceRecovery();
       setGuidanceResult(null);
       setPendingGuidanceData(null);
       setGuidanceTimedOut(false);

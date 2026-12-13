@@ -212,7 +212,7 @@ export default {
       "freeTitle": "Always Free",
       "freeDesc": "Understanding your rights should not cost money. OpenDefender is free for anyone who needs it.",
       "privacyTitle": "Privacy Protected",
-      "privacyDesc": "A 24-hour session cookie and temporary in-memory records support the service. See the Privacy Policy.",
+      "privacyDesc": "A 6-hour session cookie and temporary in-memory records support the service. See the Privacy Policy.",
       "earlyKnowledgeTitle": "Early Knowledge, Better Outcomes",
       "earlyKnowledgeDesc": "Research shows that early access to legal information leads to better case outcomes. Bail conditions, charges, and police questioning happen before most people see a lawyer. We exist to close that gap.",
       "multilingualTitle": "Available in Your Language",
@@ -653,7 +653,7 @@ export default {
           "juryInstructions": { "title": "Jury-instruction references", "summary": "Selected instruction-series names, numbers, and public document paths associated with charge records.", "freshness": "Coverage is maintained selectively and should be checked against the issuing court.", "limitation": "Some series are paywalled and not all charges or jurisdictions have an instruction reference.", "evidence": "The overlay contains selected instruction references; a citation number is not proof that the current instruction has that wording." },
           "validation": { "title": "External validation services", "summary": "Optional provider lookups support citation, case-law, statute, and municipal-ordinance checks.", "freshness": "Provider availability and responses can change at request time.", "limitation": "Conditional validation is not guaranteed legal accuracy. Provider coverage, authentication, rate limits, and query quality affect results.", "evidence": "The documented services include CourtListener, OpenLaws, and LOCUS-v1. LOCUS is supplementary for local ordinances only." },
           "statistics": { "title": "Statistics cited in content", "summary": "Public statistical references used in educational and support content, separate from the legal-rule datasets.", "freshness": "Statistics can age even when the publication remains available; the cited edition matters.", "limitation": "BJS analytics and live crime-statistics APIs are not active product data sources. Historical statistics do not predict an individual case.", "evidence": "Named references include the U.S. Sentencing Commission FY 2024 Sourcebook and BJS studies on felony defendants and pretrial detention; check the cited publication for scope and date." },
-          "ai": { "title": "AI guidance provider", "summary": "Disclosure of the external provider used for case guidance, summaries, and document assistance.", "freshness": "Provider and model details can change; review the current product disclosure.", "limitation": "AI output may be incomplete, estimated, mistranslated, or wrong. It is not a lawyer, legal advice, or a substitute for the cited source.", "evidence": "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before processing, OpenDefender attempts to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers, but redaction may miss details. API prompts are not used to train models; Anthropic may retain API data for up to 30 days under standard terms. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 24 hours or on restart. This is not attorney-client privileged." }
+          "ai": { "title": "AI guidance provider", "summary": "Disclosure of the external provider used for case guidance, summaries, and document assistance.", "freshness": "Provider and model details can change; review the current product disclosure.", "limitation": "AI output may be incomplete, estimated, mistranslated, or wrong. It is not a lawyer, legal advice, or a substitute for the cited source.", "evidence": "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before processing, OpenDefender attempts to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers, but redaction may miss details. API prompts are not used to train models; Anthropic may retain API data for up to 30 days under standard terms. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged." }
         }
       }
     },
@@ -2548,7 +2548,7 @@ export default {
       "title": "Understand Your Case Roadmap",
       "cancel": "Cancel",
       "stepProgress": "Step {{current}} of {{total}}: {{title}}",
-      "privacyNotice": "A session cookie is used for security. Case records are held in server memory and generally expire within 24 hours.",
+      "privacyNotice": "A session cookie is used for security. Case records are held in server memory and generally expire within 6 hours.",
       "steps": {
         "consent": "Privacy & Consent",
         "jurisdiction": "Your State",
@@ -2562,7 +2562,7 @@ export default {
         "bullet1Head": "Legal information, not legal advice.",
         "bullet1Body": "We explain your rights and what to expect — we don't tell you what to do. For advice on your specific case, an attorney (e.g. a public defender or legal aid attorney) is your best resource.",
         "bullet2Head": "Private by design.",
-        "bullet2Body": "Your answers are held temporarily in server memory rather than a permanent case database. Case records generally expire within 24 hours or are cleared when the service restarts.",
+        "bullet2Body": "Your answers are held temporarily in server memory rather than a permanent case database. Case records generally expire within 6 hours or are cleared when the service restarts.",
         "cardATitle": "Tailored AI Guidance",
         "cardARecommended": "Recommended",
         "cardABody": "Analyzes your specific charges, state, and case stage to build a tailored roadmap.",
@@ -2929,9 +2929,9 @@ export default {
       },
       "privacyNotice": {
         "title": "Your Privacy is Protected",
-        "text": "This guidance is generated from your input. Case records are held in server memory rather than a permanent case database and generally expire within 24 hours or on service restart.",
+        "text": "This guidance is generated from your input. Case records are held in server memory rather than a permanent case database and generally expire within 6 hours or on service restart.",
         "encrypted": "Data is encrypted in transit; temporary records remain in server memory",
-        "autoDelete": "Case records generally expire from server memory within 24 hours",
+        "autoDelete": "Case records generally expire from server memory within 6 hours",
         "piiRedacted": "Automated redaction attempts to remove common identifiers before AI processing",
         "deleteNow": "Delete My Data Now",
         "deleteNote": "Permanently removes all session data"
@@ -3022,7 +3022,7 @@ export default {
       "startHere": "Start here",
       "alternativeStartPrefix": "Or start with the",
       "alternativeStartLabel": "First 24 Hours guide",
-      "privacyNote": "Your responses are held temporarily in server memory and generally expire within 24 hours"
+      "privacyNote": "Your responses are held temporarily in server memory and generally expire within 6 hours"
     },
     "howItWorks": {
       "title": "How It Works",
@@ -3083,15 +3083,15 @@ export default {
       "noStorageTitle": "Temporary Processing",
       "noStorageDesc": "Case inputs use temporary server memory and may be sent to Anthropic for AI guidance",
       "sessionOnlyTitle": "Disclosed Retention",
-      "sessionOnlyDesc": "Case records generally expire within 24 hours; provider records may last longer",
+      "sessionOnlyDesc": "Case records generally expire within 6 hours; provider records may last longer",
       "autoDeleteTitle": "Auto-Delete",
-      "autoDeleteDesc": "Temporary case records generally expire within 24 hours or on service restart",
+      "autoDeleteDesc": "Temporary case records generally expire within 6 hours or on service restart",
       "anonymousTitle": "No Public Account",
       "anonymousDesc": "No public account is required; an essential session cookie and operational metadata are used",
       "disclaimer": "This tool provides general legal information and guidance only. It is not a substitute for professional legal advice. Always consult with a qualified attorney for advice specific to your case.",
       "getStartedButton": "Get Started Now",
       "learnRightsButton": "Learn About Your Rights First",
-      "footerBanner": "We use a 24-hour session cookie and temporary in-memory case records. See the Privacy Policy."
+      "footerBanner": "We use a 6-hour session cookie and temporary in-memory case records. See the Privacy Policy."
     },
     "exitWarning": {
       "title": "Before You Go",
@@ -6212,7 +6212,7 @@ export default {
     "errorDesc": "There was an error with voice input. Please try again."
   },
   "footer": {
-    "privacy": "Case records are held temporarily in server memory and generally expire within 24 hours"
+    "privacy": "Case records are held temporarily in server memory and generally expire within 6 hours"
   },
   "exitWarning": {
     "title": "You have guidance that hasn't been exported",
@@ -7858,7 +7858,7 @@ export default {
     "immigrationGuidance": "Immigration Guidance",
     "immigrationGuidanceDesc": "Rights during ICE encounters, workplace raids, bond hearings, and immigration enforcement.",
     "privacyLabel": "Privacy First:",
-    "privacyText": "We use a 24-hour session cookie and temporary in-memory case records. See the Privacy Policy.",
+    "privacyText": "We use a 6-hour session cookie and temporary in-memory case records. See the Privacy Policy.",
     "sections": {
       "getHelp": {
         "title": "Get Help",
@@ -8693,7 +8693,7 @@ export default {
       "p1": "Features identified as AI-assisted use Anthropic's Claude Sonnet 4.6. They include Case Roadmap and chat guidance, mitigation narrative polishing, the Letter Generator, Document Summarizer and document Q&A, and attorney document generation and summarization.",
       "p2": "The Case Roadmap includes a rules-based mode and can use that mode if AI is unavailable. In rules-based mode, no Roadmap input is sent to Anthropic. Most other AI-assisted features return an error if Anthropic is unavailable rather than silently substituting non-AI output.",
       "p3": "Static rights, support, screening, and resource pages do not generate their text with AI at request time. Their content draws from public legal sources and curated or sometimes synthesized datasets, and may still be incomplete, estimated, outdated, mistranslated, or wrong.",
-      "p4": "Case and feedback records are held in server memory rather than a permanent case database and generally expire within 24 hours or on service restart. Guidance may be cached in memory for about 15 minutes. Some consent, audit, security, and operational metadata may remain in memory until restart or in provider logs under provider retention practices.",
+      "p4": "Case and feedback records are held in server memory rather than a permanent case database and generally expire within 6 hours or on service restart. Guidance may be cached in memory for about 15 minutes. Some consent, audit, security, and operational metadata may remain in memory until restart or in provider logs under provider retention practices.",
       "p5": "AI-generated text is not a substitute for advice from a licensed attorney and is not tailored to every fact. AI can omit information, make mistakes, or produce outdated citations. Verify important details, deadlines, and citations with an attorney and current official sources.",
       "p6_pre": "Before AI processing, we attempt to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers. Automated redaction may miss sensitive details, so avoid submitting unnecessary personal information. See our",
       "p6_post": "for the full details on data handling."

@@ -214,7 +214,7 @@ export default {
       "freeTitle": "Siempre Gratuito",
       "freeDesc": "Entender sus derechos no debería costar dinero. OpenDefender es gratuito para cualquiera que lo necesite.",
       "privacyTitle": "Privacidad Protegida",
-      "privacyDesc": "Una cookie de 24 horas y registros temporales en memoria respaldan el servicio. Consulte la Política de Privacidad.",
+      "privacyDesc": "Una cookie de 6 horas y registros temporales en memoria respaldan el servicio. Consulte la Política de Privacidad.",
       "earlyKnowledgeTitle": "Conocimiento Temprano, Mejores Resultados",
       "earlyKnowledgeDesc": "La investigación muestra que el acceso temprano a información legal conduce a mejores resultados. Las condiciones de fianza, los cargos y el interrogatorio policial ocurren antes de que la mayoría consulten a un abogado. Existimos para cerrar esa brecha.",
       "multilingualTitle": "Disponible en Su Idioma",
@@ -655,7 +655,7 @@ export default {
           "juryInstructions": { "title": "Referencias de instrucciones al jurado", "summary": "Series, números y rutas públicas seleccionadas asociadas con registros de cargos.", "freshness": "La cobertura es selectiva; confirme con el tribunal emisor.", "limitation": "Algunas series son de pago y no todos los cargos o jurisdicciones tienen referencia.", "evidence": "La capa contiene referencias seleccionadas; un número no prueba que el texto actual sea igual." },
           "validation": { "title": "Servicios externos de validación", "summary": "Consultas opcionales apoyan verificaciones de citas, casos, estatutos y ordenanzas municipales.", "freshness": "La disponibilidad y respuesta del proveedor cambia al consultar.", "limitation": "La validación condicional no garantiza exactitud legal. Cobertura, autenticación, límites y consulta afectan el resultado.", "evidence": "Se documentan CourtListener, OpenLaws y LOCUS-v1. LOCUS solo complementa cargos de ordenanzas locales." },
           "statistics": { "title": "Estadísticas citadas en el contenido", "summary": "Referencias estadísticas públicas usadas en contenido educativo y de apoyo, separadas de las bases de reglas legales.", "freshness": "Las estadísticas pueden envejecer aunque la publicación siga disponible; importa la edición citada.", "limitation": "Los análisis BJS y las API de estadísticas delictivas en vivo no son fuentes activas del producto. Las cifras históricas no predicen un caso individual.", "evidence": "Las referencias incluyen el Sourcebook FY 2024 de la U.S. Sentencing Commission y estudios BJS sobre acusados de delitos graves y detención previa al juicio; revise el alcance y fecha de cada publicación." },
-          "ai": { "title": "Proveedor de orientación de IA", "summary": "Divulgación del proveedor externo usado para orientación, resúmenes y documentos.", "freshness": "Los detalles del proveedor pueden cambiar; revise la divulgación actual.", "limitation": "La IA puede estar incompleta, estimada, mal traducida o equivocada. No es abogado ni asesoría legal.", "evidence": "Proveedor: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) por API. Antes de procesar, OpenDefender intenta ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social, pero puede omitir datos. Los prompts de la API no se usan para entrenar modelos; Anthropic puede conservar datos de la API hasta 30 días bajo sus términos estándar. OpenDefender conserva temporalmente casos y comentarios en la memoria del servidor, normalmente hasta 24 horas o un reinicio. No existe privilegio abogado-cliente." }
+          "ai": { "title": "Proveedor de orientación de IA", "summary": "Divulgación del proveedor externo usado para orientación, resúmenes y documentos.", "freshness": "Los detalles del proveedor pueden cambiar; revise la divulgación actual.", "limitation": "La IA puede estar incompleta, estimada, mal traducida o equivocada. No es abogado ni asesoría legal.", "evidence": "Proveedor: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) por API. Antes de procesar, OpenDefender intenta ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social, pero puede omitir datos. Los prompts de la API no se usan para entrenar modelos; Anthropic puede conservar datos de la API hasta 30 días bajo sus términos estándar. OpenDefender conserva temporalmente casos y comentarios en la memoria del servidor, normalmente hasta 6 horas o un reinicio. No existe privilegio abogado-cliente." }
         }
       }
     },
@@ -2550,7 +2550,7 @@ export default {
       "title": "Entienda su Hoja de Ruta del Caso",
       "cancel": "Cancelar",
       "stepProgress": "Paso {{current}} de {{total}}: {{title}}",
-      "privacyNotice": "Se usa una cookie de sesión por seguridad. Los datos del caso se guardan en la memoria del servidor y generalmente se eliminan en 24 horas.",
+      "privacyNotice": "Se usa una cookie de sesión por seguridad. Los datos del caso se guardan en la memoria del servidor y generalmente se eliminan en 6 horas.",
       "steps": {
         "consent": "Privacidad y Consentimiento",
         "jurisdiction": "Su Estado",
@@ -2564,7 +2564,7 @@ export default {
         "bullet1Head": "Información legal, no asesoramiento legal.",
         "bullet1Body": "Explicamos sus derechos y qué esperar — no le decimos qué hacer. Para asesoramiento sobre su caso, un abogado (por ejemplo, un defensor público o un abogado de ayuda legal) es su mejor recurso.",
         "bullet2Head": "Diseñado para proteger su privacidad.",
-        "bullet2Body": "Sus respuestas se mantienen temporalmente en la memoria del servidor, no en una base de datos permanente de casos. Los datos generalmente se eliminan en 24 horas o cuando se reinicia el servicio.",
+        "bullet2Body": "Sus respuestas se mantienen temporalmente en la memoria del servidor, no en una base de datos permanente de casos. Los datos generalmente se eliminan en 6 horas o cuando se reinicia el servicio.",
         "cardATitle": "Orientación adaptada con IA",
         "cardARecommended": "Recomendado",
         "cardABody": "Analiza sus cargos específicos, estado y etapa del caso para crear una hoja de ruta a su medida.",
@@ -2931,9 +2931,9 @@ export default {
       },
       "privacyNotice": {
         "title": "Su Privacidad está Protegida",
-        "text": "Esta orientación se genera a partir de sus datos. Los registros de caso se guardan en memoria, no en una base permanente, y generalmente caducan en 24 horas o al reiniciar.",
+        "text": "Esta orientación se genera a partir de sus datos. Los registros de caso se guardan en memoria, no en una base permanente, y generalmente caducan en 6 horas o al reiniciar.",
         "encrypted": "Los datos se cifran en tránsito; los registros temporales quedan en memoria del servidor",
-        "autoDelete": "Los registros de caso generalmente caducan de la memoria en 24 horas",
+        "autoDelete": "Los registros de caso generalmente caducan de la memoria en 6 horas",
         "piiRedacted": "La redacción automática intenta quitar identificadores comunes antes del procesamiento con IA",
         "deleteNow": "Eliminar Mis Datos Ahora",
         "deleteNote": "Elimina permanentemente todos los datos de la sesión"
@@ -3024,7 +3024,7 @@ export default {
       "startHere": "Comience aquí",
       "alternativeStartPrefix": "O comience con la guía de",
       "alternativeStartLabel": "las primeras 24 horas",
-      "privacyNote": "Sus respuestas se guardan temporalmente en memoria y generalmente caducan en 24 horas"
+      "privacyNote": "Sus respuestas se guardan temporalmente en memoria y generalmente caducan en 6 horas"
     },
     "howItWorks": {
       "title": "Cómo Funciona la Orientación Personalizada",
@@ -3085,15 +3085,15 @@ export default {
       "noStorageTitle": "Procesamiento Temporal",
       "noStorageDesc": "Los datos del caso usan memoria temporal del servidor y pueden enviarse a Anthropic para orientación con IA",
       "sessionOnlyTitle": "Retención Informada",
-      "sessionOnlyDesc": "Los registros del caso suelen caducar en 24 horas; los registros de proveedores pueden durar más",
+      "sessionOnlyDesc": "Los registros del caso suelen caducar en 6 horas; los registros de proveedores pueden durar más",
       "autoDeleteTitle": "Eliminación Automática",
-      "autoDeleteDesc": "Los registros temporales suelen caducar en 24 horas o al reiniciar el servicio",
+      "autoDeleteDesc": "Los registros temporales suelen caducar en 6 horas o al reiniciar el servicio",
       "anonymousTitle": "Sin Cuenta Pública",
       "anonymousDesc": "No se requiere una cuenta pública; se usa una cookie esencial y metadatos operativos",
       "disclaimer": "Esta herramienta proporciona información y orientación legal general únicamente. No sustituye el asesoramiento legal profesional. Siempre consulte con un abogado calificado para obtener asesoramiento específico a su caso.",
       "getStartedButton": "Comenzar Ahora",
       "learnRightsButton": "Aprenda Primero Sobre Sus Derechos",
-      "footerBanner": "Usamos una cookie de 24 horas y registros temporales de caso en memoria. Consulte la Política de Privacidad."
+      "footerBanner": "Usamos una cookie de 6 horas y registros temporales de caso en memoria. Consulte la Política de Privacidad."
     },
     "exitWarning": {
       "title": "Antes de Irse",
@@ -6218,7 +6218,7 @@ export default {
     "errorDesc": "Hubo un error con la entrada de voz. Intente de nuevo."
   },
   "footer": {
-    "privacy": "Los registros de caso se guardan temporalmente en memoria y generalmente caducan en 24 horas"
+    "privacy": "Los registros de caso se guardan temporalmente en memoria y generalmente caducan en 6 horas"
   },
   "exitWarning": {
     "title": "Tiene orientación que no ha sido exportada",
@@ -7864,7 +7864,7 @@ export default {
     "immigrationGuidance": "Orientación sobre Inmigración",
     "immigrationGuidanceDesc": "Derechos durante encuentros con ICE, redadas en el trabajo, audiencias de fianza y aplicación de leyes migratorias.",
     "privacyLabel": "Privacidad Primero:",
-    "privacyText": "Usamos una cookie de 24 horas y registros temporales de caso en memoria. Consulte la Política de Privacidad.",
+    "privacyText": "Usamos una cookie de 6 horas y registros temporales de caso en memoria. Consulte la Política de Privacidad.",
     "sections": {
       "getHelp": {
         "title": "Obtener Ayuda",
@@ -8699,7 +8699,7 @@ export default {
       "p1": "Las funciones identificadas como asistidas por IA usan Claude Sonnet 4.6 de Anthropic. Incluyen la Hoja de Ruta y chat, pulido de narrativas de mitigación, Generador de Cartas, resumen y preguntas de documentos, y generación y resumen de documentos para abogados.",
       "p2": "La Hoja de Ruta incluye un modo basado en reglas y puede usarlo si la IA no está disponible. En ese modo no se envían datos de la Hoja de Ruta a Anthropic. La mayoría de las demás funciones asistidas por IA muestran un error si Anthropic no está disponible.",
       "p3": "Las páginas estáticas de derechos, apoyo, evaluación y recursos no generan texto con IA en el momento de la solicitud. Su contenido se basa en fuentes legales públicas y datos seleccionados o a veces sintetizados, y puede estar incompleto, estimado, desactualizado, mal traducido o ser incorrecto.",
-      "p4": "Los registros de caso y comentarios se guardan en memoria del servidor, no en una base permanente, y generalmente caducan en 24 horas o al reiniciar. La orientación puede quedar en caché unos 15 minutos. Algunos metadatos de consentimiento, auditoría, seguridad y operación pueden permanecer hasta el reinicio o en registros de proveedores.",
+      "p4": "Los registros de caso y comentarios se guardan en memoria del servidor, no en una base permanente, y generalmente caducan en 6 horas o al reiniciar. La orientación puede quedar en caché unos 15 minutos. Algunos metadatos de consentimiento, auditoría, seguridad y operación pueden permanecer hasta el reinicio o en registros de proveedores.",
       "p5": "El texto generado por IA no sustituye el asesoramiento de un abogado y no se adapta a todos los hechos. La IA puede omitir información, equivocarse o producir citas desactualizadas. Verifique detalles, plazos y citas importantes con un abogado y fuentes oficiales vigentes.",
       "p6_pre": "Antes del procesamiento con IA intentamos ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social. La redacción automática puede omitir datos sensibles; evite información personal innecesaria. Consulte nuestra",
       "p6_post": "para obtener detalles completos sobre el manejo de datos."
