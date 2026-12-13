@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 
 const read = file => fs.readFileSync(new URL(file, import.meta.url));
 const hash = value => createHash('sha256').update(value).digest('hex');
-const metadataHash = '47bed3a37726c0a050c7d3c06ec574874225f9a73db681eaf37462cd439da80c';
+const metadataHash = 'f75426ba4c91c6a4d0dc6e683611776b648da227ea828e7ff35b34b5e95c0f3e';
 
 export function regulationSources(bytes = read('camp-regulations.json'), readPdf = read) {
   if (hash(bytes) !== metadataHash) throw Error('Camp regulatory source or page extraction changed');
@@ -37,7 +37,7 @@ export function campRegulations(scope, docs) {
   return {
     scope, penalSubdivision:'140.10(b)', publicHealthSubdivision:day?'1392(2)':'1392(1)',
     publicationReady:false, clearsHold:false,
-    historicalEdition:{asPrinted:'2016-06-22', cover:span('historical',1,'CHAPTER 1'), definition,
+    historicalEdition:{amendmentsEffective:'2016-06-22', cover:span('historical',1,'CHAPTER 1'), definition,
       application:[span('historical',10,'7-2.3 Application.'),span('historical',11,'(6) school districts','7-2.4 Permit.')],
       limits:day
         ? 'The 2016 §7-2.2(a) text specifies two or more activities, including at least one within (l). Its duration/overnight connector differs from PBH §1392(2). Keep both statutory conditions. Traveling camp rules are separate.'
@@ -52,7 +52,7 @@ export function campRegulations(scope, docs) {
       publishedParagraphs:[1,5,6,7], omittedParagraphs:[2,3,4,8,9,10,11],
       application:day
         ? 'Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The notice omits the proposed day-count clause.'
-        : 'Review the fewer-than-ten and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The notice omits the proposed overnight-duration clause.'},
+        : 'Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The notice omits the proposed overnight-duration clause.'},
     boundary:'Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.',
     remaining:'Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain.'
   };

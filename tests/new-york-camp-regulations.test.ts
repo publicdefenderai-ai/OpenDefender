@@ -14,6 +14,9 @@ const docs = regulationSources();
 const [night,day] = build().records.slice(3).map((r:any)=>r.campQualification.regulatoryEvidence);
 
 it('distinguishes both historical definitions and keeps the risk definition across its page break',()=>{
+  expect(night.historicalEdition.amendmentsEffective).toBe('2016-06-22');
+  expect(night.adoption.application).toContain('drop-in');
+  expect(night.adoption.exclusions.text).toContain('(5) unscheduled or drop-in programs');
   expect(night.publicHealthSubdivision).toBe('1392(1)');
   expect(day.publicHealthSubdivision).toBe('1392(2)');
   expect(night.historicalEdition.definition[0].text).toContain('under 18');
@@ -53,6 +56,7 @@ it('rejects missing pages, replaced PDFs, shifted scopes and proposed text subst
 });
 
 it('retains all three PDF baselines and both affected applications in monitoring',async()=>{
+  expect(docs.adoption.sourceUrl).toBe('https://dos.ny.gov/system/files/documents/2026/10/100726.pdf');
   const inventory=await newYorkInventory();
   for(const d of Object.values(docs) as any[]){
     expect(allowedUrl(d.sourceUrl)).toBe(d.sourceUrl);
