@@ -19,7 +19,7 @@
  * response shaping untouched.
  */
 
-import { describe, it, expect, vi, beforeAll, afterEach } from 'vitest';
+import { describe, it, expect, vi, beforeAll, afterEach, afterAll } from 'vitest';
 import request from 'supertest';
 import express from 'express';
 import {
@@ -1010,5 +1010,53 @@ describe('questionnaire answers in the returned plan', () => {
     const res = await request(testApp).post('/api/legal-guidance/rules')
       .send({ ...VALID_BODY, hasAttorney: answer, caseStage: '', custodyStatus: 'released' }).expect(200);
     expect(res.body.guidance.caseData).toMatchObject({ hasAttorney: answer ?? null, caseStage: 'unsure' });
+  });
+});
+
+// Reuse the existing offline route harness; no provider or database connections.
+describe('public document and letter privacy HTTP boundaries', () => {
+  let privacyServer: import('node:http').Server;
+  beforeAll(async () => {
+    const { createServer } = await import('node:http');
+    privacyServer = createServer(testApp);
+    await new Promise<void>(resolve => privacyServer.listen(0, '127.0.0.1', resolve));
+  });
+  afterAll(async () => { if (privacyServer?.listening) await new Promise<void>(resolve => privacyServer.close(() => resolve())); });
+  it('rejects broad uploads and batches before invoking the provider', async () => {
+    const service = await import('../server/services/document-summarizer');
+    vi.mocked(service.summarizeDocument).mockClear();
+    vi.mocked(service.createSummaryBatch).mockClear();
+    for (const [endpoint, field] of [['summarize', 'document'], ['batch', 'documents']]) {
+      const response = await request(privacyServer).post(`/api/document-summary/${endpoint}`)
+        .field('consentGiven', 'true').field('summaryType', 'general')
+        .attach(field, Buffer.from('Synthetic notice.'), 'notice.txt');
+      expect(response.status).toBe(400);
+    }
+    expect(service.summarizeDocument).not.toHaveBeenCalled();
+    expect(service.createSummaryBatch).not.toHaveBeenCalled();
+  });
+  it('accepts a confirmed police report without forwarding the original filename', async () => {
+    const service = await import('../server/services/document-summarizer');
+    vi.mocked(service.summarizeDocument).mockResolvedValueOnce({ documentType: 'Police report', extractedText: 'A fictional report attributes an allegation to a witness.', summary: 'Fictional summary', usageMetrics: { inputTokens: 1, outputTokens: 1 } } as any);
+    const response = await request(privacyServer).post('/api/document-summary/summarize')
+      .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
+      .attach('document', Buffer.from('Fictional report.'), 'report.txt');
+    expect(response.status).toBe(200);
+    expect(service.summarizeDocument).toHaveBeenLastCalledWith(expect.objectContaining({ summaryType: 'police_report', filename: 'Uploaded document' }));
+  });
+  it('keeps the existing batch provider path for permitted police reports', async () => {
+    const service = await import('../server/services/document-summarizer');
+    vi.mocked(service.createSummaryBatch).mockResolvedValueOnce({ batchId: 'synthetic-batch' } as any);
+    const response = await request(privacyServer).post('/api/document-summary/batch')
+      .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
+      .attach('documents', Buffer.from('Fictional report.'), 'report.txt');
+    expect(response.status).toBe(200);
+    expect(service.createSummaryBatch).toHaveBeenLastCalledWith([expect.objectContaining({ summaryType: 'police_report' })]);
+  });
+  it('rejects old narrative letter requests and serves fixed templates', async () => {
+    expect((await request(privacyServer).post('/api/generate-letter').send({ letterType: 'utility-hardship', answers: { 'Additional context': 'My account of events' } })).status).toBe(400);
+    const response = await request(privacyServer).post('/api/generate-letter').send({ letterType: 'utility-hardship', answers: { response: 'written' } });
+    expect(response.status).toBe(200);
+    expect(response.body.letter).toContain('Please respond in writing');
   });
 });

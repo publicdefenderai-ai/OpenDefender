@@ -1,3 +1,4 @@
+import { documentPrivacyCopy } from '@shared/document-privacy-copy';
 /**
  * Document Summarizer Component
  *
@@ -91,16 +92,12 @@ const SUPPORTED_TYPES = [
   { ext: 'WebP', mime: 'image/webp', maxSize: '5MB' },
 ];
 
-const DOCUMENT_TYPES = [
-  { value: 'legal_document', labelKey: 'contract' },
-  { value: 'court_filing', labelKey: 'courtFiling' },
-  { value: 'evidence', labelKey: 'evidence' },
-  { value: 'general', labelKey: 'general' },
-  { value: 'police_report', labelKey: 'policeReport' },
-];
+const DOCUMENT_TYPES = ['notice', 'charging_document', 'court_order', 'police_report', 'unsure'];
 
 export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentation = "embedded" }: DocumentSummarizerProps) {
   const { t, i18n } = useTranslation();
+  const privacyCopy = documentPrivacyCopy[i18n.language.startsWith('es') ? 'es' : i18n.language.startsWith('zh') ? 'zh' : 'en'];
+  const [permittedConfirmed, setPermittedConfirmed] = useState(false);
   const reducedMotion = useReducedMotion();
   const selectedLanguage: 'en' | 'es' | 'zh' = i18n.language.startsWith('es')
     ? 'es'
@@ -113,7 +110,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
   const [consentGiven, setConsentGiven] = useState(false);
 
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
-  const [documentType, setDocumentType] = useState('general');
+  const [documentType, setDocumentType] = useState('');
   const [isProcessing, setIsProcessing] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [isDragging, setIsDragging] = useState(false);
@@ -129,26 +126,22 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
     setStep('upload');
   };
 
-  const handleFileSelect = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      // Validate file type
-      const isSupported = SUPPORTED_TYPES.some(t => t.mime === file.type);
-      if (!isSupported) {
-        setError(`Unsupported file type. Please upload: ${SUPPORTED_TYPES.map(t => t.ext).join(', ')}`);
-        return;
-      }
-
-      // Match the server's per-format limits.
-      const limitMB = file.type.startsWith('image/') ? 5 : file.type === 'text/plain' ? 1 : 10;
-      if (file.size > limitMB * 1024 * 1024) {
-        setError(`File is too large. Maximum size is ${limitMB}MB.`);
-        return;
-      }
-
-      setSelectedFile(file);
-      setError(null);
+  const selectFile = useCallback((file: File | undefined) => {
+    if (!file) return;
+    // A confirmation only applies to the exact file and category on screen.
+    setPermittedConfirmed(false);
+    if (fileInputRef.current) fileInputRef.current.value = '';
+    if (!SUPPORTED_TYPES.some(t => t.mime === file.type)) {
+      setError(`Unsupported file type. Please upload: ${SUPPORTED_TYPES.map(t => t.ext).join(', ')}`);
+      return;
     }
+    const limitMB = file.type.startsWith('image/') ? 5 : file.type === 'text/plain' ? 1 : 10;
+    if (file.size > limitMB * 1024 * 1024) {
+      setError(`File is too large. Maximum size is ${limitMB}MB.`);
+      return;
+    }
+    setSelectedFile(file);
+    setError(null);
   }, []);
 
   const handleDrop = useCallback((e: React.DragEvent) => {
@@ -156,23 +149,8 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
     e.stopPropagation();
     setIsDragging(false);
     dragCounter.current = 0;
-    
-    const file = e.dataTransfer.files?.[0];
-    if (file) {
-      const isSupported = SUPPORTED_TYPES.some(t => t.mime === file.type);
-      if (!isSupported) {
-        setError(`Unsupported file type. Please upload: ${SUPPORTED_TYPES.map(t => t.ext).join(', ')}`);
-        return;
-      }
-      const limitMB = file.type.startsWith('image/') ? 5 : file.type === 'text/plain' ? 1 : 10;
-      if (file.size > limitMB * 1024 * 1024) {
-        setError(`File is too large. Maximum size is ${limitMB}MB.`);
-        return;
-      }
-      setSelectedFile(file);
-      setError(null);
-    }
-  }, []);
+    selectFile(e.dataTransfer.files?.[0]);
+  }, [selectFile]);
 
   const handleDragOver = useCallback((e: React.DragEvent) => {
     e.preventDefault();
@@ -202,7 +180,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
   }, []);
 
   const handleSubmit = async () => {
-    if (!selectedFile) return;
+    if (!selectedFile || !documentType || documentType === 'unsure' || !permittedConfirmed) return;
 
     // Check CAPTCHA if required
     if (captchaRequired && !captchaToken) {
@@ -218,6 +196,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
       const formData = new FormData();
       formData.append('document', selectedFile);
       formData.append('consentGiven', 'true');
+      formData.append('permittedDocumentConfirmed', String(permittedConfirmed));
       formData.append('language', selectedLanguage);
       formData.append('summaryType', documentType);
       if (captchaToken && captchaToken !== 'not-required') {
@@ -270,6 +249,8 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
     setSummary(null);
     setError(null);
     setStep('disclosure');
+    setDocumentType('');
+    setPermittedConfirmed(false);
     setConsentGiven(false);
     setIsDragging(false);
     dragCounter.current = 0;
@@ -398,15 +379,9 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                     <p><strong>{t('privacyPolicy.documentSummarizer.tool.consentHeading')}</strong></p>
                   </div>
                   <ul className="list-disc list-inside space-y-2 text-sm">
-                    <li>{t('privacyPolicy.documentSummarizer.tool.memoryProcessing')}</li>
+                    <li>{privacyCopy.memory}</li>
                     <li>
-                      {t('privacyPolicy.documentSummarizer.tool.summaryLibrary')}
-                    </li>
-                    <li>
-                      {t('privacyPolicy.documentSummarizer.tool.aiProcessing')}
-                    </li>
-                    <li>
-                      {t('privacyPolicy.documentSummarizer.tool.providerRetention')}
+                      {t('privacyPolicy.documentSummarizer.tool.providerRetention')} <a className="underline" href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" target="_blank" rel="noopener noreferrer">{privacyCopy.more}</a>
                     </li>
                     <li>
                       {t('privacyPolicy.documentSummarizer.tool.courtProceedings')}
@@ -467,6 +442,29 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
               )}
 
               <p className="text-sm text-muted-foreground" data-testid="summary-image-text-note">{t('privacyPolicy.documentSummarizer.tool.imageTextNote')}</p>
+              {/* Document Type Selection */}
+              <div className="space-y-2">
+                <Label htmlFor="summary-category">{privacyCopy.choose}</Label>
+                <Select value={documentType} onValueChange={value => { setDocumentType(value); setPermittedConfirmed(false); }}>
+                  <SelectTrigger id="summary-category" data-testid="summary-document-type">
+                    <SelectValue placeholder={privacyCopy.choose} />
+                  </SelectTrigger>
+                  <SelectContent>
+                    {DOCUMENT_TYPES.map((type, index) => (
+                      <SelectItem key={type} value={type}>
+                          {privacyCopy.categories[index]}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
+
+              {documentType === 'unsure' ? <p><a href="/document-library" className="underline">{privacyCopy.help}</a></p> : <div className="rounded-lg bg-muted p-4 text-sm space-y-3">
+                <strong>{privacyCopy.avoid}</strong>
+                <ul className="list-disc pl-5 space-y-1">{privacyCopy.excluded.map(item => <li key={item}>{item}</li>)}</ul>
+                <p>{privacyCopy.police}</p>
+              </div>}
+              {documentType !== 'unsure' && <>
               {/* File Drop Zone */}
               <div
                 onClick={(event) => {
@@ -483,7 +481,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                   ref={fileInputRef}
                   type="file"
                   accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"
-                  onChange={handleFileSelect}
+                  onChange={event => selectFile(event.target.files?.[0])}
                   className="sr-only"
                   aria-label={t('privacyPolicy.documentSummarizer.tool.clickOrDrag')}
                 />
@@ -500,6 +498,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                       size="sm"
                       onClick={(e) => {
                         e.stopPropagation();
+                        setPermittedConfirmed(false);
                         setSelectedFile(null);
                       }}
                     >
@@ -529,23 +528,14 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                 )}
               </div>
 
-              {/* Document Type Selection */}
-              <div className="space-y-2">
-                <Label>{t('privacyPolicy.documentSummarizer.tool.documentType')}</Label>
-                <Select value={documentType} onValueChange={setDocumentType}>
-                  <SelectTrigger data-testid="summary-document-type">
-                    <SelectValue />
-                  </SelectTrigger>
-                  <SelectContent>
-                    {DOCUMENT_TYPES.map(type => (
-                      <SelectItem key={type.value} value={type.value}>
-                          {t(`privacyPolicy.documentSummarizer.tool.documentTypes.${type.labelKey}`)}
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
-              </div>
-
+              {selectedFile && documentType && (
+                <label className="flex items-start gap-2 font-medium">
+                  <input className="mt-1" type="checkbox" checked={permittedConfirmed}
+                    onChange={event => setPermittedConfirmed(event.target.checked)} />
+                  {privacyCopy.confirm}
+                </label>
+              )}
+              </>}
               {/* Supported formats info */}
               <div className="flex flex-wrap gap-2">
                 <span className="text-sm text-muted-foreground">{t('privacyPolicy.documentSummarizer.tool.supported')}</span>
@@ -568,7 +558,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                 <Button
                   data-testid="summary-submit"
                   onClick={handleSubmit}
-                  disabled={!selectedFile || (captchaRequired && !captchaToken) || !!aiUnavailable}
+                  disabled={!documentType || documentType === 'unsure' || !permittedConfirmed || !selectedFile || (captchaRequired && !captchaToken) || !!aiUnavailable}
                   className="min-h-[44px] flex-1"
                 >
                   {t('privacyPolicy.documentSummarizer.tool.summarize')}

@@ -249,7 +249,7 @@ function buildSystemPrompt(language: 'en' | 'es' | 'zh', summaryType: string): s
     general: 'This is a general legal document. Identify its type and summarize its key contents.',
     legal_document: 'This is a formal legal document. Focus on legal obligations, rights, and requirements.',
     court_filing: 'This is a court filing. Identify the case details, claims, and required responses.',
-    police_report: 'This is a police report. Summarize the incident, charges, and evidence mentioned.',
+    police_report: 'This is a police report. Attribute every allegation and reported statement to its source. Do not present allegations as established facts, infer guilt, or treat the user as the person described. Explain the report without asking for the user’s account of events.',
     evidence: 'This document may be used as evidence. Identify what it proves or disproves and its relevance.',
   };
 

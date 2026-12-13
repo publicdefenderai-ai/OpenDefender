@@ -15,7 +15,7 @@ export default {
   translation: {
   design: {
     letterHeadline: "Find the words for what you need.",
-    letterDescription: "Draft a letter to your employer, landlord, or utility company. Choose a purpose, add context, then review and edit.",
+    letterDescription: "Choose a purpose and response preference, then copy or print a neutral letter template.",
 
     summaryHeadline: "Understand what’s in front of you.",
     summaryDescription: "Turn a document into a plain-language overview, with important details to check against the original.",
@@ -5597,14 +5597,14 @@ export default {
         "memoryProcessing": "OpenDefender does not write your document to a persistent document database. It is processed in temporary server memory while the summary is generated.",
         "summaryLibrary": "OpenDefender does not create a permanent summary library. The result is returned to this browser; download a copy if you want to keep one.",
         "aiProcessing": "Your document will be analyzed by Claude, an AI service from Anthropic.",
-        "providerRetention": "Anthropic processes the document text. Under its standard commercial API terms, inputs and outputs may be retained for up to 30 days for operational and safety purposes and are not used for model training by default. OpenDefender does not represent that zero-data-retention terms apply.",
+        "providerRetention": "OpenDefender sends document text, including text read from images, to Anthropic for summarization. Anthropic may keep that text and the summary for up to 30 days, and sometimes longer under its terms.",
         "courtProceedings": "If you are involved in a legal case, you might be asked in court about resources you used to understand legal documents, including this tool.",
         "notLegalAdvice": "This tool provides informational summaries, not legal advice. AI can make mistakes or miss important details. Have an attorney review important legal documents.",
         "reviewLinks": "Review:",
         "privacyLink": "Privacy Policy",
         "termsLink": "Terms of Service",
         "disclosureLink": "Full disclosure",
-        "consentAgreement": "I understand and agree to the information above. I understand that this tool provides informational summaries, not legal advice, and that I should consult an attorney for legal guidance.",
+        "consentAgreement": "I understand how my document will be used and agree to send its text to Anthropic. I understand the summary is not legal advice.",
         "continue": "Continue to Upload Document",
         "chooseDifferent": "Choose Different File",
         "dropHere": "Drop your file here",
@@ -5630,7 +5630,7 @@ export default {
         "disclaimerTitle": "Disclaimer",
         "disclaimerBody": "This AI-generated summary is for information only, not legal advice. It may contain mistakes or miss important details. Ask an attorney to review the original document.",
         "privacyTitle": "Privacy and retention",
-        "privacyBody": "OpenDefender does not save a permanent document or summary library. Temporary server-memory processing and Anthropic's possible 30-day API retention apply. Download a copy if you want to keep one.",
+        "privacyBody": "OpenDefender sends document text, including text read from images, to Anthropic for summarization. Anthropic may keep that text and the summary for up to 30 days, and sometimes longer under its terms.",
         "downloadSummary": "Download Summary",
         "another": "Summarize Another Document"
       }

@@ -1,6 +1,8 @@
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
 import { ExpiringMap } from "./utils/expiring-map";
 import { answeredBoolean } from "../shared/guidance-answers";
+import { letterRequestSchema, buildLetter } from '../shared/neutral-letter-templates';
+import { publicUploadSchema, summaryMode } from '../shared/document-input-policy';
 import { parseChargePagination, paginateCharges } from "./charge-pagination";
 import type { Express, Request, Response, NextFunction } from "express";
 import { CLAUDE_MODEL_SONNET_DISPLAY_NAME } from "./config/ai-model";
@@ -62,7 +64,7 @@ import { generateDocx } from "./services/attorney-docs/docx-generator";
 import { addChargesToSearchIndex, search, buildSearchIndex, getSearchIndexStats } from "./services/search-indexer";
 import { z } from "zod";
 import multer from "multer";
-import { summarizeDocument, validateFile, getSupportedFileTypes, createSummaryBatch, getSummaryBatchStatus, cancelSummaryBatch, redactDocumentPII } from "./services/document-summarizer";
+import { summarizeDocument, validateFile, getSupportedFileTypes, createSummaryBatch, getSummaryBatchStatus, cancelSummaryBatch } from "./services/document-summarizer";
 import { requireCaptcha } from "./middleware/captcha-middleware";
 import { isAttorneyPortalEnabled } from "./middleware/attorney-portal-gate";
 import { getCaptchaSiteKey, isCaptchaRequired } from "./services/captcha-verification";
@@ -3136,35 +3138,24 @@ export async function registerRoutes(
   });
 
   /**
-   * Generate a personalized letter using Claude AI (non-legal life support tool).
-   * Takes a letter type + situation answers, returns a drafted letter with placeholders.
+   * Assemble a neutral local letter template (non-legal life support tool).
+   * Takes a letter purpose and fixed response preference; returns placeholders.
    * No personal data is collected — placeholders ([YOUR NAME], etc.) are filled by the user.
    */
   app.post(
     '/api/generate-letter',
-    // 10 KB exceeds the eight short answer fields without allowing a hidden long prompt.
+    // Local template compatibility endpoint: only fixed choices are accepted.
     aiBodySizeLimit(TEN_KB),
-    requireServiceBudget('letter-generator'),
-    aiRateLimiter,
-    aiDailyLimiter,
-    requireCaptcha,  // H-4: prevent automated abuse of this AI endpoint
+    rateLimit({
+      windowMs: 60_000,
+      max: 30,
+      standardHeaders: true,
+      legacyHeaders: false,
+      message: { success: false, error: 'Please wait a minute before creating another letter.' },
+    }),
     async (req: Request, res: Response) => {
       try {
-        const bodySchema = z.object({
-          letterType: z.enum([
-            'employer-court-dates',
-            'employer-explain-absence',
-            'employer-record-disclosure',
-            'landlord-payment-plan',
-            'landlord-situation-notice',
-            'utility-hardship',
-          ]),
-          answers: z.record(z.string(), z.string().max(500)).refine(
-            (obj) => Object.keys(obj).length <= 8,
-            'Too many answer fields'
-          ),
-          language: z.enum(['en', 'es', 'zh']).default('en'),
-        });
+        const bodySchema = letterRequestSchema;
 
         const parseResult = bodySchema.safeParse(req.body);
         if (!parseResult.success) {
@@ -3174,15 +3165,7 @@ export async function registerRoutes(
           });
         }
 
-        // H-4: Redact any PII a user may have entered in answer fields before
-        // they reach Claude. The letter generator uses placeholders, but users
-        // sometimes fill in real names/addresses in the context fields.
-        const sanitizedAnswers = Object.fromEntries(
-          Object.entries(parseResult.data.answers).map(([k, v]) => [k, redactDocumentPII(v)])
-        );
-
-        const { generateLetter } = await import('./services/letter-generator.js');
-        const result = await generateLetter({ ...parseResult.data, answers: sanitizedAnswers });
+        const result = buildLetter(parseResult.data);
 
         return res.json({ success: true, ...result });
       } catch (err) {
@@ -3273,16 +3256,22 @@ export async function registerRoutes(
         }
       }
 
-      const language = (req.body.language as 'en' | 'es' | 'zh') || 'en';
-      const summaryType = req.body.summaryType || 'general';
+      const selection = publicUploadSchema.safeParse(req.body);
+      if (!selection.success) {
+        (req as any).file = null;
+        (req as any).files = null;
+        return res.status(400).json({ success: false, error: 'Select an allowed document category and confirm that every document, including attachments and annotations, is permitted.' });
+      }
+      const { language } = selection.data;
+      const summaryType = summaryMode(selection.data.summaryType);
 
-      devLog('doc-summary', `Processing ${file.originalname} (${file.size} bytes)`);
+      devLog('doc-summary', `Processing document (${file.size} bytes)`);
 
       // Summarize in temporary OpenDefender memory; Anthropic's disclosed retention applies.
       const summary = await summarizeDocument({
         file: file.buffer,
         mimeType: file.mimetype,
-        filename: file.originalname,
+        filename: 'Uploaded document',
         language,
         summaryType,
       });
@@ -3380,7 +3369,7 @@ export async function registerRoutes(
       }
 
       const language = (req.body.language as 'en' | 'es' | 'zh') || 'en';
-      const summaryType = req.body.summaryType || 'legal_document';
+      const summaryType = ['notice', 'charging_document', 'court_order', 'police_report'].includes(req.body.summaryType) ? summaryMode(req.body.summaryType) : req.body.summaryType || 'legal_document';
 
       devLog('attorney-doc-summary', `Processing ${file.originalname} (${file.size} bytes)`);
 
@@ -3462,13 +3451,18 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'Consent required before processing documents.' });
         }
 
-        const language = (req.body.language as 'en' | 'es') || 'en';
-        const summaryType = req.body.summaryType || 'general';
+        const selection = publicUploadSchema.safeParse(req.body);
+        if (!selection.success) {
+          (req as any).files = null;
+          return res.status(400).json({ success: false, error: 'Select an allowed category and confirm all documents and attachments are permitted.' });
+        }
+        const { language } = selection.data;
+        const summaryType = summaryMode(selection.data.summaryType);
 
-        const documents = files.map((f) => ({
+        const documents = files.map((f, index) => ({
           file: f.buffer,
           mimeType: f.mimetype,
-          filename: f.originalname,
+          filename: `Document ${index + 1}`,
           language,
           summaryType,
         }));

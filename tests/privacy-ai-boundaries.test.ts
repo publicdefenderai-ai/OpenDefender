@@ -20,8 +20,10 @@ describe('private input at actual SDK boundaries',()=>{
   const result=await summarizeDocument({file:Buffer.from(privateText),mimeType:'text/plain',filename:'Avery-Exampleton-123-45-6789.txt'});
   assertSanitized();expect(JSON.stringify(mocks.create.mock.calls)).not.toContain('Avery-Exampleton');expect(result.extractedText).toBeUndefined();
  });
- it('redacts letter answers and arbitrary answer keys inside the service',async()=>{
-  await generateLetter({letterType:'utility-hardship',answers:{[privateText]:privateText}});assertSanitized();
+ it('rejects arbitrary letter answers and renders fixed choices without an SDK call',async()=>{
+  await expect(generateLetter({letterType:'utility-hardship',answers:{[privateText]:privateText}})).rejects.toThrow();
+  await generateLetter({letterType:'utility-hardship',answers:{response:'written'}});
+  expect(mocks.create).not.toHaveBeenCalled();
  });
  it('redacts mitigation text while retaining the no-added-facts guard',async()=>{
   mocks.create.mockResolvedValueOnce({content:[{type:'text',text:'community support'}],usage:{input_tokens:1,output_tokens:1}});
@@ -48,10 +50,9 @@ it('preserves code citations, case numbers and non-person name labels', () => {
  expect(redactText(legalText)).toBe(legalText);
  expect(redactText('Name: Avery Exampleton.\nZIP: 90210. DL: A1234567.')).not.toMatch(/Avery Exampleton|90210|A1234567/);
 });
-it('preserves legal identifiers at document and letter SDK boundaries while redacting personal data', async () => {
+it('preserves legal identifiers at the document SDK boundary while redacting personal data', async () => {
  await summarizeDocument({file:Buffer.from(legalText+'\n'+privateText),mimeType:'text/plain',filename:'notice.txt'});
  assertSanitized();expect(JSON.stringify(mocks.create.mock.calls.at(-1))).toContain('PC 12022');expect(JSON.stringify(mocks.create.mock.calls.at(-1))).toContain('CR1234567');
- await generateLetter({letterType:'utility-hardship',answers:{context:legalText+'\n'+privateText}});
  assertSanitized();expect(JSON.stringify(mocks.create.mock.calls.at(-1))).toContain('HS 11350');expect(JSON.stringify(mocks.create.mock.calls.at(-1))).toContain('Charge name: Theft of property.');
 });
 it.each(['image/gif'])('rejects %s in single and batch services before any SDK call',async mimeType=>{
