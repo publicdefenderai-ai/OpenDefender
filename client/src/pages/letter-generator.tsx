@@ -312,7 +312,7 @@ export default function LetterGenerator() {
         .replace(/\[(DATE|FECHA|日期)\]/g, original => date || original)
         .replace(/\[(RECIPIENT|DESTINATARIO|收件人)\]/, original => answers.recipient?.trim() || original);
       const employer = selectedType.startsWith('employer-') && answers.employer?.trim();
-      setResult({ ...draft, letter: employer ? employer + '\n' + letter : letter });
+      setResult({ ...draft, letter: employer ? employer + '\n\n' + letter : letter });
       setState("result");
     } catch (err) {
       setError(err instanceof Error ? err.message : t("letterGenerator.genericError"));

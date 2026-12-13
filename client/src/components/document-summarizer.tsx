@@ -126,52 +126,31 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
     setStep('upload');
   };
 
-  const handleFileSelect = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      // Validate file type
-      const isSupported = SUPPORTED_TYPES.some(t => t.mime === file.type);
-      if (!isSupported) {
-        setError(`Unsupported file type. Please upload: ${SUPPORTED_TYPES.map(t => t.ext).join(', ')}`);
-        return;
-      }
-
-      // Match the server's per-format limits.
-      const limitMB = file.type.startsWith('image/') ? 5 : file.type === 'text/plain' ? 1 : 10;
-      if (file.size > limitMB * 1024 * 1024) {
-        setError(`File is too large. Maximum size is ${limitMB}MB.`);
-        return;
-      }
-
-      if (selectedFile) setPermittedConfirmed(false);
-      setSelectedFile(file);
-      setError(null);
+  const selectFile = useCallback((file: File | undefined) => {
+    if (!file) return;
+    // A confirmation only applies to the exact file and category on screen.
+    setPermittedConfirmed(false);
+    if (fileInputRef.current) fileInputRef.current.value = '';
+    if (!SUPPORTED_TYPES.some(t => t.mime === file.type)) {
+      setError(`Unsupported file type. Please upload: ${SUPPORTED_TYPES.map(t => t.ext).join(', ')}`);
+      return;
     }
-  }, [selectedFile]);
+    const limitMB = file.type.startsWith('image/') ? 5 : file.type === 'text/plain' ? 1 : 10;
+    if (file.size > limitMB * 1024 * 1024) {
+      setError(`File is too large. Maximum size is ${limitMB}MB.`);
+      return;
+    }
+    setSelectedFile(file);
+    setError(null);
+  }, []);
 
   const handleDrop = useCallback((e: React.DragEvent) => {
     e.preventDefault();
     e.stopPropagation();
     setIsDragging(false);
     dragCounter.current = 0;
-    
-    const file = e.dataTransfer.files?.[0];
-    if (file) {
-      const isSupported = SUPPORTED_TYPES.some(t => t.mime === file.type);
-      if (!isSupported) {
-        setError(`Unsupported file type. Please upload: ${SUPPORTED_TYPES.map(t => t.ext).join(', ')}`);
-        return;
-      }
-      const limitMB = file.type.startsWith('image/') ? 5 : file.type === 'text/plain' ? 1 : 10;
-      if (file.size > limitMB * 1024 * 1024) {
-        setError(`File is too large. Maximum size is ${limitMB}MB.`);
-        return;
-      }
-      if (selectedFile) setPermittedConfirmed(false);
-      setSelectedFile(file);
-      setError(null);
-    }
-  }, [selectedFile]);
+    selectFile(e.dataTransfer.files?.[0]);
+  }, [selectFile]);
 
   const handleDragOver = useCallback((e: React.DragEvent) => {
     e.preventDefault();
@@ -466,7 +445,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
               {/* Document Type Selection */}
               <div className="space-y-2">
                 <Label htmlFor="summary-category">{privacyCopy.choose}</Label>
-                <Select value={documentType} onValueChange={value => { setDocumentType(value); setPermittedConfirmed(false); setSelectedFile(null); if (fileInputRef.current) fileInputRef.current.value = ""; }}>
+                <Select value={documentType} onValueChange={value => { setDocumentType(value); setPermittedConfirmed(false); }}>
                   <SelectTrigger id="summary-category" data-testid="summary-document-type">
                     <SelectValue placeholder={privacyCopy.choose} />
                   </SelectTrigger>
@@ -484,7 +463,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                 <strong>{privacyCopy.avoid}</strong>
                 <ul className="list-disc pl-5 space-y-1">{privacyCopy.excluded.map(item => <li key={item}>{item}</li>)}</ul>
                 <p>{privacyCopy.police}</p>
-                <label className="flex items-start gap-2 font-medium"><input className="mt-1" type="checkbox" checked={permittedConfirmed} onChange={e => setPermittedConfirmed(e.target.checked)} />{privacyCopy.confirm}</label></div>}
+              </div>}
               {documentType !== 'unsure' && <>
               {/* File Drop Zone */}
               <div
@@ -502,7 +481,7 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                   ref={fileInputRef}
                   type="file"
                   accept=".pdf,.docx,.txt,.png,.jpg,.jpeg,.webp"
-                  onChange={handleFileSelect}
+                  onChange={event => selectFile(event.target.files?.[0])}
                   className="sr-only"
                   aria-label={t('privacyPolicy.documentSummarizer.tool.clickOrDrag')}
                 />
@@ -549,6 +528,13 @@ export function DocumentSummarizer({ isAttorneyMode = false, onClose, presentati
                 )}
               </div>
 
+              {selectedFile && documentType && (
+                <label className="flex items-start gap-2 font-medium">
+                  <input className="mt-1" type="checkbox" checked={permittedConfirmed}
+                    onChange={event => setPermittedConfirmed(event.target.checked)} />
+                  {privacyCopy.confirm}
+                </label>
+              )}
               </>}
               {/* Supported formats info */}
               <div className="flex flex-wrap gap-2">
