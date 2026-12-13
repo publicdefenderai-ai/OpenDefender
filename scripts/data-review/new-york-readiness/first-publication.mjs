@@ -12,7 +12,7 @@ const artifactSpecs=[
  ['new-york-misdemeanor-chronology','candidate-chronology.json',['enactments.json']],
  ['new-york-mischief-trespass-instructions','candidate-instructions.json',['instruction-excerpts.json']],
  ['new-york-property-remaining-instructions','candidate-instructions.json',['instruction-excerpts.json']],
- ['new-york-school-camp-instructions','candidate-instructions.json',['instruction-excerpts.json']]
+ ['new-york-school-camp-instructions','candidate-instructions.json',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf']]
 ];
 async function replayArtifacts(){
  const artifacts=[];const packets={};

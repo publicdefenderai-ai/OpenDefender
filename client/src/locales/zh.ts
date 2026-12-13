@@ -5606,7 +5606,7 @@ export default {
         "privacyLink": "隐私政策",
         "termsLink": "服务条款",
         "disclosureLink": "完整披露",
-        "consentAgreement": "我了解文件的用途，并同意将文字发送给 Anthropic。",
+        "consentAgreement": "我了解文件的用途，并同意将文字发送给 Anthropic。我了解摘要不构成法律建议。",
         "continue": "继续上传文件",
         "chooseDifferent": "选择其他文件",
         "dropHere": "将文件拖放到这里",

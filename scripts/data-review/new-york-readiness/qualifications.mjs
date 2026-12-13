@@ -14,7 +14,7 @@ export const qualificationSpecs=[
  ['new-york-misdemeanor-chronology','candidate-chronology.json','records','2019_misdemeanor_imprisonment_chronology',['enactments.json']],
  ['new-york-mischief-trespass-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json']],
  ['new-york-property-remaining-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json']],
- ['new-york-school-camp-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json']]
+ ['new-york-school-camp-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf']]
 ];
 export async function loadQualifications(){
  const profiles=[];

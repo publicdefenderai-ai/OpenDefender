@@ -43,17 +43,22 @@ for (const language of ['en', 'es', 'zh']) for (const theme of ['light', 'dark']
     await page.getByTestId('summary-consent-continue').click();
     await page.getByTestId('summary-document-type').click();
     await page.getByRole('option').nth(3).click();
-    await page.getByRole('checkbox').check();
+    await expect(page.getByRole('checkbox')).toHaveCount(0);
     await expect(page.getByTestId('summary-submit')).toBeDisabled();
     await expect(page.getByTestId('summary-image-text-note')).toBeVisible();
     const input = page.locator('input[type=file]');
     await expect(input).toHaveAttribute('accept', '.pdf,.docx,.txt,.png,.jpg,.jpeg,.webp');
+    // Wait for the category menu to restore focus before moving it to the file field.
+    await expect(page.getByTestId('summary-document-type')).toBeFocused();
     await input.focus();
     await expect(input).toBeFocused();
     await expect(page.locator('.summary-upload')).toHaveCSS('outline-width', '2px');
     await expect(page.locator('.summary-upload')).toHaveCSS('outline-style', 'solid');
     await expect(page.locator('.summary-upload')).toHaveCSS('outline-color', colors.ring);
     await input.setInputFiles({ name: 'fictional-meeting.txt', mimeType: 'text/plain', buffer: Buffer.from('Fictional meeting note for a design test.') });
+    await expect(page.getByRole('checkbox')).not.toBeChecked();
+    await expect(page.getByTestId('summary-submit')).toBeDisabled();
+    await page.getByRole('checkbox').check();
     await expect(page.getByTestId('summary-submit')).toBeEnabled();
     await expect(page.locator('.summary-upload')).toContainText('fictional-meeting.txt');
     await expect(page.locator('.document-tool-related a')).toHaveCount(3);
@@ -88,8 +93,11 @@ test('summary keeps upload, result warnings and download without free-form quest
   await page.getByTestId('summary-consent-continue').click();
     await page.getByTestId('summary-document-type').click();
     await page.getByRole('option').nth(3).click();
-    await page.getByRole('checkbox').check();
+    await expect(page.getByRole('checkbox')).toHaveCount(0);
   await page.locator('input[type=file]').setInputFiles({ name: 'fictional-meeting.txt', mimeType: 'text/plain', buffer: Buffer.from('Fictional meeting note.') });
+  await expect(page.getByRole('checkbox')).not.toBeChecked();
+  await expect(page.getByTestId('summary-submit')).toBeDisabled();
+  await page.getByRole('checkbox').check();
   await page.getByTestId('summary-submit').click();
   await expect(page.getByText('A fictional meeting is scheduled.')).toBeVisible();
   for (const field of ['document', 'consentGiven', 'language', 'summaryType', 'permittedDocumentConfirmed']) expect(uploadBody).toContain(`name="${field}"`);
@@ -122,7 +130,7 @@ test('image upload accepts WebP and rejects files above their format limits', as
   await page.getByTestId('summary-consent-continue').click();
   await page.getByTestId('summary-document-type').click();
   await page.getByRole('option').first().click();
-  await page.getByRole('checkbox').check();
+  await expect(page.getByRole('checkbox')).toHaveCount(0);
   const input = page.locator('input[type=file]');
   await input.setInputFiles({ name: 'oversized.png', mimeType: 'image/png', buffer: Buffer.alloc(5 * 1024 * 1024 + 1) });
   await expect(page.getByRole('alert')).toContainText('Maximum size is 5MB');
@@ -130,6 +138,44 @@ test('image upload accepts WebP and rejects files above their format limits', as
   await input.setInputFiles({ name: 'oversized.txt', mimeType: 'text/plain', buffer: Buffer.alloc(1024 * 1024 + 1) });
   await expect(page.getByRole('alert')).toContainText('Maximum size is 1MB');
   await input.setInputFiles({ name: 'fictional.webp', mimeType: 'image/webp', buffer: Buffer.from('synthetic upload-selection fixture') });
+  await expect(page.getByRole('checkbox')).not.toBeChecked();
+  await expect(page.getByTestId('summary-submit')).toBeDisabled();
+  await page.getByRole('checkbox').check();
   await expect(page.getByTestId('summary-submit')).toBeEnabled();
   await expect(page.locator('.summary-upload')).toContainText('fictional.webp');
+});
+
+test('file-first selection survives category changes and replacement always requires confirmation', async ({ page }) => {
+  await setup(page);
+  await page.goto('/document-summarizer');
+  await page.getByRole('checkbox').check();
+  await page.getByTestId('summary-consent-continue').click();
+  const input = page.locator('input[type=file]');
+  const box = page.getByRole('checkbox');
+  const submit = page.getByTestId('summary-submit');
+  const zone = page.locator('.summary-upload');
+  const file = { name: 'first.txt', mimeType: 'text/plain', buffer: Buffer.from('Synthetic') };
+  await input.setInputFiles(file);
+  await expect(box).toHaveCount(0);
+  for (const index of [0, 1]) {
+    await page.getByTestId('summary-document-type').click();
+    await page.getByRole('option').nth(index).click();
+    await expect(zone).toContainText(file.name);
+    await expect(submit).toBeDisabled();
+    await box.check();
+    await expect(submit).toBeEnabled();
+  }
+  await input.setInputFiles({ ...file, name: 'second.txt' });
+  await expect(zone).toContainText('second.txt');
+  await expect(submit).toBeDisabled();
+  await box.check();
+  const dataTransfer = await page.evaluateHandle(() => {
+    const data = new DataTransfer();
+    data.items.add(new File(['Synthetic'], 'third.txt', { type: 'text/plain' }));
+    return data;
+  });
+  await zone.dispatchEvent('drop', { dataTransfer });
+  await expect(zone).toContainText('third.txt');
+  await expect(box).not.toBeChecked();
+  await expect(submit).toBeDisabled();
 });

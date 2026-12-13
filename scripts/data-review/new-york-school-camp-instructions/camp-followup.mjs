@@ -1,4 +1,5 @@
 /** Exact camp applications and bounded definition chronology, not publication clearance. */
+import {campRegulations, regulationSources} from './camp-regulations.mjs';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 const here = new URL('./', import.meta.url);
@@ -52,6 +53,7 @@ export function campFollowup(sources, schoolInstruction, bytes = evidenceBytes) 
   const end = cleanedAct.indexOf('S 2.', start);
   if (start < 0 || end <= start || normalize(cleanedAct.slice(start, end)).toLowerCase() !== normalize(day.text).toLowerCase()) throw Error('Enacted day-camp definition differs from retained current text');
   const conduct = span(docs.get('ny:PEN:140.10'), 'posted_camp_building_conduct', '(b) ', '\n\n(c) ');
+  const regulations = regulationSources();
   const common = {
     instructionEvidence: evidence.instruction,
     incorporatedModel: schoolInstruction,
@@ -70,11 +72,11 @@ export function campFollowup(sources, schoolInstruction, bytes = evidenceBytes) 
     enactment: evidence.enactment,
     acquisitionLimits: evidence.acquisitionLimits,
     applications: [
-      {scope: 'overnight-camp-posted', section: '140.10', subdivision: '(b)', ...common,
+      {scope: 'overnight-camp-posted', regulatoryEvidence: campRegulations('overnight-camp-posted', regulations), section: '140.10', subdivision: '(b)', ...common,
         definitionEvidence: overnight,
         definitionQualification: 'PBH §1392(1) covers the specified camp property occupied by persons under eighteen under general supervision for organized indoor or outdoor activities, with provision for overnight occupancy. Its commissioner exception power remains. The 2009 day-camp amendment does not establish an overnight-definition commencement.',
         chronology: {status: 'initial_overnight_definition_and_offense_chronology_unresolved', effectiveDate: null}},
-      {scope: 'day-camp-posted', section: '140.10', subdivision: '(b)', ...common,
+      {scope: 'day-camp-posted', regulatoryEvidence: campRegulations('day-camp-posted', regulations), section: '140.10', subdivision: '(b)', ...common,
         definitionEvidence: day, travelingCampEvidence: traveling,
         definitionQualification: 'PBH §1392(2) retains scheduled June 1 through September 15 use by children under sixteen, general supervision, organized indoor or outdoor group activities involving nonpassive recreation with significant injury risk as defined by departmental rules, less than twenty-four hours per day, and no overnight provision. The exception power remains. Section 1392(3) separately describes a traveling summer day camp with a May 15 through September 15 period; its label or calendar is not automatically substituted for the subsection (2) application.',
         chronology: {status: '2009_day_definition_amendment_bound_not_initial_offense_date', sourceKey: evidence.enactment.sourceKey,

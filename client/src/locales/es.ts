@@ -5606,7 +5606,7 @@ export default {
         "privacyLink": "Política de Privacidad",
         "termsLink": "Términos de Servicio",
         "disclosureLink": "Aviso completo",
-        "consentAgreement": "Entiendo cómo se usará mi documento y acepto enviar su texto a Anthropic.",
+        "consentAgreement": "Entiendo cómo se usará mi documento y acepto enviar su texto a Anthropic. Entiendo que el resumen no constituye asesoramiento legal.",
         "continue": "Continuar para Cargar el Documento",
         "chooseDifferent": "Elegir Otro Archivo",
         "dropHere": "Suelte el archivo aquí",

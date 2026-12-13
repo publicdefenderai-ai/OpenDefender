@@ -108,6 +108,141 @@
       },
       "campQualification": {
         "scope": "overnight-camp-posted",
+        "regulatoryEvidence": {
+          "scope": "overnight-camp-posted",
+          "penalSubdivision": "140.10(b)",
+          "publicHealthSubdivision": "1392(1)",
+          "publicationReady": false,
+          "clearsHold": false,
+          "historicalEdition": {
+            "amendmentsEffective": "2016-06-22",
+            "cover": {
+              "source": "historical",
+              "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+              "page": 1,
+              "pageTextSha256": "252549d5e81c0d7cea4fe1fe4c32dfbf24456a533684e6a43ab7ab5bfd2e303f",
+              "start": 0,
+              "end": 245,
+              "text": "CHAPTER 1\nState Sanitary Code\nSubpart 7-2\nIncludes Amendments\nEﬀective June 22, 2016\n(Statuory Authority: Public Health Law, §225)\nNEW YORK STATE DEPARTMENT OF HEALTH\nBureau of Community Environmental Health and Food Protection\nCHILDREN’S\nCAMPS\n"
+            },
+            "definition": [
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 8,
+                "pageTextSha256": "8b33112aace0825d3744829822bc1739d08e7b8659cd466deb54136496515f4a",
+                "start": 1193,
+                "end": 1566,
+                "text": "(c) A children’s overnight camp shall mean a property consisting of \na tract of land and any tents, vehicles, buildings or other structures \nthat may be pertinent to its use, any part of which may be occupied \nby persons under 18 years of age for the purpose of outdoor or \nindoor organized activities and on which provisions are made for \novernight occupancy of children.\n"
+              }
+            ],
+            "application": [
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 10,
+                "pageTextSha256": "7419a04a190bf0705be2dfe45575e5cf92646fc135f19a1b96d7461d90ddd65e",
+                "start": 1412,
+                "end": 2427,
+                "text": "7-2.3 Application.\n(a) The requirements of this Subpart shall apply to a camp occupied \nby or maintained for occupancy by 10 or more children except:\n(1) any place occupied by children under 18 years of age for \novernight occupancy of 72 consecutive hours or less;\n(2) day camps operating less than all or part of five days in any \ntwo-week period;\n(3) child care facilities licensed or registered by the New York \nState Department of Family Assistance, Office of Children and \nFamily Services;\t\n(4) activities at unscheduled or drop in neighborhood center \nsettings; single purpose activity such as athletic events, which \nare held for the sole purpose of tournament play or competition, \nand associated training practice, “Special Olympics,” little league \nbaseball, Pop Warner football; and recreational activity without a \nspecified time period of attendance required; \n(5) college level educational programs provided by schools that \nare accredited by the Regents of the University of the State of \nNew York; \n"
+              },
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 11,
+                "pageTextSha256": "8281f208d048d2f1b0dc91163616065bd1a4486e563cf0e3e94bdc4f0de133b1",
+                "start": 2,
+                "end": 903,
+                "text": "(6) school districts, Boards of Cooperative Educational Services \n(BOCES) or nonpublic schools providing instruction to satisfy, \nenrich, accelerate or improve skills in accordance with New York \nState education requirements;\n(7) day programs conducted for the purpose of classroom \neducational instruction, including but not limited to traditional \nacademic subjects, religious instruction, and computer training, \nthat have one or more nonpassive recreational activities with \nsignificant risk of injury when such activities are conducted as \npart of a one hour or less recess period constituting no more \nthan one fifth of the program’s daily operation, and which occur \non a playground, in a gymnasium, or similar setting; and\n(8) any operation or use of a tract of land or property determined \nby the State Commissioner of Health as not being within the \nintent of, or regulated by this Subpart.\n"
+              }
+            ],
+            "limits": "The 2016 §7-2.2(c) definition does not displace the supervision requirement in PBH §1392(1). The former 72-hour exclusion concerned sanitary-code coverage."
+          },
+          "committee": {
+            "meeting": "2026-09-17",
+            "status": "agenda_redline_only",
+            "proposedNumber": "(a)(2)",
+            "evidence": [
+              {
+                "source": "committee",
+                "pdfSha256": "8e19642b805049197bd3159fa2055f9e92f8d658cbaa21a85048388ffbfe8369",
+                "page": 11,
+                "pageTextSha256": "1b3ebab644b49ec342573afe80db5d738afcd374952f80afffc1cb48082c9d81",
+                "start": 420,
+                "end": 1838,
+                "text": "Section 7-2.3 is amended to read as follows: \n7-2.3 [Application]Applicability and Exclusions. \n(a) The requirements of this Subpart shall apply to [a camp occupied or maintained for \noccupancy by 10 or more children except] all children’s overnight camps, summer day camps, \nand traveling summer day camps as defined in section 7-2.2 of this Subpart, except that the \nfollowing types of operations and programs are excluded: \n(1) any camp occupied by or maintained for occupancy by fewer than 10 children; \n[(1)](2) any place occupied by children under 18 years of age for overnight occupancy of 72 \nconsecutive hours or less; \n[(2)](3) day camps operating less than all or part of five days in any two-week period; \n[(3)](4) child care facilities licensed or registered by the New York State [Department of Family \nAssistance,] Office of Children and Family Services; \n[(4)](5) [activities at] unscheduled or drop-in programs, such as in neighborhood-center settings[; \nsingle-purpose activity such as athletic events, which are held for the sole purpose of tournament \nplay or competition, and associated training practice, “Special Olympics,” little league baseball, \nPop Warner football; and recreational activity without a specified time period of attendance \nrequired], providing recreational activity without requiring program enrollment for participants, \nand where children are free to come and go at will; \n"
+              },
+              {
+                "source": "committee",
+                "pdfSha256": "8e19642b805049197bd3159fa2055f9e92f8d658cbaa21a85048388ffbfe8369",
+                "page": 12,
+                "pageTextSha256": "86c4d9e14e325492abc3ed63332682907c013d8dbb9dbcacd4163239fcca7fa7",
+                "start": 6,
+                "end": 1770,
+                "text": "(6) day programs providing single-purpose activity, such as training and competition in a single \nsport (e.g., little league baseball or Pop Warner football), or a single organized tournament \ncompetition which may include multiple individual events (e.g. Special Olympics); \n(7) venues, including those with overnight lodging facilities subject to Subpart 7-1 of this Title, \nthat provide for athletic tournament play, competition, or any associated training, and where \nchildren are registered as part of independently formed teams accompanied by coaches or other \nadults associated with the team who have responsibility for the well-being, safety, and behavior \nof the participating children; \n[(5)](8) college level educational programs provided by schools that are accredited by the \nRegents of the University of the State of New York; \n[(6)](9) school districts, Boards of Cooperative Educational Services (BOCES) or nonpublic \nschools providing instruction to satisfy, enrich, accelerate or improve skills in accordance with \nNew York State education requirements; \n[(7)](10) day programs conducted for the purpose of classroom educational instruction, including \nbut not limited to traditional academic subjects, religious instruction, and computer training, that \nhave one or more nonpassive recreational activities with significant risk of injury when such \nactivities are conducted as part of a one hour or less recess period constituting no more than one \nfifth of the program's daily operation, and which occur on a playground, in a gymnasium, or \nsimilar setting; and \n[(8)](11) any operation or use of a tract of land or property determined by the State \nCommissioner of Health as not being within the intent of or regulated by this Subpart. \n \n \n \n"
+              }
+            ]
+          },
+          "adoption": {
+            "filing": 889,
+            "notice": "HLT-46-25-00015-A",
+            "effective": "2026-10-07",
+            "identity": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 774,
+              "end": 1553,
+              "text": "NOTICE OF ADOPTION\nChildren’s Camps\nI.D. No. HLT-46-25-00015-A\nFiling No. 889\nFiling Date: 2026-09-18\nEffective Date: 2026-10-07\nPURSUANT TO THE PROVISIONS OF THE State Administrative Pro-\ncedure Act, NOTICE is hereby given of the following action:\nAction taken: Amendment of Subpart 7-2 of Title 10 NYCRR.\nStatutory authority: Public Health Law, sections 225 and 1394\nSubject: Children’s Camps.\nPurpose: To protect the health and safety of children who attend chil-\ndren’s overnight, summer day and traveling summer day camps.\nSubstance of ﬁnal rule: The following are the substantive amendments to\nSubpart 7-2 (Children’s Camps) of the New York State Sanitary Code. In\naddition, existing gender speciﬁc pronouns in the regulation will be\nreplaced with gender neutral pronouns.\n"
+            },
+            "changedDefinitions": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 1984,
+              "end": 2835,
+              "text": "New subdivisions (o), (p) and (q) are added to section 7-2.2, to read as\nfollows:\n(o) Camp staff or staff shall mean an employee or volunteer working at\nthe camp, except as otherwise deﬁned for purposes of Children’s Camps\nfor Children with Developmental Disabilities pursuant to section 7-2.25(b)\nof this Subpart.\n(p) Automated external deﬁbrillator (AED) shall mean a medical device\nthat complies with section 3000-f of the Public Health Law.\n(q) Acceptable training in the use of an automated external deﬁbrillator\n(AED) shall mean successful completion of an AED training course by a\nnationally-recognized organization accepted by the State Department of\nHealth for the purpose of training people in the use of an AED. AED cer-\ntiﬁcates shall be valid as speciﬁed by the provider but shall not exceed 24\nmonths from the date of course completion.\n"
+            },
+            "exclusions": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 2896,
+              "end": 4173,
+              "text": "7-2.3 Applicability and Exclusions.\n(a) The requirements of this Subpart shall apply to all children’s\novernight camps, summer day camps, and traveling summer day camps as\ndeﬁned in section 7-2.2 of this Subpart, except that the following types of\noperations and programs are excluded:\n(1) any camp occupied by or maintained for occupancy by fewer than\n10 children;\n***\n(5) unscheduled or drop-in programs, such as in neighborhood-center\nsettings, providing recreational activity without requiring program enroll-\nment for participants, and where children are free to come and go at will;\n(6) day programs providing single-purpose activity, such as training\nand competition in a single sport (e.g., little league baseball or Pop Warner\nfootball), or a single organized tournament competition which may include\nmultiple individual events (e.g. Special Olympics);\n(7) venues, including those with overnight lodging facilities subject to\nSubpart 7-1 of this Title, that provide for tournament play, competition, or\nany associated training, and where children are registered as part of inde-\npendently formed teams accompanied by coaches or other adults associ-\nated with the team who have responsibility for the well-being, safety, and\nbehavior of the participating children;\n***\n"
+            },
+            "comparison": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 15,
+              "pageTextSha256": "b8c35da4f78f4232637a2df6b58fef88a9ed81cc6cc50d95cd1ba46cdc5404de",
+              "start": 4531,
+              "end": 4651,
+              "text": "Final rule as compared with last published rule: Nonsubstantial changes\nwere made in sections 7-2.3(a)(7) and 7-2.5(l).\n"
+            },
+            "publishedParagraphs": [
+              1,
+              5,
+              6,
+              7
+            ],
+            "omittedParagraphs": [
+              2,
+              3,
+              4,
+              8,
+              9,
+              10,
+              11
+            ],
+            "application": "Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The notice omits the proposed overnight-duration clause."
+          },
+          "boundary": "Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.",
+          "remaining": "Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain."
+        },
         "section": "140.10",
         "subdivision": "(b)",
         "instructionEvidence": {
@@ -194,6 +329,159 @@
       },
       "campQualification": {
         "scope": "day-camp-posted",
+        "regulatoryEvidence": {
+          "scope": "day-camp-posted",
+          "penalSubdivision": "140.10(b)",
+          "publicHealthSubdivision": "1392(2)",
+          "publicationReady": false,
+          "clearsHold": false,
+          "historicalEdition": {
+            "amendmentsEffective": "2016-06-22",
+            "cover": {
+              "source": "historical",
+              "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+              "page": 1,
+              "pageTextSha256": "252549d5e81c0d7cea4fe1fe4c32dfbf24456a533684e6a43ab7ab5bfd2e303f",
+              "start": 0,
+              "end": 245,
+              "text": "CHAPTER 1\nState Sanitary Code\nSubpart 7-2\nIncludes Amendments\nEﬀective June 22, 2016\n(Statuory Authority: Public Health Law, §225)\nNEW YORK STATE DEPARTMENT OF HEALTH\nBureau of Community Environmental Health and Food Protection\nCHILDREN’S\nCAMPS\n"
+            },
+            "definition": [
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 8,
+                "pageTextSha256": "8b33112aace0825d3744829822bc1739d08e7b8659cd466deb54136496515f4a",
+                "start": 21,
+                "end": 772,
+                "text": "(a) Summer day camp shall mean a property consisting of a tract \nof land and any tents, vehicles, buildings, or other structures that \nmay be pertinent to its use, any part of which may be occupied \non a scheduled basis at any time between June 1 and September \n15 in any year by children under 16 years of age, under general \nsupervision, for the purpose of indoor or outdoor organized group \nactivities, involving two or more activities of which at least one is \na nonpassive recreational activity with significant risk of injury, as \ndefined in subdivision 7-2.2(l) of this Subpart, for a period of less \nthan twenty-four hours on any day the property is so occupied, and/\nor which no provisions are made for overnight occupancy by such \nchildren.\n"
+              },
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 9,
+                "pageTextSha256": "aa5409b52dd5a66a989942595b5aa1dc9f534d5f72349cff0f1fbfd9b72df7c7",
+                "start": 1917,
+                "end": 2455,
+                "text": "(l) Nonpassive recreational activities with significant risk of injury \nare those that pose a significant risk of traumatic brain injury, \ninjury to neck or spine, bone fractures or dislocations, lacerations \nrequiring treatment to close, second or third degree burns to 5% \nor more of the body, loss of vision, or death.  These may include \ndiving, boating, horseback riding, rock climbing, shooting sports \nand other activities determined by the State Department of Health \nbased on such characteristics as height, speed, water depth, \n"
+              },
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 10,
+                "pageTextSha256": "7419a04a190bf0705be2dfe45575e5cf92646fc135f19a1b96d7461d90ddd65e",
+                "start": 2,
+                "end": 110,
+                "text": "physical contact with another participant or object, and/or use of \nequipment associated with the activity.\n"
+              }
+            ],
+            "application": [
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 10,
+                "pageTextSha256": "7419a04a190bf0705be2dfe45575e5cf92646fc135f19a1b96d7461d90ddd65e",
+                "start": 1412,
+                "end": 2427,
+                "text": "7-2.3 Application.\n(a) The requirements of this Subpart shall apply to a camp occupied \nby or maintained for occupancy by 10 or more children except:\n(1) any place occupied by children under 18 years of age for \novernight occupancy of 72 consecutive hours or less;\n(2) day camps operating less than all or part of five days in any \ntwo-week period;\n(3) child care facilities licensed or registered by the New York \nState Department of Family Assistance, Office of Children and \nFamily Services;\t\n(4) activities at unscheduled or drop in neighborhood center \nsettings; single purpose activity such as athletic events, which \nare held for the sole purpose of tournament play or competition, \nand associated training practice, “Special Olympics,” little league \nbaseball, Pop Warner football; and recreational activity without a \nspecified time period of attendance required; \n(5) college level educational programs provided by schools that \nare accredited by the Regents of the University of the State of \nNew York; \n"
+              },
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 11,
+                "pageTextSha256": "8281f208d048d2f1b0dc91163616065bd1a4486e563cf0e3e94bdc4f0de133b1",
+                "start": 2,
+                "end": 903,
+                "text": "(6) school districts, Boards of Cooperative Educational Services \n(BOCES) or nonpublic schools providing instruction to satisfy, \nenrich, accelerate or improve skills in accordance with New York \nState education requirements;\n(7) day programs conducted for the purpose of classroom \neducational instruction, including but not limited to traditional \nacademic subjects, religious instruction, and computer training, \nthat have one or more nonpassive recreational activities with \nsignificant risk of injury when such activities are conducted as \npart of a one hour or less recess period constituting no more \nthan one fifth of the program’s daily operation, and which occur \non a playground, in a gymnasium, or similar setting; and\n(8) any operation or use of a tract of land or property determined \nby the State Commissioner of Health as not being within the \nintent of, or regulated by this Subpart.\n"
+              }
+            ],
+            "limits": "The 2016 §7-2.2(a) text specifies two or more activities, including at least one within (l). Its duration/overnight connector differs from PBH §1392(2). Keep both statutory conditions. Traveling camp rules are separate."
+          },
+          "committee": {
+            "meeting": "2026-09-17",
+            "status": "agenda_redline_only",
+            "proposedNumber": "(a)(3)",
+            "evidence": [
+              {
+                "source": "committee",
+                "pdfSha256": "8e19642b805049197bd3159fa2055f9e92f8d658cbaa21a85048388ffbfe8369",
+                "page": 11,
+                "pageTextSha256": "1b3ebab644b49ec342573afe80db5d738afcd374952f80afffc1cb48082c9d81",
+                "start": 420,
+                "end": 1838,
+                "text": "Section 7-2.3 is amended to read as follows: \n7-2.3 [Application]Applicability and Exclusions. \n(a) The requirements of this Subpart shall apply to [a camp occupied or maintained for \noccupancy by 10 or more children except] all children’s overnight camps, summer day camps, \nand traveling summer day camps as defined in section 7-2.2 of this Subpart, except that the \nfollowing types of operations and programs are excluded: \n(1) any camp occupied by or maintained for occupancy by fewer than 10 children; \n[(1)](2) any place occupied by children under 18 years of age for overnight occupancy of 72 \nconsecutive hours or less; \n[(2)](3) day camps operating less than all or part of five days in any two-week period; \n[(3)](4) child care facilities licensed or registered by the New York State [Department of Family \nAssistance,] Office of Children and Family Services; \n[(4)](5) [activities at] unscheduled or drop-in programs, such as in neighborhood-center settings[; \nsingle-purpose activity such as athletic events, which are held for the sole purpose of tournament \nplay or competition, and associated training practice, “Special Olympics,” little league baseball, \nPop Warner football; and recreational activity without a specified time period of attendance \nrequired], providing recreational activity without requiring program enrollment for participants, \nand where children are free to come and go at will; \n"
+              },
+              {
+                "source": "committee",
+                "pdfSha256": "8e19642b805049197bd3159fa2055f9e92f8d658cbaa21a85048388ffbfe8369",
+                "page": 12,
+                "pageTextSha256": "86c4d9e14e325492abc3ed63332682907c013d8dbb9dbcacd4163239fcca7fa7",
+                "start": 6,
+                "end": 1770,
+                "text": "(6) day programs providing single-purpose activity, such as training and competition in a single \nsport (e.g., little league baseball or Pop Warner football), or a single organized tournament \ncompetition which may include multiple individual events (e.g. Special Olympics); \n(7) venues, including those with overnight lodging facilities subject to Subpart 7-1 of this Title, \nthat provide for athletic tournament play, competition, or any associated training, and where \nchildren are registered as part of independently formed teams accompanied by coaches or other \nadults associated with the team who have responsibility for the well-being, safety, and behavior \nof the participating children; \n[(5)](8) college level educational programs provided by schools that are accredited by the \nRegents of the University of the State of New York; \n[(6)](9) school districts, Boards of Cooperative Educational Services (BOCES) or nonpublic \nschools providing instruction to satisfy, enrich, accelerate or improve skills in accordance with \nNew York State education requirements; \n[(7)](10) day programs conducted for the purpose of classroom educational instruction, including \nbut not limited to traditional academic subjects, religious instruction, and computer training, that \nhave one or more nonpassive recreational activities with significant risk of injury when such \nactivities are conducted as part of a one hour or less recess period constituting no more than one \nfifth of the program's daily operation, and which occur on a playground, in a gymnasium, or \nsimilar setting; and \n[(8)](11) any operation or use of a tract of land or property determined by the State \nCommissioner of Health as not being within the intent of or regulated by this Subpart. \n \n \n \n"
+              }
+            ]
+          },
+          "adoption": {
+            "filing": 889,
+            "notice": "HLT-46-25-00015-A",
+            "effective": "2026-10-07",
+            "identity": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 774,
+              "end": 1553,
+              "text": "NOTICE OF ADOPTION\nChildren’s Camps\nI.D. No. HLT-46-25-00015-A\nFiling No. 889\nFiling Date: 2026-09-18\nEffective Date: 2026-10-07\nPURSUANT TO THE PROVISIONS OF THE State Administrative Pro-\ncedure Act, NOTICE is hereby given of the following action:\nAction taken: Amendment of Subpart 7-2 of Title 10 NYCRR.\nStatutory authority: Public Health Law, sections 225 and 1394\nSubject: Children’s Camps.\nPurpose: To protect the health and safety of children who attend chil-\ndren’s overnight, summer day and traveling summer day camps.\nSubstance of ﬁnal rule: The following are the substantive amendments to\nSubpart 7-2 (Children’s Camps) of the New York State Sanitary Code. In\naddition, existing gender speciﬁc pronouns in the regulation will be\nreplaced with gender neutral pronouns.\n"
+            },
+            "changedDefinitions": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 1984,
+              "end": 2835,
+              "text": "New subdivisions (o), (p) and (q) are added to section 7-2.2, to read as\nfollows:\n(o) Camp staff or staff shall mean an employee or volunteer working at\nthe camp, except as otherwise deﬁned for purposes of Children’s Camps\nfor Children with Developmental Disabilities pursuant to section 7-2.25(b)\nof this Subpart.\n(p) Automated external deﬁbrillator (AED) shall mean a medical device\nthat complies with section 3000-f of the Public Health Law.\n(q) Acceptable training in the use of an automated external deﬁbrillator\n(AED) shall mean successful completion of an AED training course by a\nnationally-recognized organization accepted by the State Department of\nHealth for the purpose of training people in the use of an AED. AED cer-\ntiﬁcates shall be valid as speciﬁed by the provider but shall not exceed 24\nmonths from the date of course completion.\n"
+            },
+            "exclusions": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 2896,
+              "end": 4173,
+              "text": "7-2.3 Applicability and Exclusions.\n(a) The requirements of this Subpart shall apply to all children’s\novernight camps, summer day camps, and traveling summer day camps as\ndeﬁned in section 7-2.2 of this Subpart, except that the following types of\noperations and programs are excluded:\n(1) any camp occupied by or maintained for occupancy by fewer than\n10 children;\n***\n(5) unscheduled or drop-in programs, such as in neighborhood-center\nsettings, providing recreational activity without requiring program enroll-\nment for participants, and where children are free to come and go at will;\n(6) day programs providing single-purpose activity, such as training\nand competition in a single sport (e.g., little league baseball or Pop Warner\nfootball), or a single organized tournament competition which may include\nmultiple individual events (e.g. Special Olympics);\n(7) venues, including those with overnight lodging facilities subject to\nSubpart 7-1 of this Title, that provide for tournament play, competition, or\nany associated training, and where children are registered as part of inde-\npendently formed teams accompanied by coaches or other adults associ-\nated with the team who have responsibility for the well-being, safety, and\nbehavior of the participating children;\n***\n"
+            },
+            "comparison": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 15,
+              "pageTextSha256": "b8c35da4f78f4232637a2df6b58fef88a9ed81cc6cc50d95cd1ba46cdc5404de",
+              "start": 4531,
+              "end": 4651,
+              "text": "Final rule as compared with last published rule: Nonsubstantial changes\nwere made in sections 7-2.3(a)(7) and 7-2.5(l).\n"
+            },
+            "publishedParagraphs": [
+              1,
+              5,
+              6,
+              7
+            ],
+            "omittedParagraphs": [
+              2,
+              3,
+              4,
+              8,
+              9,
+              10,
+              11
+            ],
+            "application": "Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The notice omits the proposed day-count clause."
+          },
+          "boundary": "Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.",
+          "remaining": "Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain."
+        },
         "section": "140.10",
         "subdivision": "(b)",
         "instructionEvidence": {
@@ -348,6 +636,141 @@
     "applications": [
       {
         "scope": "overnight-camp-posted",
+        "regulatoryEvidence": {
+          "scope": "overnight-camp-posted",
+          "penalSubdivision": "140.10(b)",
+          "publicHealthSubdivision": "1392(1)",
+          "publicationReady": false,
+          "clearsHold": false,
+          "historicalEdition": {
+            "amendmentsEffective": "2016-06-22",
+            "cover": {
+              "source": "historical",
+              "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+              "page": 1,
+              "pageTextSha256": "252549d5e81c0d7cea4fe1fe4c32dfbf24456a533684e6a43ab7ab5bfd2e303f",
+              "start": 0,
+              "end": 245,
+              "text": "CHAPTER 1\nState Sanitary Code\nSubpart 7-2\nIncludes Amendments\nEﬀective June 22, 2016\n(Statuory Authority: Public Health Law, §225)\nNEW YORK STATE DEPARTMENT OF HEALTH\nBureau of Community Environmental Health and Food Protection\nCHILDREN’S\nCAMPS\n"
+            },
+            "definition": [
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 8,
+                "pageTextSha256": "8b33112aace0825d3744829822bc1739d08e7b8659cd466deb54136496515f4a",
+                "start": 1193,
+                "end": 1566,
+                "text": "(c) A children’s overnight camp shall mean a property consisting of \na tract of land and any tents, vehicles, buildings or other structures \nthat may be pertinent to its use, any part of which may be occupied \nby persons under 18 years of age for the purpose of outdoor or \nindoor organized activities and on which provisions are made for \novernight occupancy of children.\n"
+              }
+            ],
+            "application": [
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 10,
+                "pageTextSha256": "7419a04a190bf0705be2dfe45575e5cf92646fc135f19a1b96d7461d90ddd65e",
+                "start": 1412,
+                "end": 2427,
+                "text": "7-2.3 Application.\n(a) The requirements of this Subpart shall apply to a camp occupied \nby or maintained for occupancy by 10 or more children except:\n(1) any place occupied by children under 18 years of age for \novernight occupancy of 72 consecutive hours or less;\n(2) day camps operating less than all or part of five days in any \ntwo-week period;\n(3) child care facilities licensed or registered by the New York \nState Department of Family Assistance, Office of Children and \nFamily Services;\t\n(4) activities at unscheduled or drop in neighborhood center \nsettings; single purpose activity such as athletic events, which \nare held for the sole purpose of tournament play or competition, \nand associated training practice, “Special Olympics,” little league \nbaseball, Pop Warner football; and recreational activity without a \nspecified time period of attendance required; \n(5) college level educational programs provided by schools that \nare accredited by the Regents of the University of the State of \nNew York; \n"
+              },
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 11,
+                "pageTextSha256": "8281f208d048d2f1b0dc91163616065bd1a4486e563cf0e3e94bdc4f0de133b1",
+                "start": 2,
+                "end": 903,
+                "text": "(6) school districts, Boards of Cooperative Educational Services \n(BOCES) or nonpublic schools providing instruction to satisfy, \nenrich, accelerate or improve skills in accordance with New York \nState education requirements;\n(7) day programs conducted for the purpose of classroom \neducational instruction, including but not limited to traditional \nacademic subjects, religious instruction, and computer training, \nthat have one or more nonpassive recreational activities with \nsignificant risk of injury when such activities are conducted as \npart of a one hour or less recess period constituting no more \nthan one fifth of the program’s daily operation, and which occur \non a playground, in a gymnasium, or similar setting; and\n(8) any operation or use of a tract of land or property determined \nby the State Commissioner of Health as not being within the \nintent of, or regulated by this Subpart.\n"
+              }
+            ],
+            "limits": "The 2016 §7-2.2(c) definition does not displace the supervision requirement in PBH §1392(1). The former 72-hour exclusion concerned sanitary-code coverage."
+          },
+          "committee": {
+            "meeting": "2026-09-17",
+            "status": "agenda_redline_only",
+            "proposedNumber": "(a)(2)",
+            "evidence": [
+              {
+                "source": "committee",
+                "pdfSha256": "8e19642b805049197bd3159fa2055f9e92f8d658cbaa21a85048388ffbfe8369",
+                "page": 11,
+                "pageTextSha256": "1b3ebab644b49ec342573afe80db5d738afcd374952f80afffc1cb48082c9d81",
+                "start": 420,
+                "end": 1838,
+                "text": "Section 7-2.3 is amended to read as follows: \n7-2.3 [Application]Applicability and Exclusions. \n(a) The requirements of this Subpart shall apply to [a camp occupied or maintained for \noccupancy by 10 or more children except] all children’s overnight camps, summer day camps, \nand traveling summer day camps as defined in section 7-2.2 of this Subpart, except that the \nfollowing types of operations and programs are excluded: \n(1) any camp occupied by or maintained for occupancy by fewer than 10 children; \n[(1)](2) any place occupied by children under 18 years of age for overnight occupancy of 72 \nconsecutive hours or less; \n[(2)](3) day camps operating less than all or part of five days in any two-week period; \n[(3)](4) child care facilities licensed or registered by the New York State [Department of Family \nAssistance,] Office of Children and Family Services; \n[(4)](5) [activities at] unscheduled or drop-in programs, such as in neighborhood-center settings[; \nsingle-purpose activity such as athletic events, which are held for the sole purpose of tournament \nplay or competition, and associated training practice, “Special Olympics,” little league baseball, \nPop Warner football; and recreational activity without a specified time period of attendance \nrequired], providing recreational activity without requiring program enrollment for participants, \nand where children are free to come and go at will; \n"
+              },
+              {
+                "source": "committee",
+                "pdfSha256": "8e19642b805049197bd3159fa2055f9e92f8d658cbaa21a85048388ffbfe8369",
+                "page": 12,
+                "pageTextSha256": "86c4d9e14e325492abc3ed63332682907c013d8dbb9dbcacd4163239fcca7fa7",
+                "start": 6,
+                "end": 1770,
+                "text": "(6) day programs providing single-purpose activity, such as training and competition in a single \nsport (e.g., little league baseball or Pop Warner football), or a single organized tournament \ncompetition which may include multiple individual events (e.g. Special Olympics); \n(7) venues, including those with overnight lodging facilities subject to Subpart 7-1 of this Title, \nthat provide for athletic tournament play, competition, or any associated training, and where \nchildren are registered as part of independently formed teams accompanied by coaches or other \nadults associated with the team who have responsibility for the well-being, safety, and behavior \nof the participating children; \n[(5)](8) college level educational programs provided by schools that are accredited by the \nRegents of the University of the State of New York; \n[(6)](9) school districts, Boards of Cooperative Educational Services (BOCES) or nonpublic \nschools providing instruction to satisfy, enrich, accelerate or improve skills in accordance with \nNew York State education requirements; \n[(7)](10) day programs conducted for the purpose of classroom educational instruction, including \nbut not limited to traditional academic subjects, religious instruction, and computer training, that \nhave one or more nonpassive recreational activities with significant risk of injury when such \nactivities are conducted as part of a one hour or less recess period constituting no more than one \nfifth of the program's daily operation, and which occur on a playground, in a gymnasium, or \nsimilar setting; and \n[(8)](11) any operation or use of a tract of land or property determined by the State \nCommissioner of Health as not being within the intent of or regulated by this Subpart. \n \n \n \n"
+              }
+            ]
+          },
+          "adoption": {
+            "filing": 889,
+            "notice": "HLT-46-25-00015-A",
+            "effective": "2026-10-07",
+            "identity": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 774,
+              "end": 1553,
+              "text": "NOTICE OF ADOPTION\nChildren’s Camps\nI.D. No. HLT-46-25-00015-A\nFiling No. 889\nFiling Date: 2026-09-18\nEffective Date: 2026-10-07\nPURSUANT TO THE PROVISIONS OF THE State Administrative Pro-\ncedure Act, NOTICE is hereby given of the following action:\nAction taken: Amendment of Subpart 7-2 of Title 10 NYCRR.\nStatutory authority: Public Health Law, sections 225 and 1394\nSubject: Children’s Camps.\nPurpose: To protect the health and safety of children who attend chil-\ndren’s overnight, summer day and traveling summer day camps.\nSubstance of ﬁnal rule: The following are the substantive amendments to\nSubpart 7-2 (Children’s Camps) of the New York State Sanitary Code. In\naddition, existing gender speciﬁc pronouns in the regulation will be\nreplaced with gender neutral pronouns.\n"
+            },
+            "changedDefinitions": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 1984,
+              "end": 2835,
+              "text": "New subdivisions (o), (p) and (q) are added to section 7-2.2, to read as\nfollows:\n(o) Camp staff or staff shall mean an employee or volunteer working at\nthe camp, except as otherwise deﬁned for purposes of Children’s Camps\nfor Children with Developmental Disabilities pursuant to section 7-2.25(b)\nof this Subpart.\n(p) Automated external deﬁbrillator (AED) shall mean a medical device\nthat complies with section 3000-f of the Public Health Law.\n(q) Acceptable training in the use of an automated external deﬁbrillator\n(AED) shall mean successful completion of an AED training course by a\nnationally-recognized organization accepted by the State Department of\nHealth for the purpose of training people in the use of an AED. AED cer-\ntiﬁcates shall be valid as speciﬁed by the provider but shall not exceed 24\nmonths from the date of course completion.\n"
+            },
+            "exclusions": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 2896,
+              "end": 4173,
+              "text": "7-2.3 Applicability and Exclusions.\n(a) The requirements of this Subpart shall apply to all children’s\novernight camps, summer day camps, and traveling summer day camps as\ndeﬁned in section 7-2.2 of this Subpart, except that the following types of\noperations and programs are excluded:\n(1) any camp occupied by or maintained for occupancy by fewer than\n10 children;\n***\n(5) unscheduled or drop-in programs, such as in neighborhood-center\nsettings, providing recreational activity without requiring program enroll-\nment for participants, and where children are free to come and go at will;\n(6) day programs providing single-purpose activity, such as training\nand competition in a single sport (e.g., little league baseball or Pop Warner\nfootball), or a single organized tournament competition which may include\nmultiple individual events (e.g. Special Olympics);\n(7) venues, including those with overnight lodging facilities subject to\nSubpart 7-1 of this Title, that provide for tournament play, competition, or\nany associated training, and where children are registered as part of inde-\npendently formed teams accompanied by coaches or other adults associ-\nated with the team who have responsibility for the well-being, safety, and\nbehavior of the participating children;\n***\n"
+            },
+            "comparison": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 15,
+              "pageTextSha256": "b8c35da4f78f4232637a2df6b58fef88a9ed81cc6cc50d95cd1ba46cdc5404de",
+              "start": 4531,
+              "end": 4651,
+              "text": "Final rule as compared with last published rule: Nonsubstantial changes\nwere made in sections 7-2.3(a)(7) and 7-2.5(l).\n"
+            },
+            "publishedParagraphs": [
+              1,
+              5,
+              6,
+              7
+            ],
+            "omittedParagraphs": [
+              2,
+              3,
+              4,
+              8,
+              9,
+              10,
+              11
+            ],
+            "application": "Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The notice omits the proposed overnight-duration clause."
+          },
+          "boundary": "Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.",
+          "remaining": "Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain."
+        },
         "section": "140.10",
         "subdivision": "(b)",
         "instructionEvidence": {
@@ -402,6 +825,159 @@
       },
       {
         "scope": "day-camp-posted",
+        "regulatoryEvidence": {
+          "scope": "day-camp-posted",
+          "penalSubdivision": "140.10(b)",
+          "publicHealthSubdivision": "1392(2)",
+          "publicationReady": false,
+          "clearsHold": false,
+          "historicalEdition": {
+            "amendmentsEffective": "2016-06-22",
+            "cover": {
+              "source": "historical",
+              "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+              "page": 1,
+              "pageTextSha256": "252549d5e81c0d7cea4fe1fe4c32dfbf24456a533684e6a43ab7ab5bfd2e303f",
+              "start": 0,
+              "end": 245,
+              "text": "CHAPTER 1\nState Sanitary Code\nSubpart 7-2\nIncludes Amendments\nEﬀective June 22, 2016\n(Statuory Authority: Public Health Law, §225)\nNEW YORK STATE DEPARTMENT OF HEALTH\nBureau of Community Environmental Health and Food Protection\nCHILDREN’S\nCAMPS\n"
+            },
+            "definition": [
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 8,
+                "pageTextSha256": "8b33112aace0825d3744829822bc1739d08e7b8659cd466deb54136496515f4a",
+                "start": 21,
+                "end": 772,
+                "text": "(a) Summer day camp shall mean a property consisting of a tract \nof land and any tents, vehicles, buildings, or other structures that \nmay be pertinent to its use, any part of which may be occupied \non a scheduled basis at any time between June 1 and September \n15 in any year by children under 16 years of age, under general \nsupervision, for the purpose of indoor or outdoor organized group \nactivities, involving two or more activities of which at least one is \na nonpassive recreational activity with significant risk of injury, as \ndefined in subdivision 7-2.2(l) of this Subpart, for a period of less \nthan twenty-four hours on any day the property is so occupied, and/\nor which no provisions are made for overnight occupancy by such \nchildren.\n"
+              },
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 9,
+                "pageTextSha256": "aa5409b52dd5a66a989942595b5aa1dc9f534d5f72349cff0f1fbfd9b72df7c7",
+                "start": 1917,
+                "end": 2455,
+                "text": "(l) Nonpassive recreational activities with significant risk of injury \nare those that pose a significant risk of traumatic brain injury, \ninjury to neck or spine, bone fractures or dislocations, lacerations \nrequiring treatment to close, second or third degree burns to 5% \nor more of the body, loss of vision, or death.  These may include \ndiving, boating, horseback riding, rock climbing, shooting sports \nand other activities determined by the State Department of Health \nbased on such characteristics as height, speed, water depth, \n"
+              },
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 10,
+                "pageTextSha256": "7419a04a190bf0705be2dfe45575e5cf92646fc135f19a1b96d7461d90ddd65e",
+                "start": 2,
+                "end": 110,
+                "text": "physical contact with another participant or object, and/or use of \nequipment associated with the activity.\n"
+              }
+            ],
+            "application": [
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 10,
+                "pageTextSha256": "7419a04a190bf0705be2dfe45575e5cf92646fc135f19a1b96d7461d90ddd65e",
+                "start": 1412,
+                "end": 2427,
+                "text": "7-2.3 Application.\n(a) The requirements of this Subpart shall apply to a camp occupied \nby or maintained for occupancy by 10 or more children except:\n(1) any place occupied by children under 18 years of age for \novernight occupancy of 72 consecutive hours or less;\n(2) day camps operating less than all or part of five days in any \ntwo-week period;\n(3) child care facilities licensed or registered by the New York \nState Department of Family Assistance, Office of Children and \nFamily Services;\t\n(4) activities at unscheduled or drop in neighborhood center \nsettings; single purpose activity such as athletic events, which \nare held for the sole purpose of tournament play or competition, \nand associated training practice, “Special Olympics,” little league \nbaseball, Pop Warner football; and recreational activity without a \nspecified time period of attendance required; \n(5) college level educational programs provided by schools that \nare accredited by the Regents of the University of the State of \nNew York; \n"
+              },
+              {
+                "source": "historical",
+                "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+                "page": 11,
+                "pageTextSha256": "8281f208d048d2f1b0dc91163616065bd1a4486e563cf0e3e94bdc4f0de133b1",
+                "start": 2,
+                "end": 903,
+                "text": "(6) school districts, Boards of Cooperative Educational Services \n(BOCES) or nonpublic schools providing instruction to satisfy, \nenrich, accelerate or improve skills in accordance with New York \nState education requirements;\n(7) day programs conducted for the purpose of classroom \neducational instruction, including but not limited to traditional \nacademic subjects, religious instruction, and computer training, \nthat have one or more nonpassive recreational activities with \nsignificant risk of injury when such activities are conducted as \npart of a one hour or less recess period constituting no more \nthan one fifth of the program’s daily operation, and which occur \non a playground, in a gymnasium, or similar setting; and\n(8) any operation or use of a tract of land or property determined \nby the State Commissioner of Health as not being within the \nintent of, or regulated by this Subpart.\n"
+              }
+            ],
+            "limits": "The 2016 §7-2.2(a) text specifies two or more activities, including at least one within (l). Its duration/overnight connector differs from PBH §1392(2). Keep both statutory conditions. Traveling camp rules are separate."
+          },
+          "committee": {
+            "meeting": "2026-09-17",
+            "status": "agenda_redline_only",
+            "proposedNumber": "(a)(3)",
+            "evidence": [
+              {
+                "source": "committee",
+                "pdfSha256": "8e19642b805049197bd3159fa2055f9e92f8d658cbaa21a85048388ffbfe8369",
+                "page": 11,
+                "pageTextSha256": "1b3ebab644b49ec342573afe80db5d738afcd374952f80afffc1cb48082c9d81",
+                "start": 420,
+                "end": 1838,
+                "text": "Section 7-2.3 is amended to read as follows: \n7-2.3 [Application]Applicability and Exclusions. \n(a) The requirements of this Subpart shall apply to [a camp occupied or maintained for \noccupancy by 10 or more children except] all children’s overnight camps, summer day camps, \nand traveling summer day camps as defined in section 7-2.2 of this Subpart, except that the \nfollowing types of operations and programs are excluded: \n(1) any camp occupied by or maintained for occupancy by fewer than 10 children; \n[(1)](2) any place occupied by children under 18 years of age for overnight occupancy of 72 \nconsecutive hours or less; \n[(2)](3) day camps operating less than all or part of five days in any two-week period; \n[(3)](4) child care facilities licensed or registered by the New York State [Department of Family \nAssistance,] Office of Children and Family Services; \n[(4)](5) [activities at] unscheduled or drop-in programs, such as in neighborhood-center settings[; \nsingle-purpose activity such as athletic events, which are held for the sole purpose of tournament \nplay or competition, and associated training practice, “Special Olympics,” little league baseball, \nPop Warner football; and recreational activity without a specified time period of attendance \nrequired], providing recreational activity without requiring program enrollment for participants, \nand where children are free to come and go at will; \n"
+              },
+              {
+                "source": "committee",
+                "pdfSha256": "8e19642b805049197bd3159fa2055f9e92f8d658cbaa21a85048388ffbfe8369",
+                "page": 12,
+                "pageTextSha256": "86c4d9e14e325492abc3ed63332682907c013d8dbb9dbcacd4163239fcca7fa7",
+                "start": 6,
+                "end": 1770,
+                "text": "(6) day programs providing single-purpose activity, such as training and competition in a single \nsport (e.g., little league baseball or Pop Warner football), or a single organized tournament \ncompetition which may include multiple individual events (e.g. Special Olympics); \n(7) venues, including those with overnight lodging facilities subject to Subpart 7-1 of this Title, \nthat provide for athletic tournament play, competition, or any associated training, and where \nchildren are registered as part of independently formed teams accompanied by coaches or other \nadults associated with the team who have responsibility for the well-being, safety, and behavior \nof the participating children; \n[(5)](8) college level educational programs provided by schools that are accredited by the \nRegents of the University of the State of New York; \n[(6)](9) school districts, Boards of Cooperative Educational Services (BOCES) or nonpublic \nschools providing instruction to satisfy, enrich, accelerate or improve skills in accordance with \nNew York State education requirements; \n[(7)](10) day programs conducted for the purpose of classroom educational instruction, including \nbut not limited to traditional academic subjects, religious instruction, and computer training, that \nhave one or more nonpassive recreational activities with significant risk of injury when such \nactivities are conducted as part of a one hour or less recess period constituting no more than one \nfifth of the program's daily operation, and which occur on a playground, in a gymnasium, or \nsimilar setting; and \n[(8)](11) any operation or use of a tract of land or property determined by the State \nCommissioner of Health as not being within the intent of or regulated by this Subpart. \n \n \n \n"
+              }
+            ]
+          },
+          "adoption": {
+            "filing": 889,
+            "notice": "HLT-46-25-00015-A",
+            "effective": "2026-10-07",
+            "identity": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 774,
+              "end": 1553,
+              "text": "NOTICE OF ADOPTION\nChildren’s Camps\nI.D. No. HLT-46-25-00015-A\nFiling No. 889\nFiling Date: 2026-09-18\nEffective Date: 2026-10-07\nPURSUANT TO THE PROVISIONS OF THE State Administrative Pro-\ncedure Act, NOTICE is hereby given of the following action:\nAction taken: Amendment of Subpart 7-2 of Title 10 NYCRR.\nStatutory authority: Public Health Law, sections 225 and 1394\nSubject: Children’s Camps.\nPurpose: To protect the health and safety of children who attend chil-\ndren’s overnight, summer day and traveling summer day camps.\nSubstance of ﬁnal rule: The following are the substantive amendments to\nSubpart 7-2 (Children’s Camps) of the New York State Sanitary Code. In\naddition, existing gender speciﬁc pronouns in the regulation will be\nreplaced with gender neutral pronouns.\n"
+            },
+            "changedDefinitions": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 1984,
+              "end": 2835,
+              "text": "New subdivisions (o), (p) and (q) are added to section 7-2.2, to read as\nfollows:\n(o) Camp staff or staff shall mean an employee or volunteer working at\nthe camp, except as otherwise deﬁned for purposes of Children’s Camps\nfor Children with Developmental Disabilities pursuant to section 7-2.25(b)\nof this Subpart.\n(p) Automated external deﬁbrillator (AED) shall mean a medical device\nthat complies with section 3000-f of the Public Health Law.\n(q) Acceptable training in the use of an automated external deﬁbrillator\n(AED) shall mean successful completion of an AED training course by a\nnationally-recognized organization accepted by the State Department of\nHealth for the purpose of training people in the use of an AED. AED cer-\ntiﬁcates shall be valid as speciﬁed by the provider but shall not exceed 24\nmonths from the date of course completion.\n"
+            },
+            "exclusions": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 14,
+              "pageTextSha256": "a391f982abca1018e7cd5485b7bcafdf51f18f31c9e616bb3be837c94c0deca5",
+              "start": 2896,
+              "end": 4173,
+              "text": "7-2.3 Applicability and Exclusions.\n(a) The requirements of this Subpart shall apply to all children’s\novernight camps, summer day camps, and traveling summer day camps as\ndeﬁned in section 7-2.2 of this Subpart, except that the following types of\noperations and programs are excluded:\n(1) any camp occupied by or maintained for occupancy by fewer than\n10 children;\n***\n(5) unscheduled or drop-in programs, such as in neighborhood-center\nsettings, providing recreational activity without requiring program enroll-\nment for participants, and where children are free to come and go at will;\n(6) day programs providing single-purpose activity, such as training\nand competition in a single sport (e.g., little league baseball or Pop Warner\nfootball), or a single organized tournament competition which may include\nmultiple individual events (e.g. Special Olympics);\n(7) venues, including those with overnight lodging facilities subject to\nSubpart 7-1 of this Title, that provide for tournament play, competition, or\nany associated training, and where children are registered as part of inde-\npendently formed teams accompanied by coaches or other adults associ-\nated with the team who have responsibility for the well-being, safety, and\nbehavior of the participating children;\n***\n"
+            },
+            "comparison": {
+              "source": "adoption",
+              "pdfSha256": "7d9b0cb0c2945f4e7994870bee2894ba2a40358aced8fc0b3fd9c858527a0786",
+              "page": 15,
+              "pageTextSha256": "b8c35da4f78f4232637a2df6b58fef88a9ed81cc6cc50d95cd1ba46cdc5404de",
+              "start": 4531,
+              "end": 4651,
+              "text": "Final rule as compared with last published rule: Nonsubstantial changes\nwere made in sections 7-2.3(a)(7) and 7-2.5(l).\n"
+            },
+            "publishedParagraphs": [
+              1,
+              5,
+              6,
+              7
+            ],
+            "omittedParagraphs": [
+              2,
+              3,
+              4,
+              8,
+              9,
+              10,
+              11
+            ],
+            "application": "Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The notice omits the proposed day-count clause."
+          },
+          "boundary": "Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.",
+          "remaining": "Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain."
+        },
         "section": "140.10",
         "subdivision": "(b)",
         "instructionEvidence": {

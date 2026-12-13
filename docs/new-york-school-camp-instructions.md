@@ -36,3 +36,15 @@ The two former `camp_instruction_and_regulation_hold` qualifications become `cam
 Preparation started December 8, 2026 Pacific. No catalog, receipt, database or production change. The new evidence is automatically included in the read-only maintenance inventory with affected camp applications; observation does not grant authority.
 
 Validation on this candidate: all New York and NY/TX monitoring tests passed (407 passed, two pre-existing API tests skipped because credentials were unavailable); TypeScript typecheck and both school/camp and full-scope replays passed. No browser, full application regression suite or production validation is claimed for this research-only change.
+
+## December 13, 2026 regulatory evidence
+
+The [October 7 State Register](https://dos.ny.gov/system/files/documents/2026/10/100726.pdf) (PDF pages 14–15, printed pages 8–9) records filing 889, HLT-46-25-00015-A, effective October 7, 2026. This is the sanitary-code amendment date. The initial Penal Law §140.10(b) camp chronology remains separate.
+
+The notice prints §7-2.3(a)(1), (5), (6) and (7). It covers the fewer-than-ten threshold, drop-in programs, single-purpose day activities or tournaments, and certain venues for independently formed teams, including lodging venues. The final team provision omits “athletic” before tournament play. The [September committee redline](https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-09-17/docs/codes_committee_agenda.pdf) (PDF pages 11–12) is retained separately. In particular the final notice does not print the full text for (2)–(4) or (8)–(11). The proposed numbering for overnight duration and day-camp operating days remains visible only as committee evidence.
+
+The [Tompkins County copy of the DOH text with amendments effective June 22, 2016](https://www.tompkinscountyny.gov/files/assets/county/v/1/whole-health-environmental-health/documents/sanitarycode_subp7-2.pdf) supplies separate dated §7-2.2(a), (c) and (l) definitions and the former §7-2.3. Its day-camp definition has a different duration/overnight connector from PBH §1392(2). The two statutory conditions remain intact. The overnight application retains PBH §1392(1) supervision. The sanitary-code exclusions alone do not establish a criminal-law exemption.
+
+Both applications remain held for consolidated regulations and exceptions applicable to the conduct date, judicial application, offense chronology and other publication prerequisites. The three school applications are unchanged. All three PDFs and exact selected pages are pinned. Retrieval times reflect local file completion. No operational changes.
+
+For independent offline verification of the ten page extractions, run `python3 scripts/data-review/new-york-school-camp-instructions/check-camp-pages.py` with PyMuPDF 1.26.5. The monitor compares the direct PDF with the retained file fingerprint.

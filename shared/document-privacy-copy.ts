@@ -31,7 +31,7 @@ export const documentPrivacyCopy = {
     "choose": "Seleccione una categoría",
     "confirm": "Revisé el archivo y sus anexos. Cumplen estas reglas.",
     "help": "¿No está seguro? Consulte la biblioteca de documentos o a su abogado antes de subirlo.",
-    "more": "Ver más",
+    "more": "Ver más (en inglés)",
     "memory": "OpenDefender procesa el archivo en memoria temporal. No guardamos una biblioteca de documentos ni resúmenes.",
     "avoid": "No suba",
     "excluded": [
@@ -52,7 +52,7 @@ export const documentPrivacyCopy = {
     "choose": "请选择文件类别",
     "confirm": "我已检查文件和附件，确认符合上述要求。",
     "help": "不确定？上传前请查看文件资料库或咨询律师。",
-    "more": "了解更多",
+    "more": "了解更多（英文）",
     "memory": "OpenDefender 在临时内存中处理文件，不建立文件或摘要库。",
     "avoid": "请勿上传",
     "excluded": [

@@ -5604,7 +5604,7 @@ export default {
         "privacyLink": "Privacy Policy",
         "termsLink": "Terms of Service",
         "disclosureLink": "Full disclosure",
-        "consentAgreement": "I understand how my document will be used and agree to send its text to Anthropic.",
+        "consentAgreement": "I understand how my document will be used and agree to send its text to Anthropic. I understand the summary is not legal advice.",
         "continue": "Continue to Upload Document",
         "chooseDifferent": "Choose Different File",
         "dropHere": "Drop your file here",
