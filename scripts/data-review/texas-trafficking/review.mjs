@@ -9,7 +9,11 @@ const read = name => fs.readFileSync(new URL(name, import.meta.url));
 const json = name => JSON.parse(read(name));
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const requireEvidence = (condition, label) => { if (!condition) throw Error(label); };
-const clean = html => html.replace(/<[^>]*>/g,'').replaceAll('&#xA0;', ' ').replace(/\s+/gu,' ').trim();
+const clean = html => {
+  const text=html.replace(/<[^>]*>/g,'').replaceAll('&#xA0;', ' ').replace(/\s+/gu,' ').trim();
+  requireEvidence(!/&#?(?:[a-z][a-z0-9]+|\d+);/i.test(text),'Unreviewed enrolled HTML entity');
+  return text;
+};
 const bills = {
   HB01778: {chapter:250, vote:'May 16, 2025', transition:'1.16', effective:'5.01', sections:{'1.10':'20A.02(a)','1.11':'20A.02(b)','1.12':'20A.02(b-1)'}},
   SB01212: {chapter:806, vote:'May 23, 2025', transition:'5', effective:'6', sections:{1:'20A.02(a)',2:'20A.02(b)',3:'20A.02(b-1)'}},
@@ -51,7 +55,10 @@ export function readAct(id, capture) {
   const provisions=Object.entries(spec.sections).map(([number,target])=>{
     const markup=section(number);
     const text=clean(markup.replace(/<s>.*?<\/s>/gi,'').replace(/[\[\]]/g,'')).replace(/\s+([.;:,])/g,'$1');
-    const enacted=text.split('as follows: ')[1];
+    const delimiter='as follows: ';
+    const start=text.indexOf(delimiter);
+    requireEvidence(start>=0,'Missing amendment text '+target);
+    const enacted=text.slice(start+delimiter.length);
     requireEvidence(text.startsWith('Section '+target.split('(')[0]) && enacted?.startsWith(target.slice(6)+' '),'Wrong amendment target '+target);
     return {number,target,markup,enacted,sha256:sha(enacted)};
   });
@@ -60,12 +67,19 @@ export function readAct(id, capture) {
 
 export function reconcile(acts,penal) {
   const direct=penal['20A.02'],continuous=penal['20A.03'];
+  requireEvidence(direct && continuous,'Missing trafficking section baseline');
+  const attributions=[
+    '89th Leg., R.S., Ch. 788 (S.B. 955), Sec. 1',
+    '89th Leg., R.S., Ch. 806 (S.B. 1212), Sec. 2, and Ch. 250 (H.B. 1778), Sec. 1.11',
+    '89th Leg., R.S., Ch. 788 (S.B. 955), Sec. 2',
+    '89th Leg., R.S., Ch. 806 (S.B. 1212), Sec. 3, and Ch. 250 (H.B. 1778), Sec. 1.12',
+  ];
   const blocks=direct.split('Text of subsection as reenacted and amended by Acts 2025, ').slice(1);
   requireEvidence(blocks.length===4,'Expected both published versions of (b) and (b-1)');
   const versions=blocks.map((block,i)=>{
     const label=i<2?'(b)':'(b-1)';
     const start=block.indexOf(' '+label+' '), text=block.slice(start+1).split(' (c) If conduct')[0].trim();
-    requireEvidence(start>0 && block.startsWith(i%2?'89th Leg., R.S., Ch. 806 (S.B. 1212)':'89th Leg., R.S., Ch. 788 (S.B. 955)'),'Published version order or identity changed');
+    requireEvidence(start>0 && block.slice(0,start)===attributions[i],'Published version order or identity changed');
     return {label,attribution:block.slice(0,start),text,sha256:sha(text)};
   });
   const get=(id,n)=>acts.find(a=>a.id===id).provisions.find(p=>p.number===n).enacted;
@@ -103,7 +117,7 @@ export function build() {
   const docs=loadCaptures();
   const prior=json('../output/texas-stash-house-evidence.json');
   const previous=json('../output/texas-sexual-commerce-enactments.json').documents.find(d=>d.id==='HB01778');
-  requireEvidence(previous.htmlSha256===docs.HB01778.rawHtmlSha256 && sha(previous.text)===previous.textSha256,'Reused bill mismatch');
+  requireEvidence(previous && previous.htmlSha256===docs.HB01778.rawHtmlSha256 && sha(previous.text)===previous.textSha256,'Reused bill mismatch');
   const newBills=json('../output/texas-trafficking-enactments.json');
   requireEvidence(newBills.length===3 && new Set(newBills.map(b=>b.id)).size===3,'Enactment count changed');
   for(const b of newBills){
@@ -120,7 +134,7 @@ export function build() {
       requireEvidence(d?.text.startsWith('Sec. '+section+'. '),'Missing official section');
       if(key==='txpe') {
         const old=prior[code+':'+section];
-        requireEvidence(old.text===d.text && old.textSha256===sha(d.text) && old.sourceUrl===url,'Retained Penal Code text changed');
+        requireEvidence(old && old.text===d.text && old.textSha256===sha(d.text) && old.sourceUrl===url,'Retained Penal Code text changed');
       }
       statutes[section]={code,section,url,title:d.title,text:d.text,sha256:sha(d.text),comparedAt:doc.retrievedAt};
     }

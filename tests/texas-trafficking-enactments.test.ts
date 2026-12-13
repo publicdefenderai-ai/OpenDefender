@@ -20,6 +20,9 @@ it('replays every pinned acquisition and rejects a substituted act, changed vote
   expect(()=>readAct('SB00955',{...original,html:changed})).toThrow('vote');
   const reduced=statutes['20A.02'].replace('Text of subsection as reenacted','Removed');
   expect(()=>reconcile(packet.acts,{...statutes,'20A.02':reduced})).toThrow('both published versions');
+  const wrongChapter=statutes['20A.02'].replace('and Ch. 250 (H.B. 1778)', 'and Ch. 251 (H.B. 1778)');
+  expect(()=>reconcile(packet.acts,{...statutes,'20A.02':wrongChapter})).toThrow('identity changed');
+  expect(()=>reconcile(packet.acts,{})).toThrow('section baseline');
   const altered=structuredClone(packet.acts);
   altered.find((a:any)=>a.id==='SB01212').provisions[1].enacted+=' altered';
   expect(()=>reconcile(altered,statutes)).toThrow('individually enrolled');
@@ -64,16 +67,19 @@ it('distinguishes enactment dates, preserved text, strikeouts and different loca
 
 it('retains the four act fingerprints and all comparison sources independently of eligibility',()=>{
   const inventory=texasInventory(),docs=loadCaptures();
+  const direct=Array.from({length:8},(_,i)=>'20A.02(a)('+(i+1)+')');
+  const continuous=[...'abcdef'].map(letter=>'20A.03('+letter+')');
   for(const act of packet.acts){
     const d=docs[act.id], entry=inventory.find((r:any)=>r.id==='TX:document:'+d.sourceUrl);
     expect(entry.rawHashes).toEqual([d.rawHtmlSha256]);
     expect(entry.dependents.filter((r:any)=>r.packet==='texas-trafficking').map((r:any)=>r.scope).sort())
-      .toEqual(act.provisions.map((p:any)=>p.target).sort());
+      .toEqual([...new Set([...act.provisions.map((p:any)=>p.target),...direct,...continuous])].sort());
   }
   for(const d of Object.values(packet.statutes) as any[]){
     const source=inventory.find((r:any)=>r.id==='tx:'+d.code+':'+d.section);
     expect(source.versions.map((v:any)=>v.sha256)).toContain(d.sha256);
     expect(source.dependents.filter((r:any)=>r.packet==='texas-trafficking').every((r:any)=>r.id===null)).toBe(true);
-    expect(source.dependents.some((r:any)=>r.packet==='texas-trafficking' && r.scope==='20A.03(a)')).toBe(true);
+    const scopes=source.dependents.filter((r:any)=>r.packet==='texas-trafficking').map((r:any)=>r.scope);
+    expect(scopes.sort()).toEqual((d.section==='20A.03'?[...continuous]:[...direct,...continuous]).sort());
   }
 });

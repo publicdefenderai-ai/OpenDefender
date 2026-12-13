@@ -110,12 +110,14 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
   const comparisonPath='scripts/data-review/texas-trafficking/comparison.json';
   const comparison=read(comparisonPath);
   const directScopes=comparison.rows.map(row=>row.subdivision);
-  const affected=scopes=>scopes.map(scope=>({id:null,packet:'texas-trafficking',scope,
+  const continuousScopes=[...'abcdef'].map(letter=>'20A.03('+letter+')');
+  const familyScopes=[...directScopes,...continuousScopes];
+  const affected=scopes=>[...new Set(scopes)].map(scope=>({id:null,packet:'texas-trafficking',scope,
     role:'research_dependency',binding:'conservative_family_association'}));
   for(const d of Object.values(comparison.statutes)){
     items.push({id:'tx:'+d.code+':'+d.section,state:'TX',kind:'tx-statute',url:d.url,code:d.code,section:d.section,
       versions:[{text:d.text,title:d.title,sha256:d.sha256}],artifacts:[comparisonPath],
-      dependents:affected(d.section==='20A.03'?['20A.03(a)']:[...directScopes,'20A.03(a)'])});
+      dependents:affected(d.section==='20A.03'?continuousScopes:familyScopes)});
   }
   const captures=read('scripts/data-review/texas-trafficking/captures.json');
   const enactmentPath='scripts/data-review/output/texas-trafficking-enactments.json';
@@ -127,7 +129,8 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
     if(!projected || projected.sourceUrl!==d.sourceUrl || (projected.rawHtmlSha256??projected.htmlSha256)!==d.rawHtmlSha256 ||
       hash(projected.text)!==projected.textSha256) throw Error('Trafficking enactment baseline mismatch');
     items.push({id:'TX:document:'+d.sourceUrl,state:'TX',kind:'document',url:d.sourceUrl,rawHashes:[d.rawHtmlSha256],
-      artifacts:reused?[comparisonPath]:[comparisonPath,enactmentPath],dependents:affected(act.provisions.map(p=>p.target))});
+      artifacts:reused?[comparisonPath]:[comparisonPath,enactmentPath],// Keep exact amendment targets alongside the conduct and continuous rows to review.
+      dependents:affected([...act.provisions.map(p=>p.target),...familyScopes])});
   }
   // Enrolled Acts are retained separately from section manifests. Monitor their complete
   // bytes, and conservatively associate the corresponding family without guessing applicability.
