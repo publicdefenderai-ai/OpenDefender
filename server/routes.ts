@@ -20,7 +20,7 @@ import { bjsStatisticsService } from "./services/bjs-statistics";
 import { insertLegalCaseSchema, insertCaseFeedbackSchema, insertGuidanceFlagSchema } from "@shared/schema";
 import { randomUUID, timingSafeEqual } from "crypto";
 import { generateEnhancedGuidance, stampEstimateDeadlines } from "./services/guidance-engine.js";
-import { generateClaudeGuidance, streamClaudeGuidance, testClaudeConnection, clearSessionCache, getGuidanceCacheKey, startOptionalSourceEnrichment } from "./services/claude-guidance.js";
+import { generateClaudeGuidance, streamClaudeGuidance, testClaudeConnection, clearSessionCache, startOptionalSourceEnrichment } from "./services/claude-guidance.js";
 import { redactCaseDetails } from "./services/pii-redactor.js";
 import { getChargeById, getChargesByJurisdiction, getSelectableCharges, chargeCategories, normalizeChargeIds, getInstructionRef, getInstructionUrl, getVerifiedCitation, classifyChargesForGuidance, type CriminalCharge } from "../shared/criminal-charges.js";
 import { translateChargeName, translateDescription } from "../shared/charge-translations.js";
@@ -1877,7 +1877,6 @@ export async function registerRoutes(
     res.once('close', () => {
       if (!res.writableFinished) provider.abort();
     });
-    res.locals.guidanceCaseId = req.body?.sessionId;
     const owner = req.sessionID;
     if (owner) {
       const requests = pendingGuidance.get(owner) ?? new Set<Response>();
@@ -1931,30 +1930,27 @@ export async function registerRoutes(
     return true;
   }
 
+  // Each submission creates a fresh case, including retries. The browser's
+  // session owns the result but cannot select the case or cache identity.
+  function parseNewGuidanceCase(body: Request['body'], sessionId: string) {
+    return insertLegalCaseSchema.parse({
+      ...body,
+      sessionId,
+      charges: typeof body?.charges === 'string' ? [body.charges] : body?.charges,
+      expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS),
+    });
+  }
+
   // Personalized Legal Guidance API (rate limited - expensive AI operations)
   app.post("/api/legal-guidance", trackGuidance,
     // 10 KB matches the shared Claude prompt-smuggling boundary.
     aiBodySizeLimit(TEN_KB),
     requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
-    const sessionId = req.body?.sessionId || randomUUID();
+    const sessionId = randomUUID();
     try {
       res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
-      
-      // Transform the data to match schema expectations
-      const transformedData = {
-        ...req.body,
-        sessionId,
-        charges: Array.isArray(req.body.charges) 
-          ? req.body.charges 
-          : typeof req.body.charges === 'string' 
-            ? [req.body.charges] 
-            : req.body.charges,
-        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS), // Six hours from now
-      };
-      
-      const validatedData = insertLegalCaseSchema.parse(transformedData);
-
+      const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
@@ -2013,7 +2009,6 @@ export async function registerRoutes(
           caseStage: guidanceInput.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(guidanceInput as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
         sessionId,
       );
@@ -2050,23 +2045,11 @@ export async function registerRoutes(
       res.write(`data: ${JSON.stringify(data)}\n\n`);
     };
 
-    const sessionId = req.body?.sessionId || randomUUID();
+    const sessionId = randomUUID();
     try {
       res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
-
-      const transformedData = {
-        ...req.body,
-        sessionId,
-        charges: Array.isArray(req.body.charges)
-          ? req.body.charges
-          : typeof req.body.charges === 'string'
-            ? [req.body.charges]
-            : req.body.charges,
-        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS),
-      };
-
-      const validatedData = insertLegalCaseSchema.parse(transformedData);
+      const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
@@ -2169,7 +2152,6 @@ export async function registerRoutes(
           caseStage: caseDataWithFlags.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(caseDataWithFlags as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
         sessionId,
       );
@@ -2192,24 +2174,11 @@ export async function registerRoutes(
   // so the response shape is equivalent and the dashboard renders identically.
   // No CAPTCHA required (no AI service involved); standard rate limits apply.
   app.post("/api/legal-guidance/rules", trackGuidance, searchRateLimiter, async (req, res) => {
-    const sessionId = req.body?.sessionId || randomUUID();
+    const sessionId = randomUUID();
     try {
       res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
-
-      // Mirror the same normalization + schema validation used by existing guidance routes.
-      const transformedData = {
-        ...req.body,
-        sessionId,
-        charges: Array.isArray(req.body.charges)
-          ? req.body.charges
-          : typeof req.body.charges === 'string'
-            ? [req.body.charges]
-            : req.body.charges,
-        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS),
-      };
-
-      const validatedData = insertLegalCaseSchema.parse(transformedData);
+      const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
@@ -2285,7 +2254,6 @@ export async function registerRoutes(
           caseStage: caseDataWithFlags.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(caseDataWithFlags as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
         sessionId,
       );

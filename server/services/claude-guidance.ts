@@ -29,66 +29,15 @@ if (!apiKey) {
   });
 }
 
-// Simple in-memory cache for identical requests (expires after 15 minutes for privacy)
-// Shorter TTL reduces risk of data persistence while maintaining performance
-interface CacheEntry {
-  response: ClaudeGuidance;
-  timestamp: number;
-}
-const responseCache = new Map<string, CacheEntry>();
-// Reverse index: sessionId -> Set of cache keys belonging to that session
-const sessionCacheKeys = new Map<string, Set<string>>();
-const CACHE_TTL = 15 * 60 * 1000; // 15 minutes in milliseconds (privacy-focused)
 // Tokens exist only while a case has validation work in flight. Reusing a
 // cleared case ID must never make an older completion current again.
 const pendingEnrichment = new Map<string, Set<symbol>>();
 
-// Clean up expired cache entries periodically (every 5 minutes)
-setInterval(() => {
-  const now = Date.now();
-  const keysToDelete: string[] = [];
-
-  responseCache.forEach((entry, key) => {
-    if (now - entry.timestamp > CACHE_TTL) {
-      keysToDelete.push(key);
-    }
-  });
-
-  if (keysToDelete.length > 0) {
-    keysToDelete.forEach(key => responseCache.delete(key));
-    // Also prune the reverse index
-    sessionCacheKeys.forEach((keys, sid) => {
-      keysToDelete.forEach(k => keys.delete(k));
-      if (keys.size === 0) sessionCacheKeys.delete(sid);
-    });
-    devLog('privacy', `Cleared ${keysToDelete.length} expired cache entries`);
-  }
-}, 5 * 60 * 1000); // Run cleanup every 5 minutes
-
-// Function to clear cache for a specific session (call on session end)
+// Do not retain a second copy of a completed roadmap. Only in-flight
+// validation tokens need invalidation when the owning case is removed.
 export function clearSessionCache(sessionId?: string): void {
-  if (!sessionId) {
-    pendingEnrichment.clear();
-    responseCache.clear();
-    sessionCacheKeys.clear();
-    devLog('privacy', 'All guidance cache cleared');
-  } else {
-    pendingEnrichment.delete(sessionId);
-    const keys = sessionCacheKeys.get(sessionId);
-    if (keys) {
-      keys.forEach(k => responseCache.delete(k));
-      sessionCacheKeys.delete(sessionId);
-      devLog('privacy', `Cleared ${keys.size} cache entries for session ${sessionId.slice(0, 8)}...`);
-    }
-  }
-}
-
-export function getGuidanceCacheKey(caseDetails: CaseDetails, sessionId?: string): string {
-  const processedDetails = isPIIRedactionEnabled()
-    ? redactCaseDetails(caseDetails).redactedDetails
-    : caseDetails;
-  const baseKey = generateCacheKey(processedDetails);
-  return sessionId ? `${sessionId}:${baseKey}` : baseKey;
+  if (sessionId) pendingEnrichment.delete(sessionId);
+  else pendingEnrichment.clear();
 }
 
 interface CaseDetails {
@@ -378,7 +327,7 @@ function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: Valid
   };
 
   // Keep the original object identity so a completed background enrichment is
-  // visible to the ephemeral stored case and any cached response.
+  // visible to the ephemeral stored case.
   if (guidance.validation) {
     Object.assign(guidance.validation, nextValidation);
   } else {
@@ -390,7 +339,6 @@ function startOptionalSourceEnrichment(
   guidance: ClaudeGuidance,
   context: { jurisdiction: string; charges: string | string[]; caseStage?: string },
   phaseStart: number,
-  cacheKey?: string,
   onUpdated?: () => Promise<void> | void,
   sessionId?: string,
 ): void {
@@ -407,15 +355,6 @@ function startOptionalSourceEnrichment(
     .then(async (validationResult) => {
       if (!current()) return;
       setGuidanceValidation(guidance, validationResult);
-      if (cacheKey) {
-        // Rules-based results do not have a pre-existing AI cache entry.
-        if (sessionId) {
-          const keys = sessionCacheKeys.get(sessionId) ?? new Set<string>();
-          keys.add(cacheKey);
-          sessionCacheKeys.set(sessionId, keys);
-        }
-        responseCache.set(cacheKey, { response: guidance, timestamp: Date.now() });
-      }
       await onUpdated?.();
       opsLog('guidance', `Optional source enrichment completed in ${Date.now() - phaseStart}ms`);
     })
@@ -817,32 +756,6 @@ Remember: Use simple language, prioritize by urgency, and frame all guidance as 
   return prompt;
 }
 
-// Generate cache key from case details
-function generateCacheKey(caseDetails: CaseDetails): string {
-  // Create deterministic hash of ALL case details fields to avoid cache collisions
-  const hash = crypto.createHash('sha256');
-  hash.update(JSON.stringify({
-    jurisdiction: caseDetails.jurisdiction,
-    charges: caseDetails.charges,
-    caseStage: caseDetails.caseStage,
-    caseStageWasBlank: caseDetails.caseStageWasBlank,
-    chargesUnknown: caseDetails.chargesUnknown,
-    custodyStatus: caseDetails.custodyStatus,
-    hasAttorney: caseDetails.hasAttorney,
-    selectedConcerns: caseDetails.selectedConcerns,
-    civilUrgency: caseDetails.civilUrgency,
-    language: caseDetails.language,
-    supervisionStatus: caseDetails.supervisionStatus,
-    priorConvictions: caseDetails.priorConvictions,
-    citizenshipStatus: caseDetails.citizenshipStatus,
-    hasMinorChildren: caseDetails.hasMinorChildren,
-    hasProfessionalLicense: caseDetails.hasProfessionalLicense,
-    hasHousingAssistance: caseDetails.hasHousingAssistance,
-    schoolZoneStatus: caseDetails.schoolZoneStatus,
-  }));
-  return hash.digest('hex');
-}
-
 // Improved JSON extraction with multiple fallback strategies
 function repairJSON(jsonText: string): string {
   let repaired = jsonText;
@@ -1188,7 +1101,7 @@ export async function generateClaudeGuidance(
   signal?: AbortSignal,
 ): Promise<ClaudeGuidance> {
   signal?.throwIfAborted();
-  // CRITICAL: Redact PII before any processing (cache, API calls, logs)
+  // CRITICAL: Redact PII before any processing (API calls, logs)
   // This ensures no personally identifiable information reaches Claude or our systems
   let processedDetails = caseDetails;
   
@@ -1213,17 +1126,6 @@ export async function generateClaudeGuidance(
     }
   }
   
-  // Check cache using redacted details (prevents PII in cache keys)
-  // Prefix with sessionId so per-session clearing is exact rather than clearing the whole cache
-  const baseKey = generateCacheKey(processedDetails);
-  const cacheKey = sessionId ? `${sessionId}:${baseKey}` : baseKey;
-  const cachedEntry = responseCache.get(cacheKey);
-
-  if (cachedEntry && (Date.now() - cachedEntry.timestamp) < CACHE_TTL) {
-    devLog('claude', 'Cache hit for guidance request');
-    return cachedEntry.response;
-  }
-
   try {
     const guidanceStart = Date.now();
     const systemPrompt = buildSystemPrompt(processedDetails.language);
@@ -1324,7 +1226,7 @@ export async function generateClaudeGuidance(
     // Run rule-based safety scan on the serialized guidance before returning to client
     try {
       const guidanceText = JSON.stringify(guidance);
-      const scanResult = scanGuidanceForDangerContent(guidanceText, cacheKey.slice(0, 8));
+      const scanResult = scanGuidanceForDangerContent(guidanceText, crypto.randomUUID().slice(0, 8));
       if (scanResult.hasDangerContent) {
         devLog('safety', `Safety scan flagged categories: ${scanResult.dangerFlags.join(', ')}`);
         const stripped = stripDangerousItems(guidance.immediateActions, guidance.avoidActions);
@@ -1377,18 +1279,7 @@ export async function generateClaudeGuidance(
       },
     ];
 
-    // Cache the successful response (including validation)
     signal?.throwIfAborted();
-    responseCache.set(cacheKey, {
-      response: guidance,
-      timestamp: Date.now(),
-    });
-    // Register in the reverse index so clearSessionCache(sessionId) can find this key
-    if (sessionId) {
-      if (!sessionCacheKeys.has(sessionId)) sessionCacheKeys.set(sessionId, new Set());
-      sessionCacheKeys.get(sessionId)!.add(cacheKey);
-    }
-
     opsLog('guidance', `Core roadmap ready in ${Date.now() - guidanceStart}ms`);
     return guidance;
   } catch (error) {
@@ -1443,16 +1334,6 @@ export async function streamClaudeGuidance(
         breakdown: { names: stats.name, emails: stats.email, phones: stats.phone, ssn: stats.ssn, creditCards: stats.creditCard, addresses: stats.address, dob: stats.dob },
       });
     }
-  }
-
-  // Cache check — on a hit, emit the full JSON as a single chunk and return
-  const baseKey = generateCacheKey(processedDetails);
-  const cacheKey = sessionId ? `${sessionId}:${baseKey}` : baseKey;
-  const cachedEntry = responseCache.get(cacheKey);
-  if (cachedEntry && (Date.now() - cachedEntry.timestamp) < CACHE_TTL) {
-    devLog('claude', 'Cache hit — skipping stream, returning cached guidance');
-    onChunk(JSON.stringify(cachedEntry.response));
-    return cachedEntry.response;
   }
 
   const guidanceStart = Date.now();
@@ -1573,7 +1454,7 @@ export async function streamClaudeGuidance(
     // Safety scan
     try {
       const guidanceText = JSON.stringify(guidance);
-      const scanResult = scanGuidanceForDangerContent(guidanceText, cacheKey.slice(0, 8));
+      const scanResult = scanGuidanceForDangerContent(guidanceText, crypto.randomUUID().slice(0, 8));
       if (scanResult.hasDangerContent) {
         const stripped = stripDangerousItems(guidance.immediateActions, guidance.avoidActions);
         guidance.immediateActions = stripped.immediateActions;
@@ -1612,14 +1493,7 @@ export async function streamClaudeGuidance(
       },
     ];
 
-    // Cache the result
     signal?.throwIfAborted();
-    responseCache.set(cacheKey, { response: guidance, timestamp: Date.now() });
-    if (sessionId) {
-      if (!sessionCacheKeys.has(sessionId)) sessionCacheKeys.set(sessionId, new Set());
-      sessionCacheKeys.get(sessionId)!.add(cacheKey);
-    }
-
     opsLog('guidance', `Core streamed roadmap ready in ${Date.now() - guidanceStart}ms`);
     return guidance;
   } catch (error: any) {

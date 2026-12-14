@@ -180,6 +180,14 @@ describe('generateClaudeGuidance — happy path (mocked Anthropic SDK)', () => {
     mockMessagesCreate.mockResolvedValue(makeMockApiResponse(VALID_CLAUDE_JSON));
   });
 
+  it('never reuses a retained roadmap even for identical submissions', async () => {
+    const initial = mockMessagesCreate.mock.calls.length;
+    const a = await generateClaudeGuidance(BASE_CASE as any, 'synthetic-repeated-id');
+    const b = await generateClaudeGuidance(BASE_CASE as any, 'synthetic-repeated-id');
+    expect(mockMessagesCreate.mock.calls.length - initial).toBe(2);
+    expect(a).not.toBe(b);
+  });
+
   it('returns a non-empty overview string', async () => {
     const result = await generateClaudeGuidance(BASE_CASE as any, 'test-session-1');
     expect(typeof result.overview).toBe('string');

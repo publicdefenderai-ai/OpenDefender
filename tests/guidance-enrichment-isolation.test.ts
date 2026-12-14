@@ -18,7 +18,7 @@ function pending(id: string) {
   const guidance = { validation: { sourceEnrichment: { status: 'pending' } } };
   const updated = vi.fn();
   startOptionalSourceEnrichment(guidance as any, { jurisdiction: 'NY', charges: [] },
-    Date.now(), id + ':synthetic', updated, id);
+    Date.now(), updated, id);
   return {
     updated,
     status: () => guidance.validation.sourceEnrichment.status,
