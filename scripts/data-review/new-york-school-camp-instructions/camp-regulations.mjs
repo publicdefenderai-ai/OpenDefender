@@ -1,10 +1,10 @@
-/** Evidence from three differently dated publications. Never fill a gap in the final notice from a draft. */
+/** Distinct evidence from the county-hosted text, committee, Register and adoption PDF. Never fill a gap in the final notice from a draft. */
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 
 const read = file => fs.readFileSync(new URL(file, import.meta.url));
 const hash = value => createHash('sha256').update(value).digest('hex');
-const metadataHash = 'f75426ba4c91c6a4d0dc6e683611776b648da227ea828e7ff35b34b5e95c0f3e';
+const metadataHash = '201ed5018ec4fd144ebfec5b29226599dd2b8a392f1fee53ba8f49d8b0fa3ccf';
 
 export function regulationSources(bytes = read('camp-regulations.json'), readPdf = read) {
   if (hash(bytes) !== metadataHash) throw Error('Camp regulatory source or page extraction changed');
@@ -51,9 +51,9 @@ export function campRegulations(scope, docs) {
       comparison:span('adoption',15,'Final rule as compared with last published rule:', 'Text of rule and any required statements'),
       publishedParagraphs:[1,5,6,7], omittedParagraphs:[2,3,4,8,9,10,11],
       application:day
-        ? 'Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The notice omits the proposed day-count clause.'
-        : 'Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The notice omits the proposed overnight-duration clause.'},
+        ? 'Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The Register summary omits the operating-days provision supplied separately by the adopted text at (3).'
+        : 'Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The Register summary omits the 72-hour provision supplied separately by the adopted text at (2).'},
     boundary:'Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.',
-    remaining:'Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain.'
+    remaining:'Confirm the definitions and exclusions in force on the conduct date and the scope of any commissioner determination or exception. Offense chronology, instruction and product holds remain.'
   };
 }

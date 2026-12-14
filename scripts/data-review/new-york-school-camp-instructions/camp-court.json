@@ -1,0 +1,15 @@
+{
+  "camp": {
+    "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10%28b%29_2.pdf",
+    "listing": "https://www.nycourts.gov/criminal-jury-instructions-model-colloquies/cji2dny-penal-law-article-140",
+    "pageSha256": "9b2a5afcfae67ef7c3874efe4095813ceeb5719e4815c599ce8e39932c50de0a",
+    "rawDocumentRetained": true,
+    "retrievedAt": "2026-12-14T04:01:37.689310+00:00",
+    "timing": "browser_export_file_last_write_utc",
+    "pageCount": 1,
+    "extraction": "PyMuPDF 1.26.5 get_text() default, complete pages",
+    "pages": {
+      "1": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nCRIMINAL TRESPASS IN THE THIRD DEGREE \n(Children's Overnight & Summer Day Camp) \nPENAL LAW 140.10(b) \n(Committed on or after Oct. 4, 2000) \nFor this offense, use the previous charge as a model, \nsubstituting the appropriate reference to a “children's overnight \ncamp” and “summer day camp” and the definitions as set forth in \nPublic Health Law § 1392. \n"
+    }
+  }
+}

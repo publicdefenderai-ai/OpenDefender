@@ -108,6 +108,101 @@
       },
       "campQualification": {
         "scope": "overnight-camp-posted",
+        "consolidatedApplication": {
+          "scope": "overnight-camp-posted",
+          "subdivision": "140.10(b)",
+          "publicHealthSubdivision": "1392(1)",
+          "status": "conduct_date_and_application_unconfirmed",
+          "publicationReady": false,
+          "clearsHold": false,
+          "amendmentEffective": "2026-10-07",
+          "adoptedPdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+          "agencyTextStatus": "agency_hosted_unofficial_comparison_only",
+          "definitionComparisons": [
+            {
+              "citation": "7-2.2(c)",
+              "contentSha256": "f3bac9e61fa6ee52ac8dff9db61f46869b46fce74c20c8cdd8096b82e8efef65"
+            }
+          ],
+          "separateTravelingDefinition": {
+            "citation": "7-2.2(b)",
+            "contentSha256": "6a46e5ba73898f54bdc2846caf4aa73942f547bc1378d502a9f19c11e575e130"
+          },
+          "applicability": {
+            "citation": "7-2.3(a)",
+            "contentSha256": "56882c17da86db948f8d45552307191bbd85bd0314e57662f5a8248ab5d96a59"
+          },
+          "exclusions": [
+            {
+              "citation": "7-2.3(a)(1)",
+              "contentSha256": "933c760b2cebd71fda07dfaa4c1d242ecbcfdfbc7c0ac9801da44d88b3af289b",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(2)",
+              "contentSha256": "2c19589bbaa88fecd4ab608e421ff28235f909e49840f349cf9e9ecaa0ab0a00",
+              "scope": "overnight_occupancy",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(3)",
+              "contentSha256": "55b54bc717773b5c52b7a9671aae3a7f54273dfa25210231802585a1633058ce",
+              "scope": "day_program",
+              "application": "different_program_or_occupancy"
+            },
+            {
+              "citation": "7-2.3(a)(4)",
+              "contentSha256": "900b16b6b72c9b5a3217d470e9bcec5b57e069bafa2d8626a4a41eea9bef61f3",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(5)",
+              "contentSha256": "4abc82f25491d25f63db733256ab11895b2c95f19c0447382376b3c53002f66e",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(6)",
+              "contentSha256": "8c5ffbec17963a9406dacd65a60166154e6671770a10c4c78510ac52793e57e8",
+              "scope": "day_program",
+              "application": "different_program_or_occupancy"
+            },
+            {
+              "citation": "7-2.3(a)(7)",
+              "contentSha256": "f9a1fc6fa1868f34b1014818b1821d4b2d69e429218ca4a8df6062e3813eb48d",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(8)",
+              "contentSha256": "6f518aa0b808f85d80283dd18d4c2d32bb6f59589bfd3eeb2cfc6915068b28c3",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(9)",
+              "contentSha256": "67f4cb50af3040382b55d0567ced72122c462e6fcd30deabf7cb5a097db9384c",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(10)",
+              "contentSha256": "bfa4183224e8c64e0161324d00e47020fe5eccd44005005ab42762384a0bddc1",
+              "scope": "day_program",
+              "application": "different_program_or_occupancy"
+            },
+            {
+              "citation": "7-2.3(a)(11)",
+              "contentSha256": "2d7f3935493b07ea694f0ca0bcb353333feb5969b3d47136278a2546fcf5448c",
+              "scope": "general",
+              "application": "conditional_review"
+            }
+          ],
+          "duration": "(2) concerns occupancy by children under 18 for 72 consecutive hours or less. PBH §1392(1) separately retains general supervision.",
+          "sharedLimits": "(5) requires unscheduled or drop-in recreation without required enrollment and with freedom to come and go. Under (7), the team, accompanying adult and responsibility conditions remain even at lodging venues. A school or college address does not alone establish (8) or (9). Paragraph (11) requires a State Commissioner of Health determination. The PBH exception power and Penal Law building, conspicuous posting, unlawful entry or remaining and knowledge requirements remain separate."
+        },
         "regulatoryEvidence": {
           "scope": "overnight-camp-posted",
           "penalSubdivision": "140.10(b)",
@@ -238,10 +333,10 @@
               10,
               11
             ],
-            "application": "Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The notice omits the proposed overnight-duration clause."
+            "application": "Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The Register summary omits the 72-hour provision supplied separately by the adopted text at (2)."
           },
           "boundary": "Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.",
-          "remaining": "Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain."
+          "remaining": "Confirm the definitions and exclusions in force on the conduct date and the scope of any commissioner determination or exception. Offense chronology, instruction and product holds remain."
         },
         "section": "140.10",
         "subdivision": "(b)",
@@ -254,6 +349,16 @@
           "acquisition": "Official court PDF exposed as a one-page text reader, complete visible heading and paragraph retained; line breaks normalized. Direct PDF download and screenshot failed (HTTP 403/unavailable). No full-PDF byte hash or visual inspection is claimed.",
           "pageCount": 1,
           "printedDateNotEnactmentProof": "2000-10-04"
+        },
+        "courtFile": {
+          "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10%28b%29_2.pdf",
+          "rawDocumentRetained": true,
+          "pageSha256": "9b2a5afcfae67ef7c3874efe4095813ceeb5719e4815c599ce8e39932c50de0a",
+          "retrievedAt": "2026-12-14T04:01:37.689310+00:00",
+          "page": 1,
+          "pageTextSha256": "c1d0da596e689ae75b3b167433c6375cf2deff6acc394f7c7ea4d557b2a44cbb",
+          "readerTextSha256": "7cdd1d1b1d25c53cd236fb1e5a3fd294ac6fe2f8c52efea7ea8b73d4362515e8",
+          "match": "Complete court PDF text matches the retained camp instruction after whitespace normalization. The printed date is a document label."
         },
         "incorporatedModel": {
           "subdivision": "(b)",
@@ -273,12 +378,12 @@
         },
         "knowledgeQualification": "The camp instruction incorporates the school model with the appropriate camp reference and PBH §1392 definition. Its knowledge explanation requires awareness of both lacking license or privilege and violating the conspicuously posted rules. The statutory building requirement remains; the broader definition of camp property does not make every outdoor tract a building.",
         "unresolved": [
-          "Operative camp regulations, exception powers and their applicable date versions",
+          "Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules",
           "Actual building use, age, supervision, activities, posted rules and license/privilege facts",
           "Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application",
           "Complete source/API comparison, judicial application, translations and runtime integration"
         ],
-        "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Missing operative regulatory evidence and incomplete source/chronology/integration review are separate publication prerequisites.",
+        "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.",
         "publicationReady": false,
         "definitionEvidence": {
           "role": "overnight_camp_definition",
@@ -329,6 +434,105 @@
       },
       "campQualification": {
         "scope": "day-camp-posted",
+        "consolidatedApplication": {
+          "scope": "day-camp-posted",
+          "subdivision": "140.10(b)",
+          "publicHealthSubdivision": "1392(2)",
+          "status": "conduct_date_and_application_unconfirmed",
+          "publicationReady": false,
+          "clearsHold": false,
+          "amendmentEffective": "2026-10-07",
+          "adoptedPdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+          "agencyTextStatus": "agency_hosted_unofficial_comparison_only",
+          "definitionComparisons": [
+            {
+              "citation": "7-2.2(a)",
+              "contentSha256": "8fdbaffc85484e931adf1660e2c9a7c062d1876ac47c25f6a28a993f60162c66"
+            },
+            {
+              "citation": "7-2.2(l)",
+              "contentSha256": "904d544de07434121174548ff0ade39ebaab20e7fae7b9d579164be3d3964966"
+            }
+          ],
+          "separateTravelingDefinition": {
+            "citation": "7-2.2(b)",
+            "contentSha256": "6a46e5ba73898f54bdc2846caf4aa73942f547bc1378d502a9f19c11e575e130"
+          },
+          "applicability": {
+            "citation": "7-2.3(a)",
+            "contentSha256": "56882c17da86db948f8d45552307191bbd85bd0314e57662f5a8248ab5d96a59"
+          },
+          "exclusions": [
+            {
+              "citation": "7-2.3(a)(1)",
+              "contentSha256": "933c760b2cebd71fda07dfaa4c1d242ecbcfdfbc7c0ac9801da44d88b3af289b",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(2)",
+              "contentSha256": "2c19589bbaa88fecd4ab608e421ff28235f909e49840f349cf9e9ecaa0ab0a00",
+              "scope": "overnight_occupancy",
+              "application": "different_program_or_occupancy"
+            },
+            {
+              "citation": "7-2.3(a)(3)",
+              "contentSha256": "55b54bc717773b5c52b7a9671aae3a7f54273dfa25210231802585a1633058ce",
+              "scope": "day_program",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(4)",
+              "contentSha256": "900b16b6b72c9b5a3217d470e9bcec5b57e069bafa2d8626a4a41eea9bef61f3",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(5)",
+              "contentSha256": "4abc82f25491d25f63db733256ab11895b2c95f19c0447382376b3c53002f66e",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(6)",
+              "contentSha256": "8c5ffbec17963a9406dacd65a60166154e6671770a10c4c78510ac52793e57e8",
+              "scope": "day_program",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(7)",
+              "contentSha256": "f9a1fc6fa1868f34b1014818b1821d4b2d69e429218ca4a8df6062e3813eb48d",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(8)",
+              "contentSha256": "6f518aa0b808f85d80283dd18d4c2d32bb6f59589bfd3eeb2cfc6915068b28c3",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(9)",
+              "contentSha256": "67f4cb50af3040382b55d0567ced72122c462e6fcd30deabf7cb5a097db9384c",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(10)",
+              "contentSha256": "bfa4183224e8c64e0161324d00e47020fe5eccd44005005ab42762384a0bddc1",
+              "scope": "day_program",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(11)",
+              "contentSha256": "2d7f3935493b07ea694f0ca0bcb353333feb5969b3d47136278a2546fcf5448c",
+              "scope": "general",
+              "application": "conditional_review"
+            }
+          ],
+          "duration": "(3) concerns day camps operating less than all or part of five days in any two-week period. The statute retains both the shorter-than-24-hour and no-overnight conditions despite the regulation’s and/or wording.",
+          "sharedLimits": "(5) requires unscheduled or drop-in recreation without required enrollment and with freedom to come and go. Under (7), the team, accompanying adult and responsibility conditions remain even at lodging venues. A school or college address does not alone establish (8) or (9). Paragraph (11) requires a State Commissioner of Health determination. The PBH exception power and Penal Law building, conspicuous posting, unlawful entry or remaining and knowledge requirements remain separate."
+        },
         "regulatoryEvidence": {
           "scope": "day-camp-posted",
           "penalSubdivision": "140.10(b)",
@@ -477,10 +681,10 @@
               10,
               11
             ],
-            "application": "Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The notice omits the proposed day-count clause."
+            "application": "Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The Register summary omits the operating-days provision supplied separately by the adopted text at (3)."
           },
           "boundary": "Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.",
-          "remaining": "Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain."
+          "remaining": "Confirm the definitions and exclusions in force on the conduct date and the scope of any commissioner determination or exception. Offense chronology, instruction and product holds remain."
         },
         "section": "140.10",
         "subdivision": "(b)",
@@ -493,6 +697,16 @@
           "acquisition": "Official court PDF exposed as a one-page text reader, complete visible heading and paragraph retained; line breaks normalized. Direct PDF download and screenshot failed (HTTP 403/unavailable). No full-PDF byte hash or visual inspection is claimed.",
           "pageCount": 1,
           "printedDateNotEnactmentProof": "2000-10-04"
+        },
+        "courtFile": {
+          "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10%28b%29_2.pdf",
+          "rawDocumentRetained": true,
+          "pageSha256": "9b2a5afcfae67ef7c3874efe4095813ceeb5719e4815c599ce8e39932c50de0a",
+          "retrievedAt": "2026-12-14T04:01:37.689310+00:00",
+          "page": 1,
+          "pageTextSha256": "c1d0da596e689ae75b3b167433c6375cf2deff6acc394f7c7ea4d557b2a44cbb",
+          "readerTextSha256": "7cdd1d1b1d25c53cd236fb1e5a3fd294ac6fe2f8c52efea7ea8b73d4362515e8",
+          "match": "Complete court PDF text matches the retained camp instruction after whitespace normalization. The printed date is a document label."
         },
         "incorporatedModel": {
           "subdivision": "(b)",
@@ -512,12 +726,12 @@
         },
         "knowledgeQualification": "The camp instruction incorporates the school model with the appropriate camp reference and PBH §1392 definition. Its knowledge explanation requires awareness of both lacking license or privilege and violating the conspicuously posted rules. The statutory building requirement remains; the broader definition of camp property does not make every outdoor tract a building.",
         "unresolved": [
-          "Operative camp regulations, exception powers and their applicable date versions",
+          "Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules",
           "Actual building use, age, supervision, activities, posted rules and license/privilege facts",
           "Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application",
           "Complete source/API comparison, judicial application, translations and runtime integration"
         ],
-        "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Missing operative regulatory evidence and incomplete source/chronology/integration review are separate publication prerequisites.",
+        "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.",
         "publicationReady": false,
         "definitionEvidence": {
           "role": "summer_day_camp_definition",
@@ -626,6 +840,277 @@
       "pageSha256": "5e335e4e441db1e946cbdba655445b1f99d3774b061214c52328ee96e9b832fa",
       "extraction": "Select the full pre block identified by 6772--A and the April 1, 2011 commencement; strip tags, decode entities, trim only. Signing row retained separately. Original unamended bill and memorandum are not substituted."
     },
+    "consolidated": {
+      "status": "adopted_regulatory_text_compared_publication_held",
+      "publicationReady": false,
+      "clearsHold": false,
+      "adopted": {
+        "sourceUrl": "https://regs.health.ny.gov/sites/default/files/pdf/recently_adopted_regulations/Children%27s%20Camps.pdf",
+        "rawDocumentRetained": true,
+        "pageSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+        "effective": "2026-10-07",
+        "notice": "HLT-46-25-00015-A",
+        "commencement": {
+          "source": "final",
+          "pdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+          "page": 8,
+          "pageTextSha256": "7cb923287fdc97c5362dd38fbfdd8b229d0869c6978528fc240118d93e55ee2f",
+          "start": 5,
+          "end": 404,
+          "text": "Pursuant to the authority vested in the Public Health and Health Planning Council and the \nCommissioner of Health by Public Health Law sections 225 and 1394, Subpart 7-2 of Title 10 \n(Health) of the Official Compilation of Codes, Rules and Regulations of the State of New York, \nis amended, to be effective upon publication of this Notice of Adoption in the New York State \nRegister, as follows: \n \n"
+        },
+        "redline": [
+          {
+            "source": "final",
+            "pdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+            "page": 10,
+            "pageTextSha256": "6b16bbaf9e4087cd127fd1143dd9d096e6461bdcd445cf18dffb4c88256dcf8d",
+            "start": 465,
+            "end": 1685,
+            "text": "7-2.3 [Application]Applicability and Exclusions. \n(a) The requirements of this Subpart shall apply to [a camp occupied or maintained for \noccupancy by 10 or more children except] all children’s overnight camps, summer day camps, \nand traveling summer day camps as defined in section 7-2.2 of this Subpart, except that the \nfollowing types of operations and programs are excluded: \n(1) any camp occupied by or maintained for occupancy by fewer than 10 children; \n[(1)](2) any place occupied by children under 18 years of age for overnight occupancy of 72 \nconsecutive hours or less; \n[(2)](3) day camps operating less than all or part of five days in any two-week period; \n[(3)](4) child care facilities licensed or registered by the New York State [Department of Family \nAssistance,] Office of Children and Family Services; \n[(4)](5) [activities at] unscheduled or drop-in programs, such as in neighborhood-center settings[; \nsingle-purpose activity such as athletic events, which are held for the sole purpose of tournament \nplay or competition, and associated training practice, “Special Olympics,” little league baseball, \nPop Warner football; and recreational activity without a specified time period of attendance \n"
+          },
+          {
+            "source": "final",
+            "pdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+            "page": 11,
+            "pageTextSha256": "be9a53af7ae5d9457118998ebe595566310f8cd2c41999a42bef46906d37f7e5",
+            "start": 5,
+            "end": 1912,
+            "text": "required], providing recreational activity without requiring program enrollment for participants, \nand where children are free to come and go at will; \n(6) day programs providing single-purpose activity, such as training and competition in a single \nsport (e.g., little league baseball or Pop Warner football), or a single organized tournament \ncompetition which may include multiple individual events (e.g. Special Olympics); \n(7) venues, including those with overnight lodging facilities subject to Subpart 7-1 of this Title, \nthat provide for tournament play, competition, or any associated training, and where children are \nregistered as part of independently formed teams accompanied by coaches or other adults \nassociated with the team who have responsibility for the well-being, safety, and behavior of the \nparticipating children; \n[(5)](8) college level educational programs provided by schools that are accredited by the \nRegents of the University of the State of New York; \n[(6)](9) school districts, Boards of Cooperative Educational Services (BOCES) or nonpublic \nschools providing instruction to satisfy, enrich, accelerate or improve skills in accordance with \nNew York State education requirements; \n[(7)](10) day programs conducted for the purpose of classroom educational instruction, including \nbut not limited to traditional academic subjects, religious instruction, and computer training, that \nhave one or more nonpassive recreational activities with significant risk of injury when such \nactivities are conducted as part of a one hour or less recess period constituting no more than one \nfifth of the program's daily operation, and which occur on a playground, in a gymnasium, or \nsimilar setting; and \n[(8)](11) any operation or use of a tract of land or property determined by the State \nCommissioner of Health as not being within the intent of or regulated by this Subpart. \n \n \n \n"
+          }
+        ],
+        "newDefinitions": [
+          {
+            "source": "final",
+            "pdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+            "page": 9,
+            "pageTextSha256": "ec5b6850f1f4acdebde0a0732f81b9894648b25270ed3ef838c3451ce81e9a2e",
+            "start": 1238,
+            "end": 1691,
+            "text": "New subdivisions (o), (p) and (q) are added to Section 7-2.2 to read as follows:  \n(o) Camp staff or staff shall mean an employee or volunteer working at the camp, except as \notherwise defined for purposes of Children's Camps for Children with Developmental \nDisabilities pursuant to section 7-2.25(b) of this Subpart. \n(p) Automated external defibrillator (AED) shall mean a medical device that complies with \nsection 3000-f of the Public Health Law. \n"
+          },
+          {
+            "source": "final",
+            "pdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+            "page": 10,
+            "pageTextSha256": "6b16bbaf9e4087cd127fd1143dd9d096e6461bdcd445cf18dffb4c88256dcf8d",
+            "start": 5,
+            "end": 419,
+            "text": "(q) Acceptable training in the use of an automated external defibrillator (AED) shall mean \nsuccessful completion of an AED training course by a nationally recognized organization \naccepted by the State Department of Health for the purpose of training people in the use of an \nAED. AED certificates shall be valid as specified by the provider but shall not exceed 24 months \nfrom the date of course completion. \n \n"
+          }
+        ],
+        "explanation": [
+          {
+            "source": "final",
+            "pdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+            "page": 43,
+            "pageTextSha256": "ca56f1f29008a4ac913d1e3f14d4043be40e9b3876925ce7f6a50c41aa8097da",
+            "start": 815,
+            "end": 1981,
+            "text": "Comment: A commenter requested clarification of the term “venue” as used in section 7-\n2.3(a)(7), including whether facilities such as campgrounds regulated under Subpart 7-3 or \ndormitories regulated by the State Education Department are included. \nDOH Response: “Venue” refers to an operation or program providing for athletic tournament \nplay, competition, or any associated training. A campground, dormitory, or other facility could \nconstitute a “venue” if the facility is providing for athletic tournament play, competition, or any \nassociated training. The Department will establish guidance for permit-issuing officials to \naddress this concern. No changes were made in response to this comment.   \n \nComment: A commenter requested clarification as to whether section 7-2.3(a)(7) applies only to \nathletic tournaments and competitions or also to academic and artistic events, such as debate, \nmusic, or band competitions, where children are supervised by adult leaders responsible for their \nsafety and wellbeing. The commenter requested removal of the word “athletic”, so the proposed \nexclusion encompasses other types of tournaments and competitions.    \n"
+          },
+          {
+            "source": "final",
+            "pdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+            "page": 44,
+            "pageTextSha256": "09295e8b202db0bd89b15ffcfc22d474f434e8c882e1a03de39cbfcf4684101d",
+            "start": 5,
+            "end": 1855,
+            "text": "DOH Response: The proposed regulation as written was specific to “athletic” tournaments and \ncompetition. However, the intent of the exclusion was to apply to both athletic and non-athletic \ntournaments, competitions, and associated training, where children are registered as part of \nindependently formed teams accompanied by coaches or other adults associated with the team \nwho have responsibility for the well-being, safety, and behavior of the participating children. The \nDepartment has removed the word “athletic” from section 7-2.3(a)(7) to clarify this intent. This \nrevision is consistent with how such operations have been handled prior to this amendment. \n \nComment: A commenter requested clarification on the application of the regulation to overnight \ncamps held at facilities regulated by other agencies, such as schools or colleges regulated by the \nState Education Department.  \nDOH Response: Section 7-2.3 contains specific exemptions for college level educational \nprograms provided by schools that are accredited by the Regents of the University of the State of \nNew York and for school districts, Boards of Cooperative Educational Services (BOCES) or \nnonpublic schools providing education to satisfy enrich, accelerate or improve skills in \naccordance with New York State education requirements. It is necessary to assess whether an \novernight program held at a college or school falls under the intent of regulation as a children’s \ncamp on a case-by-case basis considering the details of the operation of the specific program. \nThe Department acknowledges this concern but does not feel that the requested clarification can \nbe provided through regulation. The Department will consider providing the requested \nclarification through guidance for permit-issuing officials. No changes were made in response to \nthis comment. \n \n"
+          }
+        ],
+        "scope": "The final text drops the committee’s athletic limitation in (7). The agency explains that the exclusion can cover non-athletic events too. It calls for individual assessment of overnight programs at schools and colleges."
+      },
+      "web": {
+        "status": "agency_hosted_unofficial_comparison_only",
+        "notice": {
+          "url": "https://regs.health.ny.gov/",
+          "heading": "New York Codes, Rules and Regulations, Title 10",
+          "text": "The information contained on this Web site is not the official version of the Compilation of the Rules and Regulations of the State of New York (NYCRR). No representation is made as to its accuracy. To ensure accuracy and for evidentiary purposes, reference should be made to the Official Compilation of the Rules and Regulations of the State of New York, available from Thomson Reuters.",
+          "link": "http://legalsolutions.thomsonreuters.com/law-products/",
+          "rawDocumentRetained": false,
+          "acquisitionChannel": "agency_hosted_unofficial_browser_transcription",
+          "observedOn": "2026-12-13",
+          "timeZone": "America/Los_Angeles"
+        },
+        "observedOn": "2026-12-13",
+        "timeZone": "America/Los_Angeles",
+        "definitionExcerpts": [
+          {
+            "citation": "7-2.2(a)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-22-definitions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "8fdbaffc85484e931adf1660e2c9a7c062d1876ac47c25f6a28a993f60162c66",
+            "text": "(a) Summer day camp shall mean a property consisting of a tract of land and any tents, vehicles, buildings, or other structures that may be pertinent to its use, any part of which may be occupied on a scheduled basis at any time between June 1 and September 15 in any year by children under 16 years of age, under general supervision, for the purpose of indoor or outdoor organized group activities, involving two or more activities of which at least one is a nonpassive recreational activity with significant risk of injury, as defined in subdivision 7-2.2(l) of this Subpart, for a period of less than 24 hours on any day the property is so occupied and/or which no provisions are made for overnight occupancy by such children."
+          },
+          {
+            "citation": "7-2.2(b)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-22-definitions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "6a46e5ba73898f54bdc2846caf4aa73942f547bc1378d502a9f19c11e575e130",
+            "text": "(b) A traveling summer day camp shall mean a summer day camp which regularly operates in a period between May 15th and September 15th, and which regularly transports children under 16 years of age on a regular schedule to a facility, site or property, including any tract of land, beach, park, stadium, building, tents or other structures pertinent to its use and primarily for the purpose of organized group activity."
+          },
+          {
+            "citation": "7-2.2(c)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-22-definitions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "f3bac9e61fa6ee52ac8dff9db61f46869b46fce74c20c8cdd8096b82e8efef65",
+            "text": "(c) A children's overnight camp shall mean a property consisting of a tract of land and any tents, vehicles, buildings or other structures that may be pertinent to its use, any part of which may be occupied by persons under 18 years of age for the purpose of outdoor or indoor organized activities and on which provisions are made for overnight occupancy of children."
+          },
+          {
+            "citation": "7-2.2(l)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-22-definitions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "904d544de07434121174548ff0ade39ebaab20e7fae7b9d579164be3d3964966",
+            "text": "(l) Nonpassive recreational activities with significant risk of injury are those that pose a significant risk of traumatic brain injury, injury to neck or spine, bone fractures or dislocations, lacerations requiring treatment to close, second or third degree burns to 5% or more of the body, loss of vision, or death. These may include diving, boating, horseback riding, rock climbing, shooting sports and other activities determined by the State Department of Health based on such characteristics as height, speed, water depth, physical contact with another participant or object, and/or use of equipment associated with the activity."
+          }
+        ],
+        "applicability": {
+          "citation": "7-2.3(a)",
+          "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+          "displayedEffectiveDate": "10/07/2026",
+          "rawDocumentRetained": false,
+          "contentSha256": "56882c17da86db948f8d45552307191bbd85bd0314e57662f5a8248ab5d96a59",
+          "text": "(a) The requirements of this Subpart shall apply to all children's overnight camps, summer day camps, and traveling summer day camps as defined in section 7-2.2 of this Subpart, except that the following types of operations and programs are excluded:"
+        },
+        "exclusions": [
+          {
+            "citation": "7-2.3(a)(1)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "933c760b2cebd71fda07dfaa4c1d242ecbcfdfbc7c0ac9801da44d88b3af289b",
+            "text": "(1) any camp occupied by or maintained for occupancy by fewer than 10 children;",
+            "printedInRegisterSummary": true
+          },
+          {
+            "citation": "7-2.3(a)(2)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "2c19589bbaa88fecd4ab608e421ff28235f909e49840f349cf9e9ecaa0ab0a00",
+            "text": "(2) any place occupied by children under 18 years of age for overnight occupancy of 72 consecutive hours or less;",
+            "printedInRegisterSummary": false
+          },
+          {
+            "citation": "7-2.3(a)(3)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "55b54bc717773b5c52b7a9671aae3a7f54273dfa25210231802585a1633058ce",
+            "text": "(3) day camps operating less than all or part of five days in any two-week period;",
+            "printedInRegisterSummary": false
+          },
+          {
+            "citation": "7-2.3(a)(4)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "900b16b6b72c9b5a3217d470e9bcec5b57e069bafa2d8626a4a41eea9bef61f3",
+            "text": "(4) child care facilities licensed or registered by the New York State Office of Children and Family Services;",
+            "printedInRegisterSummary": false
+          },
+          {
+            "citation": "7-2.3(a)(5)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "4abc82f25491d25f63db733256ab11895b2c95f19c0447382376b3c53002f66e",
+            "text": "(5) unscheduled or drop-in programs, such as in neighborhood-center settings, providing recreational activity without requiring program enrollment for participants, and where children are free to come and go at will;",
+            "printedInRegisterSummary": true
+          },
+          {
+            "citation": "7-2.3(a)(6)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "8c5ffbec17963a9406dacd65a60166154e6671770a10c4c78510ac52793e57e8",
+            "text": "(6) day programs providing single-purpose activity, such as training and competition in a single sport (e.g., little league baseball or Pop Warner football), or a single organized tournament competition which may include multiple individual events (e.g. Special Olympics);",
+            "printedInRegisterSummary": true
+          },
+          {
+            "citation": "7-2.3(a)(7)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "f9a1fc6fa1868f34b1014818b1821d4b2d69e429218ca4a8df6062e3813eb48d",
+            "text": "(7) venues, including those with overnight lodging facilities subject to Subpart 7-1 of this Title, that provide for tournament play, competition, or any associated training, and where children are registered as part of independently formed teams accompanied by coaches or other adults associated with the team who have responsibility for the well-being, safety, and behavior of the participating children;",
+            "printedInRegisterSummary": true
+          },
+          {
+            "citation": "7-2.3(a)(8)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "6f518aa0b808f85d80283dd18d4c2d32bb6f59589bfd3eeb2cfc6915068b28c3",
+            "text": "(8) college level educational programs provided by schools that are accredited by the Regents of the University of the State of New York;",
+            "printedInRegisterSummary": false
+          },
+          {
+            "citation": "7-2.3(a)(9)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "67f4cb50af3040382b55d0567ced72122c462e6fcd30deabf7cb5a097db9384c",
+            "text": "(9) school districts, Boards of Cooperative Educational Services (BOCES) or nonpublic schools providing instruction to satisfy, enrich, accelerate or improve skills in accordance with New York State education requirements;",
+            "printedInRegisterSummary": false
+          },
+          {
+            "citation": "7-2.3(a)(10)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "bfa4183224e8c64e0161324d00e47020fe5eccd44005005ab42762384a0bddc1",
+            "text": "(10) day programs conducted for the purpose of classroom educational instruction, including but not limited to traditional academic subjects, religious instruction, and computer training, that have one or more nonpassive recreational activities with significant risk of injury when such activities are conducted as part of a one hour or less recess period constituting no more than one fifth of the program's daily operation, and which occur on a playground, in a gymnasium, or similar setting; and",
+            "printedInRegisterSummary": false
+          },
+          {
+            "citation": "7-2.3(a)(11)",
+            "sourceUrl": "https://regs.health.ny.gov/content/section-7-23-applicability-and-exclusions",
+            "displayedEffectiveDate": "10/07/2026",
+            "rawDocumentRetained": false,
+            "contentSha256": "2d7f3935493b07ea694f0ca0bcb353333feb5969b3d47136278a2546fcf5448c",
+            "text": "(11) any operation or use of a tract of land or property determined by the State Commissioner of Health as not being within the intent of or regulated by this Subpart.",
+            "printedInRegisterSummary": false
+          }
+        ]
+      },
+      "comparison": {
+        "priorTravelingDefinition": {
+          "source": "historical",
+          "pdfSha256": "e6f99d5dc2868b7c8219b77b55a3b79137dc613aabc77445c8c192d465a92b1e",
+          "page": 8,
+          "pageTextSha256": "8b33112aace0825d3744829822bc1739d08e7b8659cd466deb54136496515f4a",
+          "start": 772,
+          "end": 1193,
+          "text": "(b) A traveling summer day camp shall mean a summer day \ncamp which regularly operates in a period between May 15 and \nSeptember 15, and which regularly transports children under 16 \nyears of age on a regular schedule to a facility, site or property, \nincluding any tract of land, beach, park, stadium, building, tents or \nother structures pertinent to its use and primarily for the purpose of \norganized group activity.\n"
+        },
+        "summaryParagraphs": [
+          1,
+          5,
+          6,
+          7
+        ],
+        "finalRedlineParagraphs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "limits": "The adopted redline supplies all eleven exclusions. The Register summary prints four. The web definitions are excerpts checked against the county-hosted 2016 copy. The 2026 amendment adds (o)-(q) and supplies no new commencement for (a)-(c) or (l)."
+      }
+    },
     "acquisitionLimits": [
       {
         "sourceUrl": "https://www.health.ny.gov/regulations/nycrr/title_10/part_7/subpart_7-2.htm",
@@ -636,6 +1121,101 @@
     "applications": [
       {
         "scope": "overnight-camp-posted",
+        "consolidatedApplication": {
+          "scope": "overnight-camp-posted",
+          "subdivision": "140.10(b)",
+          "publicHealthSubdivision": "1392(1)",
+          "status": "conduct_date_and_application_unconfirmed",
+          "publicationReady": false,
+          "clearsHold": false,
+          "amendmentEffective": "2026-10-07",
+          "adoptedPdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+          "agencyTextStatus": "agency_hosted_unofficial_comparison_only",
+          "definitionComparisons": [
+            {
+              "citation": "7-2.2(c)",
+              "contentSha256": "f3bac9e61fa6ee52ac8dff9db61f46869b46fce74c20c8cdd8096b82e8efef65"
+            }
+          ],
+          "separateTravelingDefinition": {
+            "citation": "7-2.2(b)",
+            "contentSha256": "6a46e5ba73898f54bdc2846caf4aa73942f547bc1378d502a9f19c11e575e130"
+          },
+          "applicability": {
+            "citation": "7-2.3(a)",
+            "contentSha256": "56882c17da86db948f8d45552307191bbd85bd0314e57662f5a8248ab5d96a59"
+          },
+          "exclusions": [
+            {
+              "citation": "7-2.3(a)(1)",
+              "contentSha256": "933c760b2cebd71fda07dfaa4c1d242ecbcfdfbc7c0ac9801da44d88b3af289b",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(2)",
+              "contentSha256": "2c19589bbaa88fecd4ab608e421ff28235f909e49840f349cf9e9ecaa0ab0a00",
+              "scope": "overnight_occupancy",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(3)",
+              "contentSha256": "55b54bc717773b5c52b7a9671aae3a7f54273dfa25210231802585a1633058ce",
+              "scope": "day_program",
+              "application": "different_program_or_occupancy"
+            },
+            {
+              "citation": "7-2.3(a)(4)",
+              "contentSha256": "900b16b6b72c9b5a3217d470e9bcec5b57e069bafa2d8626a4a41eea9bef61f3",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(5)",
+              "contentSha256": "4abc82f25491d25f63db733256ab11895b2c95f19c0447382376b3c53002f66e",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(6)",
+              "contentSha256": "8c5ffbec17963a9406dacd65a60166154e6671770a10c4c78510ac52793e57e8",
+              "scope": "day_program",
+              "application": "different_program_or_occupancy"
+            },
+            {
+              "citation": "7-2.3(a)(7)",
+              "contentSha256": "f9a1fc6fa1868f34b1014818b1821d4b2d69e429218ca4a8df6062e3813eb48d",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(8)",
+              "contentSha256": "6f518aa0b808f85d80283dd18d4c2d32bb6f59589bfd3eeb2cfc6915068b28c3",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(9)",
+              "contentSha256": "67f4cb50af3040382b55d0567ced72122c462e6fcd30deabf7cb5a097db9384c",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(10)",
+              "contentSha256": "bfa4183224e8c64e0161324d00e47020fe5eccd44005005ab42762384a0bddc1",
+              "scope": "day_program",
+              "application": "different_program_or_occupancy"
+            },
+            {
+              "citation": "7-2.3(a)(11)",
+              "contentSha256": "2d7f3935493b07ea694f0ca0bcb353333feb5969b3d47136278a2546fcf5448c",
+              "scope": "general",
+              "application": "conditional_review"
+            }
+          ],
+          "duration": "(2) concerns occupancy by children under 18 for 72 consecutive hours or less. PBH §1392(1) separately retains general supervision.",
+          "sharedLimits": "(5) requires unscheduled or drop-in recreation without required enrollment and with freedom to come and go. Under (7), the team, accompanying adult and responsibility conditions remain even at lodging venues. A school or college address does not alone establish (8) or (9). Paragraph (11) requires a State Commissioner of Health determination. The PBH exception power and Penal Law building, conspicuous posting, unlawful entry or remaining and knowledge requirements remain separate."
+        },
         "regulatoryEvidence": {
           "scope": "overnight-camp-posted",
           "penalSubdivision": "140.10(b)",
@@ -766,10 +1346,10 @@
               10,
               11
             ],
-            "application": "Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The notice omits the proposed overnight-duration clause."
+            "application": "Review the fewer-than-ten, unscheduled or drop-in program and team venue exclusions, including lodging venues. The single-purpose day program provision does not itself cover overnight programs. The Register summary omits the 72-hour provision supplied separately by the adopted text at (2)."
           },
           "boundary": "Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.",
-          "remaining": "Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain."
+          "remaining": "Confirm the definitions and exclusions in force on the conduct date and the scope of any commissioner determination or exception. Offense chronology, instruction and product holds remain."
         },
         "section": "140.10",
         "subdivision": "(b)",
@@ -782,6 +1362,16 @@
           "acquisition": "Official court PDF exposed as a one-page text reader, complete visible heading and paragraph retained; line breaks normalized. Direct PDF download and screenshot failed (HTTP 403/unavailable). No full-PDF byte hash or visual inspection is claimed.",
           "pageCount": 1,
           "printedDateNotEnactmentProof": "2000-10-04"
+        },
+        "courtFile": {
+          "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10%28b%29_2.pdf",
+          "rawDocumentRetained": true,
+          "pageSha256": "9b2a5afcfae67ef7c3874efe4095813ceeb5719e4815c599ce8e39932c50de0a",
+          "retrievedAt": "2026-12-14T04:01:37.689310+00:00",
+          "page": 1,
+          "pageTextSha256": "c1d0da596e689ae75b3b167433c6375cf2deff6acc394f7c7ea4d557b2a44cbb",
+          "readerTextSha256": "7cdd1d1b1d25c53cd236fb1e5a3fd294ac6fe2f8c52efea7ea8b73d4362515e8",
+          "match": "Complete court PDF text matches the retained camp instruction after whitespace normalization. The printed date is a document label."
         },
         "incorporatedModel": {
           "subdivision": "(b)",
@@ -801,12 +1391,12 @@
         },
         "knowledgeQualification": "The camp instruction incorporates the school model with the appropriate camp reference and PBH §1392 definition. Its knowledge explanation requires awareness of both lacking license or privilege and violating the conspicuously posted rules. The statutory building requirement remains; the broader definition of camp property does not make every outdoor tract a building.",
         "unresolved": [
-          "Operative camp regulations, exception powers and their applicable date versions",
+          "Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules",
           "Actual building use, age, supervision, activities, posted rules and license/privilege facts",
           "Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application",
           "Complete source/API comparison, judicial application, translations and runtime integration"
         ],
-        "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Missing operative regulatory evidence and incomplete source/chronology/integration review are separate publication prerequisites.",
+        "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.",
         "publicationReady": false,
         "definitionEvidence": {
           "role": "overnight_camp_definition",
@@ -825,6 +1415,105 @@
       },
       {
         "scope": "day-camp-posted",
+        "consolidatedApplication": {
+          "scope": "day-camp-posted",
+          "subdivision": "140.10(b)",
+          "publicHealthSubdivision": "1392(2)",
+          "status": "conduct_date_and_application_unconfirmed",
+          "publicationReady": false,
+          "clearsHold": false,
+          "amendmentEffective": "2026-10-07",
+          "adoptedPdfSha256": "c2b82d47b1fa8a4384de68f8e6ef126d689f79f59ae00daad297a7c053fee8c9",
+          "agencyTextStatus": "agency_hosted_unofficial_comparison_only",
+          "definitionComparisons": [
+            {
+              "citation": "7-2.2(a)",
+              "contentSha256": "8fdbaffc85484e931adf1660e2c9a7c062d1876ac47c25f6a28a993f60162c66"
+            },
+            {
+              "citation": "7-2.2(l)",
+              "contentSha256": "904d544de07434121174548ff0ade39ebaab20e7fae7b9d579164be3d3964966"
+            }
+          ],
+          "separateTravelingDefinition": {
+            "citation": "7-2.2(b)",
+            "contentSha256": "6a46e5ba73898f54bdc2846caf4aa73942f547bc1378d502a9f19c11e575e130"
+          },
+          "applicability": {
+            "citation": "7-2.3(a)",
+            "contentSha256": "56882c17da86db948f8d45552307191bbd85bd0314e57662f5a8248ab5d96a59"
+          },
+          "exclusions": [
+            {
+              "citation": "7-2.3(a)(1)",
+              "contentSha256": "933c760b2cebd71fda07dfaa4c1d242ecbcfdfbc7c0ac9801da44d88b3af289b",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(2)",
+              "contentSha256": "2c19589bbaa88fecd4ab608e421ff28235f909e49840f349cf9e9ecaa0ab0a00",
+              "scope": "overnight_occupancy",
+              "application": "different_program_or_occupancy"
+            },
+            {
+              "citation": "7-2.3(a)(3)",
+              "contentSha256": "55b54bc717773b5c52b7a9671aae3a7f54273dfa25210231802585a1633058ce",
+              "scope": "day_program",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(4)",
+              "contentSha256": "900b16b6b72c9b5a3217d470e9bcec5b57e069bafa2d8626a4a41eea9bef61f3",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(5)",
+              "contentSha256": "4abc82f25491d25f63db733256ab11895b2c95f19c0447382376b3c53002f66e",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(6)",
+              "contentSha256": "8c5ffbec17963a9406dacd65a60166154e6671770a10c4c78510ac52793e57e8",
+              "scope": "day_program",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(7)",
+              "contentSha256": "f9a1fc6fa1868f34b1014818b1821d4b2d69e429218ca4a8df6062e3813eb48d",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(8)",
+              "contentSha256": "6f518aa0b808f85d80283dd18d4c2d32bb6f59589bfd3eeb2cfc6915068b28c3",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(9)",
+              "contentSha256": "67f4cb50af3040382b55d0567ced72122c462e6fcd30deabf7cb5a097db9384c",
+              "scope": "general",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(10)",
+              "contentSha256": "bfa4183224e8c64e0161324d00e47020fe5eccd44005005ab42762384a0bddc1",
+              "scope": "day_program",
+              "application": "conditional_review"
+            },
+            {
+              "citation": "7-2.3(a)(11)",
+              "contentSha256": "2d7f3935493b07ea694f0ca0bcb353333feb5969b3d47136278a2546fcf5448c",
+              "scope": "general",
+              "application": "conditional_review"
+            }
+          ],
+          "duration": "(3) concerns day camps operating less than all or part of five days in any two-week period. The statute retains both the shorter-than-24-hour and no-overnight conditions despite the regulation’s and/or wording.",
+          "sharedLimits": "(5) requires unscheduled or drop-in recreation without required enrollment and with freedom to come and go. Under (7), the team, accompanying adult and responsibility conditions remain even at lodging venues. A school or college address does not alone establish (8) or (9). Paragraph (11) requires a State Commissioner of Health determination. The PBH exception power and Penal Law building, conspicuous posting, unlawful entry or remaining and knowledge requirements remain separate."
+        },
         "regulatoryEvidence": {
           "scope": "day-camp-posted",
           "penalSubdivision": "140.10(b)",
@@ -973,10 +1662,10 @@
               10,
               11
             ],
-            "application": "Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The notice omits the proposed day-count clause."
+            "application": "Review the fewer-than-ten, drop-in, single-purpose day program and team venue exclusions independently. The Register summary omits the operating-days provision supplied separately by the adopted text at (3)."
           },
           "boundary": "Section 7-2.3 governs sanitary-code coverage. No automatic exemption from Penal Law §140.10(b) is inferred. Keep the posted building, knowledge, privilege and applicable statutory definition requirements.",
-          "remaining": "Obtain complete consolidated definitions and exclusions for the applicable dates, reconcile omitted clauses and confirm the reach of any commissioner exception. Offense chronology, instruction and product holds remain."
+          "remaining": "Confirm the definitions and exclusions in force on the conduct date and the scope of any commissioner determination or exception. Offense chronology, instruction and product holds remain."
         },
         "section": "140.10",
         "subdivision": "(b)",
@@ -989,6 +1678,16 @@
           "acquisition": "Official court PDF exposed as a one-page text reader, complete visible heading and paragraph retained; line breaks normalized. Direct PDF download and screenshot failed (HTTP 403/unavailable). No full-PDF byte hash or visual inspection is claimed.",
           "pageCount": 1,
           "printedDateNotEnactmentProof": "2000-10-04"
+        },
+        "courtFile": {
+          "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10%28b%29_2.pdf",
+          "rawDocumentRetained": true,
+          "pageSha256": "9b2a5afcfae67ef7c3874efe4095813ceeb5719e4815c599ce8e39932c50de0a",
+          "retrievedAt": "2026-12-14T04:01:37.689310+00:00",
+          "page": 1,
+          "pageTextSha256": "c1d0da596e689ae75b3b167433c6375cf2deff6acc394f7c7ea4d557b2a44cbb",
+          "readerTextSha256": "7cdd1d1b1d25c53cd236fb1e5a3fd294ac6fe2f8c52efea7ea8b73d4362515e8",
+          "match": "Complete court PDF text matches the retained camp instruction after whitespace normalization. The printed date is a document label."
         },
         "incorporatedModel": {
           "subdivision": "(b)",
@@ -1008,12 +1707,12 @@
         },
         "knowledgeQualification": "The camp instruction incorporates the school model with the appropriate camp reference and PBH §1392 definition. Its knowledge explanation requires awareness of both lacking license or privilege and violating the conspicuously posted rules. The statutory building requirement remains; the broader definition of camp property does not make every outdoor tract a building.",
         "unresolved": [
-          "Operative camp regulations, exception powers and their applicable date versions",
+          "Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules",
           "Actual building use, age, supervision, activities, posted rules and license/privilege facts",
           "Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application",
           "Complete source/API comparison, judicial application, translations and runtime integration"
         ],
-        "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Missing operative regulatory evidence and incomplete source/chronology/integration review are separate publication prerequisites.",
+        "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.",
         "publicationReady": false,
         "definitionEvidence": {
           "role": "summer_day_camp_definition",
@@ -1045,7 +1744,7 @@
       }
     ],
     "printedDateDisposition": "The CJI label October 4, 2000 is retained as document text only. It is not a substitute for the unretained initial and 2001 primary enactments.",
-    "baselineDisposition": "The original November 30 instruction package remains an unchanged historical acquisition record. Its camp-text access gap is now supplied by the official reader; the regulatory/application hold is not cleared."
+    "baselineDisposition": "The original November 30 instruction package remains an unchanged historical acquisition record. The later court PDF matches the official reader text. The regulatory/application hold is not cleared."
   },
   "licenseQualification": "PEN §140.00(5) governs license or privilege, including lawful personal orders for public premises and school permission/legitimate-purpose qualifications. No blanket requirement to produce identification or written permission is inferred for every school visitor. School-specific wording is not automatically applied to camps.",
   "remainingRequirements": [
