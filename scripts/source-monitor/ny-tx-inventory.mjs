@@ -140,10 +140,16 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
   const statutesByKey=new Map(items.filter(i=>i.kind==='tx-statute').map(i=>[i.id,i]));
   for(const [id,ref] of Object.entries(application.dependencies)){
     const statute=statutesByKey.get(id);
-    if(!statute || statute.url!==ref.url || !statute.versions.some(v=>v.sha256===ref.sha256))
-      throw Error('Trafficking application source mismatch '+id);
     const scopes=application.rows.filter(r=>r.dependencies.includes(id)).map(r=>r.subdivision);
-    items.push({...statute,artifacts:[applicationPath],dependents:associations([...scopes,...continuousScopes])});
+    const dependents=associations([...scopes,...continuousScopes]);
+    // Keep monitoring the actual statute. Report packet drift separately,
+    // without stopping unrelated TX or NY comparisons or accepting a new pin.
+    if(statute) items.push({...statute,artifacts:[applicationPath],dependents});
+    if(!statute || statute.url!==ref.url || !statute.versions.some(v=>v.sha256===ref.sha256)){
+      items.push({id:'TX:trafficking-dependency:'+id,state:'TX',kind:'tx-stale-dependency',
+        url:ref.url,artifacts:[applicationPath],dependents,expectedSha256:ref.sha256,
+        failure:statute?'trafficking_dependency_changed':'trafficking_dependency_missing'});
+    }
   }
   const method=application.judicialMethod;
   items.push({id:'TX:document:'+method.url,state:'TX',kind:'document',url:method.url,

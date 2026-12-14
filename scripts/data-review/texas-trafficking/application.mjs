@@ -27,10 +27,57 @@ export function opinion(raw = gunzipSync(read('young.html.gz'))) {
 
 // Keep each introductory clause as part of the chain. A nested (A) has no
 // independent radius, burden or punishment without the parent clauses.
+function clauseOffsets(text, markers, prefix) {
+  // Only boundaries present in these pinned statutes introduce enumerations.
+  // Mid-sentence references (e.g. "under Subsection (a)") are not headings.
+  const offsets = markers.map(marker => {
+    const matches = [...text.matchAll(/(?:^|[.:;] (?:or )?)(\([A-Za-z0-9-]+\))(?= )/g)]
+      .filter(m => m[1]===marker);
+    check(matches.length===1,'Missing or ambiguous '+prefix+marker);
+    return matches[0].index+matches[0][0].length-marker.length;
+  });
+  check(offsets.every((n,i) => !i || n>offsets[i-1]),'Reordered '+prefix);
+  return offsets;
+}
+
 function split(text, markers, prefix) {
-  const offsets = markers.map(marker => text.indexOf(marker+' '));
-  check(offsets.every((n,i) => n >= 0 && (!i || n > offsets[i-1])), 'Missing or reordered '+prefix);
+  const offsets=clauseOffsets(text,markers,prefix);
   return Object.fromEntries(markers.map((m,i) => [prefix+m,text.slice(offsets[i],offsets[i+1]).trim()]));
+}
+
+// Offsets are half-open UTF-16 indices in the exact comparison.json provision
+// markup, including editor's whitespace. They distinguish repeated fragments.
+export function indexAmendments(acts,direct) {
+  return acts.map(a=>({act:a.id,chapter:a.chapter,effective:a.effective,transition:a.transitionSection,
+    provisions:a.provisions.map(({target,number,markup})=>{
+      const isConduct=target==='20A.02(a)';
+      const offsets=isConduct?clauseOffsets(markup,direct.map(s=>s.slice(target.length)),target):[];
+      const changes=[...markup.matchAll(/<(u|s)>(.*?)<\/\1>/gs)].map(m=>{
+        const start=m.index+3;
+        const fragment={operation:m[1]==='u'?'insert':'strike',start,end:start+m[2].length,text:m[2]};
+        if(isConduct) {
+          const i=offsets.findLastIndex(offset=>offset<start);
+          check(i>=0 && !(offsets[i+1]<fragment.end),'Unbound conduct fragment');
+          fragment.subdivision=direct[i];
+        }
+        return fragment;
+      });
+      check(changes.length>0,'Missing amendment fragments '+target);
+      let directRows,continuousClauses=[];
+      switch(target) {
+        case '20A.02(a)':
+          directRows=[...new Set(changes.map(f=>f.subdivision))];
+          continuousClauses=['20A.03(a)'];
+          break;
+        case '20A.02(b)':
+        case '20A.02(b-1)': directRows=direct; break;
+        case '20A.02(e)': directRows=direct.slice(6); break;
+        case '20A.03(f)': directRows=[]; continuousClauses=[target]; break;
+        default: throw Error('Unexpected amendment '+target);
+      }
+      return {number,target,markupSha256:hash(markup),directRows,continuousClauses,
+        continuousPredicates:target==='20A.03(f)'?direct.slice(6):isConduct?directRows:[],changes};
+    })}));
 }
 
 export function profiles(versions) {
@@ -85,6 +132,18 @@ export function build() {
   const c=compare();
   check(JSON.stringify(c,null,2)+'\n'===read('comparison.json').toString(), 'Replay the underlying comparison first');
   const rules=profiles(c.versions);
+  const amendments=indexAmendments(c.acts,c.rows.map(r=>r.subdivision));
+  const affectedBy=scope=>amendments.flatMap(a=>a.provisions
+    .filter(p=>p.directRows.includes(scope) || p.continuousClauses.includes(scope))
+    .map(p=>a.act+' §'+p.number));
+  const holds=['historical_transition','combined_amendment_scope','predicate_and_consequence_review','language_and_product_review'];
+  // A recruitment fact alone is not the trial showing required by (b-1).
+  const recruitment=['C','D'].map((letter,i)=>({
+    condition:'20A.02(b)(4)('+letter+')',
+    relatedPlace:'20A.02(b-1)(1)('+(i===0?'E':'H')+')',
+    whenLocationShown:{profile:'facility',range:'20A.02(b-1)',lifeOrYears:[25,99]},
+    otherwiseFirstDegree:'12.32',
+  }));
   const common=['PE:1.07','PE:6.03','PE:12.32','ED:61.003','HS:481.134','HR:42.002'];
   const rows=c.rows.map((r,i)=>{
     const n=i+1;
@@ -100,20 +159,21 @@ export function build() {
       definitions:['(4)','(2-a)','(2-b)',...(labor?['(2)']:[]),...(coercion?['(1-a)']:[]),
         ...(sexualConduct?['(3)']:[]),...(n>=5?['(1)','(1-b)']:[])].map(m=>'20A.01'+m),
       dependencies:[...new Set(dependencies.map(k=>'tx:'+k))].sort(),
-      tiered:n<=4?{default:'12.33',firstDegreeIf:['(2)','(3)','(4)(A)','(4)(B)','(4)(C)','(4)(D)'].map(m=>'20A.02(b)'+m),firstDegree:'12.32'}:
+      amendedBy:affectedBy(r.subdivision),
+      tiered:n<=4?{default:'12.33',firstDegreeIf:['(2)','(3)','(4)(A)','(4)(B)'].map(m=>'20A.02(b)'+m),
+        firstDegree:'12.32',recruitment}:
         {firstDegreeUnder:'20A.02(b)(1)',firstDegree:'12.32'},
       flat:{firstDegree:'12.32'},subjectToSpecialRange:['facility','school'],
       gradeAgreementBeforeAdditionalFacts:n>=5,prosecution:'20A.02(c)',
       sameVictimLimit:r.sameVictimLimit,prostitutionLimitation:r.prostitutionLimitation,
-      holds:['historical_transition','combined_amendment_scope','predicate_and_consequence_review','language_and_product_review'],publicationReady:false};
+      holds,publicationReady:false};
   });
   const continuous={clauses:split(c.continuous.text,[...'abcdef'].map(m=>'('+m+')'),'20A.03'),
     conductOnly:rows.map(r=>r.subdivision),defenseRestrictionOnlyOnAllegedProstitutionFacts:[rows[6].subdivision,rows[7].subdivision],
-    punishment:'20A.03(e)',directLocationsRequired:false,holds:['historical_transition','predicate_and_consequence_review','language_and_product_review'],publicationReady:false};
+    amendedBy:Object.fromEntries(['20A.03(a)','20A.03(f)'].map(s=>[s,affectedBy(s)])),
+    punishment:'20A.03(e)',directLocationsRequired:false,holds,publicationReady:false};
   return {publicationReady:false,comparisonSha256:hash(read('comparison.json')),judicialMethod:opinion(),
-    amendments:c.acts.map(a=>({act:a.id,chapter:a.chapter,effective:a.effective,transition:a.transitionSection,
-      changes:a.provisions.filter(p=>p.target.startsWith('20A.02(b')).map(p=>({target:p.target,
-        changes:[...p.markup.matchAll(/<(u|s)>(.*?)<\/\1>/gs)].filter(m=>m[2].trim()).map(m=>({operation:m[1]==='u'?'insert':'strike',text:m[2].trim()}))}))})),
+    amendments,
     rules,dependencies:bindManifest(rows),rows,continuous};
 }
 

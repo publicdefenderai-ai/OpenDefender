@@ -14,129 +14,326 @@
       "chapter": 250,
       "effective": "2025-09-01",
       "transition": "1.16",
-      "changes": [
+      "provisions": [
         {
+          "number": "1.10",
+          "target": "20A.02(a)",
+          "markupSha256": "fef1a1e71fda52a237018cd79a7a8f929bb32c59b5aceec657a91ec834140e97",
+          "directRows": [
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [
+            "20A.03(a)"
+          ],
+          "continuousPredicates": [
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "changes": [
+            {
+              "operation": "insert",
+              "start": 1224,
+              "end": 1265,
+              "text": ", regardless of whether the person knows ",
+              "subdivision": "20A.02(a)(5)"
+            },
+            {
+              "operation": "insert",
+              "start": 1273,
+              "end": 1336,
+              "text": "the age of the child or whether the person knows the victim is ",
+              "subdivision": "20A.02(a)(5)"
+            },
+            {
+              "operation": "insert",
+              "start": 1344,
+              "end": 1352,
+              "text": "disabled",
+              "subdivision": "20A.02(a)(5)"
+            },
+            {
+              "operation": "insert",
+              "start": 1558,
+              "end": 1614,
+              "text": ", regardless of whether the person knows the age of the ",
+              "subdivision": "20A.02(a)(6)"
+            },
+            {
+              "operation": "insert",
+              "start": 1622,
+              "end": 1678,
+              "text": "child or whether the person knows the victim is disabled",
+              "subdivision": "20A.02(a)(6)"
+            },
+            {
+              "operation": "insert",
+              "start": 1730,
+              "end": 1732,
+              "text": ", ",
+              "subdivision": "20A.02(a)(7)"
+            },
+            {
+              "operation": "insert",
+              "start": 1740,
+              "end": 1803,
+              "text": "regardless of whether the person knows the age of the child or ",
+              "subdivision": "20A.02(a)(7)"
+            },
+            {
+              "operation": "insert",
+              "start": 1811,
+              "end": 1859,
+              "text": "whether the person knows the victim is disabled,",
+              "subdivision": "20A.02(a)(7)"
+            },
+            {
+              "operation": "insert",
+              "start": 2975,
+              "end": 3003,
+              "text": ", regardless of whether the ",
+              "subdivision": "20A.02(a)(8)"
+            },
+            {
+              "operation": "insert",
+              "start": 3011,
+              "end": 3077,
+              "text": "person knows the age of the child or whether the person knows the ",
+              "subdivision": "20A.02(a)(8)"
+            },
+            {
+              "operation": "insert",
+              "start": 3085,
+              "end": 3103,
+              "text": "victim is disabled",
+              "subdivision": "20A.02(a)(8)"
+            }
+          ]
+        },
+        {
+          "number": "1.11",
           "target": "20A.02(b)",
+          "markupSha256": "7e4d740771da4d4f609c80f5d2d06fd180f6e92872324285403d1a937561ac66",
+          "directRows": [
+            "20A.02(a)(1)",
+            "20A.02(a)(2)",
+            "20A.02(a)(3)",
+            "20A.02(a)(4)",
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [],
+          "continuousPredicates": [],
           "changes": [
             {
               "operation": "strike",
-              "text": ", regardless of whether"
+              "start": 487,
+              "end": 511,
+              "text": ", regardless of whether "
             },
             {
               "operation": "strike",
-              "text": "the actor knows the age of the child or whether the actor knows the"
+              "start": 519,
+              "end": 587,
+              "text": "the actor knows the age of the child or whether the actor knows the "
             },
             {
               "operation": "strike",
+              "start": 595,
+              "end": 640,
               "text": "victim is disabled at the time of the offense"
             },
             {
               "operation": "strike",
+              "start": 767,
+              "end": 769,
               "text": "or"
             },
             {
               "operation": "insert",
+              "start": 979,
+              "end": 981,
               "text": "or"
             }
           ]
         },
         {
+          "number": "1.12",
           "target": "20A.02(b-1)",
+          "markupSha256": "3ee47bb053082df1ab8f09d92cee0a025af369c71e9d3b43563bce77c118dad8",
+          "directRows": [
+            "20A.02(a)(1)",
+            "20A.02(a)(2)",
+            "20A.02(a)(3)",
+            "20A.02(a)(4)",
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [],
+          "continuousPredicates": [],
           "changes": [
             {
               "operation": "insert",
+              "start": 472,
+              "end": 483,
               "text": "any part of"
             },
             {
               "operation": "strike",
-              "text": "in a location that"
+              "start": 504,
+              "end": 523,
+              "text": "in a location that "
             },
             {
               "operation": "strike",
+              "start": 531,
+              "end": 534,
               "text": "was"
             },
             {
               "operation": "insert",
-              "text": "or a school bus stop or other area"
+              "start": 621,
+              "end": 656,
+              "text": "or a school bus stop or other area "
             },
             {
               "operation": "insert",
+              "start": 664,
+              "end": 729,
               "text": "designated by a school as a pick-up or drop-off zone for students"
             },
             {
               "operation": "strike",
+              "start": 739,
+              "end": 741,
               "text": "or"
             },
             {
               "operation": "insert",
+              "start": 894,
+              "end": 897,
               "text": "(C)"
             },
             {
               "operation": "strike",
+              "start": 906,
+              "end": 909,
               "text": "(B)"
             },
             {
               "operation": "insert",
+              "start": 949,
+              "end": 952,
               "text": "(D)"
             },
             {
               "operation": "strike",
+              "start": 961,
+              "end": 964,
               "text": "(C)"
             },
             {
               "operation": "insert",
+              "start": 1023,
+              "end": 1026,
               "text": "(E)"
             },
             {
               "operation": "strike",
+              "start": 1035,
+              "end": 1038,
               "text": "(D)"
             },
             {
               "operation": "insert",
+              "start": 1263,
+              "end": 1266,
               "text": "(F)"
             },
             {
               "operation": "strike",
+              "start": 1275,
+              "end": 1278,
               "text": "(E)"
             },
             {
               "operation": "insert",
+              "start": 1347,
+              "end": 1350,
               "text": "(G)"
             },
             {
               "operation": "strike",
+              "start": 1359,
+              "end": 1362,
               "text": "(F)"
             },
             {
               "operation": "strike",
+              "start": 1447,
+              "end": 1449,
               "text": "or"
             },
             {
               "operation": "insert",
+              "start": 1465,
+              "end": 1468,
               "text": "the"
             },
             {
               "operation": "insert",
+              "start": 1485,
+              "end": 1490,
               "text": "where"
             },
             {
               "operation": "insert",
+              "start": 1522,
+              "end": 1525,
               "text": "the"
             },
             {
               "operation": "insert",
+              "start": 1696,
+              "end": 1700,
               "text": "; or"
             },
             {
               "operation": "insert",
+              "start": 1708,
+              "end": 1711,
               "text": "(3)"
             },
             {
               "operation": "insert",
-              "text": "in a school bus or other passenger transportation"
+              "start": 1718,
+              "end": 1719,
+              "text": " "
             },
             {
               "operation": "insert",
+              "start": 1726,
+              "end": 1727,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 1734,
+              "end": 1784,
+              "text": "in a school bus or other passenger transportation "
+            },
+            {
+              "operation": "insert",
+              "start": 1792,
+              "end": 1811,
               "text": "vehicle of a school"
             }
           ]
@@ -148,165 +345,428 @@
       "chapter": 806,
       "effective": "2025-09-01",
       "transition": "5",
-      "changes": [
+      "provisions": [
         {
+          "number": "1",
+          "target": "20A.02(a)",
+          "markupSha256": "fef1a1e71fda52a237018cd79a7a8f929bb32c59b5aceec657a91ec834140e97",
+          "directRows": [
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [
+            "20A.03(a)"
+          ],
+          "continuousPredicates": [
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "changes": [
+            {
+              "operation": "insert",
+              "start": 1224,
+              "end": 1265,
+              "text": ", regardless of whether the person knows ",
+              "subdivision": "20A.02(a)(5)"
+            },
+            {
+              "operation": "insert",
+              "start": 1273,
+              "end": 1336,
+              "text": "the age of the child or whether the person knows the victim is ",
+              "subdivision": "20A.02(a)(5)"
+            },
+            {
+              "operation": "insert",
+              "start": 1344,
+              "end": 1352,
+              "text": "disabled",
+              "subdivision": "20A.02(a)(5)"
+            },
+            {
+              "operation": "insert",
+              "start": 1558,
+              "end": 1614,
+              "text": ", regardless of whether the person knows the age of the ",
+              "subdivision": "20A.02(a)(6)"
+            },
+            {
+              "operation": "insert",
+              "start": 1622,
+              "end": 1678,
+              "text": "child or whether the person knows the victim is disabled",
+              "subdivision": "20A.02(a)(6)"
+            },
+            {
+              "operation": "insert",
+              "start": 1730,
+              "end": 1732,
+              "text": ", ",
+              "subdivision": "20A.02(a)(7)"
+            },
+            {
+              "operation": "insert",
+              "start": 1740,
+              "end": 1803,
+              "text": "regardless of whether the person knows the age of the child or ",
+              "subdivision": "20A.02(a)(7)"
+            },
+            {
+              "operation": "insert",
+              "start": 1811,
+              "end": 1859,
+              "text": "whether the person knows the victim is disabled,",
+              "subdivision": "20A.02(a)(7)"
+            },
+            {
+              "operation": "insert",
+              "start": 2975,
+              "end": 3003,
+              "text": ", regardless of whether the ",
+              "subdivision": "20A.02(a)(8)"
+            },
+            {
+              "operation": "insert",
+              "start": 3011,
+              "end": 3077,
+              "text": "person knows the age of the child or whether the person knows the ",
+              "subdivision": "20A.02(a)(8)"
+            },
+            {
+              "operation": "insert",
+              "start": 3085,
+              "end": 3103,
+              "text": "victim is disabled",
+              "subdivision": "20A.02(a)(8)"
+            }
+          ]
+        },
+        {
+          "number": "2",
           "target": "20A.02(b)",
+          "markupSha256": "d69b6ada49686e2f721948cffcb63fe72f51557634871df051908f60642ba631",
+          "directRows": [
+            "20A.02(a)(1)",
+            "20A.02(a)(2)",
+            "20A.02(a)(3)",
+            "20A.02(a)(4)",
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [],
+          "continuousPredicates": [],
           "changes": [
             {
               "operation": "strike",
+              "start": 228,
+              "end": 247,
               "text": "this subsection and"
             },
             {
               "operation": "strike",
+              "start": 324,
+              "end": 387,
               "text": "second degree. An offense under this section is a felony of the"
             },
             {
               "operation": "strike",
+              "start": 410,
+              "end": 413,
               "text": "if:"
             },
             {
               "operation": "strike",
+              "start": 422,
+              "end": 425,
               "text": "(1)"
             },
             {
               "operation": "strike",
-              "text": "the applicable conduct constitutes an offense"
+              "start": 432,
+              "end": 433,
+              "text": " "
             },
             {
               "operation": "strike",
-              "text": "under Subsection (a)(5), (6), (7), or (8), regardless of whether"
+              "start": 440,
+              "end": 441,
+              "text": " "
             },
             {
               "operation": "strike",
-              "text": "the actor knows the age of the child or whether the actor knows the"
+              "start": 448,
+              "end": 494,
+              "text": "the applicable conduct constitutes an offense "
             },
             {
               "operation": "strike",
+              "start": 502,
+              "end": 567,
+              "text": "under Subsection (a)(5), (6), (7), or (8), regardless of whether "
+            },
+            {
+              "operation": "strike",
+              "start": 575,
+              "end": 643,
+              "text": "the actor knows the age of the child or whether the actor knows the "
+            },
+            {
+              "operation": "strike",
+              "start": 651,
+              "end": 697,
               "text": "victim is disabled at the time of the offense;"
             },
             {
               "operation": "strike",
+              "start": 706,
+              "end": 709,
               "text": "(2)"
             },
             {
               "operation": "strike",
-              "text": "the commission of the offense results in serious"
+              "start": 716,
+              "end": 717,
+              "text": " "
             },
             {
               "operation": "strike",
+              "start": 724,
+              "end": 725,
+              "text": " "
+            },
+            {
+              "operation": "strike",
+              "start": 732,
+              "end": 781,
+              "text": "the commission of the offense results in serious "
+            },
+            {
+              "operation": "strike",
+              "start": 789,
+              "end": 854,
               "text": "bodily injury to or the death of the person who is trafficked; or"
             },
             {
               "operation": "strike",
+              "start": 863,
+              "end": 866,
               "text": "(3)"
             },
             {
               "operation": "strike",
-              "text": "the commission of the offense results in the"
+              "start": 873,
+              "end": 874,
+              "text": " "
             },
             {
               "operation": "strike",
+              "start": 881,
+              "end": 882,
+              "text": " "
+            },
+            {
+              "operation": "strike",
+              "start": 889,
+              "end": 934,
+              "text": "the commission of the offense results in the "
+            },
+            {
+              "operation": "strike",
+              "start": 942,
+              "end": 1002,
               "text": "death of an unborn child of the person who is trafficked; or"
             },
             {
               "operation": "strike",
+              "start": 1011,
+              "end": 1025,
               "text": "(4) the actor:"
             },
             {
               "operation": "strike",
+              "start": 1034,
+              "end": 1037,
               "text": "(A)"
             },
             {
               "operation": "strike",
-              "text": "used or exhibited a deadly weapon during the"
+              "start": 1044,
+              "end": 1045,
+              "text": " "
             },
             {
               "operation": "strike",
+              "start": 1052,
+              "end": 1053,
+              "text": " "
+            },
+            {
+              "operation": "strike",
+              "start": 1060,
+              "end": 1105,
+              "text": "used or exhibited a deadly weapon during the "
+            },
+            {
+              "operation": "strike",
+              "start": 1113,
+              "end": 1139,
               "text": "commission of the offense;"
             },
             {
               "operation": "strike",
+              "start": 1148,
+              "end": 1151,
               "text": "(B)"
             },
             {
               "operation": "strike",
-              "text": "intentionally, knowingly, or recklessly"
+              "start": 1158,
+              "end": 1159,
+              "text": " "
             },
             {
               "operation": "strike",
-              "text": "impeded the normal breathing or circulation of the blood of the"
+              "start": 1166,
+              "end": 1167,
+              "text": " "
             },
             {
               "operation": "strike",
-              "text": "trafficked person by applying pressure to the person's throat or"
+              "start": 1174,
+              "end": 1214,
+              "text": "intentionally, knowingly, or recklessly "
             },
             {
               "operation": "strike",
+              "start": 1222,
+              "end": 1286,
+              "text": "impeded the normal breathing or circulation of the blood of the "
+            },
+            {
+              "operation": "strike",
+              "start": 1294,
+              "end": 1359,
+              "text": "trafficked person by applying pressure to the person's throat or "
+            },
+            {
+              "operation": "strike",
+              "start": 1367,
+              "end": 1413,
               "text": "neck or by blocking the person's nose or mouth"
             }
           ]
         },
         {
+          "number": "3",
           "target": "20A.02(b-1)",
+          "markupSha256": "95bf4b36b2afc6e423a851c6e19be00c2caafb39239a43dbad7afa4682277df4",
+          "directRows": [
+            "20A.02(a)(1)",
+            "20A.02(a)(2)",
+            "20A.02(a)(3)",
+            "20A.02(a)(4)",
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [],
+          "continuousPredicates": [],
           "changes": [
             {
               "operation": "strike",
+              "start": 587,
+              "end": 589,
               "text": "or"
             },
             {
               "operation": "strike",
+              "start": 743,
+              "end": 745,
               "text": "or"
             },
             {
               "operation": "insert",
+              "start": 754,
+              "end": 757,
               "text": "(C)"
             },
             {
               "operation": "strike",
+              "start": 766,
+              "end": 769,
               "text": "(B)"
             },
             {
               "operation": "insert",
+              "start": 809,
+              "end": 812,
               "text": "(D)"
             },
             {
               "operation": "strike",
+              "start": 821,
+              "end": 824,
               "text": "(C)"
             },
             {
               "operation": "insert",
+              "start": 883,
+              "end": 886,
               "text": "(E)"
             },
             {
               "operation": "strike",
+              "start": 895,
+              "end": 898,
               "text": "(D)"
             },
             {
               "operation": "insert",
+              "start": 1123,
+              "end": 1126,
               "text": "(F)"
             },
             {
               "operation": "strike",
+              "start": 1135,
+              "end": 1138,
               "text": "(E)"
             },
             {
               "operation": "insert",
+              "start": 1207,
+              "end": 1210,
               "text": "(G)"
             },
             {
               "operation": "strike",
+              "start": 1219,
+              "end": 1222,
               "text": "(F)"
             },
             {
               "operation": "insert",
+              "start": 1316,
+              "end": 1319,
               "text": "the"
             },
             {
               "operation": "insert",
+              "start": 1336,
+              "end": 1341,
               "text": "where"
             },
             {
               "operation": "insert",
+              "start": 1373,
+              "end": 1376,
               "text": "the"
             }
           ]
@@ -318,120 +778,431 @@
       "chapter": 602,
       "effective": "2025-09-01",
       "transition": "4",
-      "changes": []
+      "provisions": [
+        {
+          "number": "1",
+          "target": "20A.02(e)",
+          "markupSha256": "223a296d570b1d2711bac8f6051bf6bb359cfd1ad398950bf70807b7f8e5b399",
+          "directRows": [
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [],
+          "continuousPredicates": [],
+          "changes": [
+            {
+              "operation": "insert",
+              "start": 87,
+              "end": 90,
+              "text": "(e)"
+            },
+            {
+              "operation": "insert",
+              "start": 97,
+              "end": 98,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 105,
+              "end": 106,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 113,
+              "end": 166,
+              "text": "This subsection applies only to a prosecution for an "
+            },
+            {
+              "operation": "insert",
+              "start": 174,
+              "end": 236,
+              "text": "offense under Subsection (a)(7) or (8), in which the actor is "
+            },
+            {
+              "operation": "insert",
+              "start": 244,
+              "end": 312,
+              "text": "alleged to have caused a trafficked child or disabled individual to "
+            },
+            {
+              "operation": "insert",
+              "start": 320,
+              "end": 382,
+              "text": "engage in or become the victim of prostitution, as defined by "
+            },
+            {
+              "operation": "insert",
+              "start": 390,
+              "end": 455,
+              "text": "Section 43.01. It is not a defense to a prosecution described by "
+            },
+            {
+              "operation": "insert",
+              "start": 463,
+              "end": 528,
+              "text": "this subsection that the trafficked child or disabled individual:"
+            },
+            {
+              "operation": "insert",
+              "start": 536,
+              "end": 539,
+              "text": "(1)"
+            },
+            {
+              "operation": "insert",
+              "start": 546,
+              "end": 547,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 554,
+              "end": 555,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 562,
+              "end": 611,
+              "text": "lacks the culpable mental state to engage in the "
+            },
+            {
+              "operation": "insert",
+              "start": 619,
+              "end": 642,
+              "text": "act of prostitution; or"
+            },
+            {
+              "operation": "insert",
+              "start": 650,
+              "end": 695,
+              "text": "(2) did not complete the act of prostitution."
+            }
+          ]
+        },
+        {
+          "number": "2",
+          "target": "20A.03(f)",
+          "markupSha256": "764a1e26d8e037ad8db0113d66f991dea5f25f4a825e837d820d0c353771a707",
+          "directRows": [],
+          "continuousClauses": [
+            "20A.03(f)"
+          ],
+          "continuousPredicates": [
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "changes": [
+            {
+              "operation": "insert",
+              "start": 87,
+              "end": 90,
+              "text": "(f)"
+            },
+            {
+              "operation": "insert",
+              "start": 97,
+              "end": 98,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 105,
+              "end": 106,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 113,
+              "end": 166,
+              "text": "This subsection applies only to a prosecution for an "
+            },
+            {
+              "operation": "insert",
+              "start": 174,
+              "end": 242,
+              "text": "offense under this section based on conduct constituting an offense "
+            },
+            {
+              "operation": "insert",
+              "start": 250,
+              "end": 318,
+              "text": "under Section 20A.02(a)(7) or (8), in which the actor is alleged to "
+            },
+            {
+              "operation": "insert",
+              "start": 326,
+              "end": 391,
+              "text": "have caused for one or more times a trafficked child or disabled "
+            },
+            {
+              "operation": "insert",
+              "start": 399,
+              "end": 463,
+              "text": "individual to engage in or become the victim of prostitution as "
+            },
+            {
+              "operation": "insert",
+              "start": 471,
+              "end": 534,
+              "text": "defined by Section 43.01. It is not a defense to a prosecution "
+            },
+            {
+              "operation": "insert",
+              "start": 542,
+              "end": 609,
+              "text": "described by this subsection that the trafficked child or disabled "
+            },
+            {
+              "operation": "insert",
+              "start": 617,
+              "end": 628,
+              "text": "individual:"
+            },
+            {
+              "operation": "insert",
+              "start": 636,
+              "end": 639,
+              "text": "(1)"
+            },
+            {
+              "operation": "insert",
+              "start": 646,
+              "end": 647,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 654,
+              "end": 655,
+              "text": " "
+            },
+            {
+              "operation": "insert",
+              "start": 662,
+              "end": 711,
+              "text": "lacks the culpable mental state to engage in the "
+            },
+            {
+              "operation": "insert",
+              "start": 719,
+              "end": 742,
+              "text": "act of prostitution; or"
+            },
+            {
+              "operation": "insert",
+              "start": 750,
+              "end": 795,
+              "text": "(2) did not complete the act of prostitution."
+            }
+          ]
+        }
+      ]
     },
     {
       "act": "SB00955",
       "chapter": 788,
       "effective": "2025-09-01",
       "transition": "3",
-      "changes": [
+      "provisions": [
         {
+          "number": "1",
           "target": "20A.02(b)",
+          "markupSha256": "75d7f6956285c0299dcb9bdbd035b743d8b803513ec0d0011ebd34a049bc7f28",
+          "directRows": [
+            "20A.02(a)(1)",
+            "20A.02(a)(2)",
+            "20A.02(a)(3)",
+            "20A.02(a)(4)",
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [],
+          "continuousPredicates": [],
           "changes": [
             {
               "operation": "strike",
+              "start": 742,
+              "end": 744,
               "text": "or"
             },
             {
               "operation": "strike",
+              "start": 1176,
+              "end": 1178,
               "text": "or"
             },
             {
               "operation": "insert",
+              "start": 1191,
+              "end": 1219,
               "text": "subject to Subsection (b-1),"
             },
             {
               "operation": "insert",
+              "start": 1491,
+              "end": 1493,
               "text": "or"
             },
             {
               "operation": "insert",
+              "start": 1501,
+              "end": 1504,
               "text": "(D)"
             },
             {
               "operation": "insert",
-              "text": "subject to Subsection (b-1), recruited,"
+              "start": 1511,
+              "end": 1512,
+              "text": " "
             },
             {
               "operation": "insert",
-              "text": "enticed, or obtained the trafficked person from a correctional"
+              "start": 1519,
+              "end": 1520,
+              "text": " "
             },
             {
               "operation": "insert",
+              "start": 1527,
+              "end": 1567,
+              "text": "subject to Subsection (b-1), recruited, "
+            },
+            {
+              "operation": "insert",
+              "start": 1575,
+              "end": 1638,
+              "text": "enticed, or obtained the trafficked person from a correctional "
+            },
+            {
+              "operation": "insert",
+              "start": 1646,
+              "end": 1711,
               "text": "facility while the trafficked person was confined in the facility"
             }
           ]
         },
         {
+          "number": "2",
           "target": "20A.02(b-1)",
+          "markupSha256": "f9d1c2bf81f1f7f5f44af6c3249c7de20a2f95c37e577d59c9a7cb89b1e88ce9",
+          "directRows": [
+            "20A.02(a)(1)",
+            "20A.02(a)(2)",
+            "20A.02(a)(3)",
+            "20A.02(a)(4)",
+            "20A.02(a)(5)",
+            "20A.02(a)(6)",
+            "20A.02(a)(7)",
+            "20A.02(a)(8)"
+          ],
+          "continuousClauses": [],
+          "continuousPredicates": [],
           "changes": [
             {
               "operation": "strike",
+              "start": 587,
+              "end": 589,
               "text": "or"
             },
             {
               "operation": "strike",
+              "start": 743,
+              "end": 745,
               "text": "or"
             },
             {
               "operation": "insert",
+              "start": 754,
+              "end": 757,
               "text": "(C)"
             },
             {
               "operation": "strike",
+              "start": 766,
+              "end": 769,
               "text": "(B)"
             },
             {
               "operation": "insert",
+              "start": 809,
+              "end": 812,
               "text": "(D)"
             },
             {
               "operation": "strike",
+              "start": 821,
+              "end": 824,
               "text": "(C)"
             },
             {
               "operation": "insert",
+              "start": 883,
+              "end": 886,
               "text": "(E)"
             },
             {
               "operation": "strike",
+              "start": 895,
+              "end": 898,
               "text": "(D)"
             },
             {
               "operation": "insert",
+              "start": 1123,
+              "end": 1126,
               "text": "(F)"
             },
             {
               "operation": "strike",
+              "start": 1135,
+              "end": 1138,
               "text": "(E)"
             },
             {
               "operation": "strike",
+              "start": 1205,
+              "end": 1207,
               "text": "or"
             },
             {
               "operation": "insert",
+              "start": 1216,
+              "end": 1219,
               "text": "(G)"
             },
             {
               "operation": "strike",
+              "start": 1228,
+              "end": 1231,
               "text": "(F)"
             },
             {
               "operation": "insert",
+              "start": 1318,
+              "end": 1349,
               "text": "(H) a correctional facility; or"
             },
             {
               "operation": "insert",
+              "start": 1364,
+              "end": 1367,
               "text": "the"
             },
             {
               "operation": "insert",
+              "start": 1384,
+              "end": 1389,
               "text": "where"
             },
             {
               "operation": "insert",
+              "start": 1421,
+              "end": 1424,
               "text": "the"
             }
           ]
@@ -638,17 +1409,51 @@
         "tx:PE:49.01",
         "tx:PE:6.03"
       ],
+      "amendedBy": [
+        "HB01778 §1.11",
+        "HB01778 §1.12",
+        "SB01212 §2",
+        "SB01212 §3",
+        "SB00955 §1",
+        "SB00955 §2"
+      ],
       "tiered": {
         "default": "12.33",
         "firstDegreeIf": [
           "20A.02(b)(2)",
           "20A.02(b)(3)",
           "20A.02(b)(4)(A)",
-          "20A.02(b)(4)(B)",
-          "20A.02(b)(4)(C)",
-          "20A.02(b)(4)(D)"
+          "20A.02(b)(4)(B)"
         ],
-        "firstDegree": "12.32"
+        "firstDegree": "12.32",
+        "recruitment": [
+          {
+            "condition": "20A.02(b)(4)(C)",
+            "relatedPlace": "20A.02(b-1)(1)(E)",
+            "whenLocationShown": {
+              "profile": "facility",
+              "range": "20A.02(b-1)",
+              "lifeOrYears": [
+                25,
+                99
+              ]
+            },
+            "otherwiseFirstDegree": "12.32"
+          },
+          {
+            "condition": "20A.02(b)(4)(D)",
+            "relatedPlace": "20A.02(b-1)(1)(H)",
+            "whenLocationShown": {
+              "profile": "facility",
+              "range": "20A.02(b-1)",
+              "lifeOrYears": [
+                25,
+                99
+              ]
+            },
+            "otherwiseFirstDegree": "12.32"
+          }
+        ]
       },
       "flat": {
         "firstDegree": "12.32"
@@ -694,17 +1499,51 @@
         "tx:PE:49.01",
         "tx:PE:6.03"
       ],
+      "amendedBy": [
+        "HB01778 §1.11",
+        "HB01778 §1.12",
+        "SB01212 §2",
+        "SB01212 §3",
+        "SB00955 §1",
+        "SB00955 §2"
+      ],
       "tiered": {
         "default": "12.33",
         "firstDegreeIf": [
           "20A.02(b)(2)",
           "20A.02(b)(3)",
           "20A.02(b)(4)(A)",
-          "20A.02(b)(4)(B)",
-          "20A.02(b)(4)(C)",
-          "20A.02(b)(4)(D)"
+          "20A.02(b)(4)(B)"
         ],
-        "firstDegree": "12.32"
+        "firstDegree": "12.32",
+        "recruitment": [
+          {
+            "condition": "20A.02(b)(4)(C)",
+            "relatedPlace": "20A.02(b-1)(1)(E)",
+            "whenLocationShown": {
+              "profile": "facility",
+              "range": "20A.02(b-1)",
+              "lifeOrYears": [
+                25,
+                99
+              ]
+            },
+            "otherwiseFirstDegree": "12.32"
+          },
+          {
+            "condition": "20A.02(b)(4)(D)",
+            "relatedPlace": "20A.02(b-1)(1)(H)",
+            "whenLocationShown": {
+              "profile": "facility",
+              "range": "20A.02(b-1)",
+              "lifeOrYears": [
+                25,
+                99
+              ]
+            },
+            "otherwiseFirstDegree": "12.32"
+          }
+        ]
       },
       "flat": {
         "firstDegree": "12.32"
@@ -778,17 +1617,51 @@
         "tx:PE:49.01",
         "tx:PE:6.03"
       ],
+      "amendedBy": [
+        "HB01778 §1.11",
+        "HB01778 §1.12",
+        "SB01212 §2",
+        "SB01212 §3",
+        "SB00955 §1",
+        "SB00955 §2"
+      ],
       "tiered": {
         "default": "12.33",
         "firstDegreeIf": [
           "20A.02(b)(2)",
           "20A.02(b)(3)",
           "20A.02(b)(4)(A)",
-          "20A.02(b)(4)(B)",
-          "20A.02(b)(4)(C)",
-          "20A.02(b)(4)(D)"
+          "20A.02(b)(4)(B)"
         ],
-        "firstDegree": "12.32"
+        "firstDegree": "12.32",
+        "recruitment": [
+          {
+            "condition": "20A.02(b)(4)(C)",
+            "relatedPlace": "20A.02(b-1)(1)(E)",
+            "whenLocationShown": {
+              "profile": "facility",
+              "range": "20A.02(b-1)",
+              "lifeOrYears": [
+                25,
+                99
+              ]
+            },
+            "otherwiseFirstDegree": "12.32"
+          },
+          {
+            "condition": "20A.02(b)(4)(D)",
+            "relatedPlace": "20A.02(b-1)(1)(H)",
+            "whenLocationShown": {
+              "profile": "facility",
+              "range": "20A.02(b-1)",
+              "lifeOrYears": [
+                25,
+                99
+              ]
+            },
+            "otherwiseFirstDegree": "12.32"
+          }
+        ]
       },
       "flat": {
         "firstDegree": "12.32"
@@ -864,17 +1737,51 @@
         "tx:PE:49.01",
         "tx:PE:6.03"
       ],
+      "amendedBy": [
+        "HB01778 §1.11",
+        "HB01778 §1.12",
+        "SB01212 §2",
+        "SB01212 §3",
+        "SB00955 §1",
+        "SB00955 §2"
+      ],
       "tiered": {
         "default": "12.33",
         "firstDegreeIf": [
           "20A.02(b)(2)",
           "20A.02(b)(3)",
           "20A.02(b)(4)(A)",
-          "20A.02(b)(4)(B)",
-          "20A.02(b)(4)(C)",
-          "20A.02(b)(4)(D)"
+          "20A.02(b)(4)(B)"
         ],
-        "firstDegree": "12.32"
+        "firstDegree": "12.32",
+        "recruitment": [
+          {
+            "condition": "20A.02(b)(4)(C)",
+            "relatedPlace": "20A.02(b-1)(1)(E)",
+            "whenLocationShown": {
+              "profile": "facility",
+              "range": "20A.02(b-1)",
+              "lifeOrYears": [
+                25,
+                99
+              ]
+            },
+            "otherwiseFirstDegree": "12.32"
+          },
+          {
+            "condition": "20A.02(b)(4)(D)",
+            "relatedPlace": "20A.02(b-1)(1)(H)",
+            "whenLocationShown": {
+              "profile": "facility",
+              "range": "20A.02(b-1)",
+              "lifeOrYears": [
+                25,
+                99
+              ]
+            },
+            "otherwiseFirstDegree": "12.32"
+          }
+        ]
       },
       "flat": {
         "firstDegree": "12.32"
@@ -921,6 +1828,16 @@
         "tx:PE:43.25",
         "tx:PE:49.01",
         "tx:PE:6.03"
+      ],
+      "amendedBy": [
+        "HB01778 §1.10",
+        "HB01778 §1.11",
+        "HB01778 §1.12",
+        "SB01212 §1",
+        "SB01212 §2",
+        "SB01212 §3",
+        "SB00955 §1",
+        "SB00955 §2"
       ],
       "tiered": {
         "firstDegreeUnder": "20A.02(b)(1)",
@@ -971,6 +1888,16 @@
         "tx:PE:43.25",
         "tx:PE:49.01",
         "tx:PE:6.03"
+      ],
+      "amendedBy": [
+        "HB01778 §1.10",
+        "HB01778 §1.11",
+        "HB01778 §1.12",
+        "SB01212 §1",
+        "SB01212 §2",
+        "SB01212 §3",
+        "SB00955 §1",
+        "SB00955 §2"
       ],
       "tiered": {
         "firstDegreeUnder": "20A.02(b)(1)",
@@ -1086,6 +2013,17 @@
         "tx:PE:43.251",
         "tx:PE:43.26",
         "tx:PE:6.03"
+      ],
+      "amendedBy": [
+        "HB01778 §1.10",
+        "HB01778 §1.11",
+        "HB01778 §1.12",
+        "SB01212 §1",
+        "SB01212 §2",
+        "SB01212 §3",
+        "HB02761 §1",
+        "SB00955 §1",
+        "SB00955 §2"
       ],
       "tiered": {
         "firstDegreeUnder": "20A.02(b)(1)",
@@ -1203,6 +2141,17 @@
         "tx:PE:43.26",
         "tx:PE:6.03"
       ],
+      "amendedBy": [
+        "HB01778 §1.10",
+        "HB01778 §1.11",
+        "HB01778 §1.12",
+        "SB01212 §1",
+        "SB01212 §2",
+        "SB01212 §3",
+        "HB02761 §1",
+        "SB00955 §1",
+        "SB00955 §2"
+      ],
       "tiered": {
         "firstDegreeUnder": "20A.02(b)(1)",
         "firstDegree": "12.32"
@@ -1250,10 +2199,20 @@
       "20A.02(a)(7)",
       "20A.02(a)(8)"
     ],
+    "amendedBy": {
+      "20A.03(a)": [
+        "HB01778 §1.10",
+        "SB01212 §1"
+      ],
+      "20A.03(f)": [
+        "HB02761 §2"
+      ]
+    },
     "punishment": "20A.03(e)",
     "directLocationsRequired": false,
     "holds": [
       "historical_transition",
+      "combined_amendment_scope",
       "predicate_and_consequence_review",
       "language_and_product_review"
     ],
