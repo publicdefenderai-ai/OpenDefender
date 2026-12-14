@@ -1,3 +1,4 @@
+import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
 /** Exact unsupported legacy identities; no automatic successor mapping. */
 import heldIds from './new-york-placeholder-hold-ids.json';
 export const NEW_YORK_PLACEHOLDER_HOLD_IDS = new Set<string>(heldIds);
@@ -8,7 +9,7 @@ const labels = [
   'NY money laundering statute', 'Money Laundering', 'Money laundering in the first degree',
 ];
 type SavedCharge = {id?: string; name?: string; code?: string};
-const isNewYork=(jurisdiction?:string)=>['NY','NEW YORK'].includes(jurisdiction?.trim().toUpperCase()??'');
+const isNewYork = (jurisdiction?: string) => normalizeJurisdictionCode(jurisdiction ?? '') === 'ny';
 const matchesLabel=(value:string)=>labels.some(label=>value.trim().toLowerCase()===label.toLowerCase());
 export function isHeldNewYorkPlaceholder(charge:SavedCharge,jurisdiction?:string):boolean {
   if(charge.id) return NEW_YORK_PLACEHOLDER_HOLD_IDS.has(charge.id);

@@ -62,6 +62,8 @@ const en = {
   /** Shown before charge explanations whose translation is machine-assisted and not yet reviewed */
   translationDraftWarning: '⚠ Draft translation: This translation was machine-assisted and has not yet been reviewed by a bilingual legal professional. Verify critical terms with your attorney.',
    jurisdictionCoverageWarning: '⚠ State-specific detail not yet verified: This is general charge information. Ask a licensed attorney to confirm the rule, deadlines, and penalties for your case.',
+   newYorkReselectionWarning: 'Charge selection needs to be confirmed. The saved New York charge could not be matched to an exact current choice. You can select the exact charge again from the current list.',
+   unresolvedChargeWarning: 'Charge selection needs to be confirmed. The saved code does not identify one current charge. You can select the exact charge again from the current list.',
    chargeReselectionWarning: '⚠ Charge selection needs to be confirmed: this historical record does not match a verified California charge. Choose the exact charge from the current list or ask an attorney for help.',
 };
 
@@ -130,6 +132,8 @@ const es = {
   /** Shown before charge explanations whose translation is machine-assisted and not yet reviewed */
   translationDraftWarning: '⚠ Traducción provisional: Esta traducción fue generada automáticamente y aún no ha sido revisada por un profesional legal bilingüe. Verifique términos críticos con su abogado.',
    jurisdictionCoverageWarning: '⚠ Detalle específico del estado aún no verificado: Esta es información general sobre el cargo. Pida a un abogado autorizado que confirme la regla, los plazos y las penas de su caso.',
+   newYorkReselectionWarning: 'Se necesita confirmar la selección del cargo. El cargo de Nueva York guardado no coincide con una opción actual exacta. Puede volver a seleccionar el cargo exacto en la lista actual.',
+   unresolvedChargeWarning: 'Se necesita confirmar la selección del cargo. El código guardado no identifica un único cargo vigente. Puede volver a seleccionar el cargo exacto en la lista actual.',
    chargeReselectionWarning: '⚠ Se necesita confirmar la selección del cargo: este registro histórico no coincide con un cargo de California verificable. Seleccione el cargo exacto de la lista actual o pida ayuda a un abogado.',
 } satisfies PdfLabels;
 
@@ -194,6 +198,8 @@ const zh = {
   "pendingReviewWarning": "⚠ 注意：此说明尚未经持牌刑事辩护律师审查。请仅将其视为一般起点。",
   "translationDraftWarning": "⚠ 暂定翻译：此翻译由机器辅助生成，尚未经双语法律专业人士审核。请与您的律师核实关键术语。",
   "jurisdictionCoverageWarning": "⚠ 州级具体信息尚未核实：这是一般性的罪名信息。请向持牌律师确认您案件适用的规则、期限和刑罚。",
+  "newYorkReselectionWarning": "需要确认所选指控。无法将已保存的纽约州指控与当前选项准确匹配。您可以从当前列表中重新选择确切的指控。",
+  "unresolvedChargeWarning": "需要确认所选指控。已保存的代码无法对应到唯一的现行指控。您可以从当前列表中重新选择确切的指控。",
   "chargeReselectionWarning": "⚠ 需要确认所选指控：此历史记录无法与可核实的加州罪名匹配。请从当前列表中选择确切罪名，或向律师寻求帮助。"
 } satisfies PdfLabels;
 

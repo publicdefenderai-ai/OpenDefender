@@ -6,6 +6,22 @@ import {
 } from "../shared/ohio-chapter-2903-catalog";
 
 describe("guidance dashboard canonical charge resolution", () => {
+  it('limits ID-less charges to one raw match in the saved jurisdiction', () => {
+    const answer = { name: 'Saved label', code: '1801', classification: 'felony' };
+    expect(resolveGuidanceCharge(answer, 'Vermont')?.id).toBe('vt-forgery');
+    expect(resolveGuidanceCharge(answer, 'VT')?.id).toBe('vt-forgery');
+    for (const alias of ['NY', 'NYS', 'N.Y.', 'New York']) {
+      expect(resolveGuidanceCharge(answer, alias)?.id).toBe('ny-tax-fraud');
+    }
+    expect(resolveGuidanceCharge({ ...answer, code: '707-701' }, 'Hawaii')).toBeUndefined();
+    for (const state of ['Texas', 'TX', undefined]) {
+      expect(resolveGuidanceCharge({ ...answer, code: '20.03(a)' }, state)).toBeUndefined();
+    }
+    expect(resolveGuidanceCharge(answer, 'Maine')).toBeUndefined();
+    expect(resolveGuidanceCharge({ ...answer, code:'120.10' }, 'New York')).toBeUndefined();
+    expect(resolveGuidanceCharge({ ...answer, code:'484e' }, 'Oregon')).toBeUndefined();
+  });
+
   it("uses the canonical California record for a catalog-selected legacy charge ID", () => {
     const charge = resolveGuidanceCharge({
       id: "ca-credit-card-fraud",

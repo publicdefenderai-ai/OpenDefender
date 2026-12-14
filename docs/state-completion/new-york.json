@@ -1876,7 +1876,7 @@
       "id": "NY-P10",
       "stage": "Integration",
       "work": "Runtime authority and identity integration",
-      "nextEvidence": "Reconcile exact IDs and citation overlays, source requirements and currentness, selector/search, saved-screen, print/PDF all callers; no silent substitution or narrowing of broad legacy records. Explicitly reconcile the 14 hidden citation overlays; a same-section match alone does not clear the other legacy citations.",
+      "nextEvidence": "Compared 121 IDs and 130 overlays. All 18 section conflicts remain withheld, including the 14 training overlays. Four exact-ID research scopes remain candidates only. Confirm current sources, resolve remaining identities and subdivisions, and verify selector, search, saved guidance, print and PDF before publication.",
       "owner": "Coordination/integration lane",
       "status": "remaining_requirement"
     },

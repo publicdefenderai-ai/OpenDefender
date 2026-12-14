@@ -1,3 +1,4 @@
+import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, counselCopyKey } from "../../locales/guidance-reader";
@@ -622,8 +623,11 @@ function YourChargesSection({
       ? undefined
       : resolveGuidanceCharge(classification, jurisdiction);
     const verifiedCitation = dbCharge ? getVerifiedCitation(dbCharge) : null;
-    const isCalifornia = jurisdiction?.toUpperCase() === 'CA';
-    const explanation = (isCalifornia || authorityUnavailable) && !dbCharge
+    const isCalifornia = normalizedJurisdiction === 'CA';
+    const isNewYork = normalizedJurisdiction === 'NY' || classification.id?.startsWith('ny-');
+    const needsReselection = authorityUnavailable || (!dbCharge &&
+      Boolean(isCalifornia || isNewYork || (!classification.id && classification.code)));
+    const explanation = needsReselection
       ? undefined
       : getChargeExplanation(
           dbCharge?.name ?? classification.name,
@@ -642,9 +646,7 @@ function YourChargesSection({
       instructionRef: dbCharge ? getInstructionRef(dbCharge) : undefined,
       instructionUrl: dbCharge ? getInstructionUrl(dbCharge) : undefined,
       instructionPaywall: dbCharge ? getInstructionPaywall(dbCharge) : undefined,
-      needsReselection: Boolean(
-        (isCalifornia && !dbCharge) || authorityUnavailable,
-      ),
+      needsReselection,
       /** True when the plain-language explanation itself is pending attorney review.
        *  Driven by explanation.pendingAttorneyReview — an explicit per-entry flag
        *  distinct from dataConfidence (which reflects statutory-source quality and
@@ -756,10 +758,10 @@ function YourChargesSection({
                          : 'Charge selection needs to be confirmed.'}
                    </span>{' '}
                    {i18n.language === 'es'
-                   ? `Este registro histórico no coincide con la autoridad vigente de ${normalizedJurisdiction ?? 'este estado'}. Seleccione el cargo exacto de la lista actual o pida ayuda a un abogado.`
+                   ? `Este registro histórico no coincide con la autoridad vigente de ${normalizedJurisdiction || 'este estado'}. Seleccione el cargo exacto de la lista actual o pida ayuda a un abogado.`
                      : i18n.language === 'zh'
-                       ? `此历史记录无法与可核实的${normalizedJurisdiction ?? '该州'}现行法律匹配。请从当前列表中选择确切罪名，或向律师寻求帮助。`
-                       : `This historical record does not match current verified ${normalizedJurisdiction ?? 'state'} authority. Choose the exact charge from the current list or ask an attorney for help.`}
+                       ? `此历史记录无法与可核实的${normalizedJurisdiction || '该州'}现行法律匹配。请从当前列表中选择确切罪名，或向律师寻求帮助。`
+                       : `This historical record does not match current verified ${normalizedJurisdiction || 'state'} authority. Choose the exact charge from the current list or ask an attorney for help.`}
                  </AlertDescription>
                </Alert>
              )}
@@ -769,10 +771,10 @@ function YourChargesSection({
                {charge.explanation?.plainSummary || (
                  charge.needsReselection
                    ? (i18n.language === 'es'
-                     ? `No podemos mostrar información específica de este cargo hasta confirmar el cargo exacto y la autoridad vigente de ${normalizedJurisdiction ?? 'este estado'}.`
+                     ? `No podemos mostrar información específica de este cargo hasta confirmar el cargo exacto y la autoridad vigente de ${normalizedJurisdiction || 'este estado'}.`
                      : i18n.language === 'zh'
-                       ? `在确认确切的${normalizedJurisdiction ?? '该州'}罪名和现行法律之前，我们无法显示此罪名的具体信息。`
-                       : `We cannot show charge-specific information until the exact charge and current ${normalizedJurisdiction ?? 'state'} authority are confirmed.`)
+                       ? `在确认确切的${normalizedJurisdiction || '该州'}罪名和现行法律之前，我们无法显示此罪名的具体信息。`
+                       : `We cannot show charge-specific information until the exact charge and current ${normalizedJurisdiction || 'state'} authority are confirmed.`)
                    : t('design.readerChargeUnknown')
                )}
             </p>
@@ -965,7 +967,8 @@ function DocumentsSection({ caseStage, guardedNavigate }: { caseStage: string; g
 export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, guidanceMode = 'ai' }: GuidanceDashboardProps) {
   const guidance = normalizeGuidance(savedPlan);
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
-  const normalizedJurisdiction = needsOhioConfirmation ? "OH" : guidance.caseData.jurisdiction.trim().toUpperCase();
+  const normalizedJurisdiction = needsOhioConfirmation ? "OH" :
+    normalizeJurisdictionCode(guidance.caseData.jurisdiction).toUpperCase();
   const isAuthorityBacked = normalizedJurisdiction === "NY" ||
     normalizedJurisdiction === "TX" ||
     normalizedJurisdiction === "FL" ||
