@@ -2822,7 +2822,7 @@ export default {
       "clearSession": {
         "button": "Clear My Session",
         "confirm": "Clear case data?",
-        "description": "This will immediately delete any completed case guidance record and associated AI cache from our servers. This cannot be undone.",
+        "description": "This will immediately delete any completed case guidance record from our servers. This cannot be undone.",
         "cancel": "Cancel",
         "cleared": "Session cleared successfully"
       }
@@ -5560,7 +5560,7 @@ export default {
       },
       "autoDelete": {
         "title": "Short-lived case records",
-        "description": "Case, feedback and associated consent records expire from OpenDefender server memory after about six hours. A service restart can clear them sooner. Guidance may be cached for about 15 minutes. Infrastructure logs and AI-provider records have separate retention practices."
+        "description": "Case, feedback and associated consent records expire from OpenDefender server memory after about six hours. A service restart can clear them sooner. Infrastructure logs and AI-provider records have separate retention practices."
       },
       "serverRestart": {
         "title": "Forms and tools that work in your browser",
@@ -8694,7 +8694,7 @@ export default {
       "p1": "Features identified as AI-assisted use Anthropic's Claude Sonnet 4.6. They include Case Roadmap and chat guidance, mitigation narrative polishing, document summaries, and attorney document generation and summarization.",
       "p2": "The Case Roadmap includes a rules-based mode and can use that mode if AI is unavailable. In rules-based mode, no Roadmap input is sent to Anthropic. Most other AI-assisted features return an error if Anthropic is unavailable rather than silently substituting non-AI output.",
       "p3": "Static rights, support, screening, and resource pages do not generate their text with AI at request time. Their content draws from public legal sources and curated or sometimes synthesized datasets, and may still be incomplete, estimated, outdated, mistranslated, or wrong.",
-      "p4": "Case and feedback records are held in server memory rather than a permanent case database and generally expire within 6 hours or on service restart. Guidance may be cached in memory for about 15 minutes. Some consent, audit, security, and operational metadata may remain in memory until restart or in provider logs under provider retention practices.",
+      "p4": "Case and feedback records are held in server memory rather than a permanent case database and generally expire within 6 hours or on service restart. Some consent, audit, security, and operational metadata may remain in memory until restart or in provider logs under provider retention practices.",
       "p5": "AI-generated text is not a substitute for advice from a licensed attorney and is not tailored to every fact. AI can omit information, make mistakes, or produce outdated citations. Verify important details, deadlines, and citations with an attorney and current official sources.",
       "p6_pre": "Before AI processing, we attempt to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers. Automated redaction may miss sensitive details, so avoid submitting unnecessary personal information. See our",
       "p6_post": "for the full details on data handling."
