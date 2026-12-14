@@ -18,7 +18,7 @@ See the [coordinated plan and forecast](../state-completion-ledger.md). This is 
 
 Items below can be combined into family handoffs. They must not be added again as wholly independent research estimates when the same work is assigned in the family queue. The coordinating lane owns API, language and integration; research owns unresolved source/application requirements. Each item closes on retained evidence plus the corresponding independent checks, not on file presence.
 
-**NY-P09 update for the four property identities.** The [offline preview](../new-york-publication-readiness.md#withheld-property-presentation-rehearsal) now has all 54 fields in English, Spanish and Simplified Chinese. The untranslated designation below still applies to other unfinished families. The property drafts need independent language and content review, including every subdivision, date and exception. All holds remain.
+**NY-P09 update for the four property identities.** The [offline preview](../new-york-publication-readiness.md#withheld-property-presentation-rehearsal) now has all 71 fields in English, Spanish and Simplified Chinese. The untranslated designation below still applies to other unfinished families. The property drafts need independent language and content review, including every subdivision, date and exception. All holds remain.
 
 | ID | Stage / item | Required completion evidence |
 |---|---|---|

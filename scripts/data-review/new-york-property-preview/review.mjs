@@ -57,7 +57,9 @@ export async function validate(packet){
 }
 const escape=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function html(packet){
- const text=x=>`<p lang="${escape(x.language)}">${escape(x.text)}${x.englishFallback?' <strong lang="en">[English fallback]</strong>':''}${x.translationDraft?' <strong lang="en">[Draft translation]</strong>':''}</p>`;
+ const langTag=l=>l==='zh'?'zh-Hans':escape(l);
+ const inline=x=>`${escape(x.text)}${x.englishFallback?' <strong lang="en">[English fallback]</strong>':''}${x.translationDraft?' <strong lang="en">[Draft translation]</strong>':''}`;
+ const text=x=>`<p lang="${langTag(x.language)}">${inline(x)}</p>`;
  const headings=[
   ['Sentencing dates and limits','Information','Specific circumstances','Ownership'],
   ['Fechas y límites de las penas','Información','Circunstancias específicas','Propiedad'],
@@ -65,9 +67,9 @@ export function html(packet){
  ];
  function languageView(r,l,i){
   const view=r.presentation[l],h=headings[i];
-  const branches=rows=>rows.map(q=>`<h5>§${escape(r.section+q.subdivision)} ${escape(q.label)}</h5>`+
+  const branches=rows=>rows.map(q=>`<h5>§${escape(r.section+q.subdivision)} ${inline(q.label)}</h5>`+
     (q.status?`<small lang="en">${escape(q.application)} / ${escape(q.status)}</small>`:'')+text(q.text)).join('');
-  return `<section lang="${l}"><h3>${l}</h3>${text(view.title)}${text(view.conduct)}${text(view.ordinaryPenalty)}
+  return `<section lang="${langTag(l)}"><h3>${l}</h3>${text(view.title)}${text(view.conduct)}${text(view.ordinaryPenalty)}
    <h4>${h[0]}</h4>${view.chronology.map(q=>text(q.text)).join('')}
    <h4>${h[1]}</h4>${view.information.map(q=>text(q.text)).join('')}
    ${view.subdivisionQualifications.length?`<h4>${h[2]}</h4>${branches(view.subdivisionQualifications)}`:''}

@@ -12,18 +12,21 @@ const sourcePins = new Map([
   ['ny-trespass-after-warning', '7df16729b5a090403b82de5abd6d6df2c213c60ab50b41585765aaf91e75a260'],
 ]);
 const copy = JSON.parse(readFileSync(new URL('./draft-copy.json', import.meta.url), 'utf8'));
-const copyPin = '2366640d5f433442cf6b81a1e0dd8e594cf306a0c8fc1cb395cc7c627088dbb3';
+const copyPin = 'adab9f15839181d9d8337d94c33c05fb7aba0e78b8087165a687072cca30e53c';
 const languages = ['en', 'es', 'zh'];
 
 export function presentationFields(view) {
   return [view.title, view.conduct, view.ordinaryPenalty, ...[
-    ...view.chronology, ...view.information, ...view.subdivisionQualifications, ...view.ownershipQualifications
-  ].map(row => row.text)];
+    ...view.chronology, ...view.information
+  ].map(row => row.text), ...[...view.subdivisionQualifications, ...view.ownershipQualifications].flatMap(row => [row.label, row.text])];
 }
 
 export function applyLanguage(source) {
   const sourceSha256 = digest(source);
-  if (sourcePins.get(source.id) !== sourceSha256) throw Error('Property language evidence or scope changed: ' + source.id);
+  if (sourcePins.get(source.id) !== sourceSha256) throw Error(
+    'Property language evidence or scope changed: ' + source.id +
+    '. Review the record, including all holds, against each draft before updating sourcePins in language.mjs. Observed SHA-256: ' + sourceSha256
+  );
   if (digest(copy) !== copyPin) throw Error('Property language draft changed');
   const record = structuredClone(source);
   const {section, grade} = record;
@@ -46,13 +49,13 @@ export function applyLanguage(source) {
     view.ordinaryPenalty = draft('penalty:' + grade, 'penalty:gain');
     for (const row of view.chronology) row.text = draft('chronology:' + row.id);
     for (const row of view.ownershipQualifications) {
-      row.label = draft('label:' + section + row.subdivision).text;
+      row.label = draft('label:' + section + row.subdivision);
       row.text = draft('ownership:' + row.subdivision);
     }
     for (const row of view.subdivisionQualifications) {
       // Subdivision (b) alone cannot distinguish the three applications.
       const key = row.application === row.subdivision ? section + row.subdivision : row.application;
-      row.label = draft('label:' + key).text;
+      row.label = draft('label:' + key);
       if (section === '140.10' && (row.application !== row.subdivision || row.subdivision === '(g)')) {
         row.text = draft('branch:' + row.application);
       }

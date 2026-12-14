@@ -35,7 +35,7 @@ describe('withheld NY property presentation',()=>{
   expect(p.records[0].presentation.en.information.find((i:any)=>i.key==='claim-of-right').text.text).toContain('prosecution must disprove beyond a reasonable doubt');
   expect(p.records[1].presentation.en.information.find((i:any)=>i.key==='alternative-intents').text.text).toContain('permissive inference of intent');
  });
- it('pins 54 fields per language to the original records, evidence and holds',async()=>{
+ it('pins 71 fields per language to the original records, evidence and holds',async()=>{
   const p=await build(), inputs=await sourceRecords();
   expect(p.qualificationHolds).toEqual(inputs.research.inventory.qualificationHolds);
   for(const [i,r] of p.records.entries()){
@@ -50,12 +50,12 @@ describe('withheld NY property presentation',()=>{
      const metadata=({label,text,...rest}:any)=>rest;
      expect(v[group].map(metadata)).toEqual(raw[l][group].map(metadata));
     }
-    for(const row of [...v.subdivisionQualifications,...v.ownershipQualifications])expect(row.label.length).toBeGreaterThan(0);
+    for(const row of [...v.subdivisionQualifications,...v.ownershipQualifications])expect(row.label.text.length).toBeGreaterThan(0);
    }
   }
   for(const l of ['en','es','zh']){
    const fields=p.records.flatMap((r:any)=>presentationFields(r.presentation[l]));
-   expect(fields).toHaveLength(54);
+   expect(fields).toHaveLength(71);
    for(const item of fields){
     expect(item).toMatchObject({language:l,englishFallback:false,translationDraft:l!=='en'});
     expect(item.text).not.toMatch(/Do not manufacture|in145|exceeding250|deleted145|first-pass|follow-up|candidate|packet|candidato|候选文本/i);
@@ -70,14 +70,14 @@ describe('withheld NY property presentation',()=>{
   const p=await build();
   for(const [l,inside,outside,posted,overnight,day,nonpassive,summer,age16,age18,limit,trustee] of [
    ['en','inside a city','outside a city','posted','overnight','summer day','nonpassive','June 1 and September 15','under 16','under 18','less than 24','trustee'],
-   ['es','dentro de una ciudad','fuera de las ciudades','visibl','alojamiento nocturno','diurno de verano','no pasivas','1 de junio y el 15 de septiembre','menores de 16','menores de 18','menos de 24','fiduciario'],
+   ['es','dentro de una ciudad','fuera de las ciudades','visibl','alojamiento nocturno','diurno de verano','no pasivas','1 de junio y el 15 de septiembre','menores de 16','menores de 18','menos de 24','síndico escolar'],
    ['zh','城市内','城市以外','醒目','过夜','暑期日间','非被动','6月1日至9月15日','未满16岁','未满18岁','不足24','学校理事'],
   ]){
    const rows=p.records[3].presentation[l].subdivisionQualifications;
    const branch=(key:string)=>rows.find((q:any)=>q.application===key);
    const b=rows.filter((q:any)=>q.subdivision==='(b)');
    expect(b.map((q:any)=>q.application).sort()).toEqual(['day-camp-posted','overnight-camp-posted','school-posted']);
-   expect(new Set(b.map((q:any)=>q.label)).size).toBe(3);
+   expect(new Set(b.map((q:any)=>q.label.text)).size).toBe(3);
    for(const q of b)expect(q.text.text).toContain(posted);
    const night=branch('overnight-camp-posted'),summerDay=branch('day-camp-posted');
    for(const q of [night,summerDay])expect(q.status).toBe('camp_regulation_and_application_hold');
@@ -121,6 +121,37 @@ describe('withheld NY property presentation',()=>{
    }
   }
  });
+ it('preserves partial ownership and distinguishes people already sentenced',async()=>{
+  const p=await build();
+  const {es,zh}=p.records[2].presentation;
+  for(const [view,term] of [[es,'interés de propiedad'],[zh,'享有所有权权益']]){
+   expect(view.conduct.text).toContain(term);
+   expect(view.ownershipQualifications.find((q:any)=>q.subdivision==='(4)').text.text).toContain(term);
+  }
+  expect(es.ownershipQualifications.find((q:any)=>q.subdivision==='(1)').text.text).toContain('puede contar');
+  expect(es.chronology.find((q:any)=>q.id==='other-prior-sentence').text.text).toContain('persona condenada');
+ });
+ it('checks each English chronology explanation against its own research statement',async()=>{
+  const anchors:Record<string,[string,string,string]> = {
+   'class-a-maximum':['364 days','not a mandatory','not mandatory'],
+   'class-b-maximum':['three months','does not replace','did not replace'],
+   'ameliorative-application':['not limited to conduct after April 12, 2019','before, on or after','before, on or after'],
+   'prior-one-year-sentence':['364 days','by operation of law','automatically'],
+   'other-prior-sentence':['440.20','distinct from the automatic','not automatic'],
+   'further-relief':['440.10(1)(j)','does not grant','not guaranteed'],
+  };
+  for(const r of (await build()).records){
+   const rows=r.presentation.en.chronology;
+   expect(rows.map((x:any)=>x.id)).toEqual(r.chronology.statements.map((s:any)=>s.id));
+   for(const [i,{id,summary}] of r.chronology.statements.entries()){
+    const [shared,sourceMeaning,draftMeaning]=anchors[id];
+    expect(summary).toContain(shared);
+    expect(summary).toContain(sourceMeaning);
+    expect(rows[i].text.text).toContain(shared);
+    expect(rows[i].text.text).toContain(draftMeaning);
+   }
+  }
+ });
  it('rejects upstream drift before applying shared language or swapping subdivision applications',async()=>{
   const {records}=await sourceRecords();
   for(const change of [
@@ -160,7 +191,12 @@ describe('withheld NY property presentation',()=>{
  });
  it('renders only escaped research copy with obvious withheld/fallback/draft labels',async()=>{
   const p=await build();p.records[0].officialTitle='<script>unsafe</script>';p.records[0].presentation.en.title.text='<script>unsafe</script>';
-  expect(html(p)).not.toContain('[English fallback]');
+  const original=html(p);
+  expect(original).not.toContain('[English fallback]');
+  expect(original.match(/\[Draft translation\]/g)).toHaveLength(142);
+  expect(original.match(/<h5>[^<]+<strong lang="en">\[Draft translation\]/g)).toHaveLength(34);
+  expect(original.match(/<section lang="zh-Hans">/g)).toHaveLength(4);
+  expect(original).not.toContain('lang="zh"');
   p.records[0].presentation.zh.title={...p.records[0].presentation.en.title,englishFallback:true};
   const rendered=html(p);expect(rendered).not.toContain('<script>');expect(rendered).toContain('&lt;script&gt;');
   expect(rendered).toContain('all four identities withheld');expect(rendered).toContain('[English fallback]');expect(rendered).toContain('[Draft translation]');

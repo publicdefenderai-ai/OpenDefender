@@ -31,8 +31,8 @@
   },
   "conduct:145.00": {
     "en": "The person must have no right to act and no reasonable grounds to believe they have that right. Section 145.00 covers four alternatives. They involve intentional damage to someone else’s property, intentional participation in destroying a legally defined abandoned building, reckless damage exceeding $250 to someone else’s property, or intentionally disabling or removing communication equipment to prevent a request for emergency help while it is being attempted or made. Ownership of the equipment is no defense under (4).",
-    "es": "La persona debe carecer del derecho a actuar y de motivos razonables para creer que lo tiene. El §145.00 contempla cuatro alternativas. Abarcan dañar intencionalmente bienes ajenos, participar intencionalmente en la destrucción de un edificio abandonado según la definición legal, causar por imprudencia temeraria daños superiores a $250 en bienes ajenos, o inutilizar o retirar intencionalmente un equipo de comunicación para impedir una solicitud de ayuda de emergencia mientras se intenta hacer o se hace. Ser propietario del equipo no es una defensa según el inciso (4).",
-    "zh": "当事人既无权这样做，也没有合理理由相信自己有此权利。第145.00条规定四种情形，分别涉及故意损坏他人财物、故意参与毁坏符合法定废弃标准的建筑物、因鲁莽行为造成他人财物损失超过250美元，或为阻止他人求助，在他人正尝试或正在请求紧急援助时故意使通信设备失效或将其移走。根据第(4)款，拥有该设备的所有权不能作为抗辩理由。"
+    "es": "La persona debe carecer del derecho a actuar y de motivos razonables para creer que lo tiene. El §145.00 contempla cuatro alternativas. Abarcan dañar intencionalmente bienes ajenos, participar intencionalmente en la destrucción de un edificio abandonado según la definición legal, causar por imprudencia temeraria daños superiores a $250 en bienes ajenos, o inutilizar o retirar intencionalmente un equipo de comunicación para impedir una solicitud de ayuda de emergencia mientras se intenta hacer o se hace. Tener un interés de propiedad en el equipo no es una defensa según el inciso (4).",
+    "zh": "当事人既无权这样做，也没有合理理由相信自己有此权利。第145.00条规定四种情形，分别涉及故意损坏他人财物、故意参与毁坏符合法定废弃标准的建筑物、因鲁莽行为造成他人财物损失超过250美元，或为阻止他人求助，在他人正尝试或正在请求紧急援助时故意使通信设备失效或将其移走。根据第(4)款，对该设备享有所有权权益不能作为抗辩理由。"
   },
   "conduct:140.10": {
     "en": "This charge requires knowingly entering or remaining in a building or on real property without permission or legal authority. One of the conditions in §140.10(a) to (g) must also apply. These concern an enclosure, a school or camp, public housing, or a designated railroad zone with conspicuous no-trespass signs. A general warning or ban alone is insufficient.",
@@ -76,7 +76,7 @@
   },
   "chronology:other-prior-sentence": {
     "en": "For other misdemeanor sentences imposed before April 12, 2019, §70.15(1-a)(d) allows the defendant to seek resentencing by a CPL §440.20 motion showing that the judgment and sentence under the law then in effect are likely to have collateral consequences. The court may set the sentence aside for resentencing. This change is not automatic.",
-    "es": "Para otras penas por delitos menores impuestas antes del 12 de abril de 2019, el §70.15(1-a)(d) permite solicitar una nueva sentencia mediante una moción conforme al §440.20 de la CPL. La persona acusada debe demostrar que es probable que el fallo y la pena, conforme a la ley vigente en ese momento, tengan consecuencias colaterales. El tribunal puede dejar sin efecto la pena para dictar otra. El cambio no es automático.",
+    "es": "Para otras penas por delitos menores impuestas antes del 12 de abril de 2019, el §70.15(1-a)(d) permite solicitar una nueva sentencia mediante una moción conforme al §440.20 de la CPL. La persona condenada debe demostrar que es probable que el fallo y la pena, conforme a la ley vigente en ese momento, tengan consecuencias colaterales. El tribunal puede dejar sin efecto la pena para dictar otra. El cambio no es automático.",
     "zh": "对于2019年4月12日之前判处的其他轻罪刑罚，第70.15(1-a)(d)条允许被告依据《刑事诉讼法》第440.20条提出动议，说明依当时法律作出的判决和量刑很可能产生附带后果。法院可以撤销原判刑罚以便重新量刑。此项变更并非自动生效。"
   },
   "chronology:further-relief": {
@@ -86,7 +86,7 @@
   },
   "ownership:(1)": {
     "en": "Under §145.13, another person’s ownership interest can count even if the person accused also owns a share. Section 145.00(1) still requires intentional damage, absence of a right to act and no reasonable grounds to believe that right exists.",
-    "es": "Según el §145.13, basta con que otra persona tenga un interés de propiedad en el bien, aunque la persona acusada sea copropietaria. El §145.00(1) también exige daño intencional, falta del derecho a actuar y falta de motivos razonables para creer que se tiene ese derecho.",
+    "es": "Según el §145.13, el interés de propiedad de otra persona puede contar para determinar si el bien es ajeno, aunque la persona acusada sea copropietaria. El §145.00(1) también exige daño intencional, falta del derecho a actuar y falta de motivos razonables para creer que se tiene ese derecho.",
     "zh": "根据第145.13条，即使被告也持有产权，只要他人有所有权权益，该财物仍可属于他人财物。第145.00(1)条还要求故意造成损坏，行为人无权这样做，也没有合理理由相信自己有此权利。"
   },
   "ownership:(2)": {
@@ -102,7 +102,7 @@
   "ownership:(4)": {
     "en": "Under §145.00(4), an ownership interest in the communication equipment is no defense. The person must intentionally disable or remove it to prevent someone from requesting emergency help while that person is trying to request or is requesting that help.",
     "es": "Según el §145.00(4), tener un interés de propiedad en el equipo de comunicación no es una defensa. La persona debe inutilizarlo o retirarlo intencionalmente para impedir que alguien pida ayuda de emergencia mientras intenta solicitarla o la está solicitando.",
-    "zh": "根据第145.00(4)条，拥有通信设备的所有权不能作为抗辩理由。当事人须在他人正尝试或正在请求紧急援助时，为阻止对方求助而故意使设备失效或将其移走。"
+    "zh": "根据第145.00(4)条，对通信设备享有所有权权益不能作为抗辩理由。当事人须在他人正尝试或正在请求紧急援助时，为阻止对方求助而故意使设备失效或将其移走。"
   },
   "branch:(g)": {
     "en": "Section 140.10(g) covers a railroad or rapid-transit railroad right-of-way or yard designated and conspicuously posted as a no-trespass railroad zone. The person must knowingly enter or remain without permission or legal authority. Being near the tracks alone does not establish the location or posting requirements.",
@@ -121,7 +121,7 @@
   },
   "branch:school-outside-city-request": {
     "en": "Section 140.10(d) covers an elementary or secondary school building or property outside a city with more than one million residents. A principal, custodian, school board member, trustee or other person in charge must personally communicate a request to leave. The person entering or remaining must know they lack permission or legal authority and are going against that request.",
-    "es": "El §140.10(d) abarca edificios o terrenos de escuelas primarias o secundarias situados fuera de las ciudades de más de un millón de habitantes. El director, el conserje, un miembro de la junta escolar, un fiduciario escolar u otra persona a cargo debe comunicar personalmente la petición de retirarse. Quien entra o permanece debe saber que carece de permiso o autorización legal y que incumple esa petición.",
+    "es": "El §140.10(d) abarca edificios o terrenos de escuelas primarias o secundarias situados fuera de las ciudades de más de un millón de habitantes. El director, el conserje, un miembro de la junta escolar, un síndico escolar u otra persona a cargo debe comunicar personalmente la petición de retirarse. Quien entra o permanece debe saber que carece de permiso o autorización legal y que incumple esa petición.",
     "zh": "第140.10(d)条适用于人口超过一百万的城市以外用作小学或中学的建筑物或土地。校长、校舍管理员、学区教育委员会成员、学校理事或其他负责人须亲自传达离开的要求。进入或逗留的人须明知自己没有许可或法律授权，也明知违反了该要求。"
   },
   "branch:overnight-camp-posted": {
