@@ -824,7 +824,7 @@ export default function TechDocs() {
               <div>
                 <p>The platform is designed for users in legal distress who may be at risk. It minimizes data but still uses an essential session cookie, temporary in-memory records, standard operational logs, and disclosed third-party processors.</p>
                 <ul className="space-y-1 list-none">
-                  <li>• Case and feedback records are held in server memory and generally expire within 6 hours; guidance responses may be cached in memory for about 15 minutes</li>
+                  <li>• Case and feedback records are held in server memory and generally expire within 6 hours</li>
                   <li>• Some consent and audit metadata may remain in memory until service restart; infrastructure providers may retain operational logs</li>
                   <li>• Anthropic may retain AI inputs and outputs for up to 30 days under its standard commercial API terms</li>
                   <li>• No analytics identifiers or fingerprinting</li>

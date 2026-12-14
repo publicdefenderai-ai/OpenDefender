@@ -5562,7 +5562,7 @@ export default {
       },
       "autoDelete": {
         "title": "Registros de casos de corta duración",
-        "description": "Los registros de casos, comentarios y consentimientos asociados caducan en la memoria del servidor de OpenDefender después de unas seis horas. Un reinicio puede eliminarlos antes. La orientación puede mantenerse en caché unos 15 minutos. Los registros de infraestructura y de proveedores de IA tienen prácticas de conservación distintas."
+        "description": "Los registros de casos, comentarios y consentimientos asociados caducan en la memoria del servidor de OpenDefender después de unas seis horas. Un reinicio puede eliminarlos antes. Los registros de infraestructura y de proveedores de IA tienen prácticas de conservación distintas."
       },
       "serverRestart": {
         "title": "Formularios y herramientas que funcionan en su navegador",
@@ -8700,7 +8700,7 @@ export default {
       "p1": "Las funciones identificadas como asistidas por IA usan Claude Sonnet 4.6 de Anthropic. Incluyen la Hoja de Ruta y chat, pulido de narrativas de mitigación, resúmenes de documentos, y generación y resumen de documentos para abogados.",
       "p2": "La Hoja de Ruta incluye un modo basado en reglas y puede usarlo si la IA no está disponible. En ese modo no se envían datos de la Hoja de Ruta a Anthropic. La mayoría de las demás funciones asistidas por IA muestran un error si Anthropic no está disponible.",
       "p3": "Las páginas estáticas de derechos, apoyo, evaluación y recursos no generan texto con IA en el momento de la solicitud. Su contenido se basa en fuentes legales públicas y datos seleccionados o a veces sintetizados, y puede estar incompleto, estimado, desactualizado, mal traducido o ser incorrecto.",
-      "p4": "Los registros de caso y comentarios se guardan en memoria del servidor, no en una base permanente, y generalmente caducan en 6 horas o al reiniciar. La orientación puede quedar en caché unos 15 minutos. Algunos metadatos de consentimiento, auditoría, seguridad y operación pueden permanecer hasta el reinicio o en registros de proveedores.",
+      "p4": "Los registros de caso y comentarios se guardan en memoria del servidor, no en una base permanente, y generalmente caducan en 6 horas o al reiniciar. Algunos metadatos de consentimiento, auditoría, seguridad y operación pueden permanecer hasta el reinicio o en registros de proveedores.",
       "p5": "El texto generado por IA no sustituye el asesoramiento de un abogado y no se adapta a todos los hechos. La IA puede omitir información, equivocarse o producir citas desactualizadas. Verifique detalles, plazos y citas importantes con un abogado y fuentes oficiales vigentes.",
       "p6_pre": "Antes del procesamiento con IA intentamos ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social. La redacción automática puede omitir datos sensibles; evite información personal innecesaria. Consulte nuestra",
       "p6_post": "para obtener detalles completos sobre el manejo de datos."

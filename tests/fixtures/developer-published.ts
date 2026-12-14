@@ -229,7 +229,7 @@ export default {
     "Manual indexing required: New pages must be added to the sitePages array in search-indexer.ts — routes are not auto-discovered.",
     "sitePages",
     "The platform is designed for users in legal distress who may be at risk. It minimizes data but still uses an essential session cookie, temporary in-memory records, standard operational logs, and disclosed third-party processors.",
-    "• Case and feedback records are held in server memory and generally expire within 6 hours; guidance responses may be cached in memory for about 15 minutes",
+    "• Case and feedback records are held in server memory and generally expire within 6 hours",
     "• Some consent and audit metadata may remain in memory until service restart; infrastructure providers may retain operational logs",
     "• Anthropic may retain AI inputs and outputs for up to 30 days under its standard commercial API terms",
     "• No analytics identifiers or fingerprinting",

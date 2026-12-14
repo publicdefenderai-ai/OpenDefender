@@ -25,7 +25,7 @@ The OCR subprocess has no provider credentials, uses bundled English/Spanish/Sim
 - Guidance ownership and batch metadata: six-hour expiring maps with scheduled removal. Batch metadata contains generic labels rather than original filenames. Provider batch data has a separate lifetime; deleting local metadata does not delete provider results.
 - Public Express sessions: six-hour fixed deadline stored with the session, plus a five-minute store sweep. Touches do not extend the deadline.
 - Attorney sessions/documents: existing one-hour lifetime retained. Audit entries now expire after one hour instead of relying only on a count cap.
-- Guidance cache: existing 15-minute reuse limit and five-minute cleanup retained.
+- Completed guidance stays with the temporary case record. The application keeps no separate response cache. Provider prompt caching and retention are separate.
 - Browser recovery answers: six-hour expiry, rejected and removed on reload; periodic checks remove expired recovery storage while the page is mounted. Browser suspension can delay client-side cleanup; active form state and user downloads are distinct from recovery storage.
 
 Scheduled deletion depends on a running event loop. These limits provide a buffer before 24 hours, not a guarantee of secure physical memory erasure. Restart discards process-local stores. Aggregate reference data, billing/metrics and daily abuse-control counters have separate purposes; this change does not delete those datasets or weaken daily limits. Infrastructure logs/backups and AI-provider retention are not controlled by these timers.
