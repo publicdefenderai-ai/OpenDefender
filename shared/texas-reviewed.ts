@@ -1,3 +1,4 @@
+import familyRelationships from "./texas-family-relationships.json";
 import familyDuty from "./texas-family-duty.json";
 import fraudRecruitment from "./texas-fraud-recruitment.json";
 import publicDanger from "./texas-public-danger.json";
@@ -84,6 +85,7 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...familyRelationships,
   ...familyDuty,
   ...fraudRecruitment,
   ...publicDanger,

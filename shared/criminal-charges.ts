@@ -94936,6 +94936,11 @@ for (const group of ["Property Crimes", "Theft Crimes"]) {
   const ids = texasReviewedRecords.filter(row => ["31.11", "31.20"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
 }
+for (const group of ["Public Order", "Public Order Crimes", "Sexual Crimes", "Sexual Offenses"]) {
+  const section = group.startsWith("Sexual") ? "25.02" : "25.01";
+  const ids = texasReviewedRecords.filter(row => row.references[0].section === section).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
 // Family offenses use the public-order filters, including the former nonsupport group.
 for (const group of ["Public Order", "Public Order Crimes"]) {
   const familyIds = texasReviewedRecords
