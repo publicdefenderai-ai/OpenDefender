@@ -227,7 +227,9 @@ describe('NY sanitarian title qualification evidence',()=>{
   for(const url of [agency.notice.url,...agency.sections.map((s:any)=>s.sourceUrl)]){
    const page=inventory.find((s:any)=>s.id==='NY:document:'+url);
    expect(page.rawHashes).toEqual([]);
-   expect([...new Set(page.dependents.map((d:any)=>d.id))].sort()).toEqual(ids);
+   // The agency-wide Title 10 notice also qualifies the separate camp definitions.
+   const expected=url===agency.notice.url?[...ids,'ny-trespass-after-warning'].sort():ids;
+   expect([...new Set(page.dependents.map((d:any)=>d.id))].sort()).toEqual(expected);
   }
   for(const d of loadEvidence()){
    const s=inventory.find((s:any)=>s.id===`NY:document:${d.sourceUrl}`);
