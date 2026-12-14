@@ -27,6 +27,8 @@ export function resolveGuidanceCharge(
 ): CriminalCharge | undefined {
   if (isHeldNewYorkPlaceholder(classification, jurisdiction)) return undefined;
   const isNewYork = ["NY", "NEW YORK"].includes(jurisdiction?.trim().toUpperCase() ?? "");
+  // A conflicting state and ID must not enter another state's fallback.
+  if (classification.id && jurisdiction?.trim() && isNewYork !== classification.id.startsWith("ny-")) return undefined;
   const isCalifornia = jurisdiction?.toUpperCase() === "CA" || classification.id?.startsWith("ca-");
 
   // A code alone may match several statutory branches. Saved Ohio cases
@@ -58,11 +60,19 @@ export function resolveGuidanceCharge(
     return matches.length === 1 ? getChargeById(matches[0].id) : undefined;
   }
 
+  // A missing jurisdiction cannot disambiguate NY branches or a code
+  // shared across states. Count held records too, before any filtering.
+  if (!jurisdiction?.trim()) {
+    const matches = criminalCharges.filter(charge => charge.code === classification.code);
+    if (matches.some(charge => charge.jurisdiction === "NY")) {
+      return matches.length === 1 ? getChargeById(matches[0].id) : undefined;
+    }
+  }
   const legacyCharge = criminalCharges.find((charge) => charge.code === classification.code);
   if (!legacyCharge || legacyCharge.jurisdiction === "OH") return undefined;
 
   const resolved = getChargeById(legacyCharge.id);
-  if (legacyCharge.jurisdiction === "NY") return jurisdiction ? undefined : resolved;
+  if (legacyCharge.jurisdiction === "NY") return undefined;
   if (isCalifornia || legacyCharge.id.startsWith("ca-")) {
     return resolved && isCaliforniaSelectableId(legacyCharge.id) ? resolved : undefined;
   }
