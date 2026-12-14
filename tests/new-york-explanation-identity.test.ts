@@ -40,7 +40,7 @@ it('distinguishes trailing degree labels from roman, numeric and letter subdivis
   for (const suffix of [' (4th degree)', ' (fourth degree)']) {
     expect(matchesNewYorkReference(section + suffix, section)).toBe(true);
   }
-  for (const suffix of [' (ii)', ' (IV)', ' (b)', ' (1)', '(ii)', ' (4th degree) (ii)']) {
+  for (const suffix of [' (former)', ' (Repealed)', ' (superseded)', ' (former statute)', ' (ii)', ' (IV)', ' (b)', ' (1)', '(ii)', ' (4th degree) (ii)']) {
     expect(matchesNewYorkReference(section + suffix, section)).toBe(false);
   }
   expect(matchesNewYorkReference(section + '(1) (ii)', section + '(1) (ii)')).toBe(true);

@@ -1,3 +1,4 @@
+import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { guidancePdfLabels, chinesePdfCaseValue } from "../locales/guidance-pdf";
 import zh from "../locales/zh";
 import { hasHeldTexasBaseline, TexasBaselineConfirmationError } from "@shared/texas-baseline-hold";
@@ -386,16 +387,21 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     [labels.hasLawyer, caseData.hasAttorney == null ? (isChinese ? "未提供" : isSpanish ? "Sin especificar" : "Not specified") : caseData.hasAttorney ? labels.yes : labels.no],
   ];
 
-  const isNewYorkPlan = ['NY', 'NEW YORK'].includes(caseData.jurisdiction?.trim().toUpperCase() ?? '');
+  const stateCode = normalizeJurisdictionCode(caseData.jurisdiction ?? '');
+  const isNewYorkPlan = stateCode === 'ny';
   // A saved NY citation may predate a hold. Use one resolution for both
   // summary and detail, requiring an exact NY ID as on the dashboard.
   const chargeLookups = guidance.chargeClassifications?.map(charge => {
     const isNewYork = isNewYorkPlan || Boolean(charge.id?.startsWith('ny-'));
     const resolvedCharge = isNewYork && !charge.id ? undefined : resolveGuidanceCharge(charge, caseData.jurisdiction);
+    const unresolvedCode = Boolean(!charge.id && charge.code && !resolvedCharge);
+    // Some legacy exports store a full verified citation in both fields.
+    // Keep that existing summary outside NY, without using it to pick a charge.
+    const savedFullCitation = charge.verifiedCitation === charge.code && charge.code?.includes('§');
     const citation = isNewYork
       ? resolvedCharge ? getVerifiedCitation(resolvedCharge) : null
-      : charge.verifiedCitation;
-    return { isNewYork, resolvedCharge, citation };
+      : unresolvedCode && !savedFullCitation ? null : charge.verifiedCitation;
+    return { isNewYork, resolvedCharge, citation, unresolvedCode };
   }) ?? [];
   if (guidance.chargeClassifications && guidance.chargeClassifications.length > 0) {
     guidance.chargeClassifications.forEach((charge, idx) => {
@@ -733,9 +739,10 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       doc.text(chargeHeader, margin, yPosition);
       yPosition += 8;
 
-      const { resolvedCharge, isNewYork } = chargeLookups[chargeIdx];
-      const isCalifornia = caseData.jurisdiction?.toUpperCase() === 'CA';
-      const explanation = (isCalifornia || isNewYork || (!charge.id && charge.code)) && !resolvedCharge
+      const { resolvedCharge, isNewYork, unresolvedCode } = chargeLookups[chargeIdx];
+      const isCalifornia = stateCode === 'ca';
+      const needsReselection = unresolvedCode || ((isCalifornia || isNewYork) && !resolvedCharge);
+      const explanation = needsReselection
         ? undefined
         : getChargeExplanation(
             resolvedCharge?.name ?? charge.name,
@@ -744,12 +751,12 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
             resolvedCharge?.id ?? charge.id,
           );
 
-      if ((isCalifornia || isNewYork) && !resolvedCharge) {
+      if (needsReselection) {
         checkPageBreak(20);
         doc.setFontSize(9);
         doc.setFont(FONT_NAME, isChinese ? 'normal' : 'italic');
         doc.setTextColor(180, 100, 0);
-        yPosition = addText(isNewYork ? labels.newYorkReselectionWarning : chargeReselectionWarningLocalized, margin + 5, yPosition);
+        yPosition = addText(isNewYork ? labels.newYorkReselectionWarning : isCalifornia ? chargeReselectionWarningLocalized : labels.unresolvedChargeWarning, margin + 5, yPosition);
         doc.setTextColor(0, 0, 0);
         yPosition += 6;
       }

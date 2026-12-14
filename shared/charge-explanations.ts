@@ -3768,6 +3768,7 @@ export const chargeExplanations: ChargeExplanation[] = [
 // references support that choice. Never manufacture a citation from the code.
 export function matchesNewYorkReference(reference: string, verified: string): boolean {
   // A list of degrees or sections is not an exact explanation of any one.
+  if (/\b(?:former|formerly|repealed|superseded|obsolete|expired|replaced|renumbered|prior|historical)\b/i.test(reference)) return false;
   if (!verified.includes(" § ") || /§§|,/.test(verified)) return false;
   if (reference === verified) return true;
   // Only a trailing descriptive label may follow a complete citation.

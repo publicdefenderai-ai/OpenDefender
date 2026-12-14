@@ -501,6 +501,19 @@ test('New York charge-free roadmap remains usable and exportable with catalog of
   await page.getByTestId('button-export-pdf').click();const download=page.waitForEvent('download');await page.getByTestId('button-confirm-export').click();expect(await (await download).failure()).toBeNull();
 });
 
+test('ambiguous Hawaii code shows a reselection prompt in the dashboard and print view', async ({page}) => {
+  await setup(page);
+  await page.route('**/api/legal-guidance/design-results', route => route.fulfill({json:{success:true,guidance:{
+    ...guidance, caseData:{...guidance.caseData, jurisdiction:'Hawaii', charges:'Saved charge'},
+    chargeClassifications:[{name:'Saved charge',code:'707-701',classification:'felony',verifiedCitation:'STALE_REFERENCE'}],
+  }}}));
+  await page.goto('/case-guidance?session=design-results');
+  await expect(page.getByTestId('charge-reselection-warning-0')).toContainText('Charge selection needs to be confirmed.');
+  await page.emulateMedia({media:'print'});
+  await expect(page.getByTestId('print-guidance-plan')).toContainText('Charge selection needs to be confirmed.');
+  await expect(page.getByTestId('print-guidance-plan')).not.toContainText('STALE_REFERENCE');
+});
+
 for (const jurisdiction of ['NY', 'New York']) {
   test(`New York unresolved saved selection prompts on screen and print for ${jurisdiction}`, async ({page}) => {
     await setup(page);

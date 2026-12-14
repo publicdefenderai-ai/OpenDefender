@@ -62,5 +62,8 @@ export function resolveGuidanceCharge(
     charge.code === classification.code && (!state || charge.jurisdiction.toLowerCase() === state)
   );
   if (matches.length !== 1 || matches[0].jurisdiction === "OH") return undefined;
+  // Without a saved state, even a single catalog match may be one of
+  // several Texas grading branches. Apply the same section guard.
+  if (!state && matches[0].jurisdiction === "TX") return resolveGuidanceCharge(classification, "TX");
   return getChargeById(matches[0].id);
 }

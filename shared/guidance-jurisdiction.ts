@@ -1,8 +1,6 @@
-// Full state name -> postal code, matching the normalization already used in
-// server/services/legal-accuracy-validator.ts and shared/jurisdiction-procedure-rules.ts.
-// Duplicated locally (not imported) because this file is shared with client bundles and
-// the validator lives server-side only.
+// Shared state names and aliases for saved guidance, exports and AI scope.
 const STATE_NAME_TO_CODE: Record<string, string> = {
+  'N.Y.': 'NY', 'N.Y': 'NY', 'NYS': 'NY', 'N.Y.S.': 'NY',
   'CALIFORNIA': 'CA', 'TEXAS': 'TX', 'FLORIDA': 'FL', 'NEW YORK': 'NY',
   'PENNSYLVANIA': 'PA', 'ILLINOIS': 'IL', 'OHIO': 'OH', 'GEORGIA': 'GA',
   'NORTH CAROLINA': 'NC', 'MICHIGAN': 'MI', 'NEW JERSEY': 'NJ',

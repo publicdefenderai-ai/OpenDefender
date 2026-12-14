@@ -1,3 +1,4 @@
+import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Claude AI-Powered Legal Guidance Service
 // Using direct Anthropic API with user-provided API key
@@ -218,7 +219,7 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   const charges = caseDetails.chargesUnknown ? [] : selectedChargeIds(caseDetails)
     .map(id => getChargeById(id))
     .filter((charge): charge is NonNullable<typeof charge> => Boolean(charge &&
-      charge.jurisdiction === caseDetails.jurisdiction.trim().toUpperCase()));
+      normalizeJurisdictionCode(charge.jurisdiction) === normalizeJurisdictionCode(caseDetails.jurisdiction)));
   // Both the human-readable scope and the structured details reach the
   // provider. A raw NY catalog code may itself be the disputed reference.
   const selected: string[] = [];

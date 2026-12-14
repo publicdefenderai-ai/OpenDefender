@@ -554,7 +554,7 @@ describe('AI selected-charge scope guard', () => {
 
 describe('reviewed classification alternatives in the actual AI request', () => {
   it.each(['standard', 'stream'])('withholds disputed NY citations throughout the %s request', async variant => {
-    const selection = { ...BASE_CASE, jurisdiction: 'NY',
+    const selection = { ...BASE_CASE, jurisdiction: variant === 'stream' ? 'New York' : 'NY',
       charges: ['ny-aggravated-assault', 'ny-assault-with-deadly-weapon', 'ny-trespass-after-warning', 'ny-vandalism'] };
     const result = makeMockApiResponse(VALID_CLAUDE_JSON);
     const streaming = variant === 'stream';

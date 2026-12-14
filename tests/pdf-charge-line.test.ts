@@ -172,7 +172,16 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     mockDoc.splitTextToSize.mockImplementation((t: string) => [t]);
   });
 
-  it.each(['NY','New York'])('does not reuse saved NY citations and prompts for unresolved %s charges', async jurisdiction => {
+  it('warns on ambiguous saved codes outside the authority states and omits stale citations', async () => {
+    const guidance = makeGuidance([{name:'Saved charge', classification:'felony', code:'707-701', verifiedCitation:'STALE_REFERENCE'}]);
+    await generateGuidancePDF({...guidance, caseData:{...guidance.caseData, jurisdiction:'Hawaii'}}, 'en');
+    expect(allTableText()).not.toContain('STALE_REFERENCE');
+    const rendered = JSON.stringify(mockDoc.text.mock.calls);
+    expect(rendered).toContain('The saved code does not identify one current charge');
+    expect(rendered).not.toContain('California charge');
+  });
+
+  it.each(['NY','New York','N.Y.','NYS'])('does not reuse saved NY citations and prompts for unresolved %s charges', async jurisdiction => {
     const guidance = makeGuidance(['ny-minor-in-possession', 'ny-aggravated-assault', undefined, 'ny-vandalism']
       .map(id => ({id, name:'Saved charge', classification:'felony', code:'120.10', verifiedCitation:'STALE_REFERENCE'})));
     await generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction}}, 'en');
