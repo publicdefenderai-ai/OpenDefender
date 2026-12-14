@@ -94886,6 +94886,18 @@ for (const group of ["Violent Crimes", "Public Order"]) {
   const ids = texasReviewedRecords.filter(row => ["22.07", "42.06", "42.0601"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
 }
+// Chapter 22 public-danger choices, without treating the vehicle charge as a violent act.
+for (const [group, sections] of [
+  ["Assault Crimes", ["22.08", "22.09", "22.10"]],
+  ["Violent Crimes", ["22.08", "22.09"]],
+  ["Public Order", ["22.09", "22.10"]],
+  ["DUI & Traffic", ["22.10"]],
+  ["DUI/Traffic Crimes", ["22.10"]],
+] as [string, string[]][]) {
+  const ids = texasReviewedRecords.filter(row => sections.includes(row.references[0].section)).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
+
 // Stash-house conduct stays discoverable without treating every predicate as sexual or violent.
 chargeCategories["Public Order"] = [...new Set([...chargeCategories["Public Order"],
   ...texasReviewedRecords.filter(row => row.references[0].section === "20.07").map(row => row.id),

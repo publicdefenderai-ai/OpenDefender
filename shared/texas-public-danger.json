@@ -1,0 +1,788 @@
+[
+  {
+    "id": "tx-pc-22-08-ordinary",
+    "name": "Aiding suicide: ordinary charge",
+    "category": "misdemeanor",
+    "officialTitle": "AIDING SUICIDE.",
+    "code": "22.08(a)",
+    "citation": "Tex. Penal Code §22.08(a); (b)",
+    "conduct": "The allegation is that a person helped or tried to help someone else die by suicide or attempt suicide, with the specific intent to promote or assist that suicide. This is the ordinary charge when the conduct did not cause suicide or an attempted suicide resulting in serious bodily injury. Serious bodily injury creates a substantial risk of death or causes death, serious permanent disfigurement, or protracted loss or impairment of the function of a body part or organ. For the higher grade, §6.04(a) generally requires that the result would not have happened without the conduct. A concurrent cause that was clearly sufficient, together with conduct that was clearly insufficient, defeats that link. Texas Health and Safety Code §§166.047 and 166.096 exclude care that complies with the applicable subchapter: withholding or withdrawing life-sustaining treatment from a qualified patient, or withholding CPR or certain other treatment designated by rule under an out-of-hospital DNR order. A qualified patient has a terminal or irreversible condition diagnosed and certified in writing by the attending physician.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term under §12.23. The repeat Class C provision in §12.43(c) covers disorderly conduct and public intoxication, not this charge. A finding under Code of Criminal Procedure art. 42.014 requires proof beyond a reasonable doubt of intentional selection of the person or affected property because of a listed bias or prejudice. With that finding, §12.47 can raise punishment to the Class B range: up to 180 days in jail, a fine of up to $2,000, or both.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "22.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "22.08",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(8),(10),(17),(26),(28),(29),(38),(46),(49)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.06",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.12",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "160.102",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.002",
+        "subdivision": "(9)-(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.031",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.047",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.081",
+        "subdivision": "(6)-(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.096",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-22-08-qualifying-result",
+    "name": "Aiding suicide: death or attempt resulting in serious bodily injury",
+    "category": "felony",
+    "officialTitle": "AIDING SUICIDE.",
+    "code": "22.08(a)",
+    "citation": "Tex. Penal Code §22.08(a); (b)",
+    "conduct": "The allegation is that a person helped or tried to help someone else die by suicide or attempt suicide, with the specific intent to promote or assist that suicide. For this grade, the conduct must cause either suicide or an attempted suicide resulting in serious bodily injury. Serious bodily injury creates a substantial risk of death or causes death, serious permanent disfigurement, or protracted loss or impairment of the function of a body part or organ. For the higher grade, §6.04(a) generally requires that the result would not have happened without the conduct. A concurrent cause that was clearly sufficient, together with conduct that was clearly insufficient, defeats that link. Texas Health and Safety Code §§166.047 and 166.096 exclude care that complies with the applicable subchapter: withholding or withdrawing life-sustaining treatment from a qualified patient, or withholding CPR or certain other treatment designated by rule under an out-of-hospital DNR order. A qualified patient has a terminal or irreversible condition diagnosed and certified in writing by the attending physician.",
+    "penalty": "State jail felony: 180 days to two years in state jail and a possible fine up to $10,000. Section 12.35(c) requires third-degree punishment for a qualifying prior felony or qualifying deadly-weapon use or exhibition during the offense or immediate flight, including a party who knew it would be used or exhibited. Section 12.425 can require third- or second-degree punishment depending on the current charge and the type, number and sequence of prior final convictions. Third degree means two to ten years and second degree two to twenty years, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year if the statutory considerations support it. Under (b), prosecution as Class A requires a prosecutor’s request and court approval. A finding under Code of Criminal Procedure art. 42.014 requires proof beyond a reasonable doubt of intentional selection of the person or affected property because of a listed bias or prejudice. Section 12.47 can raise ordinary punishment to the third-degree range.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "22.08",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "22.08",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(8),(10),(17),(26),(28),(29),(38),(46),(49)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.06",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.12",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "160.102",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.002",
+        "subdivision": "(9)-(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.031",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.047",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.081",
+        "subdivision": "(6)-(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "166.096",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-22-09-ordinary",
+    "name": "Consumer product tampering: no serious bodily injury",
+    "category": "felony",
+    "officialTitle": "TAMPERING WITH CONSUMER PRODUCT.",
+    "code": "22.09(b)",
+    "citation": "Tex. Penal Code §22.09(b); (d)",
+    "conduct": "The person allegedly tampered knowingly or intentionally, knowing that the product would be offered for sale to the public or as a gift to someone else. A consumer product is offered for sale to the public or for public consumption. It includes food and drugs as defined in Health and Safety Code §431.002(14) and (16). Tampering means altering a consumer product or adding a foreign substance to it in a way that makes serious bodily injury probable. This grade does not require anyone to be injured. It applies without the serious bodily injury described in (d). Serious bodily injury creates a substantial risk of death or causes death, serious permanent disfigurement, or protracted loss or impairment of the function of a body part or organ.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine up to $10,000 is also possible. A finding under Code of Criminal Procedure art. 42.014 requires proof beyond a reasonable doubt of intentional selection of the person or affected property because of a listed bias or prejudice. Section 12.47 can raise punishment to first degree, life or five to 99 years and a possible fine up to $10,000. Qualifying prior final convictions can change the range under §12.42. The habitual provision in (d) generally requires two qualifying prior felonies, the second committed after the first conviction became final, and can mean life or 25 to 99 years. A qualifying deadly-weapon finding can restrict judge-ordered community supervision. For a party who did not use or exhibit it, knowledge that it would be used or exhibited matters. The applicable parole rule in Government Code §508.145(d) generally requires actual time equal to half the sentence or 30 years, whichever is less, with at least two years. Eligibility does not guarantee release. Section 76.02 is a separate offense requiring additional public-intimidation or government-influence intent. It does not automatically raise this charge.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "22.09",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "22.09",
+        "subdivision": "(a)(1)-(2), (d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(8),(10),(17),(26),(28),(29),(38),(46),(49)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.06",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.12",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "160.102",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "431.002",
+        "subdivision": "(14),(16)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "76.02",
+        "subdivision": "(a)(1)(I),(a)(2),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-22-09-serious-injury",
+    "name": "Consumer product tampering: serious bodily injury",
+    "category": "felony",
+    "officialTitle": "TAMPERING WITH CONSUMER PRODUCT.",
+    "code": "22.09(b)",
+    "citation": "Tex. Penal Code §22.09(b); (d)",
+    "conduct": "The person allegedly tampered knowingly or intentionally, knowing that the product would be offered for sale to the public or as a gift to someone else. A consumer product is offered for sale to the public or for public consumption. It includes food and drugs as defined in Health and Safety Code §431.002(14) and (16). Tampering means altering a consumer product or adding a foreign substance to it in a way that makes serious bodily injury probable. The higher grade requires that someone suffer serious bodily injury. A probability of injury alone does not establish that result. Serious bodily injury creates a substantial risk of death or causes death, serious permanent disfigurement, or protracted loss or impairment of the function of a body part or organ.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine up to $10,000 is also possible. The §12.47 bias increase excludes first-degree felonies. Qualifying prior final convictions can change the range under §12.42. The habitual provision in (d) generally requires two qualifying prior felonies, the second committed after the first conviction became final, and can mean life or 25 to 99 years. A qualifying deadly-weapon finding can restrict judge-ordered community supervision. For a party who did not use or exhibit it, knowledge that it would be used or exhibited matters. The applicable parole rule in Government Code §508.145(d) generally requires actual time equal to half the sentence or 30 years, whichever is less, with at least two years. Eligibility does not guarantee release. Section 76.02 is a separate offense requiring additional public-intimidation or government-influence intent. It does not automatically raise this charge.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "22.09",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "22.09",
+        "subdivision": "(a)(1)-(2), (d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(8),(10),(17),(26),(28),(29),(38),(46),(49)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.06",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.12",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "160.102",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "431.002",
+        "subdivision": "(14),(16)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "76.02",
+        "subdivision": "(a)(1)(I),(a)(2),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-22-09-threat",
+    "name": "Threat to tamper with a consumer product",
+    "category": "felony",
+    "officialTitle": "TAMPERING WITH CONSUMER PRODUCT.",
+    "code": "22.09(c)",
+    "citation": "Tex. Penal Code §22.09(c); (d)",
+    "conduct": "The allegation is a knowing or intentional threat to tamper, with at least one further intent: to cause fear, affect the sale of the product, or cause bodily injury to any person. Bodily injury includes physical pain, illness or any impairment of physical condition. A consumer product is offered for sale to the public or for public consumption. It includes food and drugs as defined in Health and Safety Code §431.002(14) and (16). Tampering means altering a consumer product or adding a foreign substance to it in a way that makes serious bodily injury probable. Serious bodily injury creates a substantial risk of death or causes death, serious permanent disfigurement, or protracted loss or impairment of the function of a body part or organ. This threat charge does not require completed tampering or actual injury.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine up to $10,000 is also possible. A finding under Code of Criminal Procedure art. 42.014 requires proof beyond a reasonable doubt of intentional selection of the person or affected property because of a listed bias or prejudice. Section 12.47 can raise punishment to second degree, two to twenty years and a possible fine up to $10,000. Qualifying prior final convictions can change the range under §12.42. The habitual provision in (d) generally requires two qualifying prior felonies, the second committed after the first conviction became final, and can mean life or 25 to 99 years. A qualifying deadly-weapon finding can restrict judge-ordered community supervision. For a party who did not use or exhibit it, knowledge that it would be used or exhibited matters. The applicable parole rule in Government Code §508.145(d) generally requires actual time equal to half the sentence or 30 years, whichever is less, with at least two years. Eligibility does not guarantee release. Section 76.02 is a separate offense requiring additional public-intimidation or government-influence intent. It does not automatically raise this charge.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "22.09",
+        "subdivision": "(c)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "22.09",
+        "subdivision": "(a)(1)-(2), (d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(8),(10),(17),(26),(28),(29),(38),(46),(49)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.06",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.12",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "160.102",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "431.002",
+        "subdivision": "(14),(16)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "76.02",
+        "subdivision": "(a)(1)(I),(a)(2),(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-22-10-unattended",
+    "name": "Leaving a child in a motor vehicle",
+    "category": "misdemeanor",
+    "officialTitle": "LEAVING A CHILD IN A VEHICLE.",
+    "code": "22.10(a)(1)-(2)",
+    "citation": "Tex. Penal Code §22.10(a)(1)-(2); (b)",
+    "conduct": "The person allegedly left a child in a motor vehicle intentionally or knowingly for longer than five minutes. The person must also know both that the child is younger than seven and that no individual aged 14 or older in the vehicle is attending the child. Exactly five minutes does not meet the time requirement. This section does not require actual injury.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term under §12.23. The repeat Class C provision in §12.43(c) covers disorderly conduct and public intoxication, not this charge. A finding under Code of Criminal Procedure art. 42.014 requires proof beyond a reasonable doubt of intentional selection of the person or affected property because of a listed bias or prejudice. With that finding, §12.47 can raise punishment to the Class B range: up to 180 days in jail, a fine of up to $2,000, or both.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "22.10",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "22.10",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(8),(10),(17),(26),(28),(29),(38),(46),(49)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.06",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.12",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "160.102",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
