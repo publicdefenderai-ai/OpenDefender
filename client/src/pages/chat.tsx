@@ -1,4 +1,7 @@
-import { useEffect, useRef, useCallback, useState, lazy, Suspense } from "react";
+import { fetchChargeCatalog } from "@/lib/charge-catalog";
+import { requiresOhioChargeConfirmation } from "@/lib/ohio-guidance-output";
+import { guidanceExportNotice } from "@/lib/guidance-export-error";
+import { useMemo, useEffect, useRef, useCallback, useState, lazy, Suspense } from "react";
 import { motion, AnimatePresence, MotionConfig } from "framer-motion";
 import { X, Download, ArrowLeft, AlertTriangle, FileText, Globe, Moon, Sun } from "lucide-react";
 import { useTranslation } from "react-i18next";
@@ -40,8 +43,7 @@ import { clearStoredGuidanceRecovery } from "@/lib/guidance-recovery-storage";
 import { searchPublicDefenderOffices, PublicDefenderOffice } from "@/lib/public-defender-services";
 import { searchLegalAidOrganizations, LegalAidOrganization } from "@/lib/legal-aid-services";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";
-import { normalizeGuidance } from "@shared/guidance-view-model";
-import { buildGuidanceChatSummary } from "@shared/guidance-chat-summary";
+import { buildGuidanceChatSummary, guidanceHoldNotice, normalizeChatPlan } from "@shared/guidance-chat-summary";
 
 const US_STATES: Record<string, string> = {
   AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California",
@@ -757,7 +759,7 @@ function ChatConversation() {
 
       default:
         if (reply.value === 'view_guidance') {
-          handleViewGuidance();
+          await handleViewGuidance();
         } else if (reply.value === 'export_pdf') {
           handleExportClick();
         } else if (reply.value === 'find_public_defender') {
@@ -1031,8 +1033,19 @@ function ChatConversation() {
     }
   }, [state.currentStep, state.caseInfo, state.completedFlows, actions, addBotMessage, addBotMessageWithKey, t, i18n.language, captchaBlocked, captchaToken, handleCaptchaFailure, handleExpiredGuidance]);
 
+  const chatPlan = useMemo(() => normalizeChatPlan(state.guidanceData, {
+      jurisdiction: state.caseInfo.stateName || state.caseInfo.state || undefined,
+      charges: state.caseInfo.chargeNames?.join(', ') || state.caseInfo.charges?.join(', ') || undefined,
+      caseStage: state.caseInfo.courtStage || undefined,
+      custodyStatus: state.caseInfo.custodyStatus || undefined,
+      ...(typeof state.caseInfo.hasAttorney === 'boolean' ? { hasAttorney: state.caseInfo.hasAttorney } : {}),
+    }, state.caseInfo.charges), [state.guidanceData, state.caseInfo]);
+  const pendingView = useRef<AbortController | null>(null);
+  useEffect(() => () => pendingView.current?.abort(), [state.guidanceData, state.caseInfo, i18n.language]);
+
   const handleClose = useCallback(() => {
-    if (state.hasUnsavedGuidance) {
+    pendingView.current?.abort();
+    if (state.hasUnsavedGuidance && !guidanceHoldNotice(chatPlan, i18n.language)) {
       toast({
         title: t('chat.exitWarning.title', "You have guidance that hasn't been exported"),
         description: t('chat.exitWarning.description', "Your guidance will be lost if you leave without exporting."),
@@ -1041,18 +1054,27 @@ function ChatConversation() {
     }
     actions.closeChat();
     setLocation('/');
-  }, [state.hasUnsavedGuidance, actions, setLocation, toast, t]);
+  }, [state.hasUnsavedGuidance, chatPlan, i18n.language, actions, setLocation, toast, t]);
 
-  const handleViewGuidance = useCallback(() => {
+  const handleViewGuidance = useCallback(async () => {
     if (!state.guidanceData) return;
-    const data = normalizeGuidance(state.guidanceData, {
-      jurisdiction: state.caseInfo.stateName || state.caseInfo.state || undefined,
-      charges: state.caseInfo.chargeNames?.join(', ') || undefined,
-      caseStage: state.caseInfo.courtStage || undefined,
-      custodyStatus: state.caseInfo.custodyStatus || undefined,
-      ...(typeof state.caseInfo.hasAttorney === 'boolean' ? { hasAttorney: state.caseInfo.hasAttorney } : {}),
-    });
-    let formattedContent = buildGuidanceChatSummary(data, i18n.language);
+    const data = chatPlan;
+    let ohioIds: Set<string> | undefined;
+    if (requiresOhioChargeConfirmation(data)) {
+      pendingView.current?.abort();
+      const controller = new AbortController();
+      pendingView.current = controller;
+      const catalog = await fetchChargeCatalog({ jurisdiction: "OH" }, controller.signal).catch(() => null);
+      if (controller.signal.aborted) return;
+      if (catalog) ohioIds = new Set(catalog.charges.map(charge => charge.id));
+    }
+    // Do not append the verified badge, personal resources or export prompt to a hold.
+    const notice = guidanceHoldNotice(data, i18n.language, ohioIds);
+    if (notice) {
+      addBotMessage(notice);
+      return;
+    }
+    let formattedContent = buildGuidanceChatSummary(data, i18n.language, ohioIds);
     
     // Add Documents You Should Have section based on case stage
     const casePhase = knownCasePhase(data.caseData.caseStage);
@@ -1121,7 +1143,7 @@ function ChatConversation() {
     
     addBotMessage(formattedContent, whatToDoNowOptions);
     actions.setCurrentStep('guidance_ready');
-  }, [state.guidanceData, state.caseInfo, addBotMessage, actions, t]);
+  }, [state.guidanceData, state.caseInfo, chatPlan, i18n.language, addBotMessage, actions, t]);
 
   const handleExportClick = useCallback(() => {
     if (!state.guidanceData) {
@@ -1137,16 +1159,7 @@ function ChatConversation() {
     try {
       const { generateGuidancePDF } = await import('@/lib/pdf-generator');
       
-      // Format guidance data for the full PDF generator
-      const enhancedGuidance = normalizeGuidance(state.guidanceData, {
-        jurisdiction: state.caseInfo.stateName || state.caseInfo.state || undefined,
-        charges: state.caseInfo.chargeNames?.join(', ') || undefined,
-        caseStage: state.caseInfo.courtStage || undefined,
-        custodyStatus: state.caseInfo.custodyStatus || undefined,
-        ...(typeof state.caseInfo.hasAttorney === 'boolean' ? { hasAttorney: state.caseInfo.hasAttorney } : {}),
-      });
-      
-      await generateGuidancePDF(enhancedGuidance, i18n.language);
+      await generateGuidancePDF(chatPlan, i18n.language);
       actions.setHasExported(true);
       toast({ title: t('chat.export.success', 'PDF downloaded successfully') });
       
@@ -1154,9 +1167,9 @@ function ChatConversation() {
       actions.setCurrentStep('main_menu');
     } catch (error) {
       console.error('PDF export error:', error);
-      toast({ title: t('chat.export.error', 'Failed to export PDF'), variant: "destructive" });
+      toast({ title: guidanceExportNotice(error, i18n.language) ?? t('chat.export.error', 'Failed to export PDF'), variant: "destructive" });
     }
-  }, [state.guidanceData, state.caseInfo, state.completedFlows, actions, toast, t, addBotMessageWithKey]);
+  }, [chatPlan, state.completedFlows, i18n.language, actions, toast, t, addBotMessageWithKey]);
 
   const handlePrivilegeSkip = useCallback(async () => {
     if (captchaBlocked) {
