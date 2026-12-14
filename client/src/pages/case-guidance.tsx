@@ -563,23 +563,28 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     return true;
   }, [clearLocalAnswers]);
 
-  // The storage watcher also runs off-page. A mounted form must discard
-  // its React state independently, including after a suspended tab resumes.
+  // The tab-wide watcher still removes stored answers at the deadline.
+  // Expiry closes the retry window, but a request accepted inside that window
+  // may finish. Failure and timeout still use the original deadline.
   useEffect(() => {
     const deadline = recoveryDeadline.current;
-    if (deadline === undefined || expireRecovery()) return;
-    const timer = window.setTimeout(expireRecovery, deadline - Date.now());
-    window.addEventListener('pageshow', expireRecovery);
-    document.addEventListener('visibilitychange', expireRecovery);
+    if (deadline === undefined || isStreaming || expireRecovery()) return;
+    const expireIdleRecovery = () => {
+      // A submission may have started before React removes the old listeners.
+      if (!guidanceAttemptInFlightRef.current) expireRecovery();
+    };
+    const timer = window.setTimeout(expireIdleRecovery, deadline - Date.now());
+    window.addEventListener('pageshow', expireIdleRecovery);
+    document.addEventListener('visibilitychange', expireIdleRecovery);
     return () => {
       window.clearTimeout(timer);
-      window.removeEventListener('pageshow', expireRecovery);
-      document.removeEventListener('visibilitychange', expireRecovery);
+      window.removeEventListener('pageshow', expireIdleRecovery);
+      document.removeEventListener('visibilitychange', expireIdleRecovery);
     };
-  }, [pendingGuidanceData, guidanceTimedOut, reviewingTimedOutAnswers, expireRecovery]);
+  }, [isStreaming, pendingGuidanceData, guidanceTimedOut, reviewingTimedOutAnswers, expireRecovery]);
 
   const handleQAComplete = async (data: any) => {
-    if (expireRecovery() || guidanceAttemptInFlightRef.current) return;
+    if (guidanceAttemptInFlightRef.current || expireRecovery()) return;
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
@@ -640,14 +645,14 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         }, controller.signal);
       }
 
-      if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
+      if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
 
       if (result && result.success) {
         // Wait a tick to ensure the API response is fully processed
         // This prevents partial rendering of guidance data
         await new Promise(resolve => setTimeout(resolve, 0));
         
-        if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
+        if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
 
         // The guidance is directly the EnhancedGuidance object
         const guidance = result.guidance;
@@ -670,7 +675,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         onGuidanceComplete?.();
         // A successful retry has completed recovery; do not let a later reload
         // reopen the obsolete timeout state with the old answers.
+        recoveryDeadline.current = undefined;
         clearStoredGuidanceRecovery();
+        setStoredGuidanceRecovery(null);
+        setPendingGuidanceData(null);
         // Reset export state for new guidance session
         setHasExported(false);
       } else {

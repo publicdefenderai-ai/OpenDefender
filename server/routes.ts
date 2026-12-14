@@ -1890,6 +1890,7 @@ export async function registerRoutes(
 
   // The in-memory store writes synchronously on entry. Check immediately
   // before that write, after generation and validation have finished.
+  // A future asynchronous store must make revocation and commit atomic.
   function discardLateGuidance(req: Request, res: Response, sessionId?: string) {
     if (!guidanceWasCleared(req, res)) return false;
     if (sessionId) {

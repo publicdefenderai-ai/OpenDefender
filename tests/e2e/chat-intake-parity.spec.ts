@@ -232,3 +232,67 @@ for (const reviewing of [false, true]) {
     expect(await page.evaluate(key => sessionStorage.getItem(key), key)).toBeNull();
   });
 }
+
+const recoveryKey = 'open-defender:case-guidance-recovery';
+
+async function openTimedOutRecovery(page: Page) {
+  await setup(page);
+  await page.clock.install();
+  await page.goto('/chat');
+  await page.evaluate(key => sessionStorage.setItem(key, JSON.stringify({
+    expiresAt: Date.now() + 60_000, guidanceTimedOut: true, reviewingTimedOutAnswers: false,
+    pendingGuidanceData: { guidanceMode: 'rules', consentGiven: true, jurisdiction: 'PR',
+      charges: [], chargesUnknown: true, caseStage: 'pretrial', custodyStatus: 'released',
+      selectedConcerns: [], civilUrgency: {} },
+  })), recoveryKey);
+  await page.goto('/case-guidance');
+  await expect(page.getByTestId('button-use-rules-guidance')).toBeVisible();
+}
+
+for (const succeeds of [true, false]) {
+  test('retry started before expiry ' + (succeeds ? 'delivers a late result' : 'cannot restore expired answers on failure'), async ({ page }) => {
+    await openTimedOutRecovery(page);
+    let release!: () => void;
+    const delayed = new Promise<void>(resolve => { release = resolve; });
+    await page.route('**/api/legal-guidance/rules', async route => {
+      await delayed;
+      await route.fulfill({ json: succeeds ? result : { success: false } });
+    });
+    const sent = page.waitForRequest('**/api/legal-guidance/rules');
+    await page.getByTestId('button-use-rules-guidance').click();
+    await sent;
+    try {
+      await page.clock.fastForward(61_000);
+      await page.evaluate(() => window.dispatchEvent(new Event('pageshow')));
+      await expect(page.getByTestId('button-cancel-guidance-request')).toBeVisible();
+      expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+    } finally {
+      release();
+    }
+    await expect(page.getByTestId(succeeds ? 'guidance-dashboard' : 'button-start-guidance')).toBeVisible();
+    await expect(page.getByTestId('button-review-guidance-answers')).toHaveCount(0);
+    expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+  });
+}
+
+test('a successful retry retires its deadline before the next intake', async ({ page }) => {
+  await openTimedOutRecovery(page);
+  let submissions = 0;
+  await page.route('**/api/legal-guidance/rules', async route => {
+    submissions++;
+    await route.fulfill({ json: { ...result, sessionId: 'synthetic-' + submissions } });
+  });
+  await page.getByTestId('button-use-rules-guidance').click();
+  await expect(page.getByTestId('guidance-dashboard')).toBeVisible();
+  expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+  // Close keeps the same component mounted. New session would clear state itself.
+  await page.getByTestId('button-close-dashboard').click();
+  await page.getByTestId('button-proceed-without-export').click();
+  await page.getByTestId('button-start-guidance').click();
+  await intake(page, 'rules', false);
+  await page.clock.fastForward(61_000);
+  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+  await page.getByTestId('button-generate-guidance').click();
+  await expect(page.getByTestId('guidance-dashboard')).toBeVisible();
+  expect(submissions).toBe(2);
+});
