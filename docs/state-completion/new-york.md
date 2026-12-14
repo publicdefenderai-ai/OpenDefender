@@ -18,6 +18,8 @@ See the [coordinated plan and forecast](../state-completion-ledger.md). This is 
 
 Items below can be combined into family handoffs. They must not be added again as wholly independent research estimates when the same work is assigned in the family queue. The coordinating lane owns API, language and integration; research owns unresolved source/application requirements. Each item closes on retained evidence plus the corresponding independent checks, not on file presence.
 
+**NY-P09 update for the four property identities.** The [offline preview](../new-york-publication-readiness.md#withheld-property-presentation-rehearsal) now has all 71 fields in English, Spanish and Simplified Chinese. The untranslated designation below still applies to other unfinished families. The property drafts need independent language and content review, including every subdivision, date and exception. All holds remain.
+
 | ID | Stage / item | Required completion evidence |
 |---|---|---|
 | NY-P01 | Research supplied; initial e/f acquisition remains | Nine existing applications now bind the 2000, 2007, 2011 and 2021 enacted chain; g initial date is February 1, 2001. Initial e/f chapter 266 of 1996 remains unretained. PR 384’s six i/j date updates are merged. Application, judicial, API and product prerequisites remain; see [earlier institutional history](../new-york-earlier-institutional-history.md). |
