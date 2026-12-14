@@ -1,10 +1,18 @@
 import { texasReviewedById } from "./texas-reviewed";
 import records from './texas-baseline-hold.json';
+// Already withheld in the manifest. Apply the same hold to direct lookups
+// and old roadmaps without changing the eleven historical dispositions.
+const nonsupport = {
+  id: 'tx-failure-to-pay-child-support',
+  names: ['Criminal Nonsupport / Failure to Pay Child Support', 'Criminal Nonsupport'],
+  codes: ['25.05'],
+};
+const heldRecords = [...records, nonsupport];
 /** Historical section matches are not reviewed conduct/grade authorization. No successor aliases. */
-export const TEXAS_BASELINE_HOLD_IDS = new Set<string>(records.map(row=>row.id));
+export const TEXAS_BASELINE_HOLD_IDS = new Set<string>(heldRecords.map(row=>row.id));
 type SavedCharge = {id?:string;name?:string;code?:string};
 const texas=(jurisdiction?:string)=>['TX','TEXAS'].includes(jurisdiction?.trim().toUpperCase()??'');
-const labels=new Set(records.flatMap(row=>[...row.names,...row.codes]).map(value=>value.trim().toLowerCase()));
+const labels=new Set(heldRecords.flatMap(row=>[...row.names,...row.codes]).map(value=>value.trim().toLowerCase()));
 const matches=(value?:string)=>typeof value==='string'&&labels.has(value.trim().toLowerCase().replace(/^(?:tex\.\s*)?penal code\s*(?:§\s*)?/i,'').replace(/^§\s*/,''));
 export function isHeldTexasBaseline(charge:SavedCharge,jurisdiction?:string):boolean {
  if(charge.id)return TEXAS_BASELINE_HOLD_IDS.has(charge.id);

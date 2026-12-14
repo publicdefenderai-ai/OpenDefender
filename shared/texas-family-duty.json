@@ -1,0 +1,1124 @@
+[
+  {
+    "id": "tx-pc-25-03-a-1",
+    "name": "Interference with child custody: express court terms",
+    "category": "felony",
+    "officialTitle": "INTERFERENCE WITH CHILD CUSTODY.",
+    "code": "25.03(a)(1)",
+    "citation": "Tex. Penal Code §25.03(a)(1); §25.03(d)",
+    "conduct": "The allegation concerns taking or keeping a child under 18 while knowing that doing so violates express terms of a court judgment or order deciding custody. A temporary order can qualify. A disagreement alone does not establish those elements.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.03",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-03-a-2",
+    "name": "Interference with child custody: pending proceedings",
+    "category": "felony",
+    "officialTitle": "INTERFERENCE WITH CHILD CUSTODY.",
+    "code": "25.03(a)(2)",
+    "citation": "Tex. Penal Code §25.03(a)(2); §25.03(d)",
+    "conduct": "The allegation concerns taking or keeping a child under 18. The person must lack a custody award from a competent court, know of a filed divorce suit, civil suit or habeas corpus application to decide custody, and take the child outside the relevant area without court permission and with intent to deprive the court of authority over the child. The area is the counties of the judicial district for a district court or the county for a statutory county court. Return to that area within three days after the offense date is a defense under §25.03(c). Under §2.03, supporting evidence is needed for jury submission. Once submitted, reasonable doubt on that issue requires acquittal.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.03",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.03",
+        "subdivision": "(d),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-03-a-3",
+    "name": "Interference with child custody: outside the United States",
+    "category": "felony",
+    "officialTitle": "INTERFERENCE WITH CHILD CUSTODY.",
+    "code": "25.03(a)(3)",
+    "citation": "Tex. Penal Code §25.03(a)(3); §25.03(d)",
+    "conduct": "The allegation concerns taking or keeping a child under 18 outside the United States without the permission of a person entitled to possession or access, intending to deprive that person of possession or access. Section 25.03(c-2) excludes a person entitled to possession or access who was fleeing family violence or attempted family violence against that person or the child at the time. Family Code §71.004 covers qualifying family or household acts or threats, specified child abuse and dating violence. Section 25.03(c-1) separately provides affirmative defenses for acting under a valid possession or access order, or for retention solely beyond the person’s control despite violation of such an order, with prompt notice or reasonable attempts to notify the other entitled person of the circumstances. Under §2.04, jury submission requires supporting evidence and the defense must be proved by a preponderance of the evidence. If the same conduct also constitutes kidnapping under §20.03, only §20.03 may be prosecuted under §25.03(e). That priority applies from September 1, 2023 unless any element occurred earlier. The international provision dates from September 1, 2011.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.03",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.03",
+        "subdivision": "(d),(c-1),(c-2),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "71.004",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "71.0021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "71.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "71.005",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "71.006",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": "(1)(C),(E),(G)-(K),(M)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-03-b",
+    "name": "Interference with child custody: noncustodial parent",
+    "category": "felony",
+    "officialTitle": "INTERFERENCE WITH CHILD CUSTODY.",
+    "code": "25.03(b)",
+    "citation": "Tex. Penal Code §25.03(b); §25.03(d)",
+    "conduct": "A noncustodial parent allegedly knowingly enticed or persuaded a child under 18 to leave the custody of the custodial parent, guardian or someone acting in their place, intending to interfere with lawful custody. The three-day return defense in §25.03(c) is limited to §25.03(a)(2).",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.03",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.03",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-031-a",
+    "name": "Agreement to abduct from custody for compensation",
+    "category": "felony",
+    "officialTitle": "AGREEMENT TO ABDUCT FROM CUSTODY.",
+    "code": "25.031(a)",
+    "citation": "Tex. Penal Code §25.031(a); §25.031(b)",
+    "conduct": "The alleged agreement, in exchange for compensation or its promise, was to abduct a child under 18 by force, threat of force, misrepresentation, stealth or unlawful entry. The person must know that the child is in the care and control of someone with custody or physical possession under a court order, including a temporary order, or of someone acting with that order holder’s consent. The statute addresses the agreement itself. The current wording applies from September 1, 2007 unless any element occurred earlier.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.031",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.031",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-04-ordinary",
+    "name": "Enticing a child: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "ENTICING A CHILD.",
+    "code": "25.04(a)",
+    "citation": "Tex. Penal Code §25.04(a); §25.04(b)",
+    "conduct": "The person allegedly knowingly enticed, persuaded or took a child under 18 from the custody of a parent, guardian or someone acting in their place, intending to interfere with lawful custody. This grade applies without the trial showing of intent to commit a felony against the child. The statute does not limit the actor to a noncustodial parent.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.04",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.04",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-04-felony-intent",
+    "name": "Enticing a child: intent to commit a felony against the child",
+    "category": "felony",
+    "officialTitle": "ENTICING A CHILD.",
+    "code": "25.04(a)",
+    "citation": "Tex. Penal Code §25.04(a); §25.04(b)",
+    "conduct": "The person allegedly knowingly enticed, persuaded or took a child under 18 from the custody of a parent, guardian or someone acting in their place, intending to interfere with lawful custody. The higher grade requires a showing at trial that the person intended to commit a felony against the child.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), a qualifying prior final felony can bring the second-degree range of two to twenty years and a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies with the second offense committed after the first conviction became final can mean life or 25 to 99 years.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.04",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.04",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-05-under-18",
+    "name": "Criminal nonsupport: child under 18",
+    "category": "felony",
+    "officialTitle": "CRIMINAL NONSUPPORT.",
+    "code": "25.05(a)",
+    "citation": "Tex. Penal Code §25.05(a); §25.05(f)",
+    "conduct": "An individual allegedly intentionally or knowingly failed to provide support for their own child under 18. This alternative does not require a support order. The two grounds can overlap. Section 25.05(b) includes a child born outside marriage when the person acknowledged paternity or it was established in a civil suit under the Family Code or another state’s law. Under §25.05(c), uncorroborated testimony of a party to the offense can support conviction. Inability to provide support is an affirmative defense. Under §2.04, jury submission requires supporting evidence and the defense must be proved by a preponderance of the evidence. The pending prosecution does not prevent a Family Code support order.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.05",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.05",
+        "subdivision": "(f),(b)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "151.001",
+        "subdivision": "(a)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-05-ordered",
+    "name": "Criminal nonsupport: court-ordered support",
+    "category": "felony",
+    "officialTitle": "CRIMINAL NONSUPPORT.",
+    "code": "25.05(a)",
+    "citation": "Tex. Penal Code §25.05(a); §25.05(f)",
+    "conduct": "An individual allegedly intentionally or knowingly failed to provide support for their own child covered by a court order requiring that individual to provide support. This alternative has no express under-18 limit. The terms and duration of the order matter. The two grounds can overlap. Section 25.05(b) includes a child born outside marriage when the person acknowledged paternity or it was established in a civil suit under the Family Code or another state’s law. Under §25.05(c), uncorroborated testimony of a party to the offense can support conviction. Inability to provide support is an affirmative defense. Under §2.04, jury submission requires supporting evidence and the defense must be proved by a preponderance of the evidence. The pending prosecution does not prevent a Family Code support order.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.05",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.05",
+        "subdivision": "(f),(b)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "151.001",
+        "subdivision": "(a)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "154.001",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "154.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "154.302",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(23),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]
