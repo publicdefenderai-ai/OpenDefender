@@ -343,6 +343,20 @@ describe('DELETE /api/session/:sessionId: explicit guidance deletion', () => {
       .expect(404);
   });
 
+  it('clears every owned case even with a specific ID and leaves the other browser untouched', async () => {
+    const browser = request.agent(testApp);
+    const other = request.agent(testApp);
+    const create = async (agent: typeof browser) =>
+      (await agent.post('/api/legal-guidance/rules').send(VALID_CASE_BODY).expect(200)).body.sessionId;
+    const first = await create(browser);
+    const second = await create(browser);
+    const foreign = await create(other);
+    await browser.post('/api/session/clear').send({ sessionId: first }).expect(200);
+    expect(caseStore[first]).toBeUndefined();
+    expect(caseStore[second]).toBeUndefined();
+    await other.get('/api/legal-guidance/' + foreign).expect(200);
+  });
+
   it('clears the owned record through the Clear Session route', async () => {
     const agent = request.agent(testApp);
     const postRes = await agent

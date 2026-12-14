@@ -3103,12 +3103,12 @@ export default {
     },
     "clearSession": {
       "title": "清除会话数据",
-      "message": "这将立即从 OpenDefender 内存中删除您已完成的案件指导记录及其相关的 AI 缓存。隐私政策所述的提供商及运营保留记录不受影响。",
+      "message": "这将从 OpenDefender 内存中清除此浏览器会话中的所有案件指引，清除已打开标签页中的聊天记录和已保存的回答，停止正在生成的指引，并请求取消文档批处理任务。隐私政策中所述的服务提供商和运营数据保留规定不变。",
       "confirm": "清除会话",
       "clearing": "正在清除…",
       "cancel": "取消",
       "successTitle": "会话已清除",
-      "successMessage": "当前可访问的案件记录已从 OpenDefender 内存中清除。",
+      "successMessage": "已清除此浏览器会话中的案件指引。",
       "errorTitle": "错误",
       "errorMessage": "已清除此标签页中用于恢复的回答。无法确认服务器是否已删除数据。请在联网后重试。"
     },

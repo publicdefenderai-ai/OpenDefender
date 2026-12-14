@@ -249,6 +249,31 @@ async function openTimedOutRecovery(page: Page) {
   await expect(page.getByTestId('button-use-rules-guidance')).toBeVisible();
 }
 
+test('an early recovery timer re-arms after the wall clock moves back', async ({ page }) => {
+  await openTimedOutRecovery(page);
+  await page.clock.setSystemTime(new Date(await page.evaluate(() => Date.now() - 30_000)));
+  await page.clock.fastForward(61_000);
+  await expect(page.getByTestId('button-use-rules-guidance')).toBeVisible();
+  await page.clock.fastForward(31_000);
+  await expect(page.getByTestId('button-use-rules-guidance')).toHaveCount(0);
+  await expect(page.getByTestId('button-start-guidance')).toBeVisible();
+});
+
+test('confirmed clear removes another open tab’s saved recovery, opening the dialog alone does not', async ({ page, context }) => {
+  await setup(page);
+  const peer = await context.newPage();
+  await openTimedOutRecovery(peer);
+  await page.goto('/chat?flow=case-roadmap');
+  await page.getByTestId('button-choose-rules').click();
+  await page.getByTestId('button-open-clear-session').click();
+  await expect(page.getByText(/resets chat and saved answers in open tabs/)).toBeVisible();
+  await expect(peer.getByTestId('button-use-rules-guidance')).toBeVisible();
+  await page.getByTestId('button-confirm-clear-session').click();
+  await expect(peer.getByTestId('button-start-guidance')).toBeVisible();
+  expect(await peer.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+  await peer.close();
+});
+
 for (const succeeds of [true, false]) {
   test('retry started before expiry ' + (succeeds ? 'delivers a late result' : 'cannot restore expired answers on failure'), async ({ page }) => {
     await openTimedOutRecovery(page);

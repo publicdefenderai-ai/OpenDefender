@@ -1,6 +1,6 @@
 import {
   GUIDANCE_RECOVERY_STORAGE_KEY, RECOVERY_TTL_MS, clearStoredGuidanceRecovery,
-  readStoredGuidanceRecovery, scheduleRecoveryExpiry, type StoredGuidanceRecovery,
+  notifyOtherTabsOfClear, publicSessionCleared, readStoredGuidanceRecovery, scheduleRecoveryExpiry, type StoredGuidanceRecovery,
 } from '@/lib/guidance-recovery-storage';
 import { BrandShieldIcon } from "@/components/brand-logo";
 import { useState, useEffect, useCallback, useRef } from "react";
@@ -574,11 +574,16 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   useEffect(() => {
     const deadline = recoveryDeadline.current;
     if (deadline === undefined || isStreaming || expireRecovery()) return;
+    let timer: number | undefined;
     const expireIdleRecovery = () => {
-      // A submission may have started before React removes the old listeners.
-      if (!guidanceAttemptInFlightRef.current) expireRecovery();
+      window.clearTimeout(timer);
+      // Never re-arm a successful retry's stale timer or interrupt an accepted request.
+      if (guidanceAttemptInFlightRef.current || recoveryDeadline.current !== deadline) return;
+      if (!expireRecovery()) {
+        timer = window.setTimeout(expireIdleRecovery, Math.max(0, deadline - Date.now()));
+      }
     };
-    const timer = window.setTimeout(expireIdleRecovery, deadline - Date.now());
+    expireIdleRecovery();
     window.addEventListener('pageshow', expireIdleRecovery);
     document.addEventListener('visibilitychange', expireIdleRecovery);
     return () => {
@@ -783,8 +788,6 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     try {
       if (guidanceResult?.sessionId) {
         await deleteGuidance.mutateAsync(guidanceResult.sessionId);
-      } else {
-        await legalDataApi.clearSession();
       }
       setGuidanceResult(null);
       setRetryCaptchaAttempt((attempt) => attempt + 1);
@@ -821,15 +824,17 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     setIsClearingSession(true);
     clearLocalAnswers();
     try {
-      // Pass the completed guidance ID when one is available. The server also
-      // resolves records owned by this browser session when the screener is
-      // still open and there is no local result yet.
-      await legalDataApi.clearSession(guidanceResult?.sessionId);
+      notifyOtherTabsOfClear();
+      // Explicit clear covers every case owned by the browser, even if this
+      // tab was looking at an old link that no longer belongs to it.
+      await legalDataApi.clearSession();
       setGuidanceResult(null);
       setShowQAFlow(false);
       setHasExported(false);
       setShowClearConfirm(false);
       onExit?.();
+      // Resetting chat closes this dialog. Leave it open for retry if offline.
+      window.dispatchEvent(new Event(publicSessionCleared));
       // Show success toast
       toast({
         title: t('case.clearSession.successTitle'),

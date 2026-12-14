@@ -1116,6 +1116,8 @@ async function callClaudeWithRetry(
       // Use a bounded request even if the browser remains connected.
       const timeoutMs = 150000; // 150 seconds - slightly longer than SDK timeout for complex legal guidance
       signal?.throwIfAborted();
+      const timeout = AbortSignal.timeout(timeoutMs);
+      const requestSignal = signal ? AbortSignal.any([signal, timeout]) : timeout;
       const apiCallPromise = anthropic.messages.create({
         model: CLAUDE_MODEL,
         max_tokens: 6000,
@@ -1133,9 +1135,15 @@ async function callClaudeWithRetry(
             content: userPrompt,
           },
         ],
-      }, { signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(timeoutMs)]) : AbortSignal.timeout(timeoutMs) });
+      }, { signal: requestSignal });
 
-      const message = await apiCallPromise;
+      const message = await apiCallPromise.catch(error => {
+        // The SDK wraps abort causes. Only the deadline gets timeout handling.
+        if (timeout.aborted && requestSignal.reason === timeout.reason) {
+          throw new Error('AI service request timed out');
+        }
+        throw error;
+      });
 
       devLog('claude', `API responded in ${Date.now() - startTime}ms`);
       devLog('claude', 'Response usage', message.usage);
