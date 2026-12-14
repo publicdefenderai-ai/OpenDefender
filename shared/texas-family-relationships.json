@@ -76,12 +76,6 @@
         "supportRole": "grading"
       },
       {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
-        "supportRole": "grading"
-      },
-      {
         "code": "PE",
         "section": "12.34",
         "subdivision": null,
@@ -223,12 +217,6 @@
         "code": "FA",
         "section": "6.202",
         "subdivision": "(a)-(c)",
-        "supportRole": "grading"
-      },
-      {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
         "supportRole": "grading"
       },
       {
@@ -376,12 +364,6 @@
         "supportRole": "grading"
       },
       {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
-        "supportRole": "grading"
-      },
-      {
         "code": "PE",
         "section": "12.32",
         "subdivision": null,
@@ -511,12 +493,6 @@
         "code": "FA",
         "section": "6.202",
         "subdivision": "(a)-(c)",
-        "supportRole": "grading"
-      },
-      {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
         "supportRole": "grading"
       },
       {
@@ -658,12 +634,6 @@
         "supportRole": "grading"
       },
       {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
-        "supportRole": "grading"
-      },
-      {
         "code": "PE",
         "section": "12.33",
         "subdivision": null,
@@ -802,12 +772,6 @@
         "supportRole": "grading"
       },
       {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
-        "supportRole": "grading"
-      },
-      {
         "code": "PE",
         "section": "12.32",
         "subdivision": null,
@@ -931,12 +895,6 @@
         "code": "FA",
         "section": "6.202",
         "subdivision": "(a)-(c)",
-        "supportRole": "grading"
-      },
-      {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
         "supportRole": "grading"
       },
       {
@@ -1072,12 +1030,6 @@
         "supportRole": "grading"
       },
       {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
-        "supportRole": "grading"
-      },
-      {
         "code": "PE",
         "section": "12.33",
         "subdivision": null,
@@ -1210,12 +1162,6 @@
         "supportRole": "grading"
       },
       {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
-        "supportRole": "grading"
-      },
-      {
         "code": "PE",
         "section": "12.32",
         "subdivision": null,
@@ -1333,12 +1279,6 @@
         "code": "FA",
         "section": "6.202",
         "subdivision": "(a)-(c)",
-        "supportRole": "grading"
-      },
-      {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
         "supportRole": "grading"
       },
       {
@@ -1468,12 +1408,6 @@
         "supportRole": "grading"
       },
       {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
-        "supportRole": "grading"
-      },
-      {
         "code": "PE",
         "section": "12.33",
         "subdivision": null,
@@ -1597,12 +1531,6 @@
         "code": "FA",
         "section": "6.202",
         "subdivision": "(a)-(c)",
-        "supportRole": "grading"
-      },
-      {
-        "code": "CR",
-        "section": "62.001",
-        "subdivision": "(5)",
         "supportRole": "grading"
       },
       {

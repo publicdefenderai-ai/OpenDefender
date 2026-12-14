@@ -17,8 +17,8 @@ const manifest=loadTexasAuthorityManifest();
 const family=(sec:string)=>rows.filter(r=>r.references[0].section===sec);
 const docs=evidence as Record<string,(typeof evidence)['PE:25.01']>;
 
-it('replays all 356 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
-  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(356);
+it('replays all 344 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
+  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(344);
   const bound=new Set<string>();
   for(const row of rows){
     const charge=getChargeById(row.id)!;
@@ -50,8 +50,8 @@ it('preserves all 1297 prior manifest records, ninety holds and exact seed total
   expect(manifest.catalogRecords).toHaveLength(1315);
   expect(seed.selectableChargeIds).toHaveLength(1225);
   expect(seed.sources).toHaveLength(537);
-  expect(seed.snapshots).toHaveLength(16382);
-  expect(seed.links).toHaveLength(16382);
+  expect(seed.snapshots).toHaveLength(16370);
+  expect(seed.links).toHaveLength(16370);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 
@@ -83,6 +83,7 @@ it('keeps four bigamy theories separate at each of the three age grades',()=>{
     expect(group[1].conduct).toContain('was 17 at the time');
     expect(group[2].conduct).toContain('was 16 or younger');
     for(const row of group){
+      expect(row.references.some(ref=>ref.code==='CR' && ref.section.startsWith('62.')),row.id).toBe(false);
       expect(row.conduct.includes('reasonable doubt')).toBe(party===1);
       expect(row.conduct.includes('knew someone')).toBe(party===2);
       expect(row.conduct.includes('intent to be married by either party')).toBe(theory==='B');
@@ -124,6 +125,16 @@ it('pins enrolled act spans and transition rules for 2005, 2009 and 2011',()=>{
     expect(parts[0]).toContain(i===1?'25.02':'25.01');
     if(i===0)expect(parts[1]).toContain('25.02');
     if(i===1)expect(parts[0]).toContain('(a)(1) [(a)(6)]');
+  }
+});
+
+it('requires a reviewed identity even when a subdivision has just one current grade',()=>{
+  for(const r of family('25.02')){
+    const saved={name:r.name,code:r.code,classification:r.category};
+    expect(resolveGuidanceCharge(saved,'TX')).toBeUndefined();
+    expect(resolveGuidanceCharge(saved)).toBeUndefined();
+    expect(resolveGuidanceCharge({...saved,code:'25.02'},'TX')).toBeUndefined();
+    expect(resolveGuidanceCharge({...saved,id:r.id},'TX')?.id).toBe(r.id);
   }
 });
 

@@ -13,6 +13,8 @@ The [catalog entries](../shared/texas-family-relationships.json) use the current
 
 For each bigamy theory, the default is third degree. The other person's age at the offense controls the two alternatives, second degree at 17 and first degree at 16 or younger. The §25.01(c) defense is specific to (a)(1). The jury submission rule is in §2.03. The [Family Code](https://tcss.legis.texas.gov/resources/FA/htm/FA.1.htm) supplies marriage presumptions. Section 2.401 restricts informal marriage and uses a different test from §25.01(b). Section 6.202 includes later validation and a putative spouse exception. No civil status or validity finding follows from choosing a charge.
 
+The Chapter 62 references apply only to the six §25.02 choices. None of the twelve §25.01 entries uses them. A saved answer without a reviewed ID requires reselection even when a §25.02 subdivision has a single current entry. The subdivision alone cannot establish which grading rule applied across the 2009 change described below.
+
 Both forms of conduct in §25.02(b) are included in each relationship choice. [Code of Criminal Procedure Chapter 62](https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm) separates reportability, the duty to register and duration. Section 25.02 appears on the prior-conviction side of §12.42(c)(2)(B)(ii). That listing alone cannot impose §12.42(c)(2) on a current §25.02 count.
 
 ## Evidence and application limits
@@ -29,7 +31,7 @@ Earlier versions, disputed marriage facts, case-specific applications and indivi
 
 ## Offline verification
 
-All 1,297 earlier manifest records remain in order, including 90 holds. The 18 additions have 356 bindings. The resulting offline totals are 1,315 records, 1,225 selectable candidates, 537 sources and 16,382 bindings. No production availability, import, receipt or activation follows from these counts.
+All 1,297 earlier manifest records remain in order, including 90 holds. The 18 additions have 344 bindings. The resulting offline totals are 1,315 records, 1,225 selectable candidates, 537 sources and 16,370 bindings. No production availability, import, receipt or activation follows from these counts.
 
 ```sh
 node --import tsx scripts/data-review/texas-verification/replay-assault-intoxication.ts family-relationships

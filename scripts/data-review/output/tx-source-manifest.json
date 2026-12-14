@@ -660883,46 +660883,6 @@
           }
         },
         {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-own-marriage-ordinary",
-            "catalogLabel": "Bigamy: own existing marriage, marriage or purported marriage, ordinary grade",
-            "catalogCode": "25.01(a)(1)(A)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
           "sourceKey": "tx:PE:12.34",
           "lawId": "PE",
           "section": "12.34",
@@ -661811,46 +661771,6 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "07f53eeba420172c1ef634838f668893854a0f2bcdb958c2eb089587870e6dda",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-own-marriage-17",
-            "catalogLabel": "Bigamy: own existing marriage, marriage or purported marriage, other person age 17",
-            "catalogCode": "25.01(a)(1)(A)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
             "manifestImportedAt": "2026-12-14T17:58:14.480Z"
           }
         },
@@ -662747,46 +662667,6 @@
           }
         },
         {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-own-marriage-16-or-younger",
-            "catalogLabel": "Bigamy: own existing marriage, marriage or purported marriage, other person age 16 or younger",
-            "catalogCode": "25.01(a)(1)(A)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
           "sourceKey": "tx:PE:12.32",
           "lawId": "PE",
           "section": "12.32",
@@ -663595,46 +663475,6 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "07f53eeba420172c1ef634838f668893854a0f2bcdb958c2eb089587870e6dda",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-own-living-ordinary",
-            "catalogLabel": "Bigamy: own existing marriage, living together, ordinary grade",
-            "catalogCode": "25.01(a)(1)(B)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
             "manifestImportedAt": "2026-12-14T17:58:14.480Z"
           }
         },
@@ -664491,46 +664331,6 @@
           }
         },
         {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-own-living-17",
-            "catalogLabel": "Bigamy: own existing marriage, living together, other person age 17",
-            "catalogCode": "25.01(a)(1)(B)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
           "sourceKey": "tx:PE:12.33",
           "lawId": "PE",
           "section": "12.33",
@@ -665383,46 +665183,6 @@
           }
         },
         {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-own-living-16-or-younger",
-            "catalogLabel": "Bigamy: own existing marriage, living together, other person age 16 or younger",
-            "catalogCode": "25.01(a)(1)(B)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
           "sourceKey": "tx:PE:12.32",
           "lawId": "PE",
           "section": "12.32",
@@ -666191,46 +665951,6 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "07f53eeba420172c1ef634838f668893854a0f2bcdb958c2eb089587870e6dda",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-other-marriage-ordinary",
-            "catalogLabel": "Bigamy: other person’s existing marriage, marriage or purported marriage, ordinary grade",
-            "catalogCode": "25.01(a)(2)(A)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
             "manifestImportedAt": "2026-12-14T17:58:14.480Z"
           }
         },
@@ -667047,46 +666767,6 @@
           }
         },
         {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-other-marriage-17",
-            "catalogLabel": "Bigamy: other person’s existing marriage, marriage or purported marriage, other person age 17",
-            "catalogCode": "25.01(a)(2)(A)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
           "sourceKey": "tx:PE:12.33",
           "lawId": "PE",
           "section": "12.33",
@@ -667899,46 +667579,6 @@
           }
         },
         {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-other-marriage-16-or-younger",
-            "catalogLabel": "Bigamy: other person’s existing marriage, marriage or purported marriage, other person age 16 or younger",
-            "catalogCode": "25.01(a)(2)(A)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
           "sourceKey": "tx:PE:12.32",
           "lawId": "PE",
           "section": "12.32",
@@ -668667,46 +668307,6 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "07f53eeba420172c1ef634838f668893854a0f2bcdb958c2eb089587870e6dda",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-other-living-ordinary",
-            "catalogLabel": "Bigamy: other person’s existing marriage, living together, ordinary grade",
-            "catalogCode": "25.01(a)(2)(B)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
             "manifestImportedAt": "2026-12-14T17:58:14.480Z"
           }
         },
@@ -669483,46 +669083,6 @@
           }
         },
         {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-other-living-17",
-            "catalogLabel": "Bigamy: other person’s existing marriage, living together, other person age 17",
-            "catalogCode": "25.01(a)(2)(B)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
           "sourceKey": "tx:PE:12.33",
           "lawId": "PE",
           "section": "12.33",
@@ -670291,46 +669851,6 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "07f53eeba420172c1ef634838f668893854a0f2bcdb958c2eb089587870e6dda",
-            "manifestImportedAt": "2026-12-14T17:58:14.480Z"
-          }
-        },
-        {
-          "sourceKey": "tx:CR:62.001",
-          "lawId": "CR",
-          "section": "62.001",
-          "citation": "Tex. Code Crim. Proc. art. 62.001",
-          "officialTitle": "DEFINITIONS.",
-          "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
-          "contentRef": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
-          "contentHash": "c303d088fcd9a5a55d5525884d8cf3e4946e41a3e3ac407f1e69e10d5cd68af1",
-          "hashBasis": "source_content",
-          "retrievedAt": "2026-11-19T21:54:18.758Z",
-          "effectiveDateStart": "September 1, 2025",
-          "effectiveDateEnd": null,
-          "supportRole": "grading",
-          "subdivision": "(5)",
-          "metadata": {
-            "chargeId": "tx-pc-25-01-other-living-16-or-younger",
-            "catalogLabel": "Bigamy: other person’s existing marriage, living together, other person age 16 or younger",
-            "catalogCode": "25.01(a)(2)(B)",
-            "catalogClassification": "felony",
-            "elements": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "grading": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "penalty": {
-              "basis": "verbatim_official_text",
-              "source": "tcss_html"
-            },
-            "currentnessEvidence": {
-              "effectiveDateStart": "September 1, 2025"
-            },
-            "attorneyReview": "pending",
-            "fingerprint": "1b3992cc41e6569c429cb3fd900cd871307ded73a5ec88bc807a58ef91e49c32",
             "manifestImportedAt": "2026-12-14T17:58:14.480Z"
           }
         },
