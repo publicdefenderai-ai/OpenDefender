@@ -29,3 +29,29 @@ Continuous trafficking remains tied to §20A.03(a) and qualifying §20A.02 condu
 Run node --import tsx scripts/data-review/texas-trafficking/review.mjs --check and the Texas trafficking enactment tests. Seven HTML responses are retained as compressed bytes with SHA-256 fingerprints and file completion times. The existing HB 1778 raw fingerprint and all three prior Chapter 20A texts were rechecked. The disabled monitor retains research associations without runtime IDs.
 
 Remaining work includes the combined reach of the grading and location amendments, judicial treatment, predicate and consequence dependencies, historical application, language and product checks. No forecast reduction is taken for this intermediate comparison. Preparation began December 13, 2026 Pacific.
+## Application crosswalk
+
+Run `node --import tsx scripts/data-review/texas-trafficking/application.mjs --check` from the repository root. This replays the comparison, verifies 24 distinct reused provisions against the compact Texas manifest and rebuilds [the offline crosswalk](../scripts/data-review/texas-trafficking/applications.json). Its amendment fragments index the underlined and struck portions of the enrolled text. The complete markup, transitions and votes remain in the comparison. A blank grading/location change list for HB 2761 reflects that its targets are §20A.02(e) and §20A.03(f).
+
+| Direct subdivision | Conduct reference | Ch. 788 (b), before (b-1) | Chs. 806 and 250 (b), before (b-1) |
+| --- | --- | --- | --- |
+| (a)(1) | Forced labor or services, intent | Second unless (b)(2), (3) or (4)(A) through (D) | First |
+| (a)(2) | Venture benefit via (1) | Same conditional rule as (1) | First |
+| (a)(3) | Force, fraud or coercion, six predicate paragraphs | Same conditional rule as (1) | First |
+| (a)(4) | Venture benefit or sexual conduct via (3) | Same conditional rule as (1) | First |
+| (a)(5) | Child or disabled individual, forced labor or services, intent | First under (b)(1) | First |
+| (a)(6) | Venture benefit via (5) | First under (b)(1) | First |
+| (a)(7) | Child or disabled individual, any means, fourteen predicate paragraphs | First under (b)(1) | First |
+| (a)(8) | Venture benefit or sexual conduct via (7) | First under (b)(1) | First |
+
+Each entry retains the knowing lead-in and the full conduct clause. The table compares printed versions only. Under the tiered text the six additional conditions each yield first degree. The (b)(4)(C) and (D) recruitment provisions expressly refer to (b-1). Ordinary ranges for individuals under §§12.32 and 12.33 are kept separate from the special range in each (b-1) text. The crosswalk retains both of these location tests for each row.
+
+- Chapter 788 uses commission of the offense in the specified location. Its (b-1)(1)(H) premises condition is distinct from recruiting a confined person under (b)(4)(D).
+- Chapters 806 and 250 use commission of any part. Under (1)(A) this text includes school bus stops and other designated student pick-up or drop-off zones. The vehicle condition in (3) is separate from the 1,000-foot clauses in (1) and (2).
+- Both versions preserve distinct (2)(A) and (B) event conditions. The premises reference is Health and Safety Code §481.134(a)(4). School uses §20A.01(2-b), and higher education uses Education Code §61.003(8) and (15).
+
+For continuous trafficking, the conduct links preserve the eight predicate paths. The row uses §20A.03(e) independently. Changed predicates and definitions flag continuous review conservatively, without carrying over the underlying direct offense's grade or location conditions.
+
+[Young v. State, Nos. 0314-99 and 0319-99](https://www.txcourts.gov/All_Archived_Documents/ccaInformation/opinions/031499a.htm) applies §311.025(b) to two amendments of a different provision, Health and Safety Code §481.134. Its published construction method is retained separately from the statutory premises definition. The opinion supplies no Chapter 20A holding. The court capture is pinned to its original HTML bytes.
+
+No controlling resolution of these specific 2025 amendments is established here. All applications stay held, including the four with matching default grades. The earlier-law transitions, combined scope, predicate and consequence review, language and product checks remain open. The monitoring schedule stays disabled.

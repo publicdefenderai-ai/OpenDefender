@@ -11,6 +11,7 @@ const safeHosts = new Set(['www.nysenate.gov','legislation.nysenate.gov','www.ny
   'nyassembly.gov','legistar.council.nyc.gov','www.nyc.gov','regs.health.ny.gov','www.tompkinscountyny.gov','healthweb-back.health.ny.gov','www.op.nysed.gov','www.nysed.gov','dos.ny.gov']);
 export function allowedUrl(value) {
   const url = new URL(value);
+  if(url.href==='https://www.txcourts.gov/All_Archived_Documents/ccaInformation/opinions/031499a.htm') return url.href;
   if (url.protocol !== 'https:' || !safeHosts.has(url.hostname) || url.username || url.password || url.port) throw new CollectionError('unapproved_source_host');
   url.hash='';return url.href;
 }

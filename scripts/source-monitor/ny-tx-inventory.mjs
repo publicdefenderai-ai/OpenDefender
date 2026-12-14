@@ -132,6 +132,22 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
       artifacts:reused?[comparisonPath]:[comparisonPath,enactmentPath],// Keep exact amendment targets alongside the conduct and continuous rows to review.
       dependents:affected([...act.provisions.map(p=>p.target),...familyScopes])});
   }
+  // Reused predicates and definitions must still point to their pinned manifest
+  // versions. Continuous conduct can depend on any of the eight routes.
+  const applicationPath='scripts/data-review/texas-trafficking/applications.json';
+  const application=read(applicationPath);
+  const associations=scopes=>affected(scopes).map(r=>({...r,packet:'texas-trafficking-application'}));
+  const statutesByKey=new Map(items.filter(i=>i.kind==='tx-statute').map(i=>[i.id,i]));
+  for(const [id,ref] of Object.entries(application.dependencies)){
+    const statute=statutesByKey.get(id);
+    if(!statute || statute.url!==ref.url || !statute.versions.some(v=>v.sha256===ref.sha256))
+      throw Error('Trafficking application source mismatch '+id);
+    const scopes=application.rows.filter(r=>r.dependencies.includes(id)).map(r=>r.subdivision);
+    items.push({...statute,artifacts:[applicationPath],dependents:associations([...scopes,...continuousScopes])});
+  }
+  const method=application.judicialMethod;
+  items.push({id:'TX:document:'+method.url,state:'TX',kind:'document',url:method.url,
+    rawHashes:[method.sha256],artifacts:[applicationPath],dependents:associations(familyScopes)});
   // Enrolled Acts are retained separately from section manifests. Monitor their complete
   // bytes, and conservatively associate the corresponding family without guessing applicability.
   for (const file of fs.readdirSync(path.join(root,'scripts/data-review/output')).filter(n => /^texas-.*-enactments\.json$/.test(n))) {
