@@ -623,7 +623,8 @@ function YourChargesSection({
       : resolveGuidanceCharge(classification, jurisdiction);
     const verifiedCitation = dbCharge ? getVerifiedCitation(dbCharge) : null;
     const isCalifornia = jurisdiction?.toUpperCase() === 'CA';
-    const explanation = (isCalifornia || authorityUnavailable) && !dbCharge
+    const isNewYork = normalizedJurisdiction === 'NY' || normalizedJurisdiction === 'NEW YORK';
+    const explanation = (isCalifornia || isNewYork || authorityUnavailable) && !dbCharge
       ? undefined
       : getChargeExplanation(
           dbCharge?.name ?? classification.name,

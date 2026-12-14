@@ -68,7 +68,7 @@ import { OHIO_HAZING_AND_PROTECTION_EXPLANATIONS } from "./ohio-hazing-and-prote
 import { OHIO_PATIENT_CARE_BATCH } from "./ohio-patient-care";
 import { OHIO_REVIEWED_BATCH, OHIO_UNTRANSLATED_CORRECTION_IDS } from "./ohio-reviewed-batch";
 import { FLORIDA_REVIEWED_BATCH } from "./florida-reviewed-batch";
-import { getChargeById } from "./criminal-charges";
+import { getChargeById, getVerifiedCitation } from "./criminal-charges";
 
 export interface LegalTermExplanation {
   term: string;
@@ -3792,6 +3792,24 @@ function normalizeJurisdictionCode(jurisdiction: string): string {
   return mapped.toLowerCase();
 }
 
+// A name pattern can match a different NY offense or degree. A legacy
+// explanation is usable for a specific choice only when its existing NY
+// references support that choice. Never manufacture a citation from the code.
+function matchesNewYorkReference(reference: string, verified: string): boolean {
+  // Match the full law and provision, including any subdivision. A
+  // parenthetical description separated by a space is a display label.
+  const [law, provision, ...extra] = verified.split(' § ');
+  if (!law || !provision || extra.length) return false;
+  const single = law + ' § ';
+  const plural = law + ' §§ ';
+  // Strip descriptive words only. A spaced subdivision such as " (1)"
+  // or " (b)" cannot turn a narrower citation into a section match.
+  const normalized = reference.replace(/ \([A-Za-z]{2,}[^()§]*\)/g, '');
+  if (normalized.startsWith(single)) return normalized.slice(single.length) === provision;
+  return normalized.startsWith(plural) &&
+    normalized.slice(plural.length).split(/,\s*/).includes(provision);
+}
+
 export interface ChargeExplanationWithJurisdiction extends ChargeExplanation {
   jurisdictionDetail?: JurisdictionChargeDetail;
   /** True when a jurisdiction was selected but this charge has no verified
@@ -3928,6 +3946,15 @@ export function getChargeExplanation(
           ...(jurisdictionDetail ? { jurisdictionDetail } : {}),
           jurisdictionDetailMissing: !jurisdictionDetail,
         };
+      }
+
+      if (legacyCharge?.jurisdiction === "NY") {
+        const verified = getVerifiedCitation(legacyCharge);
+        if (!verified) return null;
+        const detail = resolved.jurisdictionDetail;
+        const nySources = (resolved.sources ?? []).filter(source => source.jurisdiction === "NY");
+        if ((detail && !matchesNewYorkReference(detail.citation, verified)) ||
+            nySources.some(source => !matchesNewYorkReference(source.citation, verified))) return null;
       }
 
        // Comparative state-law prose is useful on research surfaces, but it must

@@ -722,7 +722,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
 
       const resolvedCharge = resolveGuidanceCharge(charge, caseData.jurisdiction);
       const isCalifornia = caseData.jurisdiction?.toUpperCase() === 'CA';
-      const explanation = isCalifornia && !resolvedCharge
+      const isNewYork = ['NY', 'NEW YORK'].includes(caseData.jurisdiction?.trim().toUpperCase() ?? '');
+      const explanation = (isCalifornia || isNewYork) && !resolvedCharge
         ? undefined
         : getChargeExplanation(
             resolvedCharge?.name ?? charge.name,
