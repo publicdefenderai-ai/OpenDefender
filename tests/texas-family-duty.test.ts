@@ -4,10 +4,11 @@ import { expect, it } from 'vitest';
 import rows from '../shared/texas-family-duty.json';
 import evidence from '../scripts/data-review/output/texas-family-duty-evidence.json';
 import comparison from '../scripts/data-review/output/texas-family-duty-comparison.json';
-import {getChargeById,chargeCategories} from '../shared/criminal-charges';
+import {hasHeldTexasBaseline} from '../shared/texas-baseline-hold';
+import {criminalCharges,getChargeById,chargeCategories} from '../shared/criminal-charges';
 import {getChargeExplanation} from '../shared/charge-explanations';
 import {resolveGuidanceCharge} from '../shared/guidance-charge-resolution';
-import {buildTexasManifestRecord,buildTexasSourceDatabaseSeed} from '../server/data/texas-source-database-seed';
+import {texasReferencesForCharge,buildTexasManifestRecord,buildTexasSourceDatabaseSeed} from '../server/data/texas-source-database-seed';
 import {loadTexasAuthorityManifest} from '../server/data/texas-manifest-loader';
 import {expandTexasManifest} from '../server/data/texas-manifest-format';
 
@@ -45,7 +46,7 @@ it('replays all 169 bindings and refuses changed, omitted, reordered or substitu
 it('preserves all 1288 prior manifest records, ninety holds and exact seed totals',()=>{
   const m=expandTexasManifest(read('tx-source-manifest.json'));
   expect(sha(JSON.stringify(m.catalogRecords.slice(0,1288)))).toBe('4cb7e7b8b80b20f4cf7feb52c4a0117ebc47ce0ca7b303ad91c54e1323e11c38');
-  expect(m.catalogRecords.slice(1288).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
+  expect(m.catalogRecords.slice(1288,1297).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
   const seed=buildTexasSourceDatabaseSeed(manifest);
   expect(manifest.catalogRecords).toHaveLength(1297);
   expect(seed.selectableChargeIds).toHaveLength(1207);
@@ -78,6 +79,7 @@ it('separates custody branches, the return defense, international limits and pro
   expect(custody.map(r=>r.code)).toEqual(['25.03(a)(1)','25.03(a)(2)','25.03(a)(3)','25.03(b)']);
   expect(custody.map(r=>r.references[1].subdivision)).toEqual(['(d)','(d),(c)','(d),(c-1),(c-2),(e)','(d)']);
   expect(custody[0].conduct).toContain('temporary order');
+  expect(custody[0].conduct).toContain('September 1, 2007 unless any element occurred earlier');
   for(const term of ['pending','supporting evidence','three days','reasonable doubt','statutory county court']){
     expect(custody[1].name+custody[1].conduct).toContain(term);
   }
@@ -154,4 +156,34 @@ it('binds exact identities across the two filters and guidance, with English fal
       plainSummary:r.conduct,degreeContext:r.penalty,untranslated:lang!=='en',translationDraft:false
     });
   }
+});
+
+it('rebuilds the exact verified historical nonsupport mismatch without promoting it',()=>{
+  const id='tx-failure-to-pay-child-support';
+  const old=criminalCharges.find(c=>c.id===id)!;
+  const doc=docs['PE:25.05'];
+  const at=new Date(doc.retrievedAt);
+  const source={...doc,retrievedAt:at};
+  expect(texasReferencesForCharge(old)).toEqual([{code:'PE',section:'25.05',subdivision:null,supportRole:'offense'}]);
+  const retained=manifest.catalogRecords.find(r=>r.chargeId===id)!;
+  expect(retained).toMatchObject({canonicalTitle:'CRIMINAL NONSUPPORT.',apiStatus:'verified',disposition:'require_exact_reselection',provisions:[]});
+  expect(buildTexasManifestRecord(old,[source],at)).toEqual(retained);
+  for(const sources of [[],[{...source,text:source.text+' drift'}],[{...source,section:'25.06'}]]){
+    expect(buildTexasManifestRecord(old,sources,at)).toMatchObject({apiStatus:'api_error',disposition:'require_exact_reselection',provisions:[]});
+  }
+  expect(buildTexasManifestRecord({...old,name:doc.title},[source],at).disposition).toBe('require_exact_reselection');
+});
+
+it('disambiguates nonsupport text only with the matching reviewed choices',()=>{
+  const held=(ids:string[],charges='Criminal Nonsupport')=>hasHeldTexasBaseline({
+    caseData:{jurisdiction:'TX',charges},chargeClassifications:ids.map(id=>({id}))
+  });
+  for(const {id} of family('25.05')){
+    expect(held([id])).toBe(false);
+    expect(held([id],'tx-failure-to-pay-child-support')).toBe(true);
+    expect(held([id],'Criminal Nonsupport, Money Laundering')).toBe(true);
+    expect(held([id,'tx-failure-to-pay-child-support'])).toBe(true);
+  }
+  expect(held([])).toBe(true);
+  expect(held([rows[0].id])).toBe(true);
 });
