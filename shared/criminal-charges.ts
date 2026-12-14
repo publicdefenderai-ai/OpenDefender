@@ -94936,6 +94936,13 @@ for (const group of ["Property Crimes", "Theft Crimes"]) {
   const ids = texasReviewedRecords.filter(row => ["31.11", "31.20"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
 }
+// Family offenses use the public-order filters, including the former nonsupport group.
+for (const group of ["Public Order", "Public Order Crimes"]) {
+  const familyIds = texasReviewedRecords
+    .filter(row => ["25.03", "25.031", "25.04", "25.05"].includes(row.references[0].section))
+    .map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...familyIds])];
+}
 // Chapter 32 recruitment, real property fraud and disaster solicitation.
 for (const group of ["Fraud", "Fraud Crimes", "Property Crimes", "Theft & Property"]) {
   const ids = texasReviewedRecords.filter(row => {
