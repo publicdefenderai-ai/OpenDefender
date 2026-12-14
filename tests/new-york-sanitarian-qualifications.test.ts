@@ -30,7 +30,7 @@ describe('NY sanitarian title qualification evidence',()=>{
    const q=r.roleQualification;expect(q.identity).toMatchObject({id:r.candidateId,section:'120.05',subdivision:`(${r.scope})`});
    expect(q.statutoryEvidence[0].text.trimStart().startsWith(r.scope+'.')).toBe(true);
    expect(q.statutoryEvidence[1].text.replace(/\s+/g,' ')).toBe(r.roleLabel);
-   expect(q.regulatoryComparison).toMatchObject({status:'proposal_for_information_only',operativeEvidence:false,clearsHold:false});
+   expect(q.regulatoryComparison).toMatchObject({status:'agency_text_and_proposal_comparison_only',agencyStatus:'agency_hosted_unofficial_comparison_only',proposalStatus:'proposal_for_information_only',operativeEvidence:false,clearsHold:false});
    expect(q.publicationReady).toBe(false);expect(q.offenseChronology.effectiveDate).toBe('2016-11-01');
    if(r.scope==='3')expect(q.dutyAndIntent).toContain('intent to prevent');
    else expect(q.dutyAndIntent).toContain('intent to cause physical injury');
@@ -94,6 +94,9 @@ describe('NY sanitarian title qualification evidence',()=>{
  it('keeps agency-hosted text, displayed dates and proposed changes distinct for each statutory label',()=>{
   const {agency,records}=profileBuild();
   expect(agency.notice.text).toContain('not the official version');
+  expect(agency.notice).toMatchObject({observedOn:'2026-12-13',timeZone:'America/Los_Angeles',rawDocumentRetained:false,acquisitionChannel:'agency_hosted_unofficial_browser_transcription'});
+  expect(agency.observedOn).toBe(agency.notice.observedOn);
+  expect(agency.timeZone).toBe(agency.notice.timeZone);
   expect(agency).toMatchObject({operativeEvidence:false,rawDocumentRetained:false,clearsHold:false});
   expect(agency.sections.map((s:any)=>s.section)).toEqual(['11.0','11.110','11.111']);
   const [general,definitions,entry]=agency.sections;
@@ -113,6 +116,30 @@ describe('NY sanitarian title qualification evidence',()=>{
     agency.sections.flatMap((s:any)=>s.paragraphs.map(({citation,contentSha256}:any)=>({citation,contentSha256}))));
    expect(c.titleApplication).toContain(r.id.includes('-nyc-')?'no separate NYC definition':'state or local inspector');
   }
+ });
+ it.each([
+  [0,1,'Section 11.0 Purpose, scope and construction. (x) See (a) for details.'],
+  [1,2,'(c) This paragraph cross-references (b) only.'],
+  [2,1,'A public health sanitarian:\n\n(b) See (a) for details.'],
+  [2,2,'(b) ']
+ ] as const)('rejects misplaced or empty markers before the transcription hash at section index %i, paragraph %i',(index,num,text)=>{
+  const pages=JSON.parse(fs.readFileSync(directory+'part-11-browser.json','utf8'));
+  pages[index].paragraphs[num]=text;
+  expect(()=>compareAgencyText(pages)).toThrow('Unexpected Part 11 paragraph marker');
+ });
+ it('rejects incomplete lists before hashing even if all surviving labels match',()=>{
+  const pages=JSON.parse(fs.readFileSync(directory+'part-11-browser.json','utf8'));
+  pages[0].paragraphs.pop();
+  expect(()=>compareAgencyText(pages)).toThrow('Unexpected Part 11 section or paragraph count');
+ });
+ it.each([0,1,2])('checks each observation day and time zone against the notice at section index %i',(index)=>{
+  const pages=JSON.parse(fs.readFileSync(directory+'part-11-browser.json','utf8'));
+  const original=pages[index].observedOn;
+  pages[index].observedOn='2026-12-12';
+  expect(()=>compareAgencyText(pages)).toThrow('observation date or time zone');
+  pages[index].observedOn=original;
+  pages[index].timeZone='UTC';
+  expect(()=>compareAgencyText(pages)).toThrow('observation date or time zone');
  });
  it('rejects altered dates, replacement requirements and missing authority cautions',()=>{
   const pages=JSON.parse(fs.readFileSync(directory+'part-11-browser.json','utf8'));
@@ -145,10 +172,10 @@ describe('NY sanitarian title qualification evidence',()=>{
   expect(bindings[5].text).not.toMatch(/within two|11\.112/);
   for(const row of records){
    const c=row.qualification.regulatoryComparison;
-   expect(c).toMatchObject({sourceKey:source.sourceKey,operativeEvidence:false,clearsHold:false});
-   expect(c.sections.map((v:any)=>v.citation)).toEqual(['10 NYCRR 11.0','10 NYCRR 11.110(a)','10 NYCRR 11.111(a)','10 NYCRR 11.111(b)']);
-   expect(c.sections[0].roles).toEqual([]);
-   expect(c.sections.flatMap((v:any)=>v.roles)).toEqual(bindings.slice(2).map((b:any)=>b.role));
+   expect(c).toMatchObject({proposalSourceKey:source.sourceKey,proposalStatus:proposal.status,operativeEvidence:false,clearsHold:false});
+   expect(c.proposalSections.map((v:any)=>v.citation)).toEqual(['10 NYCRR 11.0','10 NYCRR 11.110(a)','10 NYCRR 11.111(a)','10 NYCRR 11.111(b)']);
+   expect(c.proposalSections[0].roles).toEqual([]);
+   expect(c.proposalSections.flatMap((v:any)=>v.roles)).toEqual(bindings.slice(2).map((b:any)=>b.role));
   }
  });
  it('rejects substituted proposal text and bytes and any claim of operative status',()=>{
@@ -179,12 +206,13 @@ describe('NY sanitarian title qualification evidence',()=>{
   expect(regulatory.map((h:any)=>h.id).sort()).toEqual([
    'ny-pen-120-05-3-public-health-sanitarian','ny-pen-120-05-3-nyc-public-health-sanitarian',
    'ny-pen-120-05-11-public-health-sanitarian','ny-pen-120-05-11-nyc-public-health-sanitarian'].sort());
+  for(const hold of regulatory)expect(hold.reason).toContain('Employment documents do not resolve this application.');
   for(const hold of regulatory)expect(hold).toMatchObject({section:'120.05',status:'operative_regulatory_application_hold',clearsHold:false,publicationReady:false,requiredAuthorities:['10 NYCRR 11.0','10 NYCRR 11.110','10 NYCRR 11.111']});
   const qualified=r.inventory.records.filter((row:any)=>row.researchQualifications?.some((q:any)=>q.kind==='sanitarian_title_qualification'));
   expect(qualified.map((row:any)=>row.id)).toEqual(rows().map((row:any)=>row.candidateId));
   for(const row of qualified){
    const q=row.researchQualifications.find((q:any)=>q.kind==='sanitarian_title_qualification');
-   expect(q.qualification.qualification.regulatoryComparison).toMatchObject({status:'proposal_for_information_only',operativeEvidence:false,clearsHold:false});
+   expect(q.qualification.qualification.regulatoryComparison).toMatchObject({status:'agency_text_and_proposal_comparison_only',agencyStatus:'agency_hosted_unofficial_comparison_only',proposalStatus:'proposal_for_information_only',operativeEvidence:false,clearsHold:false});
    expect(q.publicationReady).toBe(false);expect(q.qualification.qualification.publicationReady).toBe(false);
   }
  });

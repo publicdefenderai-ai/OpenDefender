@@ -11,7 +11,7 @@
         "10 NYCRR 11.110",
         "10 NYCRR 11.111"
       ],
-      "reason": "The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
+      "reason": "Employment documents do not resolve this application. The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
       "publicationReady": false
     },
     {
@@ -25,7 +25,7 @@
         "10 NYCRR 11.110",
         "10 NYCRR 11.111"
       ],
-      "reason": "The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
+      "reason": "Employment documents do not resolve this application. The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
       "publicationReady": false
     },
     {
@@ -39,7 +39,7 @@
         "10 NYCRR 11.110",
         "10 NYCRR 11.111"
       ],
-      "reason": "The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
+      "reason": "Employment documents do not resolve this application. The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
       "publicationReady": false
     },
     {
@@ -53,7 +53,7 @@
         "10 NYCRR 11.110",
         "10 NYCRR 11.111"
       ],
-      "reason": "The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
+      "reason": "Employment documents do not resolve this application. The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
       "publicationReady": false
     }
   ],
@@ -62,7 +62,11 @@
       "url": "https://regs.health.ny.gov/",
       "heading": "New York Codes, Rules and Regulations, Title 10",
       "text": "The information contained on this Web site is not the official version of the Compilation of the Rules and Regulations of the State of New York (NYCRR). No representation is made as to its accuracy. To ensure accuracy and for evidentiary purposes, reference should be made to the Official Compilation of the Rules and Regulations of the State of New York, available from Thomson Reuters.",
-      "link": "http://legalsolutions.thomsonreuters.com/law-products/"
+      "link": "http://legalsolutions.thomsonreuters.com/law-products/",
+      "rawDocumentRetained": false,
+      "acquisitionChannel": "agency_hosted_unofficial_browser_transcription",
+      "observedOn": "2026-12-13",
+      "timeZone": "America/Los_Angeles"
     },
     "sections": [
       {
@@ -396,10 +400,12 @@
           "Complete source/API, instruction/judicial, language and product review."
         ],
         "regulatoryComparison": {
-          "sourceKey": "ny:phhpc:2026-12-17:26-16",
-          "status": "proposal_for_information_only",
+          "status": "agency_text_and_proposal_comparison_only",
           "operativeEvidence": false,
           "clearsHold": false,
+          "proposalSourceKey": "ny:phhpc:2026-12-17:26-16",
+          "proposalStatus": "proposal_for_information_only",
+          "agencyStatus": "agency_hosted_unofficial_comparison_only",
           "agencyReferences": [
             {
               "sourceKey": "ny:doh:10nycrr:11.0",
@@ -467,7 +473,7 @@
             "11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.",
             "11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b)."
           ],
-          "sections": [
+          "proposalSections": [
             {
               "citation": "10 NYCRR 11.0",
               "roles": [],
@@ -651,10 +657,12 @@
           "Complete source/API, instruction/judicial, language and product review."
         ],
         "regulatoryComparison": {
-          "sourceKey": "ny:phhpc:2026-12-17:26-16",
-          "status": "proposal_for_information_only",
+          "status": "agency_text_and_proposal_comparison_only",
           "operativeEvidence": false,
           "clearsHold": false,
+          "proposalSourceKey": "ny:phhpc:2026-12-17:26-16",
+          "proposalStatus": "proposal_for_information_only",
+          "agencyStatus": "agency_hosted_unofficial_comparison_only",
           "agencyReferences": [
             {
               "sourceKey": "ny:doh:10nycrr:11.0",
@@ -722,7 +730,7 @@
             "11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.",
             "11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b)."
           ],
-          "sections": [
+          "proposalSections": [
             {
               "citation": "10 NYCRR 11.0",
               "roles": [],
@@ -878,10 +886,12 @@
           "Complete source/API, instruction/judicial, language and product review."
         ],
         "regulatoryComparison": {
-          "sourceKey": "ny:phhpc:2026-12-17:26-16",
-          "status": "proposal_for_information_only",
+          "status": "agency_text_and_proposal_comparison_only",
           "operativeEvidence": false,
           "clearsHold": false,
+          "proposalSourceKey": "ny:phhpc:2026-12-17:26-16",
+          "proposalStatus": "proposal_for_information_only",
+          "agencyStatus": "agency_hosted_unofficial_comparison_only",
           "agencyReferences": [
             {
               "sourceKey": "ny:doh:10nycrr:11.0",
@@ -949,7 +959,7 @@
             "11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.",
             "11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b)."
           ],
-          "sections": [
+          "proposalSections": [
             {
               "citation": "10 NYCRR 11.0",
               "roles": [],
@@ -1133,10 +1143,12 @@
           "Complete source/API, instruction/judicial, language and product review."
         ],
         "regulatoryComparison": {
-          "sourceKey": "ny:phhpc:2026-12-17:26-16",
-          "status": "proposal_for_information_only",
+          "status": "agency_text_and_proposal_comparison_only",
           "operativeEvidence": false,
           "clearsHold": false,
+          "proposalSourceKey": "ny:phhpc:2026-12-17:26-16",
+          "proposalStatus": "proposal_for_information_only",
+          "agencyStatus": "agency_hosted_unofficial_comparison_only",
           "agencyReferences": [
             {
               "sourceKey": "ny:doh:10nycrr:11.0",
@@ -1204,7 +1216,7 @@
             "11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.",
             "11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b)."
           ],
-          "sections": [
+          "proposalSections": [
             {
               "citation": "10 NYCRR 11.0",
               "roles": [],

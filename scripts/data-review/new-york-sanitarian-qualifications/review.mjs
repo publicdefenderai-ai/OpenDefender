@@ -63,8 +63,26 @@ export function compareProposal(source = read('committee-26-16.json'), readDocum
 
 // The hashes identify visible text, never raw HTML. Keep the publisher's notice with the sections.
 export function compareAgencyText(pages = read('part-11-browser.json'), notice = read('title-10-notice.json')) {
-  if (hash(JSON.stringify(notice)) !== 'fadbac86c27ecfd5dc1f067f88e8bb00efb3eb6ce44b658440c3cba2ab1065da') {
+  if (hash(JSON.stringify(notice)) !== '5b5e41b36dbca6e880ad66e049ca30e6da5b2f26406fe3aa5c6d191dcb668dc3') {
     throw Error('Title 10 authority notice changed');
+  }
+  // Validate the structure before the text pin so a refreshed pin cannot hide a shifted label.
+  const expected = [
+    ['11.0', 5, 'Section 11.0 Purpose, scope and construction. '],
+    ['11.110', 3, ''],
+    ['11.111', 2, 'A public health sanitarian:\n\n']
+  ];
+  if (pages.length !== expected.length) throw Error('Unexpected Part 11 section count');
+  for (const [index,page] of pages.entries()) {
+    if (page.observedOn !== notice.observedOn || page.timeZone !== notice.timeZone) {
+      throw Error('Part 11 observation date or time zone differs from Title 10 notice');
+    }
+    const [section,count,leadIn] = expected[index];
+    if (page.section !== section || page.paragraphs.length !== count+1) throw Error('Unexpected Part 11 section or paragraph count');
+    for (const [i,text] of page.paragraphs.slice(1).entries()) {
+      const marker = (i === 0 ? leadIn : '') + '(' + String.fromCharCode(97+i) + ') ';
+      if (!text.startsWith(marker) || !text.slice(marker.length).trim()) throw Error('Unexpected Part 11 paragraph marker');
+    }
   }
   if (hash(JSON.stringify(pages)) !== 'd571541dc394956402049874c2b873df21d06e34140eeed2c111a56f9e30e77f') {
     throw Error('Part 11 browser transcription changed');
@@ -73,13 +91,12 @@ export function compareAgencyText(pages = read('part-11-browser.json'), notice =
     sourceKey, section, displayedEffectiveDate:date, title, sourceUrl:url, rawDocumentRetained:false,
     paragraphs:paragraphs.slice(1).map((text,i) => {
       const letter = String.fromCharCode(97+i);
-      if (!text.includes('('+letter+')')) throw Error('Unexpected Part 11 paragraph');
       return {citation:'10 NYCRR '+section+'('+letter+')',paragraph:i+2,contentSha256:hash(text),text};
     })
   }));
   return {
     notice, sections, status:'agency_hosted_unofficial_comparison_only',
-    observedOn:pages[0].observedOn, timeZone:pages[0].timeZone, rawDocumentRetained:false,
+    observedOn:notice.observedOn, timeZone:notice.timeZone, rawDocumentRetained:false,
     acquisition:'Browser transcription of the Title 10 notice and section headings, displayed dates and body paragraphs. Day precision only.',
     operativeEvidence:false, clearsHold:false, publicationReady:false
   };
@@ -135,7 +152,8 @@ export function build(evidence = loadEvidence(), packet = read('../new-york-medi
   const proposal = compareProposal();
   const agency = compareAgencyText();
   const comparison = {
-    sourceKey:proposal.sourceKey, status:proposal.status, operativeEvidence:false, clearsHold:false,
+    status:'agency_text_and_proposal_comparison_only', operativeEvidence:false, clearsHold:false,
+    proposalSourceKey:proposal.sourceKey, proposalStatus:proposal.status, agencyStatus:agency.status,
     agencyReferences:agency.sections.map(s=>({
       sourceKey:s.sourceKey, status:agency.status, paragraphs:s.paragraphs.map(p=>({citation:p.citation,contentSha256:p.contentSha256}))
     })),
@@ -146,7 +164,7 @@ export function build(evidence = loadEvidence(), packet = read('../new-york-medi
       '11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.',
       '11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b).'
     ],
-    sections:[
+    proposalSections:[
       {citation:'10 NYCRR 11.0', roles:[], scope:'No operative applicability, grandfathering or exception text supplied.'},
       {citation:'10 NYCRR 11.110(a)', roles:['proposed_11_110_a'], scope:'Proposed title change from public health sanitarian to environmental health specialist. The asterisks mark omitted material.'},
       {citation:'10 NYCRR 11.111(a)', roles:['proposed_11_111_a_start','proposed_11_111_a_end'], scope:'Proposed degree route with 30 science credits, removal of the 12-credit applied-science cap and approved training within two years of appointment.'},
@@ -164,7 +182,7 @@ export function build(evidence = loadEvidence(), packet = read('../new-york-medi
   const holds = records.map(row => ({id:row.id,section:row.section,subdivision:row.subdivision,scope:row.scope,
     status:'operative_regulatory_application_hold',
     requiredAuthorities:['10 NYCRR 11.0','10 NYCRR 11.110','10 NYCRR 11.111'],
-    reason:'The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.',
+    reason:'Employment documents do not resolve this application. The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.',
     publicationReady:false}));
   return {holds,agency,proposal,status:'title_qualification_research_not_publication_clearance',counts:{applications:4,officialDocuments:4,employmentDocuments:3,committeeProposals:1,unofficialSectionComparisons:3,newChargeMappings:0,publicationReady:0},records,
     remainingRequirements:['The three unofficial section transcriptions supplement the historical medical packet. Official compilation and applicable historical versions remain unconfirmed.',
