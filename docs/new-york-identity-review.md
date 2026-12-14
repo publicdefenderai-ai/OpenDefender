@@ -61,6 +61,8 @@ The proposed trespass citation stays in the offline packet. Its existing overlay
 
 ## Shared safeguards and remaining work
 
-The two disputed assault overlays now require review. Shared NY citation and instruction lookups suppress references on held records. The missing-source minor-in-possession row now follows its manifest reselection disposition. An ID-less saved answer with an explicit NY jurisdiction needs a unique raw NY code. Without a jurisdiction, a duplicate code involving NY cannot identify a unique record. Exact conflicting state and ID pairs fail closed.
+The two disputed assault overlays now require review. Shared NY citation and instruction lookups suppress references on held records. The missing-source minor-in-possession row now follows its manifest reselection disposition. An ID-less saved answer needs a unique raw match within its jurisdiction, or a unique match across the catalog if the jurisdiction is absent. Conflicting NY state and ID pairs fail closed.
+
+The structured and text portions of the model prompt omit withheld NY references. Legacy NY explanations need at least one matching NY citation. A grouped list of sections or degrees, an absent NY reference or a different subdivision prevents the generic explanation from appearing. The dashboard and PDF prompt for reselection on unresolved NY records, including a full state name. The PDF summary checks the current local citation instead of reusing saved NY citation text. This does not check live production eligibility or remove citations from previously generated narrative text.
 
 Currentness, complete historical and subdivision review, independent approval, selector and search integration, cross-surface saved guidance, print and PDF checks, and production reconciliation remain separate requirements. The comparison has no receipt, schedule or deployment authority.

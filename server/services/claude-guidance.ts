@@ -219,16 +219,23 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
     .map(id => getChargeById(id))
     .filter((charge): charge is NonNullable<typeof charge> => Boolean(charge &&
       charge.jurisdiction === caseDetails.jurisdiction.trim().toUpperCase()));
-  const selected = charges.map(charge => `${charge.name} (${charge.code})`);
-  const reviewedDetails = charges.map(charge => ({
-    id: charge.id,
-    title: charge.name,
-    citation: getVerifiedCitation(charge) ?? charge.code,
-    categories: charge.categories?.length ? charge.categories : [charge.category],
-    displayTier: charge.category,
-    description: charge.description,
-    maxPenalty: charge.maxPenalty,
-  }));
+  // Both the human-readable scope and the structured details reach the
+  // provider. A raw NY catalog code may itself be the disputed reference.
+  const selected: string[] = [];
+  const reviewedDetails = charges.map(charge => {
+    const citation = getVerifiedCitation(charge) ?? (charge.jurisdiction === 'NY' ? null : charge.code);
+    const label = charge.jurisdiction === 'NY' ? citation : charge.code;
+    selected.push(label ? `${charge.name} (${label})` : charge.name);
+    return {
+      id: charge.id,
+      title: charge.name,
+      citation,
+      categories: charge.categories?.length ? charge.categories : [charge.category],
+      displayTier: charge.category,
+      description: charge.description,
+      maxPenalty: charge.maxPenalty,
+    };
+  });
 
   if (selected.length === 0) {
     return 'The specific charges are unknown or were not recognized. Do not infer a specific offense or degree.';
@@ -238,6 +245,8 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   return [
     `Selected charges only: ${selected.join('; ')}`,
     'CATALOG CHARGE DETAILS: ' + JSON.stringify(reviewedDetails),
+    ...(reviewedDetails.some(detail => detail.citation === null)
+      ? ['A null citation is withheld. Do not infer or supply a statutory reference for that charge.'] : []),
     'The categories array lists alternatives. displayTier is for catalog display/counting only, not the filed classification or a sentence prediction.',
     'Use the reviewed description and penalty conditions. Do not assume a felony alternative, qualifying prior conviction, registration requirement or enhancement applies without supporting facts. A generic prior-convictions answer does not establish a qualifying prior.',
     'When the filing classification or triggering facts are unknown, explain the alternatives conditionally and ask the user to confirm the charged subdivision and classification with counsel.',

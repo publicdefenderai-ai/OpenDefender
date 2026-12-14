@@ -172,6 +172,18 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     mockDoc.splitTextToSize.mockImplementation((t: string) => [t]);
   });
 
+  it.each(['NY','New York'])('does not reuse saved NY citations and prompts for unresolved %s charges', async jurisdiction => {
+    const guidance = makeGuidance(['ny-minor-in-possession', 'ny-aggravated-assault', undefined, 'ny-vandalism']
+      .map(id => ({id, name:'Saved charge', classification:'felony', code:'120.10', verifiedCitation:'STALE_REFERENCE'})));
+    await generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction}}, 'en');
+    expect(allTableText()).not.toContain('STALE_REFERENCE');
+    expect(allTableText()).toContain('N.Y. Penal Law § 145.00');
+    const warnings = mockDoc.text.mock.calls.filter(([text]) => String(text).includes('Charge selection needs to be confirmed'));
+    expect(warnings).toHaveLength(2);
+    expect(JSON.stringify(warnings)).toContain('New York');
+    expect(JSON.stringify(warnings)).not.toContain('California');
+  });
+
   it('blocks direct export of saved Ohio guidance when the current selector is empty', async () => {
     const guidance = makeGuidance();
     const unavailable = {id: 'oh-robbery-in-the-first-degree', name: 'Aggravated Robbery', code: '2911.01', classification: 'felony'};

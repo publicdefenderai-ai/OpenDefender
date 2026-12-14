@@ -623,8 +623,8 @@ function YourChargesSection({
       : resolveGuidanceCharge(classification, jurisdiction);
     const verifiedCitation = dbCharge ? getVerifiedCitation(dbCharge) : null;
     const isCalifornia = jurisdiction?.toUpperCase() === 'CA';
-    const isNewYork = normalizedJurisdiction === 'NY' || normalizedJurisdiction === 'NEW YORK';
-    const explanation = (isCalifornia || isNewYork || authorityUnavailable) && !dbCharge
+    const isNewYork = normalizedJurisdiction === 'NY' || classification.id?.startsWith('ny-');
+    const explanation = (isCalifornia || isNewYork || authorityUnavailable || (!classification.id && classification.code)) && !dbCharge
       ? undefined
       : getChargeExplanation(
           dbCharge?.name ?? classification.name,
@@ -644,7 +644,7 @@ function YourChargesSection({
       instructionUrl: dbCharge ? getInstructionUrl(dbCharge) : undefined,
       instructionPaywall: dbCharge ? getInstructionPaywall(dbCharge) : undefined,
       needsReselection: Boolean(
-        (isCalifornia && !dbCharge) || authorityUnavailable,
+        ((isCalifornia || isNewYork) && !dbCharge) || authorityUnavailable,
       ),
       /** True when the plain-language explanation itself is pending attorney review.
        *  Driven by explanation.pendingAttorneyReview — an explicit per-entry flag
@@ -966,7 +966,8 @@ function DocumentsSection({ caseStage, guardedNavigate }: { caseStage: string; g
 export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, guidanceMode = 'ai' }: GuidanceDashboardProps) {
   const guidance = normalizeGuidance(savedPlan);
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
-  const normalizedJurisdiction = needsOhioConfirmation ? "OH" : guidance.caseData.jurisdiction.trim().toUpperCase();
+  const state = guidance.caseData.jurisdiction.trim().toUpperCase();
+  const normalizedJurisdiction = needsOhioConfirmation ? "OH" : state === "NEW YORK" ? "NY" : state;
   const isAuthorityBacked = normalizedJurisdiction === "NY" ||
     normalizedJurisdiction === "TX" ||
     normalizedJurisdiction === "FL" ||

@@ -501,6 +501,26 @@ test('New York charge-free roadmap remains usable and exportable with catalog of
   await page.getByTestId('button-export-pdf').click();const download=page.waitForEvent('download');await page.getByTestId('button-confirm-export').click();expect(await (await download).failure()).toBeNull();
 });
 
+for (const jurisdiction of ['NY', 'New York']) {
+  test(`New York unresolved saved selection prompts on screen and print for ${jurisdiction}`, async ({page}) => {
+    await setup(page);
+    await page.route('**/api/legal-guidance/design-results', route => route.fulfill({json:{success:true,guidance:{
+      ...guidance, caseData:{...guidance.caseData,jurisdiction,charges:'ny-minor-in-possession'},
+      chargeClassifications:[{id:'ny-minor-in-possession', name:'Saved charge', code:'legacy',
+        classification:'misdemeanor', verifiedCitation:'STALE_REFERENCE'}],
+    }}}));
+    await page.route('**/api/criminal-charges?**', route => route.fulfill({json:{
+      success:true, charges:[{id:'ny-minor-in-possession'}], count:1, totalAvailable:1,
+    }}));
+    await page.goto('/case-guidance?session=design-results');
+    const notice = 'Charge selection needs to be confirmed.';
+    await expect(page.getByTestId('charge-explanation-0')).toContainText(notice);
+    await page.emulateMedia({media:'print'});
+    await expect(page.getByTestId('print-guidance-plan')).toContainText(notice);
+    await expect(page.getByTestId('print-guidance-plan')).not.toContainText('STALE_REFERENCE');
+  });
+}
+
 test('New York unrelated saved charge keeps its roadmap',async({page})=>{
   await setup(page);await page.route('**/api/legal-guidance/design-results',route=>route.fulfill({json:{success:true,guidance:{...guidance,caseData:{...guidance.caseData,jurisdiction:'NY',charges:'ny-petit-larceny'},chargeClassifications:[{id:'ny-petit-larceny',name:'Petit larceny',code:'155.25',classification:'misdemeanor'}]}}}));
   await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'ny-petit-larceny'}],count:1,totalAvailable:1}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
