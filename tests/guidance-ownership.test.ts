@@ -371,3 +371,57 @@ describe('DELETE /api/session/:sessionId: explicit guidance deletion', () => {
     expect(result.status).toBe(410);
   });
  });
+
+describe('Server-issued case identities', () => {
+  it.each(['/api/legal-guidance', '/api/legal-guidance/stream', '/api/legal-guidance/rules'])(
+    '%s allocates a separate case and preserves both browser bindings',
+    async path => {
+      const first = request.agent(testApp);
+      const second = request.agent(testApp);
+      const original = await first.post('/api/legal-guidance/rules').send(VALID_CASE_BODY).expect(200);
+      const originalId = original.body.sessionId;
+      const before = structuredClone(caseStore[originalId]);
+
+      const response = await second.post(path)
+        .send({ ...VALID_CASE_BODY, caseStage: 'pretrial', sessionId: originalId })
+        .expect(200);
+      const created = path.endsWith('/stream')
+        ? response.text.split('\n\n').filter(line => line.startsWith('data: '))
+            .map(line => JSON.parse(line.slice(6))).find(event => event.type === 'complete')
+        : response.body;
+      expect(created?.success).toBe(true);
+      const issuedId = created.sessionId;
+      expect(issuedId).toMatch(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i);
+      expect(issuedId).not.toBe(originalId);
+      expect(created.guidance.sessionId).toBe(issuedId);
+      expect(caseStore[issuedId].caseStage).toBe('pretrial');
+      expect(caseStore[originalId]).toEqual(before);
+
+      await first.get('/api/legal-guidance/' + originalId).expect(200);
+      await second.get('/api/legal-guidance/' + originalId).expect(403);
+      await first.get('/api/legal-guidance/' + issuedId).expect(403);
+      await second.get('/api/legal-guidance/' + issuedId).expect(200);
+      await second.post('/api/session/clear').send({}).expect(200);
+      expect(caseStore[issuedId]).toBeUndefined();
+      expect(caseStore[originalId]).toEqual(before);
+      await first.get('/api/legal-guidance/' + originalId).expect(200);
+    },
+  );
+
+  it('keeps concurrent submissions from one browser separate even with a repeated legacy ID', async () => {
+    const browser = request.agent(testApp);
+    const first = await browser.post('/api/legal-guidance/rules').send(VALID_CASE_BODY).expect(200);
+    const initialId = first.body.sessionId;
+    const retries = await Promise.all(['pretrial', 'trial'].map(caseStage =>
+      browser.post('/api/legal-guidance/rules')
+        .send({ ...VALID_CASE_BODY, caseStage, sessionId: initialId }).expect(200)
+    ));
+    const ids = [initialId, ...retries.map(response => response.body.sessionId)];
+    expect(new Set(ids).size).toBe(3);
+    expect(ids.map(id => caseStore[id].caseStage)).toEqual(['arraignment', 'pretrial', 'trial']);
+    await browser.delete('/api/session/' + ids[1]).expect(200);
+    expect(caseStore[ids[1]]).toBeUndefined();
+    await browser.get('/api/legal-guidance/' + initialId).expect(200);
+    await browser.get('/api/legal-guidance/' + ids[2]).expect(200);
+  });
+});
