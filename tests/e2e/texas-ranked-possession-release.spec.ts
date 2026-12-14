@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(1198);
+  expect(charges).toHaveLength(1207);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -649,4 +649,22 @@ test('Texas recruitment, real property fraud and disaster choices retain exact c
   expect(find('60-b-2-b-i-high').description).toContain('without a §32.60(d) increase');
   expect(find('61-b-3-d').maxPenalty).toContain('First-degree felony');
   expect(find('61-b-4-e').description).toContain('missing because of the disaster');
+});
+
+test('Texas custody, enticement and support choices preserve all nine applications and exclude legacy nonsupport',async({request})=>{
+  const all = await allTexasCharges(request);
+  const rows = JSON.parse(readFileSync('shared/texas-family-duty.json','utf8'));
+  expect(rows).toHaveLength(9);
+  const result=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group:'Public Order',limit:500}});
+  expect(result.ok()).toBe(true);
+  const {charges,pagination}=await result.json();
+  expect(pagination.nextOffset).toBeNull();
+  for(const catalog of [all,charges]){
+    expect(catalog.some((c:{id:string})=>c.id==='tx-failure-to-pay-child-support')).toBe(false);
+    for(const row of rows){
+      const actual=catalog.filter((c:{id:string})=>c.id===row.id);
+      expect(actual,row.id).toHaveLength(1);
+      expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+    }
+  }
 });

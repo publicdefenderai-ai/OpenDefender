@@ -1,0 +1,130 @@
+{
+  "documents": [
+    {
+      "id": "HB00095",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/80R/billtext/html/HB00095F.htm",
+      "acquiredAt": "2026-12-14T15:49:04.367559+00:00",
+      "htmlSha256": "972c72100769c5e5765c9b7f8e2ac87fc14dd42245d511da2f885d460075ac8a",
+      "text": "80(R) HB 95 - Enrolled version - Bill Text H.B. No. 95 AN ACT relating to interference with child custody in violation of a temporary child custody order; imposing a criminal penalty. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. Section 25.03(a), Penal Code, is amended to read as follows: (a) A person commits an offense if the person takes or retains a child younger than 18 years when the person: (1) knows that the person's taking or retention violates the express terms of a judgment or order, including a temporary order, of a court disposing of the child's custody; or (2) has not been awarded custody of the child by a court of competent jurisdiction, knows that a suit for divorce or a civil suit or application for habeas corpus to dispose of the child's custody has been filed, and takes the child out of the geographic area of the counties composing the judicial district if the court is a district court or the county if the court is a statutory county court, without the permission of the court and with the intent to deprive the court of authority over the child. SECTION 2. Section 25.031(a), Penal Code, is amended to read as follows: (a) A person commits an offense if the person agrees, for remuneration or the promise of remuneration, to abduct a child younger than 18 years of age by force, threat of force, misrepresentation, stealth, or unlawful entry, knowing that the child is under the care and control of a person having custody or physical possession of the child under a court order, including a temporary order, or under the care and control of another person who is exercising care and control with the consent of a person having custody or physical possession under a court order, including a temporary order. SECTION 3. The change in law made by this Act applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect when the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense was committed before that date. SECTION 4. This Act takes effect September 1, 2007. ______________________________ ______________________________ President of the Senate Speaker of the House I certify that H.B. No. 95 was passed by the House on April 17, 2007, by the following vote: Yeas 141, Nays 0, 2 present, not voting. ______________________________ Chief Clerk of the House I certify that H.B. No. 95 was passed by the Senate on May 18, 2007, by the following vote: Yeas 30, Nays 0. ______________________________ Secretary of the Senate APPROVED: _____________________ Date _____________________ Governor",
+      "textSha256": "1c82b87994e355f55a616460bfad1d43d3684a8d24f0a2c2b69858f77865d7f3",
+      "encoding": "cp1252",
+      "acquisition": "Enrolled HTML, decoded as indicated. Style elements and tags removed, entities decoded and whitespace collapsed. Prior language remains bracketed.",
+      "spans": [
+        {
+          "section": "1",
+          "start": 240,
+          "endExclusive": 1101,
+          "sha256": "6bfe437726006d30b553d3e5e5c5cfbce85ce5fd81a3b96a355faf1f6cc401eb"
+        },
+        {
+          "section": "2",
+          "start": 1101,
+          "endExclusive": 1764,
+          "sha256": "70bf1641bcbb1b5567a1e24bb16092e0fe0209cdff4bedb83175877ecdfc4d1a"
+        },
+        {
+          "section": "3",
+          "start": 1764,
+          "endExclusive": 2230,
+          "sha256": "9633eb1c7a4002649d277d43f4a9b9a8e153fbca17774eaa62c55ad1a18a3022"
+        },
+        {
+          "section": "4",
+          "start": 2230,
+          "endExclusive": 2281,
+          "sha256": "29ce31706a20d7dd4965a458fe9c233da08a81d074989b55540c7f8e2d270e81"
+        }
+      ]
+    },
+    {
+      "id": "HB03439",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/82R/billtext/html/HB03439F.htm",
+      "acquiredAt": "2026-12-14T15:49:04.627739+00:00",
+      "htmlSha256": "7ec3e85557365e091a21aeb9f8b0af1c22d9c8841c24e2effd3d0b122323a1b8",
+      "text": "82(R) HB 3439 - Enrolled version - Bill Text H.B. No. 3439 AN ACT relating to missing children; providing a criminal penalty. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. Article 63.001(3), Code of Criminal Procedure, is amended to read as follows: (3) \"Missing child\" means a child whose whereabouts are unknown to the child's legal custodian, the circumstances of whose absence indicate that: (A) the child did not voluntarily leave the care and control of the custodian, and the taking of the child was not authorized by law; (B) the child voluntarily left the care and control of the [his legal] custodian without the custodian's consent and without intent to return; [or] (C) the child was taken or retained in violation of the terms of a court order for possession of or access to the child; or (D) the child was taken or retained without the permission of the custodian and with the effect of depriving the custodian of possession of or access to the child unless the taking or retention of the child was prompted by the commission or attempted commission of family violence, as defined by Section 71.004, Family Code, against the child or the actor. SECTION 2. Section 25.03, Penal Code, is amended by amending Subsection (a) and adding Subsections (c-1) and (c-2) to read as follows: (a) A person commits an offense if the person takes or retains a child younger than 18 years of age [when the person]: (1) when the person knows that the person's taking or retention violates the express terms of a judgment or order, including a temporary order, of a court disposing of the child's custody; [or] (2) when the person has not been awarded custody of the child by a court of competent jurisdiction, knows that a suit for divorce or a civil suit or application for habeas corpus to dispose of the child's custody has been filed, and takes the child out of the geographic area of the counties composing the judicial district if the court is a district court or the county if the court is a statutory county court, without the permission of the court and with the intent to deprive the court of authority over the child; or (3) outside of the United States with the intent to deprive a person entitled to possession of or access to the child of that possession or access and without the permission of that person. (c-1) It is an affirmative defense to prosecution under Subsection (a)(3) that: (1) the taking or retention of the child was pursuant to a valid order providing for possession of or access to the child; or (2) notwithstanding any violation of a valid order providing for possession of or access to the child, the actor's retention of the child was due only to circumstances beyond the actor's control, and the actor promptly provided notice or made reasonable attempts to provide notice of those circumstances to the other person entitled to possession of or access to the child. (c-2) Subsection (a)(3) does not apply if, at the time of the offense, the person taking or retaining the child: (1) was entitled to possession of or access to the child; and (2) was fleeing the commission or attempted commission of family violence, as defined by Section 71.004, Family Code, against the child or the person. SECTION 3. The change in law made by this Act in amending Article 63.001(3), Code of Criminal Procedure, applies only to the report of a missing child made under Chapter 63, Code of Criminal Procedure, as amended by this Act, on or after the effective date of this Act. The report of a missing child made before the effective date of this Act is governed by the law in effect when the report was made, and the former law is continued in effect for that purpose. SECTION 4. The change in law made by this Act in amending Section 25.03, Penal Code, applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 5. This Act takes effect September 1, 2011. ______________________________ ______________________________ President of the Senate Speaker of the House I certify that H.B. No. 3439 was passed by the House on May 13, 2011, by the following vote: Yeas 134, Nays 0, 2 present, not voting. ______________________________ Chief Clerk of the House I certify that H.B. No. 3439 was passed by the Senate on May 24, 2011, by the following vote: Yeas 31, Nays 0. ______________________________ Secretary of the Senate APPROVED: _____________________ Date _____________________ Governor",
+      "textSha256": "331f8054abf1c89de6b35ccbed760aeb6e9deb15367589b8001ea82348d9950c",
+      "encoding": "utf8",
+      "acquisition": "Enrolled HTML, decoded as indicated. Style elements and tags removed, entities decoded and whitespace collapsed. Prior language remains bracketed.",
+      "spans": [
+        {
+          "section": "2",
+          "start": 1180,
+          "endExclusive": 3246,
+          "sha256": "4e8146d6706d0b691b00cbf19bb91d54d15d4189f03232ee745c7e1cce38dbbf"
+        },
+        {
+          "section": "4",
+          "start": 3708,
+          "endExclusive": 4215,
+          "sha256": "efee6408998dbcf5c84a97674106ad12b53dc599f713f3602fd36fa5d2cf4214"
+        },
+        {
+          "section": "5",
+          "start": 4215,
+          "endExclusive": 4266,
+          "sha256": "11117e4b97967763e8d9b373c6709e03a3a98d72aad76627062f33b7c98afbb3"
+        }
+      ]
+    },
+    {
+      "id": "SB01551",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/82R/billtext/html/SB01551F.htm",
+      "acquiredAt": "2026-12-14T15:49:04.878511+00:00",
+      "htmlSha256": "ff58149eae7d3d68c09bf4df6ae5d8a77bcf9d4c196e0bb3969c431b3983a9d3",
+      "text": "82(R) SB 1551 - Enrolled version - Bill Text S.B. No. 1551 AN ACT relating to children who are missing or who are victims of offenses; providing a criminal penalty. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. Chapter 13, Code of Criminal Procedure, is amended by adding Article 13.075 to read as follows: Art. 13.075. CHILD INJURED IN ONE COUNTY AND RESIDING IN ANOTHER. An offense under Title 5, Penal Code, involving a victim younger than 18 years of age, or an offense under Section 25.03, Penal Code, that results in bodily injury to a child younger than 18 years of age, may be prosecuted in the county: (1) in which an element of the offense was committed; (2) in which the defendant is apprehended; (3) in which the victim resides; or (4) in which the defendant resides. SECTION 2. Subdivision (3), Article 63.001, Code of Criminal Procedure, is amended to read as follows: (3) \"Missing child\" means a child whose whereabouts are unknown to the child's legal custodian, the circumstances of whose absence indicate that: (A) the child did not voluntarily leave the care and control of the custodian, and the taking of the child was not authorized by law; (B) the child voluntarily left the care and control of the [his legal] custodian without the custodian's consent and without intent to return; [or] (C) the child was taken or retained in violation of the terms of a court order for possession of or access to the child; or (D) the child was taken or retained without the permission of the custodian and with the effect of depriving the custodian of possession of or access to the child unless the taking or retention of the child was prompted by the commission or attempted commission of family violence, as defined by Section 71.004, Family Code, against the child or the actor. SECTION 3. Section 25.03, Penal Code, is amended by amending Subsection (a) and adding Subsections (c-1) and (c-2) to read as follows: (a) A person commits an offense if the person takes or retains a child younger than 18 years of age [when the person]: (1) when the person knows that the person's taking or retention violates the express terms of a judgment or order, including a temporary order, of a court disposing of the child's custody; [or] (2) when the person has not been awarded custody of the child by a court of competent jurisdiction, knows that a suit for divorce or a civil suit or application for habeas corpus to dispose of the child's custody has been filed, and takes the child out of the geographic area of the counties composing the judicial district if the court is a district court or the county if the court is a statutory county court, without the permission of the court and with the intent to deprive the court of authority over the child; or (3) outside the United States with the intent to deprive a person entitled to possession of or access to the child of that possession or access and without the permission of that person. (c-1) It is an affirmative defense to prosecution under Subsection (a)(3) that: (1) the taking or retention of the child was pursuant to a valid order providing for possession of or access to the child; or (2) notwithstanding any violation of a valid order providing for possession of or access to the child, the actor's retention of the child was due only to circumstances beyond the actor's control and the actor promptly provided notice or made reasonable attempts to provide notice of those circumstances to the other person entitled to possession of or access to the child. (c-2) Subsection (a)(3) does not apply if, at the time of the offense, the person taking or retaining the child: (1) was entitled to possession of or access to the child; and (2) was fleeing the commission or attempted commission of family violence, as defined by Section 71.004, Family Code, against the child or the person. SECTION 4. Article 13.075, Code of Criminal Procedure, as added by this Act, applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 5. The change in law made by this Act in amending Subdivision (3), Article 63.001, Code of Criminal Procedure, applies only to the report of a missing child made under Chapter 63, Code of Criminal Procedure, as amended by this Act, on or after the effective date of this Act. The report of a missing child made before the effective date of this Act is governed by the law in effect when the report was made, and the former law is continued in effect for that purpose. SECTION 6. The change in law made by this Act in amending Section 25.03, Penal Code, applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 7. This Act takes effect September 1, 2011. ______________________________ ______________________________ President of the Senate Speaker of the House I hereby certify that S.B. No. 1551 passed the Senate on April 26, 2011, by the following vote: Yeas 31, Nays 0; and that the Senate concurred in House amendment on May 27, 2011, by the following vote: Yeas 31, Nays 0. ______________________________ Secretary of the Senate I hereby certify that S.B. No. 1551 passed the House, with amendment, on May 25, 2011, by the following vote: Yeas 143, Nays 0, three present not voting. ______________________________ Chief Clerk of the House Approved: ______________________________ Date ______________________________ Governor",
+      "textSha256": "4701c89e78845aee772c7618dfbce4cbe2a94ffc846ea91b22621355a83b1f98",
+      "encoding": "utf8",
+      "acquisition": "Enrolled HTML, decoded as indicated. Style elements and tags removed, entities decoded and whitespace collapsed. Prior language remains bracketed.",
+      "spans": [
+        {
+          "section": "3",
+          "start": 1813,
+          "endExclusive": 3875,
+          "sha256": "d6363c725fbdcea70aff1f15bc9fbbc177a2094fc30d598291def449746dd8fb"
+        },
+        {
+          "section": "6",
+          "start": 4850,
+          "endExclusive": 5357,
+          "sha256": "8835643ef346d60b25703396827eeeda739bad5af4f6c8e5ca554a38bcf134eb"
+        },
+        {
+          "section": "7",
+          "start": 5357,
+          "endExclusive": 5408,
+          "sha256": "e9bae6601c3d0b5e6a5321c0dd1a220b600f4c3cf7ee3c4370bbf0264f808abf"
+        }
+      ]
+    },
+    {
+      "id": "HB03025",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/88R/billtext/html/HB03025F.htm",
+      "acquiredAt": "2026-12-14T15:49:05.128704+00:00",
+      "htmlSha256": "be978ced9a5f095c1996627e32712753d647e8a2f15cb006f1bc3afb6c751e88",
+      "text": "88(R) HB 3025 - Enrolled version - Bill Text H.B. No. 3025 AN ACT relating to the prosecution of the criminal offenses of aggravated kidnapping, kidnapping, and interference with child custody. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1. This Act may be cited as Bianca's Law. SECTION 2. Article 12.01, Code of Criminal Procedure, is amended to read as follows: Art. 12.01. FELONIES. Except as provided in Article 12.03, felony indictments may be presented within these limits, and not afterward: (1) no limitation: (A) murder and manslaughter; (B) sexual assault under Section 22.011(a)(2), Penal Code, or aggravated sexual assault under Section 22.021(a)(1)(B), Penal Code; (C) sexual assault, if: (i) during the investigation of the offense biological matter is collected and the matter: (a) has not yet been subjected to forensic DNA testing; or (b) has been subjected to forensic DNA testing and the testing results show that the matter does not match the victim or any other person whose identity is readily ascertained; or (ii) probable cause exists to believe that the defendant has committed the same or a similar sex offense against five or more victims; (D) continuous sexual abuse of young child or disabled individual under Section 21.02, Penal Code; (E) indecency with a child under Section 21.11, Penal Code; (F) an offense involving leaving the scene of an accident under Section 550.021, Transportation Code, if the accident resulted in the death of a person; (G) trafficking of persons under Section 20A.02(a)(7) or (8), Penal Code; (H) continuous trafficking of persons under Section 20A.03, Penal Code; [or] (I) compelling prostitution under Section 43.05(a)(2), Penal Code; or (J) interference with child custody under Section 25.03(a)(3), Penal Code; (2) ten years from the date of the commission of the offense: (A) theft of any estate, real, personal or mixed, by an executor, administrator, guardian or trustee, with intent to defraud any creditor, heir, legatee, ward, distributee, beneficiary or settlor of a trust interested in such estate; (B) theft by a public servant of government property over which the public servant exercises control in the public servant's official capacity; (C) forgery or the uttering, using, or passing of forged instruments; (D) injury to an elderly or disabled individual punishable as a felony of the first degree under Section 22.04, Penal Code; (E) sexual assault, except as provided by Subdivision (1) or (7); (F) arson; (G) trafficking of persons under Section 20A.02(a)(1), (2), (3), or (4), Penal Code; or (H) compelling prostitution under Section 43.05(a)(1), Penal Code; (3) seven years from the date of the commission of the offense: (A) misapplication of fiduciary property or property of a financial institution; (B) fraudulent securing of document execution; (C) a felony violation under Chapter 162, Tax Code; (D) false statement to obtain property or credit under Section 32.32, Penal Code; (E) money laundering; (F) credit card or debit card abuse under Section 32.31, Penal Code; (G) fraudulent use or possession of identifying information under Section 32.51, Penal Code; (H) exploitation of a child, elderly individual, or disabled individual under Section 32.53, Penal Code; (I) health care fraud under Section 35A.02, Penal Code; or (J) bigamy under Section 25.01, Penal Code, except as provided by Subdivision (6); (4) five years from the date of the commission of the offense: (A) theft or robbery; (B) except as provided by Subdivision (5), kidnapping or burglary; (C) injury to an elderly or disabled individual that is not punishable as a felony of the first degree under Section 22.04, Penal Code; (D) abandoning or endangering a child; or (E) insurance fraud; (5) if the investigation of the offense shows that the victim is younger than 17 years of age at the time the offense is committed, 20 years from the 18th birthday of the victim of one of the following offenses: (A) sexual performance by a child under Section 43.25, Penal Code; (B) kidnapping under Section 20.03, Penal Code, or aggravated kidnapping under Section 20.04 [20.04(a)(4)], Penal Code[, if the defendant committed the offense with the intent to violate or abuse the victim sexually]; or (C) burglary under Section 30.02, Penal Code, if the offense is punishable under Subsection (d) of that section and the defendant committed the offense with the intent to commit an offense described by Subdivision (1)(B) or (D) of this article or Paragraph (B) of this subdivision; (6) ten years from the 18th birthday of the victim of the offense: (A) trafficking of persons under Section 20A.02(a)(5) or (6), Penal Code; (B) injury to a child under Section 22.04, Penal Code; or (C) bigamy under Section 25.01, Penal Code, if the investigation of the offense shows that the person, other than the legal spouse of the defendant, whom the defendant marries or purports to marry or with whom the defendant lives under the appearance of being married is younger than 18 years of age at the time the offense is committed; (7) two years from the date the offense was discovered: sexual assault punishable as a state jail felony under Section 22.011(f)(2), Penal Code; or (8) three years from the date of the commission of the offense: all other felonies. SECTION 3. Section 25.03, Penal Code, is amended by adding Subsection (e) to read as follows: (e) If conduct that constitutes an offense under Subsection (a)(3) also constitutes an offense under Section 20.03, the actor may be prosecuted only under Section 20.03. SECTION 4. Article 12.01, Code of Criminal Procedure, as amended by this Act, does not apply to the prosecution of an offense if that prosecution becomes barred by limitation before the effective date of this Act. The prosecution of the offense remains barred as if this Act had not taken effect. SECTION 5. Section 25.03(e), Penal Code, as added by this Act, applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. SECTION 6. This Act takes effect September 1, 2023. ______________________________ ______________________________ President of the Senate Speaker of the House I certify that H.B. No. 3025 was passed by the House on May 3, 2023, by the following vote: Yeas 145, Nays 1, 2 present, not voting. ______________________________ Chief Clerk of the House I certify that H.B. No. 3025 was passed by the Senate on May 18, 2023, by the following vote: Yeas 31, Nays 0. ______________________________ Secretary of the Senate APPROVED: _____________________ Date _____________________ Governor",
+      "textSha256": "e315120c1e056c7c875434c9413fc39ce5b21339258a24f52dfd0df205d92bbb",
+      "encoding": "utf8",
+      "acquisition": "Enrolled HTML, decoded as indicated. Style elements and tags removed, entities decoded and whitespace collapsed. Prior language remains bracketed.",
+      "spans": [
+        {
+          "section": "3",
+          "start": 5321,
+          "endExclusive": 5585,
+          "sha256": "c8ab3cd287d183f1743cd8a06091cfe5111b19a5ab0e3446f9ed2d201737b4b5"
+        },
+        {
+          "section": "5",
+          "start": 5882,
+          "endExclusive": 6367,
+          "sha256": "3f1f1c69c052871f7c57a10782e0b25ca9f11cc2aac7a5e03a30b7065def2414"
+        },
+        {
+          "section": "6",
+          "start": 6367,
+          "endExclusive": 6418,
+          "sha256": "f29f42b79d6f6d363cd53efb04ebcac2f3b06f1450911a8c09171abbfc018294"
+        }
+      ]
+    }
+  ]
+}

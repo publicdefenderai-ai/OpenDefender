@@ -36,8 +36,8 @@ describe('charge explanation catalog coverage', () => {
     ).toEqual([]);
   });
 
-  it.each(['en', 'es', 'zh'])('withholds all eleven Texas baseline explanations by name and ID in %s', (language) => {
-    expect(TEXAS_BASELINE_HOLD_IDS.size).toBe(11);
+  it.each(['en', 'es', 'zh'])('withholds Texas baseline and legacy nonsupport explanations by name and ID in %s', (language) => {
+    expect(TEXAS_BASELINE_HOLD_IDS.size).toBe(12);
     for (const id of TEXAS_BASELINE_HOLD_IDS) {
       const charge = criminalCharges.find(row => row.id === id);
       expect(charge, id).toBeDefined();
