@@ -1,3 +1,5 @@
+import publicDangerRows from "../../../shared/texas-public-danger.json";
+import publicDangerEvidence from "../output/texas-public-danger-evidence.json";
 import credentialFraudRows from "../../../shared/texas-credential-fraud.json";
 import credentialFraudEvidence from "../output/texas-credential-fraud-evidence.json";
 import counterfeitObjectsRows from "../../../shared/texas-counterfeit-objects.json";
@@ -131,6 +133,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["public-danger", {rows:publicDangerRows,evidence:Object.entries(publicDangerEvidence)}],
   ["credential-fraud", {rows:credentialFraudRows,evidence:Object.entries(credentialFraudEvidence)}],
   ["counterfeit-objects", {rows:counterfeitObjectsRows,evidence:Object.entries(counterfeitObjectsEvidence)}],
   ["fraud-instruments", {rows:fraudInstrumentsRows,evidence:Object.entries(fraudInstrumentsEvidence)}],

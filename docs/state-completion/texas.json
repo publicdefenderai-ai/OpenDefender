@@ -3834,14 +3834,14 @@
     {
       "id": "TX-06",
       "family": "Remaining assault/public danger",
-      "scope": "§§22.08–22.10 and uncovered current assault branches",
+      "scope": "Remaining assault subdivisions and closeout. Six §§22.08–22.10 choices prepared.",
       "packetEquivalentRange": [
         1,
         2
       ],
-      "nextAction": "Do not treat existing section-wide rows as every subsection cleared.",
+      "nextAction": "Six public-danger choices cover §§22.08–22.10. Review the §22.01(b-4) smuggling condition, §22.02(a) and (b) branches and §22.011 and §22.021 adult and aggravating scopes against existing records. Close residual subdivisions, applicability and exceptions before marking the chapter complete.",
       "owner": "Texas research lane",
-      "status": "remaining_scope_review"
+      "status": "partially_prepared_remaining_scope_review"
     },
     {
       "id": "TX-07",
