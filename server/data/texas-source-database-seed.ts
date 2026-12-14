@@ -269,7 +269,12 @@ export function provisionFromDocument(
   };
 }
 
+const heldNonsupportId = "tx-failure-to-pay-child-support";
+
 export function texasReferencesForCharge(charge: CriminalCharge): Array<{ code: string; section: string; subdivision: string | null; supportRole: string; enactment?: TexasEnactmentIdentity }> {
+  // Preserve the existing verified section mismatch on re-import. This legacy
+  // misdemeanor can never become a selectable alias for the reviewed felonies.
+  if (charge.id === heldNonsupportId) return [{code: "PE", section: "25.05", subdivision: null, supportRole: "offense"}];
   if (TEXAS_BASELINE_HOLD_IDS.has(charge.id) || charge.id === texasHeldHinderingId || charge.id === texasHeldDisorderlyId || charge.id === texasHeldThreatId || charge.id === texasHeldOfficerId || texasHeldFraudIds.has(charge.id) || charge.id === texasHeldRoadId || charge.id === texasHeldCarryId || texasHeldDeliveryIds.has(charge.id)) return [];
   const reviewed = texasReviewedById.get(charge.id);
   if (reviewed) return reviewed.references;
@@ -318,7 +323,7 @@ export function buildTexasManifestRecord(
       } catch { return true; }
     }
     if (doc.code !== ref.code || doc.section !== ref.section || doc.sourceUrl !== texasReviewedUrl(ref)) return true;
-    if (!reviewed) return false;
+    if (!reviewed && charge.id !== heldNonsupportId) return false;
     const digest = createHash("sha256").update(doc.text).digest("hex");
     const header = `${ref.code === "CR" ? "Art." : "Sec."} ${ref.section}. ${doc.title} `;
     // This reviewed dependency deliberately retains both unharmonized 2025 versions.
@@ -348,7 +353,7 @@ export function buildTexasManifestRecord(
   }
   const mismatched = documents.find((document, i) => reviewed
     ? references[i].supportRole === "offense" && normalizeTitle(document.title) !== normalizeTitle(reviewed.officialTitle)
-    : !titleMatches(charge, document.title));
+    : charge.id === heldNonsupportId || !titleMatches(charge, document.title));
   if (mismatched) {
     return {
       chargeId: charge.id,

@@ -27,6 +27,13 @@ export function hasHeldTexasBaseline(plan:{caseData:{jurisdiction:string;charges
  // Only a complete serialization of actual reviewed names/IDs disambiguates commas.
  const reviewed=plan.chargeClassifications.map(charge=>charge.id?texasReviewedById.get(charge.id):undefined);
  if(reviewed.length>0&&reviewed.every(Boolean)) {
+  // An older display label can accompany an exact §25.05 ID. Do not let
+  // unrelated reviewed IDs mask a separate historical selection.
+  if(tokens.length===reviewed.length && tokens.every((token,i)=>{
+    const row=reviewed[i]!;
+    return token===row.id || token===row.name || (row.references[0].section==='25.05' &&
+      [...nonsupport.names,...nonsupport.codes].some(alias=>alias.toLowerCase()===token.toLowerCase()));
+  }))return false;
   const names=reviewed.map(row=>row!.name),ids=reviewed.map(row=>row!.id);
   if([names.join(', '),names.join(','),ids.join(', '),ids.join(',')].includes(raw))return false;
  }
