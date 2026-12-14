@@ -56,6 +56,11 @@ const contentPages = [
     section: "Life & Family Support",
     pages: [
       {
+        route: "/letter-generator",
+        title: "Letter Generator",
+        description: "Browser-based templates for letters to employers (court date notice, absence explanation, record disclosure), landlords (payment plan request, situation notice), and utility providers (hardship request). Copy, print, or save output.",
+      },
+      {
         route: "/support",
         title: "Life Support Hub",
         description: "Central hub linking to 11 support categories. Covers every major life area affected by a criminal charge or immigration matter. Each sub-page provides immediate action items, resource links, and plain-language explanations written at a 6th–8th grade reading level.",
@@ -260,12 +265,7 @@ const contentPages = [
       {
         route: "/document-summarizer",
         title: "Document Summarizer",
-        description: "Paste or upload a legal document (charging document, court order, plea agreement) and receive a plain-language summary at a 6th grade reading level.",
-      },
-      {
-        route: "/letter-generator",
-        title: "Letter Generator",
-        description: "AI-assisted templates for letters to employers (court date notice, absence explanation, record disclosure), landlords (payment plan request, situation notice), and utility providers (hardship request). Copy, print, or save output.",
+        description: "Upload a permitted notice, charging document, court order or police report for a plain-language summary.",
       },
       {
         route: "/for-advocates/mitigation-builder",
@@ -280,7 +280,7 @@ const contentPages = [
       {
         route: "/attorney/document-summarizer",
         title: "Attorney Document Summarization",
-        description: "Uses the same Anthropic-backed document summarization and question-answering service for verified attorney sessions.",
+        description: "Uses the same Anthropic-backed document summarization service for verified attorney sessions.",
       },
     ],
   },
@@ -561,7 +561,7 @@ export default function TechDocs() {
                   Output is cross-referenced against the statute database before display. A rule-based fallback engine activates when the AI is unavailable.
                 </p>
                 <p>
-                  <strong className="text-foreground">Privacy:</strong> No permanent case database is used. Case records are held in temporary server memory and generally expire within 24 hours or on service restart.
+                  <strong className="text-foreground">Privacy:</strong> No permanent case database is used. Case records are held in temporary server memory and generally expire within 6 hours or on service restart.
                   No user identity is passed to the AI.
                 </p>
                 <p>
@@ -586,7 +586,7 @@ export default function TechDocs() {
                   <code className="bg-muted px-1 rounded text-xs">shared/legal-documents.ts</code>. Includes a progress indicator and a typing indicator for pacing.
                 </p>
                 <p>
-                  Like the Case Roadmap, this is an orientation and routing tool, not a legal advice interface. Case records are held in server memory and generally expire within 24 hours or on service restart.
+                  Like the Case Roadmap, this is an orientation and routing tool, not a legal advice interface. Case records are held in server memory and generally expire within 6 hours or on service restart.
                 </p>
               </div>
             </div></details>
@@ -602,8 +602,7 @@ export default function TechDocs() {
               </div>
               <div>
                 <p>
-                  Available at <code className="bg-muted px-1 rounded text-xs">/document-summarizer</code>. Users paste or upload a legal document
-                  (charging document, court order, plea agreement) and receive a plain-language summary written at a 6th grade reading level.
+                  Available at <code className="bg-muted px-1 rounded text-xs">/document-summarizer</code>. Users select an allowed category and confirm that the file and its attachments are permitted. OpenDefender processes images locally on the server and sends extracted text to Anthropic after automated redaction, which may miss identifying details.
                   Document bytes and extracted text are processed temporarily in server memory rather than saved to a persistent document database. Anthropic may retain API inputs for up to 30 days under its standard terms.
                   Uses prompt caching on the system prompt to reduce latency on repeated calls.
                 </p>
@@ -616,7 +615,7 @@ export default function TechDocs() {
                 <div className="flex items-center gap-3">
 
 
-                  <Badge variant="outline" className="text-xs">Requires Anthropic API key</Badge>
+                  <Badge variant="outline" className="text-xs">Browser only</Badge>
                 </div>
               </div>
               <div>
@@ -629,7 +628,7 @@ export default function TechDocs() {
                   <li>— <strong className="text-foreground">Utility provider letters</strong> — hardship request</li>
                 </ul>
                 <p>
-                  Users complete a short form; AI fills in the letter body. Output can be copied, printed, or saved. The request is processed by Anthropic; users should avoid unnecessary sensitive details and review the output.
+                  The browser assembles a draft from fixed templates and optional personal details. Letter details stay in the browser and are not sent to Anthropic.
                 </p>
               </div>
             </div></details>
@@ -693,7 +692,7 @@ export default function TechDocs() {
               </div>
               <div>
                 <p>
-                  AI is used in four features: Case Roadmap, AI Chat, Document Summarizer, and Letter Generator. In all cases, the AI's role is bounded and the output is structured.
+                  Case Roadmap and chat guidance, Document Summarizer, optional Mitigation AI Polish and attorney document tools use AI for specific tasks.
                   It does not provide open-ended legal analysis.
                 </p>
 
@@ -825,11 +824,11 @@ export default function TechDocs() {
               <div>
                 <p>The platform is designed for users in legal distress who may be at risk. It minimizes data but still uses an essential session cookie, temporary in-memory records, standard operational logs, and disclosed third-party processors.</p>
                 <ul className="space-y-1 list-none">
-                  <li>• Case and feedback records are held in server memory and generally expire within 24 hours; guidance responses may be cached in memory for about 15 minutes</li>
+                  <li>• Case and feedback records are held in server memory and generally expire within 6 hours; guidance responses may be cached in memory for about 15 minutes</li>
                   <li>• Some consent and audit metadata may remain in memory until service restart; infrastructure providers may retain operational logs</li>
                   <li>• Anthropic may retain AI inputs and outputs for up to 30 days under its standard commercial API terms</li>
                   <li>• No analytics identifiers or fingerprinting</li>
-                  <li>• An essential <code className="bg-muted px-1 rounded text-xs">od.sid</code> cookie, normally valid for 24 hours, provides session security and record ownership</li>
+                  <li>• An essential <code className="bg-muted px-1 rounded text-xs">od.sid</code> cookie, normally valid for 6 hours, provides session security and record ownership</li>
                   <li>• Session cache keys are prefixed by session ID to prevent cross-session data leakage</li>
                   <li>• An NLP-based redactor (<code className="bg-muted px-1 rounded text-xs">compromise.js</code>) attempts to remove common identifiers before AI processing, but automated redaction may miss sensitive details</li>
                   <li>• CSS color injection uses an allowlist (<code className="bg-muted px-1 rounded text-xs">sanitizeColor()</code>) to prevent XSS</li>

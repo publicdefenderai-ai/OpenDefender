@@ -168,3 +168,39 @@ test('expired recovery answers are removed instead of restored', async ({ page }
   await expect(page.getByTestId('button-start-guidance')).toBeVisible();
   expect(await page.evaluate(() => sessionStorage.getItem('open-defender:case-guidance-recovery'))).toBeNull();
 });
+
+test('clearing an offline recovery erases answers before the server responds and after failure', async ({ page }) => {
+  await setup(page);
+  const key = 'open-defender:case-guidance-recovery';
+  await page.goto('/chat');
+  await page.evaluate(key => sessionStorage.setItem(key, JSON.stringify({
+    expiresAt: Date.now() + 60_000, reviewingTimedOutAnswers: true, guidanceTimedOut: false,
+    pendingGuidanceData: { guidanceMode: 'rules', consentGiven: true, jurisdiction: 'PR',
+      charges: [], chargesUnknown: true, caseStage: 'pretrial', custodyStatus: 'released',
+      selectedConcerns: [], civilUrgency: {} },
+  })), key);
+  let release!: () => void;
+  const hold = new Promise<void>(resolve => { release = resolve; });
+  await page.route('**/api/session/clear', async route => {
+    await hold;
+    await route.abort('internetdisconnected');
+  });
+  await page.goto('/chat?flow=case-roadmap');
+  await expect(page.getByTestId('button-generate-guidance')).toBeVisible();
+  const saved = () => page.evaluate(key => sessionStorage.getItem(key), key);
+  expect(await saved()).toContain('pretrial');
+  await page.getByTestId('button-open-clear-session').click();
+  const sent = page.waitForRequest('**/api/session/clear');
+  await page.getByTestId('button-confirm-clear-session').click();
+  await sent;
+  try {
+    expect(await saved()).toBeNull();
+  } finally {
+    release();
+  }
+  await expect(page.getByTestId('button-confirm-clear-session')).toBeEnabled();
+  expect(await saved()).toBeNull();
+  await page.reload();
+  await expect(page.getByTestId('button-choose-rules')).toBeVisible();
+  expect(await saved()).toBeNull();
+});

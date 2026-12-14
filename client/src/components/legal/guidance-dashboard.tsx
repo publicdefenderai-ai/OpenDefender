@@ -2090,7 +2090,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                 </div>
                 <div className="flex items-center gap-2">
                   <Clock className="h-4 w-4 text-primary flex-shrink-0" />
-                  <span>{t('legalGuidance.dashboard.privacyNotice.autoDelete', 'Auto-deletes in 24 hours')}</span>
+                  <span>{t('legalGuidance.dashboard.privacyNotice.autoDelete', 'Case records generally expire from server memory within 6 hours')}</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <BrandShieldIcon size={16} />

@@ -1,3 +1,4 @@
+import { attorneyUploadOptions } from '../shared/document-input-policy';
 import { describe, it, expect } from 'vitest';
 import { publicUploadSchema, summaryMode } from '../shared/document-input-policy';
 import { buildLetter, letterTypes } from '../shared/neutral-letter-templates';
@@ -28,4 +29,11 @@ describe('local neutral letters', () => {
       expect(() => buildLetter({ letterType: 'employer-record-disclosure', answers })).toThrow();
     }
   });
+});
+
+it('limits attorney summary modes and languages to the structured options', () => {
+  expect(attorneyUploadOptions.parse({})).toEqual({ language: 'en', summaryType: 'legal_document' });
+  expect(attorneyUploadOptions.parse({ language: 'zh', summaryType: 'charging_document' }).summaryType).toBe('court_filing');
+  expect(attorneyUploadOptions.safeParse({ summaryType: 'private narrative' }).success).toBe(false);
+  expect(attorneyUploadOptions.safeParse({ language: 'private narrative' }).success).toBe(false);
 });

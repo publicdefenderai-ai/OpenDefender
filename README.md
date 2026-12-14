@@ -43,7 +43,7 @@ Each page includes actionable steps, vetted external resources, FAQs, and nation
 ### Case Roadmap
 - **Jurisdiction and charge-aware:** Enter your state, charge type, case stage, and custody status to get information calibrated to your specific combination of circumstances
 - **Civil emergency triage:** If housing, employment, childcare, or immigration situations are active alongside a criminal case, the Roadmap surfaces those concerns and links to the relevant life support resources
-- **Privacy-first:** A 24-hour session cookie provides security and record ownership. Case inputs and guidance are held in server memory rather than a permanent case database and generally expire within 24 hours or on server restart; some consent/audit metadata can remain in memory until restart.
+- **Privacy-first:** A six-hour session cookie provides security and record ownership. Case inputs and guidance are held in server memory rather than a permanent case database and generally expire within six hours or on server restart. Provider and operational records have separate retention periods.
 - **AI-assisted:** Claude Sonnet 4.6 generates the AI Roadmap mode. A non-AI rules-based Roadmap is also available and serves as a fallback.
 - **Informational, not advisory:** The Roadmap provides general legal information for your charge type and stage — users seeking legal advice are prompted to obtain counsel
 

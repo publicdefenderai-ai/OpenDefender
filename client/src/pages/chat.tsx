@@ -1442,7 +1442,7 @@ function ChatConversation() {
                 }
               />
               <p className="text-xs text-muted-foreground text-center mt-3">
-                {t('chat.footer.privacy', 'Case records are held temporarily in server memory and generally expire within 24 hours')}
+                {t('chat.footer.privacy', 'Case records are held temporarily in server memory and generally expire within 6 hours')}
               </p>
             </div>
           </div>

@@ -214,7 +214,7 @@ export default {
       "freeTitle": "始终免费",
       "freeDesc": "了解您的权利不应花钱。OpenDefender对任何有需要的人免费开放。",
       "privacyTitle": "隐私受到保护",
-      "privacyDesc": "服务使用24小时会话 Cookie 和临时内存记录。详情请参阅隐私政策。",
+      "privacyDesc": "服务使用6小时会话 Cookie 和临时内存记录。详情请参阅隐私政策。",
       "earlyKnowledgeTitle": "早了解，结果更好",
       "earlyKnowledgeDesc": "研究表明，早期获得法律信息会带来更好的案件结果。保释条件、指控和警察问询发生在大多数人见到律师之前。我们的存在就是为了填补这一空白。",
       "multilingualTitle": "提供您所用的语言",
@@ -655,7 +655,7 @@ export default {
           "juryInstructions": { "title": "陪审团指示参考", "summary": "与指控记录关联的精选指示系列名称、编号和公共文件路径。", "freshness": "覆盖范围有选择性，应向发布法院核对。", "limitation": "部分系列需要付费，并非所有指控或司法辖区都有指示参考。", "evidence": "覆盖层包含精选参考；编号不证明当前指示文字相同。" },
           "validation": { "title": "外部验证服务", "summary": "可选服务用于支持引文、判例、法条和市政条例检查。", "freshness": "服务商可用性和响应会在请求时变化。", "limitation": "有条件的验证不保证法律准确性。服务覆盖、认证、速率限制和查询质量都会影响结果。", "evidence": "记录的服务包括 CourtListener、OpenLaws 和 LOCUS-v1。LOCUS 只作为地方条例指控的补充来源。" },
           "statistics": { "title": "内容中引用的统计数据", "summary": "教育和支持内容使用的公共统计参考，与法律规则数据集分开。", "freshness": "即使出版物仍可访问，统计数据也可能过时；引用的版本很重要。", "limitation": "BJS 分析和实时犯罪统计 API 不是当前启用的产品数据源。历史统计不能预测个人案件。", "evidence": "来源包括美国量刑委员会 2024 财政年度 Sourcebook，以及 BJS 关于大城市县重罪被告和审前拘留的研究；请查看每份出版物的范围和日期。" },
-          "ai": { "title": "AI 指导服务商", "summary": "披露用于案件指导、摘要和文书辅助的外部服务商。", "freshness": "服务商和模型细节可能变化；请查看当前产品披露。", "limitation": "AI 输出可能不完整、是估算、翻译错误或不正确。它不是律师、法律建议或引用来源的替代品。", "evidence": "服务商：Anthropic Claude Sonnet 4 (claude-sonnet-4-6) API。处理前，OpenDefender 会尝试隐藏姓名、电话、地址和社会安全号码等常见标识符，但可能遗漏细节。API 提示不会用于训练模型；Anthropic 根据标准条款可能保留 API 数据最多 30 天。OpenDefender 将案件和反馈记录暂时保存在服务器内存中，通常在 24 小时内或重启时过期。此服务不受律师-客户保密特权保护。" }
+          "ai": { "title": "AI 指导服务商", "summary": "披露用于案件指导、摘要和文书辅助的外部服务商。", "freshness": "服务商和模型细节可能变化；请查看当前产品披露。", "limitation": "AI 输出可能不完整、是估算、翻译错误或不正确。它不是律师、法律建议或引用来源的替代品。", "evidence": "服务商：Anthropic Claude Sonnet 4 (claude-sonnet-4-6) API。处理前，OpenDefender 会尝试隐藏姓名、电话、地址和社会安全号码等常见标识符，但可能遗漏细节。API 提示不会用于训练模型；Anthropic 根据标准条款可能保留 API 数据最多 30 天。OpenDefender 将案件和反馈记录暂时保存在服务器内存中，通常在 6 小时内或重启时过期。此服务不受律师-客户保密特权保护。" }
         }
       }
     },
@@ -2550,7 +2550,7 @@ export default {
       "title": "了解您的案件路线图",
       "cancel": "取消",
       "stepProgress": "第{{current}}步，共{{total}}步：{{title}}",
-      "privacyNotice": "为保障安全，我们会使用会话 Cookie。案件记录保存在服务器内存中，通常会在24小时内删除。",
+      "privacyNotice": "为保障安全，我们会使用会话 Cookie。案件记录保存在服务器内存中，通常会在6小时内删除。",
       "steps": {
         "consent": "隐私与同意",
         "jurisdiction": "你的州",
@@ -2564,7 +2564,7 @@ export default {
         "bullet1Head": "法律信息，非法律建议。",
         "bullet1Body": "我们解释您的权利和预期流程——我们不告诉您该怎么做。如需针对您案件的建议，律师（例如公设辩护人或法律援助律师）是您最好的资源。",
         "bullet2Head": "从设计之初就保护隐私。",
-        "bullet2Body": "您的回答暂存在服务器内存中，而非永久案件数据库。记录通常会在24小时内删除，或在服务重启时清除。",
+        "bullet2Body": "您的回答暂存在服务器内存中，而非永久案件数据库。记录通常会在6小时内删除，或在服务重启时清除。",
         "cardATitle": "量身定制的AI指导",
         "cardARecommended": "推荐",
         "cardABody": "根据您的具体指控、所在州和案件阶段，生成量身定制的案件路线图。",
@@ -2931,12 +2931,12 @@ export default {
       },
       "privacyNotice": {
         "title": "你的隐私受到保护",
-        "text": "本指导根据你的输入生成。案件记录暂存在服务器内存而非永久案件数据库中，通常在24小时内或服务重启时清除。",
+        "text": "本指导根据你的输入生成。案件记录暂存在服务器内存而非永久案件数据库中，通常在6小时内或服务重启时清除。",
         "encrypted": "数据传输过程加密；临时记录保存在服务器内存中",
-        "autoDelete": "案件记录通常在24小时内从内存过期",
+        "autoDelete": "案件记录通常在6小时内从内存过期",
         "piiRedacted": "自动遮盖会尝试在 AI 处理前移除常见身份信息",
         "deleteNow": "立即删除我的数据",
-        "deleteNote": "永久删除所有会话数据"
+        "deleteNote": "清除此标签页中用于恢复的回答，并请求 OpenDefender 删除案件数据。服务商另有数据保留规则。"
       }
     }
   },
@@ -3024,7 +3024,7 @@ export default {
       "startHere": "从这里开始",
       "alternativeStartPrefix": "或者从",
       "alternativeStartLabel": "最初 24 小时指南开始",
-      "privacyNote": "你的回答暂存在服务器内存中，通常在24小时内过期"
+      "privacyNote": "你的回答暂存在服务器内存中，通常在6小时内过期"
     },
     "howItWorks": {
       "title": "个性化指导是如何运作的",
@@ -3085,15 +3085,15 @@ export default {
       "noStorageTitle": "临时处理",
       "noStorageDesc": "案件输入会使用临时服务器内存，并可能发送至 Anthropic 生成 AI 指导",
       "sessionOnlyTitle": "已披露的保留期限",
-      "sessionOnlyDesc": "案件记录通常在24小时内到期；提供商记录可能保留更久",
+      "sessionOnlyDesc": "案件记录通常在6小时内到期；提供商记录可能保留更久",
       "autoDeleteTitle": "自动删除",
-      "autoDeleteDesc": "临时案件记录通常在24小时内或服务重启时清除",
+      "autoDeleteDesc": "临时案件记录通常在6小时内或服务重启时清除",
       "anonymousTitle": "无需公众账户",
       "anonymousDesc": "无需公众账户；会使用必要的会话 Cookie 和运营元数据",
       "disclaimer": "本工具仅提供一般性法律信息和指导。它不能替代专业法律建议。请务必就你案件的具体情况咨询合格的律师。",
       "getStartedButton": "立即开始",
       "learnRightsButton": "先了解你的权利",
-      "footerBanner": "我们使用24小时会话 Cookie 和临时内存案件记录。详情请参阅隐私政策。"
+      "footerBanner": "我们使用6小时会话 Cookie 和临时内存案件记录。详情请参阅隐私政策。"
     },
     "exitWarning": {
       "title": "离开之前",
@@ -3110,7 +3110,7 @@ export default {
       "successTitle": "会话已清除",
       "successMessage": "当前可访问的案件记录已从 OpenDefender 内存中清除。",
       "errorTitle": "错误",
-      "errorMessage": "清除会话失败，请重试。"
+      "errorMessage": "已清除此标签页中用于恢复的回答。无法确认服务器是否已删除数据。请在联网后重试。"
     },
     "sessionExpired": {
       "title": "您的会话已过期",
@@ -5565,7 +5565,7 @@ export default {
       },
       "serverRestart": {
         "title": "在浏览器中运行的表单和工具",
-        "description": "记录清除和附带后果筛查工具在您的浏览器中处理答案。我们的照护者表格选择器链接到官方文件，不收集您家庭的表格答案。接案材料、支持页面的信函编辑器，以及减轻情节备忘录工具的基本表单和导出功能，不会将内容发送给 AI 处理。可选的 AI 润色和 AI 信函生成器会发送输入的信息进行处理。常规网站请求、必要 Cookie 和技术日志仍然适用。"
+        "description": "记录清除和附带后果筛查工具在您的浏览器中处理答案。我们的照护者表格选择器链接到官方文件，不收集您家庭的表格答案。接案材料、支持页面的信函编辑器，以及减轻情节备忘录工具的基本表单和导出功能，不会将内容发送给 AI 处理。信函生成器在浏览器中生成草稿，不会将信函内容发送给 Anthropic。可选的 AI 润色功能会发送输入的信息进行处理。常规网站请求、必要 Cookie 和技术日志仍然适用。"
       }
     },
     "documentSummarizer": {
@@ -5655,7 +5655,7 @@ export default {
         "title": "外部数据源",
         "description": "我们的平台访问公共法律数据库和服务来为您提供信息：",
         "services": {
-          "anthropic": "Anthropic Claude Sonnet 4.6：用于案件指导、文件摘要、AI 信函生成、律师文件起草与摘要，以及可选的减轻情节 AI 润色。AI 处理前的自动遮盖可能遗漏敏感细节。API 输入和输出通常在30天内删除，但安全和法律要求可能构成例外；默认不用于模型训练。请参阅 ",
+          "anthropic": "Anthropic Claude Sonnet 4.6：用于案件指导、文件摘要、律师文件起草与摘要，以及可选的减轻情节 AI 润色。AI 处理前的自动遮盖可能遗漏敏感细节。API 输入和输出通常在30天内删除，但安全和法律要求可能构成例外；默认不用于模型训练。请参阅 ",
           "anthropicTermsLink": "Anthropic 的商业 API 条款",
           "anthropicTermsSuffix": "，了解其数据保留的更多信息。",
           "govInfo": "GovInfo.gov API - 用于联邦刑事法规（美国法典第18编）",
@@ -6218,7 +6218,7 @@ export default {
       "errorDesc": "语音输入出现错误，请重试。"
     },
     "footer": {
-      "privacy": "案件记录暂存在服务器内存中，通常在24小时内过期"
+      "privacy": "案件记录暂存在服务器内存中，通常在6小时内过期"
     },
     "exitWarning": {
       "title": "您有尚未导出的指导内容",
@@ -7864,7 +7864,7 @@ export default {
     "immigrationGuidance": "移民指导",
     "immigrationGuidanceDesc": "ICE执法、工作场所突击检查、保释听证和移民执法期间的权利。",
     "privacyLabel": "隐私优先：",
-    "privacyText": "我们使用24小时会话 Cookie 和临时内存案件记录。详情请参阅隐私政策。",
+    "privacyText": "我们使用6小时会话 Cookie 和临时内存案件记录。详情请参阅隐私政策。",
     "sections": {
       "getHelp": {
         "title": "获取帮助",
@@ -8696,10 +8696,10 @@ export default {
     },
     "aiDisclosure": {
       "title": "人工智能技术披露",
-      "p1": "明确标注为 AI 辅助的功能使用 Anthropic Claude Sonnet 4.6，包括案件路线图与聊天指导、减轻情节叙述润色、信函生成、文件摘要与问答，以及律师文件生成与摘要。",
+      "p1": "明确标注为 AI 辅助的功能使用 Anthropic Claude Sonnet 4.6，包括案件路线图与聊天指导、减轻情节叙述润色、文件摘要，以及律师文件生成与摘要。",
       "p2": "案件路线图包含规则模式，并可在 AI 不可用时使用该模式。规则模式不会向 Anthropic 发送路线图输入。大多数其他 AI 辅助功能在 Anthropic 不可用时会显示错误。",
       "p3": "静态权利、支持、筛查和资源页面不会在请求时用 AI 生成文字。其内容来自公共法律来源以及精选或有时经过综合的数据集，仍可能不完整、属于估算、已过时、翻译有误或不正确。",
-      "p4": "案件和反馈记录保存在服务器内存中，而非永久数据库，通常在24小时内或服务重启时清除。指导可能缓存约15分钟。部分同意、审计、安全和运营元数据可能保留到重启，或保留在提供商日志中。",
+      "p4": "案件和反馈记录保存在服务器内存中，而非永久数据库，通常在6小时内或服务重启时清除。指导可能缓存约15分钟。部分同意、审计、安全和运营元数据可能保留到重启，或保留在提供商日志中。",
       "p5": "AI 生成文字不能替代持牌律师建议，也无法针对每项事实定制。AI 可能遗漏信息、出错或给出过时引证。请向律师和最新官方来源核实重要细节、截止日期和引证。",
       "p6_pre": "AI 处理前，我们会尝试遮盖姓名、电话、地址和社会安全号码等常见身份信息。自动遮盖可能遗漏敏感内容，请勿提交不必要的个人信息。完整详情请参阅",
       "p6_post": "。"

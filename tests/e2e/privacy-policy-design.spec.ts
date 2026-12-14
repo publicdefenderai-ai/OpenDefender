@@ -21,6 +21,12 @@ for (const language of ["en", "es", "zh"] as const) {
       const policy = { en, es, zh }[language].translation.privacyPolicy;
       const supplement = privacySupplementCopy[language];
       const documentCopy = policy.documentSummarizer;
+      const letters = {en: 'Letter Generator', es: 'Generador de Cartas', zh: '信函生成器'}[language];
+      await expect(article).toContainText(letters);
+      const retired = /letter generator|generador de cartas|信函生成|document Q&A|preguntas de documentos|文件摘要与问答/i;
+      expect(JSON.stringify(supplement.aiUse.bullets)).not.toMatch(retired);
+      expect(JSON.stringify(supplement.inventory.rows)).not.toMatch(retired);
+      expect({ en, es, zh }[language].translation.disclaimers.aiDisclosure.p1).not.toMatch(retired);
       const freeTextTerms = {en:'chat messages and other free-text input',es:'mensajes de chat y otros textos ingresados libremente',zh:'聊天消息和其他自由输入的文字'};
       expect(supplement.inventory.rows[0][1]).toContain(freeTextTerms[language]);
       await expect(article).toContainText(policy.caseData.memoryOnly.description);

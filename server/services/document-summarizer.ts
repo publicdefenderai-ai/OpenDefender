@@ -401,7 +401,7 @@ export async function summarizeDocument(request: DocumentSummaryRequest): Promis
       },
     };
 
-    devLog('summarizer', `Summary generated successfully. Document type: ${summary.documentType}`);
+    devLog('summarizer', 'Summary generated successfully');
 
     // IMPORTANT: Do not cache or store the summary - return immediately
     // The buffer and all data will be garbage collected after response is sent
@@ -409,7 +409,7 @@ export async function summarizeDocument(request: DocumentSummaryRequest): Promis
     return summary;
 
   } catch (error) {
-    devLog('summarizer', 'Error', error);
+    devLog('summarizer', 'Error');
 
     if (error instanceof Anthropic.APIError) {
       if (error.status === 429) {
@@ -609,7 +609,7 @@ export async function createSummaryBatch(documents: BatchDocumentItem[]): Promis
     resultsRecorded: false,
   });
 
-  devLog('batch-summarizer', `Created batch ${batch.id} with ${documents.length} documents`);
+  devLog('batch-summarizer', 'Created batch');
   opsLog('batch-summarizer', `Batch submitted: docs=${documents.length}`);
 
   return {
@@ -733,5 +733,5 @@ export async function cancelSummaryBatch(batchId: string): Promise<void> {
   }
   await anthropic.messages.batches.cancel(batchId);
   batchRegistry.delete(batchId);
-  devLog('batch-summarizer', `Cancelled batch ${batchId}`);
+  devLog('batch-summarizer', 'Cancelled batch');
 }

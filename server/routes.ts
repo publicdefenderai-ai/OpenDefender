@@ -1,8 +1,10 @@
+import { BatchAccess } from './utils/batch-access';
+import { protectPrivateResponses } from './utils/private-responses';
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
 import { ExpiringMap } from "./utils/expiring-map";
 import { answeredBoolean } from "../shared/guidance-answers";
 import { letterRequestSchema, buildLetter } from '../shared/neutral-letter-templates';
-import { publicUploadSchema, summaryMode } from '../shared/document-input-policy';
+import { attorneyUploadOptions, publicUploadSchema, summaryMode } from '../shared/document-input-policy';
 import { parseChargePagination, paginateCharges } from "./charge-pagination";
 import type { Express, Request, Response, NextFunction } from "express";
 import { CLAUDE_MODEL_SONNET_DISPLAY_NAME } from "./config/ai-model";
@@ -97,6 +99,9 @@ export async function registerRoutes(
   app: Express,
   dependencies: RegisterRoutesDependencies = {},
 ): Promise<Server> {
+  protectPrivateResponses(app);
+  const publicBatches = new BatchAccess(PRIVATE_RECORD_TTL_MS, cancelSummaryBatch);
+  const attorneyBatches = new BatchAccess(60 * 60 * 1000, cancelSummaryBatch);
   const buildSourceCoverageReport =
     dependencies.buildPublicSourceCoverageReport ?? buildPublicSourceCoverageReport;
   const mitigationPolishMaxBodyBytes = getMitigationPolishMaxBodyBytes(process.env);
@@ -1965,7 +1970,7 @@ export async function registerRoutes(
     requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
     // Set SSE headers before writing anything
     res.setHeader('Content-Type', 'text/event-stream');
-    res.setHeader('Cache-Control', 'no-cache');
+    res.setHeader('Cache-Control', 'no-store');
     res.setHeader('Connection', 'keep-alive');
     res.setHeader('X-Accel-Buffering', 'no');
     res.flushHeaders();
@@ -2414,7 +2419,7 @@ export async function registerRoutes(
         });
       }
 
-      // Delete session data from storage
+      // Delete only this case. Batch access belongs to the browser session.
       await storage.deleteSessionData(sessionId);
 
       // Clear AI guidance cache (uses singleton already imported at top)
@@ -2453,6 +2458,7 @@ export async function registerRoutes(
         });
       }
 
+      if (req.sessionID) publicBatches.revoke(req.sessionID);
       // When the screener is open, the completed record may not be present in
       // React state. Use the express session binding to find and remove it.
       const sessionIds = requestedSessionId
@@ -2802,6 +2808,7 @@ export async function registerRoutes(
         if (clearedDocs > 0) {
           opsLog('attorney-session', `Cleared ${clearedDocs} document(s) on page unload`);
         }
+        attorneyBatches.revoke(sessionId);
         attorneySessionManager.terminateSession(sessionId, 'user');
       }
 
@@ -2824,6 +2831,7 @@ export async function registerRoutes(
         if (clearedDocs > 0) {
           opsLog('attorney-session', `Cleared ${clearedDocs} document(s) on session termination`);
         }
+        attorneyBatches.revoke(sessionId);
         attorneySessionManager.terminateSession(sessionId, 'user');
       }
 
@@ -3281,7 +3289,7 @@ export async function registerRoutes(
       (req as any).file = null;
 
       // Log anonymized metrics only (no content)
-      opsLog('doc-summary', `Completed: type=${summary.documentType}, pages=${summary.pageCount || 'N/A'}, tokens=${summary.usageMetrics.inputTokens}+${summary.usageMetrics.outputTokens}`);
+      opsLog('doc-summary', 'Completed');
 
       res.json({
         success: true,
@@ -3368,15 +3376,17 @@ export async function registerRoutes(
         }
       }
 
-      const language = (req.body.language as 'en' | 'es' | 'zh') || 'en';
-      const summaryType = ['notice', 'charging_document', 'court_order', 'police_report'].includes(req.body.summaryType) ? summaryMode(req.body.summaryType) : req.body.summaryType || 'legal_document';
-
-      devLog('attorney-doc-summary', `Processing ${file.originalname} (${file.size} bytes)`);
+      const options = attorneyUploadOptions.safeParse(req.body);
+      if (!options.success) {
+        req.file = undefined;
+        return res.status(400).json({ success: false, error: 'Invalid document options.' });
+      }
+      const { language, summaryType } = options.data;
 
       const summary = await summarizeDocument({
         file: file.buffer,
         mimeType: file.mimetype,
-        filename: file.originalname,
+        filename: 'Uploaded document',
         language,
         summaryType,
       });
@@ -3384,7 +3394,7 @@ export async function registerRoutes(
       // Clear file buffer
       (req as any).file = null;
 
-      opsLog('attorney-doc-summary', `Completed: type=${summary.documentType}, pages=${summary.pageCount || 'N/A'}`);
+      opsLog('attorney-doc-summary', 'Completed');
 
       res.json({
         success: true,
@@ -3467,9 +3477,12 @@ export async function registerRoutes(
           summaryType,
         }));
 
-        const result = await createSummaryBatch(documents);
+        const result = await publicBatches.submit(
+          req.sessionID, () => createSummaryBatch(documents),
+        );
         (req as any).files = null;
 
+        if (!result) return res.status(403).json({ success: false, error: 'Session unavailable.' });
         res.json({
           success: true,
           ...result,
@@ -3491,9 +3504,7 @@ export async function registerRoutes(
 
   /**
    * Poll for batch status and retrieve results when complete (public).
-   * Ownership note: batchId is generated by the Anthropic Batches API (opaque UUID).
-   * No user-derived content is stored here — the endpoint only proxies Anthropic
-   * batch status. Session-ownership binding is not required; rate limiting is sufficient.
+   * A provider ID alone never authorizes reading status or results.
    */
   app.get("/api/document-summary/batch/:batchId",
     searchRateLimiter,
@@ -3504,7 +3515,10 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'Invalid batch ID.' });
         }
 
-        const status = await getSummaryBatchStatus(batchId);
+        const status = await publicBatches.poll(
+          req.sessionID, batchId, getSummaryBatchStatus,
+        );
+        if (!status) return res.status(404).json({ success: false, error: 'Batch unavailable.' });
         res.json({ success: true, ...status });
       } catch (error) {
         errLog('[BatchSummary] Status error:', error);
@@ -3546,20 +3560,27 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'No documents provided.' });
         }
 
-        const language = (req.body.language as 'en' | 'es') || 'en';
-        const summaryType = req.body.summaryType || 'legal_document';
+        const options = attorneyUploadOptions.safeParse(req.body);
+        if (!options.success) {
+          req.files = undefined;
+          return res.status(400).json({ success: false, error: 'Invalid document options.' });
+        }
+        const { language, summaryType } = options.data;
 
-        const documents = files.map((f) => ({
+        const documents = files.map((f, index) => ({
           file: f.buffer,
           mimeType: f.mimetype,
-          filename: f.originalname,
+          filename: "Document " + (index + 1),
           language,
           summaryType,
         }));
 
-        const result = await createSummaryBatch(documents);
+        const result = await attorneyBatches.submit(
+          (req as any).attorneySession.sessionId, () => createSummaryBatch(documents),
+        );
         (req as any).files = null;
 
+        if (!result) return res.status(403).json({ success: false, error: 'Session unavailable.' });
         res.json({
           success: true,
           ...result,
@@ -3588,7 +3609,10 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'Invalid batch ID.' });
         }
 
-        const status = await getSummaryBatchStatus(batchId);
+        const status = await attorneyBatches.poll(
+          (req as any).attorneySession.sessionId, batchId, getSummaryBatchStatus,
+        );
+        if (!status) return res.status(404).json({ success: false, error: 'Batch unavailable.' });
         res.json({ success: true, ...status });
       } catch (error) {
         errLog('[AttorneyBatchSummary] Status error:', error);
@@ -3630,7 +3654,7 @@ export async function registerRoutes(
         sessionIdHash,
       });
 
-      opsLog('guidance-flag', `Flag submitted: ${parsed.data.flagReason} | ${parsed.data.jurisdiction ?? 'unknown'} | confidence: ${parsed.data.confidenceBucket ?? 'unknown'}`);
+      opsLog('guidance-flag', 'Flag submitted');
       res.json({ success: true, id: flag.id });
     } catch (error) {
       errLog('[GuidanceFlag] Error storing flag:', error);
