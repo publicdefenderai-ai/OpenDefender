@@ -1090,12 +1090,12 @@ describe('public document and letter privacy HTTP boundaries', () => {
     expect(lookup).not.toHaveBeenCalled();
     await owner.get(path).expect(200).expect('Cache-Control', 'no-store');
     await owner.delete('/api/session/synthetic-case-only').expect(200);
-    expect(service.cancelSummaryBatch).not.toHaveBeenCalled();
-    await owner.get(path).expect(200);
-    await owner.post('/api/session/clear').send({}).expect(200);
     expect(service.cancelSummaryBatch).toHaveBeenCalledWith('synthetic-batch');
     await owner.get(path).expect(404);
-    expect(lookup).toHaveBeenCalledTimes(2);
+    await owner.post('/api/session/clear').send({}).expect(200);
+    expect(service.cancelSummaryBatch).toHaveBeenCalledTimes(1);
+    await owner.get(path).expect(404);
+    expect(lookup).toHaveBeenCalledTimes(1);
   });
   it('rejects old narrative letter requests and serves fixed templates', async () => {
     expect((await request(privacyServer).post('/api/generate-letter').send({ letterType: 'utility-hardship', answers: { 'Additional context': 'My account of events' } })).status).toBe(400);
@@ -1144,6 +1144,8 @@ describe('clear-session ownership and guidance races', () => {
     const { validateLegalGuidance } = await import('../server/services/legal-accuracy-validator');
     const { generateClaudeGuidance } = await import('../server/services/claude-guidance');
     const owner = request.agent(privacyServer);
+    const { clearSessionCache } = await import('../server/services/claude-guidance');
+    vi.mocked(clearSessionCache).mockClear();
     await owner.get('/api/privacy-consent');
     const previous = process.env.ANTHROPIC_API_KEY;
     process.env.ANTHROPIC_API_KEY = 'fixture';
@@ -1173,10 +1175,13 @@ describe('clear-session ownership and guidance races', () => {
       await request(privacyServer).post('/api/legal-guidance/rules')
         .send({ ...VALID_BODY, sessionId: 'independent' }).expect(200);
       await owner.post('/api/session/clear').send({}).expect(200);
-      finish();
+      // Notification must not wait for the provider. Then verify the late
+      // completion reached its discard guard before inspecting storage.
       const response = await late;
       expect(response.status).toBe(409);
       expect(response.body).toEqual({ success: false, code: 'SESSION_EXPIRED' });
+      finish();
+      await vi.waitFor(() => expect(clearSessionCache).toHaveBeenCalledWith(sessionId));
       expect(caseStore[sessionId]).toBeUndefined();
       expect(caseStore['independent']).toBeDefined();
     } finally {
@@ -1186,9 +1191,11 @@ describe('clear-session ownership and guidance races', () => {
     }
   });
 
-  it('drops a pending stream after clear, even after the same browser starts a new case', async () => {
+  it.each(['clear', 'delete'])('ends a pending stream on %s and permits fresh guidance', async action => {
     const { streamClaudeGuidance } = await import('../server/services/claude-guidance');
     const owner = request.agent(privacyServer);
+    const { clearSessionCache } = await import('../server/services/claude-guidance');
+    vi.mocked(clearSessionCache).mockClear();
     await owner.get('/api/privacy-consent');
     const previous = process.env.ANTHROPIC_API_KEY;
     process.env.ANTHROPIC_API_KEY = 'fixture';
@@ -1203,16 +1210,22 @@ describe('clear-session ownership and guidance races', () => {
       return MOCK_AI_GUIDANCE_WITH_DRIFTING_CHARGE as any;
     });
     try {
+      if (action === 'delete') {
+        await owner.post('/api/legal-guidance/rules').send({ ...VALID_BODY, sessionId: 'to-delete' }).expect(200);
+      }
       const late = owner.post('/api/legal-guidance/stream')
         .send({ ...VALID_BODY, sessionId: 'before-clear', incidentDescription: 'Synthetic.' })
         .then(res => res);
       await Promise.race([pending, late.then(() => { throw Error('Stream ended before fixture started'); })]);
-      await owner.post('/api/session/clear').send({}).expect(200);
+      if (action === 'delete') await owner.delete('/api/session/to-delete').expect(200);
+      else await owner.post('/api/session/clear').send({}).expect(200);
       await owner.post('/api/legal-guidance/rules').send({ ...VALID_BODY, sessionId: 'after-clear' }).expect(200);
-      finish();
       const result = await late;
+      expect(result.text).toBe('data: {"type":"error","code":"SESSION_EXPIRED"}\n\n');
       expect(result.text).not.toContain('late-content');
       expect(result.text).not.toContain('complete');
+      finish();
+      await vi.waitFor(() => expect(clearSessionCache).toHaveBeenCalledWith('before-clear'));
       expect(caseStore['before-clear']).toBeUndefined();
       expect(caseStore['after-clear']).toBeDefined();
     } finally {

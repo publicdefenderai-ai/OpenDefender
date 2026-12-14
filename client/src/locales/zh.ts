@@ -3113,6 +3113,7 @@ export default {
       "errorMessage": "已清除此标签页中用于恢复的回答。无法确认服务器是否已删除数据。请在联网后重试。"
     },
     "sessionExpired": {
+      "answersCleared": "本次会话已结束。此标签页中保存的回答已清除。",
       "title": "您的会话已过期",
       "message": "由于 OpenDefender 的临时记录已到期或清除，此指导不再可访问。提供商和运营记录的保留期限详见隐私政策。",
       "cta": "开始新的问卷",

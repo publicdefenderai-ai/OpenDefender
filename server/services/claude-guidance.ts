@@ -38,7 +38,9 @@ const responseCache = new Map<string, CacheEntry>();
 // Reverse index: sessionId -> Set of cache keys belonging to that session
 const sessionCacheKeys = new Map<string, Set<string>>();
 const CACHE_TTL = 15 * 60 * 1000; // 15 minutes in milliseconds (privacy-focused)
-let cacheGeneration = 0;
+// Tokens exist only while a case has validation work in flight. Reusing a
+// cleared case ID must never make an older completion current again.
+const pendingEnrichment = new Map<string, Set<symbol>>();
 
 // Clean up expired cache entries periodically (every 5 minutes)
 setInterval(() => {
@@ -64,12 +66,13 @@ setInterval(() => {
 
 // Function to clear cache for a specific session (call on session end)
 export function clearSessionCache(sessionId?: string): void {
-  cacheGeneration += 1;
   if (!sessionId) {
+    pendingEnrichment.clear();
     responseCache.clear();
     sessionCacheKeys.clear();
     devLog('privacy', 'All guidance cache cleared');
   } else {
+    pendingEnrichment.delete(sessionId);
     const keys = sessionCacheKeys.get(sessionId);
     if (keys) {
       keys.forEach(k => responseCache.delete(k));
@@ -379,22 +382,35 @@ function startOptionalSourceEnrichment(
   phaseStart: number,
   cacheKey?: string,
   onUpdated?: () => Promise<void> | void,
+  sessionId?: string,
 ): void {
-  const generation = cacheGeneration;
+  const scope = sessionId ?? '';
+  const token = Symbol();
+  const pending = pendingEnrichment.get(scope) ?? new Set<symbol>();
+  pending.add(token);
+  pendingEnrichment.set(scope, pending);
+  const current = () => pendingEnrichment.get(scope) === pending && pending.has(token);
   // Synthetic release checks must not contact live enrichment providers.
   void validateLegalGuidance(guidance, context, {
     includeExternalSources: process.env.RELEASE_CHECK !== "true",
   })
     .then(async (validationResult) => {
-      if (generation !== cacheGeneration) return;
+      if (!current()) return;
       setGuidanceValidation(guidance, validationResult);
       if (cacheKey) {
+        // Rules-based results do not have a pre-existing AI cache entry.
+        if (sessionId) {
+          const keys = sessionCacheKeys.get(sessionId) ?? new Set<string>();
+          keys.add(cacheKey);
+          sessionCacheKeys.set(sessionId, keys);
+        }
         responseCache.set(cacheKey, { response: guidance, timestamp: Date.now() });
       }
       await onUpdated?.();
       opsLog('guidance', `Optional source enrichment completed in ${Date.now() - phaseStart}ms`);
     })
     .catch(() => {
+      if (!current()) return;
       if (guidance.validation?.sourceEnrichment) {
         guidance.validation.sourceEnrichment = {
           ...guidance.validation.sourceEnrichment,
@@ -403,6 +419,10 @@ function startOptionalSourceEnrichment(
         };
       }
       opsLog('guidance', `Optional source enrichment failed after ${Date.now() - phaseStart}ms`);
+    })
+    .finally(() => {
+      pending.delete(token);
+      if (!pending.size && pendingEnrichment.get(scope) === pending) pendingEnrichment.delete(scope);
     });
 }
 

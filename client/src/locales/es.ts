@@ -3113,6 +3113,7 @@ export default {
       "errorMessage": "Se borraron las respuestas de recuperación de esta pestaña. No se pudo confirmar la eliminación en el servidor. Inténtelo de nuevo cuando tenga conexión."
     },
     "sessionExpired": {
+      "answersCleared": "Esta sesión terminó. Se borraron las respuestas guardadas en esta pestaña.",
       "title": "Su sesión ha expirado",
       "message": "Esta orientación ya no está disponible porque el registro temporal de OpenDefender caducó o se borró. La retención de proveedores y operaciones se explica en la Política de Privacidad.",
       "cta": "Iniciar un nuevo cuestionario",

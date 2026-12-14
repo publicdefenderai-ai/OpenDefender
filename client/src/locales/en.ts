@@ -3111,6 +3111,7 @@ export default {
       "errorMessage": "This tab cleared its recovery answers. Server deletion could not be confirmed. Please try again when connected."
     },
     "sessionExpired": {
+      "answersCleared": "This session ended. Saved answers were cleared from this tab.",
       "title": "Your session has expired",
       "message": "This guidance is no longer accessible because the temporary OpenDefender record expired or was cleared. Provider and operational retention is described in the Privacy Policy.",
       "cta": "Start a new screener",

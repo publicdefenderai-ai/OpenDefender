@@ -556,12 +556,17 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     setFormGeneration(value => value + 1);
   }, [handleCancel]);
 
+  const endRecovery = useCallback(() => {
+    clearLocalAnswers();
+    toast({ title: t('case.sessionExpired.answersCleared') });
+  }, [clearLocalAnswers, t, toast]);
+
   const expireRecovery = useCallback(() => {
     const deadline = recoveryDeadline.current;
     if (deadline === undefined || Date.now() < deadline) return false;
-    clearLocalAnswers();
+    endRecovery();
     return true;
-  }, [clearLocalAnswers]);
+  }, [endRecovery]);
 
   // The tab-wide watcher still removes stored answers at the deadline.
   // Expiry closes the retry window, but a request accepted inside that window
@@ -647,6 +652,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
       if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
 
+      if (result?.code === 'SESSION_EXPIRED') {
+        endRecovery();
+        return;
+      }
       if (result && result.success) {
         // Wait a tick to ensure the API response is fully processed
         // This prevents partial rendering of guidance data
@@ -697,6 +706,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       }
     } catch (error: any) {
       if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
+      if (error?.code === 'SESSION_EXPIRED') {
+        endRecovery();
+        return;
+      }
       // Abort errors are either user-initiated cancels or the timeout handler
       // (which shows its own toast). Suppress the generic error toast for both.
       const isAbort = error?.name === 'AbortError' || controller.signal.aborted;
@@ -926,7 +939,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
                 </div>
                 {/* Keep cancellation readable and keyboard accessible. */}
                 <button
-                  onClick={handleCancel}
+                  onClick={recoveryDeadline.current !== undefined ? clearLocalAnswers : handleCancel}
                   className="case-state-cancel" data-testid="button-cancel-guidance-request"
                 >
                   {t('case.loading.cancel', 'Cancel')}

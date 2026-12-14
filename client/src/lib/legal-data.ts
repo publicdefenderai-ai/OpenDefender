@@ -145,6 +145,12 @@ export const legalDataApi = {
     });
 
     if (!response.ok || !response.body) {
+      if (response.status === 409 || response.status === 403) {
+        const data = await response.json().catch(() => null);
+        if (data?.code === 'SESSION_EXPIRED') {
+          throw Object.assign(new Error('Session expired'), { code: data.code });
+        }
+      }
       throw new Error(`HTTP ${response.status}: Failed to start guidance stream`);
     }
 
@@ -184,6 +190,9 @@ export const legalDataApi = {
           onProgress(totalChars, 100);
           return event as { success: boolean; sessionId: string; guidance: LegalGuidance };
         } else if (event.type === 'error') {
+          if (event.code === 'SESSION_EXPIRED') {
+            throw Object.assign(new Error('Session expired'), { code: event.code });
+          }
           throw new Error((event.error as string) || 'Streaming guidance failed');
         }
       }
