@@ -39,6 +39,7 @@ import { legalDataApi } from "@/lib/legal-data";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 import { OhioChargeConfirmationError, ohioReselectionNotice } from "@/lib/ohio-guidance-output";
 import { generateGuidancePDF } from "@/lib/pdf-generator";
+import { requiresNewYorkReselection } from "@shared/new-york-placeholder-hold";
 import { normalizeGuidance, type GuidanceViewModel } from "@shared/guidance-view-model";
 import { useNavigationGuard } from "@/contexts/navigation-guard";
 import { useToast } from "@/hooks/use-toast";
@@ -410,7 +411,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         const savedState = String(savedCase?.jurisdiction ?? '').trim().toUpperCase();
         const ohioCase = savedState === 'OH' || savedState === 'OHIO';
         const savedCharges = Array.isArray(savedCase?.charges) ? savedCase.charges.join(', ') : savedCase?.charges;
-        setGuidanceResult(normalizeGuidance({ ...guidance, sessionId: urlSessionId }, ohioCase ? {
+        setGuidanceResult(normalizeGuidance({
+          ...guidance, sessionId: urlSessionId,
+          newYorkReselectionRequired: requiresNewYorkReselection(guidance, savedCase),
+        }, ohioCase ? {
           jurisdiction: savedState,
           charges: [...new Set([savedCharges, guidance.caseData?.charges].filter(Boolean))].join(', '),
         } : undefined) as EnhancedGuidanceResult);
@@ -441,7 +445,12 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       attempts += 1;
       try {
         const data = await legalDataApi.getLegalGuidance(pendingEnrichmentSessionId);
-        const refreshed = normalizeGuidance(data.guidance);
+        // An enrichment response may omit the original saved case. The existing
+        // hold survives the merge below because unheld models omit the flag.
+        const refreshed = normalizeGuidance({
+          ...data.guidance,
+          newYorkReselectionRequired: requiresNewYorkReselection(data.guidance ?? {}, data.case),
+        });
         const status = refreshed.validation?.sourceEnrichment?.status;
         if (!stopped && status && status !== 'pending') {
           setGuidanceResult(current => current ? {

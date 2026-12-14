@@ -1,5 +1,6 @@
 import { TEXAS_BASELINE_HOLD_IDS } from "./texas-baseline-hold";
-import { NEW_YORK_PLACEHOLDER_HOLD_IDS } from './new-york-placeholder-hold';
+import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from './new-york-placeholder-hold';
+export { NY_CHARGE_IDS_REQUIRING_RESELECTION };
 import { texasHeldHinderingId, texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedRecords } from "./texas-reviewed";
 import { texasDwiRecords } from "./texas-dwi";
 import { floridaRemainingChargeText, floridaRemainingDisplayName } from "./florida-legacy-remaining";
@@ -94538,55 +94539,7 @@ export const CHARGE_ID_ALIASES: Record<string, string> = {
   'ca-noise-violation': 'ca-disturbing-the-peace',
 };
 
-/**
- * Historical NY labels that are intentionally not auto-promoted to a current
- * offense. They are retained only so saved cases can show a reselect notice;
- * the user must choose the exact current charge before charge-specific
- * guidance is generated.
- */
-export const NY_CHARGE_IDS_REQUIRING_RESELECTION = new Set([
-  ...NEW_YORK_PLACEHOLDER_HOLD_IDS,
-  'ny-distribution-of-controlled-substance',
-  'ny-manufacturing-controlled-substance',
-  'ny-drug-trafficking',
-  'ny-possession-of-drug-paraphernalia',
-  'ny-maintaining-drug-house',
-  'ny-personal-use-of-cannabis',
-  'ny-marijuana-unlawful-possession',
-  'ny-unlawful-possession-of-cannabis-second-degree',
-  'ny-drug-school-zone-enhancement',
-  // Rows whose API result is a missing section or a materially different
-  // offense/penalty provision. These remain historical inputs only.
-  'ny-wire-fraud',
-  'ny-mail-fraud',
-  'ny-probation-violation',
-  'ny-open-container-violation',
-  'ny-minor-in-possession',
-  'ny-illegal-fireworks',
-  'ny-juvenile-transfer-adult-court',
-  'ny-juvenile-delinquency-felony',
-  'ny-juvenile-delinquency-misdemeanor',
-  'ny-auto-burglary',
-  'ny-credit-card-fraud',
-  'ny-embezzlement',
-  'ny-failure-to-appear',
-  'ny-driving-without-insurance',
-  'ny-expired-inspection',
-  'ny-truancy',
-  'ny-littering',
-  'ny-hunting-fishing-no-license',
-  'ny-animal-at-large',
-  'ny-illegal-camping',
-  'ny-panhandling',
-  'ny-gang-enhancement',
-  // These labels require elements/grade/penalty that the mapped provision
-  // does not independently establish; keep them as historical inputs only.
-  'ny-bank-robbery',
-  'ny-felon-in-possession-of-firearm',
-  'ny-attempted-murder',
-  'ny-attempted-robbery',
-  'ny-attempted-sexual-assault',
-]);
+
 
 /**
  * The NY Senate API uses the statutory title, while several legacy selector
