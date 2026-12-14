@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(1150);
+  expect(charges).toHaveLength(1198);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -620,4 +620,33 @@ test("Texas public danger choices preserve conduct, grade and attendance thresho
   expect(await groupedIds("Public Order")).toContain("tx-pc-22-10-unattended");
   expect(await groupedIds("Violent Crimes")).not.toContain("tx-pc-22-08-ordinary");
   expect(await groupedIds("DUI & Traffic")).not.toContain("tx-pc-22-10-unattended");
+});
+
+test('Texas recruitment, real property fraud and disaster choices retain exact conduct, grade and group membership',async({request})=>{
+  const charges = await allTexasCharges(request);
+  const packet = JSON.parse(readFileSync('shared/texas-fraud-recruitment.json','utf8'));
+  expect(packet).toHaveLength(48);
+  const response=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group:'Fraud',limit:500}});
+  expect(response.ok()).toBe(true);
+  const filtered=await response.json();
+  expect(filtered.pagination.nextOffset).toBeNull();
+  const groupIds=new Set(filtered.charges.map((row:{id:string})=>row.id));
+  for(const row of packet){
+    const actual=charges.filter(c=>c.id===row.id);
+    expect(actual, row.id).toHaveLength(1);
+    expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+    expect(groupIds.has(row.id)).toBe(true);
+  }
+  const find=(suffix:string)=>{
+    const id='tx-pc-32-'+suffix;
+    const charge=charges.find(c=>c.id===id);
+    expect(charge, id).toBeDefined();
+    return charge!;
+  };
+  expect(find('441-a-e-1').description).toContain('60th day');
+  expect(find('441-b-e-7').maxPenalty).toContain('First-degree felony');
+  expect(find('60-b-2-b-ii-low-d-2').description).toContain('residence homestead');
+  expect(find('60-b-2-b-i-high').description).toContain('without a §32.60(d) increase');
+  expect(find('61-b-3-d').maxPenalty).toContain('First-degree felony');
+  expect(find('61-b-4-e').description).toContain('missing because of the disaster');
 });

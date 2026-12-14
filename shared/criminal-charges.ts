@@ -94936,6 +94936,14 @@ for (const group of ["Property Crimes", "Theft Crimes"]) {
   const ids = texasReviewedRecords.filter(row => ["31.11", "31.20"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
 }
+// Chapter 32 recruitment, real property fraud and disaster solicitation.
+for (const group of ["Fraud", "Fraud Crimes", "Property Crimes", "Theft & Property"]) {
+  const ids = texasReviewedRecords.filter(row => {
+    const section = row.references[0].section;
+    return section === "32.60" || (group.startsWith("Fraud") && ["32.441", "32.61"].includes(section));
+  }).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
 for (const group of ["Fraud Crimes", "Theft Crimes"]) {
   const ids = texasReviewedRecords.filter(row => ["31.04", "32.21", "32.31", "32.315", "32.51"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
