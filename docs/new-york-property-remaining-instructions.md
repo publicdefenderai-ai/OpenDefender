@@ -25,3 +25,9 @@ Spanish and Chinese are draft translations. School/camp branches §140.10(b)–(
 The replay command is `node scripts/data-review/new-york-property-remaining-instructions/review.mjs --check`. Focused tests independently verify identities, subdivision spans, dependency dates, certification, posted-versus-personal requests, railroad posting, exclusion of the disputed gloss, translations, coordinated tamper rejection and no offense-inventory inflation.
 
 No publication, source activation, receipt changes, imports or production/database operations are included.
+
+## Railroad amendment comparison
+
+The [Senate signing row and final S3451B text](https://www.nysenate.gov/legislation/bills/2011/S3451) and [two-page bill print](https://legislation.nysenate.gov/pdf/bills/2011/S3451B) supply chapter 176 of 2011. Section 1 removes the local designation clause from §140.10(g). Designation and conspicuous posting remain in the [current provision](https://www.nysenate.gov/legislation/laws/PEN/140.10). Section 3 sets day 180 after July 20, 2011, which is January 16, 2012. The replay checks the numbered lines on both pages against the final text and compares the result of that deletion to the exact statutory span.
+
+Only the final print blocks and signing row are retained from the Senate page. The separate PDF is complete. Run `python3 scripts/data-review/new-york-property-remaining-instructions/check-railroad.py` with PyMuPDF 1.26.5 to compare both page extractions. The earlier chronology, full court instruction and discrepancy with [§140.00(5)](https://www.nysenate.gov/legislation/laws/PEN/140.00) remain open. No other branch or translated text changed.

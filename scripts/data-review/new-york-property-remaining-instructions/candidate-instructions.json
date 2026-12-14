@@ -289,7 +289,36 @@
       },
       "incorporatedExcerptIds": [
         "zone"
-      ]
+      ],
+      "chronology": {
+        "scope": "140.10(g)",
+        "bill": "S3451B",
+        "chapter": "L. 2011 ch. 176",
+        "signedDate": "2011-07-20",
+        "effectiveDate": "2012-01-16",
+        "evidenceSha256": "ef1c05ded914795bb75aaa0ac2c4be00a55c0755c399e9d7a2e6eb05d07a84e6",
+        "amendment": {
+          "section": 1,
+          "page": 1,
+          "lines": [
+            1,
+            7
+          ],
+          "deleted": ", pursuant to section eighty-three-b of the railroad law, by the city or county in which such property is located"
+        },
+        "commencement": {
+          "section": 3,
+          "page": 2,
+          "lines": [
+            12,
+            13
+          ],
+          "daysAfterEnactment": 180
+        },
+        "status": "amendment_only_initial_history_pending",
+        "clearsHold": false,
+        "publicationReady": false
+      }
     }
   ],
   "holds": [

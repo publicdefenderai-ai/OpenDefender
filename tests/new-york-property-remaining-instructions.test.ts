@@ -39,3 +39,31 @@ describe('Remaining bounded NY property instruction scopes',()=>{
  });
  it('does not count new offenses or clear publication readiness',async()=>{const {inventory}=await loadResearch();expect(inventory.packets.some((p:any)=>p.name==='new-york-property-remaining-instructions')).toBe(false);expect(inventory.counts.publicationReady).toBe(0);expect(packet.status).toBe('candidate_instructions_no_publication_or_activation');});
 });
+
+import {compareRailroad} from '../scripts/data-review/new-york-property-remaining-instructions/railroad.mjs';
+
+describe('Railroad amendment under L. 2011 ch. 176',()=>{
+ const file=JSON.parse(fs.readFileSync(path+'railroad.json','utf8'));
+ const row=packet.records[3];
+ it('binds only (g) to the last print and computes the date from the signed row',()=>{
+   expect(packet.records.filter((r:any)=>r.chronology)).toEqual([row]);
+   expect(row.chronology).toMatchObject({scope:'140.10(g)',bill:'S3451B',signedDate:'2011-07-20',
+     effectiveDate:'2012-01-16',clearsHold:false,publicationReady:false});
+   expect(row.chronology.amendment.deleted).toContain('by the city or county');
+   expect(row.incorporatedExcerptIds).toEqual(['zone']);
+   expect(packet.holds[0].excerptId).toBe('unresolved-gloss');
+ });
+ it('rejects mismatched signing, print, commencement and subdivision independently of file hashes',()=>{
+   const replay=(v:any,s=row.statutoryEvidence)=>compareRailroad(v,s);
+   expect(replay(file)).toEqual(row.chronology);
+   for(const [key,value] of [['bill','S3451A'],['signedDate','2011-07-21'],['signatureRowHtml','signed chap.175']]){
+     expect(()=>replay({...file,bill:{...file.bill,[key]:value}})).toThrow('signing or version');
+   }
+   for(const [i,word] of [[0,'county'],[1,'eightieth']] as const){
+     const copy=structuredClone(file);
+     copy.print.pages[i]=copy.print.pages[i].replace(word,'changed');
+     expect(()=>replay(copy)).toThrow('print and bill');
+   }
+   expect(()=>replay(file,packet.records[2].statutoryEvidence)).toThrow('current text');
+ });
+});
