@@ -1104,3 +1104,122 @@ describe('public document and letter privacy HTTP boundaries', () => {
     expect(response.body.letter).toContain('Please respond in writing');
   });
 });
+
+// Use fresh route limiters so the in-flight and multi-browser exercises
+// have their own submission budget, independent of other HTTP fixtures.
+describe('clear-session ownership and guidance races', () => {
+  let privacyServer: import('node:http').Server;
+  beforeAll(async () => {
+    const { registerRoutes } = await import('../server/routes');
+    const session = (await import('express-session')).default;
+    const app = express();
+    app.use(session({ secret: 'synthetic-clear-session', resave: false, saveUninitialized: true }));
+    app.use(express.json());
+    privacyServer = await registerRoutes(app);
+    await new Promise<void>(resolve => privacyServer.listen(0, '127.0.0.1', resolve));
+  });
+  afterAll(async () => { if (privacyServer?.listening) await new Promise<void>(resolve => privacyServer.close(() => resolve())); });
+  it('revokes only the caller’s batches when clearing a foreign case returns 403', async () => {
+    const service = await import('../server/services/document-summarizer');
+    const owner = request.agent(privacyServer);
+    const caller = request.agent(privacyServer);
+    const sessionId = 'synthetic-foreign-case';
+    await owner.post('/api/legal-guidance/rules').send({ ...VALID_BODY, sessionId }).expect(200);
+    const cancel = vi.mocked(service.cancelSummaryBatch).mockClear();
+    for (const [browser, batchId] of [[owner, 'owner-job'], [caller, 'caller-job']] as const) {
+      vi.mocked(service.createSummaryBatch).mockResolvedValueOnce({ batchId } as any);
+      await browser.post('/api/document-summary/batch')
+        .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
+        .attach('documents', Buffer.from('Fictional report.'), 'report.txt').expect(200);
+    }
+    await caller.post('/api/session/clear').send({ sessionId }).expect(403);
+    expect(cancel.mock.calls).toEqual([['caller-job']]);
+    await caller.get('/api/document-summary/batch/caller-job').expect(404);
+    vi.mocked(service.getSummaryBatchStatus).mockResolvedValueOnce({ batchId: 'owner-job' } as any);
+    await owner.get('/api/document-summary/batch/owner-job').expect(200);
+    await owner.get('/api/legal-guidance/' + sessionId).expect(200);
+  });
+
+  it.each(['rules', 'ai'])('discards late %s results without clearing a second browser', async mode => {
+    const { validateLegalGuidance } = await import('../server/services/legal-accuracy-validator');
+    const { generateClaudeGuidance } = await import('../server/services/claude-guidance');
+    const owner = request.agent(privacyServer);
+    await owner.get('/api/privacy-consent');
+    const previous = process.env.ANTHROPIC_API_KEY;
+    process.env.ANTHROPIC_API_KEY = 'fixture';
+    let started!: () => void;
+    let finish!: () => void;
+    const pending = new Promise<void>(resolve => { started = resolve; });
+    const gate = new Promise<void>(resolve => { finish = resolve; });
+    if (mode === 'rules') {
+      vi.mocked(validateLegalGuidance).mockImplementationOnce(async () => {
+        started();
+        await gate;
+        return { isValid: true, issues: [] } as any;
+      });
+    } else {
+      vi.mocked(generateClaudeGuidance).mockImplementationOnce(async () => {
+        started();
+        await gate;
+        return MOCK_AI_GUIDANCE_WITH_DRIFTING_CHARGE as any;
+      });
+    }
+    try {
+      const sessionId = 'pending-' + mode;
+      const late = owner.post(mode === 'rules' ? '/api/legal-guidance/rules' : '/api/legal-guidance')
+        .send({ ...VALID_BODY, sessionId, incidentDescription: 'Mock synthetic incident description for testing.' })
+        .then(res => res);
+      await Promise.race([pending, late.then(() => { throw Error('Request ended before fixture started'); })]);
+      await request(privacyServer).post('/api/legal-guidance/rules')
+        .send({ ...VALID_BODY, sessionId: 'independent' }).expect(200);
+      await owner.post('/api/session/clear').send({}).expect(200);
+      finish();
+      const response = await late;
+      expect(response.status).toBe(409);
+      expect(response.body).toEqual({ success: false, code: 'SESSION_EXPIRED' });
+      expect(caseStore[sessionId]).toBeUndefined();
+      expect(caseStore['independent']).toBeDefined();
+    } finally {
+      finish();
+      if (previous === undefined) delete process.env.ANTHROPIC_API_KEY;
+      else process.env.ANTHROPIC_API_KEY = previous;
+    }
+  });
+
+  it('drops a pending stream after clear, even after the same browser starts a new case', async () => {
+    const { streamClaudeGuidance } = await import('../server/services/claude-guidance');
+    const owner = request.agent(privacyServer);
+    await owner.get('/api/privacy-consent');
+    const previous = process.env.ANTHROPIC_API_KEY;
+    process.env.ANTHROPIC_API_KEY = 'fixture';
+    let started!: () => void;
+    let finish!: () => void;
+    const pending = new Promise<void>(resolve => { started = resolve; });
+    const gate = new Promise<void>(resolve => { finish = resolve; });
+    vi.mocked(streamClaudeGuidance).mockImplementationOnce(async (_, chunk) => {
+      started();
+      await gate;
+      chunk('late-content');
+      return MOCK_AI_GUIDANCE_WITH_DRIFTING_CHARGE as any;
+    });
+    try {
+      const late = owner.post('/api/legal-guidance/stream')
+        .send({ ...VALID_BODY, sessionId: 'before-clear', incidentDescription: 'Synthetic.' })
+        .then(res => res);
+      await Promise.race([pending, late.then(() => { throw Error('Stream ended before fixture started'); })]);
+      await owner.post('/api/session/clear').send({}).expect(200);
+      await owner.post('/api/legal-guidance/rules').send({ ...VALID_BODY, sessionId: 'after-clear' }).expect(200);
+      finish();
+      const result = await late;
+      expect(result.text).not.toContain('late-content');
+      expect(result.text).not.toContain('complete');
+      expect(caseStore['before-clear']).toBeUndefined();
+      expect(caseStore['after-clear']).toBeDefined();
+    } finally {
+      finish();
+      if (previous === undefined) delete process.env.ANTHROPIC_API_KEY;
+      else process.env.ANTHROPIC_API_KEY = previous;
+    }
+  });
+
+});

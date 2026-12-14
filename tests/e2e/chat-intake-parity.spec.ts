@@ -204,3 +204,31 @@ test('clearing an offline recovery erases answers before the server responds and
   await expect(page.getByTestId('button-choose-rules')).toBeVisible();
   expect(await saved()).toBeNull();
 });
+
+for (const reviewing of [false, true]) {
+  test('expired recovery leaves no ' + (reviewing ? 'answers in an open form' : 'retry on a resumed tab'), async ({ page }) => {
+    await setup(page);
+    await page.clock.install();
+    const key = 'open-defender:case-guidance-recovery';
+    await page.goto('/chat');
+    await page.evaluate(({ key, reviewing }) => sessionStorage.setItem(key, JSON.stringify({
+      expiresAt: Date.now() + 60_000, reviewingTimedOutAnswers: reviewing, guidanceTimedOut: !reviewing,
+      pendingGuidanceData: { guidanceMode: 'rules', consentGiven: true, jurisdiction: 'PR',
+        charges: [], chargesUnknown: true, caseStage: 'pretrial', custodyStatus: 'released',
+        selectedConcerns: [], civilUrgency: {} },
+    })), { key, reviewing });
+    await page.goto('/chat?flow=case-roadmap');
+    const button = page.getByTestId(reviewing ? 'button-generate-guidance' : 'button-use-rules-guidance');
+    await expect(button).toBeVisible();
+    if (reviewing) {
+      await page.clock.fastForward(61_000);
+    } else {
+      await page.clock.setSystemTime(new Date(await page.evaluate(() => Date.now() + 61_000)));
+      await page.evaluate(() => window.dispatchEvent(new Event('pageshow')));
+    }
+    await expect(button).toHaveCount(0);
+    await expect(page.getByTestId('button-choose-rules')).toBeVisible();
+    await expect(page.locator('.intake-exchange')).toHaveCount(0);
+    expect(await page.evaluate(key => sessionStorage.getItem(key), key)).toBeNull();
+  });
+}

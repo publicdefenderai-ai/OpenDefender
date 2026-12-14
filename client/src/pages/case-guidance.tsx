@@ -540,8 +540,46 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     setStreamProgress(0);
   }, []);
 
+  // Clear the tab before attempting server cleanup. Remount the form so that
+  // its own state cannot restore or re-save the previous answers while offline.
+  const clearLocalAnswers = useCallback(() => {
+    handleCancel();
+    clearStoredGuidanceRecovery();
+    recoveryDeadline.current = undefined;
+    setStoredGuidanceRecovery(null);
+    setPendingGuidanceData(null);
+    setGuidanceTimedOut(false);
+    setGuidanceRecoveryError(false);
+    setGuidanceRecoveryOffline(false);
+    setReviewingTimedOutAnswers(false);
+    setRetryCaptchaToken(null);
+    setFormGeneration(value => value + 1);
+  }, [handleCancel]);
+
+  const expireRecovery = useCallback(() => {
+    const deadline = recoveryDeadline.current;
+    if (deadline === undefined || Date.now() < deadline) return false;
+    clearLocalAnswers();
+    return true;
+  }, [clearLocalAnswers]);
+
+  // The storage watcher also runs off-page. A mounted form must discard
+  // its React state independently, including after a suspended tab resumes.
+  useEffect(() => {
+    const deadline = recoveryDeadline.current;
+    if (deadline === undefined || expireRecovery()) return;
+    const timer = window.setTimeout(expireRecovery, deadline - Date.now());
+    window.addEventListener('pageshow', expireRecovery);
+    document.addEventListener('visibilitychange', expireRecovery);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener('pageshow', expireRecovery);
+      document.removeEventListener('visibilitychange', expireRecovery);
+    };
+  }, [pendingGuidanceData, guidanceTimedOut, reviewingTimedOutAnswers, expireRecovery]);
+
   const handleQAComplete = async (data: any) => {
-    if (guidanceAttemptInFlightRef.current) return;
+    if (expireRecovery() || guidanceAttemptInFlightRef.current) return;
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
@@ -566,7 +604,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
     // Auto-cancel after 120 seconds on bad connections
     timeoutRef.current = setTimeout(() => {
-      if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
+      if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
       controller.abort('timeout');
       setGuidanceTimedOut(true);
       setGuidanceRecoveryError(false);
@@ -602,14 +640,14 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         }, controller.signal);
       }
 
-      if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
+      if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
 
       if (result && result.success) {
         // Wait a tick to ensure the API response is fully processed
         // This prevents partial rendering of guidance data
         await new Promise(resolve => setTimeout(resolve, 0));
         
-        if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
+        if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
 
         // The guidance is directly the EnhancedGuidance object
         const guidance = result.guidance;
@@ -636,7 +674,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         // Reset export state for new guidance session
         setHasExported(false);
       } else {
-        if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
+        if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
         console.error("API returned unsuccessful result:", result);
         setGuidanceTimedOut(true);
         setGuidanceRecoveryError(true);
@@ -650,7 +688,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         });
       }
     } catch (error: any) {
-      if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
+      if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
       // Abort errors are either user-initiated cancels or the timeout handler
       // (which shows its own toast). Suppress the generic error toast for both.
       const isAbort = error?.name === 'AbortError' || controller.signal.aborted;
@@ -688,6 +726,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   };
 
   const handleReviewTimedOutAnswers = () => {
+    if (expireRecovery()) return;
     setGuidanceTimedOut(false);
     setGuidanceRecoveryError(false);
     setGuidanceRecoveryOffline(false);
@@ -714,21 +753,6 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       setRetryCaptchaToken(null);
       clearStoredGuidanceRecovery();
     }
-  };
-
-  // Clear the tab before attempting server cleanup. Remount the form so that
-  // its own state cannot restore or re-save the previous answers while offline.
-  const clearLocalAnswers = () => {
-    clearStoredGuidanceRecovery();
-    recoveryDeadline.current = undefined;
-    setStoredGuidanceRecovery(null);
-    setPendingGuidanceData(null);
-    setGuidanceTimedOut(false);
-    setGuidanceRecoveryError(false);
-    setGuidanceRecoveryOffline(false);
-    setReviewingTimedOutAnswers(false);
-    setRetryCaptchaToken(null);
-    setFormGeneration(value => value + 1);
   };
 
   const handleNewSession = async () => {
