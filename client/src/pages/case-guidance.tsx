@@ -248,7 +248,8 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   useScrollToTop();
   const { t, i18n } = useTranslation();
   const { toast } = useToast();
-  const [storedGuidanceRecovery] = useState(readStoredGuidanceRecovery);
+  const [storedGuidanceRecovery, setStoredGuidanceRecovery] = useState(readStoredGuidanceRecovery);
+  const [formGeneration, setFormGeneration] = useState(0);
   const recoveryDeadline = useRef(storedGuidanceRecovery?.expiresAt);
   const [showQAFlow, setShowQAFlow] = useState(
     () => presentation === "conversation" || storedGuidanceRecovery?.reviewingTimedOutAnswers === true,
@@ -715,9 +716,25 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     }
   };
 
+  // Clear the tab before attempting server cleanup. Remount the form so that
+  // its own state cannot restore or re-save the previous answers while offline.
+  const clearLocalAnswers = () => {
+    clearStoredGuidanceRecovery();
+    recoveryDeadline.current = undefined;
+    setStoredGuidanceRecovery(null);
+    setPendingGuidanceData(null);
+    setGuidanceTimedOut(false);
+    setGuidanceRecoveryError(false);
+    setGuidanceRecoveryOffline(false);
+    setReviewingTimedOutAnswers(false);
+    setRetryCaptchaToken(null);
+    setFormGeneration(value => value + 1);
+  };
+
   const handleNewSession = async () => {
     if (isClearingSession) return;
     setIsClearingSession(true);
+    clearLocalAnswers();
     try {
       if (guidanceResult?.sessionId) {
         await deleteGuidance.mutateAsync(guidanceResult.sessionId);
@@ -725,12 +742,6 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         await legalDataApi.clearSession();
       }
       setGuidanceResult(null);
-      setPendingGuidanceData(null);
-      setGuidanceTimedOut(false);
-      setGuidanceRecoveryError(false);
-      setGuidanceRecoveryOffline(false);
-      setReviewingTimedOutAnswers(false);
-      setRetryCaptchaToken(null);
       setRetryCaptchaAttempt((attempt) => attempt + 1);
       setShowQAFlow(true);
     } catch (error) {
@@ -763,19 +774,13 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   const confirmClearSession = async () => {
     if (isClearingSession) return;
     setIsClearingSession(true);
+    clearLocalAnswers();
     try {
       // Pass the completed guidance ID when one is available. The server also
       // resolves records owned by this browser session when the screener is
       // still open and there is no local result yet.
       await legalDataApi.clearSession(guidanceResult?.sessionId);
-      // Reset all local state
-      clearStoredGuidanceRecovery();
       setGuidanceResult(null);
-      setPendingGuidanceData(null);
-      setGuidanceTimedOut(false);
-      setGuidanceRecoveryError(false);
-      setGuidanceRecoveryOffline(false);
-      setReviewingTimedOutAnswers(false);
       setShowQAFlow(false);
       setHasExported(false);
       setShowClearConfirm(false);
@@ -1031,6 +1036,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         <Header />
         <div data-skip-content tabIndex={-1} className={`case-intake-workspace mx-auto px-4 py-8${presentation === "conversation" ? " conversation-workspace" : ""}`}>
           <QAFlow
+            key={formGeneration}
             presentation={presentation}
             onComplete={handleQAComplete}
             onCancel={handleCancelQAFlow}

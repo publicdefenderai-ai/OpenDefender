@@ -13,8 +13,8 @@ afterEach(() => {
 
 describe('batch result access', () => {
   it('denies missing sessions, other portals and expired grants before a provider call', async () => {
-    const publicAccess = new BatchAccess();
-    const attorneyAccess = new BatchAccess();
+    const publicAccess = new BatchAccess(PRIVATE_RECORD_TTL_MS, vi.fn());
+    const attorneyAccess = new BatchAccess(PRIVATE_RECORD_TTL_MS, vi.fn());
     const submit = vi.fn(async () => ({ batchId: 'test' }));
     const lookup = vi.fn(async () => 'synthetic result');
     expect(await publicAccess.submit(undefined, submit)).toBeNull();
@@ -28,8 +28,27 @@ describe('batch result access', () => {
     expect(lookup).not.toHaveBeenCalled();
   });
 
+  it('never restores access after cancellation fails', async () => {
+    const log = vi.spyOn(console, 'error').mockImplementation(() => {});
+    try {
+      const cancel = vi.fn(async () => { throw new Error('private-provider-message'); });
+      const access = new BatchAccess(PRIVATE_RECORD_TTL_MS, cancel);
+      await access.submit('owner', async () => ({ batchId: 'private-job' }));
+      access.revoke('owner');
+      const lookup = vi.fn();
+      expect(await access.poll('owner', 'private-job', lookup)).toBeNull();
+      expect(lookup).not.toHaveBeenCalled();
+      expect(cancel).toHaveBeenCalledOnce();
+      expect(log).toHaveBeenCalledOnce();
+      expect(JSON.stringify(log.mock.calls)).not.toContain('private-');
+    } finally {
+      log.mockRestore();
+    }
+  });
+
   it('clearing while a request is in flight revokes the old grant even after resubmission', async () => {
-    const access = new BatchAccess();
+    const cancel = vi.fn(async (_id: string) => {});
+    const access = new BatchAccess(PRIVATE_RECORD_TTL_MS, cancel);
     await access.submit('owner', async () => ({ batchId: 'old' }));
     const poll = access.poll('owner', 'old', async () => 'sensitive');
     const submit = access.submit('owner', async () => ({ batchId: 'pending' }));
@@ -37,6 +56,7 @@ describe('batch result access', () => {
     await access.submit('owner', async () => ({ batchId: 'new' }));
     expect(await poll).toBeNull();
     expect(await submit).toBeNull();
+    expect(cancel.mock.calls).toEqual([['old'], ['pending']]);
     const lookup = vi.fn(async () => 'ok');
     expect(await access.poll('owner', 'pending', lookup)).toBeNull();
     expect(await access.poll('owner', 'old', lookup)).toBeNull();

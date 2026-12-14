@@ -1028,6 +1028,15 @@ describe('public document and letter privacy HTTP boundaries', () => {
     await new Promise<void>(resolve => privacyServer.listen(0, '127.0.0.1', resolve));
   });
   afterAll(async () => { if (privacyServer?.listening) await new Promise<void>(resolve => privacyServer.close(() => resolve())); });
+  it.each([
+    '/api/admin/attorney-review-status',
+    '/api/admin/citation-review/charges',
+    '/api/privacy-consent',
+    '/api/court-records/fixture',
+  ])('disallows caching even on denied or unmatched requests to %s', async path => {
+    await request(privacyServer).get(path).expect('Cache-Control', 'no-store');
+  });
+
   it('rejects broad uploads and batches before invoking the provider', async () => {
     const service = await import('../server/services/document-summarizer');
     vi.mocked(service.summarizeDocument).mockClear();
@@ -1080,9 +1089,13 @@ describe('public document and letter privacy HTTP boundaries', () => {
     await owner.get(path + '-other').expect(404);
     expect(lookup).not.toHaveBeenCalled();
     await owner.get(path).expect(200).expect('Cache-Control', 'no-store');
+    await owner.delete('/api/session/synthetic-case-only').expect(200);
+    expect(service.cancelSummaryBatch).not.toHaveBeenCalled();
+    await owner.get(path).expect(200);
     await owner.post('/api/session/clear').send({}).expect(200);
+    expect(service.cancelSummaryBatch).toHaveBeenCalledWith('synthetic-batch');
     await owner.get(path).expect(404);
-    expect(lookup).toHaveBeenCalledTimes(1);
+    expect(lookup).toHaveBeenCalledTimes(2);
   });
   it('rejects old narrative letter requests and serves fixed templates', async () => {
     expect((await request(privacyServer).post('/api/generate-letter').send({ letterType: 'utility-hardship', answers: { 'Additional context': 'My account of events' } })).status).toBe(400);

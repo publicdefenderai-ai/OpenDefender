@@ -7,3 +7,12 @@ export const publicUploadSchema = z.object({
 export function summaryMode(category: string): 'general' | 'court_filing' | 'police_report' {
   return category === 'police_report' ? 'police_report' : category === 'notice' ? 'general' : 'court_filing';
 }
+
+// Attorney uploads also support the older structured document modes.
+export const attorneyUploadOptions = z.object({
+  language: z.enum(['en', 'es', 'zh']).default('en'),
+  summaryType: z.union([
+    publicUploadSchema.shape.summaryType.transform(summaryMode),
+    z.enum(['general', 'legal_document', 'court_filing', 'evidence']),
+  ]).default('legal_document'),
+});

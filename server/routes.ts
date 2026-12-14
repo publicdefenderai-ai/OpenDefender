@@ -4,7 +4,7 @@ import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
 import { ExpiringMap } from "./utils/expiring-map";
 import { answeredBoolean } from "../shared/guidance-answers";
 import { letterRequestSchema, buildLetter } from '../shared/neutral-letter-templates';
-import { publicUploadSchema, summaryMode } from '../shared/document-input-policy';
+import { attorneyUploadOptions, publicUploadSchema, summaryMode } from '../shared/document-input-policy';
 import { parseChargePagination, paginateCharges } from "./charge-pagination";
 import type { Express, Request, Response, NextFunction } from "express";
 import { CLAUDE_MODEL_SONNET_DISPLAY_NAME } from "./config/ai-model";
@@ -100,8 +100,8 @@ export async function registerRoutes(
   dependencies: RegisterRoutesDependencies = {},
 ): Promise<Server> {
   protectPrivateResponses(app);
-  const publicBatches = new BatchAccess();
-  const attorneyBatches = new BatchAccess(60 * 60 * 1000);
+  const publicBatches = new BatchAccess(PRIVATE_RECORD_TTL_MS, cancelSummaryBatch);
+  const attorneyBatches = new BatchAccess(60 * 60 * 1000, cancelSummaryBatch);
   const buildSourceCoverageReport =
     dependencies.buildPublicSourceCoverageReport ?? buildPublicSourceCoverageReport;
   const mitigationPolishMaxBodyBytes = getMitigationPolishMaxBodyBytes(process.env);
@@ -2419,8 +2419,7 @@ export async function registerRoutes(
         });
       }
 
-      if (req.sessionID) publicBatches.revoke(req.sessionID);
-      // Delete session data from storage
+      // Delete only this case. Batch access belongs to the browser session.
       await storage.deleteSessionData(sessionId);
 
       // Clear AI guidance cache (uses singleton already imported at top)
@@ -3377,15 +3376,17 @@ export async function registerRoutes(
         }
       }
 
-      const language = (req.body.language as 'en' | 'es' | 'zh') || 'en';
-      const summaryType = ['notice', 'charging_document', 'court_order', 'police_report'].includes(req.body.summaryType) ? summaryMode(req.body.summaryType) : req.body.summaryType || 'legal_document';
-
-      devLog('attorney-doc-summary', `Processing ${file.originalname} (${file.size} bytes)`);
+      const options = attorneyUploadOptions.safeParse(req.body);
+      if (!options.success) {
+        req.file = undefined;
+        return res.status(400).json({ success: false, error: 'Invalid document options.' });
+      }
+      const { language, summaryType } = options.data;
 
       const summary = await summarizeDocument({
         file: file.buffer,
         mimeType: file.mimetype,
-        filename: file.originalname,
+        filename: 'Uploaded document',
         language,
         summaryType,
       });
@@ -3559,8 +3560,12 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'No documents provided.' });
         }
 
-        const language = (req.body.language as 'en' | 'es') || 'en';
-        const summaryType = req.body.summaryType || 'legal_document';
+        const options = attorneyUploadOptions.safeParse(req.body);
+        if (!options.success) {
+          req.files = undefined;
+          return res.status(400).json({ success: false, error: 'Invalid document options.' });
+        }
+        const { language, summaryType } = options.data;
 
         const documents = files.map((f, index) => ({
           file: f.buffer,

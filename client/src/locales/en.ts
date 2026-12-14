@@ -2934,7 +2934,7 @@ export default {
         "autoDelete": "Case records generally expire from server memory within 6 hours",
         "piiRedacted": "Automated redaction attempts to remove common identifiers before AI processing",
         "deleteNow": "Delete My Data Now",
-        "deleteNote": "Permanently removes all session data"
+        "deleteNote": "Clears recovery answers in this tab and requests removal of case data from OpenDefender. Provider retention is separate."
       }
     }
   },
@@ -3108,7 +3108,7 @@ export default {
       "successTitle": "Session Cleared",
       "successMessage": "The currently accessible case record has been cleared from OpenDefender memory.",
       "errorTitle": "Error",
-      "errorMessage": "Failed to clear session. Please try again."
+      "errorMessage": "This tab cleared its recovery answers. Server deletion could not be confirmed. Please try again when connected."
     },
     "sessionExpired": {
       "title": "Your session has expired",
@@ -5563,7 +5563,7 @@ export default {
       },
       "serverRestart": {
         "title": "Forms and tools that work in your browser",
-        "description": "The record-clearance and collateral-consequences screeners process answers in your browser. Our caregiver-form selector links to official documents without collecting your family’s form answers. Intake materials, support-page letter editors, and the Mitigation Memo Builder’s core form and export do not send their contents for AI processing. Optional Mitigation AI Polish and the AI Letter Generator do send entered information for processing. Ordinary website requests, essential cookies and technical logs still apply."
+        "description": "The record-clearance and collateral-consequences screeners process answers in your browser. Our caregiver-form selector links to official documents without collecting your family’s form answers. Intake materials, support-page letter editors, and the Mitigation Memo Builder’s core form and export do not send their contents for AI processing. The Letter Generator assembles drafts in your browser without sending letter details to Anthropic. Optional Mitigation AI Polish sends entered information for processing. Ordinary website requests, essential cookies and technical logs still apply."
       }
     },
     "documentSummarizer": {
@@ -5653,7 +5653,7 @@ export default {
         "title": "External Data Sources",
         "description": "Our platform accesses public legal databases and services to provide you with information:",
         "services": {
-          "anthropic": "Anthropic Claude Sonnet 4.6: used for case guidance, document summaries, the AI Letter Generator, attorney drafting and summarization, and optional Mitigation AI Polish. Automated redaction before AI processing may miss sensitive details. API inputs and outputs are generally deleted within 30 days, with exceptions for safety and legal requirements, and are not used for model training by default. See ",
+          "anthropic": "Anthropic Claude Sonnet 4.6: used for case guidance, document summaries, attorney drafting and summarization, and optional Mitigation AI Polish. Automated redaction before AI processing may miss sensitive details. API inputs and outputs are generally deleted within 30 days, with exceptions for safety and legal requirements, and are not used for model training by default. See ",
           "anthropicTermsLink": "Anthropic’s commercial API terms",
           "anthropicTermsSuffix": " for more details about their data retention.",
           "govInfo": "GovInfo.gov API - for federal criminal statutes (Title 18 USC)",
@@ -8690,7 +8690,7 @@ export default {
     },
     "aiDisclosure": {
       "title": "AI Technology Disclosure",
-      "p1": "Features identified as AI-assisted use Anthropic's Claude Sonnet 4.6. They include Case Roadmap and chat guidance, mitigation narrative polishing, the Letter Generator, Document Summarizer and document Q&A, and attorney document generation and summarization.",
+      "p1": "Features identified as AI-assisted use Anthropic's Claude Sonnet 4.6. They include Case Roadmap and chat guidance, mitigation narrative polishing, document summaries, and attorney document generation and summarization.",
       "p2": "The Case Roadmap includes a rules-based mode and can use that mode if AI is unavailable. In rules-based mode, no Roadmap input is sent to Anthropic. Most other AI-assisted features return an error if Anthropic is unavailable rather than silently substituting non-AI output.",
       "p3": "Static rights, support, screening, and resource pages do not generate their text with AI at request time. Their content draws from public legal sources and curated or sometimes synthesized datasets, and may still be incomplete, estimated, outdated, mistranslated, or wrong.",
       "p4": "Case and feedback records are held in server memory rather than a permanent case database and generally expire within 6 hours or on service restart. Guidance may be cached in memory for about 15 minutes. Some consent, audit, security, and operational metadata may remain in memory until restart or in provider logs under provider retention practices.",

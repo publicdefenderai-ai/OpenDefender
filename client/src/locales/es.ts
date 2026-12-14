@@ -2936,7 +2936,7 @@ export default {
         "autoDelete": "Los registros de caso generalmente caducan de la memoria en 6 horas",
         "piiRedacted": "La redacción automática intenta quitar identificadores comunes antes del procesamiento con IA",
         "deleteNow": "Eliminar Mis Datos Ahora",
-        "deleteNote": "Elimina permanentemente todos los datos de la sesión"
+        "deleteNote": "Borra las respuestas de recuperación de esta pestaña y solicita a OpenDefender que elimine los datos del caso. La retención del proveedor es independiente."
       }
     }
   },
@@ -3110,7 +3110,7 @@ export default {
       "successTitle": "Sesión Borrada",
       "successMessage": "El registro del caso actualmente accesible se borró de la memoria de OpenDefender.",
       "errorTitle": "Error",
-      "errorMessage": "No se pudo borrar la sesión. Por favor intente de nuevo."
+      "errorMessage": "Se borraron las respuestas de recuperación de esta pestaña. No se pudo confirmar la eliminación en el servidor. Inténtelo de nuevo cuando tenga conexión."
     },
     "sessionExpired": {
       "title": "Su sesión ha expirado",
@@ -5565,7 +5565,7 @@ export default {
       },
       "serverRestart": {
         "title": "Formularios y herramientas que funcionan en su navegador",
-        "description": "Las herramientas de evaluación de eliminación de antecedentes y consecuencias colaterales procesan las respuestas en su navegador. Nuestro selector de formularios para cuidadores enlaza a documentos oficiales sin recopilar las respuestas del formulario de su familia. Los materiales de admisión, los editores de cartas de las páginas de apoyo y el formulario básico y la exportación del Generador de Memorandos de Mitigación no envían su contenido para procesamiento con IA. El Pulido con IA opcional y el Generador de Cartas con IA sí envían la información ingresada para procesarla. Siguen aplicándose las solicitudes habituales del sitio, las cookies esenciales y los registros técnicos."
+        "description": "Las herramientas de evaluación de eliminación de antecedentes y consecuencias colaterales procesan las respuestas en su navegador. Nuestro selector de formularios para cuidadores enlaza a documentos oficiales sin recopilar las respuestas del formulario de su familia. Los materiales de admisión, los editores de cartas de las páginas de apoyo y el formulario básico y la exportación del Generador de Memorandos de Mitigación no envían su contenido para procesamiento con IA. El Generador de Cartas prepara los borradores en su navegador sin enviar los datos de la carta a Anthropic. El Pulido con IA opcional envía la información ingresada para procesarla. Siguen aplicándose las solicitudes habituales del sitio, las cookies esenciales y los registros técnicos."
       }
     },
     "documentSummarizer": {
@@ -5655,7 +5655,7 @@ export default {
         "title": "Fuentes de Datos Externas",
         "description": "Nuestra plataforma accede a bases de datos y servicios legales públicos para proporcionarle información:",
         "services": {
-          "anthropic": "Anthropic Claude Sonnet 4.6: se usa para orientación sobre casos, resúmenes de documentos, el Generador de Cartas con IA, redacción y resúmenes para abogados, y Pulido con IA opcional. La ocultación automática antes del procesamiento con IA puede omitir detalles sensibles. Las entradas y salidas de la API generalmente se eliminan dentro de 30 días, con excepciones por motivos de seguridad y requisitos legales, y no se usan para entrenar modelos de forma predeterminada. Consulte ",
+          "anthropic": "Anthropic Claude Sonnet 4.6: se usa para orientación sobre casos, resúmenes de documentos, redacción y resúmenes para abogados, y Pulido con IA opcional. La ocultación automática antes del procesamiento con IA puede omitir detalles sensibles. Las entradas y salidas de la API generalmente se eliminan dentro de 30 días, con excepciones por motivos de seguridad y requisitos legales, y no se usan para entrenar modelos de forma predeterminada. Consulte ",
           "anthropicTermsLink": "las condiciones comerciales de Anthropic",
           "anthropicTermsSuffix": " para obtener más información sobre su retención de datos.",
           "govInfo": "API de GovInfo.gov - para estatutos penales federales (Título 18 USC)",
@@ -8696,7 +8696,7 @@ export default {
     },
     "aiDisclosure": {
       "title": "Divulgación sobre Tecnología de IA",
-      "p1": "Las funciones identificadas como asistidas por IA usan Claude Sonnet 4.6 de Anthropic. Incluyen la Hoja de Ruta y chat, pulido de narrativas de mitigación, Generador de Cartas, resumen y preguntas de documentos, y generación y resumen de documentos para abogados.",
+      "p1": "Las funciones identificadas como asistidas por IA usan Claude Sonnet 4.6 de Anthropic. Incluyen la Hoja de Ruta y chat, pulido de narrativas de mitigación, resúmenes de documentos, y generación y resumen de documentos para abogados.",
       "p2": "La Hoja de Ruta incluye un modo basado en reglas y puede usarlo si la IA no está disponible. En ese modo no se envían datos de la Hoja de Ruta a Anthropic. La mayoría de las demás funciones asistidas por IA muestran un error si Anthropic no está disponible.",
       "p3": "Las páginas estáticas de derechos, apoyo, evaluación y recursos no generan texto con IA en el momento de la solicitud. Su contenido se basa en fuentes legales públicas y datos seleccionados o a veces sintetizados, y puede estar incompleto, estimado, desactualizado, mal traducido o ser incorrecto.",
       "p4": "Los registros de caso y comentarios se guardan en memoria del servidor, no en una base permanente, y generalmente caducan en 6 horas o al reiniciar. La orientación puede quedar en caché unos 15 minutos. Algunos metadatos de consentimiento, auditoría, seguridad y operación pueden permanecer hasta el reinicio o en registros de proveedores.",
