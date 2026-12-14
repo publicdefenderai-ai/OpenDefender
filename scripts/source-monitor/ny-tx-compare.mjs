@@ -9,9 +9,14 @@ const normalize = text => text.replace(/\s+/gu,' ').trim();
 const safeHosts = new Set(['www.nysenate.gov','legislation.nysenate.gov','www.nycourts.gov','nycourts.gov','www.courts.state.ny.us',
   'tcss.legis.texas.gov','statutes.capitol.texas.gov','capitol.texas.gov','uscode.house.gov','www.nysenate.gov','www.nyassembly.gov',
   'nyassembly.gov','legistar.council.nyc.gov','www.nyc.gov','regs.health.ny.gov','www.tompkinscountyny.gov','healthweb-back.health.ny.gov','www.op.nysed.gov','www.nysed.gov','dos.ny.gov']);
+const restrictedHosts = new Map([
+  ['www.txcourts.gov',new Set(['/All_Archived_Documents/ccaInformation/opinions/031499a.htm'])],
+]);
 export function allowedUrl(value) {
   const url = new URL(value);
-  if (url.protocol !== 'https:' || !safeHosts.has(url.hostname) || url.username || url.password || url.port) throw new CollectionError('unapproved_source_host');
+  const paths=restrictedHosts.get(url.hostname);
+  const approved=paths?paths.has(url.pathname) && url.href===url.origin+url.pathname:safeHosts.has(url.hostname);
+  if (url.protocol !== 'https:' || !approved || url.username || url.password || url.port) throw new CollectionError('unapproved_source_host');
   url.hash='';return url.href;
 }
 export function createTransport({fetcher=fetch, apiKey, wait=ms=>new Promise(r=>setTimeout(r,ms)), onResponse=()=>{}, maxBytes=12_000_000, timeoutMs=20_000}={}) {
@@ -79,6 +84,9 @@ export function navigationEntries(source, html) {
 }
 export async function observe(source, transport, {apiKey, previous}={}) {
   try {
+    if(source.kind==='tx-stale-dependency') {
+      return {status:'unavailable',failure:source.failure,reviewRequired:true};
+    }
     let result, raw;
     if(source.kind==='ny-statute') {
       if(!apiKey) return {status:'unavailable',failure:'NY_SENATE_API_KEY_missing',reviewRequired:true};
