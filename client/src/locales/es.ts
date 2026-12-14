@@ -2824,7 +2824,7 @@ export default {
       "clearSession": {
         "button": "Borrar mi sesión",
         "confirm": "¿Borrar los datos del caso?",
-        "description": "Esto eliminará inmediatamente de nuestros servidores cualquier registro de orientación completa del caso y la memoria caché de IA asociada. Esta acción no se puede deshacer.",
+        "description": "Esto eliminará inmediatamente de nuestros servidores cualquier registro de orientación completa del caso. Esta acción no se puede deshacer.",
         "cancel": "Cancelar",
         "cleared": "Sesión eliminada correctamente"
       }

@@ -2824,7 +2824,7 @@ export default {
       "clearSession": {
         "button": "清除我的会话",
         "confirm": "清除案件数据？",
-        "description": "这将立即从我们的服务器中删除任何已完成的案件指导记录及其相关的 AI 缓存。此操作无法撤销。",
+        "description": "这将立即从我们的服务器中删除任何已完成的案件指导记录。此操作无法撤销。",
         "cancel": "取消",
         "cleared": "会话已成功清除"
       }

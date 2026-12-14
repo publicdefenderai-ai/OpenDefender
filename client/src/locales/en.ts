@@ -2822,7 +2822,7 @@ export default {
       "clearSession": {
         "button": "Clear My Session",
         "confirm": "Clear case data?",
-        "description": "This will immediately delete any completed case guidance record and associated AI cache from our servers. This cannot be undone.",
+        "description": "This will immediately delete any completed case guidance record from our servers. This cannot be undone.",
         "cancel": "Cancel",
         "cleared": "Session cleared successfully"
       }

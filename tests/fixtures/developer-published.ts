@@ -235,7 +235,6 @@ export default {
     "• No analytics identifiers or fingerprinting",
     "• An essential od.sid cookie, normally valid for 6 hours, provides session security and record ownership",
     "od.sid",
-    "• Session cache keys are prefixed by session ID to prevent cross-session data leakage",
     "• An NLP-based redactor (compromise.js) attempts to remove common identifiers before AI processing, but automated redaction may miss sensitive details",
     "compromise.js",
     "• CSS color injection uses an allowlist (sanitizeColor()) to prevent XSS",
