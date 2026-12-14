@@ -2380,6 +2380,11 @@
       "id": "TX-H06",
       "scope": "§16.01 lower-category result where intended offense is Class C",
       "next": "Do not manufacture a below-Class-C category; retain explicit application gap."
+    },
+    {
+      "id": "TX-H07",
+      "scope": "§32.60(c)(2) at $300,000 or more with any §32.60(d) qualifying circumstance",
+      "next": "Obtain controlling grading authority for this combination. No catalog branch or inferred punishment."
     }
   ],
   "penalChapters": [
@@ -3858,12 +3863,12 @@
     {
       "id": "TX-08",
       "family": "Remaining fraud statutes",
-      "scope": "§§32.441,32.60–32.61 and explicit open classification applications",
+      "scope": "§§32.441, 32.60 and 32.61 with held classification applications",
       "packetEquivalentRange": [
         1,
-        3
+        2
       ],
-      "nextAction": "Check recent real-property/disaster enactments separately from already reviewed same-number§32.56 enactments.",
+      "nextAction": "48 choices prepared. Resolve TX-H01, TX-H02, TX-H03 and TX-H07 separately before closing the family.",
       "owner": "Texas research lane",
       "status": "remaining_scope_review"
     },
@@ -4433,7 +4438,7 @@
   "forecast": {
     "penalPacketEquivalents": [
       42,
-      81
+      80
     ],
     "outsideInitialPacketEquivalents": [
       25,
