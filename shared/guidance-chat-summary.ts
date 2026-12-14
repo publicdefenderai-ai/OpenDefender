@@ -1,3 +1,6 @@
+import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice, requiresNewYorkReselection } from './new-york-placeholder-hold';
+import { hasHeldTexasBaseline, texasBaselineNotice } from './texas-baseline-hold';
+import { ohioChargesAreCurrent, ohioReselectionNotice, requiresOhioChargeConfirmation } from './ohio-guidance-output';
 import {
   GUIDANCE_SECTION_ORDER,
   normalizeGuidance,
@@ -67,13 +70,32 @@ const casePlanLabels = (language: string) => {
   };
 };
 
+// A chat can retain the original IDs separately from its display names.
+// Keep the hold even if the rendered names omit an older selection.
+export function normalizeChatPlan(raw: unknown, overrides: Partial<GuidanceViewModel['caseData']>, ids?: string[]) {
+  const plan = normalizeGuidance(raw, overrides);
+  if (requiresNewYorkReselection(plan, {charges: ids})) plan.newYorkReselectionRequired = true;
+  return plan;
+}
+
+export function guidanceHoldNotice(plan: GuidanceViewModel, language: string, ohioIds?: ReadonlySet<string>) {
+  if (hasHeldNewYorkPlaceholder(plan)) return newYorkPlaceholderNotice(language);
+  if (hasHeldTexasBaseline(plan)) return texasBaselineNotice(language);
+  if (requiresOhioChargeConfirmation(plan) && (!ohioIds || !ohioChargesAreCurrent(plan, ohioIds))) {
+    return ohioReselectionNotice(language);
+  }
+  return undefined;
+}
+
 /**
  * Accessible text presentation of the complete normalized plan.
  * The section sequence comes from GUIDANCE_SECTION_ORDER, so chat cannot
  * silently omit a newly added safety field.
  */
-export function buildGuidanceChatSummary(raw: unknown, language = 'en'): string {
+export function buildGuidanceChatSummary(raw: unknown, language = 'en', ohioIds?: ReadonlySet<string>): string {
   const guidance = normalizeGuidance(raw);
+  const notice = guidanceHoldNotice(guidance, language, ohioIds);
+  if (notice) return notice;
   const labels = casePlanLabels(language);
   const practicalActions = guidance.immediateActions.filter(item => item.treatment === 'practical');
   const legalInformationActions = guidance.immediateActions.filter(item => item.treatment !== 'practical');

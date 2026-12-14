@@ -62,7 +62,7 @@ type SavedCharge = {id?: string; name?: string; code?: string};
 const isNewYork = (jurisdiction?: string) => normalizeJurisdictionCode(jurisdiction ?? '') === 'ny';
 const matchesLabel=(value:string)=>labels.some(label=>value.trim().toLowerCase()===label.toLowerCase());
 export function isHeldNewYorkPlaceholder(charge:SavedCharge,jurisdiction?:string):boolean {
-  if(charge.id) return NEW_YORK_PLACEHOLDER_HOLD_IDS.has(charge.id);
+  if(typeof charge.id === "string" && charge.id.trim()) return NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id.trim().toLowerCase());
   return isNewYork(jurisdiction) && [charge.name,charge.code].some(value=>typeof value==='string'&&matchesLabel(value));
 }
 export function hasHeldNewYorkPlaceholder(plan:{newYorkReselectionRequired?:boolean;caseData:{jurisdiction:string;charges:string};chargeClassifications:SavedCharge[]}):boolean {
@@ -72,7 +72,7 @@ export function hasHeldNewYorkPlaceholder(plan:{newYorkReselectionRequired?:bool
   // Match exact historical labels/IDs, not an arbitrary substring such as a name
   // embedded in a different reviewed charge. Empty/no-charge plans remain usable.
   if(!isNewYork(plan.caseData.jurisdiction))return false;
-  return plan.caseData.charges.split(',').some(value=>NEW_YORK_PLACEHOLDER_HOLD_IDS.has(value.trim())||matchesLabel(value));
+  return plan.caseData.charges.split(',').some(value=>NY_CHARGE_IDS_REQUIRING_RESELECTION.has(value.trim().toLowerCase())||matchesLabel(value));
 }
 // Run before normalization, which can discard legacy classifications with no name.
 // Exact held IDs remain held even if the old case and roadmap disagree on state.
@@ -80,15 +80,18 @@ export function requiresNewYorkReselection(
   raw: {caseData?: {jurisdiction?: unknown; charges?: unknown}; chargeClassifications?: unknown; newYorkReselectionRequired?: unknown},
   saved?: {jurisdiction?: unknown; charges?: unknown},
 ): boolean {
+  // Sticky for this saved roadmap: enrichment may omit earlier evidence.
+  // A fresh selection generates a new roadmap. Generic labels alone cannot
+  // identify NY without a jurisdiction, unlike a state-specific ID.
   if (raw.newYorkReselectionRequired === true) return true;
   const ny = [raw.caseData?.jurisdiction, saved?.jurisdiction]
     .some(state => typeof state === 'string' && isNewYork(state));
   const held = (value: unknown): boolean => {
     if (typeof value === 'string') return value.split(',').some(part =>
-      NY_CHARGE_IDS_REQUIRING_RESELECTION.has(part.trim()) || (ny && matchesLabel(part)));
+      NY_CHARGE_IDS_REQUIRING_RESELECTION.has(part.trim().toLowerCase()) || (ny && matchesLabel(part)));
     if (!value || typeof value !== 'object') return false;
     const charge = value as SavedCharge;
-    return (typeof charge.id === 'string' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id.trim())) ||
+    return (typeof charge.id === 'string' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id.trim().toLowerCase())) ||
       (ny && isHeldNewYorkPlaceholder(charge, 'NY'));
   };
   return [saved?.charges, raw.caseData?.charges, raw.chargeClassifications]

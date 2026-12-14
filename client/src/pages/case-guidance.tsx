@@ -37,9 +37,11 @@ import { GuidanceDashboard } from "@/components/legal/guidance-dashboard";
 import { useLegalGuidance, useAIAvailability } from "@/hooks/use-legal-data";
 import { legalDataApi } from "@/lib/legal-data";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
-import { OhioChargeConfirmationError, ohioReselectionNotice } from "@/lib/ohio-guidance-output";
+import { guidanceExportNotice } from "@/lib/guidance-export-error";
+import { requiresOhioChargeConfirmation } from "@/lib/ohio-guidance-output";
+import { hasHeldTexasBaseline } from "@shared/texas-baseline-hold";
 import { generateGuidancePDF } from "@/lib/pdf-generator";
-import { requiresNewYorkReselection } from "@shared/new-york-placeholder-hold";
+import { requiresNewYorkReselection, hasHeldNewYorkPlaceholder } from "@shared/new-york-placeholder-hold";
 import { normalizeGuidance, type GuidanceViewModel } from "@shared/guidance-view-model";
 import { useNavigationGuard } from "@/contexts/navigation-guard";
 import { useToast } from "@/hooks/use-toast";
@@ -342,10 +344,16 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   const [sessionExpired, setSessionExpired] = useState(false);
   const searchString = useSearch();
 
+  // A blocked plan cannot be exported. Warn only for an actionable export.
+  const [verifiedOhioPlan, setVerifiedOhioPlan] = useState<GuidanceViewModel | null>(null);
+  const warnBeforeLeaving = !!guidanceResult && !hasExported &&
+    !hasHeldNewYorkPlaceholder(guidanceResult) && !hasHeldTexasBaseline(guidanceResult) &&
+    (!requiresOhioChargeConfirmation(guidanceResult) || verifiedOhioPlan === guidanceResult);
+
   // Navigation guard callbacks - memoized to prevent recreation
   const shouldBlockNavigation = useCallback(() => {
-    return !!(guidanceResult && !hasExported);
-  }, [guidanceResult, hasExported]);
+    return warnBeforeLeaving;
+  }, [warnBeforeLeaving]);
 
   const onBlockNavigation = useCallback((navigateFn: () => void) => {
     setPendingNavigation(() => navigateFn);
@@ -354,7 +362,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
   // Register navigation guard only when there's unexported guidance
   useEffect(() => {
-    if (guidanceResult && !hasExported) {
+    if (warnBeforeLeaving) {
       registerGuard({
         shouldBlock: shouldBlockNavigation,
         onBlock: onBlockNavigation
@@ -367,7 +375,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       // Unregister guard if no unexported guidance
       unregisterGuard();
     }
-  }, [guidanceResult, hasExported, shouldBlockNavigation, onBlockNavigation, registerGuard, unregisterGuard]);
+  }, [warnBeforeLeaving, shouldBlockNavigation, onBlockNavigation, registerGuard, unregisterGuard]);
 
   // Public Defender search state
   const [showPublicDefenderModal, setShowPublicDefenderModal] = useState(false);
@@ -385,7 +393,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
   // Browser beforeunload warning for unsaved guidance
   useEffect(() => {
-    if (guidanceResult && !hasExported) {
+    if (warnBeforeLeaving) {
       const handleBeforeUnload = (e: BeforeUnloadEvent) => {
         e.preventDefault();
         e.returnValue = '';
@@ -393,7 +401,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       window.addEventListener('beforeunload', handleBeforeUnload);
       return () => window.removeEventListener('beforeunload', handleBeforeUnload);
     }
-  }, [guidanceResult, hasExported]);
+  }, [warnBeforeLeaving]);
 
   // URL-based session restoration: if the URL contains ?session=<id>, attempt to
   // retrieve existing guidance. A SESSION_EXPIRED response means the express-session
@@ -477,7 +485,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
   // Handler for attempting to close/navigate away from guidance
   const handleAttemptClose = (navigationAction?: () => void) => {
-    if (guidanceResult && !hasExported) {
+    if (warnBeforeLeaving) {
       setPendingNavigation(() => navigationAction || (() => setGuidanceResult(null)));
       setShowExitWarning(true);
     } else {
@@ -511,7 +519,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         console.error('[PDF export error]', error);
         toast({
           title: t('case.export.errorTitle', 'Export failed'),
-          description: error instanceof OhioChargeConfirmationError ? ohioReselectionNotice(i18n.language) : t('case.export.errorMessage', 'PDF export failed. Please try again or use your browser\'s print function (Ctrl+P / Cmd+P).'),
+          description: guidanceExportNotice(error, i18n.language) ?? t('case.export.errorMessage', 'PDF export failed. Please try again or use your browser\'s print function (Ctrl+P / Cmd+P).'),
           variant: "destructive",
         });
       }
@@ -1163,6 +1171,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
             onNewSession={handleNewSession}
             onShowPublicDefender={() => setShowPublicDefenderModal(true)}
             onShowLegalAid={() => setShowLegalAidModal(true)}
+            onOhioVerified={setVerifiedOhioPlan}
             onExport={() => setHasExported(true)}
             guidanceMode={guidanceMode}
           />
@@ -1335,7 +1344,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         </Dialog>
 
         {/* Exit Warning Dialog */}
-        <Dialog open={showExitWarning} onOpenChange={setShowExitWarning}>
+        <Dialog open={warnBeforeLeaving && showExitWarning} onOpenChange={setShowExitWarning}>
           <DialogContent className="max-w-md">
             <DialogHeader>
               <DialogTitle className="flex items-center gap-2">

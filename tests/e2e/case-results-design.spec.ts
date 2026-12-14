@@ -533,6 +533,10 @@ for (const jurisdiction of ['NY', 'New York']) {
     await page.emulateMedia({media:'print'});
     await expect(page.getByTestId('print-guidance-plan')).toContainText(notice);
     await expect(page.getByTestId('print-guidance-plan')).not.toContainText('STALE_REFERENCE');
+    await page.emulateMedia({media:'screen'});
+    await page.getByTestId('guidance-dashboard').getByRole('button',{name:'Close',exact:true}).click();
+    await expect(page.getByRole('dialog')).toHaveCount(0);
+    await expect(page.getByTestId('guidance-dashboard')).toHaveCount(0);
   });
 }
 
