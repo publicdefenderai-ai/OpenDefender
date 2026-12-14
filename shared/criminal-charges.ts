@@ -286,8 +286,18 @@ export const SOUTH_CAROLINA_EXACT_SOURCE_CHARGE_IDS = new Set([
   ...SOUTH_CAROLINA_APPROVED_ALIAS_CHARGE_IDS,
 ]);
 
+// A held NY overlay can retain historical instruction metadata. None of it
+// should escape through a direct instruction lookup or an inline fallback.
+function isWithheldNewYorkReference(charge: CriminalCharge): boolean {
+  return charge.id.startsWith('ny-') && (
+    NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id) ||
+    CHARGE_CITATIONS[charge.id]?.confidence === 'needs_review'
+  );
+}
+
 /** True only when the entry has a 'high' confidence citation (overlay or inline). */
 export function isCitationVerified(charge: CriminalCharge): boolean {
+  if (isWithheldNewYorkReference(charge)) return false;
   if (charge.jurisdiction === 'CA') {
     return Boolean(getCaliforniaCitation(charge.id));
   }
@@ -303,6 +313,7 @@ export function isCitationVerified(charge: CriminalCharge): boolean {
  *  Checks the overlay file first, then inline statuteCitations[].
  *  Use this instead of accessing charge.statuteCitations directly in UI code. */
 export function getVerifiedCitation(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') {
     return getCaliforniaCitation(charge.id);
   }
@@ -367,6 +378,7 @@ function getTexasTcssSourceUrl(citation: string): string | null {
 }
 
 export function getVerifiedSourceUrl(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') {
     return getCaliforniaSourceUrl(charge.id);
   }
@@ -406,6 +418,7 @@ export function getPrimaryStatuteIndex(charge: CriminalCharge): number {
  * citation accuracy — displayed in the UI to help users identify the right source.
  */
 export function getInstructionRef(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') {
     return getCaliforniaInstruction(charge.id)?.ref ?? null;
   }
@@ -439,6 +452,7 @@ const CALCRIM_LANDING_URL = "https://www.courts.ca.gov/partners/california-jury-
  *          COLJI instructionRef text is shown in UI — no View Law link is correct behavior
  */
 export function getInstructionUrl(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') {
     return getCaliforniaInstruction(charge.id)?.url ?? null;
   }
@@ -478,6 +492,7 @@ const INSTRUCTION_SET_PAYWALL: Record<string, string> = {
  * Returns null for free/open sets or charges with no instructionRef.
  */
 export function getInstructionPaywall(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') return null;
   const ref = CHARGE_CITATIONS[charge.id]?.instructionRef;
   if (!ref) return null;
@@ -94546,6 +94561,7 @@ export const NY_CHARGE_IDS_REQUIRING_RESELECTION = new Set([
   'ny-mail-fraud',
   'ny-probation-violation',
   'ny-open-container-violation',
+  'ny-minor-in-possession',
   'ny-illegal-fireworks',
   'ny-juvenile-transfer-adult-court',
   'ny-juvenile-delinquency-felony',

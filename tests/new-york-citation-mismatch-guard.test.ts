@@ -61,3 +61,48 @@ describe('New York interim citation mismatch safeguard',()=>{
   expect(getVerifiedCitation(getChargeById('al-murder-in-the-first-degree')!)).toBe('Ala. Code § 13A-6-2');
  });
 });
+
+describe('Additional New York identity safeguards', () => {
+  it.each([
+    ['ny-aggravated-assault', '120.11', '120.10'],
+    ['ny-assault-with-deadly-weapon', '120.10', '120.05(2)'],
+  ])('keeps the original %s identity but suppresses the conflicting reference', (id, code, section) => {
+    const charge = getChargeById(id)!;
+    expect(charge.code).toBe(code);
+    expect(CHARGE_CITATIONS[id]).toMatchObject({
+      citation: 'N.Y. Penal Law § ' + section, confidence: 'needs_review',
+    });
+    expect(getVerifiedCitation(charge)).toBeNull();
+    expect(getVerifiedCitation({ ...charge, dataConfidence: 'high', statuteCitations: ['stale'] })).toBeNull();
+    expect(getVerifiedSourceUrl(charge)).toBeNull();
+    expect(isCitationVerified(charge)).toBe(false);
+    expect(classifyChargesForGuidance([id])).toMatchObject([{ id, verifiedCitation: null }]);
+  });
+
+  it('keeps every manifest reselection out of the selector, guidance and raw fallback', async () => {
+    const { getSelectableCharges, NY_CHARGE_IDS_REQUIRING_RESELECTION } = await import('../shared/criminal-charges');
+    const { resolveGuidanceCharge } = await import('../shared/guidance-charge-resolution');
+    const { loadNewYorkAuthorityManifest } = await import('../server/data/new-york-manifest-loader');
+    const records = loadNewYorkAuthorityManifest().catalogRecords;
+    const held = records.filter(r => r.disposition === 'require_exact_reselection').map(r => r.chargeId);
+    expect(held).toHaveLength(30);
+    expect(held).toContain('ny-minor-in-possession');
+    const catalogHolds = records.filter(r => NY_CHARGE_IDS_REQUIRING_RESELECTION.has(r.chargeId));
+    expect(catalogHolds.map(r => r.chargeId)).toEqual(held);
+    const choices = new Set(getSelectableCharges().map(c => c.id));
+    expect(classifyChargesForGuidance(held)).toEqual([]);
+    for (const id of held) {
+      const raw = criminalCharges.find(c => c.id === id)!;
+      expect(choices.has(id), id).toBe(false);
+      expect(getChargeById(id), id).toBeUndefined();
+      const saved = { code: raw.code, name: raw.name, classification: raw.category };
+      expect(resolveGuidanceCharge({ ...saved, id }, 'NY'), id).toBeUndefined();
+      expect(resolveGuidanceCharge({ ...saved, id }), id).toBeUndefined();
+      expect(resolveGuidanceCharge(saved, 'New York'), id).toBeUndefined();
+    }
+    const valid = getChargeById('ny-petit-larceny')!;
+    const saved = { code: valid.code, name: valid.name, classification: valid.category };
+    expect(resolveGuidanceCharge(saved, 'NY')?.id).toBe(valid.id);
+    expect(resolveGuidanceCharge({ ...saved, code: '120.10' }, 'NY')).toBeUndefined();
+  });
+});

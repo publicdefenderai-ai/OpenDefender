@@ -4984,7 +4984,7 @@ export const CHARGE_CITATIONS: Record<string, CitationRecord> = {
   },
   "ny-aggravated-assault": {
     citation: "N.Y. Penal Law § 120.10",
-    confidence: "high",
+    confidence: "needs_review",
     lastVerified: "2026-06",
     source: "NY Open Legislation API — N.Y. Penal Law § 120.10: \"Assault in the first degree\"",
     sourceUrl: "https://law.justia.com/codes/new-york/penal-law/section-120-10/",
@@ -15281,7 +15281,7 @@ export const CHARGE_CITATIONS: Record<string, CitationRecord> = {
   "nh-assault-with-deadly-weapon": { citation: "N.H. Rev. Stat. Ann. § 631:1(a)(3)", confidence: "high", lastVerified: "2026-04", source: "OpenLaws verified 2026-04", sourceUrl: "https://law.justia.com/codes/new-hampshire/section-631-1/" },
   "nj-assault-with-deadly-weapon": { citation: "N.J. Stat. Ann. § 2C:12-1(b)(2)", confidence: "high", lastVerified: "2026-06", source: "NJ Model Jury Charges (Criminal) — 2C:12-1 Aggravated Assault (deadly weapon)", sourceUrl: "https://law.justia.com/codes/new-jersey/section-2c-12-1/", instructionRef: "NJ MJC 2C:12-1", instructionUrl: "https://www.njcourts.gov/courts/criminal",},
   "nm-assault-with-deadly-weapon": { citation: "N.M. Stat. Ann. § 30-3-4", confidence: "high", lastVerified: "2026-04", source: "OpenLaws verified 2026-04", sourceUrl: "https://law.justia.com/codes/new-mexico/section-30-3-4/" },
-  "ny-assault-with-deadly-weapon": { citation: "N.Y. Penal Law § 120.05(2)", confidence: "high", lastVerified: "2026-06", source: "NY Open Legislation API — N.Y. Penal Law § 120.05: \"Assault in the second degree\"", sourceUrl: "https://law.justia.com/codes/new-york/penal-law/section-120-05/", instructionRef: "CJI2d PL 120.05", instructionUrl: "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120.05.pdf" },
+  "ny-assault-with-deadly-weapon": { citation: "N.Y. Penal Law § 120.05(2)", confidence: "needs_review", lastVerified: "2026-06", source: "NY Open Legislation API — N.Y. Penal Law § 120.05: \"Assault in the second degree\"", sourceUrl: "https://law.justia.com/codes/new-york/penal-law/section-120-05/", instructionRef: "CJI2d PL 120.05", instructionUrl: "https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120.05.pdf" },
   "nc-assault-with-deadly-weapon": { citation: "N.C. Gen. Stat. § 14-33(c)(1)", confidence: "high", lastVerified: "2026-04", source: "North Carolina General Statutes — ncleg.gov", sourceUrl: "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_14/GS_14-33.html", instructionRef: "NC PJI 208.40" },
   "nd-assault-with-deadly-weapon": { citation: "N.D. Cent. Code § 12.1-17-01(1)(b)", confidence: "high", lastVerified: "2026-04", source: "OpenLaws verified 2026-04", sourceUrl: "https://law.justia.com/codes/north-dakota/section-12-1-17-01/" },
   "oh-assault-with-deadly-weapon": { citation: "Ohio Rev. Code Ann. § 2903.11(A)(2)", confidence: "high", lastVerified: "2026-06", source: "OpenLaws verified 2026-04", sourceUrl: "https://codes.ohio.gov/ohio-revised-code/section-2903.11", instructionRef: "OJI 503.11" },
