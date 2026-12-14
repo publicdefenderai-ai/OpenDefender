@@ -1,5 +1,5 @@
 /** Offline presentation assembly only; deliberately not a runtime charge importer. */
-import fs from 'node:fs';
+import {applyLanguage, presentationFields} from './language.mjs';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {loadResearch} from '../new-york-readiness/review.mjs';
@@ -13,7 +13,7 @@ function localized(content,language){
  if(!content?.en)throw Error('Missing presentation text');
  return {...content.en,language:'en',englishFallback:language!=='en',translationDraft:false};
 }
-export async function build(){
+export async function sourceRecords(){
  const research=await loadResearch(),parent=firstPass();
  if(JSON.stringify(parent.records.map(r=>r.id))!==JSON.stringify(ids))throw Error('Unexpected property preview scope');
  const records=parent.records.map(r=>{
@@ -43,6 +43,11 @@ export async function build(){
     informationReplacement:'replace_entire_legacy_urgentActions_array',
    }]))};
  });
+ return {research,records};
+}
+export async function build(){
+ const {research,records:original}=await sourceRecords();
+ const records=original.map(applyLanguage);
  return {status:'offline_withheld_property_presentation_not_runtime_data',inventoryHash:hash(JSON.stringify(research.inventory)),fullStateCounts:research.inventory.counts,fullStateHolds:research.inventory.holds,qualificationHolds:research.inventory.qualificationHolds,records,
   boundaries:['Four existing property identities are an integration rehearsal, not the full New York scope or a publication decision.','Every record remains withheld. No legacy saved selection is implicitly mapped or affirmed.','The ordinary adult penalty does not decide special sentencing or the unresolved duplicate-number deed prior-conviction question.','English fallbacks and draft translations are labelled separately; no complete translation review is asserted.','All source API, chronology, instruction/application, language, product-path and owner approvals remain required.']};
 }
@@ -52,10 +57,40 @@ export async function validate(packet){
 }
 const escape=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function html(packet){
- const text=x=>`<p lang="${escape(x.language)}">${escape(x.text)}${x.englishFallback?' <strong>[English fallback]</strong>':''}${x.translationDraft?' <strong>[Draft translation]</strong>':''}</p>`;
- return '<!doctype html><meta charset="utf-8"><title>Withheld NY property preview</title><h1>Research preview - all four identities withheld</h1><p>No publication, selection, receipt or production approval.</p>'+packet.records.map(r=>`<article><h2>${escape(r.id)}</h2><p>${escape(r.citation.label)} - proposed citation only</p><p>Publication ready: false. Fresh selection required for any later integration.</p>${languages.map(l=>`<section><h3>${l}</h3>${text(r.presentation[l].title)}${text(r.presentation[l].conduct)}${text(r.presentation[l].ordinaryPenalty)}<h4>Imprisonment chronology qualifications</h4>${r.presentation[l].chronology.map(q=>text(q.text)).join('')}<h4>Information</h4>${r.presentation[l].information.map(i=>text(i.text)).join('')}<h4>Subdivision qualifications</h4>${r.presentation[l].subdivisionQualifications.map(q=>`<h5>${escape(q.subdivision)} / ${escape(q.application)} / ${escape(q.status)}</h5>${text(q.text)}`).join('')}<h4>Ownership qualifications</h4>${r.presentation[l].ownershipQualifications.map(q=>`<h5>${escape(q.subdivision)}</h5>${text(q.text)}`).join('')}</section>`).join('')}<h3>Outstanding requirements</h3><pre>${escape(JSON.stringify({holds:r.holds,requirements:r.remainingRequirements},null,2))}</pre></article>`).join('');
+ const text=x=>`<p lang="${escape(x.language)}">${escape(x.text)}${x.englishFallback?' <strong lang="en">[English fallback]</strong>':''}${x.translationDraft?' <strong lang="en">[Draft translation]</strong>':''}</p>`;
+ const headings=[
+  ['Sentencing dates and limits','Information','Specific circumstances','Ownership'],
+  ['Fechas y límites de las penas','Información','Circunstancias específicas','Propiedad'],
+  ['判刑日期及上限','相关信息','具体情形','所有权'],
+ ];
+ function languageView(r,l,i){
+  const view=r.presentation[l],h=headings[i];
+  const branches=rows=>rows.map(q=>`<h5>§${escape(r.section+q.subdivision)} ${escape(q.label)}</h5>`+
+    (q.status?`<small lang="en">${escape(q.application)} / ${escape(q.status)}</small>`:'')+text(q.text)).join('');
+  return `<section lang="${l}"><h3>${l}</h3>${text(view.title)}${text(view.conduct)}${text(view.ordinaryPenalty)}
+   <h4>${h[0]}</h4>${view.chronology.map(q=>text(q.text)).join('')}
+   <h4>${h[1]}</h4>${view.information.map(q=>text(q.text)).join('')}
+   ${view.subdivisionQualifications.length?`<h4>${h[2]}</h4>${branches(view.subdivisionQualifications)}`:''}
+   ${view.ownershipQualifications.length?`<h4>${h[3]}</h4>${branches(view.ownershipQualifications)}`:''}</section>`;
+ }
+ return '<!doctype html><html lang="en"><meta charset="utf-8"><title>Withheld NY property preview</title><h1>Research preview - all four identities withheld</h1><p>Drafts pending independent review. No publication, selection, receipt or production approval. Source evidence and hold details are in English.</p>'+
+  packet.records.map(r=>`<article><h2>${escape(r.id)}</h2><p>${escape(r.citation.label)} - proposed citation only</p>
+   <p>Publication ready: false. Fresh selection required for any later integration.</p>
+   ${languages.map((l,i)=>languageView(r,l,i)).join('')}
+   <h3>Outstanding requirements</h3><pre>${escape(JSON.stringify({holds:r.holds,requirements:r.remainingRequirements},null,2))}</pre></article>`).join('')+'</html>';
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)){
- const [mode,...extra]=process.argv.slice(2);if(extra.length||!['--json','--html'].includes(mode))throw Error('Use --json or --html; output is stdout only');
- const packet=await build();console.log(mode==='--json'?JSON.stringify(packet,null,2):html(packet));
+ const [mode,...extra]=process.argv.slice(2);if(extra.length||!['--json','--html','--check'].includes(mode))throw Error('Use --json, --html or --check; output is stdout only');
+ const packet=await build();
+ if(mode==='--check'){
+  await validate(packet);
+  const byLanguage=Object.fromEntries(languages.map(l=>{
+   const fields=packet.records.flatMap(r=>presentationFields(r.presentation[l]));
+   return [l,{fields:fields.length,translationsPendingReview:fields.filter(x=>x.translationDraft).length,
+     englishFallbacks:fields.filter(x=>x.englishFallback).length}];
+  }));
+  console.log(JSON.stringify({records:packet.records.length,byLanguage,
+   unresolvedQualifications:packet.records.flatMap(r=>r.holds).length,
+   publicationReady:packet.records.filter(r=>r.publicationReady).length},null,2));
+ }else console.log(mode==='--json'?JSON.stringify(packet,null,2):html(packet));
 }
