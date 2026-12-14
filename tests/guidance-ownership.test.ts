@@ -199,7 +199,6 @@ vi.mock('../server/services/claude-guidance', () => ({
   streamClaudeGuidance: vi.fn().mockRejectedValue(new Error('no API key')),
   testClaudeConnection: vi.fn().mockResolvedValue({ ok: false }),
   clearSessionCache: vi.fn(),
-  getGuidanceCacheKey: vi.fn().mockReturnValue('test-cache-key'),
   startOptionalSourceEnrichment: vi.fn(),
 }));
 vi.mock('../shared/playbooks/index', () => ({
@@ -213,9 +212,9 @@ vi.mock('../server/middleware/budget-gate', () => ({
 // ── Build test app once (real routes + real session middleware) ────────────────
 let testApp: express.Express;
 
-beforeAll(async () => {
+async function createTestApp() {
   const { registerRoutes } = await import('../server/routes');
-  testApp = express();
+  const testApp = express();
   testApp.use(express.json());
   testApp.use(session({
     name: 'od.sid',
@@ -225,7 +224,9 @@ beforeAll(async () => {
     cookie: { secure: false, httpOnly: true, sameSite: 'lax' },
   }));
   await registerRoutes(testApp);
-}, 30_000);
+  return testApp;
+}
+beforeAll(async () => { testApp = await createTestApp(); }, 30_000);
 
 // Reset case store between tests to prevent cross-test contamination
 afterEach(() => {
@@ -343,6 +344,20 @@ describe('DELETE /api/session/:sessionId: explicit guidance deletion', () => {
       .expect(404);
   });
 
+  it('clears every owned case even with a specific ID and leaves the other browser untouched', async () => {
+    const browser = request.agent(testApp);
+    const other = request.agent(testApp);
+    const create = async (agent: typeof browser) =>
+      (await agent.post('/api/legal-guidance/rules').send(VALID_CASE_BODY).expect(200)).body.sessionId;
+    const first = await create(browser);
+    const second = await create(browser);
+    const foreign = await create(other);
+    await browser.post('/api/session/clear').send({ sessionId: first }).expect(200);
+    expect(caseStore[first]).toBeUndefined();
+    expect(caseStore[second]).toBeUndefined();
+    await other.get('/api/legal-guidance/' + foreign).expect(200);
+  });
+
   it('clears the owned record through the Clear Session route', async () => {
     const agent = request.agent(testApp);
     const postRes = await agent
@@ -373,6 +388,9 @@ describe('DELETE /api/session/:sessionId: explicit guidance deletion', () => {
  });
 
 describe('Server-issued case identities', () => {
+  // Give this suite independent request counters with the real limits.
+  let testApp: express.Express;
+  beforeAll(async () => { testApp = await createTestApp(); }, 30_000);
   it.each(['/api/legal-guidance', '/api/legal-guidance/stream', '/api/legal-guidance/rules'])(
     '%s allocates a separate case and preserves both browser bindings',
     async path => {

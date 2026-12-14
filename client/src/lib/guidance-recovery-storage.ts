@@ -65,12 +65,40 @@ export function scheduleRecoveryExpiry() {
   }
 }
 
+const clearChannel = 'opendefender-public-session-clear';
+export const publicSessionCleared = 'opendefender:public-session-cleared';
+
+// Use the same endpoint for sending and listening so a clear never echoes
+// to the initiating tab and closes its offline retry dialog.
+let channel: BroadcastChannel | undefined;
+
+// This signal contains no case, document, identifier or persistent storage.
+export function notifyOtherTabsOfClear() {
+  try {
+    channel?.postMessage('clear');
+  } catch {
+    // Server revocation must still run when cross-tab messaging is unavailable.
+  }
+}
+
 export function watchRecoveryExpiry() {
+  try {
+    channel = new BroadcastChannel(clearChannel);
+    channel.onmessage = event => {
+      if (event.data !== 'clear') return;
+      clearStoredGuidanceRecovery();
+      window.dispatchEvent(new CustomEvent(publicSessionCleared, { detail: 'peer' }));
+    };
+  } catch {
+    // Storage and server-side expiry remain active without BroadcastChannel.
+  }
   scheduleRecoveryExpiry();
   window.addEventListener('pageshow', scheduleRecoveryExpiry);
   document.addEventListener('visibilitychange', scheduleRecoveryExpiry);
   return () => {
     window.clearTimeout(timer);
+    channel?.close();
+    channel = undefined;
     window.removeEventListener('pageshow', scheduleRecoveryExpiry);
     document.removeEventListener('visibilitychange', scheduleRecoveryExpiry);
   };

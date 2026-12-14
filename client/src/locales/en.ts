@@ -3101,12 +3101,12 @@ export default {
     },
     "clearSession": {
       "title": "Clear Session Data",
-      "message": "This will immediately delete your completed case guidance record and associated AI cache from OpenDefender memory. Provider and operational retention described in the Privacy Policy is not affected.",
+      "message": "This clears all case guidance for this browser session from OpenDefender memory. It resets chat and saved answers in open tabs, stops pending guidance and requests cancellation of document batches. Provider and operational retention described in the Privacy Policy is unchanged.",
       "confirm": "Clear Session",
       "clearing": "Clearing…",
       "cancel": "Cancel",
       "successTitle": "Session Cleared",
-      "successMessage": "The currently accessible case record has been cleared from OpenDefender memory.",
+      "successMessage": "Case guidance for this browser session has been cleared.",
       "errorTitle": "Error",
       "errorMessage": "This tab cleared its recovery answers. Server deletion could not be confirmed. Please try again when connected."
     },

@@ -20,7 +20,7 @@ import { bjsStatisticsService } from "./services/bjs-statistics";
 import { insertLegalCaseSchema, insertCaseFeedbackSchema, insertGuidanceFlagSchema } from "@shared/schema";
 import { randomUUID, timingSafeEqual } from "crypto";
 import { generateEnhancedGuidance, stampEstimateDeadlines } from "./services/guidance-engine.js";
-import { generateClaudeGuidance, streamClaudeGuidance, testClaudeConnection, clearSessionCache, getGuidanceCacheKey, startOptionalSourceEnrichment } from "./services/claude-guidance.js";
+import { generateClaudeGuidance, streamClaudeGuidance, testClaudeConnection, clearSessionCache, startOptionalSourceEnrichment } from "./services/claude-guidance.js";
 import { redactCaseDetails } from "./services/pii-redactor.js";
 import { getChargeById, getChargesByJurisdiction, getSelectableCharges, chargeCategories, normalizeChargeIds, getInstructionRef, getInstructionUrl, getVerifiedCitation, classifyChargesForGuidance, type CriminalCharge } from "../shared/criminal-charges.js";
 import { translateChargeName, translateDescription } from "../shared/charge-translations.js";
@@ -1948,6 +1948,7 @@ export async function registerRoutes(
     requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
     const sessionId = randomUUID();
     try {
+      res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
@@ -2008,7 +2009,6 @@ export async function registerRoutes(
           caseStage: guidanceInput.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(guidanceInput as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
         sessionId,
       );
@@ -2047,6 +2047,7 @@ export async function registerRoutes(
 
     const sessionId = randomUUID();
     try {
+      res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
@@ -2151,7 +2152,6 @@ export async function registerRoutes(
           caseStage: caseDataWithFlags.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(caseDataWithFlags as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
         sessionId,
       );
@@ -2176,6 +2176,7 @@ export async function registerRoutes(
   app.post("/api/legal-guidance/rules", trackGuidance, searchRateLimiter, async (req, res) => {
     const sessionId = randomUUID();
     try {
+      res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
@@ -2253,7 +2254,6 @@ export async function registerRoutes(
           caseStage: caseDataWithFlags.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(caseDataWithFlags as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
         sessionId,
       );
@@ -2460,7 +2460,6 @@ export async function registerRoutes(
         return res.status(400).json({ success: false, error: "Valid session ID required" });
       }
 
-      revokeBrowserWork(req.sessionID);
       // A live ownership binding prevents another browser session from
       // deleting a case it cannot access. Cases created before a restart have
       // no binding and retain the UUID-as-token behavior used by GET.
@@ -2473,7 +2472,17 @@ export async function registerRoutes(
         });
       }
 
-      // Stored case deletion remains scoped to this case.
+      // Start New Session affects only this case, after checking ownership.
+      // The explicit browser-wide clear below also revokes public batches.
+      const pending = req.sessionID && pendingGuidance.get(req.sessionID);
+      if (pending) {
+        for (const response of pending) {
+          if (response.locals.guidanceCaseId !== sessionId) continue;
+          pending.delete(response);
+          providerRequests.get(response)?.abort();
+          if (response.locals.guidanceStarted) endExpiredGuidance(response);
+        }
+      }
       await storage.deleteSessionData(sessionId);
 
       // Clear AI guidance cache (uses singleton already imported at top)
@@ -2515,15 +2524,14 @@ export async function registerRoutes(
         });
       }
 
-      // When the screener is open, the completed record may not be present in
-      // React state. Use the express session binding to find and remove it.
-      const sessionIds = requestedSessionId
-        ? [requestedSessionId]
-        : req.sessionID
-          ? Array.from(guidanceSessionOwners.entries())
-              .filter(([, owner]) => owner === req.sessionID)
-              .map(([sessionId]) => sessionId)
-          : [];
+      // A supplied ID is an ownership check, not a limit on an explicit clear.
+      const sessionIds = new Set<string>();
+      if (requestedSessionId) sessionIds.add(requestedSessionId);
+      if (req.sessionID) {
+        for (const [id, owner] of guidanceSessionOwners) {
+          if (owner === req.sessionID) sessionIds.add(id);
+        }
+      }
 
       for (const sessionId of sessionIds) {
         await storage.deleteSessionData(sessionId);
