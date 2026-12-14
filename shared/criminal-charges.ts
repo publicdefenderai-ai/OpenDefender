@@ -94926,7 +94926,7 @@ for (const group of ["Fraud", "Fraud Crimes", "Property Crimes", "Theft & Proper
     const section = row.references[0].section;
     return section === "32.60" || (group.startsWith("Fraud") && ["32.441", "32.61"].includes(section));
   }).map(row => row.id);
-  chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
 }
 for (const group of ["Fraud Crimes", "Theft Crimes"]) {
   const ids = texasReviewedRecords.filter(row => ["31.04", "32.21", "32.31", "32.315", "32.51"].includes(row.references[0].section)).map(row => row.id);

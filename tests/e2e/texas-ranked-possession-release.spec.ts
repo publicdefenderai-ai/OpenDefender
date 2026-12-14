@@ -633,11 +633,16 @@ test('Texas recruitment, real property fraud and disaster choices retain exact c
   const groupIds=new Set(filtered.charges.map((row:{id:string})=>row.id));
   for(const row of packet){
     const actual=charges.filter(c=>c.id===row.id);
-    expect(actual).toHaveLength(1);
+    expect(actual, row.id).toHaveLength(1);
     expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
     expect(groupIds.has(row.id)).toBe(true);
   }
-  const find=(suffix:string)=>charges.find(c=>c.id==='tx-pc-32-'+suffix);
+  const find=(suffix:string)=>{
+    const id='tx-pc-32-'+suffix;
+    const charge=charges.find(c=>c.id===id);
+    expect(charge, id).toBeDefined();
+    return charge!;
+  };
   expect(find('441-a-e-1').description).toContain('60th day');
   expect(find('441-b-e-7').maxPenalty).toContain('First-degree felony');
   expect(find('60-b-2-b-ii-low-d-2').description).toContain('residence homestead');

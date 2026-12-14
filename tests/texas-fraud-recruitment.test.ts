@@ -60,6 +60,7 @@ it('checks official comparison hashes, timestamps, source identity and retained 
   expect(comparison).toHaveLength(58);
   expect(comparison.filter(c=>!c.reusedFrom)).toHaveLength(20);
   for(const c of comparison){
+    expect(c.match, c.key).toBe(true);
     const d=docs[c.key];
     expect(sha(d.text)).toBe(d.textSha256);
     expect(sha(JSON.stringify(d.text))).toBe(d.snapshotHash);
@@ -126,7 +127,7 @@ it('keeps the two recruitment roles, seven value bands, consent and exception sc
       expect(row.name).toContain(bands[i]);
       expect(row.penalty.startsWith(grades[i])).toBe(true);
       expect(row.category).toBe(i<3?'misdemeanor':'felony');
-      for(const term of ['consent','second degree','adoptive','governing body','designee','intercollegiate athletics','§32.02','Section 32.03'])expect(row.conduct).toContain(term);
+      for(const term of ['consent','second degree','adoptive','governing body','designee','intercollegiate athletics','Section 32.441(c)','§32.02(c)','Section 32.03'])expect(row.conduct).toContain(term);
       if(role==='a'){
         for(const term of ['solicited, accepted or agreed','60th day','contacted law enforcement','provided testimony or evidence','solicitation alone'])expect(row.conduct).toContain(term);
       }else{
@@ -136,6 +137,12 @@ it('keeps the two recruitment roles, seven value bands, consent and exception sc
       }
     }
   }
+});
+
+it('identifies the Class A prosecution provision by its own section',()=>{
+  const rows = family('32.441').filter(row => row.penalty.includes('§12.44(a)'));
+  expect(rows).toHaveLength(2);
+  for (const row of rows) expect(row.penalty).toContain('§12.44(b)');
 });
 
 it('maps four real-property routes to two base and four supported enhanced grades while holding the unresolved combination',()=>{
