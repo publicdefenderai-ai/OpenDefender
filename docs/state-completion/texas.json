@@ -3827,12 +3827,12 @@
     {
       "id": "TX-05",
       "family": "Child/family custody and support",
-      "scope": "§§25.06, 25.08–25.10 and residual applications",
+      "scope": "Residual Chapter 25 applications, exceptions and transition coverage",
       "packetEquivalentRange": [
         1,
-        2
+        1
       ],
-      "nextAction": "Nine custody, enticement and support choices and eighteen relationship choices prepared. Finish placement/guardian offenses and remaining Chapter 25 applications.",
+      "nextAction": "Nine custody, enticement and support choices and eighteen relationship choices prepared. Forty-four runaway, placement and guardian choices prepared. Verify residual Chapter 25 subdivisions, agency rules, authorizations and dates.",
       "owner": "Texas research lane",
       "status": "remaining_scope_review"
     },
@@ -4438,7 +4438,7 @@
   "forecast": {
     "penalPacketEquivalents": [
       41,
-      78
+      77
     ],
     "outsideInitialPacketEquivalents": [
       25,
