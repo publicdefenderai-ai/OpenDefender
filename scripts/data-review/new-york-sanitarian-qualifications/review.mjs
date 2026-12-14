@@ -33,6 +33,58 @@ export function pageBinding(evidence, key, page, role, startText, endText) {
   if (start < 0 || end <= start) throw Error('Sanitarian evidence span missing');
   return {role,sourceKey:key,sourceUrl:d.sourceUrl,documentSha256:d.documentSha256,pageSha256:d.pageSha256,rawDocumentRetained:true,retrievedAt:d.retrievedAt,page,contentSha256:p.contentSha256,start,end,text:p.text.slice(start,end)};
 }
+// The item is listed for information. Keep its redline separate from employment evidence.
+export function compareProposal(source = read('committee-26-16.json'), readDocument = file => fs.readFileSync(new URL(file, here))) {
+  if (hash(JSON.stringify(source)) !== 'abcec4e4eced6f3727db2a5d645e4554dcfb970d212329302773c3fe0a1bd4c2') {
+    throw Error('Sanitarian committee acquisition changed');
+  }
+  const bytes = readDocument(source.file);
+  if (bytes.length !== source.byteLength || hash(bytes) !== source.documentSha256 || source.pageSha256 !== source.documentSha256) {
+    throw Error('Sanitarian committee PDF changed');
+  }
+  if (source.pages.some(page => hash(page.text) !== page.contentSha256)) throw Error('Committee page hash mismatch');
+  const bind = (page, role, start, end) => pageBinding([source], source.sourceKey, page, role, start, end);
+  return {
+    status:'proposal_for_information_only',
+    item:'26-16', scheduledMeeting:'2026-12-17', sourceKey:source.sourceKey,
+    operativeEvidence:false, clearsHold:false, publicationReady:false,
+    adoption:'The draft specifies effectiveness upon publication of a Notice of Adoption in the New York State Register. This agenda supplies neither that notice nor an effective date.',
+    bindings:[
+      bind(1, 'scheduled_information_item', 'For Information', 'III.'),
+      bind(104, 'conditional_effectiveness', 'Pursuant to the authority', 'Section 11.44'),
+      bind(106, 'proposed_11_110_a', 'Section 11.110', 'Section 11.111'),
+      bind(106, 'proposed_11_111_a_start', 'Section 11.111'),
+      bind(107, 'proposed_11_111_a_end', 'engineering technology, environmental biology', '(b) may be'),
+      bind(107, 'proposed_11_111_b', '(b) may be', 'Section 11.112')
+    ],
+    limitations:'Page text preserves brackets but loses underlining. The PDF controls the redline. The excerpt omits other definition text and supplies no section 11.0 baseline.'
+  };
+}
+
+// The hashes identify visible text, never raw HTML. Keep the publisher's notice with the sections.
+export function compareAgencyText(pages = read('part-11-browser.json'), notice = read('title-10-notice.json')) {
+  if (hash(JSON.stringify(notice)) !== 'fadbac86c27ecfd5dc1f067f88e8bb00efb3eb6ce44b658440c3cba2ab1065da') {
+    throw Error('Title 10 authority notice changed');
+  }
+  if (hash(JSON.stringify(pages)) !== 'd571541dc394956402049874c2b873df21d06e34140eeed2c111a56f9e30e77f') {
+    throw Error('Part 11 browser transcription changed');
+  }
+  const sections = pages.map(({sourceKey, section, date, title, url, paragraphs}) => ({
+    sourceKey, section, displayedEffectiveDate:date, title, sourceUrl:url, rawDocumentRetained:false,
+    paragraphs:paragraphs.slice(1).map((text,i) => {
+      const letter = String.fromCharCode(97+i);
+      if (!text.includes('('+letter+')')) throw Error('Unexpected Part 11 paragraph');
+      return {citation:'10 NYCRR '+section+'('+letter+')',paragraph:i+2,contentSha256:hash(text),text};
+    })
+  }));
+  return {
+    notice, sections, status:'agency_hosted_unofficial_comparison_only',
+    observedOn:pages[0].observedOn, timeZone:pages[0].timeZone, rawDocumentRetained:false,
+    acquisition:'Browser transcription of the Title 10 notice and section headings, displayed dates and body paragraphs. Day precision only.',
+    operativeEvidence:false, clearsHold:false, publicationReady:false
+  };
+}
+
 export function qualify(record, enactment, evidence = loadEvidence()) {
   const city = record.workerRole === 'nyc-public-health-sanitarian';
   if (record.section !== '120.05' || !['3','11'].includes(record.scope) || !['public-health-sanitarian','nyc-public-health-sanitarian'].includes(record.workerRole) || record.candidateId !== `ny-pen-120-05-${record.scope}-${record.workerRole}`) throw Error('Sanitarian parent identity changed');
@@ -69,7 +121,7 @@ export function qualify(record, enactment, evidence = loadEvidence()) {
     remainingRequirements:[
       'Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.',
       'Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.',
-      'The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.',
+      'December 17 committee item 26-16 is a proposal only. The comparison supplies no operative amendment or automatic equivalence between a proposed occupational title and the Penal Law labels.',
       'Complete source/API, instruction/judicial, language and product review.'
     ]
   };
@@ -80,16 +132,42 @@ export function build(evidence = loadEvidence(), packet = read('../new-york-medi
   const sourceRows = packet.records.filter(r => r.workerRole.includes('sanitarian'));
   const expectedIds = ['3','11'].flatMap(scope => ['public-health-sanitarian','nyc-public-health-sanitarian'].map(role => `ny-pen-120-05-${scope}-${role}`));
   if (JSON.stringify(sourceRows.map(r => r.candidateId)) !== JSON.stringify(expectedIds)) throw Error('Sanitarian four-application scope changed');
+  const proposal = compareProposal();
+  const agency = compareAgencyText();
+  const comparison = {
+    sourceKey:proposal.sourceKey, status:proposal.status, operativeEvidence:false, clearsHold:false,
+    agencyReferences:agency.sections.map(s=>({
+      sourceKey:s.sourceKey, status:agency.status, paragraphs:s.paragraphs.map(p=>({citation:p.citation,contentSha256:p.contentSha256}))
+    })),
+    agencyScope:[
+      '11.0(a)-(c) describes minimum entry and first supervisory qualifications. Civil-service titles and classifications are separate and may not fall below the applicable minimum.',
+      '11.0(d) addresses professionals employed by local health departments on June 2, 2008 in a described entry or supervisory title, for the title and level held. The displayed August 20, 2008 date is distinct. Paragraph (e) describes Public Health Council review of specified disapprovals for substantial evidence.',
+      '11.110(a) describes applying natural and social sciences to environmental factors affecting public health. Paragraphs (b) and (c) separately define natural and applied science.',
+      '11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.',
+      '11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b).'
+    ],
+    sections:[
+      {citation:'10 NYCRR 11.0', roles:[], scope:'No operative applicability, grandfathering or exception text supplied.'},
+      {citation:'10 NYCRR 11.110(a)', roles:['proposed_11_110_a'], scope:'Proposed title change from public health sanitarian to environmental health specialist. The asterisks mark omitted material.'},
+      {citation:'10 NYCRR 11.111(a)', roles:['proposed_11_111_a_start','proposed_11_111_a_end'], scope:'Proposed degree route with 30 science credits, removal of the 12-credit applied-science cap and approved training within two years of appointment.'},
+      {citation:'10 NYCRR 11.111(b)', roles:['proposed_11_111_b'], scope:'Proposed technician route changing five years to two, with satisfactory experience and approved training. The two-year training deadline appears in (a).'}
+    ]
+  };
   const records = sourceRows.map(row => ({id:row.candidateId,section:row.section,subdivision:`(${row.scope})`,scope:row.scope,
     status:'official_title_research_supplied_regulatory_application_pending',publicationReady:false,
-    qualification:qualify(row,act,evidence)}));
+    qualification:{...qualify(row,act,evidence),regulatoryComparison:{
+      ...structuredClone(comparison),
+      titleApplication:row.workerRole==='nyc-public-health-sanitarian'
+        ? 'These pages supply no separate NYC definition. DCAS qualification alternatives and the dated exam do not determine the city label or resolve which version applies.'
+        : 'The agency text describes a profession. It does not equate every state or local inspector with a public health sanitarian or replace the specific title and duty inquiry.'
+    }}}));
   const holds = records.map(row => ({id:row.id,section:row.section,subdivision:row.subdivision,scope:row.scope,
     status:'operative_regulatory_application_hold',
     requiredAuthorities:['10 NYCRR 11.0','10 NYCRR 11.110','10 NYCRR 11.111'],
-    reason:'Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.',
+    reason:'The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.',
     publicationReady:false}));
-  return {holds,status:'title_qualification_research_not_publication_clearance',counts:{applications:4,officialDocuments:3,newChargeMappings:0,publicationReady:0},records,
-    remainingRequirements:['Operative authoritative state sanitary-code rules and applicable historical versions remain unacquired.',
+  return {holds,agency,proposal,status:'title_qualification_research_not_publication_clearance',counts:{applications:4,officialDocuments:4,employmentDocuments:3,committeeProposals:1,unofficialSectionComparisons:3,newChargeMappings:0,publicationReady:0},records,
+    remainingRequirements:['The three unofficial section transcriptions supplement the historical medical packet. Official compilation and applicable historical versions remain unconfirmed.',
       'City/state employment documents support title context only; their dates are not offense commencement or proof of present regulatory requirements.',
       'Official API comparison, judicial/instruction application, translations and runtime integration remain required.'],
     scope:'Four existing sanitarian applications; no new identities, no substitute sanitation-worker or generic-inspector classification, no publication/receipt/monitor authority.'};

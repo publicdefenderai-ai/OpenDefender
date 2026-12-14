@@ -16,20 +16,33 @@ Each application retains its exact statutory role and subdivision span. Subdivis
 
 The existing chapter 472 evidence continues to supply the initial November 1, 2016 commencement for these labels. None of the employment-document dates changes that commencement.
 
+## Part 11 comparison, December 13, 2026 Pacific
+
+The Department of Health’s [Title 10 notice](https://regs.health.ny.gov/) disclaims official status and accuracy and points to the Official Compilation. The agency’s three section pages display August 20, 2008 as the effective date. Their text is retained for comparison only. The following distinctions apply to both statutory labels in each subdivision.
+
+| Agency text | Comparison |
+|---|---|
+| [§11.0(a)-(e)](https://regs.health.ny.gov/content/section-110-purpose-scope-and-construction) | The minimum qualifications and civil-service classifications serve different purposes. Paragraph (d) addresses professionals employed by local health departments on June 2, 2008 in a described entry or supervisory title, limited to the title and level held. Paragraph (e) covers review of disapprovals. |
+| [§11.110(a)-(c)](https://regs.health.ny.gov/content/section-11110-public-health-sanitarian-definitions) | The page describes the public health sanitarian role and defines natural and applied sciences separately. It supplies no separate NYC definition. |
+| [§11.111(a)-(b)](https://regs.health.ny.gov/content/section-11111-entry-level-qualifications) | The baccalaureate route specifies 30 natural science credits, up to 12 applied, and approved training within two years of appointment. The alternative requires a technician with five years of satisfactory experience and approved training. The text places the two-year deadline in (a). |
+
+The [December 17 committee agenda](https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf) lists item 26-16 for information on PDF page 1. Page 104 conditions effectiveness on publication of an adoption notice in the State Register. Pages 106 and 107 show proposed changes to the title, science credits and technician experience. They omit parts of the definition and supply no §11.0 baseline. The proposal supplies no adoption or effective-date evidence. The rendered pages control the redline because plain text omits underlining.
+
 ## Remaining source boundary
 
-Authoritative operative 10 NYCRR §§11.0, 11.110 and 11.111, applicable historical versions, grandfathering/exceptions and training rules remain required. Direct health-regulation requests returned HTTP 403; the browser was unavailable. No third-party job posting, secondary regulation copy or proposed November 2026 rule is substituted for operative law. The title-evidence acquisition component is supplied; NY-P03 remains open for regulatory and applicable-date work.
+NY-P03 remains open. The Official Compilation, applicable historical versions, actual title and level, exceptions and training requirements still need confirmation. The historical parent packet's acquisition limits describe its original snapshot. This supplement records the later comparison without changing that packet.
 
 The original 13 medical/public-health mappings remain byte-identical. A separate qualification profile attaches the four source-bound applications to readiness; it does not rewrite the historical packet or relax its independently pinned plea-refresh baseline. Full-state accounting preserves 20 research packets, 200 mappings, 37 original held applications, 140 statutory keys and nine qualification profiles with the predicate-procedure prerequisite included. Four additional supplemental qualification holds identify the missing operative 10 NYCRR §§11.0, 11.110 and 11.111 evidence separately for each sanitarian application; they do not replace the 37 original held applications. No API key, receipt, source approval, runtime selector, production data or monitor setting changes.
 
 ## Reproduction
 
-Raw PDF response bytes, individual completed-acquisition times, SHA-256 pins and complete per-page text are retained in `scripts/data-review/new-york-sanitarian-qualifications/`. The text was extracted with the recorded PyMuPDF version using `Page.get_text()` defaults, without editorial changes. Every bound span is tied to the document hash, PDF page, page-text hash and exact offsets. Relevant qualification pages were visually checked against their rendered PDFs. The monitor discovers the raw PDF hashes through its existing document interface; its dependency associations remain explicitly conservative.
+The three employment PDFs and the committee PDF have retained response bytes, acquisition times, SHA-256 pins and page text (all employment pages and four selected agenda pages) in `scripts/data-review/new-york-sanitarian-qualifications/`. The text was extracted with the recorded PyMuPDF version using `Page.get_text()` defaults, without editorial changes. Every bound span is tied to the document hash, PDF page, page-text hash and exact offsets. Relevant qualification pages were visually checked against their rendered PDFs. The disabled monitor associates the PDF hashes with the four applications conservatively.
+
+For the three regulation pages, the retained browser transcription contains the visible main heading, displayed time and non-date paragraphs in page order. The Title 10 notice is retained separately. Observations have day precision only. The browser transcriptions have no HTML byte baseline. The monitor therefore tracks their URLs without comparing text hashes to page bytes.
 
 ```sh
+python3 scripts/data-review/new-york-sanitarian-qualifications/check-committee-pages.py  # PyMuPDF 1.26.5
 node scripts/data-review/new-york-sanitarian-qualifications/review.mjs --check
 node scripts/data-review/new-york-medical-public-workers/review.mjs --check
 npx vitest run tests/new-york-sanitarian-qualifications.test.ts tests/new-york-medical-public-workers.test.ts tests/new-york-qualified-readiness.test.ts
 ```
-
-Preparation began December 10, 2026 Pacific. Actual acquisition times are retained per response. The monitor PR remains independent; no monitor setting changes.

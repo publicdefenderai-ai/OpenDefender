@@ -1,0 +1,38 @@
+{
+  "sourceKey": "ny:phhpc:2026-12-17:26-16",
+  "sourceUrl": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf",
+  "finalUrl": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf",
+  "file": "evidence/committee-26-16.pdf",
+  "retrievedAt": "2026-12-14T00:29:33.537Z",
+  "acquisitionTiming": "download_file_completed",
+  "acquisitionChannel": "official_https_raw_pdf",
+  "dateMeaning": "Scheduled information item only. The agenda date supplies no evidence of adoption or commencement.",
+  "rawDocumentRetained": true,
+  "byteLength": 719608,
+  "pageSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+  "documentSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+  "pageCount": 124,
+  "extractor": "PyMuPDF 1.26.5 Page.get_text() defaults",
+  "pages": [
+    {
+      "page": 1,
+      "text": "Public Health and Health Planning Council \nCodes, Regulations and Legislation Committee Meeting Agenda  \n \nDecember 17, 2026 \n9:30 a.m. \n \n90 Church Street, 4th Floor, Conference Rooms 4 A/B, NYC, 10007 \n \nI. \nWELCOME AND INTRODUCTION  \n \nThomas Holt, Chair, Commitee on Codes, Regulations and Legislation \n \nII. \nREGULATIONS  \n \nFor Adoption  \n \n26-14 Amendment of Part 2 of Title 10 NYCRR (Communicable Disease Reporting, Definitions \nand Specimen Collection) \n \nFor Information \n \n26-28 Amendment of Section 16.70 (Use of Body Scanning) \n \n26-15 Amendment of Section 415.32 of Title 10 NYCRR (Nursing Home Bed Census Reporting \nRequirements and Platform) \n \n26-26  Amendment of Section 766.12 of Title 10 NYCRR (Streamline Reporting Requirements for \nLicensed Home Care Services Agencies)  \n \n26-08 - Section 405.9, 405.19, and 407.5 of Title 10 NYCRR (General Hospital Domestic Violence \nPolicies) \n \n26-16 Amendment of Part 11 of Title 10 NYCRR (Qualifications of Public Health Personnel) \n \n \n \nIII. \nADJOURNMENT  \n \n",
+      "contentSha256": "8d35d51670283f55447113d56a7a24fc69347b6e7f18c23f67150eeb4ad3fd80"
+    },
+    {
+      "page": 104,
+      "text": "Pursuant to the authority vested in the Public Health and Health Planning Council and subject to \napproval by the Commissioner of Health by section 225 of the Public Health Law, Part 11 of \nTitle 10 (Health) of the Official Compilation of Codes, Rules and Regulations of the State of \nNew York is amended, to be effective upon publication of a Notice of Adoption in the New York \nState Register, as follows: \n \nSection 11.44 is amended to read as follows: \nThe term [supervising] senior public health nurse shall mean a nurse who supervises public \nhealth nurses 1 and 2 and other staff. A [supervising] senior public health nurse plans, provides, \nand evaluates nursing care in a variety of settings with the goal of improving health outcomes \nand is actively involved in the planning, development, provision and evaluation of public health \nprograms designed to prevent disease and improve the health of individuals, families, specific \npopulations, high-risk groups and/or communities. A [supervising] senior public health nurse \nmay be involved in program administration and/or program budget development and monitoring \nand/or quality improvement initiatives, and/or acting as advocate and liaison for constituents \nand/or policy development. \n \nSection 11.45 is amended to read as follows: \nA [supervising] senior public health nurse must meet the qualifications for public health nurse 1 \nand have two [years’] years of experience in public health nursing; or a master's degree in \nnursing from a regionally accredited or New York State-registered college or university and one \nyear of experience in public health nursing. \n",
+      "contentSha256": "2dd8f7dcf70dfa4964267d7eda81fd11b048c81a887e2e28a63d5c5279116500"
+    },
+    {
+      "page": 106,
+      "text": "3 \n \nSection 11.102 is amended to read as follows:  \nA [supervising] senior public health engineer must be licensed and registered to practice \nprofessional engineering and have [two years,] relevant experience as a public health engineer.  \n \nSection 11.110 is retitled and amended to read as follows: \n[Public health sanitarian.] Environmental Health Specialist  \n11.110 Definitions. \n(a) The term [public health sanitarian] environmental health specialist shall mean a person who \napplies the principles of the natural and social sciences for the detection, evaluation, control and \nmanagement of those factors in the environment which influence the public's health. \n* \n* \n* \n \nSection 11.111 is amended to read as follows:   \n11.111 Entry level qualifications.  \n[A public health sanitarian] An environmental health specialist:  \n(a) must possess a [baccalaureate degree] bachelor’s degree or higher from a regionally \naccredited or New York State-registered college or university with 30 credit hours in the \nnatural or applied sciences, [of which not more than twelve (12) hours may be in applied \nsciences,] which may include, but not be limited to: animal science, bacteriology, \nbiochemical engineering, biochemistry, biological science, biology, biophysics, chemical \nengineering, chemical science, chemistry, civil engineering, civil engineering technology, climate \nchange, coastal engineering, construction safety, earth science, ecohydrology, ecology, electrical \nscience, electrical engineering, engineering science, engineering science in wastewater, \n",
+      "contentSha256": "ece9e1a2143bf4ccb4213dbeeabf55067d4f5815945c2793e64c80b6682d479a"
+    },
+    {
+      "page": 107,
+      "text": "4 \n \nengineering technology, environmental biology, environmental compliance, environmental \nengineering, environmental health, environmental resource engineering, environmental science, \nenvironmental studies, environmental toxicology, food science, food service, general \nenvironmental sanitation, geochemistry, geological engineering, geology, health \nphysics, hydrology, hydrology and water resource science, industrial hygiene, infection control, \nmarine biology, mechanical engineering, medical science, medical technology, medicine, \nmicrobiology, molecular biology, natural science, nursing, occupational health, physical science, \nphysics, pre-med, structural engineering, sustainability, toxicology, water resources engineering, \nwater resources and environmental engineering, or water quality, and have satisfactorily \ncompleted a public health training course approved by the State Health Department within two \nyears of appointment; or  \n(b) may be a public health technician who possesses [five] two years of experience as a public \nhealth technician deemed satisfactory by the local commissioner of health or public health \ndirector and have satisfactorily completed a public health training course approved by the State \nHealth Department.  \n \nSection 11.112 is amended to read as follows:   \nA [supervising public health sanitarian] senior environmental health specialist must meet the \nqualifications for [a public health sanitarian] an environmental health specialist and have two \nyears of experience as [a public health sanitarian] an environmental health specialist (formerly \nknown as public health sanitarian).  \n \n \n",
+      "contentSha256": "8240b0e3f56c21f497960b141947a4b64949280a85a58c8760d715e2c4fb4b0d"
+    }
+  ]
+}

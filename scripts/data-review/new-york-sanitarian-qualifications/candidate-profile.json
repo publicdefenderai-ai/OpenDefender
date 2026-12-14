@@ -11,7 +11,7 @@
         "10 NYCRR 11.110",
         "10 NYCRR 11.111"
       ],
-      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "reason": "The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
       "publicationReady": false
     },
     {
@@ -25,7 +25,7 @@
         "10 NYCRR 11.110",
         "10 NYCRR 11.111"
       ],
-      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "reason": "The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
       "publicationReady": false
     },
     {
@@ -39,7 +39,7 @@
         "10 NYCRR 11.110",
         "10 NYCRR 11.111"
       ],
-      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "reason": "The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
       "publicationReady": false
     },
     {
@@ -53,14 +53,222 @@
         "10 NYCRR 11.110",
         "10 NYCRR 11.111"
       ],
-      "reason": "Operative authoritative regulatory text, applicable versions, grandfathering or exceptions and training requirements remain unacquired; employment documents do not resolve this application.",
+      "reason": "The agency labels its pages unofficial. The official compilation, applicable version, title, grandfathering or exceptions and training requirement still need confirmation. The committee item supplies no adoption evidence.",
       "publicationReady": false
     }
   ],
+  "agency": {
+    "notice": {
+      "url": "https://regs.health.ny.gov/",
+      "heading": "New York Codes, Rules and Regulations, Title 10",
+      "text": "The information contained on this Web site is not the official version of the Compilation of the Rules and Regulations of the State of New York (NYCRR). No representation is made as to its accuracy. To ensure accuracy and for evidentiary purposes, reference should be made to the Official Compilation of the Rules and Regulations of the State of New York, available from Thomson Reuters.",
+      "link": "http://legalsolutions.thomsonreuters.com/law-products/"
+    },
+    "sections": [
+      {
+        "sourceKey": "ny:doh:10nycrr:11.0",
+        "section": "11.0",
+        "displayedEffectiveDate": "08/20/2008",
+        "title": "Section 11.0 - Purpose, scope and construction",
+        "sourceUrl": "https://regs.health.ny.gov/content/section-110-purpose-scope-and-construction",
+        "rawDocumentRetained": false,
+        "paragraphs": [
+          {
+            "citation": "10 NYCRR 11.0(a)",
+            "paragraph": 2,
+            "contentSha256": "5447c23651fa504ed2e8df3d7f13d33b62f687d574d206fa903e582af708ccc6",
+            "text": "Section 11.0 Purpose, scope and construction. (a) In keeping with the State of New York's responsibility to protect the health of its citizens, this Part establishes basic minimal qualifications for entry level and first supervisory level public health professionals."
+          },
+          {
+            "citation": "10 NYCRR 11.0(b)",
+            "paragraph": 3,
+            "contentSha256": "d67cbcea57483f82fa4a2ee44864302297c8e81f036b48407aa4847ef78ce7d1",
+            "text": "(b) This Part is not meant to establish job titles and job classifications within a profession, but rather to establish the minimum qualifications which a person must possess in order to function at the entry and first supervisory level within specific public health professions."
+          },
+          {
+            "citation": "10 NYCRR 11.0(c)",
+            "paragraph": 4,
+            "contentSha256": "aef34c4a30dfcaf5a4fd36cc1621709f4a9e31dc0689bb542b9aa1fe216da11c",
+            "text": "(c) Additional job titles, job classifications (i.e., career ladder development) within each profession are developed by local and State civil service agencies. In no case may the qualifications for these titles and classifications be less than the minimum standards established by this Part for entry or first supervisory level positions."
+          },
+          {
+            "citation": "10 NYCRR 11.0(d)",
+            "paragraph": 5,
+            "contentSha256": "61ef4ff38b3558dec83a375f96877f3e3f848a3264d8ea9fd2a3a0c449b34834",
+            "text": "(d) All public health professionals in the employ of local health departments on June 2, 2008, and in a title described in this part at the entry or supervisory level, shall be considered as meeting the qualifications prescribed by this Part for the title held in the entry or supervisory levels, respectively."
+          },
+          {
+            "citation": "10 NYCRR 11.0(e)",
+            "paragraph": 6,
+            "contentSha256": "b880ae8d0990a253ab5e57342038a05314698789c59d8dc4a15e5038d105b4b5",
+            "text": "(e) Any individual whose qualifications are disapproved by the local civil service agency or the State Commissioner of Health or County Commissioner or Public Health Director may request a review of such disapproval by the Public Health Council. The Public Health Council shall determine whether such disapproval is supported by substantial evidence."
+          }
+        ]
+      },
+      {
+        "sourceKey": "ny:doh:10nycrr:11.110",
+        "section": "11.110",
+        "displayedEffectiveDate": "08/20/2008",
+        "title": "Section 11.110 - Public health sanitarian - Definitions",
+        "sourceUrl": "https://regs.health.ny.gov/content/section-11110-public-health-sanitarian-definitions",
+        "rawDocumentRetained": false,
+        "paragraphs": [
+          {
+            "citation": "10 NYCRR 11.110(a)",
+            "paragraph": 2,
+            "contentSha256": "b5b6adbc01104e2e9a1872deb4889d3788157b649004b82a37a253650c5ffb9c",
+            "text": "(a) The term public health sanitarian shall mean a person who applies the principles of the natural and social sciences for the detection, evaluation, control and management of those factors in the environment which influence the public's health."
+          },
+          {
+            "citation": "10 NYCRR 11.110(b)",
+            "paragraph": 3,
+            "contentSha256": "1190f7330fd28faa6f0bb0155ba74c687882ff87aef999e4183d17702b39ace3",
+            "text": "(b) The term natural science shall mean a science such as biology, chemistry or physics that deals with the objects, phenomena, or laws of nature and the physical world. It shall include all physical and biological sciences."
+          },
+          {
+            "citation": "10 NYCRR 11.110(c)",
+            "paragraph": 4,
+            "contentSha256": "7a16e2074f9c5535d5a8aec5225a8e1ed48bfe750c0a02724f18051fd4d9f894",
+            "text": "(c) The term applied science shall mean science based courses in environmental technology, sanitation technology, medical technology, public health, infection control or food science."
+          }
+        ]
+      },
+      {
+        "sourceKey": "ny:doh:10nycrr:11.111",
+        "section": "11.111",
+        "displayedEffectiveDate": "08/20/2008",
+        "title": "Section 11.111 - Entry level qualifications",
+        "sourceUrl": "https://regs.health.ny.gov/content/section-11111-entry-level-qualifications",
+        "rawDocumentRetained": false,
+        "paragraphs": [
+          {
+            "citation": "10 NYCRR 11.111(a)",
+            "paragraph": 2,
+            "contentSha256": "d54e499714a175efefd10b6bbea215574e855c8c2aea274c01db03d5482c8f5b",
+            "text": "A public health sanitarian:\n\n(a) must possess a baccalaureate degree from a regionally accredited or New York State-registered college or university with 30 credit hours in the natural sciences, of which not more than twelve (12) credit hours may be in the applied sciences, and have satisfactorily completed a public health training course approved by the State Health Department within two years of appointment; or"
+          },
+          {
+            "citation": "10 NYCRR 11.111(b)",
+            "paragraph": 3,
+            "contentSha256": "79cff4ba5d443509caad1b70138f255ea82667f0837531efa25ca266bca418b5",
+            "text": "(b) may be a public health technician who possesses five years of experience as a public health technician deemed satisfactory by the local commissioner of health or public health director and have satisfactorily completed a public health training course approved by the State Health Department."
+          }
+        ]
+      }
+    ],
+    "status": "agency_hosted_unofficial_comparison_only",
+    "observedOn": "2026-12-13",
+    "timeZone": "America/Los_Angeles",
+    "rawDocumentRetained": false,
+    "acquisition": "Browser transcription of the Title 10 notice and section headings, displayed dates and body paragraphs. Day precision only.",
+    "operativeEvidence": false,
+    "clearsHold": false,
+    "publicationReady": false
+  },
+  "proposal": {
+    "status": "proposal_for_information_only",
+    "item": "26-16",
+    "scheduledMeeting": "2026-12-17",
+    "sourceKey": "ny:phhpc:2026-12-17:26-16",
+    "operativeEvidence": false,
+    "clearsHold": false,
+    "publicationReady": false,
+    "adoption": "The draft specifies effectiveness upon publication of a Notice of Adoption in the New York State Register. This agenda supplies neither that notice nor an effective date.",
+    "bindings": [
+      {
+        "role": "scheduled_information_item",
+        "sourceKey": "ny:phhpc:2026-12-17:26-16",
+        "sourceUrl": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf",
+        "documentSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "pageSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "rawDocumentRetained": true,
+        "retrievedAt": "2026-12-14T00:29:33.537Z",
+        "page": 1,
+        "contentSha256": "8d35d51670283f55447113d56a7a24fc69347b6e7f18c23f67150eeb4ad3fd80",
+        "start": 465,
+        "end": 1001,
+        "text": "For Information \n \n26-28 Amendment of Section 16.70 (Use of Body Scanning) \n \n26-15 Amendment of Section 415.32 of Title 10 NYCRR (Nursing Home Bed Census Reporting \nRequirements and Platform) \n \n26-26  Amendment of Section 766.12 of Title 10 NYCRR (Streamline Reporting Requirements for \nLicensed Home Care Services Agencies)  \n \n26-08 - Section 405.9, 405.19, and 407.5 of Title 10 NYCRR (General Hospital Domestic Violence \nPolicies) \n \n26-16 Amendment of Part 11 of Title 10 NYCRR (Qualifications of Public Health Personnel) \n \n \n \n"
+      },
+      {
+        "role": "conditional_effectiveness",
+        "sourceKey": "ny:phhpc:2026-12-17:26-16",
+        "sourceUrl": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf",
+        "documentSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "pageSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "rawDocumentRetained": true,
+        "retrievedAt": "2026-12-14T00:29:33.537Z",
+        "page": 104,
+        "contentSha256": "2dd8f7dcf70dfa4964267d7eda81fd11b048c81a887e2e28a63d5c5279116500",
+        "start": 0,
+        "end": 411,
+        "text": "Pursuant to the authority vested in the Public Health and Health Planning Council and subject to \napproval by the Commissioner of Health by section 225 of the Public Health Law, Part 11 of \nTitle 10 (Health) of the Official Compilation of Codes, Rules and Regulations of the State of \nNew York is amended, to be effective upon publication of a Notice of Adoption in the New York \nState Register, as follows: \n \n"
+      },
+      {
+        "role": "proposed_11_110_a",
+        "sourceKey": "ny:phhpc:2026-12-17:26-16",
+        "sourceUrl": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf",
+        "documentSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "pageSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "rawDocumentRetained": true,
+        "retrievedAt": "2026-12-14T00:29:33.537Z",
+        "page": 106,
+        "contentSha256": "ece9e1a2143bf4ccb4213dbeeabf55067d4f5815945c2793e64c80b6682d479a",
+        "start": 244,
+        "end": 682,
+        "text": "Section 11.110 is retitled and amended to read as follows: \n[Public health sanitarian.] Environmental Health Specialist  \n11.110 Definitions. \n(a) The term [public health sanitarian] environmental health specialist shall mean a person who \napplies the principles of the natural and social sciences for the detection, evaluation, control and \nmanagement of those factors in the environment which influence the public's health. \n* \n* \n* \n \n"
+      },
+      {
+        "role": "proposed_11_111_a_start",
+        "sourceKey": "ny:phhpc:2026-12-17:26-16",
+        "sourceUrl": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf",
+        "documentSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "pageSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "rawDocumentRetained": true,
+        "retrievedAt": "2026-12-14T00:29:33.537Z",
+        "page": 106,
+        "contentSha256": "ece9e1a2143bf4ccb4213dbeeabf55067d4f5815945c2793e64c80b6682d479a",
+        "start": 682,
+        "end": 1569,
+        "text": "Section 11.111 is amended to read as follows:   \n11.111 Entry level qualifications.  \n[A public health sanitarian] An environmental health specialist:  \n(a) must possess a [baccalaureate degree] bachelor’s degree or higher from a regionally \naccredited or New York State-registered college or university with 30 credit hours in the \nnatural or applied sciences, [of which not more than twelve (12) hours may be in applied \nsciences,] which may include, but not be limited to: animal science, bacteriology, \nbiochemical engineering, biochemistry, biological science, biology, biophysics, chemical \nengineering, chemical science, chemistry, civil engineering, civil engineering technology, climate \nchange, coastal engineering, construction safety, earth science, ecohydrology, ecology, electrical \nscience, electrical engineering, engineering science, engineering science in wastewater, \n"
+      },
+      {
+        "role": "proposed_11_111_a_end",
+        "sourceKey": "ny:phhpc:2026-12-17:26-16",
+        "sourceUrl": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf",
+        "documentSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "pageSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "rawDocumentRetained": true,
+        "retrievedAt": "2026-12-14T00:29:33.537Z",
+        "page": 107,
+        "contentSha256": "8240b0e3f56c21f497960b141947a4b64949280a85a58c8760d715e2c4fb4b0d",
+        "start": 5,
+        "end": 951,
+        "text": "engineering technology, environmental biology, environmental compliance, environmental \nengineering, environmental health, environmental resource engineering, environmental science, \nenvironmental studies, environmental toxicology, food science, food service, general \nenvironmental sanitation, geochemistry, geological engineering, geology, health \nphysics, hydrology, hydrology and water resource science, industrial hygiene, infection control, \nmarine biology, mechanical engineering, medical science, medical technology, medicine, \nmicrobiology, molecular biology, natural science, nursing, occupational health, physical science, \nphysics, pre-med, structural engineering, sustainability, toxicology, water resources engineering, \nwater resources and environmental engineering, or water quality, and have satisfactorily \ncompleted a public health training course approved by the State Health Department within two \nyears of appointment; or  \n"
+      },
+      {
+        "role": "proposed_11_111_b",
+        "sourceKey": "ny:phhpc:2026-12-17:26-16",
+        "sourceUrl": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/codes_agenda.pdf",
+        "documentSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "pageSha256": "2a42715119826c5a493d1623db579a91611950457daec019a54737094d5032a5",
+        "rawDocumentRetained": true,
+        "retrievedAt": "2026-12-14T00:29:33.537Z",
+        "page": 107,
+        "contentSha256": "8240b0e3f56c21f497960b141947a4b64949280a85a58c8760d715e2c4fb4b0d",
+        "start": 951,
+        "end": 1260,
+        "text": "(b) may be a public health technician who possesses [five] two years of experience as a public \nhealth technician deemed satisfactory by the local commissioner of health or public health \ndirector and have satisfactorily completed a public health training course approved by the State \nHealth Department.  \n \n"
+      }
+    ],
+    "limitations": "Page text preserves brackets but loses underlining. The PDF controls the redline. The excerpt omits other definition text and supplies no section 11.0 baseline."
+  },
   "status": "title_qualification_research_not_publication_clearance",
   "counts": {
     "applications": 4,
-    "officialDocuments": 3,
+    "officialDocuments": 4,
+    "employmentDocuments": 3,
+    "committeeProposals": 1,
+    "unofficialSectionComparisons": 3,
     "newChargeMappings": 0,
     "publicationReady": 0
   },
@@ -184,9 +392,112 @@
         "remainingRequirements": [
           "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
           "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
-          "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
+          "December 17 committee item 26-16 is a proposal only. The comparison supplies no operative amendment or automatic equivalence between a proposed occupational title and the Penal Law labels.",
           "Complete source/API, instruction/judicial, language and product review."
-        ]
+        ],
+        "regulatoryComparison": {
+          "sourceKey": "ny:phhpc:2026-12-17:26-16",
+          "status": "proposal_for_information_only",
+          "operativeEvidence": false,
+          "clearsHold": false,
+          "agencyReferences": [
+            {
+              "sourceKey": "ny:doh:10nycrr:11.0",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.0(a)",
+                  "contentSha256": "5447c23651fa504ed2e8df3d7f13d33b62f687d574d206fa903e582af708ccc6"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(b)",
+                  "contentSha256": "d67cbcea57483f82fa4a2ee44864302297c8e81f036b48407aa4847ef78ce7d1"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(c)",
+                  "contentSha256": "aef34c4a30dfcaf5a4fd36cc1621709f4a9e31dc0689bb542b9aa1fe216da11c"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(d)",
+                  "contentSha256": "61ef4ff38b3558dec83a375f96877f3e3f848a3264d8ea9fd2a3a0c449b34834"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(e)",
+                  "contentSha256": "b880ae8d0990a253ab5e57342038a05314698789c59d8dc4a15e5038d105b4b5"
+                }
+              ]
+            },
+            {
+              "sourceKey": "ny:doh:10nycrr:11.110",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.110(a)",
+                  "contentSha256": "b5b6adbc01104e2e9a1872deb4889d3788157b649004b82a37a253650c5ffb9c"
+                },
+                {
+                  "citation": "10 NYCRR 11.110(b)",
+                  "contentSha256": "1190f7330fd28faa6f0bb0155ba74c687882ff87aef999e4183d17702b39ace3"
+                },
+                {
+                  "citation": "10 NYCRR 11.110(c)",
+                  "contentSha256": "7a16e2074f9c5535d5a8aec5225a8e1ed48bfe750c0a02724f18051fd4d9f894"
+                }
+              ]
+            },
+            {
+              "sourceKey": "ny:doh:10nycrr:11.111",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.111(a)",
+                  "contentSha256": "d54e499714a175efefd10b6bbea215574e855c8c2aea274c01db03d5482c8f5b"
+                },
+                {
+                  "citation": "10 NYCRR 11.111(b)",
+                  "contentSha256": "79cff4ba5d443509caad1b70138f255ea82667f0837531efa25ca266bca418b5"
+                }
+              ]
+            }
+          ],
+          "agencyScope": [
+            "11.0(a)-(c) describes minimum entry and first supervisory qualifications. Civil-service titles and classifications are separate and may not fall below the applicable minimum.",
+            "11.0(d) addresses professionals employed by local health departments on June 2, 2008 in a described entry or supervisory title, for the title and level held. The displayed August 20, 2008 date is distinct. Paragraph (e) describes Public Health Council review of specified disapprovals for substantial evidence.",
+            "11.110(a) describes applying natural and social sciences to environmental factors affecting public health. Paragraphs (b) and (c) separately define natural and applied science.",
+            "11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.",
+            "11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b)."
+          ],
+          "sections": [
+            {
+              "citation": "10 NYCRR 11.0",
+              "roles": [],
+              "scope": "No operative applicability, grandfathering or exception text supplied."
+            },
+            {
+              "citation": "10 NYCRR 11.110(a)",
+              "roles": [
+                "proposed_11_110_a"
+              ],
+              "scope": "Proposed title change from public health sanitarian to environmental health specialist. The asterisks mark omitted material."
+            },
+            {
+              "citation": "10 NYCRR 11.111(a)",
+              "roles": [
+                "proposed_11_111_a_start",
+                "proposed_11_111_a_end"
+              ],
+              "scope": "Proposed degree route with 30 science credits, removal of the 12-credit applied-science cap and approved training within two years of appointment."
+            },
+            {
+              "citation": "10 NYCRR 11.111(b)",
+              "roles": [
+                "proposed_11_111_b"
+              ],
+              "scope": "Proposed technician route changing five years to two, with satisfactory experience and approved training. The two-year training deadline appears in (a)."
+            }
+          ],
+          "titleApplication": "The agency text describes a profession. It does not equate every state or local inspector with a public health sanitarian or replace the specific title and duty inquiry."
+        }
       }
     },
     {
@@ -336,9 +647,112 @@
         "remainingRequirements": [
           "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
           "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
-          "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
+          "December 17 committee item 26-16 is a proposal only. The comparison supplies no operative amendment or automatic equivalence between a proposed occupational title and the Penal Law labels.",
           "Complete source/API, instruction/judicial, language and product review."
-        ]
+        ],
+        "regulatoryComparison": {
+          "sourceKey": "ny:phhpc:2026-12-17:26-16",
+          "status": "proposal_for_information_only",
+          "operativeEvidence": false,
+          "clearsHold": false,
+          "agencyReferences": [
+            {
+              "sourceKey": "ny:doh:10nycrr:11.0",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.0(a)",
+                  "contentSha256": "5447c23651fa504ed2e8df3d7f13d33b62f687d574d206fa903e582af708ccc6"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(b)",
+                  "contentSha256": "d67cbcea57483f82fa4a2ee44864302297c8e81f036b48407aa4847ef78ce7d1"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(c)",
+                  "contentSha256": "aef34c4a30dfcaf5a4fd36cc1621709f4a9e31dc0689bb542b9aa1fe216da11c"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(d)",
+                  "contentSha256": "61ef4ff38b3558dec83a375f96877f3e3f848a3264d8ea9fd2a3a0c449b34834"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(e)",
+                  "contentSha256": "b880ae8d0990a253ab5e57342038a05314698789c59d8dc4a15e5038d105b4b5"
+                }
+              ]
+            },
+            {
+              "sourceKey": "ny:doh:10nycrr:11.110",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.110(a)",
+                  "contentSha256": "b5b6adbc01104e2e9a1872deb4889d3788157b649004b82a37a253650c5ffb9c"
+                },
+                {
+                  "citation": "10 NYCRR 11.110(b)",
+                  "contentSha256": "1190f7330fd28faa6f0bb0155ba74c687882ff87aef999e4183d17702b39ace3"
+                },
+                {
+                  "citation": "10 NYCRR 11.110(c)",
+                  "contentSha256": "7a16e2074f9c5535d5a8aec5225a8e1ed48bfe750c0a02724f18051fd4d9f894"
+                }
+              ]
+            },
+            {
+              "sourceKey": "ny:doh:10nycrr:11.111",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.111(a)",
+                  "contentSha256": "d54e499714a175efefd10b6bbea215574e855c8c2aea274c01db03d5482c8f5b"
+                },
+                {
+                  "citation": "10 NYCRR 11.111(b)",
+                  "contentSha256": "79cff4ba5d443509caad1b70138f255ea82667f0837531efa25ca266bca418b5"
+                }
+              ]
+            }
+          ],
+          "agencyScope": [
+            "11.0(a)-(c) describes minimum entry and first supervisory qualifications. Civil-service titles and classifications are separate and may not fall below the applicable minimum.",
+            "11.0(d) addresses professionals employed by local health departments on June 2, 2008 in a described entry or supervisory title, for the title and level held. The displayed August 20, 2008 date is distinct. Paragraph (e) describes Public Health Council review of specified disapprovals for substantial evidence.",
+            "11.110(a) describes applying natural and social sciences to environmental factors affecting public health. Paragraphs (b) and (c) separately define natural and applied science.",
+            "11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.",
+            "11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b)."
+          ],
+          "sections": [
+            {
+              "citation": "10 NYCRR 11.0",
+              "roles": [],
+              "scope": "No operative applicability, grandfathering or exception text supplied."
+            },
+            {
+              "citation": "10 NYCRR 11.110(a)",
+              "roles": [
+                "proposed_11_110_a"
+              ],
+              "scope": "Proposed title change from public health sanitarian to environmental health specialist. The asterisks mark omitted material."
+            },
+            {
+              "citation": "10 NYCRR 11.111(a)",
+              "roles": [
+                "proposed_11_111_a_start",
+                "proposed_11_111_a_end"
+              ],
+              "scope": "Proposed degree route with 30 science credits, removal of the 12-credit applied-science cap and approved training within two years of appointment."
+            },
+            {
+              "citation": "10 NYCRR 11.111(b)",
+              "roles": [
+                "proposed_11_111_b"
+              ],
+              "scope": "Proposed technician route changing five years to two, with satisfactory experience and approved training. The two-year training deadline appears in (a)."
+            }
+          ],
+          "titleApplication": "These pages supply no separate NYC definition. DCAS qualification alternatives and the dated exam do not determine the city label or resolve which version applies."
+        }
       }
     },
     {
@@ -460,9 +874,112 @@
         "remainingRequirements": [
           "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
           "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
-          "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
+          "December 17 committee item 26-16 is a proposal only. The comparison supplies no operative amendment or automatic equivalence between a proposed occupational title and the Penal Law labels.",
           "Complete source/API, instruction/judicial, language and product review."
-        ]
+        ],
+        "regulatoryComparison": {
+          "sourceKey": "ny:phhpc:2026-12-17:26-16",
+          "status": "proposal_for_information_only",
+          "operativeEvidence": false,
+          "clearsHold": false,
+          "agencyReferences": [
+            {
+              "sourceKey": "ny:doh:10nycrr:11.0",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.0(a)",
+                  "contentSha256": "5447c23651fa504ed2e8df3d7f13d33b62f687d574d206fa903e582af708ccc6"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(b)",
+                  "contentSha256": "d67cbcea57483f82fa4a2ee44864302297c8e81f036b48407aa4847ef78ce7d1"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(c)",
+                  "contentSha256": "aef34c4a30dfcaf5a4fd36cc1621709f4a9e31dc0689bb542b9aa1fe216da11c"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(d)",
+                  "contentSha256": "61ef4ff38b3558dec83a375f96877f3e3f848a3264d8ea9fd2a3a0c449b34834"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(e)",
+                  "contentSha256": "b880ae8d0990a253ab5e57342038a05314698789c59d8dc4a15e5038d105b4b5"
+                }
+              ]
+            },
+            {
+              "sourceKey": "ny:doh:10nycrr:11.110",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.110(a)",
+                  "contentSha256": "b5b6adbc01104e2e9a1872deb4889d3788157b649004b82a37a253650c5ffb9c"
+                },
+                {
+                  "citation": "10 NYCRR 11.110(b)",
+                  "contentSha256": "1190f7330fd28faa6f0bb0155ba74c687882ff87aef999e4183d17702b39ace3"
+                },
+                {
+                  "citation": "10 NYCRR 11.110(c)",
+                  "contentSha256": "7a16e2074f9c5535d5a8aec5225a8e1ed48bfe750c0a02724f18051fd4d9f894"
+                }
+              ]
+            },
+            {
+              "sourceKey": "ny:doh:10nycrr:11.111",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.111(a)",
+                  "contentSha256": "d54e499714a175efefd10b6bbea215574e855c8c2aea274c01db03d5482c8f5b"
+                },
+                {
+                  "citation": "10 NYCRR 11.111(b)",
+                  "contentSha256": "79cff4ba5d443509caad1b70138f255ea82667f0837531efa25ca266bca418b5"
+                }
+              ]
+            }
+          ],
+          "agencyScope": [
+            "11.0(a)-(c) describes minimum entry and first supervisory qualifications. Civil-service titles and classifications are separate and may not fall below the applicable minimum.",
+            "11.0(d) addresses professionals employed by local health departments on June 2, 2008 in a described entry or supervisory title, for the title and level held. The displayed August 20, 2008 date is distinct. Paragraph (e) describes Public Health Council review of specified disapprovals for substantial evidence.",
+            "11.110(a) describes applying natural and social sciences to environmental factors affecting public health. Paragraphs (b) and (c) separately define natural and applied science.",
+            "11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.",
+            "11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b)."
+          ],
+          "sections": [
+            {
+              "citation": "10 NYCRR 11.0",
+              "roles": [],
+              "scope": "No operative applicability, grandfathering or exception text supplied."
+            },
+            {
+              "citation": "10 NYCRR 11.110(a)",
+              "roles": [
+                "proposed_11_110_a"
+              ],
+              "scope": "Proposed title change from public health sanitarian to environmental health specialist. The asterisks mark omitted material."
+            },
+            {
+              "citation": "10 NYCRR 11.111(a)",
+              "roles": [
+                "proposed_11_111_a_start",
+                "proposed_11_111_a_end"
+              ],
+              "scope": "Proposed degree route with 30 science credits, removal of the 12-credit applied-science cap and approved training within two years of appointment."
+            },
+            {
+              "citation": "10 NYCRR 11.111(b)",
+              "roles": [
+                "proposed_11_111_b"
+              ],
+              "scope": "Proposed technician route changing five years to two, with satisfactory experience and approved training. The two-year training deadline appears in (a)."
+            }
+          ],
+          "titleApplication": "The agency text describes a profession. It does not equate every state or local inspector with a public health sanitarian or replace the specific title and duty inquiry."
+        }
       }
     },
     {
@@ -612,14 +1129,117 @@
         "remainingRequirements": [
           "Operative authoritative 10 NYCRR 11.0, 11.110 and 11.111, including applicable versions, grandfathering or exceptions and any training rules. Those texts are not supplied by these employment documents.",
           "Historical and actual statutory-title application, with city/state/local position distinctions; no equivalence for generic inspectors or sanitation workers.",
-          "The proposed November 2026 rule supplies no operative amendment here; adoption and effective-date evidence would be required before relying on a change.",
+          "December 17 committee item 26-16 is a proposal only. The comparison supplies no operative amendment or automatic equivalence between a proposed occupational title and the Penal Law labels.",
           "Complete source/API, instruction/judicial, language and product review."
-        ]
+        ],
+        "regulatoryComparison": {
+          "sourceKey": "ny:phhpc:2026-12-17:26-16",
+          "status": "proposal_for_information_only",
+          "operativeEvidence": false,
+          "clearsHold": false,
+          "agencyReferences": [
+            {
+              "sourceKey": "ny:doh:10nycrr:11.0",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.0(a)",
+                  "contentSha256": "5447c23651fa504ed2e8df3d7f13d33b62f687d574d206fa903e582af708ccc6"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(b)",
+                  "contentSha256": "d67cbcea57483f82fa4a2ee44864302297c8e81f036b48407aa4847ef78ce7d1"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(c)",
+                  "contentSha256": "aef34c4a30dfcaf5a4fd36cc1621709f4a9e31dc0689bb542b9aa1fe216da11c"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(d)",
+                  "contentSha256": "61ef4ff38b3558dec83a375f96877f3e3f848a3264d8ea9fd2a3a0c449b34834"
+                },
+                {
+                  "citation": "10 NYCRR 11.0(e)",
+                  "contentSha256": "b880ae8d0990a253ab5e57342038a05314698789c59d8dc4a15e5038d105b4b5"
+                }
+              ]
+            },
+            {
+              "sourceKey": "ny:doh:10nycrr:11.110",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.110(a)",
+                  "contentSha256": "b5b6adbc01104e2e9a1872deb4889d3788157b649004b82a37a253650c5ffb9c"
+                },
+                {
+                  "citation": "10 NYCRR 11.110(b)",
+                  "contentSha256": "1190f7330fd28faa6f0bb0155ba74c687882ff87aef999e4183d17702b39ace3"
+                },
+                {
+                  "citation": "10 NYCRR 11.110(c)",
+                  "contentSha256": "7a16e2074f9c5535d5a8aec5225a8e1ed48bfe750c0a02724f18051fd4d9f894"
+                }
+              ]
+            },
+            {
+              "sourceKey": "ny:doh:10nycrr:11.111",
+              "status": "agency_hosted_unofficial_comparison_only",
+              "paragraphs": [
+                {
+                  "citation": "10 NYCRR 11.111(a)",
+                  "contentSha256": "d54e499714a175efefd10b6bbea215574e855c8c2aea274c01db03d5482c8f5b"
+                },
+                {
+                  "citation": "10 NYCRR 11.111(b)",
+                  "contentSha256": "79cff4ba5d443509caad1b70138f255ea82667f0837531efa25ca266bca418b5"
+                }
+              ]
+            }
+          ],
+          "agencyScope": [
+            "11.0(a)-(c) describes minimum entry and first supervisory qualifications. Civil-service titles and classifications are separate and may not fall below the applicable minimum.",
+            "11.0(d) addresses professionals employed by local health departments on June 2, 2008 in a described entry or supervisory title, for the title and level held. The displayed August 20, 2008 date is distinct. Paragraph (e) describes Public Health Council review of specified disapprovals for substantial evidence.",
+            "11.110(a) describes applying natural and social sciences to environmental factors affecting public health. Paragraphs (b) and (c) separately define natural and applied science.",
+            "11.111(a) describes a baccalaureate from a regionally accredited or New York State-registered institution, 30 natural science credits with up to 12 applied, and satisfactory completion of approved training within two years of appointment.",
+            "11.111(b) describes a public health technician with five years of experience satisfactory to the local commissioner of health or public health director plus satisfactory completion of approved training. No two-year deadline is stated in (b)."
+          ],
+          "sections": [
+            {
+              "citation": "10 NYCRR 11.0",
+              "roles": [],
+              "scope": "No operative applicability, grandfathering or exception text supplied."
+            },
+            {
+              "citation": "10 NYCRR 11.110(a)",
+              "roles": [
+                "proposed_11_110_a"
+              ],
+              "scope": "Proposed title change from public health sanitarian to environmental health specialist. The asterisks mark omitted material."
+            },
+            {
+              "citation": "10 NYCRR 11.111(a)",
+              "roles": [
+                "proposed_11_111_a_start",
+                "proposed_11_111_a_end"
+              ],
+              "scope": "Proposed degree route with 30 science credits, removal of the 12-credit applied-science cap and approved training within two years of appointment."
+            },
+            {
+              "citation": "10 NYCRR 11.111(b)",
+              "roles": [
+                "proposed_11_111_b"
+              ],
+              "scope": "Proposed technician route changing five years to two, with satisfactory experience and approved training. The two-year training deadline appears in (a)."
+            }
+          ],
+          "titleApplication": "These pages supply no separate NYC definition. DCAS qualification alternatives and the dated exam do not determine the city label or resolve which version applies."
+        }
       }
     }
   ],
   "remainingRequirements": [
-    "Operative authoritative state sanitary-code rules and applicable historical versions remain unacquired.",
+    "The three unofficial section transcriptions supplement the historical medical packet. Official compilation and applicable historical versions remain unconfirmed.",
     "City/state employment documents support title context only; their dates are not offense commencement or proof of present regulatory requirements.",
     "Official API comparison, judicial/instruction application, translations and runtime integration remain required."
   ],
