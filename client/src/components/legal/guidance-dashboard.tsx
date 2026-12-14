@@ -1,3 +1,4 @@
+import { guidanceExportNotice } from "@/lib/guidance-export-error";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
@@ -124,6 +125,7 @@ interface GuidanceDashboardProps {
   onShowPublicDefender?: () => void;
   onShowLegalAid?: () => void;
   onExport?: () => void;
+  onOhioVerified?: (plan: GuidanceViewModel | null) => void;
   guidanceMode?: 'ai' | 'rules';
 }
 
@@ -964,7 +966,7 @@ function DocumentsSection({ caseStage, guardedNavigate }: { caseStage: string; g
   );
 }
 
-export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, guidanceMode = 'ai' }: GuidanceDashboardProps) {
+export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, onOhioVerified, guidanceMode = 'ai' }: GuidanceDashboardProps) {
   const guidance = normalizeGuidance(savedPlan);
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
   const normalizedJurisdiction = needsOhioConfirmation ? "OH" :
@@ -990,6 +992,16 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
   const currentAuthorityIds = new Set(
     authority.isError ? [] : authority.data?.charges?.map((charge) => charge.id) ?? [],
   );
+
+  const ohioBlocked = needsOhioConfirmation && (
+    !authority.isFetchedAfterMount || !authority.isSuccess || authority.fetchStatus !== "idle" ||
+    !ohioChargesAreCurrent(guidance, currentAuthorityIds)
+  );
+  useEffect(() => {
+    if (!needsOhioConfirmation || ohioBlocked) return;
+    onOhioVerified?.(savedPlan);
+    return () => onOhioVerified?.(null);
+  }, [needsOhioConfirmation, ohioBlocked, savedPlan, onOhioVerified]);
 
   const [verifiedPrintPlan, setVerifiedPrintPlan] = useState<GuidanceViewModel | null>(null);
   const { t, i18n } = useTranslation();
@@ -1091,7 +1103,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
       // Surface the failure — previously this threw silently and the dialog
       // just closed, leaving the user wondering why nothing happened.
       if (err instanceof OhioChargeConfirmationError) void authority.refetch();
-      alert(err instanceof OhioChargeConfirmationError ? ohioReselectionNotice(i18n.language) : t('exportWarning.exportFailed', 'PDF export failed. Please try again or use your browser\'s print function (Ctrl+P / Cmd+P).'));
+      alert(guidanceExportNotice(err, i18n.language) ?? t('exportWarning.exportFailed', 'PDF export failed. Please try again or use your browser\'s print function (Ctrl+P / Cmd+P).'));
     } finally {
       setIsExporting(false);
     }
@@ -1133,10 +1145,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
     </>;
   }
 
-  if (needsOhioConfirmation && (
-    !authority.isFetchedAfterMount || !authority.isSuccess || authority.fetchStatus !== "idle" ||
-    !ohioChargesAreCurrent(guidance, currentAuthorityIds)
-  )) {
+  if (ohioBlocked) {
     return (
       <>
         <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} />

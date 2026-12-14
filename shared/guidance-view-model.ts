@@ -1,3 +1,4 @@
+import { requiresNewYorkReselection } from "./new-york-placeholder-hold";
 import { answeredBoolean } from "./guidance-answers";
 /**
  * The portable case-plan contract.  Every surface that shows a case plan
@@ -65,6 +66,7 @@ export interface MockQAItem { question: string; suggestedResponse: string; expla
 export interface GuidanceUncertainty { area: string; note: string; }
 
 export interface GuidanceViewModel {
+  newYorkReselectionRequired?: true;
   sessionId: string;
   generatedAt?: string;
   overview: string;
@@ -175,6 +177,7 @@ export function normalizeGuidance(raw: unknown, caseDataOverride?: Partial<Guida
     items<GuidanceUncertainty>(value.uncertainties).filter(item => item && typeof item.area === 'string' && typeof item.note === 'string'),
   );
   return {
+    ...(requiresNewYorkReselection(value, caseDataOverride) ? { newYorkReselectionRequired: true as const } : {}),
     sessionId: typeof value.sessionId === 'string' ? value.sessionId : '',
     generatedAt: typeof value.generatedAt === 'string' ? value.generatedAt : undefined,
     overview: typeof value.overview === 'string' ? value.overview : '',
