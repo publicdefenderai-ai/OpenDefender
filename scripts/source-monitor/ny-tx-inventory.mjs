@@ -138,17 +138,31 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
   const application=read(applicationPath);
   const associations=scopes=>affected(scopes).map(r=>({...r,packet:'texas-trafficking-application'}));
   const statutesByKey=new Map(items.filter(i=>i.kind==='tx-statute').map(i=>[i.id,i]));
-  for(const [id,ref] of Object.entries(application.dependencies)){
+  function associate(id,ref,artifact,dependents,stalePrefix) {
     const statute=statutesByKey.get(id);
-    const scopes=application.rows.filter(r=>r.dependencies.includes(id)).map(r=>r.subdivision);
-    const dependents=associations([...scopes,...continuousScopes]);
-    // Keep monitoring the actual statute. Report packet drift separately,
-    // without stopping unrelated TX or NY comparisons or accepting a new pin.
-    if(statute) items.push({...statute,artifacts:[applicationPath],dependents});
+    // Report drift separately, without stopping unrelated comparisons.
+    if(statute) items.push({...statute,artifacts:[artifact],dependents});
     if(!statute || statute.url!==ref.url || !statute.versions.some(v=>v.sha256===ref.sha256)){
-      items.push({id:'TX:trafficking-dependency:'+id,state:'TX',kind:'tx-stale-dependency',
-        url:ref.url,artifacts:[applicationPath],dependents,expectedSha256:ref.sha256,
+      items.push({id:stalePrefix+id,state:'TX',kind:'tx-stale-dependency',
+        url:ref.url,artifacts:[artifact],dependents,expectedSha256:ref.sha256,
         failure:statute?'trafficking_dependency_changed':'trafficking_dependency_missing'});
+    }
+  }
+  for(const [id,ref] of Object.entries(application.dependencies)){
+    const scopes=application.rows.filter(r=>r.dependencies.includes(id)).map(r=>r.subdivision);
+    associate(id,ref,applicationPath,associations([...scopes,...continuousScopes]),'TX:trafficking-dependency:');
+  }
+  const predicatePath='scripts/data-review/texas-trafficking/predicates.json';
+  const predicates=read(predicatePath);
+  for(const [id,ref] of Object.entries(predicates.dependencies)){
+    const scopes=ref.scopes.flatMap(s=>s==='20A.03(a)'?continuousScopes:[s]);
+    const dependents=affected(scopes).map(d=>({...d,packet:'texas-trafficking-predicates'}));
+    const capture=predicates.captures[id];
+    if(capture) {
+      items.push({id,state:'TX',kind:'tx-statute',url:capture.url,code:capture.code,section:capture.section,
+        versions:[{text:capture.text,title:capture.title,sha256:capture.sha256}],artifacts:[predicatePath],dependents});
+    } else {
+      associate(id,ref,predicatePath,dependents,'TX:trafficking-predicate-dependency:');
     }
   }
   const method=application.judicialMethod;

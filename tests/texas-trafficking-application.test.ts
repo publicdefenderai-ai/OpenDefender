@@ -151,7 +151,10 @@ it('reports stale or absent reused sources independently and preserves other mon
   changed.contentHash=hash(JSON.stringify(changed.content));
   sample.delete('tx:PE:43.021');
   const sources=texasInventory({catalogRecords:[{chargeId:'fixture',provisions:[...sample.values()]}]});
-  const stale=sources.filter((s:any)=>s.kind==='tx-stale-dependency');
+  const stale=sources.filter((s:any)=>s.kind==='tx-stale-dependency' && s.id.startsWith('TX:trafficking-dependency:'));
+  const predicateDrift=sources.filter((s:any)=>s.id.startsWith('TX:trafficking-predicate-dependency:'));
+  expect(predicateDrift.find((s:any)=>s.id.endsWith('tx:PE:12.33'))?.failure).toBe('trafficking_dependency_changed');
+  expect(predicateDrift.find((s:any)=>s.id.endsWith('tx:PE:43.021'))?.failure).toBe('trafficking_dependency_missing');
   expect(stale).toHaveLength(2);
   for(const source of stale){
     const missing=source.id.endsWith('tx:PE:43.021');

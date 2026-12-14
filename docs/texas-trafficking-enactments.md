@@ -59,3 +59,24 @@ For continuous trafficking, the conduct links preserve the eight predicate paths
 [Young v. State, Nos. 0314-99 and 0319-99](https://www.txcourts.gov/All_Archived_Documents/ccaInformation/opinions/031499a.htm) applies §311.025(b) to two amendments of a different provision, Health and Safety Code §481.134. Its published construction method is retained separately from the statutory premises definition. The opinion supplies no Chapter 20A holding. The court capture is pinned to its original HTML bytes.
 
 No controlling resolution of these specific 2025 amendments is established here. All applications stay held, including the four with matching default grades. The earlier-law transitions, combined scope, predicate and consequence review, language and product checks remain open. The monitoring schedule stays disabled.
+## Predicate and consequence review
+
+The [offline packet](../scripts/data-review/texas-trafficking/predicates.json) preserves all nine publication holds. The 47 section dependencies comprise 42 reused manifest sections, two more sections from the retained [Chapter 20A](https://tcss.legis.texas.gov/resources/PE/htm/PE.20A.htm) capture and three from [Government Code Chapter 402](https://tcss.legis.texas.gov/resources/GV/htm/GV.402.htm#402.101). The chapter capture time is the UTC download completion time. The dependency list records affected routes for rechecking. An indirect reference may trigger review without supplying a conduct element.
+
+| Direct routes | Predicate boundary |
+| --- | --- |
+| (1), (2), (5), (6) | No enumerated sexual predicate list. The (2) and (6) venture routes retain (1) and (5), respectively. The exclusion in §20A.01(2) still requires the sexual conduct definition. |
+| (3), (4) | Six paragraphs in (3), including (B-1) and (C-1). The (4) benefit and sexual conduct alternatives reference (3). Solicitation under §43.021 appears through definitions for online promotion, outside this six-paragraph list. |
+| (7), (8) | Fourteen paragraphs in (7), including (E-1), (F-1) and (G-1). The (8) alternatives refer back to (7). The same-victim restriction in §20A.02(d) specifically identifies (7)(A). |
+| Continuous | §20A.03(a) takes qualifying conduct from any route. Its own conviction, count, punishment and limited defense provisions remain separate. |
+
+The predicate entries separate conduct alternatives from qualifications and proof rules. For example, §43.02(d) concerns the person accused of prostitution. Sections 43.05(e), 20A.02(e) and 20A.03(f) have different charge and allegation requirements. Neither a predicate's grade nor its defenses are automatically copied to a trafficking charge. The §21.02(c)(7) reference back to trafficking is recorded without recursively treating a reference as proof of conduct.
+
+### Consequence boundaries
+
+- [Registration](https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001) under the listed trafficking provisions distinguishes (3), (4), (7) and (8) from the four labor routes. Continuous trafficking must rest at least partly on the listed conduct for this trigger. Article 62.101(a) retains its exceptions, including transferred cases under (b), delinquency treatment and Subchapter I.
+- [Parole](https://tcss.legis.texas.gov/resources/GV/htm/GV.508.htm#508.145) uses a different grouping. Each published §508.145(a) text includes continuous trafficking based partly or wholly on (5) through (8). Only the chapter 587 text expressly lists direct (5) through (8). Both versions of (d)(1) and the repeal of (c-1) remain visible. No eligibility date or controlling version is selected. Section 508.149(a)(19) and (20) address mandatory supervision separately.
+- The [community supervision restrictions](https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.054) distinguish judicial, jury and deferred routes. The §42A.054(e) finding concerns a defendant convicted under §43.04 or §43.05. The prior-conviction rules in Penal Code §12.42(c)(2) and (4) are conditional.
+- Sections 20A.04 and 20A.05 are procedural. The latter links to Government Code §§402.101 through 402.103. This statutory comparison makes no determination of current litigation or enforceability.
+
+Run `node --import tsx scripts/data-review/texas-trafficking/predicates.mjs --check` and the trafficking and NY/TX monitor tests. Full provision hashes bind all text, and selected UTF-16 offsets locate clauses and competing versions. The offline inventory associates continuous dependencies conservatively with all six continuous subdivisions. Missing or changed manifest dependencies are reported separately from the application packet. No monitor schedule, receipt or public choices change. Review began December 13, 2026 Pacific.

@@ -94902,6 +94902,19 @@ for (const group of ["Violent Crimes", "Public Order"]) {
   const ids = texasReviewedRecords.filter(row => ["22.07", "42.06", "42.0601"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
 }
+// Keep all six choices under Chapter 22's assaultive-offense heading.
+// The child-in-vehicle charge does not require driving or intoxication.
+const texasPublicDanger = texasReviewedRecords.filter(row =>
+  ["22.08", "22.09", "22.10"].includes(row.references[0].section));
+for (const group of ["Assault Crimes", "Violent Crimes", "Public Order"]) {
+  const ids = texasPublicDanger.filter(row => {
+    if (group === "Violent Crimes") return row.category === "felony";
+    if (group === "Public Order") return row.references[0].section !== "22.08";
+    return true;
+  }).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
+
 // Stash-house conduct stays discoverable without treating every predicate as sexual or violent.
 chargeCategories["Public Order"] = [...new Set([...chargeCategories["Public Order"],
   ...texasReviewedRecords.filter(row => row.references[0].section === "20.07").map(row => row.id),
