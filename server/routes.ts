@@ -1867,13 +1867,79 @@ export async function registerRoutes(
     }
   });
 
+  // Register before asynchronous intake checks. Clearing invalidates just this
+  // browser's pending requests, including retries with no case ID yet.
+  const pendingGuidance = new Map<string, Set<Response>>();
+  const providerRequests = new WeakMap<Response, AbortController>();
+  const trackGuidance = (req: Request, res: Response, next: NextFunction) => {
+    const provider = new AbortController();
+    providerRequests.set(res, provider);
+    res.once('close', () => {
+      if (!res.writableFinished) provider.abort();
+    });
+    res.locals.guidanceCaseId = req.body?.sessionId;
+    const owner = req.sessionID;
+    if (owner) {
+      const requests = pendingGuidance.get(owner) ?? new Set<Response>();
+      pendingGuidance.set(owner, requests);
+      requests.add(res);
+      res.once('close', () => {
+        requests.delete(res);
+        if (!requests.size && pendingGuidance.get(owner) === requests) pendingGuidance.delete(owner);
+      });
+    }
+    next();
+  };
+
+  function guidanceWasCleared(req: Request, res: Response) {
+    return res.destroyed || (!!req.sessionID && !pendingGuidance.get(req.sessionID)?.has(res));
+  }
+
+  function endExpiredGuidance(res: Response) {
+    if (res.destroyed || res.writableEnded) return;
+    if (res.headersSent) {
+      // Bypass the chunk guard only for this terminal, content-free event.
+      res.end('data: {"type":"error","code":"SESSION_EXPIRED"}\n\n');
+    } else {
+      res.status(409).json({ success: false, code: 'SESSION_EXPIRED' });
+    }
+  }
+
+  function revokeBrowserWork(owner?: string) {
+    if (!owner) return;
+    const pending = pendingGuidance.get(owner);
+    pendingGuidance.delete(owner);
+    publicBatches.revoke(owner);
+    // Notify other tabs before a slow provider can turn a clear into a
+    // recoverable timeout. Requests still in middleware exit at the first guard.
+    for (const response of pending ?? []) {
+      providerRequests.get(response)?.abort();
+      if (response.locals.guidanceStarted) endExpiredGuidance(response);
+    }
+  }
+
+  // The in-memory store writes synchronously on entry. Check immediately
+  // before that write, after generation and validation have finished.
+  // A future asynchronous store must make revocation and commit atomic.
+  function discardLateGuidance(req: Request, res: Response, sessionId?: string) {
+    if (!guidanceWasCleared(req, res)) return false;
+    if (sessionId) {
+      const owner = guidanceSessionOwners.get(sessionId);
+      if (!owner || owner === req.sessionID) clearSessionCache(sessionId);
+    }
+    endExpiredGuidance(res);
+    return true;
+  }
+
   // Personalized Legal Guidance API (rate limited - expensive AI operations)
-  app.post("/api/legal-guidance",
+  app.post("/api/legal-guidance", trackGuidance,
     // 10 KB matches the shared Claude prompt-smuggling boundary.
     aiBodySizeLimit(TEN_KB),
     requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
+    const sessionId = req.body?.sessionId || randomUUID();
     try {
-      const sessionId = req.body.sessionId || randomUUID();
+      res.locals.guidanceCaseId = sessionId;
+      res.locals.guidanceStarted = true;
       
       // Transform the data to match schema expectations
       const transformedData = {
@@ -1890,6 +1956,7 @@ export async function registerRoutes(
       const validatedData = insertLegalCaseSchema.parse(transformedData);
 
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
           success: false,
@@ -1911,7 +1978,7 @@ export async function registerRoutes(
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
       };
-      const rawGuidance = await generateLegalGuidance(guidanceInput);
+      const rawGuidance = await generateLegalGuidance(guidanceInput, providerRequests.get(res)?.signal);
       const guidance = normalizeGuidance({
         ...rawGuidance,
         sessionId,
@@ -1922,6 +1989,7 @@ export async function registerRoutes(
       // contain PII (names, addresses, witnesses) that must not persist even in
       // session memory after guidance generation is complete.
       const { incidentDescription: _dropped, ...storableData } = validatedData;
+      if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableData,
         charges: resolvedChargeInput.ids,
@@ -1947,6 +2015,7 @@ export async function registerRoutes(
         Date.now(),
         getGuidanceCacheKey(guidanceInput as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
+        sessionId,
       );
 
       // Add generation timestamp to guidance for transparency
@@ -1958,13 +2027,14 @@ export async function registerRoutes(
         guidance: guidanceWithTimestamp
       });
     } catch (error) {
+      if (discardLateGuidance(req, res, sessionId)) return;
       errLog("Failed to generate legal guidance", error);
       res.status(500).json({ success: false, error: "Failed to generate guidance" });
     }
   });
 
   // Streaming Legal Guidance (SSE) — identical middleware, streams tokens as they arrive
-  app.post("/api/legal-guidance/stream",
+  app.post("/api/legal-guidance/stream", trackGuidance,
     // 10 KB matches the non-streaming intake route because both build the same prompt.
     aiBodySizeLimit(TEN_KB),
     requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
@@ -1976,11 +2046,14 @@ export async function registerRoutes(
     res.flushHeaders();
 
     const sendEvent = (data: object) => {
+      if (guidanceWasCleared(req, res)) return;
       res.write(`data: ${JSON.stringify(data)}\n\n`);
     };
 
+    const sessionId = req.body?.sessionId || randomUUID();
     try {
-      const sessionId = req.body.sessionId || randomUUID();
+      res.locals.guidanceCaseId = sessionId;
+      res.locals.guidanceStarted = true;
 
       const transformedData = {
         ...req.body,
@@ -1995,6 +2068,7 @@ export async function registerRoutes(
 
       const validatedData = insertLegalCaseSchema.parse(transformedData);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         sendEvent({
           type: 'error',
@@ -2033,7 +2107,8 @@ export async function registerRoutes(
           guidance = await streamClaudeGuidance(
             caseDataWithFlags as any,
             (text) => sendEvent({ type: 'chunk', text }),
-            sessionId
+            sessionId,
+            providerRequests.get(res)?.signal,
           );
           // Stamp isEstimate on deadlines for unmapped jurisdictions — Claude doesn't
           // set this flag itself, so we apply it here before the guidance is stored or sent.
@@ -2043,6 +2118,7 @@ export async function registerRoutes(
           guidance = { ...guidance, chargeClassifications: chargeClassifications.length > 0 ? chargeClassifications : undefined, generatedBy: 'claude-ai' };
           opsLog('ai', `Stream tokens: ${guidance.usageMetrics?.inputTokens}+${guidance.usageMetrics?.outputTokens}, Cost: $${guidance.usageMetrics?.estimatedCost?.toFixed(4)}`);
         } catch (aiError) {
+          if (discardLateGuidance(req, res, sessionId)) return;
           errLog('Claude stream failed, falling back to rule-based', aiError);
           // Fall back to rule-based (no streaming chunks for this path)
           guidance = generateEnhancedGuidance(caseDataWithFlags as any);
@@ -2073,6 +2149,7 @@ export async function registerRoutes(
 
       // C-1: Strip incidentDescription before storing (same fix as non-stream route)
       const { incidentDescription: _droppedStream, ...storableStreamData } = validatedData;
+      if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableStreamData,
         charges: resolvedChargeInput.ids,
@@ -2094,6 +2171,7 @@ export async function registerRoutes(
         Date.now(),
         getGuidanceCacheKey(caseDataWithFlags as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
+        sessionId,
       );
 
       const guidanceWithTimestamp = normalizeGuidance(legalCase.guidance, guidanceCaseData(caseDataWithFlags));
@@ -2101,6 +2179,7 @@ export async function registerRoutes(
       sendEvent({ type: 'complete', success: true, sessionId, guidance: guidanceWithTimestamp });
       res.end();
     } catch (error) {
+      if (discardLateGuidance(req, res, sessionId)) return;
       errLog('Failed to stream legal guidance', error);
       sendEvent({ type: 'error', error: 'Failed to generate guidance. Please try again.' });
       res.end();
@@ -2112,9 +2191,11 @@ export async function registerRoutes(
   // Applies the same schema validation and charge-lookup pipeline as the stream endpoint
   // so the response shape is equivalent and the dashboard renders identically.
   // No CAPTCHA required (no AI service involved); standard rate limits apply.
-  app.post("/api/legal-guidance/rules", searchRateLimiter, async (req, res) => {
+  app.post("/api/legal-guidance/rules", trackGuidance, searchRateLimiter, async (req, res) => {
+    const sessionId = req.body?.sessionId || randomUUID();
     try {
-      const sessionId = req.body.sessionId || randomUUID();
+      res.locals.guidanceCaseId = sessionId;
+      res.locals.guidanceStarted = true;
 
       // Mirror the same normalization + schema validation used by existing guidance routes.
       const transformedData = {
@@ -2130,6 +2211,7 @@ export async function registerRoutes(
 
       const validatedData = insertLegalCaseSchema.parse(transformedData);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
           success: false,
@@ -2186,6 +2268,7 @@ export async function registerRoutes(
       }, guidanceCaseData(caseDataWithFlags));
 
       const { incidentDescription: _droppedRules, ...storableRulesData } = validatedData;
+      if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableRulesData,
         guidance,
@@ -2204,6 +2287,7 @@ export async function registerRoutes(
         Date.now(),
         getGuidanceCacheKey(caseDataWithFlags as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
+        sessionId,
       );
 
       res.json({
@@ -2212,6 +2296,7 @@ export async function registerRoutes(
         guidance,
       });
     } catch (error) {
+      if (discardLateGuidance(req, res, sessionId)) return;
       errLog('Failed to generate rules-based guidance', error);
       res.status(500).json({ success: false, error: 'Failed to generate guidance' });
     }
@@ -2419,7 +2504,17 @@ export async function registerRoutes(
         });
       }
 
-      // Delete only this case. Batch access belongs to the browser session.
+      // Start New Session affects only this case, after checking ownership.
+      // The explicit browser-wide clear below also revokes public batches.
+      const pending = req.sessionID && pendingGuidance.get(req.sessionID);
+      if (pending) {
+        for (const response of pending) {
+          if (response.locals.guidanceCaseId !== sessionId) continue;
+          pending.delete(response);
+          providerRequests.get(response)?.abort();
+          if (response.locals.guidanceStarted) endExpiredGuidance(response);
+        }
+      }
       await storage.deleteSessionData(sessionId);
 
       // Clear AI guidance cache (uses singleton already imported at top)
@@ -2447,6 +2542,9 @@ export async function registerRoutes(
         return res.status(400).json({ success: false, error: "Valid session ID required" });
       }
 
+      // The caller can relinquish its own access even when the given case
+      // is stale or foreign. Never revoke using the requested case's owner.
+      revokeBrowserWork(req.sessionID);
       const recordedOwner = requestedSessionId
         ? guidanceSessionOwners.get(requestedSessionId)
         : undefined;
@@ -2458,16 +2556,14 @@ export async function registerRoutes(
         });
       }
 
-      if (req.sessionID) publicBatches.revoke(req.sessionID);
-      // When the screener is open, the completed record may not be present in
-      // React state. Use the express session binding to find and remove it.
-      const sessionIds = requestedSessionId
-        ? [requestedSessionId]
-        : req.sessionID
-          ? Array.from(guidanceSessionOwners.entries())
-              .filter(([, owner]) => owner === req.sessionID)
-              .map(([sessionId]) => sessionId)
-          : [];
+      // A supplied ID is an ownership check, not a limit on an explicit clear.
+      const sessionIds = new Set<string>();
+      if (requestedSessionId) sessionIds.add(requestedSessionId);
+      if (req.sessionID) {
+        for (const [id, owner] of guidanceSessionOwners) {
+          if (owner === req.sessionID) sessionIds.add(id);
+        }
+      }
 
       for (const sessionId of sessionIds) {
         await storage.deleteSessionData(sessionId);
@@ -3878,7 +3974,7 @@ async function resolveChargeInput(charges: string[] | string | undefined): Promi
   };
 }
 
-async function generateLegalGuidance(caseData: any) {
+async function generateLegalGuidance(caseData: any, signal?: AbortSignal) {
   // Extract charge classifications first
   const chargeIds = (Array.isArray(caseData.charges) ? caseData.charges : [caseData.charges])
     .filter((id: unknown): id is string => typeof id === 'string');
@@ -3902,7 +3998,7 @@ async function generateLegalGuidance(caseData: any) {
     try {
       devLog('guidance', 'Generating AI-powered guidance with Claude...');
       // Pass sessionId so the guidance cache supports precise per-session invalidation
-      const claudeGuidance = await generateClaudeGuidance(caseData, caseData.sessionId);
+      const claudeGuidance = await generateClaudeGuidance(caseData, caseData.sessionId, signal);
       
       // Log usage metrics (safe aggregates only)
       opsLog('ai', `Tokens: ${claudeGuidance.usageMetrics.inputTokens}+${claudeGuidance.usageMetrics.outputTokens}, Cost: $${claudeGuidance.usageMetrics.estimatedCost.toFixed(4)}`);
@@ -3919,6 +4015,7 @@ async function generateLegalGuidance(caseData: any) {
         generatedBy: 'claude-ai'
       };
     } catch (error) {
+      if (signal?.aborted) throw error;
       errLog('Claude AI failed, falling back to rule-based system', error);
       // Fall through to rule-based system
     }

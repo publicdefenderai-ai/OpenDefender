@@ -3103,16 +3103,17 @@ export default {
     },
     "clearSession": {
       "title": "Borrar Datos de Sesión",
-      "message": "Esto eliminará inmediatamente de la memoria de OpenDefender su registro de orientación completa del caso y la memoria caché de IA asociada. No afecta la retención de proveedores y operaciones descrita en la Política de Privacidad.",
+      "message": "Se borrará de la memoria de OpenDefender toda la orientación sobre casos de esta sesión del navegador. Se borrarán los chats y las respuestas guardadas en las pestañas abiertas, se detendrá la orientación en curso y se solicitará la cancelación de los lotes de documentos. No cambia la retención de datos por proveedores ni por motivos operativos descrita en la Política de Privacidad.",
       "confirm": "Borrar Sesión",
       "clearing": "Borrando…",
       "cancel": "Cancelar",
       "successTitle": "Sesión Borrada",
-      "successMessage": "El registro del caso actualmente accesible se borró de la memoria de OpenDefender.",
+      "successMessage": "Se borró la orientación sobre casos de esta sesión del navegador.",
       "errorTitle": "Error",
       "errorMessage": "Se borraron las respuestas de recuperación de esta pestaña. No se pudo confirmar la eliminación en el servidor. Inténtelo de nuevo cuando tenga conexión."
     },
     "sessionExpired": {
+      "answersCleared": "Esta sesión terminó. Se borraron las respuestas guardadas en esta pestaña.",
       "title": "Su sesión ha expirado",
       "message": "Esta orientación ya no está disponible porque el registro temporal de OpenDefender caducó o se borró. La retención de proveedores y operaciones se explica en la Política de Privacidad.",
       "cta": "Iniciar un nuevo cuestionario",

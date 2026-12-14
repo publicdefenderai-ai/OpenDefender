@@ -204,3 +204,178 @@ test('clearing an offline recovery erases answers before the server responds and
   await expect(page.getByTestId('button-choose-rules')).toBeVisible();
   expect(await saved()).toBeNull();
 });
+
+for (const reviewing of [false, true]) {
+  test('expired recovery leaves no ' + (reviewing ? 'answers in an open form' : 'retry on a resumed tab'), async ({ page }) => {
+    await setup(page);
+    await page.clock.install();
+    const key = 'open-defender:case-guidance-recovery';
+    await page.goto('/chat');
+    await page.evaluate(({ key, reviewing }) => sessionStorage.setItem(key, JSON.stringify({
+      expiresAt: Date.now() + 60_000, reviewingTimedOutAnswers: reviewing, guidanceTimedOut: !reviewing,
+      pendingGuidanceData: { guidanceMode: 'rules', consentGiven: true, jurisdiction: 'PR',
+        charges: [], chargesUnknown: true, caseStage: 'pretrial', custodyStatus: 'released',
+        selectedConcerns: [], civilUrgency: {} },
+    })), { key, reviewing });
+    await page.goto('/chat?flow=case-roadmap');
+    const button = page.getByTestId(reviewing ? 'button-generate-guidance' : 'button-use-rules-guidance');
+    await expect(button).toBeVisible();
+    if (reviewing) {
+      await page.clock.fastForward(61_000);
+    } else {
+      await page.clock.setSystemTime(new Date(await page.evaluate(() => Date.now() + 61_000)));
+      await page.evaluate(() => window.dispatchEvent(new Event('pageshow')));
+    }
+    await expect(button).toHaveCount(0);
+    await expect(page.getByTestId('button-choose-rules')).toBeVisible();
+    await expect(page.locator('.intake-exchange')).toHaveCount(0);
+    expect(await page.evaluate(key => sessionStorage.getItem(key), key)).toBeNull();
+  });
+}
+
+const recoveryKey = 'open-defender:case-guidance-recovery';
+
+async function openTimedOutRecovery(page: Page) {
+  await setup(page);
+  await page.clock.install();
+  await page.goto('/chat');
+  await page.evaluate(key => sessionStorage.setItem(key, JSON.stringify({
+    expiresAt: Date.now() + 60_000, guidanceTimedOut: true, reviewingTimedOutAnswers: false,
+    pendingGuidanceData: { guidanceMode: 'rules', consentGiven: true, jurisdiction: 'PR',
+      charges: [], chargesUnknown: true, caseStage: 'pretrial', custodyStatus: 'released',
+      selectedConcerns: [], civilUrgency: {} },
+  })), recoveryKey);
+  await page.goto('/case-guidance');
+  await expect(page.getByTestId('button-use-rules-guidance')).toBeVisible();
+}
+
+test('an early recovery timer re-arms after the wall clock moves back', async ({ page }) => {
+  await openTimedOutRecovery(page);
+  await page.clock.setSystemTime(new Date(await page.evaluate(() => Date.now() - 30_000)));
+  await page.clock.fastForward(61_000);
+  await expect(page.getByTestId('button-use-rules-guidance')).toBeVisible();
+  await page.clock.fastForward(31_000);
+  await expect(page.getByTestId('button-use-rules-guidance')).toHaveCount(0);
+  await expect(page.getByTestId('button-start-guidance')).toBeVisible();
+});
+
+test('confirmed clear removes another open tab’s saved recovery, opening the dialog alone does not', async ({ page, context }) => {
+  await setup(page);
+  const peer = await context.newPage();
+  await openTimedOutRecovery(peer);
+  await page.goto('/chat?flow=case-roadmap');
+  await page.getByTestId('button-choose-rules').click();
+  await page.getByTestId('button-open-clear-session').click();
+  await expect(page.getByText(/resets chat and saved answers in open tabs/)).toBeVisible();
+  await expect(peer.getByTestId('button-use-rules-guidance')).toBeVisible();
+  await page.getByTestId('button-confirm-clear-session').click();
+  await expect(peer.getByTestId('button-start-guidance')).toBeVisible();
+  expect(await peer.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+  await peer.close();
+});
+
+for (const succeeds of [true, false]) {
+  test('retry started before expiry ' + (succeeds ? 'delivers a late result' : 'cannot restore expired answers on failure'), async ({ page }) => {
+    await openTimedOutRecovery(page);
+    let release!: () => void;
+    const delayed = new Promise<void>(resolve => { release = resolve; });
+    await page.route('**/api/legal-guidance/rules', async route => {
+      await delayed;
+      await route.fulfill({ json: succeeds ? result : { success: false } });
+    });
+    const sent = page.waitForRequest('**/api/legal-guidance/rules');
+    await page.getByTestId('button-use-rules-guidance').click();
+    await sent;
+    try {
+      await page.clock.fastForward(61_000);
+      await page.evaluate(() => window.dispatchEvent(new Event('pageshow')));
+      await expect(page.getByTestId('button-cancel-guidance-request')).toBeVisible();
+      expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+    } finally {
+      release();
+    }
+    await expect(page.getByTestId(succeeds ? 'guidance-dashboard' : 'button-start-guidance')).toBeVisible();
+    await expect(page.getByTestId('button-review-guidance-answers')).toHaveCount(0);
+    expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+  });
+}
+
+test('a successful retry retires its deadline before the next intake', async ({ page }) => {
+  await openTimedOutRecovery(page);
+  let submissions = 0;
+  await page.route('**/api/legal-guidance/rules', async route => {
+    submissions++;
+    await route.fulfill({ json: { ...result, sessionId: 'synthetic-' + submissions } });
+  });
+  await page.getByTestId('button-use-rules-guidance').click();
+  await expect(page.getByTestId('guidance-dashboard')).toBeVisible();
+  expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+  // Close keeps the same component mounted. New session would clear state itself.
+  await page.getByTestId('button-close-dashboard').click();
+  await page.getByTestId('button-proceed-without-export').click();
+  await page.getByTestId('button-start-guidance').click();
+  await intake(page, 'rules', false);
+  await page.clock.fastForward(61_000);
+  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')));
+  await page.getByTestId('button-generate-guidance').click();
+  await expect(page.getByTestId('guidance-dashboard')).toBeVisible();
+  expect(submissions).toBe(2);
+});
+
+for (const mode of ['rules', 'stream', 'stream-http'] as const) {
+  test('another tab ending the session clears recovery on ' + mode, async ({ page }) => {
+    await openTimedOutRecovery(page);
+    const rules = mode === 'rules';
+    const url = '**/api/legal-guidance/' + (rules ? 'rules' : 'stream');
+    await page.route(url, route => mode === 'stream'
+      ? route.fulfill({ contentType: 'text/event-stream',
+          body: 'data: {"type":"chunk","text":"synthetic"}\n\ndata: {"type":"error","code":"SESSION_EXPIRED"}\n\n' })
+      : route.fulfill({ status: 409, json: { success: false, code: 'SESSION_EXPIRED' } }));
+    await page.getByTestId(rules ? 'button-use-rules-guidance' : 'button-retry-ai-guidance').click();
+    await expect(page.getByTestId('button-start-guidance')).toBeVisible();
+    await expect(page.getByText('This session ended. Saved answers were cleared from this tab.').first()).toBeVisible();
+    await expect(page.getByTestId('button-review-guidance-answers')).toHaveCount(0);
+    expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+    await page.reload();
+    await expect(page.getByTestId('button-start-guidance')).toBeVisible();
+    await expect(page.getByTestId('button-review-guidance-answers')).toHaveCount(0);
+  });
+}
+
+test('cancelling a retry prevents its stored answers returning on reload', async ({ page }) => {
+  await openTimedOutRecovery(page);
+  let release!: () => void;
+  const gate = new Promise<void>(resolve => { release = resolve; });
+  await page.route('**/api/legal-guidance/rules', async route => {
+    await gate;
+    await route.fulfill({ json: result });
+  });
+  const sent = page.waitForRequest('**/api/legal-guidance/rules');
+  await page.getByTestId('button-use-rules-guidance').click();
+  await sent;
+  try {
+    await page.getByTestId('button-cancel-guidance-request').click();
+    await expect(page.getByTestId('button-start-guidance')).toBeVisible();
+    expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+  } finally {
+    release();
+  }
+  await page.reload();
+  await expect(page.getByTestId('button-start-guidance')).toBeVisible();
+  await expect(page.getByTestId('button-review-guidance-answers')).toHaveCount(0);
+});
+
+test('a retry click after the deadline explains why the answers were cleared', async ({ page }) => {
+  await openTimedOutRecovery(page);
+  let submissions = 0;
+  await page.route('**/api/legal-guidance/rules', route => {
+    submissions++;
+    return route.fulfill({ json: result });
+  });
+  // Advance the wall clock without first dispatching the deadline timer.
+  await page.clock.setSystemTime(new Date(await page.evaluate(() => Date.now() + 61_000)));
+  await page.getByTestId('button-use-rules-guidance').click();
+  await expect(page.getByText('This session ended. Saved answers were cleared from this tab.').first()).toBeVisible();
+  expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
+  expect(submissions).toBe(0);
+});

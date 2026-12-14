@@ -39,7 +39,9 @@ const responseCache = new Map<string, CacheEntry>();
 // Reverse index: sessionId -> Set of cache keys belonging to that session
 const sessionCacheKeys = new Map<string, Set<string>>();
 const CACHE_TTL = 15 * 60 * 1000; // 15 minutes in milliseconds (privacy-focused)
-let cacheGeneration = 0;
+// Tokens exist only while a case has validation work in flight. Reusing a
+// cleared case ID must never make an older completion current again.
+const pendingEnrichment = new Map<string, Set<symbol>>();
 
 // Clean up expired cache entries periodically (every 5 minutes)
 setInterval(() => {
@@ -65,12 +67,13 @@ setInterval(() => {
 
 // Function to clear cache for a specific session (call on session end)
 export function clearSessionCache(sessionId?: string): void {
-  cacheGeneration += 1;
   if (!sessionId) {
+    pendingEnrichment.clear();
     responseCache.clear();
     sessionCacheKeys.clear();
     devLog('privacy', 'All guidance cache cleared');
   } else {
+    pendingEnrichment.delete(sessionId);
     const keys = sessionCacheKeys.get(sessionId);
     if (keys) {
       keys.forEach(k => responseCache.delete(k));
@@ -389,22 +392,35 @@ function startOptionalSourceEnrichment(
   phaseStart: number,
   cacheKey?: string,
   onUpdated?: () => Promise<void> | void,
+  sessionId?: string,
 ): void {
-  const generation = cacheGeneration;
+  const scope = sessionId ?? '';
+  const token = Symbol();
+  const pending = pendingEnrichment.get(scope) ?? new Set<symbol>();
+  pending.add(token);
+  pendingEnrichment.set(scope, pending);
+  const current = () => pendingEnrichment.get(scope) === pending && pending.has(token);
   // Synthetic release checks must not contact live enrichment providers.
   void validateLegalGuidance(guidance, context, {
     includeExternalSources: process.env.RELEASE_CHECK !== "true",
   })
     .then(async (validationResult) => {
-      if (generation !== cacheGeneration) return;
+      if (!current()) return;
       setGuidanceValidation(guidance, validationResult);
       if (cacheKey) {
+        // Rules-based results do not have a pre-existing AI cache entry.
+        if (sessionId) {
+          const keys = sessionCacheKeys.get(sessionId) ?? new Set<string>();
+          keys.add(cacheKey);
+          sessionCacheKeys.set(sessionId, keys);
+        }
         responseCache.set(cacheKey, { response: guidance, timestamp: Date.now() });
       }
       await onUpdated?.();
       opsLog('guidance', `Optional source enrichment completed in ${Date.now() - phaseStart}ms`);
     })
     .catch(() => {
+      if (!current()) return;
       if (guidance.validation?.sourceEnrichment) {
         guidance.validation.sourceEnrichment = {
           ...guidance.validation.sourceEnrichment,
@@ -413,6 +429,10 @@ function startOptionalSourceEnrichment(
         };
       }
       opsLog('guidance', `Optional source enrichment failed after ${Date.now() - phaseStart}ms`);
+    })
+    .finally(() => {
+      pending.delete(token);
+      if (!pending.size && pendingEnrichment.get(scope) === pending) pendingEnrichment.delete(scope);
     });
 }
 
@@ -1085,7 +1105,8 @@ function validateClaudeResponse(data: any): void {
 async function callClaudeWithRetry(
   systemPrompt: string,
   userPrompt: string,
-  maxRetries: number = 1
+  maxRetries: number = 1,
+  signal?: AbortSignal,
 ): Promise<Anthropic.Messages.Message> {
   // Check if API is configured
   if (!anthropic) {
@@ -1102,8 +1123,11 @@ async function callClaudeWithRetry(
       
       const startTime = Date.now();
       
-      // Wrap the API call in a timeout promise to ensure it actually times out
+      // Use a bounded request even if the browser remains connected.
       const timeoutMs = 150000; // 150 seconds - slightly longer than SDK timeout for complex legal guidance
+      signal?.throwIfAborted();
+      const timeout = AbortSignal.timeout(timeoutMs);
+      const requestSignal = signal ? AbortSignal.any([signal, timeout]) : timeout;
       const apiCallPromise = anthropic.messages.create({
         model: CLAUDE_MODEL,
         max_tokens: 6000,
@@ -1121,14 +1145,16 @@ async function callClaudeWithRetry(
             content: userPrompt,
           },
         ],
+      }, { signal: requestSignal });
+
+      const message = await apiCallPromise.catch(error => {
+        // The SDK wraps abort causes. Only the deadline gets timeout handling.
+        if (timeout.aborted && requestSignal.reason === timeout.reason) {
+          throw new Error('AI service request timed out');
+        }
+        throw error;
       });
-      
-      const timeoutPromise = new Promise<never>((_, reject) => {
-        setTimeout(() => reject(new Error('Claude API timed out after 150 seconds')), timeoutMs);
-      });
-      
-      const message = await Promise.race([apiCallPromise, timeoutPromise]);
-      
+
       devLog('claude', `API responded in ${Date.now() - startTime}ms`);
       devLog('claude', 'Response usage', message.usage);
       
@@ -1139,7 +1165,7 @@ async function callClaudeWithRetry(
       // Check if this is an overloaded error (529) that we should retry
       const isOverloaded = error instanceof Anthropic.APIError && error.status === 529;
       
-      if (isOverloaded && attempt < maxRetries) {
+      if (!signal?.aborted && isOverloaded && attempt < maxRetries) {
         devLog('claude', `API overloaded on attempt ${attempt + 1}, will retry...`);
         // Add a delay before retry on overloaded responses
         const delay = 3000;
@@ -1158,8 +1184,10 @@ async function callClaudeWithRetry(
 
 export async function generateClaudeGuidance(
   caseDetails: CaseDetails,
-  sessionId?: string
+  sessionId?: string,
+  signal?: AbortSignal,
 ): Promise<ClaudeGuidance> {
+  signal?.throwIfAborted();
   // CRITICAL: Redact PII before any processing (cache, API calls, logs)
   // This ensures no personally identifiable information reaches Claude or our systems
   let processedDetails = caseDetails;
@@ -1210,7 +1238,7 @@ export async function generateClaudeGuidance(
     devLog('claude', `Prompt length: ${userPrompt.length} characters`);
     devLog('claude', 'Making API request to Claude (with retry on timeout)...');
 
-    const message = await callClaudeWithRetry(systemPrompt, userPrompt, 1);
+    const message = await callClaudeWithRetry(systemPrompt, userPrompt, 1, signal);
     opsLog('guidance', `Claude generation completed in ${Date.now() - guidanceStart}ms`);
 
     // Extract the text content
@@ -1350,6 +1378,7 @@ export async function generateClaudeGuidance(
     ];
 
     // Cache the successful response (including validation)
+    signal?.throwIfAborted();
     responseCache.set(cacheKey, {
       response: guidance,
       timestamp: Date.now(),
@@ -1395,8 +1424,10 @@ export async function generateClaudeGuidance(
 export async function streamClaudeGuidance(
   caseDetails: CaseDetails,
   onChunk: (text: string) => void,
-  sessionId?: string
+  sessionId?: string,
+  signal?: AbortSignal,
 ): Promise<ClaudeGuidance> {
+  signal?.throwIfAborted();
   if (!anthropic) {
     throw new Error('AI guidance service is not configured. Please contact support or try again later.');
   }
@@ -1440,6 +1471,7 @@ export async function streamClaudeGuidance(
   let fullText = '';
 
   try {
+    signal?.throwIfAborted();
     const stream = anthropic.messages.stream({
       model: CLAUDE_MODEL,
       max_tokens: 6000,
@@ -1452,7 +1484,7 @@ export async function streamClaudeGuidance(
         },
       ],
       messages: [{ role: 'user', content: userPrompt }],
-    });
+    }, { signal });
 
     // Stream text tokens to caller via event iteration (SDK 0.37 API)
     for await (const event of stream) {
@@ -1581,6 +1613,7 @@ export async function streamClaudeGuidance(
     ];
 
     // Cache the result
+    signal?.throwIfAborted();
     responseCache.set(cacheKey, { response: guidance, timestamp: Date.now() });
     if (sessionId) {
       if (!sessionCacheKeys.has(sessionId)) sessionCacheKeys.set(sessionId, new Set());

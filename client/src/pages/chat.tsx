@@ -36,6 +36,7 @@ import { StateSelector } from "@/components/chat/state-selector";
 import { ChargeSelector, ChargeSelection } from "@/components/chat/charge-selector";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
+import { clearStoredGuidanceRecovery } from "@/lib/guidance-recovery-storage";
 import { searchPublicDefenderOffices, PublicDefenderOffice } from "@/lib/public-defender-services";
 import { searchLegalAidOrganizations, LegalAidOrganization } from "@/lib/legal-aid-services";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";
@@ -173,6 +174,20 @@ function ChatConversation() {
   }, [theme, setTheme]);
 
   const hasInitialized = useRef(false);
+  const handleExpiredGuidance = useCallback((error: unknown) => {
+    if (!(error instanceof Error) || !('code' in error) || error.code !== 'SESSION_EXPIRED') return false;
+    if (typingTimeoutRef.current) clearTimeout(typingTimeoutRef.current);
+    clearStoredGuidanceRecovery();
+    setIsTyping(false);
+    setSelectedConcerns([]);
+    setShowChargeSelector(false);
+    setShowExportWarning(false);
+    handleCaptchaFailure();
+    hasInitialized.current = false;
+    actions.resetChat();
+    toast({ title: t('case.sessionExpired.answersCleared') });
+    return true;
+  }, [actions, handleCaptchaFailure, t, toast]);
   
   useEffect(() => {
     openChat();
@@ -871,6 +886,7 @@ function ChatConversation() {
       setSelectedConcerns([]);
 
     } catch (error) {
+      if (handleExpiredGuidance(error)) return;
       console.error('Guidance generation error:', error);
       setIsTyping(false);
       actions.setIsGenerating(false);
@@ -881,7 +897,7 @@ function ChatConversation() {
         { id: 'retry', labelKey: 'chat.replies.retry', value: 'retry' },
       ]);
     }
-  }, [selectedConcerns, state.caseInfo, state.currentStep, state.caseInfo.stateName, state.caseInfo.state, actions, addBotMessageWithKey, t, i18n.language, captchaBlocked, captchaToken, handleCaptchaFailure]);
+  }, [selectedConcerns, state.caseInfo, state.currentStep, state.caseInfo.stateName, state.caseInfo.state, actions, addBotMessageWithKey, t, i18n.language, captchaBlocked, captchaToken, handleCaptchaFailure, handleExpiredGuidance]);
 
   const handleFreeTextSubmit = useCallback(async (message: string) => {
     if (state.currentStep === 'incident_description') {
@@ -923,6 +939,7 @@ function ChatConversation() {
         ]);
         setSelectedConcerns([]);
       } catch (error) {
+        if (handleExpiredGuidance(error)) return;
         console.error('Guidance generation error:', error);
         setIsTyping(false);
         actions.setIsGenerating(false);
@@ -1012,7 +1029,7 @@ function ChatConversation() {
         addBotMessageWithKey('chat.messages.followUpResponse');
       }, 1500);
     }
-  }, [state.currentStep, state.caseInfo, state.completedFlows, actions, addBotMessage, addBotMessageWithKey, t, i18n.language, captchaBlocked, captchaToken, handleCaptchaFailure]);
+  }, [state.currentStep, state.caseInfo, state.completedFlows, actions, addBotMessage, addBotMessageWithKey, t, i18n.language, captchaBlocked, captchaToken, handleCaptchaFailure, handleExpiredGuidance]);
 
   const handleClose = useCallback(() => {
     if (state.hasUnsavedGuidance) {
@@ -1178,6 +1195,7 @@ function ChatConversation() {
         { id: 'export-pdf', labelKey: 'chat.replies.exportPdf', value: 'export_pdf', color: 'slate' as const },
       ]);
     } catch (error) {
+      if (handleExpiredGuidance(error)) return;
       console.error('Guidance generation error:', error);
       setIsTyping(false);
       actions.setIsGenerating(false);
@@ -1187,7 +1205,7 @@ function ChatConversation() {
         { id: 'retry', labelKey: 'chat.replies.retry', value: 'retry' },
       ]);
     }
-  }, [state.caseInfo, actions, addBotMessageWithKey, i18n.language, captchaBlocked, captchaToken, handleCaptchaFailure]);
+  }, [state.caseInfo, actions, addBotMessageWithKey, i18n.language, captchaBlocked, captchaToken, handleCaptchaFailure, handleExpiredGuidance]);
 
   const canUseFreeText = state.currentStep === 'incident_description' ||
                           state.currentStep === 'pd_zip_search' ||
