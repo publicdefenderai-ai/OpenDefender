@@ -90,7 +90,11 @@ it('requires the specific purpose even for an attempt to aid and preserves both 
 it('distinguishes the probability element, injury result and three alternative threat purposes',()=>{
   const base=bySuffix('22-09-ordinary'),higher=bySuffix('22-09-serious-injury'),threat=bySuffix('22-09-threat');
   for(const row of [base,higher,threat]){
-    expect(row.conduct).toContain('serious bodily injury probable');
+    expect(row.conduct).toContain('to make it probable that the consumer product will cause serious bodily injury');
+    expect(row.penalty).toContain('A §22.09 conviction alone does not trigger the half-time parole rule.');
+    expect(row.penalty).toContain('If the judgment contains that deadly-weapon finding, Government Code §508.145(d)');
+    expect(row.penalty).toContain('without good conduct credit');
+    expect(row.penalty).toContain('half the sentence or 30 years, whichever is less, and never less than two years');
     expect(row.conduct).toContain('§431.002(14) and (16)');
     expect(row.penalty).toContain('Section 76.02 is a separate offense');
     expect(row.references[1].subdivision).toContain('(d)');
@@ -108,6 +112,21 @@ it('distinguishes the probability element, injury result and three alternative t
   expect(threat.penalty).toMatch(/^Third-degree felony: two to ten/);
 });
 
+it('grounds conditional parole language in both published versions of the finding requirement',()=>{
+  const parole=docs['GV:508.145'].text;
+  const supervision=docs['CR:42A.054'].text;
+  expect(supervision.split(' (b) Article 42A.053')[0]).not.toContain('22.09');
+  expect(supervision).toContain('the trial court shall enter the finding in the judgment');
+  expect(parole.match(/\(B\) an offense for which the judgment contains an affirmative finding under Article 42A\.054\(c\) or \(d\)/g)).toHaveLength(2);
+  expect(parole).toContain('without consideration of good conduct time');
+  expect(parole).toContain('one-half of the sentence or 30 calendar years, whichever is less');
+  expect(parole).toContain('less than two calendar years');
+  for(const row of rows.filter(r=>r.code.startsWith('22.09'))){
+    expect(row.references).toContainEqual({code:'GV',section:'508.145',subdivision:'(d)(1)(B),(2)',supportRole:'grading'});
+    expect(row.references).toContainEqual({code:'CR',section:'42A.054',subdivision:'(a)-(d)',supportRole:'grading'});
+  }
+});
+
 it('preserves both knowledge requirements, strict time and age thresholds and in-vehicle attendance',()=>{
   const row=bySuffix('22-10-unattended');
   expect(row.code).toBe('22.10(a)(1)-(2)');
@@ -120,7 +139,8 @@ it('keeps categories, exact saved selection and language fallback aligned for al
   expect(rows).toHaveLength(6);
   for(const r of rows){
     expect(chargeCategories['Assault Crimes']).toContain(r.id);
-    expect(chargeCategories['Violent Crimes'].includes(r.id)).toBe(!r.code.startsWith('22.10'));
+    expect(chargeCategories['Violent Crimes'].includes(r.id)).toBe(r.category==='felony');
+    for(const group of ['DUI & Traffic','DUI/Traffic Crimes'])expect(chargeCategories[group]).not.toContain(r.id);
     expect(chargeCategories['Public Order'].includes(r.id)).toBe(!r.code.startsWith('22.08'));
     const saved={name:r.name,code:r.code,classification:r.category};
     expect(resolveGuidanceCharge({...saved,id:r.id},'TX')?.id).toBe(r.id);

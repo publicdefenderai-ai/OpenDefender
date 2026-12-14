@@ -603,4 +603,21 @@ test("Texas public danger choices preserve conduct, grade and attendance thresho
   expect(byId("22-09-serious-injury").maxPenalty).toContain("First-degree felony");
   expect(byId("22-09-threat").maxPenalty).toContain("Third-degree felony");
   expect(byId("22-10-unattended").description).toContain("longer than five minutes");
+  for (const suffix of ["ordinary","serious-injury","threat"]) {
+    const row=byId("22-09-"+suffix);
+    expect(row.description).toContain("to make it probable that the consumer product will cause serious bodily injury");
+    expect(row.maxPenalty).toContain("If the judgment contains that deadly-weapon finding, Government Code §508.145(d)");
+  }
+  const groupedIds=async (group:string) => {
+    const response=await request.get("/api/criminal-charges",{params:{jurisdiction:"TX",group,limit:500}});
+    expect(response.ok()).toBe(true);
+    const body=await response.json();
+    expect(body.pagination.nextOffset).toBeNull();
+    return body.charges.map((c:{id:string})=>c.id);
+  };
+  const assault=await groupedIds("Assault Crimes");
+  for (const row of packet) expect(assault).toContain(row.id);
+  expect(await groupedIds("Public Order")).toContain("tx-pc-22-10-unattended");
+  expect(await groupedIds("Violent Crimes")).not.toContain("tx-pc-22-08-ordinary");
+  expect(await groupedIds("DUI & Traffic")).not.toContain("tx-pc-22-10-unattended");
 });

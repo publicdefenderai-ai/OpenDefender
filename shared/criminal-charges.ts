@@ -94886,15 +94886,16 @@ for (const group of ["Violent Crimes", "Public Order"]) {
   const ids = texasReviewedRecords.filter(row => ["22.07", "42.06", "42.0601"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
 }
-// Chapter 22 public-danger choices, without treating the vehicle charge as a violent act.
-for (const [group, sections] of [
-  ["Assault Crimes", ["22.08", "22.09", "22.10"]],
-  ["Violent Crimes", ["22.08", "22.09"]],
-  ["Public Order", ["22.09", "22.10"]],
-  ["DUI & Traffic", ["22.10"]],
-  ["DUI/Traffic Crimes", ["22.10"]],
-] as [string, string[]][]) {
-  const ids = texasReviewedRecords.filter(row => sections.includes(row.references[0].section)).map(row => row.id);
+// Keep all six choices under Chapter 22's assaultive-offense heading.
+// The child-in-vehicle charge does not require driving or intoxication.
+const texasPublicDanger = texasReviewedRecords.filter(row =>
+  ["22.08", "22.09", "22.10"].includes(row.references[0].section));
+for (const group of ["Assault Crimes", "Violent Crimes", "Public Order"]) {
+  const ids = texasPublicDanger.filter(row => {
+    if (group === "Violent Crimes") return row.category === "felony";
+    if (group === "Public Order") return row.references[0].section !== "22.08";
+    return true;
+  }).map(row => row.id);
   chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
 }
 
