@@ -1140,6 +1140,33 @@ describe('clear-session ownership and guidance races', () => {
     await owner.get('/api/legal-guidance/' + sessionId).expect(200);
   });
 
+  it.each(['rules', 'stream', 'ordinary'])('clears only the late %s case cache if the final write fails after clear', async mode => {
+    const { clearSessionCache } = await import('../server/services/claude-guidance');
+    const browser = request.agent(privacyServer);
+    await browser.get('/api/privacy-consent');
+    vi.mocked(clearSessionCache).mockClear();
+    let entered!: (id: string) => void;
+    let fail!: () => void;
+    const writing = new Promise<string>(resolve => { entered = resolve; });
+    vi.mocked(storage.createLegalCase).mockImplementationOnce(caseData => {
+      entered(caseData.sessionId);
+      return new Promise((_, reject) => { fail = () => reject(new Error('Synthetic storage failure')); });
+    });
+    const path = mode === 'ordinary' ? '/api/legal-guidance' : '/api/legal-guidance/' + mode;
+    const pending = browser.post(path).send(VALID_BODY).then(response => response);
+    const id = await Promise.race([writing, pending.then(() => { throw Error('Write never started'); })]);
+    try {
+      await browser.post('/api/session/clear').send({}).expect(200);
+      const result = await pending;
+      if (mode === 'stream') expect(parseSseEvents(result.text)).toEqual([{ type: 'error', code: 'SESSION_EXPIRED' }]);
+      else expect(result.status).toBe(409);
+    } finally {
+      fail();
+    }
+    await vi.waitFor(() => expect(vi.mocked(clearSessionCache).mock.calls).toEqual([[id]]));
+    expect(caseStore[id]).toBeUndefined();
+  });
+
   it.each(['rules', 'ai'])('discards late %s results without clearing a second browser', async mode => {
     const { validateLegalGuidance } = await import('../server/services/legal-accuracy-validator');
     const { generateClaudeGuidance } = await import('../server/services/claude-guidance');
@@ -1180,6 +1207,7 @@ describe('clear-session ownership and guidance races', () => {
       const response = await late;
       expect(response.status).toBe(409);
       expect(response.body).toEqual({ success: false, code: 'SESSION_EXPIRED' });
+      if (mode === 'ai') expect(vi.mocked(generateClaudeGuidance).mock.calls.at(-1)?.[2]?.aborted).toBe(true);
       finish();
       await vi.waitFor(() => expect(clearSessionCache).toHaveBeenCalledWith(sessionId));
       expect(caseStore[sessionId]).toBeUndefined();
@@ -1222,6 +1250,7 @@ describe('clear-session ownership and guidance races', () => {
       await owner.post('/api/legal-guidance/rules').send({ ...VALID_BODY, sessionId: 'after-clear' }).expect(200);
       const result = await late;
       expect(result.text).toBe('data: {"type":"error","code":"SESSION_EXPIRED"}\n\n');
+      expect(vi.mocked(streamClaudeGuidance).mock.calls.at(-1)?.[3]?.aborted).toBe(true);
       expect(result.text).not.toContain('late-content');
       expect(result.text).not.toContain('complete');
       finish();

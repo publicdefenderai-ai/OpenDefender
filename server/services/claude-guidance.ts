@@ -1095,7 +1095,8 @@ function validateClaudeResponse(data: any): void {
 async function callClaudeWithRetry(
   systemPrompt: string,
   userPrompt: string,
-  maxRetries: number = 1
+  maxRetries: number = 1,
+  signal?: AbortSignal,
 ): Promise<Anthropic.Messages.Message> {
   // Check if API is configured
   if (!anthropic) {
@@ -1112,8 +1113,9 @@ async function callClaudeWithRetry(
       
       const startTime = Date.now();
       
-      // Wrap the API call in a timeout promise to ensure it actually times out
+      // Use a bounded request even if the browser remains connected.
       const timeoutMs = 150000; // 150 seconds - slightly longer than SDK timeout for complex legal guidance
+      signal?.throwIfAborted();
       const apiCallPromise = anthropic.messages.create({
         model: CLAUDE_MODEL,
         max_tokens: 6000,
@@ -1131,14 +1133,10 @@ async function callClaudeWithRetry(
             content: userPrompt,
           },
         ],
-      });
-      
-      const timeoutPromise = new Promise<never>((_, reject) => {
-        setTimeout(() => reject(new Error('Claude API timed out after 150 seconds')), timeoutMs);
-      });
-      
-      const message = await Promise.race([apiCallPromise, timeoutPromise]);
-      
+      }, { signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(timeoutMs)]) : AbortSignal.timeout(timeoutMs) });
+
+      const message = await apiCallPromise;
+
       devLog('claude', `API responded in ${Date.now() - startTime}ms`);
       devLog('claude', 'Response usage', message.usage);
       
@@ -1149,7 +1147,7 @@ async function callClaudeWithRetry(
       // Check if this is an overloaded error (529) that we should retry
       const isOverloaded = error instanceof Anthropic.APIError && error.status === 529;
       
-      if (isOverloaded && attempt < maxRetries) {
+      if (!signal?.aborted && isOverloaded && attempt < maxRetries) {
         devLog('claude', `API overloaded on attempt ${attempt + 1}, will retry...`);
         // Add a delay before retry on overloaded responses
         const delay = 3000;
@@ -1168,8 +1166,10 @@ async function callClaudeWithRetry(
 
 export async function generateClaudeGuidance(
   caseDetails: CaseDetails,
-  sessionId?: string
+  sessionId?: string,
+  signal?: AbortSignal,
 ): Promise<ClaudeGuidance> {
+  signal?.throwIfAborted();
   // CRITICAL: Redact PII before any processing (cache, API calls, logs)
   // This ensures no personally identifiable information reaches Claude or our systems
   let processedDetails = caseDetails;
@@ -1220,7 +1220,7 @@ export async function generateClaudeGuidance(
     devLog('claude', `Prompt length: ${userPrompt.length} characters`);
     devLog('claude', 'Making API request to Claude (with retry on timeout)...');
 
-    const message = await callClaudeWithRetry(systemPrompt, userPrompt, 1);
+    const message = await callClaudeWithRetry(systemPrompt, userPrompt, 1, signal);
     opsLog('guidance', `Claude generation completed in ${Date.now() - guidanceStart}ms`);
 
     // Extract the text content
@@ -1360,6 +1360,7 @@ export async function generateClaudeGuidance(
     ];
 
     // Cache the successful response (including validation)
+    signal?.throwIfAborted();
     responseCache.set(cacheKey, {
       response: guidance,
       timestamp: Date.now(),
@@ -1405,8 +1406,10 @@ export async function generateClaudeGuidance(
 export async function streamClaudeGuidance(
   caseDetails: CaseDetails,
   onChunk: (text: string) => void,
-  sessionId?: string
+  sessionId?: string,
+  signal?: AbortSignal,
 ): Promise<ClaudeGuidance> {
+  signal?.throwIfAborted();
   if (!anthropic) {
     throw new Error('AI guidance service is not configured. Please contact support or try again later.');
   }
@@ -1450,6 +1453,7 @@ export async function streamClaudeGuidance(
   let fullText = '';
 
   try {
+    signal?.throwIfAborted();
     const stream = anthropic.messages.stream({
       model: CLAUDE_MODEL,
       max_tokens: 6000,
@@ -1462,7 +1466,7 @@ export async function streamClaudeGuidance(
         },
       ],
       messages: [{ role: 'user', content: userPrompt }],
-    });
+    }, { signal });
 
     // Stream text tokens to caller via event iteration (SDK 0.37 API)
     for await (const event of stream) {
@@ -1591,6 +1595,7 @@ export async function streamClaudeGuidance(
     ];
 
     // Cache the result
+    signal?.throwIfAborted();
     responseCache.set(cacheKey, { response: guidance, timestamp: Date.now() });
     if (sessionId) {
       if (!sessionCacheKeys.has(sessionId)) sessionCacheKeys.set(sessionId, new Set());
