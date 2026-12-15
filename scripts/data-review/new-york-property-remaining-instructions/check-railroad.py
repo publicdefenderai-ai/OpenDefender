@@ -17,3 +17,12 @@ with pymupdf.open(pdf) as pages:
     if len(pages) != 2 or [page.get_text() for page in pages] != record["pages"]:
         raise ValueError("Bill page extraction mismatch")
 print("S3451B matched both pages")
+
+court = json.loads((root / "railroad-court.json").read_text(encoding="utf-8"))
+pdf = root / "railroad-court.pdf"
+if hashlib.sha256(pdf.read_bytes()).hexdigest() != court["pageSha256"]:
+    raise ValueError("Instruction fingerprint changed")
+with pymupdf.open(pdf) as pages:
+    if len(pages) != 3 or [page.get_text() for page in pages] != court["pages"]:
+        raise ValueError("Instruction page extraction mismatch")
+print("Railroad CJI matched all three pages")

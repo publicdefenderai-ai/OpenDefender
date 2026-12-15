@@ -1,3 +1,4 @@
+import {checkRailroadCourt} from './railroad-court.mjs';
 import {railroadChronology} from './railroad.mjs';
 /** Bounded research-only instruction candidates; no runtime/authority writes. */
 import fs from 'node:fs';import {createHash} from 'node:crypto';import {fileURLToPath} from 'node:url';
@@ -33,6 +34,7 @@ export function build(){
  const railroad = records.find(r=>r.section==='140.10' && r.subdivision==='(g)');
  if(!railroad)throw Error('Missing §140.10(g) qualification for the railroad amendment');
  railroad.chronology = railroadChronology(railroad.statutoryEvidence);
+ checkRailroadCourt(railroad);
  return {status:'candidate_instructions_no_publication_or_activation',instructionPackageSha256:hash(bytes),records,holds:[{id:'railroad-purpose-gloss',scope:'140.10(g)',status:'unresolved_source_discrepancy_no_publication',excerptId:'unresolved-gloss',reason:'CJI cites140.00(5) for a railroad-purpose passage; the retained and current official statute contains special school language, not this railroad passage. No conclusion that either source is invalid; independent reconciliation required.'}],remainingRequirements:['Complete raw CJI packaging and applicable chronology','School/camp140.10(b)-(d) not covered','API comparison, exact identities/citations and product integration','Resolve railroad-purpose gloss before clearing140.10(g)','Draft translations and existing runtime holds remain']};
 }
 export function validate(p){if(JSON.stringify(p)!==JSON.stringify(build()))throw Error('Candidate mismatch');return true;}
