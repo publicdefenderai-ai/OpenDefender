@@ -1,0 +1,312 @@
+[
+  {
+    "key": "PE:31.17",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.17",
+    "comparedAt": "2026-12-15T15:58:03.672Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "e45d286c1a7c9757712db4d9aaee32c150ea59b7461a68c57a4cd70a4d1124a9",
+    "retainedRetrievedAt": "2026-12-15T15:58:03.672Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PE:31.18",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.18",
+    "comparedAt": "2026-12-15T15:58:03.672Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "259c3eb6749d9050064d7c8353927c1eaee16f0ae7496832b1381f7e2c2b8674",
+    "retainedRetrievedAt": "2026-12-15T15:58:03.672Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PE:31.19",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.19",
+    "comparedAt": "2026-12-15T15:58:03.672Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "041cce48af99d882a2832bb9139c99354e916afde27602eeeba0cf7c0c345543",
+    "retainedRetrievedAt": "2026-12-15T15:58:03.672Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PE:31.01",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.01",
+    "comparedAt": "2026-12-15T15:58:03.672Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "20f66e3f2485e1da8ae117fc66166f1e59c7b07e22ffbe8f4be6f8c3211f476a",
+    "retainedRetrievedAt": "2026-11-18T16:45:29.450Z",
+    "reusedFrom": "texas-counterfeit-objects-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:31.03",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.03",
+    "comparedAt": "2026-12-15T15:58:03.672Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "11983a7957deee7d4638c577d1efa7a497bdade2d00c030a28a9561b6b7f62d0",
+    "retainedRetrievedAt": "2026-11-18T16:45:29.450Z",
+    "reusedFrom": "texas-counterfeit-objects-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:31.08",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.08",
+    "comparedAt": "2026-12-15T15:58:03.672Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "ed87b16043118be8259f3b61f73587ccd22049964fbeb8e937c33c0fd1590798",
+    "retainedRetrievedAt": "2026-11-17T06:17:03.329Z",
+    "reusedFrom": "texas-property-loss-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:31.09",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.09",
+    "comparedAt": "2026-12-15T15:58:03.672Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "9ef2d7e4b731d679db27c74522bf377242e8baec9e23a98086865d614d54bfbf",
+    "retainedRetrievedAt": "2026-11-17T06:17:03.329Z",
+    "reusedFrom": "texas-property-loss-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:32.31",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.32.htm#32.31",
+    "comparedAt": "2026-12-15T15:58:03.666Z",
+    "currentChapterSha256": "6255dc525bea48ddf1e73fa8ee58f9948a6985492adde51ba6605bc7802dbd3c",
+    "currentTextSha256": "7434ecc62b131cc4ddf3fc510159562306c7df747ff04f8a61f731d61fede6fd",
+    "retainedRetrievedAt": "2026-11-17T19:39:53.270Z",
+    "reusedFrom": "texas-card-identity-fraud-evidence.json",
+    "match": true
+  },
+  {
+    "key": "BC:3.104",
+    "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.3.htm#3.104",
+    "comparedAt": "2026-12-15T15:58:03.615Z",
+    "currentChapterSha256": "60da925ae7c36516abba2e53d81490d05621866b0afa8b698c3a0382f01ab33e",
+    "currentTextSha256": "7d96f4a90ccaa4aa97dd35507c184540a732c57a11d81c34e5baf017fa6c25a7",
+    "retainedRetrievedAt": "2026-11-28T16:50:43.762Z",
+    "reusedFrom": "texas-mail-identity-evidence.json",
+    "match": true
+  },
+  {
+    "key": "BC:7.102",
+    "url": "https://tcss.legis.texas.gov/resources/BC/htm/BC.7.htm#7.102",
+    "comparedAt": "2026-12-15T15:58:03.569Z",
+    "currentChapterSha256": "d5ee3b1e1fdbfa563788fd409af657fb3c5c620d897c68cd108ddf3d7f75e8aa",
+    "currentTextSha256": "d2ddc59789671dfdfc4590e14f64e3c3c9ba6a8ce0cf7f63ac2ebcfb00eea0fe",
+    "retainedRetrievedAt": "2026-12-15T15:58:03.569Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "TN:541.201",
+    "url": "https://tcss.legis.texas.gov/resources/TN/htm/TN.541.htm#541.201",
+    "comparedAt": "2026-12-15T15:58:04.030Z",
+    "currentChapterSha256": "798d1ea8a12a223a157b9159e75515174cef6fe8566110db5db8f3752fd33fa5",
+    "currentTextSha256": "43e839f62a80b0e7521ab4af7f91f07ab270abf7a87e0ec0b2e74785d1c9275b",
+    "retainedRetrievedAt": "2026-11-17T18:31:40.418Z",
+    "reusedFrom": "texas-mail-identity-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:6.02",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.02",
+    "comparedAt": "2026-12-15T15:58:04.010Z",
+    "currentChapterSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+    "currentTextSha256": "65302a220069483afab507c657fbc7faca8442b318ca765423ba542458a4e3a2",
+    "retainedRetrievedAt": "2026-11-19T16:53:06.102Z",
+    "reusedFrom": "texas-commitment-custody-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:1.07",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+    "comparedAt": "2026-12-15T15:58:04.036Z",
+    "currentChapterSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+    "currentTextSha256": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+    "retainedRetrievedAt": "2026-11-19T16:53:05.440Z",
+    "reusedFrom": "texas-child-sexual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:6.03",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.03",
+    "comparedAt": "2026-12-15T15:58:04.010Z",
+    "currentChapterSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+    "currentTextSha256": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+    "retainedRetrievedAt": "2026-11-19T16:53:06.102Z",
+    "reusedFrom": "texas-child-sexual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:8.07",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.8.htm#8.07",
+    "comparedAt": "2026-12-15T15:58:04.401Z",
+    "currentChapterSha256": "93bb3c52a1762e3b8b2daeb89afd48c5978bf13e8aba0a57fd06c41cb6d607cf",
+    "currentTextSha256": "38395b32e3ea159e5a4715584d1c0452683adc7a43cf8baceecfb8fd4cc3e840",
+    "retainedRetrievedAt": "2026-12-14T15:47:26.440Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.21",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.21",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "a2a447bb561d104e7c1179aace670dbdc9dd149d1fea04dfb1df6410532f73b7",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-communications-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.22",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.22",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "2fa767a8d45633ad23a219dc88fe4f5062d727211e30daa669cda18167c9a645",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-communications-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.35",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.35",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "ca59c8b1bc9f8863a24dff9c1451e64e0ad17bed58279f13e707ee0b26abac01",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-child-sexual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.425",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.425",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "777e08023f9233f64eacce51e67d68497a5ea8e72a69b8ea0ea3a141b7c9fb13",
+    "retainedRetrievedAt": "2026-11-19T06:29:06.547Z",
+    "reusedFrom": "texas-arson-damage-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.44",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.44",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "66a904232f36b8ca8b11b89a6454375ee1d53b187571f3d719bf8782dc35fd08",
+    "retainedRetrievedAt": "2026-12-07T20:47:47.137Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.32",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.32",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "d11c9f9ce33f4c00280fb1724fe68b4ea56fe2bba437767a3418fad7e75dc0cd",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-child-sexual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.33",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.33",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "90f9a341c0ce34fc3ffdcf97b4b8b8d42173b742b366a41e43a463a0ef43d826",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-child-sexual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.34",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.34",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "89b416ee03ce94492a136fad127b94a3a9df33b69958383ffe40e87f707f9dee",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-child-sexual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.42",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-child-sexual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.43",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-communications-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.47",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.47",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "6410f0fa75b29c312ad631697dad084309928094fee992d1d9eed6a85b6aad52",
+    "retainedRetrievedAt": "2026-12-10T22:34:17.799Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.50",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.50",
+    "comparedAt": "2026-12-15T15:58:04.510Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "75635372e6b5e57924c92747d4722d377d8891c257b1b511abc57f4ea4083c1e",
+    "retainedRetrievedAt": "2026-11-17T07:10:03.624Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:42.014",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42.htm#42.014",
+    "comparedAt": "2026-12-15T15:58:04.492Z",
+    "currentChapterSha256": "d8e6a07328658e88f8c8b04db2d42f95bcab64629ac4a4a916d5d9850a61a2fb",
+    "currentTextSha256": "40a3471e13ada9f7bbfc0f629a748a7444568626184fb67675dc5099ace2e65b",
+    "retainedRetrievedAt": "2026-11-29T18:57:10.837Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:42A.053",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.053",
+    "comparedAt": "2026-12-15T15:58:04.564Z",
+    "currentChapterSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+    "currentTextSha256": "779521b804adb3ce0f741e448e496d68f188836581f773657d03862e45e72586",
+    "retainedRetrievedAt": "2026-12-07T20:47:47.541Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:42A.054",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.054",
+    "comparedAt": "2026-12-15T15:58:04.564Z",
+    "currentChapterSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+    "currentTextSha256": "eaf30a36057797a52781159c9c62f3b412372b49c5b7c2c2b0068c02c67e1a67",
+    "retainedRetrievedAt": "2026-11-18T16:45:33.123Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "GV:508.145",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.508.htm#508.145",
+    "comparedAt": "2026-12-15T15:58:05.069Z",
+    "currentChapterSha256": "93811a30eb6af47263d2ff0804cd0531db4dd043ad2964bdf524896fbd3e414c",
+    "currentTextSha256": "9eaff80e5cfcb6bc74804268eaa02da1855fe417c7a5254cd23a92d06cb7646c",
+    "retainedRetrievedAt": "2026-12-08T16:02:21.330Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  }
+]

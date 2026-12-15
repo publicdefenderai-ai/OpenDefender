@@ -3851,12 +3851,12 @@
     {
       "id": "TX-07",
       "family": "Special theft and property",
-      "scope": "§§31.17–31.19,31.21–31.23; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements",
+      "scope": "§§31.21–31.23; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements",
       "packetEquivalentRange": [
-        2,
-        4
+        1,
+        3
       ],
-      "nextAction": "49 trade-secret and multichannel choices prepared. Financial information, cargo/petroleum/converters/metals, real-property theft and licensed-carry trespass. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review.",
+      "nextAction": "49 trade-secret and multichannel choices and 48 financial information, cargo, petroleum and equipment choices prepared. Converters, metals, real-property theft and licensed-carry trespass remain. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review.",
       "owner": "Texas research lane",
       "status": "remaining_scope_review"
     },
@@ -4437,8 +4437,8 @@
   ],
   "forecast": {
     "penalPacketEquivalents": [
-      40,
-      76
+      39,
+      75
     ],
     "outsideInitialPacketEquivalents": [
       25,
