@@ -61,14 +61,18 @@ export function buildScopeIndex(inventory) {
     const direct = bindings.get(source.sourceKey) ?? new Set();
     const affectedProfiles = new Set(profiles.filter(p => packets.has(p.name) || direct.has(p.name)).map(p => p.name));
     const packetScope = [];
-    const holdProfiles = new Set([...packets, ...affectedProfiles]);
+    const holdProfiles = new Set([...packets, ...affectedProfiles, ...[...direct].filter(name => typeof name === 'string')]);
     const parents = new Set();
     for (const {kind, row, links} of rows) {
       const relevant = links.filter(link => direct.has(link) || packets.has(link.profile) || affectedProfiles.has(link.profile));
       if (!packets.has(row.packet) && !relevant.length) continue;
       const {packet, id, section, scope, subdivision} = row;
+      // Parent statute excerpts also occur in profile applications. Preserve broad
+      // routing, but show the profile's subdivisions only for its own sources.
+      const dependency = row.dependencyResearch;
+      const showApplications = dependency && (packets.has(dependency.profile) || direct.has(dependency));
       packetScope.push({kind, packet, id, section, scope, subdivision,
-        ...(row.dependencyResearch ? {applications:row.dependencyResearch.applications} : {})});
+        ...(showApplications ? {applications:dependency.applications} : {})});
       parents.add(id);
       for (const link of relevant) holdProfiles.add(link.profile);
     }
@@ -86,6 +90,7 @@ const failures = {
   path: 'Artifact path must be an existing absolute directory outside Git checkouts.',
   checkout: 'Checkout replay failed. Check local research and qualification files before collecting again.',
   artifacts: 'Artifact validation failed. Check all three files and their inventory against this revision.',
+  routing: 'Difference routing failed. Check the local source and profile links.',
   comparison: 'Comparison mismatch. The saved report does not reproduce from the supplied documents.',
 };
 
@@ -97,7 +102,6 @@ export async function replayComparison(directory) {
     const research = await loadResearch();
     const first = await firstPublication(research);
     const propertyKeys = new Set(first.sources.map(s => s.sourceKey));
-    const route = buildScopeIndex(research.inventory);
     const inventoryHash = hash(JSON.stringify(research.inventory));
 
     stage = 'artifacts';
@@ -118,7 +122,8 @@ export async function replayComparison(directory) {
     if (!isDeepStrictEqual(report, {status: 'complete_comparison_not_publication_approval',
       inventoryHash, counts, comparisons})) throw Error();
 
-    stage = 'checkout';
+    stage = 'routing';
+    const route = buildScopeIndex(research.inventory);
     const byKey = new Map(research.sources.map(s => [s.sourceKey, s]));
     const items = differences.map(({sourceKey, status, versions}) => ({
       sourceKey, status, versions, propertyCheckpoint:propertyKeys.has(sourceKey), ...route(byKey.get(sourceKey))

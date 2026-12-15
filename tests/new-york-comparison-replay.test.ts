@@ -42,6 +42,7 @@ it('routes both title and body differences to their packets, preserving the subd
   const item=result.differences.find((d:any)=>d.sourceKey==='ny:PEN:145.00')!;
   expect(item.packetScope).toContainEqual(expect.objectContaining({id:'ny-vandalism',section:'145.00',scope:expect.any(String)}));
   const scope=(key:string)=>result.differences.find((d:any)=>d.sourceKey===key)!.packetScope;
+  expect(item.packetScope.find((r:any)=>r.id==='ny-vandalism')).not.toHaveProperty('applications');
   const ownership=scope('ny:PEN:145.13');
   expect(ownership.map((r:any)=>r.id).sort()).toEqual(['ny-pen-145-05-1','ny-pen-145-05-2','ny-vandalism']);
   expect(ownership).toContainEqual(expect.objectContaining({id:'ny-vandalism',applications:['(1)','(2)','(3)','(4)']}));
@@ -93,9 +94,12 @@ it('follows exact nested bindings, shared profile context and independently iden
       {id:'nested',researchQualifications:[{profile:'named',qualification:{bindings:[{sourceKey:key}]}}]},
       {id:'context',researchQualifications:[{profile:'shared'}]},
       {id:'other',researchQualifications:[{profile:'other',qualification:{sourceKey:key+'-A'}}]},
-    ],consequences:[],holds:[],qualificationHolds:[{profile:'named',id:'separate-hold',scope:'(1)'}]
+    ],consequences:[],holds:[],qualificationHolds:[
+      {profile:'named',id:'separate-hold',scope:'(1)'},
+      {profile:'standalone',id:'direct-hold',sourceKey:key}
+    ]
   });
-  expect(route(source).packetScope.map((item:any)=>item.id)).toEqual(['nested','context','separate-hold']);
+  expect(route(source).packetScope.map((item:any)=>item.id)).toEqual(['nested','context','separate-hold','direct-hold']);
 });
 
 it('rejects relative paths and directories that resolve into checkouts before inspecting artifacts',async()=>{
