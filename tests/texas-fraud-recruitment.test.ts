@@ -49,9 +49,9 @@ it('preserves all 1240 prior manifest records, ninety holds and exact seed total
   const seed=buildTexasSourceDatabaseSeed(manifest);
   expect(manifest.catalogRecords).toHaveLength(1359);
   expect(seed.selectableChargeIds).toHaveLength(1269);
-  expect(seed.sources).toHaveLength(548);
-  expect(seed.snapshots).toHaveLength(17136);
-  expect(seed.links).toHaveLength(17136);
+  expect(seed.sources).toHaveLength(549);
+  expect(seed.snapshots).toHaveLength(17140);
+  expect(seed.links).toHaveLength(17140);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 

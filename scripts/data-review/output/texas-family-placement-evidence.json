@@ -1,4 +1,16 @@
 {
+  "HR:201.001": {
+    "code": "HR",
+    "section": "201.001",
+    "title": "DEFINITIONS.",
+    "text": "Sec. 201.001. DEFINITIONS. (a) In this title: (1) \"Board\" means the Texas Juvenile Justice Board. (2) \"Child\" means an individual: (A) 10 years of age or older and younger than 18 years of age who is under the jurisdiction of a juvenile court; or (B) 10 years of age or older and younger than 19 years of age who is committed to the department under Title 3, Family Code. (3) \"Court\" means a juvenile court. (4) \"Department\" means the Texas Juvenile Justice Department. (5) \"Executive director\" means the executive director of the department. (6) \"Juvenile board\" means a body established by law to provide juvenile probation services to a county. (7) \"State aid\" means funds allocated by the department to a juvenile board to financially assist the juvenile board in achieving the purposes of this title and in conforming to the department's standards and policies. (a-1) Expired. (a-2) Expired. (b) Effective December 1, 2011, a reference in other law to: (1) the Texas Juvenile Probation Commission means the department; or (2) the Texas Youth Commission means the department. Added by Acts 2011, 82nd Leg., R.S., Ch. 85 (S.B. 653), Sec. 1.002, eff. September 1, 2011.",
+    "sourceUrl": "https://tcss.legis.texas.gov/resources/HR/htm/HR.201.htm#201.001",
+    "retrievedAt": "2026-12-15T04:29:28.225Z",
+    "effectiveDateStart": "September 1, 2011",
+    "chapterSha256": "b431cffee06049ceb585092eba9b239c5724e4b3634894e5aa87e763d0ddeb0f",
+    "textSha256": "b551cf8fc97c5d921306ccaa8601f48ff1034dbde1e6bfd92c7e6054c5246222",
+    "snapshotHash": "702c5883bc181bd8035affea9242bcfdc86bef43fbce07558cad3adea7841cad"
+  },
   "PE:25.06": {
     "code": "PE",
     "section": "25.06",

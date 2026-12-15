@@ -94894,6 +94894,14 @@ for (const group of ["Public Order", "Public Order Crimes", "Sexual Crimes", "Se
   const ids = texasReviewedRecords.filter(row => row.references[0].section === section).map(row => row.id);
   chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
 }
+// Additional discovery by intent predicate. A category is not a registration finding.
+for (const group of ["Sexual Crimes", "Sexual Offenses"]) {
+  const ids = texasReviewedRecords.filter(row =>
+    ["25.08", "25.081"].includes(row.references[0].section) &&
+    row.references.some(ref => ref.code === "PE" && ["20A.02", "43.021", "43.05", "43.25", "43.26"].includes(ref.section))
+  ).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
 // Family offenses use the public-order filters, including the former nonsupport group.
 for (const group of ["Public Order", "Public Order Crimes"]) {
   const familyIds = texasReviewedRecords

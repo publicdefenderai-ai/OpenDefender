@@ -6,7 +6,7 @@
     "officialTitle": "HARBORING RUNAWAY CHILD.",
     "code": "25.06(a)(2)",
     "citation": "Tex. Penal Code §25.06(a)(2); §25.06(d)",
-    "conduct": "The person allegedly knowingly harbored a child and was criminally negligent both about whether the child was under 18 and about whether the child had escaped the custody of a peace officer, probation officer, the Texas Youth Council or a detention facility for children. Criminal negligence involves failing to perceive a substantial and unjustifiable risk in a way that grossly departs from ordinary care in the circumstances viewed from the person’s standpoint. A relationship within the second degree by blood or affinity under Government Code Chapter 573 is a defense. Another defense involves reporting the child’s presence to the person or agency from whose custody the child escaped or to law enforcement within 24 hours after discovering the escape. Under §2.03, jury submission requires supporting evidence and a reasonable doubt on a submitted defense requires acquittal. Section 25.06(e) concerns a separate law enforcement reporting duty.",
+    "conduct": "The person allegedly knowingly harbored a child and was criminally negligent both about whether the child was under 18 and about whether the child had escaped the custody of a peace officer, probation officer, the Texas Youth Council or a detention facility for children. The Texas Youth Council became the Texas Youth Commission. Since December 1, 2011, references to that commission mean the Texas Juvenile Justice Department (TJJD) under Human Resources Code §201.001(b)(2). Criminal negligence involves failing to perceive a substantial and unjustifiable risk in a way that grossly departs from ordinary care in the circumstances viewed from the person’s standpoint. A relationship within the second degree by blood or affinity under Government Code Chapter 573 is a defense. Another defense involves reporting the child’s presence to the person or agency from whose custody the child escaped or to law enforcement within 24 hours after discovering the escape. Under §2.03, jury submission requires supporting evidence and a reasonable doubt on a submitted defense requires acquittal. Section 25.06(e) concerns a separate law enforcement reporting duty.",
     "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
     "references": [
       {
@@ -18,7 +18,13 @@
       {
         "code": "PE",
         "section": "25.06",
-        "subdivision": "(d),(a)(1),(b),(c)(1)",
+        "subdivision": "(d),(a)(1),(b),(c)(1),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "201.001",
+        "subdivision": "(a)(4),(b)(2)",
         "supportRole": "grading"
       },
       {
@@ -120,7 +126,7 @@
       {
         "code": "PE",
         "section": "25.06",
-        "subdivision": "(d),(a)(1),(b),(c)(2)",
+        "subdivision": "(d),(a)(1),(b),(c)(2),(e)",
         "supportRole": "grading"
       },
       {
@@ -222,7 +228,7 @@
       {
         "code": "PE",
         "section": "25.06",
-        "subdivision": "(d),(a)(1),(b),(c)(2)",
+        "subdivision": "(d),(a)(1),(b),(c)(2),(e)",
         "supportRole": "grading"
       },
       {
@@ -4752,7 +4758,7 @@
     "officialTitle": "INTERFERENCE WITH RIGHTS OF GUARDIAN OF THE PERSON.",
     "code": "25.10(b)",
     "citation": "Tex. Penal Code §25.10(b); §25.10(c)",
-    "conduct": "The person allegedly took a ward knowing that doing so interfered with a guardian of the person’s possessory right. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
+    "conduct": "The person allegedly took a ward knowing that doing so interfered with a guardian of the person’s possessory right. Sections 6.02(a) and 6.03(b) link responsibility to the knowledge this offense requires. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
     "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
     "references": [
       {
@@ -4765,6 +4771,12 @@
         "code": "PE",
         "section": "25.10",
         "subdivision": "(c),(a)(1)-(2),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(a)",
         "supportRole": "grading"
       },
       {
@@ -4878,7 +4890,7 @@
     "officialTitle": "INTERFERENCE WITH RIGHTS OF GUARDIAN OF THE PERSON.",
     "code": "25.10(b)",
     "citation": "Tex. Penal Code §25.10(b); §25.10(c)",
-    "conduct": "The person allegedly retained a ward knowing that doing so interfered with a guardian of the person’s possessory right. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
+    "conduct": "The person allegedly retained a ward knowing that doing so interfered with a guardian of the person’s possessory right. Sections 6.02(a) and 6.03(b) link responsibility to the knowledge this offense requires. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
     "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
     "references": [
       {
@@ -4891,6 +4903,12 @@
         "code": "PE",
         "section": "25.10",
         "subdivision": "(c),(a)(1)-(2),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(a)",
         "supportRole": "grading"
       },
       {
@@ -5004,7 +5022,7 @@
     "officialTitle": "INTERFERENCE WITH RIGHTS OF GUARDIAN OF THE PERSON.",
     "code": "25.10(b)",
     "citation": "Tex. Penal Code §25.10(b); §25.10(c)",
-    "conduct": "The person allegedly concealed a ward knowing that doing so interfered with a guardian of the person’s possessory right. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
+    "conduct": "The person allegedly concealed a ward knowing that doing so interfered with a guardian of the person’s possessory right. Sections 6.02(a) and 6.03(b) link responsibility to the knowledge this offense requires. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
     "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
     "references": [
       {
@@ -5017,6 +5035,12 @@
         "code": "PE",
         "section": "25.10",
         "subdivision": "(c),(a)(1)-(2),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(a)",
         "supportRole": "grading"
       },
       {

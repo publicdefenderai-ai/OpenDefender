@@ -17,8 +17,8 @@ const manifest=loadTexasAuthorityManifest();
 const family=(sec:string)=>rows.filter(r=>r.references[0].section===sec);
 const docs=evidence as Record<string,(typeof evidence)['PE:25.06']>;
 
-it('replays all 766 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
-  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(766);
+it('replays all 770 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
+  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(770);
   const bound=new Set<string>();
   for(const row of rows){
     const charge=getChargeById(row.id)!;
@@ -49,16 +49,16 @@ it('preserves all 1315 prior manifest records, ninety holds and exact seed total
   const seed=buildTexasSourceDatabaseSeed(manifest);
   expect(manifest.catalogRecords).toHaveLength(1359);
   expect(seed.selectableChargeIds).toHaveLength(1269);
-  expect(seed.sources).toHaveLength(548);
-  expect(seed.snapshots).toHaveLength(17136);
-  expect(seed.links).toHaveLength(17136);
+  expect(seed.sources).toHaveLength(549);
+  expect(seed.snapshots).toHaveLength(17140);
+  expect(seed.links).toHaveLength(17140);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 
 it('checks official comparison hashes, timestamps, source identity and retained objects',()=>{
   expect(comparison.map(c=>c.key).sort()).toEqual(Object.keys(docs).sort());
-  expect(comparison).toHaveLength(45);
-  expect(comparison.filter(c=>!c.reusedFrom)).toHaveLength(11);
+  expect(comparison).toHaveLength(46);
+  expect(comparison.filter(c=>!c.reusedFrom)).toHaveLength(12);
   for(const c of comparison){
     expect(c.match, c.key).toBe(true);
     const d=docs[c.key];
@@ -196,4 +196,27 @@ it('keeps adopted-child transfer conduct, participation and six specific intent 
     }
   }
   for(const r of rows)for(const v of r.references)expect(['offense','grading','penalty']).toContain(v.supportRole);
+});
+
+it('binds the successor agency, reporting duty and express knowledge requirement',()=>{
+  const escape=family('25.06')[0];
+  expect(escape.conduct).toContain('Texas Juvenile Justice Department (TJJD)');
+  expect(escape.references).toContainEqual({code:'HR',section:'201.001',subdivision:'(a)(4),(b)(2)',supportRole:'grading'});
+  expect(docs['HR:201.001'].text).toContain('the Texas Youth Commission means the department');
+  for(const r of family('25.06'))expect(r.references[1].subdivision).toContain('(e)');
+  for(const r of family('25.10')){
+    expect(r.references.some(v=>v.section==='6.02' && v.subdivision==='(a)')).toBe(true);
+    expect(r.conduct).not.toContain('recklessness');
+  }
+});
+
+it('indexes the designated intent predicates in both sexual-offense filters',()=>{
+  for(const group of ['Sexual Crimes','Sexual Offenses']){
+    const selected=rows.filter(r=>chargeCategories[group].includes(r.id));
+    expect(selected).toHaveLength(26);
+    for(const r of rows){
+      const expected=['trafficking','solicitation','compelling','performance','material'].some(target=>r.id.endsWith('-'+target));
+      expect(selected.includes(r),r.id).toBe(expected);
+    }
+  }
 });

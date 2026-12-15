@@ -1,5 +1,15 @@
 [
   {
+    "key": "HR:201.001",
+    "url": "https://tcss.legis.texas.gov/resources/HR/htm/HR.201.htm#201.001",
+    "comparedAt": "2026-12-15T04:29:28.225Z",
+    "currentChapterSha256": "b431cffee06049ceb585092eba9b239c5724e4b3634894e5aa87e763d0ddeb0f",
+    "currentTextSha256": "b551cf8fc97c5d921306ccaa8601f48ff1034dbde1e6bfd92c7e6054c5246222",
+    "retainedRetrievedAt": "2026-12-15T04:29:28.225Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
     "key": "PE:25.06",
     "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.25.htm#25.06",
     "comparedAt": "2026-12-14T21:25:28.150Z",
