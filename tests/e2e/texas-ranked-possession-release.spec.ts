@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(1269);
+  expect(charges).toHaveLength(1318);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -694,6 +694,22 @@ test('Chapter 25 placement, runaway and guardian branches preserve grades and ex
   const rows=JSON.parse(readFileSync('shared/texas-family-placement.json','utf8'));
   expect(rows).toHaveLength(44);
   for(const group of ['Public Order','Public Order Crimes']){
+    const response=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group,limit:500}});
+    expect(response.ok()).toBe(true);
+    const {charges,pagination}=await response.json();
+    expect(pagination.nextOffset).toBeNull();
+    for(const catalog of [all,charges])for(const row of rows){
+      const actual=catalog.filter((c:{id:string})=>c.id===row.id);
+      expect(actual,row.id).toHaveLength(1);
+      expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+    }
+  }
+});
+test('Trade secret and multichannel branches preserve grades and exact identities',async({request})=>{
+  const all=await allTexasCharges(request);
+  const rows=JSON.parse(readFileSync('shared/texas-special-theft.json','utf8'));
+  expect(rows).toHaveLength(49);
+  for(const group of ['Theft Crimes','Property Crimes']){
     const response=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group,limit:500}});
     expect(response.ok()).toBe(true);
     const {charges,pagination}=await response.json();
