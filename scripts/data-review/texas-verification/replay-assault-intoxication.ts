@@ -1,3 +1,5 @@
+import familyRelationshipsRows from "../../../shared/texas-family-relationships.json";
+import familyRelationshipsEvidence from "../output/texas-family-relationships-evidence.json";
 import familyDutyRows from "../../../shared/texas-family-duty.json";
 import familyDutyEvidence from "../output/texas-family-duty-evidence.json";
 import fraudRecruitmentRows from "../../../shared/texas-fraud-recruitment.json";
@@ -137,6 +139,7 @@ import protectedAssaultRows from "../../../shared/texas-protected-assault.json";
 import protectedAssaultEvidence from "../output/texas-protected-assault-evidence.json";
 
 const batches = new Map([
+  ["family-relationships", {rows:familyRelationshipsRows,evidence:Object.entries(familyRelationshipsEvidence)}],
   ["family-duty", {rows:familyDutyRows,evidence:Object.entries(familyDutyEvidence)}],
   ["fraud-recruitment", {rows:fraudRecruitmentRows,evidence:Object.entries(fraudRecruitmentEvidence)}],
   ["public-danger", {rows:publicDangerRows,evidence:Object.entries(publicDangerEvidence)}],

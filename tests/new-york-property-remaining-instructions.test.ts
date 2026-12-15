@@ -1,5 +1,6 @@
 import {describe,it,expect} from 'vitest';import fs from 'node:fs';import {createHash} from 'node:crypto';
 import {build,validate,instructions} from '../scripts/data-review/new-york-property-remaining-instructions/review.mjs';
+import {firstPublication} from '../scripts/data-review/new-york-readiness/first-publication.mjs';
 import {loadResearch} from '../scripts/data-review/new-york-readiness/review.mjs';
 const hash=(s:string)=>createHash('sha256').update(s).digest('hex');
 const path='scripts/data-review/new-york-property-remaining-instructions/';
@@ -56,6 +57,9 @@ describe('Railroad amendment under L. 2011 ch. 176',()=>{
  it('rejects mismatched signing, print, commencement and subdivision independently of file hashes',()=>{
    const replay=(v:any,s=row.statutoryEvidence)=>compareRailroad(v,s);
    expect(replay(file)).toEqual(row.chronology);
+   const block=structuredClone(file);
+   block.bill.selectedBlockHtml=block.bill.selectedBlockHtml.replace('railroad','changed');
+   expect(()=>replay(block)).toThrow('Senate block');
    for(const [key,value] of [['bill','S3451A'],['signedDate','2011-07-21'],['signatureRowHtml','signed chap.175']]){
      expect(()=>replay({...file,bill:{...file.bill,[key]:value}})).toThrow('signing or version');
    }
@@ -66,4 +70,16 @@ describe('Railroad amendment under L. 2011 ch. 176',()=>{
    }
    expect(()=>replay(file,packet.records[2].statutoryEvidence)).toThrow('current text');
  });
+});
+
+it('pins the same railroad evidence in the full inventory and first publication', async()=>{
+ const research=await loadResearch();
+ const limited=await firstPublication(research);
+ const full=research.inventory.qualificationProfiles.find((p:any)=>p.name==='new-york-property-remaining-instructions');
+ for(const bundle of [full.artifacts, limited.inventory.firstPublicationPrerequisites.artifacts]){
+   for(const file of ['railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']){
+     const item=bundle.find((a:any)=>a.path===path+file);
+     expect(item?.sha256,file).toBe(createHash('sha256').update(fs.readFileSync(path+file)).digest('hex'));
+   }
+ }
 });
