@@ -20,6 +20,8 @@ export function compareRailroad({bill,print}, statute) {
       compact(bill.signatureRowHtml.replace(/<[^>]+>/g,' ')) !== 'Jul 20, 2011 signed chap.176' ||
       bill.signedDate !== '2011-07-20' || !/^\s*3451--B\s*$/m.test(bill.text) ||
       !/^\s*3451--B\s*$/m.test(print.pages[0])) throw Error('Railroad signing or version mismatch');
+  // The final print blocks contain plain text, including the printed line breaks.
+  if (bill.selectedBlockHtml.trim() !== bill.text) throw Error('Railroad Senate block mismatch');
   const amendment = lines(print.pages[0],1,7);
   const commencement = lines(print.pages[1],12,13);
   const text = compact(bill.text);
