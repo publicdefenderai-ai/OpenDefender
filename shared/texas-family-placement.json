@@ -1,0 +1,5150 @@
+[
+  {
+    "id": "tx-pc-25-06-escape",
+    "name": "Harboring a runaway child: escape from custody",
+    "category": "misdemeanor",
+    "officialTitle": "HARBORING RUNAWAY CHILD.",
+    "code": "25.06(a)(2)",
+    "citation": "Tex. Penal Code §25.06(a)(2); §25.06(d)",
+    "conduct": "The person allegedly knowingly harbored a child and was criminally negligent both about whether the child was under 18 and about whether the child had escaped the custody of a peace officer, probation officer, the Texas Youth Council or a detention facility for children. The Texas Youth Council became the Texas Youth Commission. Since December 1, 2011, references to that commission mean the Texas Juvenile Justice Department (TJJD) under Human Resources Code §201.001(b)(2). Criminal negligence involves failing to perceive a substantial and unjustifiable risk in a way that grossly departs from ordinary care in the circumstances viewed from the person’s standpoint. A relationship within the second degree by blood or affinity under Government Code Chapter 573 is a defense. Another defense involves reporting the child’s presence to the person or agency from whose custody the child escaped or to law enforcement within 24 hours after discovering the escape. Under §2.03, jury submission requires supporting evidence and a reasonable doubt on a submitted defense requires acquittal. Section 25.06(e) concerns a separate law enforcement reporting duty.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.06",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.06",
+        "subdivision": "(d),(a)(1),(b),(c)(1),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "201.001",
+        "subdivision": "(a)(4),(b)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.022",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.025",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-06-absent",
+    "name": "Harboring a runaway child: substantial absence",
+    "category": "misdemeanor",
+    "officialTitle": "HARBORING RUNAWAY CHILD.",
+    "code": "25.06(a)(2)",
+    "citation": "Tex. Penal Code §25.06(a)(2); §25.06(d)",
+    "conduct": "The person allegedly knowingly harbored a child and was criminally negligent both about whether the child was under 18 and about whether the child was voluntarily away from home without a parent’s or guardian’s consent for a substantial length of time. Criminal negligence involves failing to perceive a substantial and unjustifiable risk in a way that grossly departs from ordinary care in the circumstances viewed from the person’s standpoint. A relationship within the second degree by blood or affinity under Government Code Chapter 573 is a defense. Another defense involves reporting the child’s presence to law enforcement or a person at the child’s home within 24 hours after discovering the voluntary absence without parental or guardian consent. Under §2.03, jury submission requires supporting evidence and a reasonable doubt on a submitted defense requires acquittal. Section 25.06(e) concerns a separate law enforcement reporting duty.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.06",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.06",
+        "subdivision": "(d),(a)(1),(b),(c)(2),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.022",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.025",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-06-no-return",
+    "name": "Harboring a runaway child: absence without intent to return",
+    "category": "misdemeanor",
+    "officialTitle": "HARBORING RUNAWAY CHILD.",
+    "code": "25.06(a)(2)",
+    "citation": "Tex. Penal Code §25.06(a)(2); §25.06(d)",
+    "conduct": "The person allegedly knowingly harbored a child and was criminally negligent both about whether the child was under 18 and about whether the child was voluntarily away from home without a parent’s or guardian’s consent and without intent to return. Criminal negligence involves failing to perceive a substantial and unjustifiable risk in a way that grossly departs from ordinary care in the circumstances viewed from the person’s standpoint. A relationship within the second degree by blood or affinity under Government Code Chapter 573 is a defense. Another defense involves reporting the child’s presence to law enforcement or a person at the child’s home within 24 hours after discovering the voluntary absence without parental or guardian consent. Under §2.03, jury submission requires supporting evidence and a reasonable doubt on a submitted defense requires acquittal. Section 25.06(e) concerns a separate law enforcement reporting duty.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.06",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.06",
+        "subdivision": "(d),(a)(1),(b),(c)(2),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(b)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.022",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.024",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "573.025",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-delivery-ordinary",
+    "name": "Sale or purchase of a child: value for delivery, ordinary grade",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for delivery of the child to another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. This is the ordinary grade without the additional intent specified in §25.08(c). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-delivery-trafficking",
+    "name": "Sale or purchase of a child: value for delivery, intent to commit trafficking of persons",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for delivery of the child to another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §20A.02 (trafficking of persons). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-delivery-solicitation",
+    "name": "Sale or purchase of a child: value for delivery, intent to commit solicitation of prostitution",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for delivery of the child to another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.021 (solicitation of prostitution). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-delivery-compelling",
+    "name": "Sale or purchase of a child: value for delivery, intent to commit compelling prostitution",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for delivery of the child to another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.05 (compelling prostitution). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-delivery-performance",
+    "name": "Sale or purchase of a child: value for delivery, intent to commit sexual performance by a child",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for delivery of the child to another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.25 (sexual performance by a child). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-possession-ordinary",
+    "name": "Sale or purchase of a child: value for another person’s possession, ordinary grade",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for possession of the child by another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. This is the ordinary grade without the additional intent specified in §25.08(c). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-possession-trafficking",
+    "name": "Sale or purchase of a child: value for another person’s possession, intent to commit trafficking of persons",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for possession of the child by another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §20A.02 (trafficking of persons). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-possession-solicitation",
+    "name": "Sale or purchase of a child: value for another person’s possession, intent to commit solicitation of prostitution",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for possession of the child by another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.021 (solicitation of prostitution). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-possession-compelling",
+    "name": "Sale or purchase of a child: value for another person’s possession, intent to commit compelling prostitution",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for possession of the child by another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.05 (compelling prostitution). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-possession-performance",
+    "name": "Sale or purchase of a child: value for another person’s possession, intent to commit sexual performance by a child",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(1)",
+    "citation": "Tex. Penal Code §25.08(a)(1); §25.08(c)",
+    "conduct": "The allegation concerns someone who possessed a child under 18 or had custody, conservatorship or guardianship of a child under 18, whether or not in actual possession. That person allegedly offered or agreed to accept, or accepted, a thing of value for possession of the child by another for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.25 (sexual performance by a child). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-acquire-ordinary",
+    "name": "Sale or purchase of a child: value to acquire possession, ordinary grade",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for acquiring possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. This is the ordinary grade without the additional intent specified in §25.08(c). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-acquire-trafficking",
+    "name": "Sale or purchase of a child: value to acquire possession, intent to commit trafficking of persons",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for acquiring possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §20A.02 (trafficking of persons). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-acquire-solicitation",
+    "name": "Sale or purchase of a child: value to acquire possession, intent to commit solicitation of prostitution",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for acquiring possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.021 (solicitation of prostitution). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-acquire-compelling",
+    "name": "Sale or purchase of a child: value to acquire possession, intent to commit compelling prostitution",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for acquiring possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.05 (compelling prostitution). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-acquire-performance",
+    "name": "Sale or purchase of a child: value to acquire possession, intent to commit sexual performance by a child",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for acquiring possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.25 (sexual performance by a child). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-maintain-ordinary",
+    "name": "Sale or purchase of a child: value to maintain possession, ordinary grade",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for maintaining possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. This is the ordinary grade without the additional intent specified in §25.08(c). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-maintain-trafficking",
+    "name": "Sale or purchase of a child: value to maintain possession, intent to commit trafficking of persons",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for maintaining possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §20A.02 (trafficking of persons). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-maintain-solicitation",
+    "name": "Sale or purchase of a child: value to maintain possession, intent to commit solicitation of prostitution",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for maintaining possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.021 (solicitation of prostitution). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-maintain-compelling",
+    "name": "Sale or purchase of a child: value to maintain possession, intent to commit compelling prostitution",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for maintaining possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.05 (compelling prostitution). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-08-maintain-performance",
+    "name": "Sale or purchase of a child: value to maintain possession, intent to commit sexual performance by a child",
+    "category": "felony",
+    "officialTitle": "SALE OR PURCHASE OF CHILD.",
+    "code": "25.08(a)(2)",
+    "citation": "Tex. Penal Code §25.08(a)(2); §25.08(c)",
+    "conduct": "The person allegedly offered or agreed to give, or gave, a thing of value to another for maintaining possession of a child for adoption. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. The higher grade requires intent to commit an offense under §43.25 (sexual performance by a child). Under §25.08(b), exceptions cover a legally authorized fee or reimbursement paid to a child-placing agency, fees to an attorney, social worker, mental health professional or physician for usual legal or medical practice services or adoption counseling, and reimbursement of legal or medical expenses incurred for the child’s benefit. They also cover necessary pregnancy-related expenses paid by a child-placing agency for the parent’s benefit during pregnancy or after birth as permitted by agency minimum standards and Department of Protective and Regulatory Services rules. Under §2.02 the prosecution must negate the exception in the charge and prove beyond a reasonable doubt that it does not apply. The current list in §25.08(c) applies from September 1, 2021. Earlier law applies if any element occurred before then.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.08",
+        "subdivision": "(c),(b)(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(5),(26),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-conduct-ordinary",
+    "name": "Conducting an unregulated transfer of an adopted child: ordinary grade",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(1)",
+    "citation": "Tex. Penal Code §25.081(b)(1); §25.081(c)",
+    "conduct": "The person allegedly knowingly conducted an unregulated transfer of permanent physical custody of a legally adopted child under 18. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. This is the ordinary grade without the additional intent listed in §25.081(c). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-conduct-trafficking",
+    "name": "Conducting an unregulated transfer of an adopted child: intent to commit trafficking of persons",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(1)",
+    "citation": "Tex. Penal Code §25.081(b)(1); §25.081(c)",
+    "conduct": "The person allegedly knowingly conducted an unregulated transfer of permanent physical custody of a legally adopted child under 18. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §20A.02 (trafficking of persons). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-conduct-solicitation",
+    "name": "Conducting an unregulated transfer of an adopted child: intent to commit solicitation of prostitution",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(1)",
+    "citation": "Tex. Penal Code §25.081(b)(1); §25.081(c)",
+    "conduct": "The person allegedly knowingly conducted an unregulated transfer of permanent physical custody of a legally adopted child under 18. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.021 (solicitation of prostitution). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-conduct-compelling",
+    "name": "Conducting an unregulated transfer of an adopted child: intent to commit compelling prostitution",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(1)",
+    "citation": "Tex. Penal Code §25.081(b)(1); §25.081(c)",
+    "conduct": "The person allegedly knowingly conducted an unregulated transfer of permanent physical custody of a legally adopted child under 18. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.05 (compelling prostitution). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-conduct-performance",
+    "name": "Conducting an unregulated transfer of an adopted child: intent to commit sexual performance by a child",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(1)",
+    "citation": "Tex. Penal Code §25.081(b)(1); §25.081(c)",
+    "conduct": "The person allegedly knowingly conducted an unregulated transfer of permanent physical custody of a legally adopted child under 18. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.25 (sexual performance by a child). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-conduct-employment",
+    "name": "Conducting an unregulated transfer of an adopted child: intent to commit employment harmful to children",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(1)",
+    "citation": "Tex. Penal Code §25.081(b)(1); §25.081(c)",
+    "conduct": "The person allegedly knowingly conducted an unregulated transfer of permanent physical custody of a legally adopted child under 18. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.251 (employment harmful to children). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-conduct-material",
+    "name": "Conducting an unregulated transfer of an adopted child: intent to commit possession or promotion under §43.26",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(1)",
+    "citation": "Tex. Penal Code §25.081(b)(1); §25.081(c)",
+    "conduct": "The person allegedly knowingly conducted an unregulated transfer of permanent physical custody of a legally adopted child under 18. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.26 (possession or promotion of child pornography). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-participate-ordinary",
+    "name": "Facilitating or participating in an unregulated transfer of an adopted child: ordinary grade",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(2)",
+    "citation": "Tex. Penal Code §25.081(b)(2); §25.081(c)",
+    "conduct": "The person allegedly knowingly facilitated or participated in an unregulated transfer of permanent physical custody of a legally adopted child under 18. Participation can include transferring, recruiting, harboring, transporting, providing, soliciting or obtaining the child for that purpose. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. This is the ordinary grade without the additional intent listed in §25.081(c). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-participate-trafficking",
+    "name": "Facilitating or participating in an unregulated transfer of an adopted child: intent to commit trafficking of persons",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(2)",
+    "citation": "Tex. Penal Code §25.081(b)(2); §25.081(c)",
+    "conduct": "The person allegedly knowingly facilitated or participated in an unregulated transfer of permanent physical custody of a legally adopted child under 18. Participation can include transferring, recruiting, harboring, transporting, providing, soliciting or obtaining the child for that purpose. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §20A.02 (trafficking of persons). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-participate-solicitation",
+    "name": "Facilitating or participating in an unregulated transfer of an adopted child: intent to commit solicitation of prostitution",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(2)",
+    "citation": "Tex. Penal Code §25.081(b)(2); §25.081(c)",
+    "conduct": "The person allegedly knowingly facilitated or participated in an unregulated transfer of permanent physical custody of a legally adopted child under 18. Participation can include transferring, recruiting, harboring, transporting, providing, soliciting or obtaining the child for that purpose. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.021 (solicitation of prostitution). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-participate-compelling",
+    "name": "Facilitating or participating in an unregulated transfer of an adopted child: intent to commit compelling prostitution",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(2)",
+    "citation": "Tex. Penal Code §25.081(b)(2); §25.081(c)",
+    "conduct": "The person allegedly knowingly facilitated or participated in an unregulated transfer of permanent physical custody of a legally adopted child under 18. Participation can include transferring, recruiting, harboring, transporting, providing, soliciting or obtaining the child for that purpose. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.05 (compelling prostitution). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-participate-performance",
+    "name": "Facilitating or participating in an unregulated transfer of an adopted child: intent to commit sexual performance by a child",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(2)",
+    "citation": "Tex. Penal Code §25.081(b)(2); §25.081(c)",
+    "conduct": "The person allegedly knowingly facilitated or participated in an unregulated transfer of permanent physical custody of a legally adopted child under 18. Participation can include transferring, recruiting, harboring, transporting, providing, soliciting or obtaining the child for that purpose. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.25 (sexual performance by a child). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-participate-employment",
+    "name": "Facilitating or participating in an unregulated transfer of an adopted child: intent to commit employment harmful to children",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(2)",
+    "citation": "Tex. Penal Code §25.081(b)(2); §25.081(c)",
+    "conduct": "The person allegedly knowingly facilitated or participated in an unregulated transfer of permanent physical custody of a legally adopted child under 18. Participation can include transferring, recruiting, harboring, transporting, providing, soliciting or obtaining the child for that purpose. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.251 (employment harmful to children). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-081-participate-material",
+    "name": "Facilitating or participating in an unregulated transfer of an adopted child: intent to commit possession or promotion under §43.26",
+    "category": "felony",
+    "officialTitle": "UNREGULATED CUSTODY TRANSFER OF ADOPTED CHILD.",
+    "code": "25.081(b)(2)",
+    "citation": "Tex. Penal Code §25.081(b)(2); §25.081(c)",
+    "conduct": "The person allegedly knowingly facilitated or participated in an unregulated transfer of permanent physical custody of a legally adopted child under 18. Participation can include transferring, recruiting, harboring, transporting, providing, soliciting or obtaining the child for that purpose. Adoption through public or private means counts, including a child in foster care or from another country at adoption. The transfer must be by a parent, managing conservator or guardian without court approval required by Family Code §162.026. That rule requires a petition and approval for transfers outside the listed relatives, stepparents and adults with a significant and long-standing relationship. Section 25.081(d) excludes placement with or by a licensed child-placing agency or the Department of Family and Protective Services, or with an adult relative, stepparent or other adult with that relationship. It also excludes designated short-term placement by the parent, managing conservator or guardian due to temporary circumstances with a specified intent and period for return, compliant interstate placement under Family Code Chapter 162, Subchapter B and voluntary delivery under Chapter 262, Subchapter D. The higher grade requires intent to commit an offense under §43.26 (possession or promotion of child pornography). Section 25.081 took effect September 1, 2017. Its current intent list applies from September 1, 2021 unless any element occurred earlier.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.081",
+        "subdivision": "(c),(a)(1)-(2),(d)(1)-(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.026",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "162.102",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.301",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "262.302",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-09-adoption-ordinary",
+    "name": "Advertising placement for adoption: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "ADVERTISING FOR PLACEMENT OF CHILD.",
+    "code": "25.09(a)",
+    "citation": "Tex. Penal Code §25.09(a); §25.09(c)",
+    "conduct": "The allegation is advertising in public media that the person will place, provide or obtain a child for adoption. Family Code §101.003(a) covers a person under 18 who is not and has not been married or who has not had the disabilities of minority removed for general purposes. Public media include phone or legal directories, newspapers or other periodicals, billboards or other signs, radio or TV broadcasts, publicly dialable recorded messages, written communications not prohibited by §38.12(d), the Internet and other public computer networks. Section 25.09(b) excludes a licensed child-placing agency identified as such in the advertisement. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. This grade applies without a previous conviction under §25.09. The current §25.09(a) applies from September 1, 2017 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.09",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.09",
+        "subdivision": "(c),(b),(d)(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "101.003",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.12",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-09-adoption-prior",
+    "name": "Advertising placement for adoption: previous §25.09 conviction",
+    "category": "felony",
+    "officialTitle": "ADVERTISING FOR PLACEMENT OF CHILD.",
+    "code": "25.09(a)",
+    "citation": "Tex. Penal Code §25.09(a); §25.09(c)",
+    "conduct": "The allegation is advertising in public media that the person will place, provide or obtain a child for adoption. Family Code §101.003(a) covers a person under 18 who is not and has not been married or who has not had the disabilities of minority removed for general purposes. Public media include phone or legal directories, newspapers or other periodicals, billboards or other signs, radio or TV broadcasts, publicly dialable recorded messages, written communications not prohibited by §38.12(d), the Internet and other public computer networks. Section 25.09(b) excludes a licensed child-placing agency identified as such in the advertisement. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. This grade requires a previous conviction under §25.09 itself. The current §25.09(a) applies from September 1, 2017 unless any element occurred earlier.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.09",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.09",
+        "subdivision": "(c),(b),(d)(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "101.003",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.12",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-09-custody-ordinary",
+    "name": "Advertising placement for other permanent physical custody: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "ADVERTISING FOR PLACEMENT OF CHILD.",
+    "code": "25.09(a)",
+    "citation": "Tex. Penal Code §25.09(a); §25.09(c)",
+    "conduct": "The allegation is advertising in public media that the person will place, provide or obtain a child for other permanent physical custody. Family Code §101.003(a) covers a person under 18 who is not and has not been married or who has not had the disabilities of minority removed for general purposes. Public media include phone or legal directories, newspapers or other periodicals, billboards or other signs, radio or TV broadcasts, publicly dialable recorded messages, written communications not prohibited by §38.12(d), the Internet and other public computer networks. Section 25.09(b) excludes a licensed child-placing agency identified as such in the advertisement. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. This grade applies without a previous conviction under §25.09. The current §25.09(a) applies from September 1, 2017 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.09",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.09",
+        "subdivision": "(c),(b),(d)(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "101.003",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.12",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-09-custody-prior",
+    "name": "Advertising placement for other permanent physical custody: previous §25.09 conviction",
+    "category": "felony",
+    "officialTitle": "ADVERTISING FOR PLACEMENT OF CHILD.",
+    "code": "25.09(a)",
+    "citation": "Tex. Penal Code §25.09(a); §25.09(c)",
+    "conduct": "The allegation is advertising in public media that the person will place, provide or obtain a child for other permanent physical custody. Family Code §101.003(a) covers a person under 18 who is not and has not been married or who has not had the disabilities of minority removed for general purposes. Public media include phone or legal directories, newspapers or other periodicals, billboards or other signs, radio or TV broadcasts, publicly dialable recorded messages, written communications not prohibited by §38.12(d), the Internet and other public computer networks. Section 25.09(b) excludes a licensed child-placing agency identified as such in the advertisement. Where the offense is silent about culpability, §6.02 generally requires intent, knowledge or recklessness unless the definition plainly dispenses with a mental element. This grade requires a previous conviction under §25.09 itself. The current §25.09(a) applies from September 1, 2017 unless any element occurred earlier.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.09",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.09",
+        "subdivision": "(c),(b),(d)(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "101.003",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.01",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "38.12",
+        "subdivision": "(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-10-taking",
+    "name": "Interference with a guardian’s rights: taking a ward",
+    "category": "felony",
+    "officialTitle": "INTERFERENCE WITH RIGHTS OF GUARDIAN OF THE PERSON.",
+    "code": "25.10(b)",
+    "citation": "Tex. Penal Code §25.10(b); §25.10(c)",
+    "conduct": "The person allegedly took a ward knowing that doing so interfered with a guardian of the person’s possessory right. Sections 6.02(a) and 6.03(b) link responsibility to the knowledge this offense requires. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.10",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.10",
+        "subdivision": "(c),(a)(1)-(2),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "1002.030",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "1151.051",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-10-retaining",
+    "name": "Interference with a guardian’s rights: retaining a ward",
+    "category": "felony",
+    "officialTitle": "INTERFERENCE WITH RIGHTS OF GUARDIAN OF THE PERSON.",
+    "code": "25.10(b)",
+    "citation": "Tex. Penal Code §25.10(b); §25.10(c)",
+    "conduct": "The person allegedly retained a ward knowing that doing so interfered with a guardian of the person’s possessory right. Sections 6.02(a) and 6.03(b) link responsibility to the knowledge this offense requires. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.10",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.10",
+        "subdivision": "(c),(a)(1)-(2),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "1002.030",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "1151.051",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-25-10-concealing",
+    "name": "Interference with a guardian’s rights: concealing a ward",
+    "category": "felony",
+    "officialTitle": "INTERFERENCE WITH RIGHTS OF GUARDIAN OF THE PERSON.",
+    "code": "25.10(b)",
+    "citation": "Tex. Penal Code §25.10(b); §25.10(c)",
+    "conduct": "The person allegedly concealed a ward knowing that doing so interfered with a guardian of the person’s possessory right. Sections 6.02(a) and 6.03(b) link responsibility to the knowledge this offense requires. A ward is someone for whom a guardian has been appointed. The right involves physical possession of the ward and establishing the ward’s legal domicile under Estates Code §1151.051(c)(1). Section 25.10(d) excludes a governmental entity when the taking, retention or concealment was authorized by Family Code Title 5, Subtitle E or Human Resources Code Chapter 48. Government status alone is insufficient. The current Estates Code references in §25.10(a) took effect September 1, 2017.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "25.10",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "25.10",
+        "subdivision": "(c),(a)(1)-(2),(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "1002.030",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "ES",
+        "section": "1151.051",
+        "subdivision": "(c)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(26),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]
