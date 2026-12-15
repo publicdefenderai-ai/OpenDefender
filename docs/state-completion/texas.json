@@ -3827,12 +3827,12 @@
     {
       "id": "TX-05",
       "family": "Child/family custody and support",
-      "scope": "§§25.01, 25.02, 25.06, 25.08–25.10 and residual applications",
+      "scope": "§§25.06, 25.08–25.10 and residual applications",
       "packetEquivalentRange": [
         1,
-        3
+        2
       ],
-      "nextAction": "Nine custody, enticement and support choices prepared. Finish bigamy, prohibited sexual conduct, placement/guardian offenses and remaining Chapter 25 applications.",
+      "nextAction": "Nine custody, enticement and support choices and eighteen relationship choices prepared. Finish placement/guardian offenses and remaining Chapter 25 applications.",
       "owner": "Texas research lane",
       "status": "remaining_scope_review"
     },
@@ -4438,7 +4438,7 @@
   "forecast": {
     "penalPacketEquivalents": [
       41,
-      79
+      78
     ],
     "outsideInitialPacketEquivalents": [
       25,
