@@ -1,0 +1,3938 @@
+[
+  {
+    "id": "tx-pc-31-05-steal-ordinary",
+    "name": "Trade secret theft: ordinary grade",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(1)",
+    "citation": "Tex. Penal Code §31.05(b)(1); §31.05(c)",
+    "conduct": "The person allegedly knowingly stole a trade secret without the owner’s effective consent. Stealing means acquiring property or a service by theft. Section 31.03(a) concerns unlawful appropriation of property with intent to deprive the owner. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. This grade applies without the trial showing of intent to benefit a foreign agent, foreign government or foreign instrumentality. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-steal-agent",
+    "name": "Trade secret theft: intent to benefit a foreign agent",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(1)",
+    "citation": "Tex. Penal Code §31.05(b)(1); §31.05(c)",
+    "conduct": "The person allegedly knowingly stole a trade secret without the owner’s effective consent. Stealing means acquiring property or a service by theft. Section 31.03(a) concerns unlawful appropriation of property with intent to deprive the owner. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign agent. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. An agent here is a foreign government’s officer, employee, proxy, servant, delegate or representative. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(4),(a)(2-a),(a)(2-b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-steal-government",
+    "name": "Trade secret theft: intent to benefit a foreign government",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(1)",
+    "citation": "Tex. Penal Code §31.05(b)(1); §31.05(c)",
+    "conduct": "The person allegedly knowingly stole a trade secret without the owner’s effective consent. Stealing means acquiring property or a service by theft. Section 31.03(a) concerns unlawful appropriation of property with intent to deprive the owner. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign government. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(4),(a)(2-b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-steal-instrumentality",
+    "name": "Trade secret theft: intent to benefit a foreign instrumentality",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(1)",
+    "citation": "Tex. Penal Code §31.05(b)(1); §31.05(c)",
+    "conduct": "The person allegedly knowingly stole a trade secret without the owner’s effective consent. Stealing means acquiring property or a service by theft. Section 31.03(a) concerns unlawful appropriation of property with intent to deprive the owner. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign instrumentality. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. An instrumentality means an agency, bureau, ministry, component, institution, association, organization, corporation, firm or entity substantially owned, controlled, sponsored, commanded, managed or dominated by a foreign government. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(4),(a)(2-b),(a)(2-c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-copy-ordinary",
+    "name": "Trade secret copying: ordinary grade",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(2)",
+    "citation": "Tex. Penal Code §31.05(b)(2); §31.05(c)",
+    "conduct": "The person allegedly knowingly made a copy of an article representing a trade secret without the owner’s effective consent. An article can be an object, material, device, substance or copy. A copy includes a reproduction or a note, drawing or sketch made of or from the article. Representing includes describing, depicting, containing, constituting, reflecting or recording. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. This grade applies without the trial showing of intent to benefit a foreign agent, foreign government or foreign instrumentality. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(1),(a)(2),(a)(3),(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1),(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-copy-agent",
+    "name": "Trade secret copying: intent to benefit a foreign agent",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(2)",
+    "citation": "Tex. Penal Code §31.05(b)(2); §31.05(c)",
+    "conduct": "The person allegedly knowingly made a copy of an article representing a trade secret without the owner’s effective consent. An article can be an object, material, device, substance or copy. A copy includes a reproduction or a note, drawing or sketch made of or from the article. Representing includes describing, depicting, containing, constituting, reflecting or recording. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign agent. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. An agent here is a foreign government’s officer, employee, proxy, servant, delegate or representative. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(1),(a)(2),(a)(3),(a)(4),(a)(2-a),(a)(2-b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1),(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-copy-government",
+    "name": "Trade secret copying: intent to benefit a foreign government",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(2)",
+    "citation": "Tex. Penal Code §31.05(b)(2); §31.05(c)",
+    "conduct": "The person allegedly knowingly made a copy of an article representing a trade secret without the owner’s effective consent. An article can be an object, material, device, substance or copy. A copy includes a reproduction or a note, drawing or sketch made of or from the article. Representing includes describing, depicting, containing, constituting, reflecting or recording. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign government. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(1),(a)(2),(a)(3),(a)(4),(a)(2-b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1),(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-copy-instrumentality",
+    "name": "Trade secret copying: intent to benefit a foreign instrumentality",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(2)",
+    "citation": "Tex. Penal Code §31.05(b)(2); §31.05(c)",
+    "conduct": "The person allegedly knowingly made a copy of an article representing a trade secret without the owner’s effective consent. An article can be an object, material, device, substance or copy. A copy includes a reproduction or a note, drawing or sketch made of or from the article. Representing includes describing, depicting, containing, constituting, reflecting or recording. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign instrumentality. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. An instrumentality means an agency, bureau, ministry, component, institution, association, organization, corporation, firm or entity substantially owned, controlled, sponsored, commanded, managed or dominated by a foreign government. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(1),(a)(2),(a)(3),(a)(4),(a)(2-b),(a)(2-c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1),(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-transmit-ordinary",
+    "name": "Trade secret communication or transmission: ordinary grade",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(3)",
+    "citation": "Tex. Penal Code §31.05(b)(3); §31.05(c)",
+    "conduct": "The person allegedly knowingly communicated or transmitted a trade secret without the owner’s effective consent. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. This grade applies without the trial showing of intent to benefit a foreign agent, foreign government or foreign instrumentality. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1),(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-transmit-agent",
+    "name": "Trade secret communication or transmission: intent to benefit a foreign agent",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(3)",
+    "citation": "Tex. Penal Code §31.05(b)(3); §31.05(c)",
+    "conduct": "The person allegedly knowingly communicated or transmitted a trade secret without the owner’s effective consent. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign agent. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. An agent here is a foreign government’s officer, employee, proxy, servant, delegate or representative. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(4),(a)(2-a),(a)(2-b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1),(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-transmit-government",
+    "name": "Trade secret communication or transmission: intent to benefit a foreign government",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(3)",
+    "citation": "Tex. Penal Code §31.05(b)(3); §31.05(c)",
+    "conduct": "The person allegedly knowingly communicated or transmitted a trade secret without the owner’s effective consent. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign government. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(4),(a)(2-b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1),(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-05-transmit-instrumentality",
+    "name": "Trade secret communication or transmission: intent to benefit a foreign instrumentality",
+    "category": "felony",
+    "officialTitle": "THEFT OF TRADE SECRETS.",
+    "code": "31.05(b)(3)",
+    "citation": "Tex. Penal Code §31.05(b)(3); §31.05(c)",
+    "conduct": "The person allegedly knowingly communicated or transmitted a trade secret without the owner’s effective consent. A trade secret here can be all or part of scientific or technical information, a design, process, procedure, formula or improvement. It must have value. The owner must have taken measures to restrict access to people the owner selected for limited purposes. Effective consent can come from someone legally authorized to act for the owner. Under §31.01(3), consent is ineffective if obtained by deception or coercion, given by someone known to lack authority, given solely to detect an offense or affected by the specified decision-making limitations known to the actor. The higher grade requires a showing at trial that the person intended to benefit a foreign instrumentality. A benefit includes economic gain or advantage, including for another person whose welfare interests the beneficiary. An instrumentality means an agency, bureau, ministry, component, institution, association, organization, corporation, firm or entity substantially owned, controlled, sponsored, commanded, managed or dominated by a foreign government. Education Code §51B.001(5) covers a government or agent of a country, nation, group of nations, province or other political subdivision of a country or nation, other than the United States government. The new intent-based grade applies from September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. Under §12.42(b), one qualifying prior final felony brings the first-degree range of life or five to 99 years, with a possible fine up to $10,000. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(b)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.05",
+        "subdivision": "(c),(a)(4),(a)(2-b),(a)(2-c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1),(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "51B.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(7),(9),(11),(19),(35),(38),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-system-ordinary",
+    "name": "Multichannel services, system connection: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-system-one",
+    "name": "Multichannel services, system connection: one prior",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-system-multiple",
+    "name": "Multichannel services, system connection: two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-system-paid",
+    "name": "Multichannel services, system connection: for remuneration",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-system-paid-repeat",
+    "name": "Multichannel services, system connection: for remuneration with two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-receiver-ordinary",
+    "name": "Multichannel services, receiver connection: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-receiver-one",
+    "name": "Multichannel services, receiver connection: one prior",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-receiver-multiple",
+    "name": "Multichannel services, receiver connection: two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-receiver-paid",
+    "name": "Multichannel services, receiver connection: for remuneration",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-receiver-paid-repeat",
+    "name": "Multichannel services, receiver connection: for remuneration with two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(1)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-system-ordinary",
+    "name": "Multichannel services, system attachment: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-system-one",
+    "name": "Multichannel services, system attachment: one prior",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-system-multiple",
+    "name": "Multichannel services, system attachment: two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-system-paid",
+    "name": "Multichannel services, system attachment: for remuneration",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-system-paid-repeat",
+    "name": "Multichannel services, system attachment: for remuneration with two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(A)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(A)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-receiver-ordinary",
+    "name": "Multichannel services, receiver attachment: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-receiver-one",
+    "name": "Multichannel services, receiver attachment: one prior",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-receiver-multiple",
+    "name": "Multichannel services, receiver attachment: two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-receiver-paid",
+    "name": "Multichannel services, receiver attachment: for remuneration",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-attach-receiver-paid-repeat",
+    "name": "Multichannel services, receiver attachment: for remuneration with two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(2)(B)",
+    "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(2)(B)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-installed-ordinary",
+    "name": "Multichannel services, provider-installed device: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(3)",
+    "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-installed-one",
+    "name": "Multichannel services, provider-installed device: one prior",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(3)",
+    "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-installed-multiple",
+    "name": "Multichannel services, provider-installed device: two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(3)",
+    "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-installed-paid",
+    "name": "Multichannel services, provider-installed device: for remuneration",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(3)",
+    "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-installed-paid-repeat",
+    "name": "Multichannel services, provider-installed device: for remuneration with two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(3)",
+    "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-access-ordinary",
+    "name": "Multichannel services, access device alteration: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-access-one",
+    "name": "Multichannel services, access device alteration: one prior",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-access-multiple",
+    "name": "Multichannel services, access device alteration: two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-access-paid",
+    "name": "Multichannel services, access device alteration: for remuneration",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-access-paid-repeat",
+    "name": "Multichannel services, access device alteration: for remuneration with two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-use-ordinary",
+    "name": "Multichannel services, access device use: ordinary grade",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.23",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-use-one",
+    "name": "Multichannel services, access device use: one prior",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.22",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-use-multiple",
+    "name": "Multichannel services, access device use: two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(1)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(1),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-use-paid",
+    "name": "Multichannel services, access device use: for remuneration",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-12-use-paid-repeat",
+    "name": "Multichannel services, access device use: for remuneration with two or more priors",
+    "category": "misdemeanor",
+    "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
+    "code": "31.12(a)(4)",
+    "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(2)",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(4)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(d)(2),(b)(1)-(3),(c),(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-13-for-pay",
+    "name": "Multichannel service devices: production, trade or advertising for pay",
+    "category": "misdemeanor",
+    "officialTitle": "MANUFACTURE, DISTRIBUTION, OR ADVERTISEMENT OF MULTICHANNEL VIDEO OR INFORMATION SERVICES DEVICE.",
+    "code": "31.13(a)",
+    "citation": "Tex. Penal Code §31.13(a); §31.13(d)",
+    "conduct": "The person allegedly intentionally or knowingly manufactured, assembled, modified, imported into Texas, exported out of Texas, distributed, advertised or offered for sale a device, a device kit or part, or a plan for a system of components designed at least in part to make an encrypted, encoded, scrambled or other nonstandard signal carried or caused by a multichannel video or information services provider intelligible. This must be for remuneration and with intent to aid a §31.12 offense involving unauthorized service connections, attachments, changes, tampering or device use. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. The section preserves otherwise lawful manufacture, distribution, advertisement, offer for sale or use of satellite receiving antennas. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.13",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.13",
+        "subdivision": "(d),(b),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)-(4),(b)(1)-(3),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-14-sale-lease",
+    "name": "Multichannel service devices: sale or lease",
+    "category": "misdemeanor",
+    "officialTitle": "SALE OR LEASE OF MULTICHANNEL VIDEO OR INFORMATION SERVICES DEVICE.",
+    "code": "31.14(a)",
+    "citation": "Tex. Penal Code §31.14(a); §31.14(d)",
+    "conduct": "The person allegedly intentionally or knowingly sold or leased a device, a device kit or part, or a plan for a system of components designed at least in part to make an encrypted, encoded, scrambled or other nonstandard signal carried or caused by a multichannel video or information services provider intelligible. This must be with intent to aid a §31.12 offense involving unauthorized service connections, attachments, changes, tampering or device use. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.14(c) preserves the sale or lease of satellite receiving antennas otherwise permitted by state or federal law without providing notice to the comptroller. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.14",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.14",
+        "subdivision": "(d),(b),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.12",
+        "subdivision": "(a)(1)-(4),(b)(1)-(3),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(2),(38)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
