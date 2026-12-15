@@ -200,3 +200,23 @@ The [§121.13-a packet](new-york-aggravated-strangulation.md) adds six independe
 ## Shared plea-rule refresh
 
 The [2026 chapter 404 dependency refresh](new-york-plea-amendment-refresh.md) replaces stale CPL §§220.10 and 220.30 in all 11 consuming packets (82 mappings), preserving original acquisitions in a historical archive. New exceptions and conditional predicate sentencing apply to pleas entered and sentences imposed on or after November 20, 2026, not the November 27 publisher revision. Each B/C/D application carries its own qualification; NY-P13 owns the remaining predicate-procedure source and application work. Inventory and publication-ready counts are unchanged.
+
+## Independent translation worksheets
+
+NY-P09 covers the four withheld property records in the preview. The following commands create two standalone HTML files in an external directory. The files contain draft text and fixed choices only. Each worksheet compares all 71 fields, including subdivision headings, dates, penalties and qualifications. School, overnight camp and day camp have distinct application keys even where the citation is the same.
+
+```sh
+review_dir=$(mktemp -d)
+script=scripts/data-review/new-york-property-preview/language-review.mjs
+node "$script" --html es > "$review_dir/NY-es.html"
+node "$script" --html zh > "$review_dir/NY-zh.html"
+printf '%s\n' "$review_dir"
+```
+
+Open a worksheet locally. A reviewer can mark a field as matching the English, needing revision or uncertain, or leave it pending. Download marks before closing the tab. Resume loads a matching JSON file. Keep marks and any separate feedback outside version control. No reviewer names, comments or case details are needed. To compare a returned file with the current checkout, substitute its actual path and language.
+
+```sh
+node scripts/data-review/new-york-property-preview/language-review.mjs --check es < /absolute/path/to/returned-es.json
+```
+
+The report lists every pending or flagged field by ID. A successful check means the file fits the candidate, even if some marks are pending. It cannot authenticate a reviewer, establish that the work was independent, clear application holds, validate English legal claims or approve publication. A changed local source pin, hold, draft, field order or reference text requires a new worksheet. Unrelated inventory changes alone do not invalidate the review. These files do not enter the product or update the source packets.

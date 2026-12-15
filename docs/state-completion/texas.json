@@ -3827,12 +3827,12 @@
     {
       "id": "TX-05",
       "family": "Child/family custody and support",
-      "scope": "§§25.06, 25.08–25.10 and residual applications",
+      "scope": "Residual Chapter 25 applications, exceptions and transition coverage",
       "packetEquivalentRange": [
         1,
-        2
+        1
       ],
-      "nextAction": "Nine custody, enticement and support choices and eighteen relationship choices prepared. Finish placement/guardian offenses and remaining Chapter 25 applications.",
+      "nextAction": "Nine custody, enticement and support choices and eighteen relationship choices prepared. Forty-four runaway, placement and guardian choices prepared. Verify residual Chapter 25 subdivisions, agency rules, authorizations and dates.",
       "owner": "Texas research lane",
       "status": "remaining_scope_review"
     },
@@ -3851,12 +3851,12 @@
     {
       "id": "TX-07",
       "family": "Special theft and property",
-      "scope": "§§31.05,31.12–31.14,31.17–31.19,31.21–31.23; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements",
+      "scope": "§§31.17–31.19,31.21–31.23; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements",
       "packetEquivalentRange": [
-        3,
-        5
+        2,
+        4
       ],
-      "nextAction": "Trade secrets, communications devices, cargo/petroleum/converters/metals, real-property theft and licensed-carry trespass. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review.",
+      "nextAction": "49 trade-secret and multichannel choices prepared. Financial information, cargo/petroleum/converters/metals, real-property theft and licensed-carry trespass. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review.",
       "owner": "Texas research lane",
       "status": "remaining_scope_review"
     },
@@ -4437,8 +4437,8 @@
   ],
   "forecast": {
     "penalPacketEquivalents": [
-      41,
-      78
+      40,
+      76
     ],
     "outsideInitialPacketEquivalents": [
       25,
