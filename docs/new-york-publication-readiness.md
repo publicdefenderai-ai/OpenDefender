@@ -216,7 +216,7 @@ printf '%s\n' "$review_dir"
 Open a worksheet locally. A reviewer can mark a field as matching the English, needing revision or uncertain, or leave it pending. Download marks before closing the tab. Resume loads a matching JSON file. Keep marks and any separate feedback outside version control. No reviewer names, comments or case details are needed. To compare a returned file with the current checkout, substitute its actual path and language.
 
 ```sh
-node "$script" --check es < "$review_dir/returned-es.json"
+node scripts/data-review/new-york-property-preview/language-review.mjs --check es < /absolute/path/to/returned-es.json
 ```
 
 The report lists every pending or flagged field by ID. A successful check means the file fits the candidate, even if some marks are pending. It cannot authenticate a reviewer, establish that the work was independent, clear application holds, validate English legal claims or approve publication. A changed local source pin, hold, draft, field order or reference text requires a new worksheet. Unrelated inventory changes alone do not invalidate the review. These files do not enter the product or update the source packets.

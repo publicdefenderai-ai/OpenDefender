@@ -1,6 +1,6 @@
 /** Local translation review. Only fixed dispositions leave the page. */
 import {createHash} from 'node:crypto';
-import {readFileSync} from 'node:fs';
+import {readFileSync, realpathSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {build} from './review.mjs';
 import {presentationFields} from './language.mjs';
@@ -37,12 +37,14 @@ export function worksheet(packet,language) {
     if (digest(fields)!==digest(scope(translation)) || fields.length!==en.length || en.length!==draft.length)
       throw Error('Translation field alignment changed');
     const source = digest({id:record.id, section:record.section, pins:record.languageReview, holds:record.holds});
+    const matches = (h,field) => h.scope===record.section+field.subdivision || h.scope===field.branch;
+    const general = record.holds.filter(h=>!fields.some(f=>f.subdivision && matches(h,f)));
     return fields.map((field,i)=>{
       if (en[i].language!=='en' || !en[i].text.trim() || draft[i].language!==language ||
           !draft[i].translationDraft || draft[i].englishFallback || !draft[i].text.trim())
         throw Error('Missing reference or translation');
       const citation = record.section+(field.subdivision??'');
-      const holds = record.holds.filter(h=>h.scope===citation || h.scope===field.branch).map(h=>h.scope);
+      const holds = record.holds.filter(h=>!field.subdivision || general.includes(h) || matches(h,field)).map(h=>h.scope);
       return {id:record.id+'/'+field.key, source, citation, title:reference.title.text,
         label:field.label, holds, english:en[i].text, translation:draft[i].text};
     });
@@ -80,13 +82,19 @@ function controls(form,options,valid) {
   const byId=id=>document.getElementById(id);
   const selects=Array.from(document.querySelectorAll('article select'));
   const message=byId('message');
+  let dirty=false;
+  window.addEventListener('beforeunload',event=>{
+    if(!dirty)return;
+    event.preventDefault();
+    event.returnValue=true;
+  });
   function refresh() {
     const left=selects.filter(s=>s.value==='pending').length;
     const flagged=selects.filter(s=>['revision','uncertain'].includes(s.value)).length;
     byId('progress').textContent=(selects.length-left)+' / '+selects.length+' marked · '+flagged+' flagged';
     for(const select of selects)select.closest('article').dataset.status=select.value;
   }
-  for(const select of selects) select.onchange=()=>{message.textContent='Unsaved changes';refresh();};
+  for(const select of selects) select.onchange=()=>{dirty=true;message.textContent='Unsaved changes';refresh();};
   byId('save').onclick=()=>{
     const items=form.items.map((v,i)=>({id:v.id,status:selects[i].value}));
     const url=URL.createObjectURL(new Blob([JSON.stringify({...form,items},null,2)],{type:'application/json'}));
@@ -94,6 +102,7 @@ function controls(form,options,valid) {
     link.download='NY-property-'+form.language+'-'+form.scope.slice(0,10)+'.json';
     link.href=url;
     link.click();
+    dirty=false;
     setTimeout(()=>URL.revokeObjectURL(url),3000);
     message.textContent='Download requested. Keep the latest file to resume.';
   };
@@ -105,9 +114,10 @@ function controls(form,options,valid) {
       if(file.size>100000)throw Error();
       const next=JSON.parse(await file.text());
       if(!valid(next,form,options))throw Error();
-      if(selects.some(s=>s.value!=='pending') && !window.confirm('Replace the current marks with this file?'))return;
+      if((dirty || selects.some(s=>s.value!=='pending')) && !window.confirm('Replace the current marks with this file?'))return;
       selects.forEach((s,i)=>{s.value=next.items[i].status;});
       refresh();
+      dirty=false;
       message.textContent='Saved marks restored.';
     } catch {
       message.textContent='This file does not match the worksheet. Your marks are unchanged.';
@@ -160,7 +170,7 @@ button{background:#12564a;padding:.4rem 1rem;color:white;border:0;border-radius:
 <main>${parts}</main><p><a href="#controls">Return to download or resume</a></p><footer>Draft fingerprint · ${form.scope}</footer><script>${code}</script></body></html>`;
 }
 
-if(process.argv[1]===fileURLToPath(import.meta.url)){
+if(process.argv[1] && realpathSync(process.argv[1])===fileURLToPath(import.meta.url)){
   const [mode,language,...extra]=process.argv.slice(2);
   if(extra.length || !['--html','--check'].includes(mode) || !['es','zh'].includes(language))
     throw Error('Use --html es|zh or --check es|zh with marks on stdin');

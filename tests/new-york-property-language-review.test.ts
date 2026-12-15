@@ -1,3 +1,8 @@
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {mkdtempSync,symlinkSync,unlinkSync,rmdirSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,resolve} from 'node:path';
 import {beforeAll,describe,it,expect} from 'vitest';
 import {JSDOM} from 'jsdom';
 import {build} from '../scripts/data-review/new-york-property-preview/review.mjs';
@@ -15,6 +20,9 @@ describe('NY-P09 local reviewer worksheets',()=>{
     expect(apps).toHaveLength(6);
     expect(apps.filter((r:any)=>r.holds.length)).toHaveLength(4);
     expect(rows.filter((r:any)=>r.citation==='140.10(g)').every((r:any)=>r.holds.includes('140.10(g)'))).toBe(true);
+    for(const field of ['title','conduct','ordinary penalty']){
+      expect(rows.find((r:any)=>r.citation==='140.10' && r.label===field)?.holds).toEqual(sheet.holds);
+    }
     const dom=new JSDOM(render(sheet));
     const doc=dom.window.document;
     expect(doc.querySelectorAll('article select')).toHaveLength(71);
@@ -70,4 +78,57 @@ describe('NY-P09 local reviewer worksheets',()=>{
     }
     expect(()=>worksheet(packet,'en')).toThrow();
   });
+});
+
+it('renders HTML and checks marks through a symlinked checkout',()=>{
+  const dir=mkdtempSync(join(tmpdir(),'ny-p09-'));
+  const link=join(dir,'checkout');
+  symlinkSync(resolve('.'),link,'dir');
+  try {
+    const cli=join(link,'scripts/data-review/new-york-property-preview/language-review.mjs');
+    const sheet=worksheet(packet,'es');
+    expect(execFileSync(process.execPath,[cli,'--html','es'],{encoding:'utf8'}).trim()).toBe(render(sheet));
+    const report=execFileSync(process.execPath,[cli,'--check','es'],{input:JSON.stringify(sheet.form),encoding:'utf8'});
+    expect(JSON.parse(report).counts.pending).toBe(71);
+  } finally {
+    unlinkSync(link);
+    rmdirSync(dir);
+  }
+},30000);
+
+it('executes the pinned worksheet script, warns on unsaved changes and restores downloaded marks',async()=>{
+  const sheet=worksheet(packet,'zh');
+  const dom=new JSDOM(render(sheet),{runScripts:'dangerously'});
+  const w=dom.window;
+  try {
+    const d=w.document;
+    const sha=createHash('sha256').update(d.scripts[0].textContent!).digest('base64');
+    expect(d.querySelector('meta[http-equiv]')?.getAttribute('content')).toContain("script-src 'sha256-"+sha+"'");
+    const warns=()=>!w.dispatchEvent(new w.Event('beforeunload',{cancelable:true}));
+    const select=d.querySelector('select')!;
+    expect(warns()).toBe(false);
+    select.value='revision';
+    select.dispatchEvent(new w.Event('change'));
+    expect(warns()).toBe(true);
+    let file:Blob|undefined;
+    w.URL.createObjectURL=(value:any)=>{file=value;return 'blob:local'};
+    w.HTMLAnchorElement.prototype.click=()=>{};
+    d.getElementById('save')!.click();
+    expect(warns()).toBe(false);
+    const reader=new w.FileReader();
+    const data=await new Promise<string>((done,reject)=>{
+      reader.onload=()=>done(String(reader.result));
+      reader.onerror=reject;
+      reader.readAsText(file!);
+    });
+    expect(summary(JSON.parse(data),sheet).counts.revision).toBe(1);
+    select.value='pending';
+    select.dispatchEvent(new w.Event('change'));
+    w.confirm=()=>true;
+    const load=d.getElementById('load') as HTMLInputElement;
+    Object.defineProperty(load,'files',{value:[{size:data.length,text:async()=>data}]});
+    await load.onchange!.call(load, {target:load} as unknown as Event);
+    expect(select.value).toBe('revision');
+    expect(warns()).toBe(false);
+  } finally {w.close()}
 });
