@@ -9,7 +9,7 @@ The [49 choices](../shared/texas-special-theft.json) separate the conduct and gr
 | §31.13(a) | 1 | The eight listed acts require remuneration and intent to aid a §31.12 offense. |
 | §31.14(a) | 1 | Sale or lease requires intent to aid a §31.12 offense. This section has its own satellite antenna and comptroller wording. |
 
-For §31.12(d), the ordinary Class C range is separate from one previous conviction under the same section (Class B) and at least two (Class A). The remuneration path uses (d)(2). The special fine and confinement minimums require both remuneration and at least two previous convictions under this section. The otherwise lawful antenna provisions are specific to each section. The general punishment checks include the scope of [Chapter 12](https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm) and [article 42.014](https://tcss.legis.texas.gov/resources/CR/htm/CR.42.htm#42.014). Section 12.50(b) lists §31.03, without extending that listing to the rest of Chapter 31.
+For §31.12(d), the ordinary Class C range is separate from one previous conviction under the same section (Class B) and at least two (Class A). Under §12.43(d), the specific §31.12(d) repeat provisions control. The §31.13 and §31.14 records retain §12.43(a). The remuneration path uses (d)(2). The special fine and confinement minimums require both remuneration and at least two previous convictions under this section. The otherwise lawful antenna provisions are specific to each section. The general punishment checks include the scope of [Chapter 12](https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm) and [article 42.014](https://tcss.legis.texas.gov/resources/CR/htm/CR.42.htm#42.014). Section 12.50(b) lists §31.03, without extending that listing to the rest of Chapter 31.
 
 ## Evidence
 
@@ -18,7 +18,7 @@ The [comparison](../scripts/data-review/output/texas-special-theft-comparison.js
 - [H.B. 1876](https://capitol.texas.gov/tlodocs/76R/billtext/html/HB01876F.htm), §§1–3, 5 and 6, applies the multichannel changes from September 1, 1999. The print includes page and line numbers.
 - [H.B. 127](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00127F.htm), §§2–4, 6 and 10, applies the trade secret changes from September 1, 2025.
 
-The offline manifest retains all 1,359 previous records in order and adds 558 bindings. It has 1,408 records, 1,318 selectable candidates, 90 holds, 554 sources and 17,698 links. Saved Texas answers without reviewed IDs require reselection for these sections. Spanish and Chinese display the marked English fallback. Historical applications, independent language review and the remaining [TX-07 scope](state-completion/texas.md) stay separate. No import, receipt or production change is included.
+The offline manifest retains all 1,359 previous records in order and adds 565 bindings. It has 1,408 records, 1,318 selectable candidates, 90 holds, 554 sources and 17,705 links. Saved Texas answers without reviewed IDs require reselection for these sections. Spanish and Chinese display the marked English fallback. Historical applications, independent language review and the remaining [TX-07 scope](state-completion/texas.md) stay separate. No import, receipt or production change is included.
 
 ```sh
 node --import tsx scripts/data-review/texas-verification/replay-assault-intoxication.ts special-theft

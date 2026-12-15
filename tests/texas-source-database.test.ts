@@ -36,8 +36,8 @@ describe("Texas authority manifest", () => {
     expect(manifest.catalogRecords).toHaveLength(txCount);
     expect(new Set(manifest.catalogRecords.map((record) => record.chargeId)).size).toBe(txCount);
     expect(seed.sources).toHaveLength(554);
-    expect(seed.snapshots).toHaveLength(17698);
-    expect(seed.links).toHaveLength(17698);
+    expect(seed.snapshots).toHaveLength(17705);
+    expect(seed.links).toHaveLength(17705);
     expect(seed.selectableChargeIds).toHaveLength(1318);
     expect(seed.selectableChargeIds).toContain("tx-aggravated-assault");
     expect(seed.selectableChargeIds).not.toContain("tx-bank-robbery");

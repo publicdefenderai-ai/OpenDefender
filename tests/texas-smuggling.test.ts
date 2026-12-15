@@ -36,7 +36,7 @@ it('preserves all 1198 historical records and independently counts the new catal
  expect(expanded.catalogRecords.slice(1198,1227).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
  const seed=buildTexasSourceDatabaseSeed(manifest);
  expect(manifest.catalogRecords).toHaveLength(1408);expect(seed.selectableChargeIds).toHaveLength(1318);
- expect(seed.sources).toHaveLength(554);expect(seed.links).toHaveLength(17698);expect(seed.snapshots).toHaveLength(17698);
+ expect(seed.sources).toHaveLength(554);expect(seed.links).toHaveLength(17705);expect(seed.snapshots).toHaveLength(17705);
  expect(manifest.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('covers all four conduct routes without giving lawful-flight conduct an ordinary F3 alternative',()=>{

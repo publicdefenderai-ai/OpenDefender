@@ -713744,7 +713744,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(c)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-system-ordinary",
             "catalogLabel": "Multichannel services, system connection: ordinary grade",
@@ -714156,7 +714156,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(b)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-system-one",
             "catalogLabel": "Multichannel services, system connection: one prior",
@@ -714568,7 +714568,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-system-multiple",
             "catalogLabel": "Multichannel services, system connection: two or more priors",
@@ -714980,7 +714980,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-system-paid",
             "catalogLabel": "Multichannel services, system connection: for remuneration",
@@ -715379,6 +715379,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.43",
+          "lawId": "PE",
+          "section": "12.43",
+          "citation": "Tex. Penal Code § 12.43",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL MISDEMEANOR OFFENDERS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+          "contentRef": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+          "contentHash": "4120c12a3df195d9c294867112e86f348597a7dc9289538d21c787d37af3b9df",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 1999",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(d)",
+          "metadata": {
+            "chargeId": "tx-pc-31-12-system-paid-repeat",
+            "catalogLabel": "Multichannel services, system connection: for remuneration with two or more priors",
+            "catalogCode": "31.12(a)(1)(A)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1999"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "45d93b78bf3356be716d400f565d03403420621d228fead2b9aba8b84b4ec620",
+            "manifestImportedAt": "2026-12-15T04:22:38.912Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:1.07",
           "lawId": "PE",
           "section": "1.07",
@@ -715764,7 +715804,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(c)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-receiver-ordinary",
             "catalogLabel": "Multichannel services, receiver connection: ordinary grade",
@@ -716176,7 +716216,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(b)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-receiver-one",
             "catalogLabel": "Multichannel services, receiver connection: one prior",
@@ -716588,7 +716628,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-receiver-multiple",
             "catalogLabel": "Multichannel services, receiver connection: two or more priors",
@@ -717000,7 +717040,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-receiver-paid",
             "catalogLabel": "Multichannel services, receiver connection: for remuneration",
@@ -717399,6 +717439,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.43",
+          "lawId": "PE",
+          "section": "12.43",
+          "citation": "Tex. Penal Code § 12.43",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL MISDEMEANOR OFFENDERS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+          "contentRef": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+          "contentHash": "4120c12a3df195d9c294867112e86f348597a7dc9289538d21c787d37af3b9df",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 1999",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(d)",
+          "metadata": {
+            "chargeId": "tx-pc-31-12-receiver-paid-repeat",
+            "catalogLabel": "Multichannel services, receiver connection: for remuneration with two or more priors",
+            "catalogCode": "31.12(a)(1)(B)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1999"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "45d93b78bf3356be716d400f565d03403420621d228fead2b9aba8b84b4ec620",
+            "manifestImportedAt": "2026-12-15T04:22:38.912Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:1.07",
           "lawId": "PE",
           "section": "1.07",
@@ -717784,7 +717864,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(c)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-attach-system-ordinary",
             "catalogLabel": "Multichannel services, system attachment: ordinary grade",
@@ -718196,7 +718276,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(b)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-attach-system-one",
             "catalogLabel": "Multichannel services, system attachment: one prior",
@@ -718608,7 +718688,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-attach-system-multiple",
             "catalogLabel": "Multichannel services, system attachment: two or more priors",
@@ -719020,7 +719100,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-attach-system-paid",
             "catalogLabel": "Multichannel services, system attachment: for remuneration",
@@ -719419,6 +719499,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.43",
+          "lawId": "PE",
+          "section": "12.43",
+          "citation": "Tex. Penal Code § 12.43",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL MISDEMEANOR OFFENDERS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+          "contentRef": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+          "contentHash": "4120c12a3df195d9c294867112e86f348597a7dc9289538d21c787d37af3b9df",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 1999",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(d)",
+          "metadata": {
+            "chargeId": "tx-pc-31-12-attach-system-paid-repeat",
+            "catalogLabel": "Multichannel services, system attachment: for remuneration with two or more priors",
+            "catalogCode": "31.12(a)(2)(A)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1999"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "45d93b78bf3356be716d400f565d03403420621d228fead2b9aba8b84b4ec620",
+            "manifestImportedAt": "2026-12-15T04:22:38.912Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:1.07",
           "lawId": "PE",
           "section": "1.07",
@@ -719804,7 +719924,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(c)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-attach-receiver-ordinary",
             "catalogLabel": "Multichannel services, receiver attachment: ordinary grade",
@@ -720216,7 +720336,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(b)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-attach-receiver-one",
             "catalogLabel": "Multichannel services, receiver attachment: one prior",
@@ -720628,7 +720748,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-attach-receiver-multiple",
             "catalogLabel": "Multichannel services, receiver attachment: two or more priors",
@@ -721040,7 +721160,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-attach-receiver-paid",
             "catalogLabel": "Multichannel services, receiver attachment: for remuneration",
@@ -721439,6 +721559,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.43",
+          "lawId": "PE",
+          "section": "12.43",
+          "citation": "Tex. Penal Code § 12.43",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL MISDEMEANOR OFFENDERS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+          "contentRef": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+          "contentHash": "4120c12a3df195d9c294867112e86f348597a7dc9289538d21c787d37af3b9df",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 1999",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(d)",
+          "metadata": {
+            "chargeId": "tx-pc-31-12-attach-receiver-paid-repeat",
+            "catalogLabel": "Multichannel services, receiver attachment: for remuneration with two or more priors",
+            "catalogCode": "31.12(a)(2)(B)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1999"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "45d93b78bf3356be716d400f565d03403420621d228fead2b9aba8b84b4ec620",
+            "manifestImportedAt": "2026-12-15T04:22:38.912Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:1.07",
           "lawId": "PE",
           "section": "1.07",
@@ -721824,7 +721984,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(c)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-installed-ordinary",
             "catalogLabel": "Multichannel services, provider-installed device: ordinary grade",
@@ -722236,7 +722396,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(b)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-installed-one",
             "catalogLabel": "Multichannel services, provider-installed device: one prior",
@@ -722648,7 +722808,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-installed-multiple",
             "catalogLabel": "Multichannel services, provider-installed device: two or more priors",
@@ -723060,7 +723220,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-installed-paid",
             "catalogLabel": "Multichannel services, provider-installed device: for remuneration",
@@ -723459,6 +723619,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.43",
+          "lawId": "PE",
+          "section": "12.43",
+          "citation": "Tex. Penal Code § 12.43",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL MISDEMEANOR OFFENDERS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+          "contentRef": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+          "contentHash": "4120c12a3df195d9c294867112e86f348597a7dc9289538d21c787d37af3b9df",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 1999",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(d)",
+          "metadata": {
+            "chargeId": "tx-pc-31-12-installed-paid-repeat",
+            "catalogLabel": "Multichannel services, provider-installed device: for remuneration with two or more priors",
+            "catalogCode": "31.12(a)(3)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1999"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "45d93b78bf3356be716d400f565d03403420621d228fead2b9aba8b84b4ec620",
+            "manifestImportedAt": "2026-12-15T04:22:38.912Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:1.07",
           "lawId": "PE",
           "section": "1.07",
@@ -723844,7 +724044,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(c)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-access-ordinary",
             "catalogLabel": "Multichannel services, access device alteration: ordinary grade",
@@ -724256,7 +724456,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(b)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-access-one",
             "catalogLabel": "Multichannel services, access device alteration: one prior",
@@ -724668,7 +724868,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-access-multiple",
             "catalogLabel": "Multichannel services, access device alteration: two or more priors",
@@ -725080,7 +725280,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-access-paid",
             "catalogLabel": "Multichannel services, access device alteration: for remuneration",
@@ -725479,6 +725679,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.43",
+          "lawId": "PE",
+          "section": "12.43",
+          "citation": "Tex. Penal Code § 12.43",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL MISDEMEANOR OFFENDERS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+          "contentRef": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+          "contentHash": "4120c12a3df195d9c294867112e86f348597a7dc9289538d21c787d37af3b9df",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 1999",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(d)",
+          "metadata": {
+            "chargeId": "tx-pc-31-12-access-paid-repeat",
+            "catalogLabel": "Multichannel services, access device alteration: for remuneration with two or more priors",
+            "catalogCode": "31.12(a)(4)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1999"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "45d93b78bf3356be716d400f565d03403420621d228fead2b9aba8b84b4ec620",
+            "manifestImportedAt": "2026-12-15T04:22:38.912Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:1.07",
           "lawId": "PE",
           "section": "1.07",
@@ -725864,7 +726104,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(c)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-use-ordinary",
             "catalogLabel": "Multichannel services, access device use: ordinary grade",
@@ -726276,7 +726516,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(b)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-use-one",
             "catalogLabel": "Multichannel services, access device use: one prior",
@@ -726688,7 +726928,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-use-multiple",
             "catalogLabel": "Multichannel services, access device use: two or more priors",
@@ -727100,7 +727340,7 @@
           "effectiveDateStart": "September 1, 1999",
           "effectiveDateEnd": null,
           "supportRole": "penalty",
-          "subdivision": "(a)",
+          "subdivision": "(d)",
           "metadata": {
             "chargeId": "tx-pc-31-12-use-paid",
             "catalogLabel": "Multichannel services, access device use: for remuneration",
@@ -727495,6 +727735,46 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "04189e5d90bf9395bb72a039ba436134a2c461bfea999e13e496169fd4271be9",
+            "manifestImportedAt": "2026-12-15T04:22:38.912Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:12.43",
+          "lawId": "PE",
+          "section": "12.43",
+          "citation": "Tex. Penal Code § 12.43",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL MISDEMEANOR OFFENDERS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+          "contentRef": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+          "contentHash": "4120c12a3df195d9c294867112e86f348597a7dc9289538d21c787d37af3b9df",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 1999",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(d)",
+          "metadata": {
+            "chargeId": "tx-pc-31-12-use-paid-repeat",
+            "catalogLabel": "Multichannel services, access device use: for remuneration with two or more priors",
+            "catalogCode": "31.12(a)(4)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 1999"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "45d93b78bf3356be716d400f565d03403420621d228fead2b9aba8b84b4ec620",
             "manifestImportedAt": "2026-12-15T04:22:38.912Z"
           }
         },

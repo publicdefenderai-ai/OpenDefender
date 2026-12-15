@@ -1309,7 +1309,7 @@
     "code": "31.12(a)(1)(A)",
     "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1332,7 +1332,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(c)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1381,7 +1381,7 @@
     "code": "31.12(a)(1)(A)",
     "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1404,7 +1404,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(b)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1453,7 +1453,7 @@
     "code": "31.12(a)(1)(A)",
     "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1476,7 +1476,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1525,7 +1525,7 @@
     "code": "31.12(a)(1)(A)",
     "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1548,7 +1548,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1597,7 +1597,7 @@
     "code": "31.12(a)(1)(A)",
     "citation": "Tex. Penal Code §31.12(a)(1)(A); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1615,6 +1615,12 @@
         "code": "PE",
         "section": "12.21",
         "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1663,7 +1669,7 @@
     "code": "31.12(a)(1)(B)",
     "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1686,7 +1692,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(c)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1735,7 +1741,7 @@
     "code": "31.12(a)(1)(B)",
     "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1758,7 +1764,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(b)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1807,7 +1813,7 @@
     "code": "31.12(a)(1)(B)",
     "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1830,7 +1836,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1879,7 +1885,7 @@
     "code": "31.12(a)(1)(B)",
     "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1902,7 +1908,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -1951,7 +1957,7 @@
     "code": "31.12(a)(1)(B)",
     "citation": "Tex. Penal Code §31.12(a)(1)(B); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly made or maintained a physical, electrical, electronic or inductive connection to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -1969,6 +1975,12 @@
         "code": "PE",
         "section": "12.21",
         "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2017,7 +2029,7 @@
     "code": "31.12(a)(2)(A)",
     "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2040,7 +2052,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(c)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2089,7 +2101,7 @@
     "code": "31.12(a)(2)(A)",
     "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2112,7 +2124,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(b)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2161,7 +2173,7 @@
     "code": "31.12(a)(2)(A)",
     "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2184,7 +2196,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2233,7 +2245,7 @@
     "code": "31.12(a)(2)(A)",
     "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2256,7 +2268,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2305,7 +2317,7 @@
     "code": "31.12(a)(2)(A)",
     "citation": "Tex. Penal Code §31.12(a)(2)(A); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a cable, wire, other system component or media attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2323,6 +2335,12 @@
         "code": "PE",
         "section": "12.21",
         "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2371,7 +2389,7 @@
     "code": "31.12(a)(2)(B)",
     "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2394,7 +2412,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(c)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2443,7 +2461,7 @@
     "code": "31.12(a)(2)(B)",
     "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2466,7 +2484,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(b)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2515,7 +2533,7 @@
     "code": "31.12(a)(2)(B)",
     "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2538,7 +2556,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2587,7 +2605,7 @@
     "code": "31.12(a)(2)(B)",
     "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2610,7 +2628,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2659,7 +2677,7 @@
     "code": "31.12(a)(2)(B)",
     "citation": "Tex. Penal Code §31.12(a)(2)(B); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly attached a device, caused one to be attached or maintained an attachment to a television, videotape recorder or other receiver attached to the system. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2677,6 +2695,12 @@
         "code": "PE",
         "section": "12.21",
         "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2725,7 +2749,7 @@
     "code": "31.12(a)(3)",
     "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2748,7 +2772,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(c)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2797,7 +2821,7 @@
     "code": "31.12(a)(3)",
     "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2820,7 +2844,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(b)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2869,7 +2893,7 @@
     "code": "31.12(a)(3)",
     "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2892,7 +2916,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -2941,7 +2965,7 @@
     "code": "31.12(a)(3)",
     "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -2964,7 +2988,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3013,7 +3037,7 @@
     "code": "31.12(a)(3)",
     "citation": "Tex. Penal Code §31.12(a)(3); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to a device installed by the provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3031,6 +3055,12 @@
         "code": "PE",
         "section": "12.21",
         "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3079,7 +3109,7 @@
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3102,7 +3132,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(c)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3151,7 +3181,7 @@
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3174,7 +3204,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(b)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3223,7 +3253,7 @@
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(1)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3246,7 +3276,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3295,7 +3325,7 @@
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3318,7 +3348,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3367,7 +3397,7 @@
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(2)",
     "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly tampered with, modified or maintained a modification to an access device. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3385,6 +3415,12 @@
         "code": "PE",
         "section": "12.21",
         "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3432,8 +3468,8 @@
     "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)",
-    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. The §12.43(c) repeat provision covers disorderly conduct and public intoxication, not this offense.",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used an access device that had been tampered with or modified, or any unauthorized access device, to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). This grade applies without a showing at trial of a prior §31.12 conviction or commission for remuneration. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class C misdemeanor: a fine of up to $500, with no jail term. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3456,7 +3492,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(c)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3504,8 +3540,8 @@
     "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(1)",
-    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. With a proven qualifying prior Class A or B misdemeanor or felony conviction, the jail option is 30 to 180 days. A fine alone remains possible.",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used an access device that had been tampered with or modified, or any unauthorized access device, to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is one previous conviction under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class B misdemeanor: up to 180 days in jail, a fine of up to $2,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3528,7 +3564,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(b)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3576,8 +3612,8 @@
     "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(1)",
-    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used an access device that had been tampered with or modified, or any unauthorized access device, to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). The trial showing is two or more previous convictions under §31.12 without the remuneration finding in §31.12(d)(2). These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3600,7 +3636,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3648,8 +3684,8 @@
     "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(2)",
-    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. With a proven qualifying prior Class A misdemeanor or felony conviction, the jail option is 90 days to one year. A fine alone remains possible.",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used an access device that had been tampered with or modified, or any unauthorized access device, to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Commission for remuneration must be shown at trial. This choice does not include the additional showing of two or more previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor: up to one year in jail, a fine of up to $4,000, or both. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3672,7 +3708,7 @@
       {
         "code": "PE",
         "section": "12.43",
-        "subdivision": "(a)",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {
@@ -3720,8 +3756,8 @@
     "officialTitle": "THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES.",
     "code": "31.12(a)(4)",
     "citation": "Tex. Penal Code §31.12(a)(4); §31.12(d)(2)",
-    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used that access device or any unauthorized access device to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
-    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail.",
+    "conduct": "Without authorization from the multichannel video or information services provider, the person allegedly intentionally or knowingly used an access device that had been tampered with or modified, or any unauthorized access device, to obtain services from a multichannel video or information services provider. The relevant device or connection must be designed at least in part to make a nonstandard signal intelligible. That signal is not intended to produce an intelligible program or service without a provider-supplied device, signal or information. Providers include licensed cable TV, video dialtone, multichannel multipoint distribution, direct broadcast satellite and other systems delivering video or information services through cable, wire, radio frequency or other media. Section 31.12(c) preserves otherwise lawful manufacture, distribution, sale or use of satellite receiving antennas. Each connection, attachment, modification or act of tampering is a separate offense under §31.12(e). Special minimums require a showing at trial of both commission for remuneration and at least two previous convictions under §31.12. These provisions apply from September 1, 1999 unless any element occurred earlier.",
+    "penalty": "Class A misdemeanor with special minimums under §31.12(d)(2). The fine is $2,000 to $4,000 and confinement is 180 days to one year in jail. Under §12.43(d), the repeat-offense rules in §31.12(d) control instead of the general misdemeanor repeat-offense rules.",
     "references": [
       {
         "code": "PE",
@@ -3739,6 +3775,12 @@
         "code": "PE",
         "section": "12.21",
         "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(d)",
         "supportRole": "penalty"
       },
       {

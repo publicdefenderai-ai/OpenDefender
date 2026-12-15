@@ -17,8 +17,8 @@ const manifest=loadTexasAuthorityManifest();
 const family=(sec:string)=>rows.filter(r=>r.references[0].section===sec);
 const docs=evidence as Record<string,(typeof evidence)['PE:31.05']>;
 
-it('replays all 558 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
-  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(558);
+it('replays all 565 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
+  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(565);
   const bound=new Set<string>();
   for(const row of rows){
     const charge=getChargeById(row.id)!;
@@ -50,8 +50,8 @@ it('preserves all 1359 prior manifest records, ninety holds and exact seed total
   expect(manifest.catalogRecords).toHaveLength(1408);
   expect(seed.selectableChargeIds).toHaveLength(1318);
   expect(seed.sources).toHaveLength(554);
-  expect(seed.snapshots).toHaveLength(17698);
-  expect(seed.links).toHaveLength(17698);
+  expect(seed.snapshots).toHaveLength(17705);
+  expect(seed.links).toHaveLength(17705);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 
@@ -137,10 +137,13 @@ it('checks each system or receiver alternative against all five grading paths',(
     const group=variants.slice(5*i,5*i+5);
     for(const [j,r] of group.entries()){
       expect(r.code).toBe('31.12(a)'+sub);
-      expect(r.conduct).toContain(['connection to a cable','connection to a television','attachment to a cable','attachment to a television','installed by the provider','modification to an access','used that access device'][i]);
+      expect(r.conduct).toContain(['connection to a cable','connection to a television','attachment to a cable','attachment to a television','installed by the provider','modification to an access','used an access device that had been tampered with or modified, or any unauthorized access device,'][i]);
       expect(r.references[1].subdivision.split(',')[0]).toBe(['(d)','(d)(1)','(d)(1)','(d)(2)','(d)(2)'][j]);
       expect(r.penalty.startsWith('Class '+'CBAAA'[j])).toBe(true);
       expect(r.penalty.includes('$2,000 to $4,000')).toBe(j===4);
+      expect(r.references.filter(v=>v.section==='12.43').map(v=>v.subdivision)).toEqual(['(d)']);
+      expect(r.penalty).toContain('Under §12.43(d), the repeat-offense rules in §31.12(d) control');
+      expect(r.penalty).not.toMatch(/30 to 180|90 days|qualifying prior/);
       if(j===4){
         expect(r.penalty).toContain('180 days to one year');
         expect(r.penalty).not.toContain('fine alone');
@@ -160,5 +163,7 @@ it('keeps remuneration and the comptroller language specific to the right sectio
     expect(r.conduct).toContain('intent to aid a §31.12 offense');
     expect(r.references.some(v=>v.section==='31.12')).toBe(true);
     expect(r.penalty.startsWith('Class A')).toBe(true);
+    expect(r.references.find(v=>v.section==='12.43')?.subdivision).toBe('(a)');
+    expect(r.penalty).toContain('90 days to one year');
   }
 });

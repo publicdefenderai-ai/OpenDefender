@@ -51,8 +51,8 @@ it('preserves all 1288 prior manifest records, ninety holds and exact seed total
   expect(manifest.catalogRecords).toHaveLength(1408);
   expect(seed.selectableChargeIds).toHaveLength(1318);
   expect(seed.sources).toHaveLength(554);
-  expect(seed.snapshots).toHaveLength(17698);
-  expect(seed.links).toHaveLength(17698);
+  expect(seed.snapshots).toHaveLength(17705);
+  expect(seed.links).toHaveLength(17705);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 

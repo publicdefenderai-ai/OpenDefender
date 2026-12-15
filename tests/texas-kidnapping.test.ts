@@ -35,7 +35,7 @@ it('preserves all 1189 base records and independently checks catalog, source, bi
  expect(expanded.catalogRecords.slice(1189,1198).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
  const seed=buildTexasSourceDatabaseSeed(manifest);
  expect(manifest.catalogRecords).toHaveLength(1408);expect(seed.selectableChargeIds).toHaveLength(1318);
- expect(seed.sources).toHaveLength(554);expect(seed.links).toHaveLength(17698);expect(seed.snapshots).toHaveLength(17698);
+ expect(seed.sources).toHaveLength(554);expect(seed.links).toHaveLength(17705);expect(seed.snapshots).toHaveLength(17705);
  expect(manifest.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('covers all six aggravated purposes plus weapon use and separates injury from sexual intent',()=>{
