@@ -1,5 +1,6 @@
 import {describe,it,expect} from 'vitest';import fs from 'node:fs';import {createHash} from 'node:crypto';
 import {build,validate,instructions} from '../scripts/data-review/new-york-property-remaining-instructions/review.mjs';
+import {firstPublication} from '../scripts/data-review/new-york-readiness/first-publication.mjs';
 import {loadResearch} from '../scripts/data-review/new-york-readiness/review.mjs';
 const hash=(s:string)=>createHash('sha256').update(s).digest('hex');
 const path='scripts/data-review/new-york-property-remaining-instructions/';
@@ -38,4 +39,47 @@ describe('Remaining bounded NY property instruction scopes',()=>{
   for(const mutate of [(p:any)=>p.holds=[],(p:any)=>p.records[3].incorporatedExcerptIds.push('unresolved-gloss'),(p:any)=>p.records[0].subdivision='(1)',(p:any)=>p.records[2].content.en.text='Any sign is enough.',(p:any)=>p.records[0].dependencies[0].retrievedAt='2026-12-01']){const p=structuredClone(packet);mutate(p);expect(()=>validate(p)).toThrow();}
  });
  it('does not count new offenses or clear publication readiness',async()=>{const {inventory}=await loadResearch();expect(inventory.packets.some((p:any)=>p.name==='new-york-property-remaining-instructions')).toBe(false);expect(inventory.counts.publicationReady).toBe(0);expect(packet.status).toBe('candidate_instructions_no_publication_or_activation');});
+});
+
+import {compareRailroad} from '../scripts/data-review/new-york-property-remaining-instructions/railroad.mjs';
+
+describe('Railroad amendment under L. 2011 ch. 176',()=>{
+ const file=JSON.parse(fs.readFileSync(path+'railroad.json','utf8'));
+ const row=packet.records[3];
+ it('binds only (g) to the last print and computes the date from the signed row',()=>{
+   expect(packet.records.filter((r:any)=>r.chronology)).toEqual([row]);
+   expect(row.chronology).toMatchObject({scope:'140.10(g)',bill:'S3451B',signedDate:'2011-07-20',
+     effectiveDate:'2012-01-16',clearsHold:false,publicationReady:false});
+   expect(row.chronology.amendment.deleted).toContain('by the city or county');
+   expect(row.incorporatedExcerptIds).toEqual(['zone']);
+   expect(packet.holds[0].excerptId).toBe('unresolved-gloss');
+ });
+ it('rejects mismatched signing, print, commencement and subdivision independently of file hashes',()=>{
+   const replay=(v:any,s=row.statutoryEvidence)=>compareRailroad(v,s);
+   expect(replay(file)).toEqual(row.chronology);
+   const block=structuredClone(file);
+   block.bill.selectedBlockHtml=block.bill.selectedBlockHtml.replace('railroad','changed');
+   expect(()=>replay(block)).toThrow('Senate block');
+   for(const [key,value] of [['bill','S3451A'],['signedDate','2011-07-21'],['signatureRowHtml','signed chap.175']]){
+     expect(()=>replay({...file,bill:{...file.bill,[key]:value}})).toThrow('signing or version');
+   }
+   for(const [i,word] of [[0,'county'],[1,'eightieth']] as const){
+     const copy=structuredClone(file);
+     copy.print.pages[i]=copy.print.pages[i].replace(word,'changed');
+     expect(()=>replay(copy)).toThrow('print and bill');
+   }
+   expect(()=>replay(file,packet.records[2].statutoryEvidence)).toThrow('current text');
+ });
+});
+
+it('pins the same railroad evidence in the full inventory and first publication', async()=>{
+ const research=await loadResearch();
+ const limited=await firstPublication(research);
+ const full=research.inventory.qualificationProfiles.find((p:any)=>p.name==='new-york-property-remaining-instructions');
+ for(const bundle of [full.artifacts, limited.inventory.firstPublicationPrerequisites.artifacts]){
+   for(const file of ['railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']){
+     const item=bundle.find((a:any)=>a.path===path+file);
+     expect(item?.sha256,file).toBe(createHash('sha256').update(fs.readFileSync(path+file)).digest('hex'));
+   }
+ }
 });

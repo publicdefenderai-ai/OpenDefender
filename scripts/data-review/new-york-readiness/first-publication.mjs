@@ -11,7 +11,7 @@ const artifactSpecs=[
  ['new-york-informational-copy','candidate-copy.json',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
  ['new-york-misdemeanor-chronology','candidate-chronology.json',['enactments.json']],
  ['new-york-mischief-trespass-instructions','candidate-instructions.json',['instruction-excerpts.json']],
- ['new-york-property-remaining-instructions','candidate-instructions.json',['instruction-excerpts.json']],
+ ['new-york-property-remaining-instructions','candidate-instructions.json',['railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']],
  ['new-york-school-camp-instructions','candidate-instructions.json',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
 ];
 async function replayArtifacts(){
