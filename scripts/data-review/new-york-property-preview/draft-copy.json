@@ -1,0 +1,202 @@
+{
+  "title:155.25": {
+    "en": "Petit larceny",
+    "es": "Hurto menor",
+    "zh": "小额盗窃罪"
+  },
+  "title:165.40": {
+    "en": "Criminal possession of stolen property in the fifth degree",
+    "es": "Posesión delictiva de bienes robados en quinto grado",
+    "zh": "五级非法持有赃物罪"
+  },
+  "title:145.00": {
+    "en": "Criminal mischief in the fourth degree",
+    "es": "Daños delictivos en cuarto grado",
+    "zh": "四级刑事毁损罪"
+  },
+  "title:140.10": {
+    "en": "Criminal trespass in the third degree",
+    "es": "Entrada o permanencia ilícita en tercer grado",
+    "zh": "三级非法进入或逗留罪"
+  },
+  "conduct:155.25": {
+    "en": "This charge involves stealing property. Under §155.05, the person must wrongfully take, obtain or keep property from an owner, intending to deprive someone of it or appropriate it for themselves or a third person. Section 155.25 itself does not require a value of $1,000 or less. Higher degrees have separate requirements.",
+    "es": "Este cargo se refiere al hurto de bienes. Según el §155.05, la persona debe tomar, obtener o retener indebidamente bienes de su propietario con intención de privar a alguien de ellos o apropiárselos para sí o para un tercero. El §155.25 en sí no exige que el valor sea de $1,000 o menos. Los grados superiores tienen requisitos propios.",
+    "zh": "这项指控涉及盗窃财物。根据第155.05条，当事人须以不正当方式从所有人处拿走、取得或扣留财物，意图剥夺他人对财物的权利，或将其据为己有或归第三人所有。第155.25条本身并未规定财物价值必须为1,000美元或以下。更高级别的罪名另有条件。"
+  },
+  "conduct:165.40": {
+    "en": "The person must knowingly possess stolen property and intend either to benefit themselves or someone other than an owner, or to hinder an owner’s recovery of the property. Section 165.40 itself does not require a value of $1,000 or less. Higher degrees and statutory presumptions have separate requirements.",
+    "es": "La persona debe poseer bienes a sabiendas de que son robados y tener la intención de beneficiarse o beneficiar a alguien que no sea propietario, o de dificultar que un propietario los recupere. El §165.40 en sí no exige un valor de $1,000 o menos. Los grados superiores y las presunciones legales tienen requisitos propios.",
+    "zh": "当事人须明知自己持有的是赃物，并且意图使自己或所有人以外的人获益，或者阻碍所有人追回财物。第165.40条本身并未规定财物价值必须为1,000美元或以下。更高级别的罪名和法定推定另有适用条件。"
+  },
+  "conduct:145.00": {
+    "en": "The person must have no right to act and no reasonable grounds to believe they have that right. Section 145.00 covers four alternatives. They involve intentional damage to someone else’s property, intentional participation in destroying a legally defined abandoned building, reckless damage exceeding $250 to someone else’s property, or intentionally disabling or removing communication equipment to prevent a request for emergency help while it is being attempted or made. Ownership of the equipment is no defense under (4).",
+    "es": "La persona debe carecer del derecho a actuar y de motivos razonables para creer que lo tiene. El §145.00 contempla cuatro alternativas. Abarcan dañar intencionalmente bienes ajenos, participar intencionalmente en la destrucción de un edificio abandonado según la definición legal, causar por imprudencia temeraria daños superiores a $250 en bienes ajenos, o inutilizar o retirar intencionalmente un equipo de comunicación para impedir una solicitud de ayuda de emergencia mientras se intenta hacer o se hace. Tener un interés de propiedad en el equipo no es una defensa según el inciso (4).",
+    "zh": "当事人既无权这样做，也没有合理理由相信自己有此权利。第145.00条规定四种情形，分别涉及故意损坏他人财物、故意参与毁坏符合法定废弃标准的建筑物、因鲁莽行为造成他人财物损失超过250美元，或为阻止他人求助，在他人正尝试或正在请求紧急援助时故意使通信设备失效或将其移走。根据第(4)款，对该设备享有所有权权益不能作为抗辩理由。"
+  },
+  "conduct:140.10": {
+    "en": "This charge requires knowingly entering or remaining in a building or on real property without permission or legal authority. One of the conditions in §140.10(a) to (g) must also apply. These concern an enclosure, a school or camp, public housing, or a designated railroad zone with conspicuous no-trespass signs. A general warning or ban alone is insufficient.",
+    "es": "Este cargo requiere que una persona entre o permanezca en un edificio o terreno a sabiendas de que carece de permiso o autorización legal. También debe cumplirse alguna de las condiciones del §140.10(a) al (g), relativas a un cerramiento, una escuela o campamento, viviendas públicas o una zona ferroviaria designada con avisos visibles de entrada prohibida. Una advertencia o prohibición general por sí sola no basta.",
+    "zh": "这项指控要求当事人明知没有许可或法律授权，却进入建筑物或不动产范围，或在其中逗留。还须符合第140.10条(a)至(g)项中的一种情形，涉及围栏等封闭设施、学校或营地、公共住房，或划定并设有醒目禁止进入标志的铁路区域。仅有一般警告或禁令并不足够。"
+  },
+  "penalty:A": {
+    "en": "For an individual, this Class A misdemeanor carries up to 364 days in jail, a fine up to $1,000, or both.",
+    "es": "Para una persona física, este delito menor de clase A puede conllevar hasta 364 días de cárcel, una multa de hasta $1,000 o ambas penas.",
+    "zh": "对个人而言，这项A类轻罪可判处最长364天监禁、最高1,000美元罚款，或两者并处。"
+  },
+  "penalty:B": {
+    "en": "For an individual, this Class B misdemeanor carries up to three months in jail, a fine up to $500, or both.",
+    "es": "Para una persona física, este delito menor de clase B puede conllevar hasta tres meses de cárcel, una multa de hasta $500 o ambas penas.",
+    "zh": "对个人而言，这项B类轻罪可判处最长三个月监禁、最高500美元罚款，或两者并处。"
+  },
+  "penalty:gain": {
+    "en": "If the person gained money or property from the offense, the court may instead set the fine at up to twice the gain under §80.05(5), subject to §80.00(2) and (3). These fine limits exclude restitution, fees and other consequences that depend on the case.",
+    "es": "Si la persona obtuvo dinero o bienes por el delito, el tribunal puede fijar en su lugar una multa de hasta el doble de la ganancia según el §80.05(5), con sujeción al §80.00(2) y (3). Estos límites no incluyen restitución, tasas ni otras consecuencias que dependen del caso.",
+    "zh": "如果当事人因该行为获得金钱或财物，法院可依据第80.05(5)条改按所得金额判处罚款，最高为所得的两倍，并受第80.00条第(2)和(3)款的规定约束。罚款上限不包括赔偿、相关费用或其他因案而异的后果。"
+  },
+  "chronology:class-a-maximum": {
+    "en": "Under §70.15(1), a fixed jail term for a Class A misdemeanor cannot exceed 364 days. Jail is not mandatory under this provision.",
+    "es": "Según el §70.15(1), una pena de cárcel de duración fija por un delito menor de clase A no puede superar los 364 días. Esta disposición no exige una pena de cárcel.",
+    "zh": "根据第70.15(1)条，A类轻罪的定期监禁不得超过364天。该条款并未规定必须判处监禁。"
+  },
+  "chronology:class-b-maximum": {
+    "en": "Under §70.15(2), the maximum fixed jail term for this Class B misdemeanor is three months. The 2019 change for Class A misdemeanors did not replace this limit.",
+    "es": "Según el §70.15(2), la pena máxima de cárcel de duración fija por este delito menor de clase B es de tres meses. La reforma de 2019 para la clase A no sustituyó este límite.",
+    "zh": "根据第70.15(2)条，这项B类轻罪的定期监禁最长为三个月。2019年针对A类轻罪的修法没有改变这一上限。"
+  },
+  "chronology:ameliorative-application": {
+    "en": "Section 70.15(1-a)(a) and (b) treats references to one year or 365 days for a fixed misdemeanor jail term or its maximum as 364 days. The change is not limited to conduct after April 12, 2019. It covers offenses and sentences before, on or after that date.",
+    "es": "El §70.15(1-a)(a) y (b) establece que las referencias a un año o 365 días para una pena fija de cárcel por un delito menor o para su máximo se entienden como 364 días. El cambio abarca tanto delitos como sentencias anteriores al 12 de abril de 2019, de ese día o posteriores.",
+    "zh": "根据第70.15(1-a)(a)和(b)条，轻罪定期监禁刑期或其上限中所说的一年或365天按364天计算。无论行为发生或判刑是在2019年4月12日之前、当天还是之后，该规则均适用。"
+  },
+  "chronology:prior-one-year-sentence": {
+    "en": "Under §70.15(1-a)(c), a fixed one-year or 365-day misdemeanor jail sentence imposed before April 12, 2019 became 364 days automatically. The person is entitled to a certificate of conviction showing that term. The conviction itself remains in place.",
+    "es": "Según el §70.15(1-a)(c), una pena fija de cárcel de un año o 365 días por un delito menor impuesta antes del 12 de abril de 2019 pasó automáticamente a 364 días. La persona tiene derecho a un certificado de condena que refleje ese plazo. La condena en sí sigue vigente.",
+    "zh": "根据第70.15(1-a)(c)条，在2019年4月12日之前因轻罪被判处一年或365天定期监禁的，刑期自动改为364天。当事人有权取得载明该刑期的定罪证明。刑期变更本身并不撤销定罪。"
+  },
+  "chronology:other-prior-sentence": {
+    "en": "For other misdemeanor sentences imposed before April 12, 2019, §70.15(1-a)(d) allows the defendant to seek resentencing by a CPL §440.20 motion showing that the judgment and sentence under the law then in effect are likely to have collateral consequences. The court may set the sentence aside for resentencing. This change is not automatic.",
+    "es": "Para otras penas por delitos menores impuestas antes del 12 de abril de 2019, el §70.15(1-a)(d) permite solicitar una nueva sentencia mediante una moción conforme al §440.20 de la CPL. La persona condenada debe demostrar que es probable que el fallo y la pena, conforme a la ley vigente en ese momento, tengan consecuencias colaterales. El tribunal puede dejar sin efecto la pena para dictar otra. El cambio no es automático.",
+    "zh": "对于2019年4月12日之前判处的其他轻罪刑罚，第70.15(1-a)(d)条允许被告依据《刑事诉讼法》第440.20条提出动议，说明依当时法律作出的判决和量刑很可能产生附带后果。法院可以撤销原判刑罚以便重新量刑。此项变更并非自动生效。"
+  },
+  "chronology:further-relief": {
+    "en": "Under §70.15(1-a)(e), automatic resentencing preserves the option to seek further relief under CPL §440.10(1)(j) and other available remedies. Relief is not guaranteed. Eligibility and federal immigration effects require separate review.",
+    "es": "De acuerdo con el §70.15(1-a)(e), la modificación automática de la pena conserva la posibilidad de solicitar otras medidas conforme al §440.10(1)(j) de la CPL y los demás recursos disponibles. No se garantiza su concesión. Los requisitos y los efectos migratorios federales requieren un análisis aparte.",
+    "zh": "根据第70.15(1-a)(e)条，刑期自动变更后，仍可依据《刑事诉讼法》第440.10(1)(j)条申请进一步救济并寻求其他可用的救济。申请不保证获准。适用条件和联邦移民方面的影响需要另行审查。"
+  },
+  "ownership:(1)": {
+    "en": "Under §145.13, another person’s ownership interest can count even if the person accused also owns a share. Section 145.00(1) still requires intentional damage, absence of a right to act and no reasonable grounds to believe that right exists.",
+    "es": "Según el §145.13, el interés de propiedad de otra persona puede contar para determinar si el bien es ajeno, aunque la persona acusada sea copropietaria. El §145.00(1) también exige daño intencional, falta del derecho a actuar y falta de motivos razonables para creer que se tiene ese derecho.",
+    "zh": "根据第145.13条，即使被告也持有产权，只要他人有所有权权益，该财物仍可属于他人财物。第145.00(1)条还要求故意造成损坏，行为人无权这样做，也没有合理理由相信自己有此权利。"
+  },
+  "ownership:(2)": {
+    "en": "Section 145.00(2) concerns participation in destroying a building legally classified as abandoned. The definition in §145.13 does not add a separate requirement that someone else own the building. The legal requirements for certification of abandonment still apply.",
+    "es": "El §145.00(2) se refiere a participar en la destrucción de un edificio legalmente clasificado como abandonado. La definición del §145.13 no añade el requisito de que el edificio pertenezca a otra persona. Siguen vigentes los requisitos legales de certificación del abandono.",
+    "zh": "第145.00(2)条涉及参与毁坏依法认定为废弃的建筑物。第145.13条的定义没有额外要求该建筑物须归他人所有。认定建筑物废弃的法定证明要求仍然适用。"
+  },
+  "ownership:(3)": {
+    "en": "Under §145.13, someone else can have an ownership interest even if the person accused also owns a share. Section 145.00(3) still requires reckless damage exceeding $250, no right to act and no reasonable grounds to believe that right exists.",
+    "es": "Según el §145.13, otra persona puede tener un interés de propiedad aunque la persona acusada sea copropietaria. El §145.00(3) también exige daños superiores a $250 por imprudencia temeraria, falta del derecho a actuar y falta de motivos razonables para creer que se tiene ese derecho.",
+    "zh": "根据第145.13条，即使被告也持有产权，他人仍可拥有该财物的所有权权益。第145.00(3)条还要求因鲁莽行为造成的损失超过250美元，行为人无权这样做，也没有合理理由相信自己有此权利。"
+  },
+  "ownership:(4)": {
+    "en": "Under §145.00(4), an ownership interest in the communication equipment is no defense. The person must intentionally disable or remove it to prevent someone from requesting emergency help while that person is trying to request or is requesting that help.",
+    "es": "Según el §145.00(4), tener un interés de propiedad en el equipo de comunicación no es una defensa. La persona debe inutilizarlo o retirarlo intencionalmente para impedir que alguien pida ayuda de emergencia mientras intenta solicitarla o la está solicitando.",
+    "zh": "根据第145.00(4)条，对通信设备享有所有权权益不能作为抗辩理由。当事人须在他人正尝试或正在请求紧急援助时，为阻止对方求助而故意使设备失效或将其移走。"
+  },
+  "branch:(g)": {
+    "en": "Section 140.10(g) covers a railroad or rapid-transit railroad right-of-way or yard designated and conspicuously posted as a no-trespass railroad zone. The person must knowingly enter or remain without permission or legal authority. Being near the tracks alone does not establish the location or posting requirements.",
+    "es": "El §140.10(g) abarca la franja de vía o el patio de un ferrocarril o tren de tránsito rápido, designado y señalizado de forma visible como zona ferroviaria de acceso prohibido. Se requiere entrar o permanecer allí a sabiendas de que no se tiene permiso ni autorización legal. La mera cercanía a las vías no demuestra que el lugar o la señalización cumplan esos requisitos.",
+    "zh": "第140.10(g)条涉及铁路或快速轨道交通的路权用地或车场，须被划定并醒目标示为禁止进入的铁路区域。当事人须明知没有许可或法律授权却进入或逗留。仅靠近轨道并不能证明符合地点和标示要求。"
+  },
+  "branch:school-posted": {
+    "en": "Section 140.10(b) covers a building used as an elementary or secondary school. The person must enter or remain knowing they lack permission or legal authority and are violating conspicuously posted rules governing entry and use. A general warning or presence alone is insufficient.",
+    "es": "El §140.10(b) abarca un edificio utilizado como escuela primaria o secundaria. La persona debe entrar o permanecer a sabiendas de que carece de permiso o autorización legal y de que incumple normas de entrada y uso expuestas de forma visible. Una advertencia general o la mera presencia no bastan.",
+    "zh": "第140.10(b)条适用于用作小学或中学的建筑物。当事人须明知自己没有许可或法律授权，也明知违反了醒目张贴的出入和使用规定，却仍然进入或逗留。仅有一般警告或仅仅在场并不足够。"
+  },
+  "branch:school-city-request": {
+    "en": "Section 140.10(c) covers an elementary or secondary school building or property inside a city with more than one million residents. A principal, custodian or other person in charge must personally communicate a request to leave. The person entering or remaining must know they lack permission or legal authority and are going against that request. Posted rules alone are insufficient.",
+    "es": "El §140.10(c) abarca edificios o terrenos de escuelas primarias o secundarias dentro de una ciudad de más de un millón de habitantes. El director, el conserje u otra persona a cargo debe comunicar personalmente la petición de retirarse. Quien entra o permanece debe saber que carece de permiso o autorización legal y que incumple esa petición. Los avisos por sí solos no bastan.",
+    "zh": "第140.10(c)条适用于人口超过一百万的城市内用作小学或中学的建筑物或土地。校长、校舍管理员或其他负责人须亲自传达离开的要求。进入或逗留的人须明知自己没有许可或法律授权，也明知违反了该要求。仅有张贴的规定并不足够。"
+  },
+  "branch:school-outside-city-request": {
+    "en": "Section 140.10(d) covers an elementary or secondary school building or property outside a city with more than one million residents. A principal, custodian, school board member, trustee or other person in charge must personally communicate a request to leave. The person entering or remaining must know they lack permission or legal authority and are going against that request.",
+    "es": "El §140.10(d) abarca edificios o terrenos de escuelas primarias o secundarias situados fuera de las ciudades de más de un millón de habitantes. El director, el conserje, un miembro de la junta escolar, un síndico escolar u otra persona a cargo debe comunicar personalmente la petición de retirarse. Quien entra o permanece debe saber que carece de permiso o autorización legal y que incumple esa petición.",
+    "zh": "第140.10(d)条适用于人口超过一百万的城市以外用作小学或中学的建筑物或土地。校长、校舍管理员、学区教育委员会成员、学校理事或其他负责人须亲自传达离开的要求。进入或逗留的人须明知自己没有许可或法律授权，也明知违反了该要求。"
+  },
+  "branch:overnight-camp-posted": {
+    "en": "Section 140.10(b) requires a building used as a children’s overnight camp, knowing unlawful entry or remaining, and violation of conspicuously posted entry and use rules. Under Public Health Law §1392(1), the camp provides for overnight stays and supervised organized activities for people under 18. The commissioner can make regulatory exceptions. The definition of camp property does not remove the building requirement. Whether a particular camp qualifies remains unresolved.",
+    "es": "El §140.10(b) exige un edificio usado como campamento infantil con alojamiento nocturno, entrar o permanecer allí a sabiendas de que no se tiene autorización y vulnerar las normas de entrada y uso expuestas de forma visible. Según el §1392(1) de la Ley de Salud Pública, el campamento prevé alojamiento nocturno y actividades organizadas bajo supervisión para menores de 18 años. El comisionado puede establecer excepciones por reglamento. La definición del predio no elimina el requisito de que haya un edificio. Queda por determinar si un campamento concreto cumple los requisitos.",
+    "zh": "第140.10(b)条要求建筑物用作儿童过夜营地，当事人明知无权进入或逗留却仍这样做，并违反了醒目张贴的出入和使用规定。根据《公共卫生法》第1392(1)条，这种营地为未满18岁的人提供有组织且受监督的活动，并安排过夜住宿。卫生专员可通过规章规定例外。营地范围的定义并不取消建筑物这一要求。具体营地是否符合条件仍待确定。"
+  },
+  "branch:day-camp-posted": {
+    "en": "Section 140.10(b) requires a building used as a summer day camp, knowing unlawful entry or remaining, and violation of conspicuously posted entry and use rules. Under Public Health Law §1392(2), children under 16 use the camp on a schedule between June 1 and September 15 for less than 24 hours a day, with no overnight arrangements. Supervised organized group activities must include nonpassive recreation with a significant risk of injury as defined by regulation. The commissioner may make exceptions by rule. Traveling camps have a separate definition. Whether a particular camp qualifies remains unresolved.",
+    "es": "El §140.10(b) exige un edificio usado como campamento diurno de verano, entrar o permanecer allí a sabiendas de que no se tiene autorización y vulnerar las normas de entrada y uso expuestas de forma visible. Según el §1392(2) de la Ley de Salud Pública, los menores de 16 años usan el campamento en un horario programado entre el 1 de junio y el 15 de septiembre, menos de 24 horas al día, sin alojamiento nocturno previsto. Las actividades grupales organizadas y supervisadas deben incluir actividades recreativas no pasivas con riesgo considerable de lesiones según la definición reglamentaria. El comisionado puede establecer excepciones por reglamento. Los campamentos itinerantes tienen otra definición. Queda por determinar si un campamento concreto cumple los requisitos.",
+    "zh": "第140.10(b)条要求建筑物用作暑期日间营地，当事人明知无权进入或逗留却仍这样做，并违反了醒目张贴的出入和使用规定。根据《公共卫生法》第1392(2)条，未满16岁的儿童在6月1日至9月15日期间按计划使用该营地，每天不足24小时，且不安排过夜。有组织且受监督的集体活动须包括按规章界定的有重大受伤风险的非被动性娱乐活动。卫生专员可通过规章规定例外。流动营地另有定义。具体营地是否符合条件仍待确定。"
+  },
+  "label:145.00(1)": {
+    "en": "Intentional damage",
+    "es": "Daño intencional",
+    "zh": "故意损坏"
+  },
+  "label:145.00(2)": {
+    "en": "Abandoned building",
+    "es": "Edificio abandonado",
+    "zh": "废弃建筑物"
+  },
+  "label:145.00(3)": {
+    "en": "Reckless damage",
+    "es": "Daño por imprudencia temeraria",
+    "zh": "鲁莽行为造成的损坏"
+  },
+  "label:145.00(4)": {
+    "en": "Requests for emergency help",
+    "es": "Solicitudes de ayuda de emergencia",
+    "zh": "紧急求助"
+  },
+  "label:140.10(a)": {
+    "en": "Enclosed property",
+    "es": "Propiedad cercada",
+    "zh": "设有围栏等设施的场所"
+  },
+  "label:school-posted": {
+    "en": "Posted school rules",
+    "es": "Normas escolares visibles",
+    "zh": "学校张贴的规定"
+  },
+  "label:overnight-camp-posted": {
+    "en": "Overnight camp",
+    "es": "Campamento con alojamiento nocturno",
+    "zh": "过夜营地"
+  },
+  "label:day-camp-posted": {
+    "en": "Summer day camp",
+    "es": "Campamento diurno de verano",
+    "zh": "暑期日间营地"
+  },
+  "label:school-city-request": {
+    "en": "School in a city of over one million",
+    "es": "Escuela en una ciudad de más de un millón de habitantes",
+    "zh": "人口超过一百万的城市内的学校"
+  },
+  "label:school-outside-city-request": {
+    "en": "School outside cities of over one million",
+    "es": "Escuela fuera de ciudades de más de un millón de habitantes",
+    "zh": "人口超过一百万的城市以外的学校"
+  },
+  "label:140.10(e)": {
+    "en": "Posted public housing rules",
+    "es": "Normas visibles de vivienda pública",
+    "zh": "公共住房张贴的规定"
+  },
+  "label:140.10(f)": {
+    "en": "Request to leave public housing",
+    "es": "Solicitud de salir de una vivienda pública",
+    "zh": "要求离开公共住房"
+  },
+  "label:140.10(g)": {
+    "en": "Railroad zone",
+    "es": "Zona ferroviaria",
+    "zh": "铁路区域"
+  }
+}

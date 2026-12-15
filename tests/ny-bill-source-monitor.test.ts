@@ -107,10 +107,19 @@ describe('NY Senate stable bill comparison',()=>{
   expect(bills.length).toBeGreaterThanOrEqual(22);
   for(const s of bills){expect(s.kind).toBe('ny-bill');expect(s.dependents.length).toBeGreaterThan(0);}
   const complete=bills.filter(s=>s.billBaselines.some(b=>b.textComplete));expect(complete.length).toBeGreaterThanOrEqual(15);
+  expect(complete.find(s=>s.url.endsWith('/2011/S3451'))?.billBaselines).toContainEqual(
+    expect.objectContaining({version:'S3451B',textComplete:true,signingComplete:true,markupComplete:true,complete:true,markup:[]})
+  );
   for(const s of complete)for(const b of s.billBaselines.filter(b=>b.textComplete)){
     const url=s.url.replace(/\/amendment\/(?:original|[a-z])$/i,'');
     const sample=`<html><link rel="canonical" href="${url}"><pre>${escape(b.text)}</pre><tr class="c-bill--actions-table--row"><td>${escape(b.signature??'')}</td></tr></html>`;
-    const compared=compareBillPage({...s,url,billBaselines:[b]},sample);expect(compared.comparisons.every(c=>c.matches)).toBe(true);expect(compared.status).toBe('bill_baseline_incomplete');
+    const compared=compareBillPage({...s,url,billBaselines:[b]},sample);
+    expect(compared.comparisons).toHaveLength(1);
+    expect(compared.comparisons[0].matches).toBe(true);
+    // This reconstruction keeps the text and signing row but omits any legislative markup.
+    const expected=b.markup?.length?'bill_markup_changed':b.signature&&b.markup!==null?'bill_evidence_unchanged':'bill_baseline_incomplete';
+    expect(compared.status,s.url).toBe(expected);
+    expect(compared.reviewRequired).toBe(expected!=='bill_evidence_unchanged');
   }
   expect(mergeSources([source(),source()])[0].billBaselines).toHaveLength(1);
  });

@@ -1,0 +1,1976 @@
+[
+  {
+    "id": "tx-pc-20-07-use-ordinary",
+    "name": "Stash-house operation: property use or permission, ordinary",
+    "officialTitle": "OPERATION OF STASH HOUSE.",
+    "category": "felony",
+    "code": "20.07(a)(1)",
+    "citation": "Tex. Penal Code §20.07(a)(1); (b)",
+    "conduct": "Knowingly using, or permitting another to use, property owned by the actor or under the actor’s control to commit or facilitate one of the six listed offenses. The listed predicate offenses are smuggling (§20.05), continuous smuggling (§20.06), trafficking (§20A.02), continuous trafficking (§20A.03), aggravated promotion of prostitution (§43.04), and compelling prostitution (§43.05). Their own statutory conduct requirements remain necessary; a building’s label, ordinary shelter, nationality, or immigration status alone does not establish this offense. The property can be real estate, a building, room, tent, vehicle, boat, or other property. Under §20.07(c), overlapping conduct may be prosecuted under this section, another law, or both. This does not itself decide whether cumulative convictions or sentences are permitted. This ordinary branch covers use for §20.05, §20A.02, or §43.04 when neither result enhancement in §20.07(b)(2) applies. Use for §20.06, §20A.03, or §43.05 instead falls under the higher-grade branch in (b)(1). For a harboring predicate, State v. Annunciation House (Texas Supreme Court, May 30, 2025) distinguishes knowingly thwarting detection from merely providing shelter or essentials. It allowed a civil quo warranto action to proceed; it did not find a criminal violation or resolve all factual, constitutional, or religious-freedom defenses.",
+    "penalty": "Third-degree felony: five to ten years in prison and a possible fine up to $10,000. Section 20.07(b) sets the five-year minimum; §12.34 supplies the ten-year maximum and fine ceiling. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Under §12.50(a),(b)(3),(d), a qualifying disaster declaration or emergency evacuation order covering the area at the time can increase third-degree punishment to second-degree punishment with a ten-year minimum, or second-degree punishment to first-degree punishment with a ten-year minimum. The first-degree maximum is ninety-nine years or life, and the ordinary fine ceiling remains $10,000. The fifteen-year rule in §12.50(d)’s second sentence lists §§20.05 and 20.06, not §20.07. Chapter 59 separately permits civil forfeiture of qualifying offense-use property, proceeds, property acquired with proceeds, and facilitation property under article 59.01(2)(B)(xii),(C),(D),(F). The state must prove forfeiture by a preponderance, statutory owner protections apply, and forfeiture is not automatic. A separate qualifying deadly-weapon finding under article 42A.054(b)-(d) bars ordinary judge-ordered community supervision under article 42A.053. The weapon must have been used or exhibited during the felony or immediate flight, and the defendant must have used or exhibited it or been a party who knew it would be used or exhibited. Section 1.07(a)(17) covers a firearm or something manifestly designed, made, or adapted for the purpose of inflicting death or serious bodily injury, or something capable of causing death or serious bodily injury in the manner of its use or intended use. With the qualifying finding in the judgment, §508.145(d)(1)(B),(2) generally requires actual time, without good-conduct credit, equal to half the sentence or thirty years, whichever is less, but at least two years before parole eligibility. Eligibility does not guarantee release. The finding is not assumed from a stash-house charge or from the result enhancement alone. A conviction under §20.07 alone is not among article 62.001(5)’s listed reportable convictions. A separate qualifying trafficking, prostitution, or sexual-offense conviction can have its own registration consequences; those consequences are not automatically transferred from a listed predicate to this charge. These are current-law penalties for an individual. H.B.2613 (2019), §§1,4-5, created §20.07 effective September 1, 2019 with Class A misdemeanor punishment. S.B.4, 88th Legislature, third called session (2023), §§5,12-13, changed its penalties effective February 6, 2024. Each Act preserves earlier law when any element occurred before its effective date. Earlier conduct requires the applicable earlier law, not these current felony ranges. Section 12.47 separately increases punishment to the next category when the judgment contains article 42.014’s bias-or-prejudice finding: at guilt or innocence, the factfinder must determine beyond a reasonable doubt that the defendant intentionally selected the person, or the affected property, because of bias against a listed group or peace-officer or judge status. That finding is not assumed here. Section 12.47 does not increase a first-degree felony to a higher category; interacting enhancements require their own applicable conditions.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(b), (c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a),(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.01",
+        "subdivision": "(1),(1-a),(1-b),(2),(3)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a),(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.03",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.01",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.031",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.041",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "49.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9),(17),(35),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(3),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C),(D),(F)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "455.001",
+        "subdivision": "(5),(8),(11)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-07-use-continuous-or-compelling",
+    "name": "Stash-house operation: property use for continuous conduct or compelling prostitution",
+    "officialTitle": "OPERATION OF STASH HOUSE.",
+    "category": "felony",
+    "code": "20.07(a)(1)",
+    "citation": "Tex. Penal Code §20.07(a)(1); (b)(1)",
+    "conduct": "Knowingly using, or permitting another to use, property owned by the actor or under the actor’s control to commit or facilitate one of the six listed offenses. The listed predicate offenses are smuggling (§20.05), continuous smuggling (§20.06), trafficking (§20A.02), continuous trafficking (§20A.03), aggravated promotion of prostitution (§43.04), and compelling prostitution (§43.05). Their own statutory conduct requirements remain necessary; a building’s label, ordinary shelter, nationality, or immigration status alone does not establish this offense. The property can be real estate, a building, room, tent, vehicle, boat, or other property. Under §20.07(c), overlapping conduct may be prosecuted under this section, another law, or both. This does not itself decide whether cumulative convictions or sentences are permitted. The property is used to commit or facilitate continuous smuggling (§20.06), continuous trafficking (§20A.03), or compelling prostitution (§43.05). This higher grade applies to the use-or-permission route in (a)(1), not automatically to the rental route in (a)(2). For a harboring predicate, State v. Annunciation House (Texas Supreme Court, May 30, 2025) distinguishes knowingly thwarting detection from merely providing shelter or essentials. It allowed a civil quo warranto action to proceed; it did not find a criminal violation or resolve all factual, constitutional, or religious-freedom defenses.",
+    "penalty": "Second-degree felony: five to twenty years in prison and a possible fine up to $10,000. Section 20.07(b) sets the five-year minimum; §12.33 supplies the twenty-year maximum and fine ceiling. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Under §12.50(a),(b)(3),(d), a qualifying disaster declaration or emergency evacuation order covering the area at the time can increase third-degree punishment to second-degree punishment with a ten-year minimum, or second-degree punishment to first-degree punishment with a ten-year minimum. The first-degree maximum is ninety-nine years or life, and the ordinary fine ceiling remains $10,000. The fifteen-year rule in §12.50(d)’s second sentence lists §§20.05 and 20.06, not §20.07. Chapter 59 separately permits civil forfeiture of qualifying offense-use property, proceeds, property acquired with proceeds, and facilitation property under article 59.01(2)(B)(xii),(C),(D),(F). The state must prove forfeiture by a preponderance, statutory owner protections apply, and forfeiture is not automatic. A separate qualifying deadly-weapon finding under article 42A.054(b)-(d) bars ordinary judge-ordered community supervision under article 42A.053. The weapon must have been used or exhibited during the felony or immediate flight, and the defendant must have used or exhibited it or been a party who knew it would be used or exhibited. Section 1.07(a)(17) covers a firearm or something manifestly designed, made, or adapted for the purpose of inflicting death or serious bodily injury, or something capable of causing death or serious bodily injury in the manner of its use or intended use. With the qualifying finding in the judgment, §508.145(d)(1)(B),(2) generally requires actual time, without good-conduct credit, equal to half the sentence or thirty years, whichever is less, but at least two years before parole eligibility. Eligibility does not guarantee release. The finding is not assumed from a stash-house charge or from the result enhancement alone. A conviction under §20.07 alone is not among article 62.001(5)’s listed reportable convictions. A separate qualifying trafficking, prostitution, or sexual-offense conviction can have its own registration consequences; those consequences are not automatically transferred from a listed predicate to this charge. These are current-law penalties for an individual. H.B.2613 (2019), §§1,4-5, created §20.07 effective September 1, 2019 with Class A misdemeanor punishment. S.B.4, 88th Legislature, third called session (2023), §§5,12-13, changed its penalties effective February 6, 2024. Each Act preserves earlier law when any element occurred before its effective date. Earlier conduct requires the applicable earlier law, not these current felony ranges. Section 12.47 separately increases punishment to the next category when the judgment contains article 42.014’s bias-or-prejudice finding: at guilt or innocence, the factfinder must determine beyond a reasonable doubt that the defendant intentionally selected the person, or the affected property, because of bias against a listed group or peace-officer or judge status. That finding is not assumed here. Section 12.47 does not increase a first-degree felony to a higher category; interacting enhancements require their own applicable conditions.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(b)(1), (c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a),(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.01",
+        "subdivision": "(1),(1-a),(1-b),(2),(3)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a),(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.03",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.01",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.031",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.041",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "49.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9),(17),(35),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(3),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C),(D),(F)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "455.001",
+        "subdivision": "(5),(8),(11)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-07-use-sexual-assault",
+    "name": "Stash-house operation: property use or permission resulting in sexual assault",
+    "officialTitle": "OPERATION OF STASH HOUSE.",
+    "category": "felony",
+    "code": "20.07(a)(1)",
+    "citation": "Tex. Penal Code §20.07(a)(1); (b)(2)(A)",
+    "conduct": "Knowingly using, or permitting another to use, property owned by the actor or under the actor’s control to commit or facilitate one of the six listed offenses. The listed predicate offenses are smuggling (§20.05), continuous smuggling (§20.06), trafficking (§20A.02), continuous trafficking (§20A.03), aggravated promotion of prostitution (§43.04), and compelling prostitution (§43.05). Their own statutory conduct requirements remain necessary; a building’s label, ordinary shelter, nationality, or immigration status alone does not establish this offense. The property can be real estate, a building, room, tent, vehicle, boat, or other property. Under §20.07(c), overlapping conduct may be prosecuted under this section, another law, or both. This does not itself decide whether cumulative convictions or sentences are permitted. As a direct result of this offense, an individual becomes a victim of sexual assault as defined by §22.011 or aggravated sexual assault as defined by §22.021. The direct-result requirement applies to the stash-house offense. For a harboring predicate, State v. Annunciation House (Texas Supreme Court, May 30, 2025) distinguishes knowingly thwarting detection from merely providing shelter or essentials. It allowed a civil quo warranto action to proceed; it did not find a criminal violation or resolve all factual, constitutional, or religious-freedom defenses.",
+    "penalty": "Second-degree felony: five to twenty years in prison and a possible fine up to $10,000. Section 20.07(b) sets the five-year minimum; §12.33 supplies the twenty-year maximum and fine ceiling. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Under §12.50(a),(b)(3),(d), a qualifying disaster declaration or emergency evacuation order covering the area at the time can increase third-degree punishment to second-degree punishment with a ten-year minimum, or second-degree punishment to first-degree punishment with a ten-year minimum. The first-degree maximum is ninety-nine years or life, and the ordinary fine ceiling remains $10,000. The fifteen-year rule in §12.50(d)’s second sentence lists §§20.05 and 20.06, not §20.07. Chapter 59 separately permits civil forfeiture of qualifying offense-use property, proceeds, property acquired with proceeds, and facilitation property under article 59.01(2)(B)(xii),(C),(D),(F). The state must prove forfeiture by a preponderance, statutory owner protections apply, and forfeiture is not automatic. A separate qualifying deadly-weapon finding under article 42A.054(b)-(d) bars ordinary judge-ordered community supervision under article 42A.053. The weapon must have been used or exhibited during the felony or immediate flight, and the defendant must have used or exhibited it or been a party who knew it would be used or exhibited. Section 1.07(a)(17) covers a firearm or something manifestly designed, made, or adapted for the purpose of inflicting death or serious bodily injury, or something capable of causing death or serious bodily injury in the manner of its use or intended use. With the qualifying finding in the judgment, §508.145(d)(1)(B),(2) generally requires actual time, without good-conduct credit, equal to half the sentence or thirty years, whichever is less, but at least two years before parole eligibility. Eligibility does not guarantee release. The finding is not assumed from a stash-house charge or from the result enhancement alone. A conviction under §20.07 alone is not among article 62.001(5)’s listed reportable convictions. A separate qualifying trafficking, prostitution, or sexual-offense conviction can have its own registration consequences; those consequences are not automatically transferred from a listed predicate to this charge. These are current-law penalties for an individual. H.B.2613 (2019), §§1,4-5, created §20.07 effective September 1, 2019 with Class A misdemeanor punishment. S.B.4, 88th Legislature, third called session (2023), §§5,12-13, changed its penalties effective February 6, 2024. Each Act preserves earlier law when any element occurred before its effective date. Earlier conduct requires the applicable earlier law, not these current felony ranges. Section 12.47 separately increases punishment to the next category when the judgment contains article 42.014’s bias-or-prejudice finding: at guilt or innocence, the factfinder must determine beyond a reasonable doubt that the defendant intentionally selected the person, or the affected property, because of bias against a listed group or peace-officer or judge status. That finding is not assumed here. Section 12.47 does not increase a first-degree felony to a higher category; interacting enhancements require their own applicable conditions.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(b)(2)(A), (c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a),(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.01",
+        "subdivision": "(1),(1-a),(1-b),(2),(3)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a),(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.03",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.01",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.031",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.041",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "49.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9),(17),(35),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(3),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C),(D),(F)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "455.001",
+        "subdivision": "(5),(8),(11)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-07-use-injury-death",
+    "name": "Stash-house operation: property use or permission resulting in serious injury or death",
+    "officialTitle": "OPERATION OF STASH HOUSE.",
+    "category": "felony",
+    "code": "20.07(a)(1)",
+    "citation": "Tex. Penal Code §20.07(a)(1); (b)(2)(B)",
+    "conduct": "Knowingly using, or permitting another to use, property owned by the actor or under the actor’s control to commit or facilitate one of the six listed offenses. The listed predicate offenses are smuggling (§20.05), continuous smuggling (§20.06), trafficking (§20A.02), continuous trafficking (§20A.03), aggravated promotion of prostitution (§43.04), and compelling prostitution (§43.05). Their own statutory conduct requirements remain necessary; a building’s label, ordinary shelter, nationality, or immigration status alone does not establish this offense. The property can be real estate, a building, room, tent, vehicle, boat, or other property. Under §20.07(c), overlapping conduct may be prosecuted under this section, another law, or both. This does not itself decide whether cumulative convictions or sentences are permitted. As a direct result of this offense, an individual suffers serious bodily injury or death. Serious bodily injury under §1.07(a)(46) means bodily injury creating a substantial risk of death, causing death or serious permanent disfigurement, or protracted loss or impairment of a bodily member or organ. Chapter 20 defines individual as a human being born and alive. For a harboring predicate, State v. Annunciation House (Texas Supreme Court, May 30, 2025) distinguishes knowingly thwarting detection from merely providing shelter or essentials. It allowed a civil quo warranto action to proceed; it did not find a criminal violation or resolve all factual, constitutional, or religious-freedom defenses.",
+    "penalty": "Second-degree felony: five to twenty years in prison and a possible fine up to $10,000. Section 20.07(b) sets the five-year minimum; §12.33 supplies the twenty-year maximum and fine ceiling. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Under §12.50(a),(b)(3),(d), a qualifying disaster declaration or emergency evacuation order covering the area at the time can increase third-degree punishment to second-degree punishment with a ten-year minimum, or second-degree punishment to first-degree punishment with a ten-year minimum. The first-degree maximum is ninety-nine years or life, and the ordinary fine ceiling remains $10,000. The fifteen-year rule in §12.50(d)’s second sentence lists §§20.05 and 20.06, not §20.07. Chapter 59 separately permits civil forfeiture of qualifying offense-use property, proceeds, property acquired with proceeds, and facilitation property under article 59.01(2)(B)(xii),(C),(D),(F). The state must prove forfeiture by a preponderance, statutory owner protections apply, and forfeiture is not automatic. A separate qualifying deadly-weapon finding under article 42A.054(b)-(d) bars ordinary judge-ordered community supervision under article 42A.053. The weapon must have been used or exhibited during the felony or immediate flight, and the defendant must have used or exhibited it or been a party who knew it would be used or exhibited. Section 1.07(a)(17) covers a firearm or something manifestly designed, made, or adapted for the purpose of inflicting death or serious bodily injury, or something capable of causing death or serious bodily injury in the manner of its use or intended use. With the qualifying finding in the judgment, §508.145(d)(1)(B),(2) generally requires actual time, without good-conduct credit, equal to half the sentence or thirty years, whichever is less, but at least two years before parole eligibility. Eligibility does not guarantee release. The finding is not assumed from a stash-house charge or from the result enhancement alone. A conviction under §20.07 alone is not among article 62.001(5)’s listed reportable convictions. A separate qualifying trafficking, prostitution, or sexual-offense conviction can have its own registration consequences; those consequences are not automatically transferred from a listed predicate to this charge. These are current-law penalties for an individual. H.B.2613 (2019), §§1,4-5, created §20.07 effective September 1, 2019 with Class A misdemeanor punishment. S.B.4, 88th Legislature, third called session (2023), §§5,12-13, changed its penalties effective February 6, 2024. Each Act preserves earlier law when any element occurred before its effective date. Earlier conduct requires the applicable earlier law, not these current felony ranges. Section 12.47 separately increases punishment to the next category when the judgment contains article 42.014’s bias-or-prejudice finding: at guilt or innocence, the factfinder must determine beyond a reasonable doubt that the defendant intentionally selected the person, or the affected property, because of bias against a listed group or peace-officer or judge status. That finding is not assumed here. Section 12.47 does not increase a first-degree felony to a higher category; interacting enhancements require their own applicable conditions.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(b)(2)(B), (c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a),(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.01",
+        "subdivision": "(1),(1-a),(1-b),(2),(3)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a),(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.03",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.01",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.031",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.041",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "49.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9),(17),(35),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(3),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C),(D),(F)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "455.001",
+        "subdivision": "(5),(8),(11)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-07-rent-ordinary",
+    "name": "Stash-house operation: rental or lease, ordinary",
+    "officialTitle": "OPERATION OF STASH HOUSE.",
+    "category": "felony",
+    "code": "20.07(a)(2)",
+    "citation": "Tex. Penal Code §20.07(a)(2); (b)",
+    "conduct": "Knowingly renting or leasing property to another, intending that it be used as described in §20.07(a)(1) to commit or facilitate one of the six listed offenses. The rental route requires that intent; ordinary rental activity alone is insufficient. The listed predicate offenses are smuggling (§20.05), continuous smuggling (§20.06), trafficking (§20A.02), continuous trafficking (§20A.03), aggravated promotion of prostitution (§43.04), and compelling prostitution (§43.05). Their own statutory conduct requirements remain necessary; a building’s label, ordinary shelter, nationality, or immigration status alone does not establish this offense. The property can be real estate, a building, room, tent, vehicle, boat, or other property. Under §20.07(c), overlapping conduct may be prosecuted under this section, another law, or both. This does not itself decide whether cumulative convictions or sentences are permitted. This ordinary rental branch includes all six listed predicate sections when neither result enhancement in (b)(2) applies. Section 20.07(b)(1)’s higher grade is expressly limited to (a)(1); a rental linked to continuous conduct or compelling prostitution is not automatically second-degree under (b)(1). For a harboring predicate, State v. Annunciation House (Texas Supreme Court, May 30, 2025) distinguishes knowingly thwarting detection from merely providing shelter or essentials. It allowed a civil quo warranto action to proceed; it did not find a criminal violation or resolve all factual, constitutional, or religious-freedom defenses.",
+    "penalty": "Third-degree felony: five to ten years in prison and a possible fine up to $10,000. Section 20.07(b) sets the five-year minimum; §12.34 supplies the ten-year maximum and fine ceiling. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Under §12.50(a),(b)(3),(d), a qualifying disaster declaration or emergency evacuation order covering the area at the time can increase third-degree punishment to second-degree punishment with a ten-year minimum, or second-degree punishment to first-degree punishment with a ten-year minimum. The first-degree maximum is ninety-nine years or life, and the ordinary fine ceiling remains $10,000. The fifteen-year rule in §12.50(d)’s second sentence lists §§20.05 and 20.06, not §20.07. Chapter 59 separately permits civil forfeiture of qualifying offense-use property, proceeds, property acquired with proceeds, and facilitation property under article 59.01(2)(B)(xii),(C),(D),(F). The state must prove forfeiture by a preponderance, statutory owner protections apply, and forfeiture is not automatic. A separate qualifying deadly-weapon finding under article 42A.054(b)-(d) bars ordinary judge-ordered community supervision under article 42A.053. The weapon must have been used or exhibited during the felony or immediate flight, and the defendant must have used or exhibited it or been a party who knew it would be used or exhibited. Section 1.07(a)(17) covers a firearm or something manifestly designed, made, or adapted for the purpose of inflicting death or serious bodily injury, or something capable of causing death or serious bodily injury in the manner of its use or intended use. With the qualifying finding in the judgment, §508.145(d)(1)(B),(2) generally requires actual time, without good-conduct credit, equal to half the sentence or thirty years, whichever is less, but at least two years before parole eligibility. Eligibility does not guarantee release. The finding is not assumed from a stash-house charge or from the result enhancement alone. A conviction under §20.07 alone is not among article 62.001(5)’s listed reportable convictions. A separate qualifying trafficking, prostitution, or sexual-offense conviction can have its own registration consequences; those consequences are not automatically transferred from a listed predicate to this charge. These are current-law penalties for an individual. H.B.2613 (2019), §§1,4-5, created §20.07 effective September 1, 2019 with Class A misdemeanor punishment. S.B.4, 88th Legislature, third called session (2023), §§5,12-13, changed its penalties effective February 6, 2024. Each Act preserves earlier law when any element occurred before its effective date. Earlier conduct requires the applicable earlier law, not these current felony ranges. Section 12.47 separately increases punishment to the next category when the judgment contains article 42.014’s bias-or-prejudice finding: at guilt or innocence, the factfinder must determine beyond a reasonable doubt that the defendant intentionally selected the person, or the affected property, because of bias against a listed group or peace-officer or judge status. That finding is not assumed here. Section 12.47 does not increase a first-degree felony to a higher category; interacting enhancements require their own applicable conditions.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(b), (c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a),(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.01",
+        "subdivision": "(1),(1-a),(1-b),(2),(3)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a),(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.03",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.01",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.031",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.041",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "49.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9),(17),(35),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(3),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C),(D),(F)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "455.001",
+        "subdivision": "(5),(8),(11)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-07-rent-sexual-assault",
+    "name": "Stash-house operation: rental or lease resulting in sexual assault",
+    "officialTitle": "OPERATION OF STASH HOUSE.",
+    "category": "felony",
+    "code": "20.07(a)(2)",
+    "citation": "Tex. Penal Code §20.07(a)(2); (b)(2)(A)",
+    "conduct": "Knowingly renting or leasing property to another, intending that it be used as described in §20.07(a)(1) to commit or facilitate one of the six listed offenses. The rental route requires that intent; ordinary rental activity alone is insufficient. The listed predicate offenses are smuggling (§20.05), continuous smuggling (§20.06), trafficking (§20A.02), continuous trafficking (§20A.03), aggravated promotion of prostitution (§43.04), and compelling prostitution (§43.05). Their own statutory conduct requirements remain necessary; a building’s label, ordinary shelter, nationality, or immigration status alone does not establish this offense. The property can be real estate, a building, room, tent, vehicle, boat, or other property. Under §20.07(c), overlapping conduct may be prosecuted under this section, another law, or both. This does not itself decide whether cumulative convictions or sentences are permitted. As a direct result of this offense, an individual becomes a victim of sexual assault as defined by §22.011 or aggravated sexual assault as defined by §22.021. The direct-result requirement applies to the stash-house offense. For a harboring predicate, State v. Annunciation House (Texas Supreme Court, May 30, 2025) distinguishes knowingly thwarting detection from merely providing shelter or essentials. It allowed a civil quo warranto action to proceed; it did not find a criminal violation or resolve all factual, constitutional, or religious-freedom defenses.",
+    "penalty": "Second-degree felony: five to twenty years in prison and a possible fine up to $10,000. Section 20.07(b) sets the five-year minimum; §12.33 supplies the twenty-year maximum and fine ceiling. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Under §12.50(a),(b)(3),(d), a qualifying disaster declaration or emergency evacuation order covering the area at the time can increase third-degree punishment to second-degree punishment with a ten-year minimum, or second-degree punishment to first-degree punishment with a ten-year minimum. The first-degree maximum is ninety-nine years or life, and the ordinary fine ceiling remains $10,000. The fifteen-year rule in §12.50(d)’s second sentence lists §§20.05 and 20.06, not §20.07. Chapter 59 separately permits civil forfeiture of qualifying offense-use property, proceeds, property acquired with proceeds, and facilitation property under article 59.01(2)(B)(xii),(C),(D),(F). The state must prove forfeiture by a preponderance, statutory owner protections apply, and forfeiture is not automatic. A separate qualifying deadly-weapon finding under article 42A.054(b)-(d) bars ordinary judge-ordered community supervision under article 42A.053. The weapon must have been used or exhibited during the felony or immediate flight, and the defendant must have used or exhibited it or been a party who knew it would be used or exhibited. Section 1.07(a)(17) covers a firearm or something manifestly designed, made, or adapted for the purpose of inflicting death or serious bodily injury, or something capable of causing death or serious bodily injury in the manner of its use or intended use. With the qualifying finding in the judgment, §508.145(d)(1)(B),(2) generally requires actual time, without good-conduct credit, equal to half the sentence or thirty years, whichever is less, but at least two years before parole eligibility. Eligibility does not guarantee release. The finding is not assumed from a stash-house charge or from the result enhancement alone. A conviction under §20.07 alone is not among article 62.001(5)’s listed reportable convictions. A separate qualifying trafficking, prostitution, or sexual-offense conviction can have its own registration consequences; those consequences are not automatically transferred from a listed predicate to this charge. These are current-law penalties for an individual. H.B.2613 (2019), §§1,4-5, created §20.07 effective September 1, 2019 with Class A misdemeanor punishment. S.B.4, 88th Legislature, third called session (2023), §§5,12-13, changed its penalties effective February 6, 2024. Each Act preserves earlier law when any element occurred before its effective date. Earlier conduct requires the applicable earlier law, not these current felony ranges. Section 12.47 separately increases punishment to the next category when the judgment contains article 42.014’s bias-or-prejudice finding: at guilt or innocence, the factfinder must determine beyond a reasonable doubt that the defendant intentionally selected the person, or the affected property, because of bias against a listed group or peace-officer or judge status. That finding is not assumed here. Section 12.47 does not increase a first-degree felony to a higher category; interacting enhancements require their own applicable conditions.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(b)(2)(A), (c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a),(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.01",
+        "subdivision": "(1),(1-a),(1-b),(2),(3)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a),(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.03",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.01",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.031",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.041",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "49.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9),(17),(35),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(3),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C),(D),(F)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "455.001",
+        "subdivision": "(5),(8),(11)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-20-07-rent-injury-death",
+    "name": "Stash-house operation: rental or lease resulting in serious injury or death",
+    "officialTitle": "OPERATION OF STASH HOUSE.",
+    "category": "felony",
+    "code": "20.07(a)(2)",
+    "citation": "Tex. Penal Code §20.07(a)(2); (b)(2)(B)",
+    "conduct": "Knowingly renting or leasing property to another, intending that it be used as described in §20.07(a)(1) to commit or facilitate one of the six listed offenses. The rental route requires that intent; ordinary rental activity alone is insufficient. The listed predicate offenses are smuggling (§20.05), continuous smuggling (§20.06), trafficking (§20A.02), continuous trafficking (§20A.03), aggravated promotion of prostitution (§43.04), and compelling prostitution (§43.05). Their own statutory conduct requirements remain necessary; a building’s label, ordinary shelter, nationality, or immigration status alone does not establish this offense. The property can be real estate, a building, room, tent, vehicle, boat, or other property. Under §20.07(c), overlapping conduct may be prosecuted under this section, another law, or both. This does not itself decide whether cumulative convictions or sentences are permitted. As a direct result of this offense, an individual suffers serious bodily injury or death. Serious bodily injury under §1.07(a)(46) means bodily injury creating a substantial risk of death, causing death or serious permanent disfigurement, or protracted loss or impairment of a bodily member or organ. Chapter 20 defines individual as a human being born and alive. For a harboring predicate, State v. Annunciation House (Texas Supreme Court, May 30, 2025) distinguishes knowingly thwarting detection from merely providing shelter or essentials. It allowed a civil quo warranto action to proceed; it did not find a criminal violation or resolve all factual, constitutional, or religious-freedom defenses.",
+    "penalty": "Second-degree felony: five to twenty years in prison and a possible fine up to $10,000. Section 20.07(b) sets the five-year minimum; §12.33 supplies the twenty-year maximum and fine ceiling. Qualifying prior felony convictions can increase punishment under §12.42; they are not assumed from this charge. Under §12.50(a),(b)(3),(d), a qualifying disaster declaration or emergency evacuation order covering the area at the time can increase third-degree punishment to second-degree punishment with a ten-year minimum, or second-degree punishment to first-degree punishment with a ten-year minimum. The first-degree maximum is ninety-nine years or life, and the ordinary fine ceiling remains $10,000. The fifteen-year rule in §12.50(d)’s second sentence lists §§20.05 and 20.06, not §20.07. Chapter 59 separately permits civil forfeiture of qualifying offense-use property, proceeds, property acquired with proceeds, and facilitation property under article 59.01(2)(B)(xii),(C),(D),(F). The state must prove forfeiture by a preponderance, statutory owner protections apply, and forfeiture is not automatic. A separate qualifying deadly-weapon finding under article 42A.054(b)-(d) bars ordinary judge-ordered community supervision under article 42A.053. The weapon must have been used or exhibited during the felony or immediate flight, and the defendant must have used or exhibited it or been a party who knew it would be used or exhibited. Section 1.07(a)(17) covers a firearm or something manifestly designed, made, or adapted for the purpose of inflicting death or serious bodily injury, or something capable of causing death or serious bodily injury in the manner of its use or intended use. With the qualifying finding in the judgment, §508.145(d)(1)(B),(2) generally requires actual time, without good-conduct credit, equal to half the sentence or thirty years, whichever is less, but at least two years before parole eligibility. Eligibility does not guarantee release. The finding is not assumed from a stash-house charge or from the result enhancement alone. A conviction under §20.07 alone is not among article 62.001(5)’s listed reportable convictions. A separate qualifying trafficking, prostitution, or sexual-offense conviction can have its own registration consequences; those consequences are not automatically transferred from a listed predicate to this charge. These are current-law penalties for an individual. H.B.2613 (2019), §§1,4-5, created §20.07 effective September 1, 2019 with Class A misdemeanor punishment. S.B.4, 88th Legislature, third called session (2023), §§5,12-13, changed its penalties effective February 6, 2024. Each Act preserves earlier law when any element occurred before its effective date. Earlier conduct requires the applicable earlier law, not these current felony ranges. Section 12.47 separately increases punishment to the next category when the judgment contains article 42.014’s bias-or-prejudice finding: at guilt or innocence, the factfinder must determine beyond a reasonable doubt that the defendant intentionally selected the person, or the affected property, because of bias against a listed group or peace-officer or judge status. That finding is not assumed here. Section 12.47 does not increase a first-degree felony to a higher category; interacting enhancements require their own applicable conditions.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "20.07",
+        "subdivision": "(b)(2)(B), (c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.01",
+        "subdivision": "(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.05",
+        "subdivision": "(a),(c)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20.06",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.01",
+        "subdivision": "(1),(1-a),(1-b),(2),(3)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.02",
+        "subdivision": "(a),(c)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "20A.03",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.01",
+        "subdivision": "(1)-(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.02",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.021",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.031",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.041",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.05",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.25",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.251",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "43.26",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "21.11",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.011",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "49.01",
+        "subdivision": "(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "462.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(9),(17),(35),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a)-(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(a),(b)(3),(c)-(e)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.01",
+        "subdivision": "(2)(B)(xii),(C),(D),(F)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.02",
+        "subdivision": "(a),(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "59.05",
+        "subdivision": "(a)-(b),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "62.001",
+        "subdivision": "(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CP",
+        "section": "75.001",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.04",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a),(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "455.001",
+        "subdivision": "(5),(8),(11)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]

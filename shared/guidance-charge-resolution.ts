@@ -1,3 +1,4 @@
+import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
 import { isHeldNewYorkPlaceholder } from './new-york-placeholder-hold';
 import { needsTexasChargeReselection } from "./texas-reviewed";
 import { isReviewedOhioChargeId } from "./ohio-reviewed-identity";
@@ -25,12 +26,17 @@ export function resolveGuidanceCharge(
   classification: GuidanceChargeClassification,
   jurisdiction?: string,
 ): CriminalCharge | undefined {
+  jurisdiction = jurisdiction?.trim();
   if (isHeldNewYorkPlaceholder(classification, jurisdiction)) return undefined;
-  const isCalifornia = jurisdiction?.toUpperCase() === "CA" || classification.id?.startsWith("ca-");
+  const state = normalizeJurisdictionCode(jurisdiction ?? "");
+  const isNewYork = state === "ny";
+  // A conflicting state and ID must not enter another state's fallback.
+  if (classification.id && jurisdiction && isNewYork !== classification.id.startsWith("ny-")) return undefined;
+  const isCalifornia = state === "ca" || classification.id?.startsWith("ca-");
 
   // A code alone may match several statutory branches. Saved Ohio cases
   // require the exact reviewed ID before showing an explanation.
-  if (["OH", "OHIO"].includes(jurisdiction?.toUpperCase() ?? "") || classification.id?.startsWith("oh-")) {
+  if (state === "oh" || classification.id?.startsWith("oh-")) {
     return classification.id && isReviewedOhioChargeId(classification.id)
       ? getChargeById(classification.id) : undefined;
   }
@@ -38,6 +44,8 @@ export function resolveGuidanceCharge(
   if (needsTexasChargeReselection(classification, jurisdiction)) return undefined;
   if (classification.id) {
     const resolved = getChargeById(classification.id);
+    if (isNewYork) return resolved?.jurisdiction === "NY" ? resolved : undefined;
+    if (classification.id.startsWith("ny-")) return resolved;
     if (isCalifornia) {
       return resolved && isCaliforniaSelectableId(classification.id) ? resolved : undefined;
     }
@@ -45,14 +53,20 @@ export function resolveGuidanceCharge(
   }
 
   // Older ID-less Texas answers can describe different branches under the same section.
-  if (["TX", "TEXAS"].includes(jurisdiction?.toUpperCase() ?? "") && /^(?:16\.01|20\.(?:02|03|04|05|06)|29\.04|49\.(?:02|04|045|07|08|09)|21\.(?:11|07|08)|22\.(?:01|011|012|02|021|04|041|05|07|11)|46\.(?:02|04|041|10)|25\.(?:07|071|072|11)|32\.(?:21|22|23|24|315|31|32|33|34|35|41|42|43|44|45|46|47|48|49|50|51|52|53|54|55|56|57)|15\.(?:01|02|03|031|032)|19\.(?:04|05)|521\.457|504\.945|545\.(?:420|421)|550\.(?:021|022|024|025)|43\.(?:02|021|03|032|04)|33\.07|42\.(?:01|03|12|062|06|0601|07|072|09|091|092)|36\.06|37\.(?:02|03|08|081|082|09|10|101|11|12|13|14)|38\.(?:02|03|04|05|06|07|09|10|11|112|113|114|115|14|15)|28\.(?:02|03|04|07|08|09)|30\.(?:02|03|04|05)|31\.(?:03|04|07|11|15|16|20)|483\.041|485\.(?:031|033)|481\.(?:133|115|1161?|117|121))(?:$|\()/.test(classification.code)) return undefined;
+  // Keep the ID requirement even for a currently unique §25.02 subdivision.
+  // H.B. 2385 changed which subdivision carries the higher grade. A legacy
+  // code alone cannot identify the reviewed version or its effective date.
+  if (["TX", "TEXAS"].includes(jurisdiction?.toUpperCase() ?? "") && /^(?:16\.01|20\.(?:02|03|04|05|06|07)|29\.04|49\.(?:02|04|045|07|08|09)|21\.(?:11|07|08)|22\.(?:01|011|012|02|021|04|041|05|07|08|09|10|11)|46\.(?:02|04|041|10)|25\.(?:01|02|03|031|04|05|07|071|072|11)|32\.(?:21|22|23|24|315|31|32|33|34|35|41|42|43|44|441|45|46|47|48|49|50|51|52|53|54|55|56|57|60|61)|15\.(?:01|02|03|031|032)|19\.(?:04|05)|521\.457|504\.945|545\.(?:420|421)|550\.(?:021|022|024|025)|43\.(?:02|021|03|032|04)|33\.07|42\.(?:01|03|12|062|06|0601|07|072|09|091|092)|36\.06|37\.(?:02|03|08|081|082|09|10|101|11|12|13|14)|38\.(?:02|03|04|05|06|07|09|10|11|112|113|114|115|14|15)|28\.(?:02|03|04|07|08|09)|30\.(?:02|03|04|05)|31\.(?:03|04|07|11|15|16|20)|483\.041|485\.(?:031|033)|481\.(?:133|115|1161?|117|121))(?:$|\()/.test(classification.code)) return undefined;
 
-  const legacyCharge = criminalCharges.find((charge) => charge.code === classification.code);
-  if (!legacyCharge || legacyCharge.jurisdiction === "OH") return undefined;
-
-  const resolved = getChargeById(legacyCharge.id);
-  if (isCalifornia || legacyCharge.id.startsWith("ca-")) {
-    return resolved && isCaliforniaSelectableId(legacyCharge.id) ? resolved : undefined;
-  }
-  return resolved ?? legacyCharge;
+  // Count held records before filtering. Neither a different state's code
+  // nor the first of several branches identifies the saved choice.
+  if (!classification.code?.trim()) return undefined;
+  const matches = criminalCharges.filter(charge =>
+    charge.code === classification.code && (!state || charge.jurisdiction.toLowerCase() === state)
+  );
+  if (matches.length !== 1 || matches[0].jurisdiction === "OH") return undefined;
+  // Without a saved state, even a single catalog match may be one of
+  // several Texas grading branches. Apply the same section guard.
+  if (!state && matches[0].jurisdiction === "TX") return resolveGuidanceCharge(classification, "TX");
+  return getChargeById(matches[0].id);
 }

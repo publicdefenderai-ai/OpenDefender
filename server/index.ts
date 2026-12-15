@@ -1,3 +1,4 @@
+import { protectPrivateResponses } from './utils/private-responses';
 import { createPrivateSessionStore } from "./utils/private-session-store";
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
 import { requestLogger } from "./utils/request-log";
@@ -67,6 +68,8 @@ app.use(helmet({
   referrerPolicy: { policy: "strict-origin-when-cross-origin" },
   xFrameOptions: { action: "sameorigin" },
 }));
+
+protectPrivateResponses(app);
 
 // SECURITY: Explicit request size limits to prevent DoS attacks
 app.use(express.json({ limit: '1mb' }));

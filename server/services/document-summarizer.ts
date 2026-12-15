@@ -249,7 +249,7 @@ function buildSystemPrompt(language: 'en' | 'es' | 'zh', summaryType: string): s
     general: 'This is a general legal document. Identify its type and summarize its key contents.',
     legal_document: 'This is a formal legal document. Focus on legal obligations, rights, and requirements.',
     court_filing: 'This is a court filing. Identify the case details, claims, and required responses.',
-    police_report: 'This is a police report. Summarize the incident, charges, and evidence mentioned.',
+    police_report: 'This is a police report. Attribute every allegation and reported statement to its source. Do not present allegations as established facts, infer guilt, or treat the user as the person described. Explain the report without asking for the user’s account of events.',
     evidence: 'This document may be used as evidence. Identify what it proves or disproves and its relevance.',
   };
 
@@ -401,7 +401,7 @@ export async function summarizeDocument(request: DocumentSummaryRequest): Promis
       },
     };
 
-    devLog('summarizer', `Summary generated successfully. Document type: ${summary.documentType}`);
+    devLog('summarizer', 'Summary generated successfully');
 
     // IMPORTANT: Do not cache or store the summary - return immediately
     // The buffer and all data will be garbage collected after response is sent
@@ -409,7 +409,7 @@ export async function summarizeDocument(request: DocumentSummaryRequest): Promis
     return summary;
 
   } catch (error) {
-    devLog('summarizer', 'Error', error);
+    devLog('summarizer', 'Error');
 
     if (error instanceof Anthropic.APIError) {
       if (error.status === 429) {
@@ -609,7 +609,7 @@ export async function createSummaryBatch(documents: BatchDocumentItem[]): Promis
     resultsRecorded: false,
   });
 
-  devLog('batch-summarizer', `Created batch ${batch.id} with ${documents.length} documents`);
+  devLog('batch-summarizer', 'Created batch');
   opsLog('batch-summarizer', `Batch submitted: docs=${documents.length}`);
 
   return {
@@ -733,5 +733,5 @@ export async function cancelSummaryBatch(batchId: string): Promise<void> {
   }
   await anthropic.messages.batches.cancel(batchId);
   batchRegistry.delete(batchId);
-  devLog('batch-summarizer', `Cancelled batch ${batchId}`);
+  devLog('batch-summarizer', 'Cancelled batch');
 }

@@ -1,6 +1,10 @@
+import { BatchAccess } from './utils/batch-access';
+import { protectPrivateResponses } from './utils/private-responses';
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
 import { ExpiringMap } from "./utils/expiring-map";
 import { answeredBoolean } from "../shared/guidance-answers";
+import { letterRequestSchema, buildLetter } from '../shared/neutral-letter-templates';
+import { attorneyUploadOptions, publicUploadSchema, summaryMode } from '../shared/document-input-policy';
 import { parseChargePagination, paginateCharges } from "./charge-pagination";
 import type { Express, Request, Response, NextFunction } from "express";
 import { CLAUDE_MODEL_SONNET_DISPLAY_NAME } from "./config/ai-model";
@@ -16,7 +20,7 @@ import { bjsStatisticsService } from "./services/bjs-statistics";
 import { insertLegalCaseSchema, insertCaseFeedbackSchema, insertGuidanceFlagSchema } from "@shared/schema";
 import { randomUUID, timingSafeEqual } from "crypto";
 import { generateEnhancedGuidance, stampEstimateDeadlines } from "./services/guidance-engine.js";
-import { generateClaudeGuidance, streamClaudeGuidance, testClaudeConnection, clearSessionCache, getGuidanceCacheKey, startOptionalSourceEnrichment } from "./services/claude-guidance.js";
+import { generateClaudeGuidance, streamClaudeGuidance, testClaudeConnection, clearSessionCache, startOptionalSourceEnrichment } from "./services/claude-guidance.js";
 import { redactCaseDetails } from "./services/pii-redactor.js";
 import { getChargeById, getChargesByJurisdiction, getSelectableCharges, chargeCategories, normalizeChargeIds, getInstructionRef, getInstructionUrl, getVerifiedCitation, classifyChargesForGuidance, type CriminalCharge } from "../shared/criminal-charges.js";
 import { translateChargeName, translateDescription } from "../shared/charge-translations.js";
@@ -62,7 +66,7 @@ import { generateDocx } from "./services/attorney-docs/docx-generator";
 import { addChargesToSearchIndex, search, buildSearchIndex, getSearchIndexStats } from "./services/search-indexer";
 import { z } from "zod";
 import multer from "multer";
-import { summarizeDocument, validateFile, getSupportedFileTypes, createSummaryBatch, getSummaryBatchStatus, cancelSummaryBatch, redactDocumentPII } from "./services/document-summarizer";
+import { summarizeDocument, validateFile, getSupportedFileTypes, createSummaryBatch, getSummaryBatchStatus, cancelSummaryBatch } from "./services/document-summarizer";
 import { requireCaptcha } from "./middleware/captcha-middleware";
 import { isAttorneyPortalEnabled } from "./middleware/attorney-portal-gate";
 import { getCaptchaSiteKey, isCaptchaRequired } from "./services/captcha-verification";
@@ -95,6 +99,9 @@ export async function registerRoutes(
   app: Express,
   dependencies: RegisterRoutesDependencies = {},
 ): Promise<Server> {
+  protectPrivateResponses(app);
+  const publicBatches = new BatchAccess(PRIVATE_RECORD_TTL_MS, cancelSummaryBatch);
+  const attorneyBatches = new BatchAccess(60 * 60 * 1000, cancelSummaryBatch);
   const buildSourceCoverageReport =
     dependencies.buildPublicSourceCoverageReport ?? buildPublicSourceCoverageReport;
   const mitigationPolishMaxBodyBytes = getMitigationPolishMaxBodyBytes(process.env);
@@ -1860,29 +1867,92 @@ export async function registerRoutes(
     }
   });
 
+  // Register before asynchronous intake checks. Clearing invalidates just this
+  // browser's pending requests, including retries with no case ID yet.
+  const pendingGuidance = new Map<string, Set<Response>>();
+  const providerRequests = new WeakMap<Response, AbortController>();
+  const trackGuidance = (req: Request, res: Response, next: NextFunction) => {
+    const provider = new AbortController();
+    providerRequests.set(res, provider);
+    res.once('close', () => {
+      if (!res.writableFinished) provider.abort();
+    });
+    const owner = req.sessionID;
+    if (owner) {
+      const requests = pendingGuidance.get(owner) ?? new Set<Response>();
+      pendingGuidance.set(owner, requests);
+      requests.add(res);
+      res.once('close', () => {
+        requests.delete(res);
+        if (!requests.size && pendingGuidance.get(owner) === requests) pendingGuidance.delete(owner);
+      });
+    }
+    next();
+  };
+
+  function guidanceWasCleared(req: Request, res: Response) {
+    return res.destroyed || (!!req.sessionID && !pendingGuidance.get(req.sessionID)?.has(res));
+  }
+
+  function endExpiredGuidance(res: Response) {
+    if (res.destroyed || res.writableEnded) return;
+    if (res.headersSent) {
+      // Bypass the chunk guard only for this terminal, content-free event.
+      res.end('data: {"type":"error","code":"SESSION_EXPIRED"}\n\n');
+    } else {
+      res.status(409).json({ success: false, code: 'SESSION_EXPIRED' });
+    }
+  }
+
+  function revokeBrowserWork(owner?: string) {
+    if (!owner) return;
+    const pending = pendingGuidance.get(owner);
+    pendingGuidance.delete(owner);
+    publicBatches.revoke(owner);
+    // Notify other tabs before a slow provider can turn a clear into a
+    // recoverable timeout. Requests still in middleware exit at the first guard.
+    for (const response of pending ?? []) {
+      providerRequests.get(response)?.abort();
+      if (response.locals.guidanceStarted) endExpiredGuidance(response);
+    }
+  }
+
+  // The in-memory store writes synchronously on entry. Check immediately
+  // before that write, after generation and validation have finished.
+  // A future asynchronous store must make revocation and commit atomic.
+  function discardLateGuidance(req: Request, res: Response, sessionId?: string) {
+    if (!guidanceWasCleared(req, res)) return false;
+    if (sessionId) {
+      const owner = guidanceSessionOwners.get(sessionId);
+      if (!owner || owner === req.sessionID) clearSessionCache(sessionId);
+    }
+    endExpiredGuidance(res);
+    return true;
+  }
+
+  // Each submission creates a fresh case, including retries. The browser's
+  // session owns the result but cannot select the case or cache identity.
+  function parseNewGuidanceCase(body: Request['body'], sessionId: string) {
+    return insertLegalCaseSchema.parse({
+      ...body,
+      sessionId,
+      charges: typeof body?.charges === 'string' ? [body.charges] : body?.charges,
+      expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS),
+    });
+  }
+
   // Personalized Legal Guidance API (rate limited - expensive AI operations)
-  app.post("/api/legal-guidance",
+  app.post("/api/legal-guidance", trackGuidance,
     // 10 KB matches the shared Claude prompt-smuggling boundary.
     aiBodySizeLimit(TEN_KB),
     requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
+    const sessionId = randomUUID();
     try {
-      const sessionId = req.body.sessionId || randomUUID();
-      
-      // Transform the data to match schema expectations
-      const transformedData = {
-        ...req.body,
-        sessionId,
-        charges: Array.isArray(req.body.charges) 
-          ? req.body.charges 
-          : typeof req.body.charges === 'string' 
-            ? [req.body.charges] 
-            : req.body.charges,
-        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS), // Six hours from now
-      };
-      
-      const validatedData = insertLegalCaseSchema.parse(transformedData);
-
+      res.locals.guidanceCaseId = sessionId;
+      res.locals.guidanceStarted = true;
+      const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
           success: false,
@@ -1904,7 +1974,7 @@ export async function registerRoutes(
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
       };
-      const rawGuidance = await generateLegalGuidance(guidanceInput);
+      const rawGuidance = await generateLegalGuidance(guidanceInput, providerRequests.get(res)?.signal);
       const guidance = normalizeGuidance({
         ...rawGuidance,
         sessionId,
@@ -1915,6 +1985,7 @@ export async function registerRoutes(
       // contain PII (names, addresses, witnesses) that must not persist even in
       // session memory after guidance generation is complete.
       const { incidentDescription: _dropped, ...storableData } = validatedData;
+      if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableData,
         charges: resolvedChargeInput.ids,
@@ -1938,8 +2009,8 @@ export async function registerRoutes(
           caseStage: guidanceInput.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(guidanceInput as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
+        sessionId,
       );
 
       // Add generation timestamp to guidance for transparency
@@ -1951,43 +2022,36 @@ export async function registerRoutes(
         guidance: guidanceWithTimestamp
       });
     } catch (error) {
+      if (discardLateGuidance(req, res, sessionId)) return;
       errLog("Failed to generate legal guidance", error);
       res.status(500).json({ success: false, error: "Failed to generate guidance" });
     }
   });
 
   // Streaming Legal Guidance (SSE) — identical middleware, streams tokens as they arrive
-  app.post("/api/legal-guidance/stream",
+  app.post("/api/legal-guidance/stream", trackGuidance,
     // 10 KB matches the non-streaming intake route because both build the same prompt.
     aiBodySizeLimit(TEN_KB),
     requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
     // Set SSE headers before writing anything
     res.setHeader('Content-Type', 'text/event-stream');
-    res.setHeader('Cache-Control', 'no-cache');
+    res.setHeader('Cache-Control', 'no-store');
     res.setHeader('Connection', 'keep-alive');
     res.setHeader('X-Accel-Buffering', 'no');
     res.flushHeaders();
 
     const sendEvent = (data: object) => {
+      if (guidanceWasCleared(req, res)) return;
       res.write(`data: ${JSON.stringify(data)}\n\n`);
     };
 
+    const sessionId = randomUUID();
     try {
-      const sessionId = req.body.sessionId || randomUUID();
-
-      const transformedData = {
-        ...req.body,
-        sessionId,
-        charges: Array.isArray(req.body.charges)
-          ? req.body.charges
-          : typeof req.body.charges === 'string'
-            ? [req.body.charges]
-            : req.body.charges,
-        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS),
-      };
-
-      const validatedData = insertLegalCaseSchema.parse(transformedData);
+      res.locals.guidanceCaseId = sessionId;
+      res.locals.guidanceStarted = true;
+      const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         sendEvent({
           type: 'error',
@@ -2026,7 +2090,8 @@ export async function registerRoutes(
           guidance = await streamClaudeGuidance(
             caseDataWithFlags as any,
             (text) => sendEvent({ type: 'chunk', text }),
-            sessionId
+            sessionId,
+            providerRequests.get(res)?.signal,
           );
           // Stamp isEstimate on deadlines for unmapped jurisdictions — Claude doesn't
           // set this flag itself, so we apply it here before the guidance is stored or sent.
@@ -2036,6 +2101,7 @@ export async function registerRoutes(
           guidance = { ...guidance, chargeClassifications: chargeClassifications.length > 0 ? chargeClassifications : undefined, generatedBy: 'claude-ai' };
           opsLog('ai', `Stream tokens: ${guidance.usageMetrics?.inputTokens}+${guidance.usageMetrics?.outputTokens}, Cost: $${guidance.usageMetrics?.estimatedCost?.toFixed(4)}`);
         } catch (aiError) {
+          if (discardLateGuidance(req, res, sessionId)) return;
           errLog('Claude stream failed, falling back to rule-based', aiError);
           // Fall back to rule-based (no streaming chunks for this path)
           guidance = generateEnhancedGuidance(caseDataWithFlags as any);
@@ -2066,6 +2132,7 @@ export async function registerRoutes(
 
       // C-1: Strip incidentDescription before storing (same fix as non-stream route)
       const { incidentDescription: _droppedStream, ...storableStreamData } = validatedData;
+      if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableStreamData,
         charges: resolvedChargeInput.ids,
@@ -2085,8 +2152,8 @@ export async function registerRoutes(
           caseStage: caseDataWithFlags.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(caseDataWithFlags as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
+        sessionId,
       );
 
       const guidanceWithTimestamp = normalizeGuidance(legalCase.guidance, guidanceCaseData(caseDataWithFlags));
@@ -2094,6 +2161,7 @@ export async function registerRoutes(
       sendEvent({ type: 'complete', success: true, sessionId, guidance: guidanceWithTimestamp });
       res.end();
     } catch (error) {
+      if (discardLateGuidance(req, res, sessionId)) return;
       errLog('Failed to stream legal guidance', error);
       sendEvent({ type: 'error', error: 'Failed to generate guidance. Please try again.' });
       res.end();
@@ -2105,24 +2173,14 @@ export async function registerRoutes(
   // Applies the same schema validation and charge-lookup pipeline as the stream endpoint
   // so the response shape is equivalent and the dashboard renders identically.
   // No CAPTCHA required (no AI service involved); standard rate limits apply.
-  app.post("/api/legal-guidance/rules", searchRateLimiter, async (req, res) => {
+  app.post("/api/legal-guidance/rules", trackGuidance, searchRateLimiter, async (req, res) => {
+    const sessionId = randomUUID();
     try {
-      const sessionId = req.body.sessionId || randomUUID();
-
-      // Mirror the same normalization + schema validation used by existing guidance routes.
-      const transformedData = {
-        ...req.body,
-        sessionId,
-        charges: Array.isArray(req.body.charges)
-          ? req.body.charges
-          : typeof req.body.charges === 'string'
-            ? [req.body.charges]
-            : req.body.charges,
-        expiresAt: new Date(Date.now() + PRIVATE_RECORD_TTL_MS),
-      };
-
-      const validatedData = insertLegalCaseSchema.parse(transformedData);
+      res.locals.guidanceCaseId = sessionId;
+      res.locals.guidanceStarted = true;
+      const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
           success: false,
@@ -2179,6 +2237,7 @@ export async function registerRoutes(
       }, guidanceCaseData(caseDataWithFlags));
 
       const { incidentDescription: _droppedRules, ...storableRulesData } = validatedData;
+      if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableRulesData,
         guidance,
@@ -2195,8 +2254,8 @@ export async function registerRoutes(
           caseStage: caseDataWithFlags.caseStage,
         },
         Date.now(),
-        getGuidanceCacheKey(caseDataWithFlags as any, sessionId),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
+        sessionId,
       );
 
       res.json({
@@ -2205,6 +2264,7 @@ export async function registerRoutes(
         guidance,
       });
     } catch (error) {
+      if (discardLateGuidance(req, res, sessionId)) return;
       errLog('Failed to generate rules-based guidance', error);
       res.status(500).json({ success: false, error: 'Failed to generate guidance' });
     }
@@ -2412,7 +2472,17 @@ export async function registerRoutes(
         });
       }
 
-      // Delete session data from storage
+      // Start New Session affects only this case, after checking ownership.
+      // The explicit browser-wide clear below also revokes public batches.
+      const pending = req.sessionID && pendingGuidance.get(req.sessionID);
+      if (pending) {
+        for (const response of pending) {
+          if (response.locals.guidanceCaseId !== sessionId) continue;
+          pending.delete(response);
+          providerRequests.get(response)?.abort();
+          if (response.locals.guidanceStarted) endExpiredGuidance(response);
+        }
+      }
       await storage.deleteSessionData(sessionId);
 
       // Clear AI guidance cache (uses singleton already imported at top)
@@ -2440,6 +2510,9 @@ export async function registerRoutes(
         return res.status(400).json({ success: false, error: "Valid session ID required" });
       }
 
+      // The caller can relinquish its own access even when the given case
+      // is stale or foreign. Never revoke using the requested case's owner.
+      revokeBrowserWork(req.sessionID);
       const recordedOwner = requestedSessionId
         ? guidanceSessionOwners.get(requestedSessionId)
         : undefined;
@@ -2451,15 +2524,14 @@ export async function registerRoutes(
         });
       }
 
-      // When the screener is open, the completed record may not be present in
-      // React state. Use the express session binding to find and remove it.
-      const sessionIds = requestedSessionId
-        ? [requestedSessionId]
-        : req.sessionID
-          ? Array.from(guidanceSessionOwners.entries())
-              .filter(([, owner]) => owner === req.sessionID)
-              .map(([sessionId]) => sessionId)
-          : [];
+      // A supplied ID is an ownership check, not a limit on an explicit clear.
+      const sessionIds = new Set<string>();
+      if (requestedSessionId) sessionIds.add(requestedSessionId);
+      if (req.sessionID) {
+        for (const [id, owner] of guidanceSessionOwners) {
+          if (owner === req.sessionID) sessionIds.add(id);
+        }
+      }
 
       for (const sessionId of sessionIds) {
         await storage.deleteSessionData(sessionId);
@@ -2800,6 +2872,7 @@ export async function registerRoutes(
         if (clearedDocs > 0) {
           opsLog('attorney-session', `Cleared ${clearedDocs} document(s) on page unload`);
         }
+        attorneyBatches.revoke(sessionId);
         attorneySessionManager.terminateSession(sessionId, 'user');
       }
 
@@ -2822,6 +2895,7 @@ export async function registerRoutes(
         if (clearedDocs > 0) {
           opsLog('attorney-session', `Cleared ${clearedDocs} document(s) on session termination`);
         }
+        attorneyBatches.revoke(sessionId);
         attorneySessionManager.terminateSession(sessionId, 'user');
       }
 
@@ -3136,35 +3210,24 @@ export async function registerRoutes(
   });
 
   /**
-   * Generate a personalized letter using Claude AI (non-legal life support tool).
-   * Takes a letter type + situation answers, returns a drafted letter with placeholders.
+   * Assemble a neutral local letter template (non-legal life support tool).
+   * Takes a letter purpose and fixed response preference; returns placeholders.
    * No personal data is collected — placeholders ([YOUR NAME], etc.) are filled by the user.
    */
   app.post(
     '/api/generate-letter',
-    // 10 KB exceeds the eight short answer fields without allowing a hidden long prompt.
+    // Local template compatibility endpoint: only fixed choices are accepted.
     aiBodySizeLimit(TEN_KB),
-    requireServiceBudget('letter-generator'),
-    aiRateLimiter,
-    aiDailyLimiter,
-    requireCaptcha,  // H-4: prevent automated abuse of this AI endpoint
+    rateLimit({
+      windowMs: 60_000,
+      max: 30,
+      standardHeaders: true,
+      legacyHeaders: false,
+      message: { success: false, error: 'Please wait a minute before creating another letter.' },
+    }),
     async (req: Request, res: Response) => {
       try {
-        const bodySchema = z.object({
-          letterType: z.enum([
-            'employer-court-dates',
-            'employer-explain-absence',
-            'employer-record-disclosure',
-            'landlord-payment-plan',
-            'landlord-situation-notice',
-            'utility-hardship',
-          ]),
-          answers: z.record(z.string(), z.string().max(500)).refine(
-            (obj) => Object.keys(obj).length <= 8,
-            'Too many answer fields'
-          ),
-          language: z.enum(['en', 'es', 'zh']).default('en'),
-        });
+        const bodySchema = letterRequestSchema;
 
         const parseResult = bodySchema.safeParse(req.body);
         if (!parseResult.success) {
@@ -3174,15 +3237,7 @@ export async function registerRoutes(
           });
         }
 
-        // H-4: Redact any PII a user may have entered in answer fields before
-        // they reach Claude. The letter generator uses placeholders, but users
-        // sometimes fill in real names/addresses in the context fields.
-        const sanitizedAnswers = Object.fromEntries(
-          Object.entries(parseResult.data.answers).map(([k, v]) => [k, redactDocumentPII(v)])
-        );
-
-        const { generateLetter } = await import('./services/letter-generator.js');
-        const result = await generateLetter({ ...parseResult.data, answers: sanitizedAnswers });
+        const result = buildLetter(parseResult.data);
 
         return res.json({ success: true, ...result });
       } catch (err) {
@@ -3273,16 +3328,22 @@ export async function registerRoutes(
         }
       }
 
-      const language = (req.body.language as 'en' | 'es' | 'zh') || 'en';
-      const summaryType = req.body.summaryType || 'general';
+      const selection = publicUploadSchema.safeParse(req.body);
+      if (!selection.success) {
+        (req as any).file = null;
+        (req as any).files = null;
+        return res.status(400).json({ success: false, error: 'Select an allowed document category and confirm that every document, including attachments and annotations, is permitted.' });
+      }
+      const { language } = selection.data;
+      const summaryType = summaryMode(selection.data.summaryType);
 
-      devLog('doc-summary', `Processing ${file.originalname} (${file.size} bytes)`);
+      devLog('doc-summary', `Processing document (${file.size} bytes)`);
 
       // Summarize in temporary OpenDefender memory; Anthropic's disclosed retention applies.
       const summary = await summarizeDocument({
         file: file.buffer,
         mimeType: file.mimetype,
-        filename: file.originalname,
+        filename: 'Uploaded document',
         language,
         summaryType,
       });
@@ -3292,7 +3353,7 @@ export async function registerRoutes(
       (req as any).file = null;
 
       // Log anonymized metrics only (no content)
-      opsLog('doc-summary', `Completed: type=${summary.documentType}, pages=${summary.pageCount || 'N/A'}, tokens=${summary.usageMetrics.inputTokens}+${summary.usageMetrics.outputTokens}`);
+      opsLog('doc-summary', 'Completed');
 
       res.json({
         success: true,
@@ -3379,15 +3440,17 @@ export async function registerRoutes(
         }
       }
 
-      const language = (req.body.language as 'en' | 'es' | 'zh') || 'en';
-      const summaryType = req.body.summaryType || 'legal_document';
-
-      devLog('attorney-doc-summary', `Processing ${file.originalname} (${file.size} bytes)`);
+      const options = attorneyUploadOptions.safeParse(req.body);
+      if (!options.success) {
+        req.file = undefined;
+        return res.status(400).json({ success: false, error: 'Invalid document options.' });
+      }
+      const { language, summaryType } = options.data;
 
       const summary = await summarizeDocument({
         file: file.buffer,
         mimeType: file.mimetype,
-        filename: file.originalname,
+        filename: 'Uploaded document',
         language,
         summaryType,
       });
@@ -3395,7 +3458,7 @@ export async function registerRoutes(
       // Clear file buffer
       (req as any).file = null;
 
-      opsLog('attorney-doc-summary', `Completed: type=${summary.documentType}, pages=${summary.pageCount || 'N/A'}`);
+      opsLog('attorney-doc-summary', 'Completed');
 
       res.json({
         success: true,
@@ -3462,20 +3525,28 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'Consent required before processing documents.' });
         }
 
-        const language = (req.body.language as 'en' | 'es') || 'en';
-        const summaryType = req.body.summaryType || 'general';
+        const selection = publicUploadSchema.safeParse(req.body);
+        if (!selection.success) {
+          (req as any).files = null;
+          return res.status(400).json({ success: false, error: 'Select an allowed category and confirm all documents and attachments are permitted.' });
+        }
+        const { language } = selection.data;
+        const summaryType = summaryMode(selection.data.summaryType);
 
-        const documents = files.map((f) => ({
+        const documents = files.map((f, index) => ({
           file: f.buffer,
           mimeType: f.mimetype,
-          filename: f.originalname,
+          filename: `Document ${index + 1}`,
           language,
           summaryType,
         }));
 
-        const result = await createSummaryBatch(documents);
+        const result = await publicBatches.submit(
+          req.sessionID, () => createSummaryBatch(documents),
+        );
         (req as any).files = null;
 
+        if (!result) return res.status(403).json({ success: false, error: 'Session unavailable.' });
         res.json({
           success: true,
           ...result,
@@ -3497,9 +3568,7 @@ export async function registerRoutes(
 
   /**
    * Poll for batch status and retrieve results when complete (public).
-   * Ownership note: batchId is generated by the Anthropic Batches API (opaque UUID).
-   * No user-derived content is stored here — the endpoint only proxies Anthropic
-   * batch status. Session-ownership binding is not required; rate limiting is sufficient.
+   * A provider ID alone never authorizes reading status or results.
    */
   app.get("/api/document-summary/batch/:batchId",
     searchRateLimiter,
@@ -3510,7 +3579,10 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'Invalid batch ID.' });
         }
 
-        const status = await getSummaryBatchStatus(batchId);
+        const status = await publicBatches.poll(
+          req.sessionID, batchId, getSummaryBatchStatus,
+        );
+        if (!status) return res.status(404).json({ success: false, error: 'Batch unavailable.' });
         res.json({ success: true, ...status });
       } catch (error) {
         errLog('[BatchSummary] Status error:', error);
@@ -3552,20 +3624,27 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'No documents provided.' });
         }
 
-        const language = (req.body.language as 'en' | 'es') || 'en';
-        const summaryType = req.body.summaryType || 'legal_document';
+        const options = attorneyUploadOptions.safeParse(req.body);
+        if (!options.success) {
+          req.files = undefined;
+          return res.status(400).json({ success: false, error: 'Invalid document options.' });
+        }
+        const { language, summaryType } = options.data;
 
-        const documents = files.map((f) => ({
+        const documents = files.map((f, index) => ({
           file: f.buffer,
           mimeType: f.mimetype,
-          filename: f.originalname,
+          filename: "Document " + (index + 1),
           language,
           summaryType,
         }));
 
-        const result = await createSummaryBatch(documents);
+        const result = await attorneyBatches.submit(
+          (req as any).attorneySession.sessionId, () => createSummaryBatch(documents),
+        );
         (req as any).files = null;
 
+        if (!result) return res.status(403).json({ success: false, error: 'Session unavailable.' });
         res.json({
           success: true,
           ...result,
@@ -3594,7 +3673,10 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'Invalid batch ID.' });
         }
 
-        const status = await getSummaryBatchStatus(batchId);
+        const status = await attorneyBatches.poll(
+          (req as any).attorneySession.sessionId, batchId, getSummaryBatchStatus,
+        );
+        if (!status) return res.status(404).json({ success: false, error: 'Batch unavailable.' });
         res.json({ success: true, ...status });
       } catch (error) {
         errLog('[AttorneyBatchSummary] Status error:', error);
@@ -3636,7 +3718,7 @@ export async function registerRoutes(
         sessionIdHash,
       });
 
-      opsLog('guidance-flag', `Flag submitted: ${parsed.data.flagReason} | ${parsed.data.jurisdiction ?? 'unknown'} | confidence: ${parsed.data.confidenceBucket ?? 'unknown'}`);
+      opsLog('guidance-flag', 'Flag submitted');
       res.json({ success: true, id: flag.id });
     } catch (error) {
       errLog('[GuidanceFlag] Error storing flag:', error);
@@ -3860,7 +3942,7 @@ async function resolveChargeInput(charges: string[] | string | undefined): Promi
   };
 }
 
-async function generateLegalGuidance(caseData: any) {
+async function generateLegalGuidance(caseData: any, signal?: AbortSignal) {
   // Extract charge classifications first
   const chargeIds = (Array.isArray(caseData.charges) ? caseData.charges : [caseData.charges])
     .filter((id: unknown): id is string => typeof id === 'string');
@@ -3884,7 +3966,7 @@ async function generateLegalGuidance(caseData: any) {
     try {
       devLog('guidance', 'Generating AI-powered guidance with Claude...');
       // Pass sessionId so the guidance cache supports precise per-session invalidation
-      const claudeGuidance = await generateClaudeGuidance(caseData, caseData.sessionId);
+      const claudeGuidance = await generateClaudeGuidance(caseData, caseData.sessionId, signal);
       
       // Log usage metrics (safe aggregates only)
       opsLog('ai', `Tokens: ${claudeGuidance.usageMetrics.inputTokens}+${claudeGuidance.usageMetrics.outputTokens}, Cost: $${claudeGuidance.usageMetrics.estimatedCost.toFixed(4)}`);
@@ -3901,6 +3983,7 @@ async function generateLegalGuidance(caseData: any) {
         generatedBy: 'claude-ai'
       };
     } catch (error) {
+      if (signal?.aborted) throw error;
       errLog('Claude AI failed, falling back to rule-based system', error);
       // Fall through to rule-based system
     }

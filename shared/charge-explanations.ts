@@ -1,3 +1,5 @@
+import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
+import { texasStashHouseCaseSources } from "./texas-stash-house-sources";
 import { texasKidnappingCaseSources } from "./texas-kidnapping-sources";
 import { isHeldTexasBaseline } from "./texas-baseline-hold";
 import { texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedById, texasReviewedRecords, texasReviewedCitation, texasReviewedUrl } from "./texas-reviewed";
@@ -67,7 +69,7 @@ import { OHIO_HAZING_AND_PROTECTION_EXPLANATIONS } from "./ohio-hazing-and-prote
 import { OHIO_PATIENT_CARE_BATCH } from "./ohio-patient-care";
 import { OHIO_REVIEWED_BATCH, OHIO_UNTRANSLATED_CORRECTION_IDS } from "./ohio-reviewed-batch";
 import { FLORIDA_REVIEWED_BATCH } from "./florida-reviewed-batch";
-import { getChargeById } from "./criminal-charges";
+import { getChargeById, getVerifiedCitation } from "./criminal-charges";
 
 export interface LegalTermExplanation {
   term: string;
@@ -3761,34 +3763,20 @@ export const chargeExplanations: ChargeExplanation[] = [
    },
  ];
 
-// Full state name -> postal code, matching the normalization already used in
-// server/services/legal-accuracy-validator.ts and shared/jurisdiction-procedure-rules.ts.
-// Duplicated locally (not imported) because this file is shared with client bundles and
-// the validator lives server-side only.
-const STATE_NAME_TO_CODE: Record<string, string> = {
-  'CALIFORNIA': 'CA', 'TEXAS': 'TX', 'FLORIDA': 'FL', 'NEW YORK': 'NY',
-  'PENNSYLVANIA': 'PA', 'ILLINOIS': 'IL', 'OHIO': 'OH', 'GEORGIA': 'GA',
-  'NORTH CAROLINA': 'NC', 'MICHIGAN': 'MI', 'NEW JERSEY': 'NJ',
-  'VIRGINIA': 'VA', 'WASHINGTON': 'WA', 'ARIZONA': 'AZ', 'MASSACHUSETTS': 'MA',
-  'TENNESSEE': 'TN', 'INDIANA': 'IN', 'MISSOURI': 'MO', 'MARYLAND': 'MD',
-  'WISCONSIN': 'WI', 'COLORADO': 'CO', 'MINNESOTA': 'MN', 'SOUTH CAROLINA': 'SC',
-  'ALABAMA': 'AL', 'LOUISIANA': 'LA', 'KENTUCKY': 'KY', 'OREGON': 'OR',
-  'OKLAHOMA': 'OK', 'CONNECTICUT': 'CT', 'UTAH': 'UT', 'IOWA': 'IA',
-  'NEVADA': 'NV', 'ARKANSAS': 'AR', 'MISSISSIPPI': 'MS', 'KANSAS': 'KS',
-  'NEW MEXICO': 'NM', 'NEBRASKA': 'NE', 'WEST VIRGINIA': 'WV', 'IDAHO': 'ID',
-  'HAWAII': 'HI', 'NEW HAMPSHIRE': 'NH', 'MAINE': 'ME', 'MONTANA': 'MT',
-  'RHODE ISLAND': 'RI', 'DELAWARE': 'DE', 'SOUTH DAKOTA': 'SD', 'NORTH DAKOTA': 'ND',
-  'ALASKA': 'AK', 'VERMONT': 'VT', 'WYOMING': 'WY', 'DISTRICT OF COLUMBIA': 'DC',
-  'PUERTO RICO': 'PR', 'GUAM': 'GU', 'U.S. VIRGIN ISLANDS': 'VI',
-  'VIRGIN ISLANDS': 'VI', 'AMERICAN SAMOA': 'AS',
-  'NORTHERN MARIANA ISLANDS': 'MP', 'CNMI': 'MP',
-  'FEDERAL': 'federal',
-};
-
-function normalizeJurisdictionCode(jurisdiction: string): string {
-  const normalized = jurisdiction.toUpperCase().trim();
-  const mapped = STATE_NAME_TO_CODE[normalized] || normalized;
-  return mapped.toLowerCase();
+// A name pattern can match a different NY offense or degree. A legacy
+// explanation is usable for a specific choice only when its existing NY
+// references support that choice. Never manufacture a citation from the code.
+export function matchesNewYorkReference(reference: string, verified: string): boolean {
+  // A list of degrees or sections is not an exact explanation of any one.
+  if (/\b(?:former|formerly|repealed|superseded|obsolete|expired|replaced|renumbered|prior|historical)\b/i.test(reference)) return false;
+  if (!verified.includes(" § ") || /§§|,/.test(verified)) return false;
+  if (reference === verified) return true;
+  // Only a trailing descriptive label may follow a complete citation.
+  // Preserve subdivision markers such as (ii), (b), (1), including spaced forms.
+  if (!reference.startsWith(verified + ' (')) return false;
+  const label = reference.slice(verified.length).match(/^ \(([^()§]+)\)$/)?.[1];
+  if (!label || /^[ivxlcdm]+$/i.test(label)) return false;
+  return /^[a-z]{2,}(?:,? [a-z]+)*$/i.test(label) || /^\d+(?:st|nd|rd|th) degree$/i.test(label);
 }
 
 export interface ChargeExplanationWithJurisdiction extends ChargeExplanation {
@@ -3834,6 +3822,7 @@ export function getChargeExplanation(
       sources: [
         ...reviewed.references.map(ref => ({ citation: texasReviewedCitation(ref), url: texasReviewedUrl(ref), jurisdiction: "TX" })),
         ...texasKidnappingCaseSources(reviewed.id),
+        ...texasStashHouseCaseSources(reviewed.id),
         ...(reviewed.id === "tx-pc-38-04-vehicle" ? [{
           citation: "Fuller v. State, No. 03-18-00709-CR, pp. 7-10 (Tex. App. Austin, June 25, 2020), applying Adetomiwa v. State, 421 S.W.3d 922",
           url: "https://www.txcourts.gov/media/1448063/03-18-00709-cr-opinion.pdf", jurisdiction: "TX",
@@ -3926,6 +3915,16 @@ export function getChargeExplanation(
           ...(jurisdictionDetail ? { jurisdictionDetail } : {}),
           jurisdictionDetailMissing: !jurisdictionDetail,
         };
+      }
+
+      if (legacyCharge?.jurisdiction === "NY") {
+        const verified = getVerifiedCitation(legacyCharge);
+        if (!verified) return null;
+        const detail = resolved.jurisdictionDetail;
+        const nySources = (resolved.sources ?? []).filter(source => source.jurisdiction === "NY");
+        if ((!detail && !nySources.length) ||
+            (detail && !matchesNewYorkReference(detail.citation, verified)) ||
+            nySources.some(source => !matchesNewYorkReference(source.citation, verified))) return null;
       }
 
        // Comparative state-law prose is useful on research surfaces, but it must

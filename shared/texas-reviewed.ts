@@ -1,3 +1,8 @@
+import familyRelationships from "./texas-family-relationships.json";
+import familyDuty from "./texas-family-duty.json";
+import fraudRecruitment from "./texas-fraud-recruitment.json";
+import publicDanger from "./texas-public-danger.json";
+import stashHouse from "./texas-stash-house.json";
 import smuggling from "./texas-smuggling.json";
 import kidnapping from "./texas-kidnapping.json";
 import perjury from "./texas-perjury.json";
@@ -80,6 +85,11 @@ export function texasReviewedCitation(ref: { code: string; section: string; subd
 }
 
 export const texasReviewedRecords = [
+  ...familyRelationships,
+  ...familyDuty,
+  ...fraudRecruitment,
+  ...publicDanger,
+  ...stashHouse,
   ...smuggling,
   ...kidnapping,
   ...perjury,

@@ -20,11 +20,11 @@
 import { describe, it, expect, vi, beforeEach, afterAll } from 'vitest';
 
 // ── vi.hoisted(): variables created here are available inside vi.mock factories ──
-const { mockMessagesCreate } = vi.hoisted(() => {
+const { mockMessagesCreate, mockMessagesStream } = vi.hoisted(() => {
   // The SDK is mocked below. Initialize the service with a fake key, never a
   // developer's real credential, so these tests exercise the AI request offline.
   vi.stubEnv('ANTHROPIC_API_KEY', 'test-only-mocked-key');
-  return { mockMessagesCreate: vi.fn() };
+  return { mockMessagesCreate: vi.fn(), mockMessagesStream: vi.fn() };
 });
 afterAll(() => vi.unstubAllEnvs());
 
@@ -43,7 +43,7 @@ vi.mock('@anthropic-ai/sdk', () => {
     }
   }
   function MockAnthropic(this: any) {
-    this.messages = { create: mockMessagesCreate };
+    this.messages = { create: mockMessagesCreate, stream: mockMessagesStream };
   }
   (MockAnthropic as any).APIError = MockAPIError;
   return { default: MockAnthropic, APIError: MockAPIError };
@@ -94,7 +94,7 @@ vi.mock('@shared/jurisdiction-procedure-rules', async (importOriginal) => {
 });
 
 // ── Imports (after all vi.mock declarations) ──────────────────────────────────
-import { generateClaudeGuidance, scopeGuidanceToSelectedCharges } from '../server/services/claude-guidance';
+import { generateClaudeGuidance, streamClaudeGuidance, scopeGuidanceToSelectedCharges } from '../server/services/claude-guidance';
 import { generateEnhancedGuidance } from '../server/services/guidance-engine';
 
 // ── Shared test fixtures ──────────────────────────────────────────────────────
@@ -178,6 +178,14 @@ const REQUIRED_ARRAY_FIELDS = [
 describe('generateClaudeGuidance — happy path (mocked Anthropic SDK)', () => {
   beforeEach(() => {
     mockMessagesCreate.mockResolvedValue(makeMockApiResponse(VALID_CLAUDE_JSON));
+  });
+
+  it('never reuses a retained roadmap even for identical submissions', async () => {
+    const initial = mockMessagesCreate.mock.calls.length;
+    const a = await generateClaudeGuidance(BASE_CASE as any, 'synthetic-repeated-id');
+    const b = await generateClaudeGuidance(BASE_CASE as any, 'synthetic-repeated-id');
+    expect(mockMessagesCreate.mock.calls.length - initial).toBe(2);
+    expect(a).not.toBe(b);
   });
 
   it('returns a non-empty overview string', async () => {
@@ -416,7 +424,7 @@ describe('AI selected-charge scope guard', () => {
 
     const request = mockMessagesCreate.mock.calls.at(-1)?.[0];
     expect(request.messages[0].content).toContain(
-      'Criminal Possession of a Controlled Substance in the Third Degree (220.16)',
+      'Criminal Possession of a Controlled Substance in the Third Degree (N.Y. Penal Law § 220.16)',
     );
     expect(request.messages[0].content).not.toContain('Possession with Intent to Distribute');
   });
@@ -553,6 +561,33 @@ describe('AI selected-charge scope guard', () => {
 
 
 describe('reviewed classification alternatives in the actual AI request', () => {
+  it.each(['standard', 'stream'])('withholds disputed NY citations throughout the %s request', async variant => {
+    const selection = { ...BASE_CASE, jurisdiction: variant === 'stream' ? 'New York' : 'NY',
+      charges: ['ny-aggravated-assault', 'ny-assault-with-deadly-weapon', 'ny-trespass-after-warning', 'ny-vandalism'] };
+    const result = makeMockApiResponse(VALID_CLAUDE_JSON);
+    const streaming = variant === 'stream';
+    if (streaming) {
+      mockMessagesStream.mockReturnValueOnce({
+        async *[Symbol.asyncIterator]() {
+          yield {type:'content_block_delta', delta:{type:'text_delta', text:result.content[0].text}};
+        },
+        finalMessage: async () => result,
+      });
+      await streamClaudeGuidance(selection as any, () => {}, 'ny-reference-stream');
+    } else {
+      mockMessagesCreate.mockResolvedValueOnce(result);
+      await generateClaudeGuidance(selection as any, 'ny-reference-standard');
+    }
+    const request = (streaming ? mockMessagesStream : mockMessagesCreate).mock.calls.at(-1)![0];
+    const prompt = request.messages[0].content as string;
+    const line = prompt.split('\n').find(l => l.startsWith('CATALOG CHARGE DETAILS: '))!;
+    const details = JSON.parse(line.slice('CATALOG CHARGE DETAILS: '.length));
+    expect(details.map((item:any) => item.id)).toEqual(selection.charges);
+    expect(details.map((item:any) => item.citation)).toEqual([null, null, null, 'N.Y. Penal Law § 145.00']);
+    expect(prompt).toContain('A null citation is withheld');
+    expect(prompt).not.toMatch(/120\.(11|10|05)|140\.(10|05)/);
+  });
+
   it('carries both tiers and ordinary penalty conditions without inferring felony priors', async () => {
     mockMessagesCreate.mockResolvedValue(makeMockApiResponse(VALID_CLAUDE_JSON));
     await generateClaudeGuidance({ ...BASE_CASE, jurisdiction: 'CA', charges: ['ca-hsc-11377-a', 'ca-pen-490-4-a-1'], priorConvictions: true } as any, 'ca-alternative-tiers');

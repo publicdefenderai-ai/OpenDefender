@@ -1,0 +1,52 @@
+{
+  "ny:dcas:31215:2015": {
+    "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/31215.pdf",
+    "finalUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/reports/dcas-title-specs/31215.pdf",
+    "file": "evidence/nyc-title-31215.pdf",
+    "documentSha256": "51948d6604987fecb0044fdf91c14ccbcbb5a0e917a1a901b8da7c05db7c080d",
+    "byteLength": 196358,
+    "retrievedAt": "2026-12-10T22:31:25.103Z",
+    "dateMeaning": "Printed revision R 8.26.2015; not independently established legal effective date.",
+    "pages": [
+      "0e2ce522fe8cff3b8b2f91f2fc8288cf9b0621c9a452fc5103dec84826ed5824",
+      "130cec2d2499df57baf562cbce3c9e324f0e9aea0d46c2253f7e0a2dca1a9aa7",
+      "3def0d1ee90307d8594a2971aad68a48efe765f6ef4eb57cc10ea2bb8b3880c3",
+      "0150c93baea4bc5aa08b5f4227e5de6ce23f0cd57214d85bb041064d568b77ec",
+      "ac2f03e97f668cf8ccf4cc2e65882c335579a04aa40d18b730f7180801f02a45"
+    ]
+  },
+  "ny:dcas:exam:5142": {
+    "sourceUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+    "finalUrl": "https://www.nyc.gov/assets/dcas/downloads/pdf/noes/20255142000.pdf",
+    "file": "evidence/nyc-exam-5142.pdf",
+    "documentSha256": "5bae2868197cef5a09b0c7f7ff96a037c17dbc46c965ad1121fe0029db3f6e27",
+    "byteLength": 352408,
+    "retrievedAt": "2026-12-10T22:31:25.291Z",
+    "dateMeaning": "Exam application September 4-24, 2024; education cutoff January 31, 2025. These are examination deadlines, not offense effective dates.",
+    "pages": [
+      "7e69082464d4a08e047d4b539f5f3544a469ef84d2d1d4723683e31cebba83ed",
+      "cd31e5dca77abd92093f649fa15e713bd2f0e81afc43eb120c282a6aaf540046",
+      "aa1d2ae9481e817d606bbe1a569b1e7e518dfe1ed1fc99d5e4d26740bfcdf25b",
+      "f0c4abb7abd512ba4affbfd1e8ee6fe8cd23851f25b649f0a6ba4235058c80aa",
+      "fdde3593fc2a0cfd1ef22df0cdcd3036a6e9d1737b3bfae09b938c37736bfb36",
+      "562c132843fd510fc785a448000a78df471e7d92ce2b168a5d270f4935566bb4"
+    ]
+  },
+  "ny:civil-service:4412200:2023": {
+    "sourceUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+    "finalUrl": "https://www.cs.ny.gov/tsplan/tsp_display2.cfm?specCode=4412200F",
+    "file": "evidence/state-title-4412200.pdf",
+    "documentSha256": "9e8464cf05c6b630ea24803dfdd10a9f519fbf250c74951091c64c279e12c953",
+    "byteLength": 114718,
+    "retrievedAt": "2026-12-10T22:31:25.938Z",
+    "dateMeaning": "Printed Date: 7/2023. The standard expressly limits its minimum qualifications to the time it was written.",
+    "pages": [
+      "98ae52653ba844b98272d0c09cc21587eea646026e3ee46c531ab397cdcfa40b",
+      "faacdadf59862b6d24c8ffc5846beb8da2ad6c2903db6e485e566be1f9e21435",
+      "4968872c5e71f3307a4c5523d6a04235d658bd58f4c0e4e79531ab719a62d3a3",
+      "59695b3306a4144ffc92c6fab62c6a41f68d3869505d7874d989366294b07b0d",
+      "83195653f561e4e564addb7cb2cf27168c06e1cf5fc096ab737d06d8e0f96ac5",
+      "0b4c0f8ca5bfd386be3a516f52c05fbca3969a5278fb69b93346879f69e71a10"
+    ]
+  }
+}

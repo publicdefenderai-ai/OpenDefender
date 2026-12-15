@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Switch, Route, Redirect, useLocation } from "wouter";
+import { publicSessionCleared } from "./lib/guidance-recovery-storage";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { AnimatePresence } from "framer-motion";
@@ -305,12 +306,29 @@ function RouteLoading() {
 function App() {
   const [location] = useLocation();
   useKeyboardShortcuts();
+  const [publicSession, setPublicSession] = useState(0);
+  useEffect(() => {
+    const clear = (event: Event) => {
+      queryClient.removeQueries({ queryKey: ['/api/legal-guidance'] });
+      if (!(event instanceof CustomEvent) || event.detail !== 'peer') return;
+      // Drop the old view and pending callbacks only in affected public tools.
+      const url = new URL(window.location.href);
+      if (!/^\/(case-guidance|chat|document-summarizer)\/?$/.test(url.pathname)) return;
+      if (url.searchParams.has('session')) {
+        url.searchParams.delete('session');
+        window.history.replaceState(window.history.state, '', url);
+      }
+      setPublicSession(value => value + 1);
+    };
+    window.addEventListener(publicSessionCleared, clear);
+    return () => window.removeEventListener(publicSessionCleared, clear);
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>
       <ThemeProvider defaultTheme="light" storageKey="public-defender-theme">
         <NavigationGuardProvider>
-          <ChatProvider>
+          <ChatProvider key={publicSession}>
             <AttorneyProvider>
               <TooltipProvider>
                 <PageTitle />

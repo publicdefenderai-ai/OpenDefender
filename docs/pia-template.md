@@ -74,8 +74,8 @@ being sent. If the scope has changed, update the consent and privacy notice lang
 
 **Current policy commitments (from Privacy Policy page):**
 - Public guidance does not require an account, name, email address, or phone number
-- An essential 24-hour session cookie supports security and record ownership
-- Case and feedback records are held in server memory and generally expire within 24 hours or on restart; disclosed provider retention also applies
+- An essential six-hour session cookie supports security and record ownership
+- Case and feedback records are held in server memory and generally expire within six hours or on restart; disclosed provider retention also applies
 - Personal data is not sold; necessary processors and external data services are disclosed
 
 **Does this feature comply with all four commitments above?**

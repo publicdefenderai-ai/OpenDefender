@@ -19,7 +19,7 @@
  * response shaping untouched.
  */
 
-import { describe, it, expect, vi, beforeAll, afterEach } from 'vitest';
+import { describe, it, expect, vi, beforeAll, afterEach, afterAll } from 'vitest';
 import request from 'supertest';
 import express from 'express';
 import {
@@ -99,6 +99,7 @@ vi.mock('../server/storage', () => ({
       caseStore[record.sessionId] = record;
       return record;
     }),
+    deleteSessionData: vi.fn(),
     getLegalCase: vi.fn().mockImplementation(async (sessionId: string) => caseStore[sessionId] ?? null),
     getLegalCasesBySession: vi.fn().mockResolvedValue([]),
     updateLegalCaseGuidance: vi.fn().mockImplementation(async (sessionId: string, guidance: unknown) => {
@@ -227,9 +228,8 @@ vi.mock('../server/services/claude-guidance', () => ({
   streamClaudeGuidance: vi.fn(),
   testClaudeConnection: vi.fn().mockResolvedValue({ ok: true }),
   clearSessionCache: vi.fn(),
-  getGuidanceCacheKey: vi.fn().mockReturnValue('test-cache-key'),
   startOptionalSourceEnrichment: vi.fn().mockImplementation((...args: unknown[]) => {
-    const onUpdated = args[4] as (() => Promise<void> | void) | undefined;
+    const onUpdated = args[3] as (() => Promise<void> | void) | undefined;
     if (onUpdated) {
       enrichmentUpdateCallbacks.push(onUpdated);
     }
@@ -507,14 +507,17 @@ describe('POST /api/legal-guidance/rules — response envelope shape', () => {
     expect(res.body.guidance.chargeClassifications[0].id).not.toBe('ca-vehicular-homicide');
   });
 
-  it('uses a client-supplied sessionId when one is provided', async () => {
+  it('returns a fresh case ID even when a legacy caller supplies one', async () => {
     const sessionId = 'client-session-abc-123';
     const res = await request(testApp)
       .post('/api/legal-guidance/rules')
       .send({ ...VALID_BODY, sessionId })
       .expect(200);
 
-    expect(res.body.sessionId).toBe(sessionId);
+    expect(res.body.sessionId).not.toBe(sessionId);
+    expect(res.body.guidance.sessionId).toBe(res.body.sessionId);
+    expect(caseStore[sessionId]).toBeUndefined();
+    expect(caseStore[res.body.sessionId]).toBeDefined();
   });
 
   it('generates a UUID sessionId when none is supplied', async () => {
@@ -642,17 +645,21 @@ describe('legal guidance routes: canonical charge parity', () => {
     );
 
     try {
-      const sessionId = 'saved-ai-guidance-session';
+      const suppliedId = 'saved-ai-guidance-session';
       const createResponse = await request(testApp)
         .post('/api/legal-guidance')
         .send({
           ...VALID_BODY,
-          sessionId,
+          sessionId: suppliedId,
           charges: [CANONICAL_SUBDIVISION_CHARGE],
           incidentDescription: 'Mock case context for the saved-guidance test.',
         })
         .expect(200);
 
+      const sessionId = createResponse.body.sessionId;
+      expect(sessionId).toBeTruthy();
+      expect(sessionId).not.toBe(suppliedId);
+      expect(vi.mocked(generateClaudeGuidance).mock.calls.at(-1)?.[1]).toBe(sessionId);
       expect(createResponse.body.guidance.generatedBy).toBe('claude-ai');
       expect(chargeIdentity(createResponse.body.guidance)).toEqual(EXPECTED_CHARGE_IDENTITY);
 
@@ -689,12 +696,12 @@ describe('legal guidance routes: canonical charge parity', () => {
     );
 
     try {
-      const sessionId = 'saved-stream-guidance-session';
+      const suppliedId = 'saved-stream-guidance-session';
       const createResponse = await request(testApp)
         .post('/api/legal-guidance/stream')
         .send({
           ...VALID_BODY,
-          sessionId,
+          sessionId: suppliedId,
           charges: [CANONICAL_SUBDIVISION_CHARGE],
           incidentDescription: 'Mock case context for the saved-stream-guidance test.',
         })
@@ -702,6 +709,10 @@ describe('legal guidance routes: canonical charge parity', () => {
 
       const completeEvent = parseSseEvents(createResponse.text)
         .find((event) => event.type === 'complete');
+      const sessionId = completeEvent?.sessionId;
+      expect(sessionId).toBeTruthy();
+      expect(sessionId).not.toBe(suppliedId);
+      expect(vi.mocked(streamClaudeGuidance).mock.calls.at(-1)?.[2]).toBe(sessionId);
       expect(completeEvent?.success).toBe(true);
       expect(completeEvent?.guidance.generatedBy).toBe('claude-ai');
       expect(chargeIdentity(completeEvent?.guidance)).toEqual(EXPECTED_CHARGE_IDENTITY);
@@ -741,12 +752,12 @@ describe('legal guidance routes: canonical charge parity', () => {
     );
 
     try {
-      const sessionId = 'stream-enrichment-canonical-session';
+      const suppliedId = 'stream-enrichment-canonical-session';
       const createResponse = await request(testApp)
         .post('/api/legal-guidance/stream')
         .send({
           ...VALID_BODY,
-          sessionId,
+          sessionId: suppliedId,
           charges: [CANONICAL_SUBDIVISION_CHARGE],
           incidentDescription: 'Mock case context for the enrichment test.',
         })
@@ -754,6 +765,10 @@ describe('legal guidance routes: canonical charge parity', () => {
 
       const completeEvent = parseSseEvents(createResponse.text)
         .find((event) => event.type === 'complete');
+      const sessionId = completeEvent?.sessionId;
+      expect(sessionId).toBeTruthy();
+      expect(sessionId).not.toBe(suppliedId);
+      expect(vi.mocked(streamClaudeGuidance).mock.calls.at(-1)?.[2]).toBe(sessionId);
       expect(completeEvent?.success).toBe(true);
       expect(chargeIdentity(completeEvent?.guidance)).toEqual(EXPECTED_CHARGE_IDENTITY);
       expect(enrichmentUpdateCallbacks).toHaveLength(1);
@@ -1009,6 +1024,276 @@ describe('questionnaire answers in the returned plan', () => {
   it.each([true, false, null, undefined])('preserves attorney answer %s and unknown stage', async answer => {
     const res = await request(testApp).post('/api/legal-guidance/rules')
       .send({ ...VALID_BODY, hasAttorney: answer, caseStage: '', custodyStatus: 'released' }).expect(200);
+    expect(res.headers['cache-control']).toBe('no-store');
     expect(res.body.guidance.caseData).toMatchObject({ hasAttorney: answer ?? null, caseStage: 'unsure' });
   });
+});
+
+// Reuse the existing offline route harness; no provider or database connections.
+describe('public document and letter privacy HTTP boundaries', () => {
+  let privacyServer: import('node:http').Server;
+  beforeAll(async () => {
+    const { createServer } = await import('node:http');
+    const session = (await import('express-session')).default;
+    const app = express();
+    app.use(session({ secret: 'synthetic-http-test-session', resave: false, saveUninitialized: true }));
+    app.use(testApp);
+    privacyServer = createServer(app);
+    await new Promise<void>(resolve => privacyServer.listen(0, '127.0.0.1', resolve));
+  });
+  afterAll(async () => { if (privacyServer?.listening) await new Promise<void>(resolve => privacyServer.close(() => resolve())); });
+  it.each([
+    '/api/admin/attorney-review-status',
+    '/api/admin/citation-review/charges',
+    '/api/privacy-consent',
+    '/api/court-records/fixture',
+  ])('disallows caching even on denied or unmatched requests to %s', async path => {
+    await request(privacyServer).get(path).expect('Cache-Control', 'no-store');
+  });
+
+  it('rejects broad uploads and batches before invoking the provider', async () => {
+    const service = await import('../server/services/document-summarizer');
+    vi.mocked(service.summarizeDocument).mockClear();
+    vi.mocked(service.createSummaryBatch).mockClear();
+    for (const [endpoint, field] of [['summarize', 'document'], ['batch', 'documents']]) {
+      const response = await request(privacyServer).post(`/api/document-summary/${endpoint}`)
+        .field('consentGiven', 'true').field('summaryType', 'general')
+        .attach(field, Buffer.from('Synthetic notice.'), 'notice.txt');
+      expect(response.status).toBe(400);
+    }
+    expect(service.summarizeDocument).not.toHaveBeenCalled();
+    expect(service.createSummaryBatch).not.toHaveBeenCalled();
+  });
+  it('keeps generated document types and flag text out of operational logs', async () => {
+    const service = await import('../server/services/document-summarizer');
+    const log = vi.spyOn(console, 'log').mockImplementation(() => {});
+    try {
+      vi.mocked(service.summarizeDocument).mockResolvedValueOnce({
+        documentType: 'SYNTHETIC_PRIVATE_TYPE', usageMetrics: { inputTokens: 1, outputTokens: 1 },
+      } as any);
+      await request(privacyServer).post('/api/document-summary/summarize')
+        .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
+        .attach('document', Buffer.from('Fictional report.'), 'report.txt')
+        .expect(200).expect('Cache-Control', 'no-store');
+      expect(service.summarizeDocument).toHaveBeenLastCalledWith(expect.objectContaining({
+        summaryType: 'police_report', filename: 'Uploaded document',
+      }));
+      await request(privacyServer).post('/api/guidance/flag')
+        .send({ flagReason: 'unclear', jurisdiction: 'SYNTHETIC_PRIVATE_FLAG' })
+        .expect(200).expect('Cache-Control', 'no-store');
+      expect(JSON.stringify(log.mock.calls)).not.toContain('SYNTHETIC_PRIVATE');
+    } finally {
+      log.mockRestore();
+    }
+  });
+  it('keeps the existing batch provider path for permitted police reports', async () => {
+    const service = await import('../server/services/document-summarizer');
+    vi.mocked(service.createSummaryBatch).mockResolvedValueOnce({ batchId: 'synthetic-batch' } as any);
+    const owner = request.agent(privacyServer);
+    const response = await owner.post('/api/document-summary/batch')
+      .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
+      .attach('documents', Buffer.from('Fictional report.'), 'report.txt');
+    expect(response.status).toBe(200);
+    expect(service.createSummaryBatch).toHaveBeenLastCalledWith([expect.objectContaining({ summaryType: 'police_report' })]);
+    expect(response.headers['cache-control']).toBe('no-store');
+    const path = '/api/document-summary/batch/synthetic-batch';
+    const lookup = vi.mocked(service.getSummaryBatchStatus);
+    lookup.mockClear().mockResolvedValue({ batchId: 'synthetic-batch' } as any);
+    await request(privacyServer).get(path).expect(404).expect('Cache-Control', 'no-store');
+    await owner.get(path + '-other').expect(404);
+    expect(lookup).not.toHaveBeenCalled();
+    await owner.get(path).expect(200).expect('Cache-Control', 'no-store');
+    await owner.delete('/api/session/synthetic-case-only').expect(200);
+    expect(service.cancelSummaryBatch).not.toHaveBeenCalled();
+    await owner.get(path).expect(200);
+    await owner.post('/api/session/clear').send({}).expect(200);
+    expect(service.cancelSummaryBatch).toHaveBeenCalledTimes(1);
+    await owner.get(path).expect(404);
+    expect(service.cancelSummaryBatch).toHaveBeenCalledWith('synthetic-batch');
+    expect(lookup).toHaveBeenCalledTimes(2);
+  });
+  it('rejects old narrative letter requests and serves fixed templates', async () => {
+    expect((await request(privacyServer).post('/api/generate-letter').send({ letterType: 'utility-hardship', answers: { 'Additional context': 'My account of events' } })).status).toBe(400);
+    const response = await request(privacyServer).post('/api/generate-letter').send({ letterType: 'utility-hardship', answers: { response: 'written' } });
+    expect(response.status).toBe(200);
+    expect(response.body.letter).toContain('Please respond in writing');
+  });
+});
+
+// Use fresh route limiters so the in-flight and multi-browser exercises
+// have their own submission budget, independent of other HTTP fixtures.
+describe('clear-session ownership and guidance races', () => {
+  let privacyServer: import('node:http').Server;
+  beforeAll(async () => {
+    const { registerRoutes } = await import('../server/routes');
+    const session = (await import('express-session')).default;
+    const app = express();
+    app.use(session({ secret: 'synthetic-clear-session', resave: false, saveUninitialized: true }));
+    app.use(express.json());
+    privacyServer = await registerRoutes(app);
+    await new Promise<void>(resolve => privacyServer.listen(0, '127.0.0.1', resolve));
+  });
+  afterAll(async () => { if (privacyServer?.listening) await new Promise<void>(resolve => privacyServer.close(() => resolve())); });
+  it('revokes only the caller’s batches when clearing a foreign case returns 403', async () => {
+    const service = await import('../server/services/document-summarizer');
+    const owner = request.agent(privacyServer);
+    const caller = request.agent(privacyServer);
+    const created = await owner.post('/api/legal-guidance/rules').send(VALID_BODY).expect(200);
+    const sessionId = created.body.sessionId;
+    const cancel = vi.mocked(service.cancelSummaryBatch).mockClear();
+    for (const [browser, batchId] of [[owner, 'owner-job'], [caller, 'caller-job']] as const) {
+      vi.mocked(service.createSummaryBatch).mockResolvedValueOnce({ batchId } as any);
+      await browser.post('/api/document-summary/batch')
+        .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
+        .attach('documents', Buffer.from('Fictional report.'), 'report.txt').expect(200);
+    }
+    await caller.delete('/api/session/' + sessionId).expect(403);
+    expect(cancel).not.toHaveBeenCalled();
+    await caller.post('/api/session/clear').send({ sessionId }).expect(403);
+    expect(cancel.mock.calls).toEqual([['caller-job']]);
+    await caller.get('/api/document-summary/batch/caller-job').expect(404);
+    vi.mocked(service.getSummaryBatchStatus).mockResolvedValueOnce({ batchId: 'owner-job' } as any);
+    await owner.get('/api/document-summary/batch/owner-job').expect(200);
+    await owner.get('/api/legal-guidance/' + sessionId).expect(200);
+  });
+
+  it.each(['rules', 'stream', 'ordinary'])('clears only the late %s case cache if the final write fails after clear', async mode => {
+    const { clearSessionCache } = await import('../server/services/claude-guidance');
+    const browser = request.agent(privacyServer);
+    await browser.get('/api/privacy-consent');
+    vi.mocked(clearSessionCache).mockClear();
+    let entered!: (id: string) => void;
+    let fail!: () => void;
+    const writing = new Promise<string>(resolve => { entered = resolve; });
+    vi.mocked(storage.createLegalCase).mockImplementationOnce(caseData => {
+      entered(caseData.sessionId);
+      return new Promise((_, reject) => { fail = () => reject(new Error('Synthetic storage failure')); });
+    });
+    const path = mode === 'ordinary' ? '/api/legal-guidance' : '/api/legal-guidance/' + mode;
+    const pending = browser.post(path).send(VALID_BODY).then(response => response);
+    const id = await Promise.race([writing, pending.then(() => { throw Error('Write never started'); })]);
+    try {
+      await browser.post('/api/session/clear').send({}).expect(200);
+      const result = await pending;
+      if (mode === 'stream') expect(parseSseEvents(result.text)).toEqual([{ type: 'error', code: 'SESSION_EXPIRED' }]);
+      else expect(result.status).toBe(409);
+    } finally {
+      fail();
+    }
+    await vi.waitFor(() => expect(vi.mocked(clearSessionCache).mock.calls).toEqual([[id]]));
+    expect(caseStore[id]).toBeUndefined();
+  });
+
+  it.each(['rules', 'ai'])('discards late %s results without clearing a second browser', async mode => {
+    const { validateLegalGuidance } = await import('../server/services/legal-accuracy-validator');
+    const { generateClaudeGuidance } = await import('../server/services/claude-guidance');
+    const owner = request.agent(privacyServer);
+    const { clearSessionCache } = await import('../server/services/claude-guidance');
+    vi.mocked(clearSessionCache).mockClear();
+    await owner.get('/api/privacy-consent');
+    const previous = process.env.ANTHROPIC_API_KEY;
+    process.env.ANTHROPIC_API_KEY = 'fixture';
+    let started!: () => void;
+    let finish!: () => void;
+    const pending = new Promise<void>(resolve => { started = resolve; });
+    const gate = new Promise<void>(resolve => { finish = resolve; });
+    if (mode === 'rules') {
+      vi.mocked(validateLegalGuidance).mockImplementationOnce(async () => {
+        started();
+        await gate;
+        return { isValid: true, issues: [] } as any;
+      });
+    } else {
+      vi.mocked(generateClaudeGuidance).mockImplementationOnce(async () => {
+        started();
+        await gate;
+        return MOCK_AI_GUIDANCE_WITH_DRIFTING_CHARGE as any;
+      });
+    }
+    try {
+      const { generateEnhancedGuidance } = await import('../server/services/guidance-engine');
+      const late = owner.post(mode === 'rules' ? '/api/legal-guidance/rules' : '/api/legal-guidance')
+        .send({ ...VALID_BODY, incidentDescription: 'Mock synthetic incident description for testing.' })
+        .then(res => res);
+      await Promise.race([pending, late.then(() => { throw Error('Request ended before fixture started'); })]);
+      const sessionId = mode === 'rules'
+        ? (vi.mocked(generateEnhancedGuidance).mock.calls.at(-1)?.[0] as {sessionId: string}).sessionId
+        : vi.mocked(generateClaudeGuidance).mock.calls.at(-1)?.[1];
+      expect(sessionId).toEqual(expect.any(String));
+      const independent = await request(privacyServer).post('/api/legal-guidance/rules')
+        .send(VALID_BODY).expect(200);
+      await owner.post('/api/session/clear').send({}).expect(200);
+      // Notification must not wait for the provider. Then verify the late
+      // completion reached its discard guard before inspecting storage.
+      const response = await late;
+      expect(response.status).toBe(409);
+      expect(response.body).toEqual({ success: false, code: 'SESSION_EXPIRED' });
+      if (mode === 'ai') expect(vi.mocked(generateClaudeGuidance).mock.calls.at(-1)?.[2]?.aborted).toBe(true);
+      finish();
+      await vi.waitFor(() => expect(clearSessionCache).toHaveBeenCalledWith(sessionId));
+      expect(caseStore[sessionId!]).toBeUndefined();
+      expect(caseStore[independent.body.sessionId]).toBeDefined();
+    } finally {
+      finish();
+      if (previous === undefined) delete process.env.ANTHROPIC_API_KEY;
+      else process.env.ANTHROPIC_API_KEY = previous;
+    }
+  });
+
+  it.each(['clear', 'delete'])('scopes stream cancellation on %s and permits fresh guidance', async action => {
+    const { streamClaudeGuidance } = await import('../server/services/claude-guidance');
+    const owner = request.agent(privacyServer);
+    const { clearSessionCache } = await import('../server/services/claude-guidance');
+    vi.mocked(clearSessionCache).mockClear();
+    await owner.get('/api/privacy-consent');
+    const previous = process.env.ANTHROPIC_API_KEY;
+    process.env.ANTHROPIC_API_KEY = 'fixture';
+    let started!: () => void;
+    let finish!: () => void;
+    const pending = new Promise<void>(resolve => { started = resolve; });
+    const gate = new Promise<void>(resolve => { finish = resolve; });
+    vi.mocked(streamClaudeGuidance).mockImplementationOnce(async (_, chunk) => {
+      started();
+      await gate;
+      chunk('late-content');
+      return MOCK_AI_GUIDANCE_WITH_DRIFTING_CHARGE as any;
+    });
+    try {
+      const previousCase = action === 'delete'
+        ? await owner.post('/api/legal-guidance/rules').send(VALID_BODY).expect(200)
+        : undefined;
+      const late = owner.post('/api/legal-guidance/stream')
+        .send({ ...VALID_BODY, incidentDescription: 'Synthetic.' })
+        .then(res => res);
+      await Promise.race([pending, late.then(() => { throw Error('Stream ended before fixture started'); })]);
+      const pendingId = vi.mocked(streamClaudeGuidance).mock.calls.at(-1)?.[2];
+      expect(pendingId).toEqual(expect.any(String));
+      if (previousCase) await owner.delete('/api/session/' + previousCase.body.sessionId).expect(200);
+      else await owner.post('/api/session/clear').send({}).expect(200);
+      const fresh = await owner.post('/api/legal-guidance/rules').send(VALID_BODY).expect(200);
+      if (action === 'delete') {
+        expect(vi.mocked(streamClaudeGuidance).mock.calls.at(-1)?.[3]?.aborted).toBe(false);
+        finish();
+        const result = await late;
+        expect(result.text).toContain('late-content');
+        expect(result.text).toContain('complete');
+        expect(result.text).not.toContain('SESSION_EXPIRED');
+        return;
+      }
+      const result = await late;
+      expect(result.text).toBe('data: {"type":"error","code":"SESSION_EXPIRED"}\n\n');
+      expect(vi.mocked(streamClaudeGuidance).mock.calls.at(-1)?.[3]?.aborted).toBe(true);
+      expect(result.text).not.toContain('late-content');
+      expect(result.text).not.toContain('complete');
+      finish();
+      await vi.waitFor(() => expect(clearSessionCache).toHaveBeenCalledWith(pendingId));
+      expect(caseStore[pendingId!]).toBeUndefined();
+      expect(caseStore[fresh.body.sessionId]).toBeDefined();
+    } finally {
+      finish();
+      if (previous === undefined) delete process.env.ANTHROPIC_API_KEY;
+      else process.env.ANTHROPIC_API_KEY = previous;
+    }
+  });
+
 });

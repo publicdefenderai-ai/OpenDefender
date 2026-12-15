@@ -1,3 +1,4 @@
+import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Claude AI-Powered Legal Guidance Service
 // Using direct Anthropic API with user-provided API key
@@ -28,63 +29,15 @@ if (!apiKey) {
   });
 }
 
-// Simple in-memory cache for identical requests (expires after 15 minutes for privacy)
-// Shorter TTL reduces risk of data persistence while maintaining performance
-interface CacheEntry {
-  response: ClaudeGuidance;
-  timestamp: number;
-}
-const responseCache = new Map<string, CacheEntry>();
-// Reverse index: sessionId -> Set of cache keys belonging to that session
-const sessionCacheKeys = new Map<string, Set<string>>();
-const CACHE_TTL = 15 * 60 * 1000; // 15 minutes in milliseconds (privacy-focused)
-let cacheGeneration = 0;
+// Tokens exist only while a case has validation work in flight. Reusing a
+// cleared case ID must never make an older completion current again.
+const pendingEnrichment = new Map<string, Set<symbol>>();
 
-// Clean up expired cache entries periodically (every 5 minutes)
-setInterval(() => {
-  const now = Date.now();
-  const keysToDelete: string[] = [];
-
-  responseCache.forEach((entry, key) => {
-    if (now - entry.timestamp > CACHE_TTL) {
-      keysToDelete.push(key);
-    }
-  });
-
-  if (keysToDelete.length > 0) {
-    keysToDelete.forEach(key => responseCache.delete(key));
-    // Also prune the reverse index
-    sessionCacheKeys.forEach((keys, sid) => {
-      keysToDelete.forEach(k => keys.delete(k));
-      if (keys.size === 0) sessionCacheKeys.delete(sid);
-    });
-    devLog('privacy', `Cleared ${keysToDelete.length} expired cache entries`);
-  }
-}, 5 * 60 * 1000); // Run cleanup every 5 minutes
-
-// Function to clear cache for a specific session (call on session end)
+// Do not retain a second copy of a completed roadmap. Only in-flight
+// validation tokens need invalidation when the owning case is removed.
 export function clearSessionCache(sessionId?: string): void {
-  cacheGeneration += 1;
-  if (!sessionId) {
-    responseCache.clear();
-    sessionCacheKeys.clear();
-    devLog('privacy', 'All guidance cache cleared');
-  } else {
-    const keys = sessionCacheKeys.get(sessionId);
-    if (keys) {
-      keys.forEach(k => responseCache.delete(k));
-      sessionCacheKeys.delete(sessionId);
-      devLog('privacy', `Cleared ${keys.size} cache entries for session ${sessionId.slice(0, 8)}...`);
-    }
-  }
-}
-
-export function getGuidanceCacheKey(caseDetails: CaseDetails, sessionId?: string): string {
-  const processedDetails = isPIIRedactionEnabled()
-    ? redactCaseDetails(caseDetails).redactedDetails
-    : caseDetails;
-  const baseKey = generateCacheKey(processedDetails);
-  return sessionId ? `${sessionId}:${baseKey}` : baseKey;
+  if (sessionId) pendingEnrichment.delete(sessionId);
+  else pendingEnrichment.clear();
 }
 
 interface CaseDetails {
@@ -218,17 +171,24 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   const charges = caseDetails.chargesUnknown ? [] : selectedChargeIds(caseDetails)
     .map(id => getChargeById(id))
     .filter((charge): charge is NonNullable<typeof charge> => Boolean(charge &&
-      charge.jurisdiction === caseDetails.jurisdiction.trim().toUpperCase()));
-  const selected = charges.map(charge => `${charge.name} (${charge.code})`);
-  const reviewedDetails = charges.map(charge => ({
-    id: charge.id,
-    title: charge.name,
-    citation: getVerifiedCitation(charge) ?? charge.code,
-    categories: charge.categories?.length ? charge.categories : [charge.category],
-    displayTier: charge.category,
-    description: charge.description,
-    maxPenalty: charge.maxPenalty,
-  }));
+      normalizeJurisdictionCode(charge.jurisdiction) === normalizeJurisdictionCode(caseDetails.jurisdiction)));
+  // Both the human-readable scope and the structured details reach the
+  // provider. A raw NY catalog code may itself be the disputed reference.
+  const selected: string[] = [];
+  const reviewedDetails = charges.map(charge => {
+    const citation = getVerifiedCitation(charge) ?? (charge.jurisdiction === 'NY' ? null : charge.code);
+    const label = charge.jurisdiction === 'NY' ? citation : charge.code;
+    selected.push(label ? `${charge.name} (${label})` : charge.name);
+    return {
+      id: charge.id,
+      title: charge.name,
+      citation,
+      categories: charge.categories?.length ? charge.categories : [charge.category],
+      displayTier: charge.category,
+      description: charge.description,
+      maxPenalty: charge.maxPenalty,
+    };
+  });
 
   if (selected.length === 0) {
     return 'The specific charges are unknown or were not recognized. Do not infer a specific offense or degree.';
@@ -238,6 +198,8 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   return [
     `Selected charges only: ${selected.join('; ')}`,
     'CATALOG CHARGE DETAILS: ' + JSON.stringify(reviewedDetails),
+    ...(reviewedDetails.some(detail => detail.citation === null)
+      ? ['A null citation is withheld. Do not infer or supply a statutory reference for that charge.'] : []),
     'The categories array lists alternatives. displayTier is for catalog display/counting only, not the filed classification or a sentence prediction.',
     'Use the reviewed description and penalty conditions. Do not assume a felony alternative, qualifying prior conviction, registration requirement or enhancement applies without supporting facts. A generic prior-convictions answer does not establish a qualifying prior.',
     'When the filing classification or triggering facts are unknown, explain the alternatives conditionally and ask the user to confirm the charged subdivision and classification with counsel.',
@@ -365,7 +327,7 @@ function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: Valid
   };
 
   // Keep the original object identity so a completed background enrichment is
-  // visible to the ephemeral stored case and any cached response.
+  // visible to the ephemeral stored case.
   if (guidance.validation) {
     Object.assign(guidance.validation, nextValidation);
   } else {
@@ -377,24 +339,27 @@ function startOptionalSourceEnrichment(
   guidance: ClaudeGuidance,
   context: { jurisdiction: string; charges: string | string[]; caseStage?: string },
   phaseStart: number,
-  cacheKey?: string,
   onUpdated?: () => Promise<void> | void,
+  sessionId?: string,
 ): void {
-  const generation = cacheGeneration;
+  const scope = sessionId ?? '';
+  const token = Symbol();
+  const pending = pendingEnrichment.get(scope) ?? new Set<symbol>();
+  pending.add(token);
+  pendingEnrichment.set(scope, pending);
+  const current = () => pendingEnrichment.get(scope) === pending && pending.has(token);
   // Synthetic release checks must not contact live enrichment providers.
   void validateLegalGuidance(guidance, context, {
     includeExternalSources: process.env.RELEASE_CHECK !== "true",
   })
     .then(async (validationResult) => {
-      if (generation !== cacheGeneration) return;
+      if (!current()) return;
       setGuidanceValidation(guidance, validationResult);
-      if (cacheKey) {
-        responseCache.set(cacheKey, { response: guidance, timestamp: Date.now() });
-      }
       await onUpdated?.();
       opsLog('guidance', `Optional source enrichment completed in ${Date.now() - phaseStart}ms`);
     })
     .catch(() => {
+      if (!current()) return;
       if (guidance.validation?.sourceEnrichment) {
         guidance.validation.sourceEnrichment = {
           ...guidance.validation.sourceEnrichment,
@@ -403,6 +368,10 @@ function startOptionalSourceEnrichment(
         };
       }
       opsLog('guidance', `Optional source enrichment failed after ${Date.now() - phaseStart}ms`);
+    })
+    .finally(() => {
+      pending.delete(token);
+      if (!pending.size && pendingEnrichment.get(scope) === pending) pendingEnrichment.delete(scope);
     });
 }
 
@@ -787,32 +756,6 @@ Remember: Use simple language, prioritize by urgency, and frame all guidance as 
   return prompt;
 }
 
-// Generate cache key from case details
-function generateCacheKey(caseDetails: CaseDetails): string {
-  // Create deterministic hash of ALL case details fields to avoid cache collisions
-  const hash = crypto.createHash('sha256');
-  hash.update(JSON.stringify({
-    jurisdiction: caseDetails.jurisdiction,
-    charges: caseDetails.charges,
-    caseStage: caseDetails.caseStage,
-    caseStageWasBlank: caseDetails.caseStageWasBlank,
-    chargesUnknown: caseDetails.chargesUnknown,
-    custodyStatus: caseDetails.custodyStatus,
-    hasAttorney: caseDetails.hasAttorney,
-    selectedConcerns: caseDetails.selectedConcerns,
-    civilUrgency: caseDetails.civilUrgency,
-    language: caseDetails.language,
-    supervisionStatus: caseDetails.supervisionStatus,
-    priorConvictions: caseDetails.priorConvictions,
-    citizenshipStatus: caseDetails.citizenshipStatus,
-    hasMinorChildren: caseDetails.hasMinorChildren,
-    hasProfessionalLicense: caseDetails.hasProfessionalLicense,
-    hasHousingAssistance: caseDetails.hasHousingAssistance,
-    schoolZoneStatus: caseDetails.schoolZoneStatus,
-  }));
-  return hash.digest('hex');
-}
-
 // Improved JSON extraction with multiple fallback strategies
 function repairJSON(jsonText: string): string {
   let repaired = jsonText;
@@ -1075,7 +1018,8 @@ function validateClaudeResponse(data: any): void {
 async function callClaudeWithRetry(
   systemPrompt: string,
   userPrompt: string,
-  maxRetries: number = 1
+  maxRetries: number = 1,
+  signal?: AbortSignal,
 ): Promise<Anthropic.Messages.Message> {
   // Check if API is configured
   if (!anthropic) {
@@ -1092,8 +1036,11 @@ async function callClaudeWithRetry(
       
       const startTime = Date.now();
       
-      // Wrap the API call in a timeout promise to ensure it actually times out
+      // Use a bounded request even if the browser remains connected.
       const timeoutMs = 150000; // 150 seconds - slightly longer than SDK timeout for complex legal guidance
+      signal?.throwIfAborted();
+      const timeout = AbortSignal.timeout(timeoutMs);
+      const requestSignal = signal ? AbortSignal.any([signal, timeout]) : timeout;
       const apiCallPromise = anthropic.messages.create({
         model: CLAUDE_MODEL,
         max_tokens: 6000,
@@ -1111,14 +1058,16 @@ async function callClaudeWithRetry(
             content: userPrompt,
           },
         ],
+      }, { signal: requestSignal });
+
+      const message = await apiCallPromise.catch(error => {
+        // The SDK wraps abort causes. Only the deadline gets timeout handling.
+        if (timeout.aborted && requestSignal.reason === timeout.reason) {
+          throw new Error('AI service request timed out');
+        }
+        throw error;
       });
-      
-      const timeoutPromise = new Promise<never>((_, reject) => {
-        setTimeout(() => reject(new Error('Claude API timed out after 150 seconds')), timeoutMs);
-      });
-      
-      const message = await Promise.race([apiCallPromise, timeoutPromise]);
-      
+
       devLog('claude', `API responded in ${Date.now() - startTime}ms`);
       devLog('claude', 'Response usage', message.usage);
       
@@ -1129,7 +1078,7 @@ async function callClaudeWithRetry(
       // Check if this is an overloaded error (529) that we should retry
       const isOverloaded = error instanceof Anthropic.APIError && error.status === 529;
       
-      if (isOverloaded && attempt < maxRetries) {
+      if (!signal?.aborted && isOverloaded && attempt < maxRetries) {
         devLog('claude', `API overloaded on attempt ${attempt + 1}, will retry...`);
         // Add a delay before retry on overloaded responses
         const delay = 3000;
@@ -1148,9 +1097,11 @@ async function callClaudeWithRetry(
 
 export async function generateClaudeGuidance(
   caseDetails: CaseDetails,
-  sessionId?: string
+  sessionId?: string,
+  signal?: AbortSignal,
 ): Promise<ClaudeGuidance> {
-  // CRITICAL: Redact PII before any processing (cache, API calls, logs)
+  signal?.throwIfAborted();
+  // CRITICAL: Redact PII before any processing (API calls, logs)
   // This ensures no personally identifiable information reaches Claude or our systems
   let processedDetails = caseDetails;
   
@@ -1175,17 +1126,6 @@ export async function generateClaudeGuidance(
     }
   }
   
-  // Check cache using redacted details (prevents PII in cache keys)
-  // Prefix with sessionId so per-session clearing is exact rather than clearing the whole cache
-  const baseKey = generateCacheKey(processedDetails);
-  const cacheKey = sessionId ? `${sessionId}:${baseKey}` : baseKey;
-  const cachedEntry = responseCache.get(cacheKey);
-
-  if (cachedEntry && (Date.now() - cachedEntry.timestamp) < CACHE_TTL) {
-    devLog('claude', 'Cache hit for guidance request');
-    return cachedEntry.response;
-  }
-
   try {
     const guidanceStart = Date.now();
     const systemPrompt = buildSystemPrompt(processedDetails.language);
@@ -1200,7 +1140,7 @@ export async function generateClaudeGuidance(
     devLog('claude', `Prompt length: ${userPrompt.length} characters`);
     devLog('claude', 'Making API request to Claude (with retry on timeout)...');
 
-    const message = await callClaudeWithRetry(systemPrompt, userPrompt, 1);
+    const message = await callClaudeWithRetry(systemPrompt, userPrompt, 1, signal);
     opsLog('guidance', `Claude generation completed in ${Date.now() - guidanceStart}ms`);
 
     // Extract the text content
@@ -1286,7 +1226,7 @@ export async function generateClaudeGuidance(
     // Run rule-based safety scan on the serialized guidance before returning to client
     try {
       const guidanceText = JSON.stringify(guidance);
-      const scanResult = scanGuidanceForDangerContent(guidanceText, cacheKey.slice(0, 8));
+      const scanResult = scanGuidanceForDangerContent(guidanceText, crypto.randomUUID().slice(0, 8));
       if (scanResult.hasDangerContent) {
         devLog('safety', `Safety scan flagged categories: ${scanResult.dangerFlags.join(', ')}`);
         const stripped = stripDangerousItems(guidance.immediateActions, guidance.avoidActions);
@@ -1339,17 +1279,7 @@ export async function generateClaudeGuidance(
       },
     ];
 
-    // Cache the successful response (including validation)
-    responseCache.set(cacheKey, {
-      response: guidance,
-      timestamp: Date.now(),
-    });
-    // Register in the reverse index so clearSessionCache(sessionId) can find this key
-    if (sessionId) {
-      if (!sessionCacheKeys.has(sessionId)) sessionCacheKeys.set(sessionId, new Set());
-      sessionCacheKeys.get(sessionId)!.add(cacheKey);
-    }
-
+    signal?.throwIfAborted();
     opsLog('guidance', `Core roadmap ready in ${Date.now() - guidanceStart}ms`);
     return guidance;
   } catch (error) {
@@ -1385,8 +1315,10 @@ export async function generateClaudeGuidance(
 export async function streamClaudeGuidance(
   caseDetails: CaseDetails,
   onChunk: (text: string) => void,
-  sessionId?: string
+  sessionId?: string,
+  signal?: AbortSignal,
 ): Promise<ClaudeGuidance> {
+  signal?.throwIfAborted();
   if (!anthropic) {
     throw new Error('AI guidance service is not configured. Please contact support or try again later.');
   }
@@ -1402,16 +1334,6 @@ export async function streamClaudeGuidance(
         breakdown: { names: stats.name, emails: stats.email, phones: stats.phone, ssn: stats.ssn, creditCards: stats.creditCard, addresses: stats.address, dob: stats.dob },
       });
     }
-  }
-
-  // Cache check — on a hit, emit the full JSON as a single chunk and return
-  const baseKey = generateCacheKey(processedDetails);
-  const cacheKey = sessionId ? `${sessionId}:${baseKey}` : baseKey;
-  const cachedEntry = responseCache.get(cacheKey);
-  if (cachedEntry && (Date.now() - cachedEntry.timestamp) < CACHE_TTL) {
-    devLog('claude', 'Cache hit — skipping stream, returning cached guidance');
-    onChunk(JSON.stringify(cachedEntry.response));
-    return cachedEntry.response;
   }
 
   const guidanceStart = Date.now();
@@ -1430,6 +1352,7 @@ export async function streamClaudeGuidance(
   let fullText = '';
 
   try {
+    signal?.throwIfAborted();
     const stream = anthropic.messages.stream({
       model: CLAUDE_MODEL,
       max_tokens: 6000,
@@ -1442,7 +1365,7 @@ export async function streamClaudeGuidance(
         },
       ],
       messages: [{ role: 'user', content: userPrompt }],
-    });
+    }, { signal });
 
     // Stream text tokens to caller via event iteration (SDK 0.37 API)
     for await (const event of stream) {
@@ -1531,7 +1454,7 @@ export async function streamClaudeGuidance(
     // Safety scan
     try {
       const guidanceText = JSON.stringify(guidance);
-      const scanResult = scanGuidanceForDangerContent(guidanceText, cacheKey.slice(0, 8));
+      const scanResult = scanGuidanceForDangerContent(guidanceText, crypto.randomUUID().slice(0, 8));
       if (scanResult.hasDangerContent) {
         const stripped = stripDangerousItems(guidance.immediateActions, guidance.avoidActions);
         guidance.immediateActions = stripped.immediateActions;
@@ -1570,13 +1493,7 @@ export async function streamClaudeGuidance(
       },
     ];
 
-    // Cache the result
-    responseCache.set(cacheKey, { response: guidance, timestamp: Date.now() });
-    if (sessionId) {
-      if (!sessionCacheKeys.has(sessionId)) sessionCacheKeys.set(sessionId, new Set());
-      sessionCacheKeys.get(sessionId)!.add(cacheKey);
-    }
-
+    signal?.throwIfAborted();
     opsLog('guidance', `Core streamed roadmap ready in ${Date.now() - guidanceStart}ms`);
     return guidance;
   } catch (error: any) {

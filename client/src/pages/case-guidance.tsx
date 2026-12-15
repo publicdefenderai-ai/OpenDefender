@@ -1,3 +1,7 @@
+import {
+  GUIDANCE_RECOVERY_STORAGE_KEY, RECOVERY_TTL_MS, clearStoredGuidanceRecovery,
+  notifyOtherTabsOfClear, publicSessionCleared, readStoredGuidanceRecovery, scheduleRecoveryExpiry, type StoredGuidanceRecovery,
+} from '@/lib/guidance-recovery-storage';
 import { BrandShieldIcon } from "@/components/brand-logo";
 import { useState, useEffect, useCallback, useRef } from "react";
 import { useTranslation } from "react-i18next";
@@ -33,8 +37,11 @@ import { GuidanceDashboard } from "@/components/legal/guidance-dashboard";
 import { useLegalGuidance, useAIAvailability } from "@/hooks/use-legal-data";
 import { legalDataApi } from "@/lib/legal-data";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
-import { OhioChargeConfirmationError, ohioReselectionNotice } from "@/lib/ohio-guidance-output";
+import { guidanceExportNotice } from "@/lib/guidance-export-error";
+import { requiresOhioChargeConfirmation } from "@/lib/ohio-guidance-output";
+import { hasHeldTexasBaseline } from "@shared/texas-baseline-hold";
 import { generateGuidancePDF } from "@/lib/pdf-generator";
+import { requiresNewYorkReselection, hasHeldNewYorkPlaceholder } from "@shared/new-york-placeholder-hold";
 import { normalizeGuidance, type GuidanceViewModel } from "@shared/guidance-view-model";
 import { useNavigationGuard } from "@/contexts/navigation-guard";
 import { useToast } from "@/hooks/use-toast";
@@ -46,58 +53,6 @@ import {
 } from "@/lib/case-guidance-retry";
 
 type EnhancedGuidanceResult = GuidanceViewModel;
-
-const GUIDANCE_RECOVERY_STORAGE_KEY = 'open-defender:case-guidance-recovery';
-
-interface StoredGuidanceRecovery {
-  expiresAt: number;
-  pendingGuidanceData: any;
-  guidanceTimedOut: boolean;
-  guidanceRecoveryError: boolean;
-  guidanceRecoveryOffline: boolean;
-  reviewingTimedOutAnswers: boolean;
-}
-
-function readStoredGuidanceRecovery(): StoredGuidanceRecovery | null {
-  if (typeof window === 'undefined') return null;
-
-  try {
-    const stored = window.sessionStorage.getItem(GUIDANCE_RECOVERY_STORAGE_KEY);
-    if (!stored) return null;
-
-    const parsed = JSON.parse(stored) as Partial<StoredGuidanceRecovery>;
-    if (!Number.isFinite(parsed.expiresAt) || parsed.expiresAt! <= Date.now()) {
-      clearStoredGuidanceRecovery();
-      return null;
-    }
-    if (
-      !parsed.pendingGuidanceData ||
-      typeof parsed.pendingGuidanceData !== 'object' ||
-      (!parsed.guidanceTimedOut && !parsed.reviewingTimedOutAnswers)
-    ) {
-      return null;
-    }
-
-    return {
-      expiresAt: parsed.expiresAt!,
-      pendingGuidanceData: parsed.pendingGuidanceData as Record<string, unknown>,
-      guidanceTimedOut: parsed.guidanceTimedOut === true,
-      guidanceRecoveryError: parsed.guidanceRecoveryError === true,
-      guidanceRecoveryOffline: parsed.guidanceRecoveryOffline === true,
-      reviewingTimedOutAnswers: parsed.reviewingTimedOutAnswers === true,
-    };
-  } catch {
-    return null;
-  }
-}
-
-function clearStoredGuidanceRecovery() {
-  try {
-    window.sessionStorage.removeItem(GUIDANCE_RECOVERY_STORAGE_KEY);
-  } catch {
-    // Session storage may be unavailable in privacy-restricted browsers.
-  }
-}
 
 function PublicDefenderOfficeCard({ office }: { office: PublicDefenderOffice }) {
   const { t } = useTranslation();
@@ -296,7 +251,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   useScrollToTop();
   const { t, i18n } = useTranslation();
   const { toast } = useToast();
-  const [storedGuidanceRecovery] = useState(readStoredGuidanceRecovery);
+  const [storedGuidanceRecovery, setStoredGuidanceRecovery] = useState(readStoredGuidanceRecovery);
+  const [formGeneration, setFormGeneration] = useState(0);
+  const recoveryDeadline = useRef(storedGuidanceRecovery?.expiresAt);
   const [showQAFlow, setShowQAFlow] = useState(
     () => presentation === "conversation" || storedGuidanceRecovery?.reviewingTimedOutAnswers === true,
   );
@@ -339,15 +296,22 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       // rules request fails (or the tab reloads before it finishes), the
       // answers must still be available for recovery.
       if (guidanceAttemptInFlightRef.current && pendingGuidanceData) return;
+      recoveryDeadline.current = undefined;
       clearStoredGuidanceRecovery();
       return;
     }
 
     try {
+      // Editing or retrying an expired recovery must not grant it another six hours.
+      recoveryDeadline.current ??= Date.now() + RECOVERY_TTL_MS;
+      if (recoveryDeadline.current <= Date.now()) {
+        clearStoredGuidanceRecovery();
+        return;
+      }
       window.sessionStorage.setItem(
         GUIDANCE_RECOVERY_STORAGE_KEY,
         JSON.stringify({
-          expiresAt: readStoredGuidanceRecovery()?.expiresAt ?? Date.now() + 6 * 60 * 60 * 1000,
+          expiresAt: recoveryDeadline.current,
           pendingGuidanceData,
           guidanceTimedOut,
           guidanceRecoveryError,
@@ -355,6 +319,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           reviewingTimedOutAnswers,
         } satisfies StoredGuidanceRecovery),
       );
+      scheduleRecoveryExpiry();
     } catch {
       // Session storage may be unavailable in privacy-restricted browsers.
     }
@@ -379,10 +344,16 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   const [sessionExpired, setSessionExpired] = useState(false);
   const searchString = useSearch();
 
+  // A blocked plan cannot be exported. Warn only for an actionable export.
+  const [verifiedOhioPlan, setVerifiedOhioPlan] = useState<GuidanceViewModel | null>(null);
+  const warnBeforeLeaving = !!guidanceResult && !hasExported &&
+    !hasHeldNewYorkPlaceholder(guidanceResult) && !hasHeldTexasBaseline(guidanceResult) &&
+    (!requiresOhioChargeConfirmation(guidanceResult) || verifiedOhioPlan === guidanceResult);
+
   // Navigation guard callbacks - memoized to prevent recreation
   const shouldBlockNavigation = useCallback(() => {
-    return !!(guidanceResult && !hasExported);
-  }, [guidanceResult, hasExported]);
+    return warnBeforeLeaving;
+  }, [warnBeforeLeaving]);
 
   const onBlockNavigation = useCallback((navigateFn: () => void) => {
     setPendingNavigation(() => navigateFn);
@@ -391,7 +362,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
   // Register navigation guard only when there's unexported guidance
   useEffect(() => {
-    if (guidanceResult && !hasExported) {
+    if (warnBeforeLeaving) {
       registerGuard({
         shouldBlock: shouldBlockNavigation,
         onBlock: onBlockNavigation
@@ -404,7 +375,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       // Unregister guard if no unexported guidance
       unregisterGuard();
     }
-  }, [guidanceResult, hasExported, shouldBlockNavigation, onBlockNavigation, registerGuard, unregisterGuard]);
+  }, [warnBeforeLeaving, shouldBlockNavigation, onBlockNavigation, registerGuard, unregisterGuard]);
 
   // Public Defender search state
   const [showPublicDefenderModal, setShowPublicDefenderModal] = useState(false);
@@ -422,7 +393,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
   // Browser beforeunload warning for unsaved guidance
   useEffect(() => {
-    if (guidanceResult && !hasExported) {
+    if (warnBeforeLeaving) {
       const handleBeforeUnload = (e: BeforeUnloadEvent) => {
         e.preventDefault();
         e.returnValue = '';
@@ -430,7 +401,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       window.addEventListener('beforeunload', handleBeforeUnload);
       return () => window.removeEventListener('beforeunload', handleBeforeUnload);
     }
-  }, [guidanceResult, hasExported]);
+  }, [warnBeforeLeaving]);
 
   // URL-based session restoration: if the URL contains ?session=<id>, attempt to
   // retrieve existing guidance. A SESSION_EXPIRED response means the express-session
@@ -448,7 +419,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         const savedState = String(savedCase?.jurisdiction ?? '').trim().toUpperCase();
         const ohioCase = savedState === 'OH' || savedState === 'OHIO';
         const savedCharges = Array.isArray(savedCase?.charges) ? savedCase.charges.join(', ') : savedCase?.charges;
-        setGuidanceResult(normalizeGuidance({ ...guidance, sessionId: urlSessionId }, ohioCase ? {
+        setGuidanceResult(normalizeGuidance({
+          ...guidance, sessionId: urlSessionId,
+          newYorkReselectionRequired: requiresNewYorkReselection(guidance, savedCase),
+        }, ohioCase ? {
           jurisdiction: savedState,
           charges: [...new Set([savedCharges, guidance.caseData?.charges].filter(Boolean))].join(', '),
         } : undefined) as EnhancedGuidanceResult);
@@ -464,11 +438,6 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   // Source checks intentionally run after the core roadmap is returned. Refresh
   // the saved session briefly so optional results become visible without making
   // initial guidance wait on an external provider.
-  useEffect(() => {
-    const timer = window.setInterval(() => { readStoredGuidanceRecovery(); }, 60_000);
-    return () => window.clearInterval(timer);
-  }, []);
-
   const pendingEnrichmentSessionId = guidanceResult?.validation?.sourceEnrichment?.status === 'pending'
     ? guidanceResult.sessionId
     : null;
@@ -484,7 +453,12 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       attempts += 1;
       try {
         const data = await legalDataApi.getLegalGuidance(pendingEnrichmentSessionId);
-        const refreshed = normalizeGuidance(data.guidance);
+        // An enrichment response may omit the original saved case. The existing
+        // hold survives the merge below because unheld models omit the flag.
+        const refreshed = normalizeGuidance({
+          ...data.guidance,
+          newYorkReselectionRequired: requiresNewYorkReselection(data.guidance ?? {}, data.case),
+        });
         const status = refreshed.validation?.sourceEnrichment?.status;
         if (!stopped && status && status !== 'pending') {
           setGuidanceResult(current => current ? {
@@ -511,7 +485,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
   // Handler for attempting to close/navigate away from guidance
   const handleAttemptClose = (navigationAction?: () => void) => {
-    if (guidanceResult && !hasExported) {
+    if (warnBeforeLeaving) {
       setPendingNavigation(() => navigationAction || (() => setGuidanceResult(null)));
       setShowExitWarning(true);
     } else {
@@ -545,7 +519,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         console.error('[PDF export error]', error);
         toast({
           title: t('case.export.errorTitle', 'Export failed'),
-          description: error instanceof OhioChargeConfirmationError ? ohioReselectionNotice(i18n.language) : t('case.export.errorMessage', 'PDF export failed. Please try again or use your browser\'s print function (Ctrl+P / Cmd+P).'),
+          description: guidanceExportNotice(error, i18n.language) ?? t('case.export.errorMessage', 'PDF export failed. Please try again or use your browser\'s print function (Ctrl+P / Cmd+P).'),
           variant: "destructive",
         });
       }
@@ -583,8 +557,61 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     setStreamProgress(0);
   }, []);
 
+  // Clear the tab before attempting server cleanup. Remount the form so that
+  // its own state cannot restore or re-save the previous answers while offline.
+  const clearLocalAnswers = useCallback(() => {
+    handleCancel();
+    clearStoredGuidanceRecovery();
+    recoveryDeadline.current = undefined;
+    setStoredGuidanceRecovery(null);
+    setPendingGuidanceData(null);
+    setGuidanceTimedOut(false);
+    setGuidanceRecoveryError(false);
+    setGuidanceRecoveryOffline(false);
+    setReviewingTimedOutAnswers(false);
+    setRetryCaptchaToken(null);
+    setFormGeneration(value => value + 1);
+  }, [handleCancel]);
+
+  const endRecovery = useCallback(() => {
+    clearLocalAnswers();
+    toast({ title: t('case.sessionExpired.answersCleared') });
+  }, [clearLocalAnswers, t, toast]);
+
+  const expireRecovery = useCallback(() => {
+    const deadline = recoveryDeadline.current;
+    if (deadline === undefined || Date.now() < deadline) return false;
+    endRecovery();
+    return true;
+  }, [endRecovery]);
+
+  // The tab-wide watcher still removes stored answers at the deadline.
+  // Expiry closes the retry window, but a request accepted inside that window
+  // may finish. Failure and timeout still use the original deadline.
+  useEffect(() => {
+    const deadline = recoveryDeadline.current;
+    if (deadline === undefined || isStreaming || expireRecovery()) return;
+    let timer: number | undefined;
+    const expireIdleRecovery = () => {
+      window.clearTimeout(timer);
+      // Never re-arm a successful retry's stale timer or interrupt an accepted request.
+      if (guidanceAttemptInFlightRef.current || recoveryDeadline.current !== deadline) return;
+      if (!expireRecovery()) {
+        timer = window.setTimeout(expireIdleRecovery, Math.max(0, deadline - Date.now()));
+      }
+    };
+    expireIdleRecovery();
+    window.addEventListener('pageshow', expireIdleRecovery);
+    document.addEventListener('visibilitychange', expireIdleRecovery);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener('pageshow', expireIdleRecovery);
+      document.removeEventListener('visibilitychange', expireIdleRecovery);
+    };
+  }, [isStreaming, pendingGuidanceData, guidanceTimedOut, reviewingTimedOutAnswers, expireRecovery]);
+
   const handleQAComplete = async (data: any) => {
-    if (guidanceAttemptInFlightRef.current) return;
+    if (guidanceAttemptInFlightRef.current || expireRecovery()) return;
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
@@ -609,7 +636,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
     // Auto-cancel after 120 seconds on bad connections
     timeoutRef.current = setTimeout(() => {
-      if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
+      if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
       controller.abort('timeout');
       setGuidanceTimedOut(true);
       setGuidanceRecoveryError(false);
@@ -647,6 +674,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
 
       if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
 
+      if (result?.code === 'SESSION_EXPIRED') {
+        endRecovery();
+        return;
+      }
       if (result && result.success) {
         // Wait a tick to ensure the API response is fully processed
         // This prevents partial rendering of guidance data
@@ -675,11 +706,14 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         onGuidanceComplete?.();
         // A successful retry has completed recovery; do not let a later reload
         // reopen the obsolete timeout state with the old answers.
+        recoveryDeadline.current = undefined;
         clearStoredGuidanceRecovery();
+        setStoredGuidanceRecovery(null);
+        setPendingGuidanceData(null);
         // Reset export state for new guidance session
         setHasExported(false);
       } else {
-        if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
+        if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
         console.error("API returned unsuccessful result:", result);
         setGuidanceTimedOut(true);
         setGuidanceRecoveryError(true);
@@ -693,7 +727,11 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         });
       }
     } catch (error: any) {
-      if (!isGuidanceRequestActive(requestIdRef.current, requestId)) return;
+      if (!isGuidanceRequestActive(requestIdRef.current, requestId) || expireRecovery()) return;
+      if (error?.code === 'SESSION_EXPIRED') {
+        endRecovery();
+        return;
+      }
       // Abort errors are either user-initiated cancels or the timeout handler
       // (which shows its own toast). Suppress the generic error toast for both.
       const isAbort = error?.name === 'AbortError' || controller.signal.aborted;
@@ -731,6 +769,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   };
 
   const handleReviewTimedOutAnswers = () => {
+    if (expireRecovery()) return;
     setGuidanceTimedOut(false);
     setGuidanceRecoveryError(false);
     setGuidanceRecoveryOffline(false);
@@ -762,19 +801,12 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   const handleNewSession = async () => {
     if (isClearingSession) return;
     setIsClearingSession(true);
+    clearLocalAnswers();
     try {
       if (guidanceResult?.sessionId) {
         await deleteGuidance.mutateAsync(guidanceResult.sessionId);
-      } else {
-        await legalDataApi.clearSession();
       }
       setGuidanceResult(null);
-      setPendingGuidanceData(null);
-      setGuidanceTimedOut(false);
-      setGuidanceRecoveryError(false);
-      setGuidanceRecoveryOffline(false);
-      setReviewingTimedOutAnswers(false);
-      setRetryCaptchaToken(null);
       setRetryCaptchaAttempt((attempt) => attempt + 1);
       setShowQAFlow(true);
     } catch (error) {
@@ -807,22 +839,19 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   const confirmClearSession = async () => {
     if (isClearingSession) return;
     setIsClearingSession(true);
+    clearLocalAnswers();
     try {
-      // Pass the completed guidance ID when one is available. The server also
-      // resolves records owned by this browser session when the screener is
-      // still open and there is no local result yet.
-      await legalDataApi.clearSession(guidanceResult?.sessionId);
-      // Reset all local state
+      notifyOtherTabsOfClear();
+      // Explicit clear covers every case owned by the browser, even if this
+      // tab was looking at an old link that no longer belongs to it.
+      await legalDataApi.clearSession();
       setGuidanceResult(null);
-      setPendingGuidanceData(null);
-      setGuidanceTimedOut(false);
-      setGuidanceRecoveryError(false);
-      setGuidanceRecoveryOffline(false);
-      setReviewingTimedOutAnswers(false);
       setShowQAFlow(false);
       setHasExported(false);
       setShowClearConfirm(false);
       onExit?.();
+      // Resetting chat closes this dialog. Leave it open for retry if offline.
+      window.dispatchEvent(new Event(publicSessionCleared));
       // Show success toast
       toast({
         title: t('case.clearSession.successTitle'),
@@ -932,7 +961,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
                 </div>
                 {/* Keep cancellation readable and keyboard accessible. */}
                 <button
-                  onClick={handleCancel}
+                  onClick={recoveryDeadline.current !== undefined ? clearLocalAnswers : handleCancel}
                   className="case-state-cancel" data-testid="button-cancel-guidance-request"
                 >
                   {t('case.loading.cancel', 'Cancel')}
@@ -1074,6 +1103,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         <Header />
         <div data-skip-content tabIndex={-1} className={`case-intake-workspace mx-auto px-4 py-8${presentation === "conversation" ? " conversation-workspace" : ""}`}>
           <QAFlow
+            key={formGeneration}
             presentation={presentation}
             onComplete={handleQAComplete}
             onCancel={handleCancelQAFlow}
@@ -1141,6 +1171,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
             onNewSession={handleNewSession}
             onShowPublicDefender={() => setShowPublicDefenderModal(true)}
             onShowLegalAid={() => setShowLegalAidModal(true)}
+            onOhioVerified={setVerifiedOhioPlan}
             onExport={() => setHasExported(true)}
             guidanceMode={guidanceMode}
           />
@@ -1313,7 +1344,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         </Dialog>
 
         {/* Exit Warning Dialog */}
-        <Dialog open={showExitWarning} onOpenChange={setShowExitWarning}>
+        <Dialog open={warnBeforeLeaving && showExitWarning} onOpenChange={setShowExitWarning}>
           <DialogContent className="max-w-md">
             <DialogHeader>
               <DialogTitle className="flex items-center gap-2">

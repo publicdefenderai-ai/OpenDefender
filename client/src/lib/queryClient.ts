@@ -3,6 +3,13 @@ import { QueryClient, QueryFunction } from "@tanstack/react-query";
 async function throwIfResNotOk(res: Response) {
   if (!res.ok) {
     const text = (await res.text()) || res.statusText;
+    if (res.status === 409 || res.status === 403) {
+      let code: unknown;
+      try { code = JSON.parse(text)?.code; } catch { /* Plain HTTP error. */ }
+      if (code === 'SESSION_EXPIRED') {
+        throw Object.assign(new Error('Session expired'), { code });
+      }
+    }
     throw new Error(`${res.status}: ${text}`);
   }
 }

@@ -1,0 +1,2104 @@
+{
+  "status": "offline_dependency_review",
+  "publicationReady": false,
+  "applicationSha256": "5f0ca82ab02e3c03cc545d99205b1c2cdd2a5fbfae345ec01451079182a42f70",
+  "rows": [
+    {
+      "subdivision": "20A.02(a)(1)",
+      "via": null,
+      "predicates": [],
+      "definitionScopes": [
+        "20A.01(4)",
+        "20A.01(2-a)",
+        "20A.01(2-b)",
+        "20A.01(2)",
+        "20A.01(1-a)",
+        "20A.01(3)"
+      ],
+      "dependencies": [
+        "tx:ED:61.003",
+        "tx:HR:42.002",
+        "tx:HS:462.001",
+        "tx:HS:481.134",
+        "tx:PE:1.07",
+        "tx:PE:12.32",
+        "tx:PE:12.33",
+        "tx:PE:43.25",
+        "tx:PE:49.01",
+        "tx:PE:6.03"
+      ],
+      "specialLimits": [],
+      "holds": [
+        "historical_transition",
+        "combined_amendment_scope",
+        "predicate_and_consequence_review",
+        "language_and_product_review"
+      ],
+      "publicationReady": false
+    },
+    {
+      "subdivision": "20A.02(a)(2)",
+      "via": "20A.02(a)(1)",
+      "predicates": [],
+      "definitionScopes": [
+        "20A.01(4)",
+        "20A.01(2-a)",
+        "20A.01(2-b)",
+        "20A.01(2)",
+        "20A.01(1-a)",
+        "20A.01(3)"
+      ],
+      "dependencies": [
+        "tx:ED:61.003",
+        "tx:HR:42.002",
+        "tx:HS:462.001",
+        "tx:HS:481.134",
+        "tx:PE:1.07",
+        "tx:PE:12.32",
+        "tx:PE:12.33",
+        "tx:PE:43.25",
+        "tx:PE:49.01",
+        "tx:PE:6.03"
+      ],
+      "specialLimits": [],
+      "holds": [
+        "historical_transition",
+        "combined_amendment_scope",
+        "predicate_and_consequence_review",
+        "language_and_product_review"
+      ],
+      "publicationReady": false
+    },
+    {
+      "subdivision": "20A.02(a)(3)",
+      "via": null,
+      "predicates": [
+        {
+          "paragraph": "20A.02(a)(3)(A)",
+          "source": "tx:PE:43.02"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(B)",
+          "source": "tx:PE:43.03"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(B-1)",
+          "source": "tx:PE:43.031"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(C)",
+          "source": "tx:PE:43.04"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(C-1)",
+          "source": "tx:PE:43.041"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(D)",
+          "source": "tx:PE:43.05"
+        }
+      ],
+      "definitionScopes": [
+        "20A.01(4)",
+        "20A.01(2-a)",
+        "20A.01(2-b)",
+        "20A.01(1-a)"
+      ],
+      "dependencies": [
+        "tx:ED:61.003",
+        "tx:HR:42.002",
+        "tx:HS:462.001",
+        "tx:HS:481.134",
+        "tx:PE:1.07",
+        "tx:PE:12.32",
+        "tx:PE:12.33",
+        "tx:PE:43.02",
+        "tx:PE:43.03",
+        "tx:PE:43.031",
+        "tx:PE:43.04",
+        "tx:PE:43.041",
+        "tx:PE:43.05",
+        "tx:PE:49.01",
+        "tx:PE:6.03"
+      ],
+      "specialLimits": [],
+      "holds": [
+        "historical_transition",
+        "combined_amendment_scope",
+        "predicate_and_consequence_review",
+        "language_and_product_review"
+      ],
+      "publicationReady": false
+    },
+    {
+      "subdivision": "20A.02(a)(4)",
+      "via": "20A.02(a)(3)",
+      "predicates": [
+        {
+          "paragraph": "20A.02(a)(3)(A)",
+          "source": "tx:PE:43.02"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(B)",
+          "source": "tx:PE:43.03"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(B-1)",
+          "source": "tx:PE:43.031"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(C)",
+          "source": "tx:PE:43.04"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(C-1)",
+          "source": "tx:PE:43.041"
+        },
+        {
+          "paragraph": "20A.02(a)(3)(D)",
+          "source": "tx:PE:43.05"
+        }
+      ],
+      "definitionScopes": [
+        "20A.01(4)",
+        "20A.01(2-a)",
+        "20A.01(2-b)",
+        "20A.01(1-a)",
+        "20A.01(3)"
+      ],
+      "dependencies": [
+        "tx:ED:61.003",
+        "tx:HR:42.002",
+        "tx:HS:462.001",
+        "tx:HS:481.134",
+        "tx:PE:1.07",
+        "tx:PE:12.32",
+        "tx:PE:12.33",
+        "tx:PE:43.02",
+        "tx:PE:43.03",
+        "tx:PE:43.031",
+        "tx:PE:43.04",
+        "tx:PE:43.041",
+        "tx:PE:43.05",
+        "tx:PE:43.25",
+        "tx:PE:49.01",
+        "tx:PE:6.03"
+      ],
+      "specialLimits": [],
+      "holds": [
+        "historical_transition",
+        "combined_amendment_scope",
+        "predicate_and_consequence_review",
+        "language_and_product_review"
+      ],
+      "publicationReady": false
+    },
+    {
+      "subdivision": "20A.02(a)(5)",
+      "via": null,
+      "predicates": [],
+      "definitionScopes": [
+        "20A.01(4)",
+        "20A.01(2-a)",
+        "20A.01(2-b)",
+        "20A.01(2)",
+        "20A.01(1-a)",
+        "20A.01(3)",
+        "20A.01(1)",
+        "20A.01(1-b)"
+      ],
+      "dependencies": [
+        "tx:ED:61.003",
+        "tx:HR:42.002",
+        "tx:HS:462.001",
+        "tx:HS:481.134",
+        "tx:PE:1.07",
+        "tx:PE:12.32",
+        "tx:PE:22.021",
+        "tx:PE:43.25",
+        "tx:PE:49.01",
+        "tx:PE:6.03"
+      ],
+      "specialLimits": [],
+      "holds": [
+        "historical_transition",
+        "combined_amendment_scope",
+        "predicate_and_consequence_review",
+        "language_and_product_review"
+      ],
+      "publicationReady": false
+    },
+    {
+      "subdivision": "20A.02(a)(6)",
+      "via": "20A.02(a)(5)",
+      "predicates": [],
+      "definitionScopes": [
+        "20A.01(4)",
+        "20A.01(2-a)",
+        "20A.01(2-b)",
+        "20A.01(2)",
+        "20A.01(1-a)",
+        "20A.01(3)",
+        "20A.01(1)",
+        "20A.01(1-b)"
+      ],
+      "dependencies": [
+        "tx:ED:61.003",
+        "tx:HR:42.002",
+        "tx:HS:462.001",
+        "tx:HS:481.134",
+        "tx:PE:1.07",
+        "tx:PE:12.32",
+        "tx:PE:22.021",
+        "tx:PE:43.25",
+        "tx:PE:49.01",
+        "tx:PE:6.03"
+      ],
+      "specialLimits": [],
+      "holds": [
+        "historical_transition",
+        "combined_amendment_scope",
+        "predicate_and_consequence_review",
+        "language_and_product_review"
+      ],
+      "publicationReady": false
+    },
+    {
+      "subdivision": "20A.02(a)(7)",
+      "via": null,
+      "predicates": [
+        {
+          "paragraph": "20A.02(a)(7)(A)",
+          "source": "tx:PE:21.02"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(B)",
+          "source": "tx:PE:21.11"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(C)",
+          "source": "tx:PE:22.011"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(D)",
+          "source": "tx:PE:22.021"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(E)",
+          "source": "tx:PE:43.02"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(E-1)",
+          "source": "tx:PE:43.021"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(F)",
+          "source": "tx:PE:43.03"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(F-1)",
+          "source": "tx:PE:43.031"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(G)",
+          "source": "tx:PE:43.04"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(G-1)",
+          "source": "tx:PE:43.041"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(H)",
+          "source": "tx:PE:43.05"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(I)",
+          "source": "tx:PE:43.25"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(J)",
+          "source": "tx:PE:43.251"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(K)",
+          "source": "tx:PE:43.26"
+        }
+      ],
+      "definitionScopes": [
+        "20A.01(4)",
+        "20A.01(2-a)",
+        "20A.01(2-b)",
+        "20A.01(1)",
+        "20A.01(1-b)"
+      ],
+      "dependencies": [
+        "tx:ED:61.003",
+        "tx:HR:42.002",
+        "tx:HS:481.134",
+        "tx:PE:1.07",
+        "tx:PE:12.32",
+        "tx:PE:21.02",
+        "tx:PE:21.11",
+        "tx:PE:22.011",
+        "tx:PE:22.021",
+        "tx:PE:43.01",
+        "tx:PE:43.02",
+        "tx:PE:43.021",
+        "tx:PE:43.03",
+        "tx:PE:43.031",
+        "tx:PE:43.04",
+        "tx:PE:43.041",
+        "tx:PE:43.05",
+        "tx:PE:43.25",
+        "tx:PE:43.251",
+        "tx:PE:43.26",
+        "tx:PE:6.03"
+      ],
+      "specialLimits": [
+        "20A.02(d) only for (a)(7)(A) and §21.02",
+        "20A.02(e) only on its alleged prostitution facts; 20A.03(f) separately for continuous conduct"
+      ],
+      "holds": [
+        "historical_transition",
+        "combined_amendment_scope",
+        "predicate_and_consequence_review",
+        "language_and_product_review"
+      ],
+      "publicationReady": false
+    },
+    {
+      "subdivision": "20A.02(a)(8)",
+      "via": "20A.02(a)(7)",
+      "predicates": [
+        {
+          "paragraph": "20A.02(a)(7)(A)",
+          "source": "tx:PE:21.02"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(B)",
+          "source": "tx:PE:21.11"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(C)",
+          "source": "tx:PE:22.011"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(D)",
+          "source": "tx:PE:22.021"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(E)",
+          "source": "tx:PE:43.02"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(E-1)",
+          "source": "tx:PE:43.021"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(F)",
+          "source": "tx:PE:43.03"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(F-1)",
+          "source": "tx:PE:43.031"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(G)",
+          "source": "tx:PE:43.04"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(G-1)",
+          "source": "tx:PE:43.041"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(H)",
+          "source": "tx:PE:43.05"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(I)",
+          "source": "tx:PE:43.25"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(J)",
+          "source": "tx:PE:43.251"
+        },
+        {
+          "paragraph": "20A.02(a)(7)(K)",
+          "source": "tx:PE:43.26"
+        }
+      ],
+      "definitionScopes": [
+        "20A.01(4)",
+        "20A.01(2-a)",
+        "20A.01(2-b)",
+        "20A.01(3)",
+        "20A.01(1)",
+        "20A.01(1-b)"
+      ],
+      "dependencies": [
+        "tx:ED:61.003",
+        "tx:HR:42.002",
+        "tx:HS:481.134",
+        "tx:PE:1.07",
+        "tx:PE:12.32",
+        "tx:PE:21.02",
+        "tx:PE:21.11",
+        "tx:PE:22.011",
+        "tx:PE:22.021",
+        "tx:PE:43.01",
+        "tx:PE:43.02",
+        "tx:PE:43.021",
+        "tx:PE:43.03",
+        "tx:PE:43.031",
+        "tx:PE:43.04",
+        "tx:PE:43.041",
+        "tx:PE:43.05",
+        "tx:PE:43.25",
+        "tx:PE:43.251",
+        "tx:PE:43.26",
+        "tx:PE:6.03"
+      ],
+      "specialLimits": [
+        "20A.02(e) only on its alleged prostitution facts; 20A.03(f) separately for continuous conduct"
+      ],
+      "holds": [
+        "historical_transition",
+        "combined_amendment_scope",
+        "predicate_and_consequence_review",
+        "language_and_product_review"
+      ],
+      "publicationReady": false
+    }
+  ],
+  "continuous": {
+    "subdivision": "20A.03(a)",
+    "predicateRoutes": [
+      "20A.02(a)(1)",
+      "20A.02(a)(2)",
+      "20A.02(a)(3)",
+      "20A.02(a)(4)",
+      "20A.02(a)(5)",
+      "20A.02(a)(6)",
+      "20A.02(a)(7)",
+      "20A.02(a)(8)"
+    ],
+    "holds": [
+      "historical_transition",
+      "combined_amendment_scope",
+      "predicate_and_consequence_review",
+      "language_and_product_review"
+    ],
+    "publicationReady": false
+  },
+  "predicates": {
+    "21.02": {
+      "conduct": [
+        "(b)(1)+(b)(2)(A)",
+        "(b)(1)+(b)(2)(B)"
+      ],
+      "context": [
+        "(a)",
+        "(c)(1)-(8)",
+        "(d)-(f)"
+      ],
+      "qualifications": [
+        "(g) only for (b)(2)(A)-only cases"
+      ],
+      "references": [
+        "CR:62.001",
+        "CR:62.101",
+        "20.04",
+        "21.11",
+        "22.011",
+        "22.021",
+        "30.02",
+        "43.25",
+        "20A.02",
+        "43.05"
+      ],
+      "limits": "(c)(1) sexual intent, (c)(2) contact limitation and (c)(5) burglary restrictions stay attached. The (c)(7) return to trafficking requires independent underlying conduct."
+    },
+    "21.11": {
+      "conduct": [
+        "(a)(1)",
+        "(a)(2)(A)",
+        "(a)(2)(B)"
+      ],
+      "context": [
+        "(c)"
+      ],
+      "references": [
+        "CR:62.001",
+        "CR:62.101"
+      ],
+      "qualifications": [
+        "(b)",
+        "(b-1)"
+      ],
+      "limits": "Under 17. The conditions in (b) are cumulative. The spousal provision is separate."
+    },
+    "22.011": {
+      "conduct": [
+        "(a)(1)(A)-(C)",
+        "(a)(2)(A)-(E)"
+      ],
+      "context": [
+        "(b) for (a)(1)",
+        "(c)"
+      ],
+      "references": [
+        "CR:62.001",
+        "CR:62.101"
+      ],
+      "qualifications": [
+        "(d) defense for (a)(2)",
+        "(e) affirmative defense for (a)(2)"
+      ]
+    },
+    "22.021": {
+      "conduct": [
+        "(a)(1)(A)(i)-(iii) + (a)(2)",
+        "(a)(1)(B)(i)-(v) + (a)(2)"
+      ],
+      "context": [
+        "(a)(2)(A)(i)-(vi)",
+        "(a)(2)(B)",
+        "(a)(2)(C)",
+        "(b)",
+        "(c)"
+      ],
+      "qualifications": [
+        "(d) incorporates 22.011(d)"
+      ],
+      "references": [
+        "22.011",
+        "22.04",
+        "20A.02"
+      ],
+      "limits": "Requires both a conduct alternative and an aggravator. (a)(2)(A)(ii)-(iii) reference trafficking in the fear and threat conditions."
+    },
+    "43.02": {
+      "conduct": [
+        "(a)"
+      ],
+      "qualifications": [
+        "(d) defense where victimization caused the conduct"
+      ],
+      "references": [
+        "43.01",
+        "20A.02",
+        "43.05"
+      ],
+      "limits": "Knowing offer or agreement to receive a fee. Former (b) is not a current conduct route."
+    },
+    "43.021": {
+      "conduct": [
+        "(a)"
+      ],
+      "references": [
+        "43.01"
+      ],
+      "limits": "Offer or agreement to pay. Only the (7)(E-1) list includes this section."
+    },
+    "43.03": {
+      "conduct": [
+        "(a)(1)",
+        "(a)(2)"
+      ],
+      "references": [
+        "43.01",
+        "43.02",
+        "43.021"
+      ],
+      "qualifications": [
+        "(a) personally rendered services exclusion"
+      ]
+    },
+    "43.031": {
+      "conduct": [
+        "(a)"
+      ],
+      "references": [
+        "43.01",
+        "43.02",
+        "43.021"
+      ],
+      "limits": "Online promotion or facilitation. Preserve the provider and service definitions in 43.01(1-c) and (1-d)."
+    },
+    "43.04": {
+      "conduct": [
+        "(a)"
+      ],
+      "references": [
+        "43.01",
+        "43.02",
+        "43.021"
+      ],
+      "limits": "Enterprise using two or more prostitutes."
+    },
+    "43.041": {
+      "conduct": [
+        "(a)"
+      ],
+      "references": [
+        "43.01",
+        "43.02",
+        "43.021"
+      ],
+      "limits": "Online promotion or facilitation involving five or more persons."
+    },
+    "43.05": {
+      "conduct": [
+        "(a)(1)",
+        "(a)(2)",
+        "(a)(3)"
+      ],
+      "context": [
+        "(c)",
+        "(d)"
+      ],
+      "qualifications": [
+        "(e) only for (a)(2) or (3)"
+      ],
+      "references": [
+        "43.01",
+        "43.02",
+        "22.021",
+        "1.07",
+        "49.01",
+        "HS:462.001"
+      ],
+      "limits": "Keep the two defense limitations separate from 20A.02(e) and 20A.03(f)."
+    },
+    "43.25": {
+      "conduct": [
+        "(b) first sentence",
+        "(b) second sentence",
+        "(d)"
+      ],
+      "context": [
+        "(a)",
+        "(g)",
+        "(h)"
+      ],
+      "qualifications": [
+        "(f)(1)-(3)"
+      ],
+      "limits": "Parent, guardian or custodian consent is a separate sentence within (b)."
+    },
+    "43.251": {
+      "conduct": [
+        "(b)(1)",
+        "(b)(2)"
+      ],
+      "context": [
+        "(a)",
+        "(d) both versions"
+      ],
+      "references": [
+        "OC:455.001"
+      ],
+      "limits": "The under-21 definition in (a)(1) does not displace Chapter 20A child or disability conditions. Both 2017 versions of (c) and (d) remain indexed."
+    },
+    "43.26": {
+      "conduct": [
+        "(a-1)(1)+(2)",
+        "(a-2)(1)+(2)(A) or (B)",
+        "(e)(1)+(2)",
+        "(e-1)(1)+(2)(A) or (B)"
+      ],
+      "context": [
+        "(a)",
+        "(f) only for (a-1) or (e)"
+      ],
+      "qualifications": [
+        "(h)",
+        "(h-1)",
+        "(h-2) only for (a-2) or (e-1)"
+      ],
+      "references": [
+        "43.25",
+        "43.261",
+        "20A.02"
+      ],
+      "limits": "Separate actual-child and computer-generated branches. Preserve both published (g) texts and the (d) reference to (a) without inferring an offense from the definition."
+    }
+  },
+  "consequences": [
+    {
+      "source": "tx:PE:20A.04",
+      "clause": "(a)-(c)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Compelled evidence, immunity, aggravated-perjury limitation and corroboration rule."
+    },
+    {
+      "source": "tx:PE:20A.05",
+      "clause": "whole",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Attorney general prosecution subject to Government Code conditions."
+    },
+    {
+      "source": "tx:GV:402.101",
+      "clause": "whole",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Chapter 20A coverage."
+    },
+    {
+      "source": "tx:GV:402.102",
+      "clause": "(a)-(b)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Report and information requirements."
+    },
+    {
+      "source": "tx:GV:402.103",
+      "clause": "(a)(1)-(3), (b)-(d)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Report to both recipients, 180 days and no local prosecutorial action are cumulative. Preserve notice and hearing rules."
+    },
+    {
+      "source": "tx:CR:7B.001",
+      "clause": "(a)(1)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Protective-order application eligibility."
+    },
+    {
+      "source": "tx:CR:17.292",
+      "clause": "(a)-(b)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Discretionary emergency order. The mandatory family-violence conditions are separate."
+    },
+    {
+      "source": "tx:CR:42A.054",
+      "clause": "(a)(5)-(6), (e)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Judge-ordered supervision restriction. The victim finding in (e) concerns convictions under 43.04 or 43.05."
+    },
+    {
+      "source": "tx:CR:42A.056",
+      "clause": "(6)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Jury-recommended supervision restriction."
+    },
+    {
+      "source": "tx:CR:42A.102",
+      "clause": "(b)(1)(A)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Deferred adjudication restriction."
+    },
+    {
+      "source": "tx:PE:3.03",
+      "clause": "(a), (b)(5)(A)-(B)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Concurrent or consecutive sentencing under the same-episode, single-action and applicable plea conditions."
+    },
+    {
+      "source": "tx:PE:12.42",
+      "clause": "(c)(2)(A)(i), (B), (g)",
+      "appliesTo": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)"
+      ],
+      "scope": "Life provision requires a qualifying prior conviction."
+    },
+    {
+      "source": "tx:PE:12.42",
+      "clause": "(c)(4), (h)",
+      "appliesTo": [
+        "20A.03(a)"
+      ],
+      "scope": "Life without parole requires the age, offense and prior final conviction conditions."
+    },
+    {
+      "source": "tx:CR:62.001",
+      "clause": "(5)(K)-(L)",
+      "appliesTo": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Reportable conviction or adjudication. Continuous predicate partly or wholly qualifying.",
+      "continuousWhen": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)"
+      ]
+    },
+    {
+      "source": "tx:CR:62.051",
+      "clause": "(a), (c)(8)(A)-(B)",
+      "appliesTo": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Registration duty and owned vehicle information.",
+      "continuousWhen": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)"
+      ]
+    },
+    {
+      "source": "tx:CR:62.101",
+      "clause": "(a)(2)-(3), (b)-(c)",
+      "appliesTo": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Lifetime provision subject to transferred cases, delinquent conduct rules and Subchapter I.",
+      "continuousWhen": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)"
+      ]
+    },
+    {
+      "source": "tx:GV:508.145",
+      "clause": "(a) three versions, (c), (c-1), (d)(1) two versions, (d)(2)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Parole eligibility calculation and exclusions. Chapter 587 lists direct (5)-(8). Preserve competing versions, repealed (c-1) and distinct (d)(1) cross-references."
+    },
+    {
+      "source": "tx:GV:508.145",
+      "clause": "(a) ch. 557 (1), chs. 570 and 587 (2)",
+      "appliesTo": [
+        "20A.03(a)"
+      ],
+      "scope": "All three printings include continuous conduct based partly or wholly on the indicated routes.",
+      "continuousWhen": [
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)"
+      ]
+    },
+    {
+      "source": "tx:GV:508.149",
+      "clause": "(a)(19)-(20)",
+      "appliesTo": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "scope": "Mandatory supervision exclusion covers a current sentence or prior conviction."
+    }
+  ],
+  "captures": {
+    "tx:PE:20A.04": {
+      "code": "PE",
+      "section": "20A.04",
+      "title": "ACCOMPLICE WITNESS; TESTIMONY AND IMMUNITY.",
+      "text": "Sec. 20A.04. ACCOMPLICE WITNESS; TESTIMONY AND IMMUNITY. (a) A party to an offense under this chapter may be required to provide evidence or testify about the offense. (b) A party to an offense under this chapter may not be prosecuted for any offense about which the party is required to provide evidence or testify, and the evidence and testimony may not be used against the party in any adjudicatory proceeding except a prosecution for aggravated perjury. For purposes of this subsection, \"adjudicatory proceeding\" means a proceeding before a court or any other agency of government in which the legal rights, powers, duties, or privileges of specified parties are determined. (c) A conviction under this chapter may be had on the uncorroborated testimony of a party to the offense. Added by Acts 2015, 84th Leg., R.S., Ch. 332 (H.B. 10), Sec. 13, eff. September 1, 2015.",
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20A.htm#20A.04",
+      "sha256": "cc27353a2c293d3f42ee75c2be0888c027c2aaf44c95258a776ee8731eeb971d",
+      "rawHtmlSha256": "59165ad73b9f6d0014fb22dccd4243d29bd69c7c3f45d710fa84771c4a4534e3",
+      "retrievedAt": "2026-12-13T22:56:56.293388+00:00"
+    },
+    "tx:PE:20A.05": {
+      "code": "PE",
+      "section": "20A.05",
+      "title": "PROSECUTION BY ATTORNEY GENERAL.",
+      "text": "Sec. 20A.05. PROSECUTION BY ATTORNEY GENERAL. The attorney general has jurisdiction to prosecute and shall represent the state in the prosecution of an offense under this chapter as provided by Section 402.103, Government Code. Added by Acts 2025, 89th Leg., R.S., Ch. 364 (H.B. 45), Sec. 3, eff. September 1, 2025.",
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20A.htm#20A.05",
+      "sha256": "2ddfb4d5f33a7cf8a13f51a8206dd5d1da4a89b87e289cd6770542d6e253b30f",
+      "rawHtmlSha256": "59165ad73b9f6d0014fb22dccd4243d29bd69c7c3f45d710fa84771c4a4534e3",
+      "retrievedAt": "2026-12-13T22:56:56.293388+00:00"
+    },
+    "tx:GV:402.101": {
+      "code": "GV",
+      "section": "402.101",
+      "title": "APPLICABILITY.",
+      "text": "Sec. 402.101. APPLICABILITY. This subchapter applies to a criminal offense under Chapter 20A, Penal Code. Added by Acts 2025, 89th Leg., R.S., Ch. 364 (H.B. 45), Sec. 2, eff. September 1, 2025.",
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.402.htm#402.101",
+      "sha256": "804f5c39947304fb8cb4589470b9c70f61c0a8fe0944442be1ff97c27e68aadd",
+      "rawHtmlSha256": "151137c19246fbb982c822481e871e574dbd6e8da388cffc2b65ae5129dcab4d",
+      "retrievedAt": "2026-12-14T03:56:03.614Z"
+    },
+    "tx:GV:402.102": {
+      "code": "GV",
+      "section": "402.102",
+      "title": "PROVISION OF INFORMATION TO ATTORNEY GENERAL.",
+      "text": "Sec. 402.102. PROVISION OF INFORMATION TO ATTORNEY GENERAL. (a) A law enforcement agency that submits to a local prosecuting attorney a report stating there is probable cause to believe an identified person has committed a criminal offense described by Section 402.101 shall simultaneously submit a copy of that report to the attorney general. (b) On request of the attorney general, a local prosecuting attorney or law enforcement agency shall provide all requested information that has not been made publicly available regarding investigations of a criminal offense described by Section 402.101 to assist the attorney general in performing duties required under this subchapter. The attorney general may submit a request under this subsection only if the attorney general is representing the state in the prosecution of the criminal offense pursuant to Section 402.103(a) or the local prosecuting attorney otherwise agrees to provision of the information under this subsection. Added by Acts 2025, 89th Leg., R.S., Ch. 364 (H.B. 45), Sec. 2, eff. September 1, 2025.",
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.402.htm#402.102",
+      "sha256": "90a5462260a095e2fd5f2f0384fa9a928b34e2f1d26bae1423047b3217b28ba9",
+      "rawHtmlSha256": "151137c19246fbb982c822481e871e574dbd6e8da388cffc2b65ae5129dcab4d",
+      "retrievedAt": "2026-12-14T03:56:03.614Z"
+    },
+    "tx:GV:402.103": {
+      "code": "GV",
+      "section": "402.103",
+      "title": "PROSECUTION.",
+      "text": "Sec. 402.103. PROSECUTION. (a) Notwithstanding any other law, the attorney general has jurisdiction to prosecute and shall represent the state in the prosecution of a criminal offense described by Section 402.101 if: (1) a law enforcement agency submits a report described by Section 402.102(a) to the local prosecuting attorney and the attorney general; (2) 180 days have elapsed from the date the report was submitted; and (3) the local prosecuting attorney has not taken prosecutorial action to prosecute the offense. (b) If the prosecution of a criminal offense described by Section 402.101 is pending before a court and the attorney general has jurisdiction to prosecute the criminal offense under Subsection (a), the attorney general shall file with the court in which the prosecution is pending a notice of appearance to represent the state and provide to the local prosecuting attorney a copy of the notice. (c) If the prosecution of a criminal offense described by Section 402.101 is not pending before a court and the attorney general has jurisdiction to prosecute the criminal offense under Subsection (a), the attorney general shall notify the local prosecuting attorney of the attorney general's intent to represent the state in the prosecution of the offense under Subsection (a). (d) A local prosecuting attorney may file a motion in the court in which the prosecution of a criminal offense described by Section 402.101 is pending objecting to the attorney general's representation of the state in the prosecution of the offense. The court shall hold a hearing on the motion filed under this subsection not later than the 30th day after the date the motion is filed. In response to a motion filed under this subsection, the court shall: (1) make a finding as to whether the local prosecuting attorney has taken prosecutorial action to prosecute the offense; and (2) if the court finds the local prosecuting attorney has not taken prosecutorial action to prosecute the offense, issue an order stating the attorney general shall represent the state in the prosecution of the offense. Added by Acts 2025, 89th Leg., R.S., Ch. 364 (H.B. 45), Sec. 2, eff. September 1, 2025.",
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.402.htm#402.103",
+      "sha256": "8d6542473e226a22afde569bbfae4fab10f7b2212c0d6aa73589ad260ac10a2f",
+      "rawHtmlSha256": "151137c19246fbb982c822481e871e574dbd6e8da388cffc2b65ae5129dcab4d",
+      "retrievedAt": "2026-12-14T03:56:03.614Z"
+    }
+  },
+  "dependencies": {
+    "tx:ED:61.003": {
+      "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.61.htm#61.003",
+      "sha256": "aa641e73d2295091af8fa2e5e1ead4021aec351102e6a85a10194a4272e2417a",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:HR:42.002": {
+      "url": "https://tcss.legis.texas.gov/resources/HR/htm/HR.42.htm#42.002",
+      "sha256": "ad8954f783c555675ef10333745a61cb2aad8a55868a9fac64803c395c6f4ed5",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:HS:462.001": {
+      "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.462.htm#462.001",
+      "sha256": "701eca1f68cc2cad99688d8f3e8d5fcca2d577d8f73e46c215af5ac336baf61f",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:HS:481.134": {
+      "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.481.htm#481.134",
+      "sha256": "762af5101a60bb0f8d3117e3cc4d4ce08a9d218f269c887836fd2d6493a4b81a",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:1.07": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+      "sha256": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:12.32": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.32",
+      "sha256": "d11c9f9ce33f4c00280fb1724fe68b4ea56fe2bba437767a3418fad7e75dc0cd",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:12.33": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.33",
+      "sha256": "90f9a341c0ce34fc3ffdcf97b4b8b8d42173b742b366a41e43a463a0ef43d826",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:43.25": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.25",
+      "sha256": "6fa59745483bcab05d654ad057b52e72055d44f14b15af52e3601b0edebf45ed",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 1367,
+          "label": "(b) A person"
+        },
+        {
+          "start": 1571,
+          "label": "A parent or legal guardian or custodian"
+        },
+        {
+          "start": 2042,
+          "label": "(d) A person"
+        },
+        {
+          "start": 2545,
+          "label": "(f) It is an affirmative defense"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:49.01": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.49.htm#49.01",
+      "sha256": "030451e87121af7e6232adfeaa5bec75db9e59e2a57a5a8a2305e61723879107",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:6.03": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.03",
+      "sha256": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:43.02": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.02",
+      "sha256": "9f6870b4266eef339f096bb7e979b09cc5065b18502a7d82a3c8b8f26f6c35f2",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 26,
+          "label": "(a) A person"
+        },
+        {
+          "start": 597,
+          "label": "(d) It is a defense"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:43.03": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.03",
+      "sha256": "9abc7fcbb23ae1a8158bad81fba0378af39f0f4a37b8d1698f95d29d493928df",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 39,
+          "label": "(a) A person"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:43.031": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.031",
+      "sha256": "98756bf784b19968732b7f5132cc5e3bd16408c69ac4cb0dd47f9fed705905b9",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 47,
+          "label": "(a) A person"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:43.04": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.04",
+      "sha256": "dee268e6dc07e23bd6e787f6572dcaf6096a55d89f89939b5b66913f3c8b5912",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 50,
+          "label": "(a) A person"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:43.041": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.041",
+      "sha256": "45de63ce7f23f89a852257277e4e9761a346c880150c3a4d9470193637aba842",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 58,
+          "label": "(a) A person"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:43.05": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.05",
+      "sha256": "0580466d7c405a112e655c5766bd82faf1d29b453441a4e4ec71c24e5a392da9",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 37,
+          "label": "(a) A person"
+        },
+        {
+          "start": 801,
+          "label": "(d) For purposes"
+        },
+        {
+          "start": 1700,
+          "label": "(e) It is not a defense"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:43.01": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.01",
+      "sha256": "26a344b48e75ee21913414982b1712787cb1f9b858f2ab45a43449949869762a",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:20A.02": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20A.htm#20A.02",
+      "sha256": "db5817dafae5b46c46e7fc7f07ec2c7db400954412eb487147cd1b22e2f29be4",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": [
+        {
+          "start": 3135,
+          "heading": "Text of subsection as reenacted and amended by Acts 2025, 89th Leg., R.S., Ch. 788 (S.B. 955), Sec. 1 (b)"
+        },
+        {
+          "start": 4683,
+          "heading": "Text of subsection as reenacted and amended by Acts 2025, 89th Leg., R.S., Ch. 806 (S.B. 1212), Sec. 2, and Ch. 250 (H.B. 1778), Sec. 1.11 (b)"
+        },
+        {
+          "start": 4939,
+          "heading": "Text of subsection as reenacted and amended by Acts 2025, 89th Leg., R.S., Ch. 788 (S.B. 955), Sec. 2 (b-1)"
+        },
+        {
+          "start": 6280,
+          "heading": "Text of subsection as reenacted and amended by Acts 2025, 89th Leg., R.S., Ch. 806 (S.B. 1212), Sec. 3, and Ch. 250 (H.B. 1778), Sec. 1.12 (b-1)"
+        }
+      ]
+    },
+    "tx:PE:43.021": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.021",
+      "sha256": "2de319255cb257840be9d65117aebf0c255045e4853d27a60f6b14ffd5d75e72",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 43,
+          "label": "(a) A person"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:22.021": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.22.htm#22.021",
+      "sha256": "8648d948cb3a21f8cee1298bdce93fee683697d8a14c276ae2d6a955538f1536",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 40,
+          "label": "(a) A person"
+        },
+        {
+          "start": 1204,
+          "label": "(2) if: (A)"
+        },
+        {
+          "start": 3174,
+          "label": "(d) The defense provided by Section 22.011(d)"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:21.02": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.21.htm#21.02",
+      "sha256": "e1993f11acbbac0bd2808f0364e6c129e9323dd1561ba7ba3f392925f780f0e3",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 756,
+          "label": "(c) For purposes"
+        },
+        {
+          "start": 1573,
+          "label": "(7) trafficking of persons under Section 20A.02(a)(3), (4), (7), or (8)"
+        },
+        {
+          "start": 2786,
+          "label": "(g) With respect"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:21.11": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.21.htm#21.11",
+      "sha256": "ae34586c2ae8da14945bbc3563ee8aea538bd2f9768d61b29fed6e0d6f2001d7",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 36,
+          "label": "(a) A person"
+        },
+        {
+          "start": 621,
+          "label": "(b) It is an affirmative defense"
+        },
+        {
+          "start": 1142,
+          "label": "(b-1) It is an affirmative defense"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:22.011": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.22.htm#22.011",
+      "sha256": "0d74dddf58d485032f2ccb18853868aaadc6c1b9ac8081ba310664ecec3f3649",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 29,
+          "label": "(a) A person"
+        },
+        {
+          "start": 1188,
+          "label": "(b) A sexual assault"
+        },
+        {
+          "start": 5811,
+          "label": "(d) It is a defense"
+        },
+        {
+          "start": 6073,
+          "label": "(e) It is an affirmative defense"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:43.251": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.251",
+      "sha256": "a176c47d31c7fa7960cf84491f2db296f0841942372a83456a76bb2552f161fe",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 66,
+          "label": "(1) \"Child\" means a person younger than 21"
+        },
+        {
+          "start": 1105,
+          "label": "(b) A person"
+        }
+      ],
+      "versions": [
+        {
+          "start": 1350,
+          "heading": "Text of subsection as amended by Acts 2017, 85th Leg., R.S., Ch. 685 (H.B. 29), Sec. 42 (c)"
+        },
+        {
+          "start": 1732,
+          "heading": "Text of subsection as amended by Acts 2017, 85th Leg., R.S., Ch. 1038 (H.B. 1808), Sec. 13 (c)"
+        },
+        {
+          "start": 2119,
+          "heading": "Text of subsection as added by Acts 2017, 85th Leg., R.S., Ch. 685 (H.B. 29), Sec. 42 (d)"
+        },
+        {
+          "start": 2346,
+          "heading": "Text of subsection as added by Acts 2017, 85th Leg., R.S., Ch. 1038 (H.B. 1808), Sec. 13 (d)"
+        }
+      ]
+    },
+    "tx:PE:43.26": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.26",
+      "sha256": "59712f89ff84e29c98c206261fa7dba0c54cf53fc241043a6be36bb155ab4670",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 1842,
+          "label": "(a-1) A person"
+        },
+        {
+          "start": 2395,
+          "label": "(a-2) A person"
+        },
+        {
+          "start": 9236,
+          "label": "(e) A person"
+        },
+        {
+          "start": 9595,
+          "label": "(e-1) A person"
+        },
+        {
+          "start": 10055,
+          "label": "(f) In the prosecution"
+        },
+        {
+          "start": 13597,
+          "label": "(h) It is a defense"
+        },
+        {
+          "start": 14171,
+          "label": "(h-1) It is an affirmative defense"
+        },
+        {
+          "start": 14367,
+          "label": "(h-2) It is an affirmative defense"
+        }
+      ],
+      "versions": [
+        {
+          "start": 10442,
+          "heading": "Text of subsection as amended by Acts 2025, 89th Leg., R.S., Ch. 250 (H.B. 1778), Sec. 3.02 (g)"
+        },
+        {
+          "start": 11094,
+          "heading": "Text of subsection as amended by Acts 2025, 89th Leg., R.S., Ch. 847 (S.B. 1621), Sec. 1 (g)"
+        }
+      ]
+    },
+    "tx:CR:62.001": {
+      "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.001",
+      "sha256": "05144f22fa971faed475a9abacaf5ce7e1b4a29fac980b07b8a36eca3b8aac0f",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 885,
+          "label": "(5) \"Reportable conviction or adjudication\""
+        },
+        {
+          "start": 3821,
+          "label": "(K) a violation of Section 20A.02"
+        },
+        {
+          "start": 3917,
+          "label": "(L) a violation of Section 20A.03"
+        }
+      ],
+      "versions": [
+        {
+          "start": 4142,
+          "heading": "Text of paragraph as added by Acts 2025, 89th Leg., R.S., Ch. 1145 (S.B. 1610), Sec. 16, eff. September 1, 2025. (M)"
+        },
+        {
+          "start": 4417,
+          "heading": "Text of paragraph as added by Acts 2025, 89th Leg., R.S., Ch. 123 (H.B. 2000), Sec. 2, eff. September 1, 2025. (M)"
+        }
+      ]
+    },
+    "tx:CR:62.101": {
+      "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.101",
+      "sha256": "68b3cca3582e1581292cf09d02ff000ced7acd7c40f9411eaba02a90b9b3b241",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 310,
+          "label": "(2) an offense under Section 20A.02"
+        },
+        {
+          "start": 420,
+          "label": "(3) an offense under Section 20A.03"
+        },
+        {
+          "start": 1853,
+          "label": "(b) Except as provided"
+        },
+        {
+          "start": 2580,
+          "label": "(c) Except as provided"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:20.04": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20.htm#20.04",
+      "sha256": "c6c304b78d7c896a7c5a00ad9dc1f134ddd30465a3cd787d9165b456c598afd4",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:30.02": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm#30.02",
+      "sha256": "336379b2bad945434002c607a9b3570cba440d3b24d46b366a74018ba20228cd",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:22.04": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.22.htm#22.04",
+      "sha256": "300285c23db0f7c002d9145ecd86e5f455958eaf601242d230bd11671cdf6556",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:OC:455.001": {
+      "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.455.htm#455.001",
+      "sha256": "337ce2f63183788d79458adcf4153a06e1a0c45cbfb6510c066d84d4e56eb282",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:43.261": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.43.htm#43.261",
+      "sha256": "d3c39d5452954181629508d4a5ac0255be3434f215a27971a56cf24c006af47f",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:20A.04": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20A.htm#20A.04",
+      "sha256": "cc27353a2c293d3f42ee75c2be0888c027c2aaf44c95258a776ee8731eeb971d",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:PE:20A.05": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20A.htm#20A.05",
+      "sha256": "2ddfb4d5f33a7cf8a13f51a8206dd5d1da4a89b87e289cd6770542d6e253b30f",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:GV:402.101": {
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.402.htm#402.101",
+      "sha256": "804f5c39947304fb8cb4589470b9c70f61c0a8fe0944442be1ff97c27e68aadd",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:GV:402.102": {
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.402.htm#402.102",
+      "sha256": "90a5462260a095e2fd5f2f0384fa9a928b34e2f1d26bae1423047b3217b28ba9",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:GV:402.103": {
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.402.htm#402.103",
+      "sha256": "8d6542473e226a22afde569bbfae4fab10f7b2212c0d6aa73589ad260ac10a2f",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:CR:7B.001": {
+      "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.7B.htm#7B.001",
+      "sha256": "6feba127fe8a815ac50c389c469613eb237593cd10a6f85daa61c10c7a51c8be",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:CR:17.292": {
+      "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.17.htm#17.292",
+      "sha256": "1f434d7d00a112d8eac3d28715dc2dcf1a5f60e82265f2adc8654fadf606d98d",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [],
+      "versions": []
+    },
+    "tx:CR:42A.054": {
+      "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.054",
+      "sha256": "eaf30a36057797a52781159c9c62f3b412372b49c5b7c2c2b0068c02c67e1a67",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 388,
+          "label": "(5) Section 20A.02"
+        },
+        {
+          "start": 445,
+          "label": "(6) Section 20A.03"
+        },
+        {
+          "start": 2899,
+          "label": "(e) Notwithstanding Subsection (a)"
+        }
+      ],
+      "versions": []
+    },
+    "tx:CR:42A.056": {
+      "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.056",
+      "sha256": "a352229dedb28f094395dae0c9c425f54107723b17d56535b2839869cedef87e",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 888,
+          "label": "(6) is convicted of an offense under Section 20A.02, 20A.03"
+        }
+      ],
+      "versions": []
+    },
+    "tx:CR:42A.102": {
+      "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.102",
+      "sha256": "b5948866b3e8f06f8862b9cba663f640ba9727ceeec31d850a4d98d034464a21",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 808,
+          "label": "(1) the defendant is charged with an offense: (A) under Section 20A.02, 20A.03"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:3.03": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.3.htm#3.03",
+      "sha256": "e3216624646dcaa3625fd43c500b8a30ab71dc6d2b6e742cdf30fcc1779fbfcf",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 2922,
+          "label": "(5) an offense: (A) under Section 20A.02, 20A.03"
+        }
+      ],
+      "versions": []
+    },
+    "tx:PE:12.42": {
+      "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+      "sha256": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+      "scopes": [
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 1242,
+          "label": "(2) Notwithstanding Subdivision (1), a defendant shall"
+        },
+        {
+          "start": 3635,
+          "label": "(4) Notwithstanding Subdivision (1) or (2)"
+        },
+        {
+          "start": 7002,
+          "label": "(h) In this section"
+        }
+      ],
+      "versions": []
+    },
+    "tx:CR:62.051": {
+      "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.62.htm#62.051",
+      "sha256": "6763b099e302938c0abb60517c7482953fc9163c5f8286241a2812140cbd83e7",
+      "scopes": [
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 36,
+          "label": "(a) A person who has a reportable"
+        },
+        {
+          "start": 1355,
+          "label": "(c) The registration form"
+        },
+        {
+          "start": 2755,
+          "label": "(8) the vehicle registration information"
+        }
+      ],
+      "versions": []
+    },
+    "tx:GV:508.145": {
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.508.htm#508.145",
+      "sha256": "9eaff80e5cfcb6bc74804268eaa02da1855fe417c7a5254cd23a92d06cb7646c",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 1703,
+          "label": "(1) Section 20A.02(a)(5)"
+        },
+        {
+          "start": 2520,
+          "label": "(c-1) Repealed"
+        },
+        {
+          "start": 3797,
+          "label": "(2) An inmate described by Subdivision (1)"
+        }
+      ],
+      "versions": [
+        {
+          "start": 89,
+          "heading": "Text of subsection as amended by Acts 2025, 89th Leg., R.S., Ch. 557 (H.B. 1422), Sec. 8 (a)"
+        },
+        {
+          "start": 704,
+          "heading": "Text of subsection as amended by Acts 2025, 89th Leg., R.S., Ch. 570 (H.B. 1871), Sec. 2 (a)"
+        },
+        {
+          "start": 1386,
+          "heading": "Text of subsection as amended by Acts 2025, 89th Leg., R.S., Ch. 587 (H.B. 2306), Sec. 1 (a)"
+        },
+        {
+          "start": 2622,
+          "heading": "Text of subdivision as amended by Acts 2025, 89th Leg., R.S., Ch. 570 (H.B. 1871), Sec. 3 (d)"
+        },
+        {
+          "start": 3212,
+          "heading": "Text of subdivision as amended by Acts 2025, 89th Leg., R.S., Ch. 587 (H.B. 2306), Sec. 2 (d)"
+        }
+      ]
+    },
+    "tx:GV:508.149": {
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.508.htm#508.149",
+      "sha256": "2a14b17b0a702d0a923282f01ceb595a42586565fe7150fc91f57db4ef847a5e",
+      "scopes": [
+        "20A.02(a)(1)",
+        "20A.02(a)(2)",
+        "20A.02(a)(3)",
+        "20A.02(a)(4)",
+        "20A.02(a)(5)",
+        "20A.02(a)(6)",
+        "20A.02(a)(7)",
+        "20A.02(a)(8)",
+        "20A.03(a)"
+      ],
+      "anchors": [
+        {
+          "start": 1408,
+          "label": "(19) an offense under Section 20A.02"
+        },
+        {
+          "start": 1458,
+          "label": "(20) an offense under Section 20A.03"
+        }
+      ],
+      "versions": [
+        {
+          "start": 1878,
+          "heading": "Text of subdivision as added by Acts 2025, 89th Leg., R.S., Ch. 557 (H.B. 1422), Sec. 9 (25)"
+        },
+        {
+          "start": 2014,
+          "heading": "Text of subdivision as added by Acts 2025, 89th Leg., R.S., Ch. 570 (H.B. 1871), Sec. 4 (25)"
+        }
+      ]
+    }
+  }
+}

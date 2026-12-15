@@ -1,0 +1,254 @@
+[
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20.05",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-use-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20.05",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-use-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20.05",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-use-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20.06",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)(1)",
+    "chargeId": "tx-pc-20-07-use-continuous-or-compelling"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20.06",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-use-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20.06",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-use-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20A.02",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-use-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20A.02",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-use-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20A.02",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-use-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20A.03",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)(1)",
+    "chargeId": "tx-pc-20-07-use-continuous-or-compelling"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20A.03",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-use-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "20A.03",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-use-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "43.04",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-use-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "43.04",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-use-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "43.04",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-use-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "43.05",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)(1)",
+    "chargeId": "tx-pc-20-07-use-continuous-or-compelling"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "43.05",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-use-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(1)",
+    "predicateSection": "43.05",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-use-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20.05",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-rent-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20.05",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-rent-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20.05",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-rent-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20.06",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-rent-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20.06",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-rent-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20.06",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-rent-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20A.02",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-rent-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20A.02",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-rent-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20A.02",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-rent-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20A.03",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-rent-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20A.03",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-rent-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "20A.03",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-rent-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "43.04",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-rent-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "43.04",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-rent-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "43.04",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-rent-injury-death"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "43.05",
+    "resultCondition": "none",
+    "gradeSubdivision": "(b)",
+    "chargeId": "tx-pc-20-07-rent-ordinary"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "43.05",
+    "resultCondition": "sexual-assault",
+    "gradeSubdivision": "(b)(2)(A)",
+    "chargeId": "tx-pc-20-07-rent-sexual-assault"
+  },
+  {
+    "conductSubdivision": "(a)(2)",
+    "predicateSection": "43.05",
+    "resultCondition": "injury-death",
+    "gradeSubdivision": "(b)(2)(B)",
+    "chargeId": "tx-pc-20-07-rent-injury-death"
+  }
+]

@@ -144,9 +144,75 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
     if (enactment) items.push({id:`TX:document:${p.sourceUrl}`,state:'TX',kind:'document',url:p.sourceUrl,
       dependents:[{id:r.chargeId,packet:'tx-source-manifest',scope:p.subdivision,role:'enactment',binding:'exact_manifest_provision'}]});
   }
+  // Unpublished direct-trafficking research has no charge IDs yet. Retain
+  // scope associations separately from the manifest's exact bindings.
+  const comparisonPath='scripts/data-review/texas-trafficking/comparison.json';
+  const comparison=read(comparisonPath);
+  const directScopes=comparison.rows.map(row=>row.subdivision);
+  const continuousScopes=[...'abcdef'].map(letter=>'20A.03('+letter+')');
+  const familyScopes=[...directScopes,...continuousScopes];
+  const affected=scopes=>[...new Set(scopes)].map(scope=>({id:null,packet:'texas-trafficking',scope,
+    role:'research_dependency',binding:'conservative_family_association'}));
+  for(const d of Object.values(comparison.statutes)){
+    items.push({id:'tx:'+d.code+':'+d.section,state:'TX',kind:'tx-statute',url:d.url,code:d.code,section:d.section,
+      versions:[{text:d.text,title:d.title,sha256:d.sha256}],artifacts:[comparisonPath],
+      dependents:affected(d.section==='20A.03'?continuousScopes:familyScopes)});
+  }
+  const captures=read('scripts/data-review/texas-trafficking/captures.json');
+  const enactmentPath='scripts/data-review/output/texas-trafficking-enactments.json';
+  const enrolled=read(enactmentPath);
+  for(const act of comparison.acts){
+    const d=captures[act.id];
+    const reused=act.id==='HB01778';
+    const projected=reused?read('scripts/data-review/output/texas-sexual-commerce-enactments.json').documents.find(b=>b.id===act.id):enrolled.find(b=>b.id===act.id);
+    if(!projected || projected.sourceUrl!==d.sourceUrl || (projected.rawHtmlSha256??projected.htmlSha256)!==d.rawHtmlSha256 ||
+      hash(projected.text)!==projected.textSha256) throw Error('Trafficking enactment baseline mismatch');
+    items.push({id:'TX:document:'+d.sourceUrl,state:'TX',kind:'document',url:d.sourceUrl,rawHashes:[d.rawHtmlSha256],
+      artifacts:reused?[comparisonPath]:[comparisonPath,enactmentPath],// Keep exact amendment targets alongside the conduct and continuous rows to review.
+      dependents:affected([...act.provisions.map(p=>p.target),...familyScopes])});
+  }
+  // Reused predicates and definitions must still point to their pinned manifest
+  // versions. Continuous conduct can depend on any of the eight routes.
+  const applicationPath='scripts/data-review/texas-trafficking/applications.json';
+  const application=read(applicationPath);
+  const associations=scopes=>affected(scopes).map(r=>({...r,packet:'texas-trafficking-application'}));
+  const statutesByKey=new Map(items.filter(i=>i.kind==='tx-statute').map(i=>[i.id,i]));
+  function associate(id,ref,artifact,dependents,stalePrefix) {
+    const statute=statutesByKey.get(id);
+    // Report drift separately, without stopping unrelated comparisons.
+    if(statute) items.push({...statute,artifacts:[artifact],dependents});
+    if(!statute || statute.url!==ref.url || !statute.versions.some(v=>v.sha256===ref.sha256)){
+      items.push({id:stalePrefix+id,state:'TX',kind:'tx-stale-dependency',
+        url:ref.url,artifacts:[artifact],dependents,expectedSha256:ref.sha256,
+        failure:statute?'trafficking_dependency_changed':'trafficking_dependency_missing'});
+    }
+  }
+  for(const [id,ref] of Object.entries(application.dependencies)){
+    const scopes=application.rows.filter(r=>r.dependencies.includes(id)).map(r=>r.subdivision);
+    associate(id,ref,applicationPath,associations([...scopes,...continuousScopes]),'TX:trafficking-dependency:');
+  }
+  const predicatePath='scripts/data-review/texas-trafficking/predicates.json';
+  const predicates=read(predicatePath);
+  for(const [id,ref] of Object.entries(predicates.dependencies)){
+    const scopes=ref.scopes.flatMap(s=>s==='20A.03(a)'?continuousScopes:[s]);
+    const dependents=affected(scopes).map(d=>({...d,packet:'texas-trafficking-predicates'}));
+    const capture=predicates.captures[id];
+    if(capture) {
+      items.push({id,state:'TX',kind:'tx-statute',url:capture.url,code:capture.code,section:capture.section,
+        versions:[{text:capture.text,title:capture.title,sha256:capture.sha256}],artifacts:[predicatePath],dependents});
+    } else {
+      associate(id,ref,predicatePath,dependents,'TX:trafficking-predicate-dependency:');
+    }
+  }
+  const method=application.judicialMethod;
+  items.push({id:'TX:document:'+method.url,state:'TX',kind:'document',url:method.url,
+    rawHashes:[method.sha256],artifacts:[applicationPath],dependents:associations(familyScopes)});
   // Enrolled Acts are retained separately from section manifests. Monitor their complete
   // bytes, and conservatively associate the corresponding family without guessing applicability.
   for (const file of fs.readdirSync(path.join(root,'scripts/data-review/output')).filter(n => /^texas-.*-enactments\.json$/.test(n))) {
+    // This research-only family already has exact amendment targets above.
+    // The generic fallback would also add a misleading null-scope row.
+    if(file==='texas-trafficking-enactments.json') continue;
     const family=file.replace(/-enactments\.json$/,''), sharedFile=`shared/${family}.json`;
     const rows=fs.existsSync(path.join(root,sharedFile))?read(sharedFile):[];
     const dependents=Array.isArray(rows)?rows.filter(r=>typeof r.id==='string').map(r=>({id:r.id,packet:family,scope:r.code??null,role:'enactment',binding:'conservative_family_association'})):[];

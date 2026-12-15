@@ -1,0 +1,16 @@
+[
+  {
+    "sourcePacket": "texas-smuggling-context.json",
+    "id": "annunciation",
+    "textSha256": "fc0a8f3745fe4e57b9483f5cda7f956824eaf45f996e35a41b2f15221143b4f9",
+    "sourceUrl": "https://www.txcourts.gov/media/1460664/240573.pdf",
+    "retainedRetrievedAt": "2026-12-10T06:20:46.706171+00:00"
+  },
+  {
+    "sourcePacket": "texas-smuggling-context.json",
+    "id": "annunciation-docket",
+    "textSha256": "82d95a9e0a11d10342cde0c315d2e51973d74edcf53a94d4c4430c3214e5a266",
+    "sourceUrl": "https://search.txcourts.gov/Case.aspx?cn=24-0573&coa=cossup",
+    "retainedRetrievedAt": "2026-12-10T06:20:47.642529+00:00"
+  }
+]

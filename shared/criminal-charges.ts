@@ -1,5 +1,6 @@
 import { TEXAS_BASELINE_HOLD_IDS } from "./texas-baseline-hold";
-import { NEW_YORK_PLACEHOLDER_HOLD_IDS } from './new-york-placeholder-hold';
+import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from './new-york-placeholder-hold';
+export { NY_CHARGE_IDS_REQUIRING_RESELECTION };
 import { texasHeldHinderingId, texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedRecords } from "./texas-reviewed";
 import { texasDwiRecords } from "./texas-dwi";
 import { floridaRemainingChargeText, floridaRemainingDisplayName } from "./florida-legacy-remaining";
@@ -286,8 +287,18 @@ export const SOUTH_CAROLINA_EXACT_SOURCE_CHARGE_IDS = new Set([
   ...SOUTH_CAROLINA_APPROVED_ALIAS_CHARGE_IDS,
 ]);
 
+// A held NY overlay can retain historical instruction metadata. None of it
+// should escape through a direct instruction lookup or an inline fallback.
+function isWithheldNewYorkReference(charge: CriminalCharge): boolean {
+  return charge.id.startsWith('ny-') && (
+    NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id) ||
+    CHARGE_CITATIONS[charge.id]?.confidence === 'needs_review'
+  );
+}
+
 /** True only when the entry has a 'high' confidence citation (overlay or inline). */
 export function isCitationVerified(charge: CriminalCharge): boolean {
+  if (isWithheldNewYorkReference(charge)) return false;
   if (charge.jurisdiction === 'CA') {
     return Boolean(getCaliforniaCitation(charge.id));
   }
@@ -303,6 +314,7 @@ export function isCitationVerified(charge: CriminalCharge): boolean {
  *  Checks the overlay file first, then inline statuteCitations[].
  *  Use this instead of accessing charge.statuteCitations directly in UI code. */
 export function getVerifiedCitation(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') {
     return getCaliforniaCitation(charge.id);
   }
@@ -367,6 +379,7 @@ function getTexasTcssSourceUrl(citation: string): string | null {
 }
 
 export function getVerifiedSourceUrl(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') {
     return getCaliforniaSourceUrl(charge.id);
   }
@@ -406,6 +419,7 @@ export function getPrimaryStatuteIndex(charge: CriminalCharge): number {
  * citation accuracy — displayed in the UI to help users identify the right source.
  */
 export function getInstructionRef(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') {
     return getCaliforniaInstruction(charge.id)?.ref ?? null;
   }
@@ -439,6 +453,7 @@ const CALCRIM_LANDING_URL = "https://www.courts.ca.gov/partners/california-jury-
  *          COLJI instructionRef text is shown in UI — no View Law link is correct behavior
  */
 export function getInstructionUrl(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') {
     return getCaliforniaInstruction(charge.id)?.url ?? null;
   }
@@ -478,6 +493,7 @@ const INSTRUCTION_SET_PAYWALL: Record<string, string> = {
  * Returns null for free/open sets or charges with no instructionRef.
  */
 export function getInstructionPaywall(charge: CriminalCharge): string | null {
+  if (isWithheldNewYorkReference(charge)) return null;
   if (charge.jurisdiction === 'CA') return null;
   const ref = CHARGE_CITATIONS[charge.id]?.instructionRef;
   if (!ref) return null;
@@ -94523,54 +94539,7 @@ export const CHARGE_ID_ALIASES: Record<string, string> = {
   'ca-noise-violation': 'ca-disturbing-the-peace',
 };
 
-/**
- * Historical NY labels that are intentionally not auto-promoted to a current
- * offense. They are retained only so saved cases can show a reselect notice;
- * the user must choose the exact current charge before charge-specific
- * guidance is generated.
- */
-export const NY_CHARGE_IDS_REQUIRING_RESELECTION = new Set([
-  ...NEW_YORK_PLACEHOLDER_HOLD_IDS,
-  'ny-distribution-of-controlled-substance',
-  'ny-manufacturing-controlled-substance',
-  'ny-drug-trafficking',
-  'ny-possession-of-drug-paraphernalia',
-  'ny-maintaining-drug-house',
-  'ny-personal-use-of-cannabis',
-  'ny-marijuana-unlawful-possession',
-  'ny-unlawful-possession-of-cannabis-second-degree',
-  'ny-drug-school-zone-enhancement',
-  // Rows whose API result is a missing section or a materially different
-  // offense/penalty provision. These remain historical inputs only.
-  'ny-wire-fraud',
-  'ny-mail-fraud',
-  'ny-probation-violation',
-  'ny-open-container-violation',
-  'ny-illegal-fireworks',
-  'ny-juvenile-transfer-adult-court',
-  'ny-juvenile-delinquency-felony',
-  'ny-juvenile-delinquency-misdemeanor',
-  'ny-auto-burglary',
-  'ny-credit-card-fraud',
-  'ny-embezzlement',
-  'ny-failure-to-appear',
-  'ny-driving-without-insurance',
-  'ny-expired-inspection',
-  'ny-truancy',
-  'ny-littering',
-  'ny-hunting-fishing-no-license',
-  'ny-animal-at-large',
-  'ny-illegal-camping',
-  'ny-panhandling',
-  'ny-gang-enhancement',
-  // These labels require elements/grade/penalty that the mapped provision
-  // does not independently establish; keep them as historical inputs only.
-  'ny-bank-robbery',
-  'ny-felon-in-possession-of-firearm',
-  'ny-attempted-murder',
-  'ny-attempted-robbery',
-  'ny-attempted-sexual-assault',
-]);
+
 
 /**
  * The NY Senate API uses the statutory title, while several legacy selector
@@ -94886,6 +94855,27 @@ for (const group of ["Violent Crimes", "Public Order"]) {
   const ids = texasReviewedRecords.filter(row => ["22.07", "42.06", "42.0601"].includes(row.references[0].section)).map(row => row.id);
   chargeCategories[group] = [...new Set([...chargeCategories[group], ...ids])];
 }
+// Keep all six choices under Chapter 22's assaultive-offense heading.
+// The child-in-vehicle charge does not require driving or intoxication.
+const texasPublicDanger = texasReviewedRecords.filter(row =>
+  ["22.08", "22.09", "22.10"].includes(row.references[0].section));
+for (const group of ["Assault Crimes", "Violent Crimes", "Public Order"]) {
+  const ids = texasPublicDanger.filter(row => {
+    if (group === "Violent Crimes") return row.category === "felony";
+    if (group === "Public Order") return row.references[0].section !== "22.08";
+    return true;
+  }).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
+
+// Stash-house conduct stays discoverable without treating every predicate as sexual or violent.
+chargeCategories["Public Order"] = [...new Set([...chargeCategories["Public Order"],
+  ...texasReviewedRecords.filter(row => row.references[0].section === "20.07").map(row => row.id),
+])];
+for (const group of ["Violent Crimes", "Sexual Offenses"]) {
+  const suffixes = group === "Sexual Offenses" ? ["use-sexual-assault", "rent-sexual-assault"] : ["use-sexual-assault", "rent-sexual-assault", "use-injury-death", "rent-injury-death"];
+  chargeCategories[group] = [...new Set([...chargeCategories[group], ...suffixes.map(suffix => `tx-pc-20-07-${suffix}`)])];
+}
 // Kidnapping is violent conduct; only the exact sexual-intent branch joins sexual offenses.
 chargeCategories["Violent Crimes"] = [...new Set([...chargeCategories["Violent Crimes"],
   ...texasReviewedRecords.filter(row => ["20.03", "20.04"].includes(row.references[0].section)).map(row => row.id),
@@ -94897,6 +94887,26 @@ for (const group of ["Violent Crimes", "Theft & Property"]) {
 }
 for (const group of ["Property Crimes", "Theft Crimes"]) {
   const ids = texasReviewedRecords.filter(row => ["31.11", "31.20"].includes(row.references[0].section)).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
+for (const group of ["Public Order", "Public Order Crimes", "Sexual Crimes", "Sexual Offenses"]) {
+  const section = group.startsWith("Sexual") ? "25.02" : "25.01";
+  const ids = texasReviewedRecords.filter(row => row.references[0].section === section).map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
+}
+// Family offenses use the public-order filters, including the former nonsupport group.
+for (const group of ["Public Order", "Public Order Crimes"]) {
+  const familyIds = texasReviewedRecords
+    .filter(row => ["25.03", "25.031", "25.04", "25.05"].includes(row.references[0].section))
+    .map(row => row.id);
+  chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...familyIds])];
+}
+// Chapter 32 recruitment, real property fraud and disaster solicitation.
+for (const group of ["Fraud", "Fraud Crimes", "Property Crimes", "Theft & Property"]) {
+  const ids = texasReviewedRecords.filter(row => {
+    const section = row.references[0].section;
+    return section === "32.60" || (group.startsWith("Fraud") && ["32.441", "32.61"].includes(section));
+  }).map(row => row.id);
   chargeCategories[group] = [...new Set([...(chargeCategories[group] ?? []), ...ids])];
 }
 for (const group of ["Fraud Crimes", "Theft Crimes"]) {

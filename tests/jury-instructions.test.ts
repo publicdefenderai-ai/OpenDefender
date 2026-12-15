@@ -85,16 +85,15 @@ describe('NY — nycourts.gov PDF URLs (CJI2d)', () => {
     expect(url).toBe('https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120.10.pdf');
   });
 
-  it('returns CJI2d ref for ny-assault-with-deadly-weapon', () => {
-    const charge = makeCharge('ny-assault-with-deadly-weapon', 'NY');
-    expect(getInstructionRef(charge)).toBe('CJI2d PL 120.05');
-  });
-
-  it('returns nycourts.gov PDF URL for ny-assault-with-deadly-weapon', () => {
-    const charge = makeCharge('ny-assault-with-deadly-weapon', 'NY');
-    const url = getInstructionUrl(charge);
-    expect(url).toBe('https://www.nycourts.gov/judges/cji/2-PenalLaw/120/120.05.pdf');
-  });
+  it.each(['ny-assault-with-deadly-weapon', 'ny-aggravated-assault'])(
+    'withholds mismatched CJI2d references and PDF links for %s', (id) => {
+      const charge = makeCharge(id, 'NY');
+      expect(CHARGE_CITATIONS[id].instructionRef).toMatch(/^CJI2d PL /);
+      expect(CHARGE_CITATIONS[id].instructionUrl).toContain('nycourts.gov');
+      expect(getInstructionRef(charge)).toBeNull();
+      expect(getInstructionUrl(charge)).toBeNull();
+    },
+  );
 
   it('returned URL is on the nycourts.gov domain', () => {
     const charge = makeCharge('ny-assault-in-the-third-degree', 'NY');

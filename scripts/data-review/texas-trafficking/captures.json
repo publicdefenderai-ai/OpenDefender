@@ -1,0 +1,51 @@
+{
+  "HB01778": {
+    "file": "HB01778.html.gz",
+    "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01778F.htm",
+    "rawHtmlSha256": "ca2fe8c3e5830040bca1772ae95b4e07304f3a035a65c090ad0471f83a2ced1e",
+    "retrievedAt": "2026-12-13T22:56:55.782765+00:00",
+    "timing": "download_file_last_write_utc"
+  },
+  "SB00955": {
+    "file": "SB00955.html.gz",
+    "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00955F.htm",
+    "rawHtmlSha256": "98b180f669a7a807789acf1d6c0f3d6f1d4d5f27d834eaaf6e88a71ce5550125",
+    "retrievedAt": "2026-12-13T22:56:56.186522+00:00",
+    "timing": "download_file_last_write_utc"
+  },
+  "SB01212": {
+    "file": "SB01212.html.gz",
+    "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01212F.htm",
+    "rawHtmlSha256": "22144e3fe1fd067922709a4c8118b2bb5b2c1662893b37e8e280bf5627a794cb",
+    "retrievedAt": "2026-12-13T22:56:55.643587+00:00",
+    "timing": "download_file_last_write_utc"
+  },
+  "HB02761": {
+    "file": "HB02761.html.gz",
+    "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02761F.htm",
+    "rawHtmlSha256": "de4705663e5f22235907ad42ac98ddb01277190b38f35aca9acb89c7b6ccf4f5",
+    "retrievedAt": "2026-12-13T22:56:56.117708+00:00",
+    "timing": "download_file_last_write_utc"
+  },
+  "txpe": {
+    "file": "txpe.html.gz",
+    "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.20A.htm",
+    "rawHtmlSha256": "59165ad73b9f6d0014fb22dccd4243d29bd69c7c3f45d710fa84771c4a4534e3",
+    "retrievedAt": "2026-12-13T22:56:56.293388+00:00",
+    "timing": "download_file_last_write_utc"
+  },
+  "txcode": {
+    "file": "txcode.html.gz",
+    "sourceUrl": "https://tcss.legis.texas.gov/resources/GV/htm/GV.311.htm",
+    "rawHtmlSha256": "592aa355f1e92d989d54330a98ef254ed953d9cf48142870137de781b0050d71",
+    "retrievedAt": "2026-12-13T22:56:55.467900+00:00",
+    "timing": "download_file_last_write_utc"
+  },
+  "txpc1": {
+    "file": "txpc1.html.gz",
+    "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm",
+    "rawHtmlSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+    "retrievedAt": "2026-12-13T23:05:11.420136+00:00",
+    "timing": "download_file_last_write_utc"
+  }
+}

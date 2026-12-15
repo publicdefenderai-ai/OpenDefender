@@ -1,4 +1,5 @@
-import { createContext, useContext, useState, useCallback, ReactNode, useMemo } from "react";
+import { publicSessionCleared } from "@/lib/guidance-recovery-storage";
+import { createContext, useEffect, useContext, useState, useCallback, ReactNode, useMemo } from "react";
 
 export interface QuickReply {
   id: string;
@@ -296,6 +297,11 @@ export function ChatProvider({ children }: { children: ReactNode }) {
   const resetChat = useCallback(() => {
     setState(initialState);
   }, []);
+
+  useEffect(() => {
+    window.addEventListener(publicSessionCleared, resetChat);
+    return () => window.removeEventListener(publicSessionCleared, resetChat);
+  }, [resetChat]);
 
   const markFlowCompleted = useCallback((flow: CompletedFlow) => {
     setState(prev => ({

@@ -1,3 +1,4 @@
+import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from "../shared/new-york-placeholder-hold";
 /**
  * Task #311 — Confirm the PDF charge line shows the citation for verified
  * charges and nothing for unverified ones.
@@ -161,7 +162,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     expect(mockDoc.text).not.toHaveBeenCalled();expect(mockDoc.save).not.toHaveBeenCalled();
   });
   it('rejects held New York plans before rendering any PDF content', async () => {
-    for (const id of ['ny-conspiracy','ny-recidivist-enhancement','ny-money-laundering']) {
+    for (const id of NY_CHARGE_IDS_REQUIRING_RESELECTION) {
       const guidance = makeGuidance([{id,name:'Historical unsafe charge',classification:'felony',code:'legacy'}]);
       await expect(generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:'New York'}},'en')).rejects.toThrow('Confirm the New York charge selection');
     }
@@ -170,6 +171,27 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     clearCaptured();
     vi.clearAllMocks();
     mockDoc.splitTextToSize.mockImplementation((t: string) => [t]);
+  });
+
+  it('warns on ambiguous saved codes outside the authority states and omits stale citations', async () => {
+    const guidance = makeGuidance([{name:'Saved charge', classification:'felony', code:'707-701', verifiedCitation:'STALE_REFERENCE'}]);
+    await generateGuidancePDF({...guidance, caseData:{...guidance.caseData, jurisdiction:'Hawaii'}}, 'en');
+    expect(allTableText()).not.toContain('STALE_REFERENCE');
+    const rendered = JSON.stringify(mockDoc.text.mock.calls);
+    expect(rendered).toContain('The saved code does not identify one current charge');
+    expect(rendered).not.toContain('California charge');
+  });
+
+  it.each(['NY','New York','N.Y.','NYS'])('does not reuse saved NY citations and prompts for unresolved %s charges', async jurisdiction => {
+    const guidance = makeGuidance(['ny-aggravated-assault', undefined, 'ny-vandalism']
+      .map(id => ({id, name:'Saved charge', classification:'felony', code:'120.10', verifiedCitation:'STALE_REFERENCE'})));
+    await generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction}}, 'en');
+    expect(allTableText()).not.toContain('STALE_REFERENCE');
+    expect(allTableText()).toContain('N.Y. Penal Law § 145.00');
+    const warnings = mockDoc.text.mock.calls.filter(([text]) => String(text).includes('Charge selection needs to be confirmed'));
+    expect(warnings).toHaveLength(1);
+    expect(JSON.stringify(warnings)).toContain('New York');
+    expect(JSON.stringify(warnings)).not.toContain('California');
   });
 
   it('blocks direct export of saved Ohio guidance when the current selector is empty', async () => {

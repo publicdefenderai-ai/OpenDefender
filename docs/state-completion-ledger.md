@@ -12,7 +12,7 @@ Prepared December 7, 2026. This replaces repeated historical TODO lists with one
 Baseline: `b02486a9e2c7009922b43933267638a326233d6f`. Pending NY head: `5063b568fb6fda235035b98ca70b969eea234407`. Pending TX head: `1b473a97a9dcae3b2f1fd2c6da2da3290df6a3dc`. Drafts are not treated as merged or approved. No production read was performed for this ledger.
 
 - [New York: exact prerequisites and 19 remaining Penal Law family groups](state-completion/new-york.md)
-- [Texas: six explicit application gaps and 22 remaining Penal Code family groups](state-completion/texas.md)
+- [Texas: seven explicit application gaps and 22 remaining Penal Code family groups](state-completion/texas.md)
 - Detailed source/accounting snapshots: [NY JSON](state-completion/new-york.json), [TX JSON](state-completion/texas.json).
 
 The family groups are a concrete routing list. They are not a claim that each group fits one PR or that a complete statewide offense denominator has already been established. Outside-code discovery remains explicit in both ledgers. No existing record or difficult application disappears from scope because it is missing from a benchmark or difficult to verify.
@@ -49,13 +49,13 @@ Two separate questions need separate answers: making already researched work usa
 | NY researched-family qualification/integration candidate | 8–15 active working days, roughly 2–3 working weeks | Low to medium. Requires API access and resolution or explicit disposition of remaining source/judicial questions. Does not guarantee every one of 189 mappings becomes selectable. |
 | TX existing reviewed-package readiness and production-gap proposal | 5–10 active working days, roughly 1–2 working weeks | Low to medium. Includes baseline identity review, PostgreSQL isolation checks, exact candidate assessment and read-only production comparison. This is not an approved import or a guaranteed live date. |
 | Remaining NY Penal Law family work | 57–105 estimated review-sized packets; **8–14 active weeks** at the central planning rate | Low. A family-complexity allowance, not a counted remaining-subdivision census. Outside-Penal-Law work and final operational waits are additional. |
-| Remaining TX Penal Code family work | 42–82 estimated packets; **6–11 active weeks** at the central rate | Low. Existing evidence is reused; partial section coverage and actual unresolved applications still need review. |
-| TX Penal Code plus initial outside-code allowance | 68–140 estimated packets; **9–18 active weeks** at the central rate | Low. The outside-code allowance of 25–57 is discovery-stage and not an exhaustive upper bound. Local/uncodified scope can expand it. |
+| Remaining TX Penal Code family work | 41–78 estimated packets; **6–10 active weeks** at the central rate | Low. Existing evidence is reused; partial section coverage and actual unresolved applications still need review. |
+| TX Penal Code plus initial outside-code allowance | 66–135 estimated packets; **9–18 active weeks** at the central rate | Low. The outside-code allowance of 25–57 is discovery-stage and not an exhaustive upper bound. Local/uncodified scope can expand it. |
 | Full statewide completion, including all outside-code scope, language and verified operation | **No defensible fixed end date yet** | NY outside-code breadth is not yet estimated; TX's outside-code allowance is not closed. Access, substantive legal blockers and separate user approvals can add elapsed time. Do not present the ranges above as statewide completion promises. |
 
 The central planning rate is **eight completed review-sized packets per state lane per active week**, with one research lane for each state and shared delivery capacity. It is an assumption to test, not a measured service level. A packet means a coherent, independently checked body of work, not a fixed number of choices or a large family name.
 
-Sensitivity at six to ten packets per active week: NY Penal Law approximately **6–18 weeks**; TX Penal Code approximately **5–14 weeks**; TX with its initial outside-code allowance approximately **7–24 weeks**. Product closeout, complete legal translation, newly discovered outside-code work and approval/access waits cannot be silently absorbed into those arithmetic ranges. Research prerequisites already included in a family allowance are not added again.
+Sensitivity at six to ten packets per active week: NY Penal Law approximately **6–18 weeks**; TX Penal Code approximately **5–14 weeks**; TX with its initial outside-code allowance approximately **7–23 weeks**. Product closeout, complete legal translation, newly discovered outside-code work and approval/access waits cannot be silently absorbed into those arithmetic ranges. Research prerequisites already included in a family allowance are not added again.
 
 The practical conclusion is that the identified broad substantive review is still measured in months, while useful reviewed release candidates can be prepared earlier. There is no evidence supporting a claim that either entire state is nearly complete. A firm statewide finish date before the discovery checkpoint would be false precision.
 

@@ -501,6 +501,45 @@ test('New York charge-free roadmap remains usable and exportable with catalog of
   await page.getByTestId('button-export-pdf').click();const download=page.waitForEvent('download');await page.getByTestId('button-confirm-export').click();expect(await (await download).failure()).toBeNull();
 });
 
+test('ambiguous Hawaii code shows a reselection prompt in the dashboard and print view', async ({page}) => {
+  await setup(page);
+  await page.route('**/api/legal-guidance/design-results', route => route.fulfill({json:{success:true,guidance:{
+    ...guidance, caseData:{...guidance.caseData, jurisdiction:'Hawaii', charges:'Saved charge'},
+    chargeClassifications:[{name:'Saved charge',code:'707-701',classification:'felony',verifiedCitation:'STALE_REFERENCE'}],
+  }}}));
+  await page.goto('/case-guidance?session=design-results');
+  await expect(page.getByTestId('charge-reselection-warning-0')).toContainText('Charge selection needs to be confirmed.');
+  await page.emulateMedia({media:'print'});
+  await expect(page.getByTestId('print-guidance-plan')).toContainText('Charge selection needs to be confirmed.');
+  await expect(page.getByTestId('print-guidance-plan')).not.toContainText('STALE_REFERENCE');
+});
+
+for (const jurisdiction of ['NY', 'New York']) {
+  test(`New York unresolved saved selection prompts on screen and print for ${jurisdiction}`, async ({page}) => {
+    await setup(page);
+    await page.route('**/api/legal-guidance/design-results', route => route.fulfill({json:{success:true,guidance:{
+      ...guidance, overview:'HISTORICAL_UNSAFE', caseData:{...guidance.caseData,jurisdiction,charges:'ny-minor-in-possession'},
+      chargeClassifications:[{id:'ny-minor-in-possession', name:'Saved charge', code:'legacy',
+        classification:'misdemeanor', verifiedCitation:'STALE_REFERENCE'}],
+    }}}));
+    await page.route('**/api/criminal-charges?**', route => route.fulfill({json:{
+      success:true, charges:[{id:'ny-minor-in-possession'}], count:1, totalAvailable:1,
+    }}));
+    await page.goto('/case-guidance?session=design-results');
+    const notice = 'Charge selection needs to be confirmed.';
+    await expect(page.getByTestId('guidance-dashboard').getByRole('status')).toContainText(notice);
+    await expect(page.getByText('HISTORICAL_UNSAFE')).toHaveCount(0);
+    await expect(page.getByTestId('button-export-pdf')).toHaveCount(0);
+    await page.emulateMedia({media:'print'});
+    await expect(page.getByTestId('print-guidance-plan')).toContainText(notice);
+    await expect(page.getByTestId('print-guidance-plan')).not.toContainText('STALE_REFERENCE');
+    await page.emulateMedia({media:'screen'});
+    await page.getByTestId('guidance-dashboard').getByRole('button',{name:'Close',exact:true}).click();
+    await expect(page.getByRole('dialog')).toHaveCount(0);
+    await expect(page.getByTestId('guidance-dashboard')).toHaveCount(0);
+  });
+}
+
 test('New York unrelated saved charge keeps its roadmap',async({page})=>{
   await setup(page);await page.route('**/api/legal-guidance/design-results',route=>route.fulfill({json:{success:true,guidance:{...guidance,caseData:{...guidance.caseData,jurisdiction:'NY',charges:'ny-petit-larceny'},chargeClassifications:[{id:'ny-petit-larceny',name:'Petit larceny',code:'155.25',classification:'misdemeanor'}]}}}));
   await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'ny-petit-larceny'}],count:1,totalAvailable:1}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
@@ -540,3 +579,29 @@ test('Texas unrelated saved charge keeps its roadmap',async({page})=>{
   await setup(page);await page.route('**/api/legal-guidance/design-results',route=>route.fulfill({json:{success:true,guidance:{...guidance,caseData:{...guidance.caseData,jurisdiction:'Texas',charges:'tx-dui-first-offense'},chargeClassifications:[{id:'tx-dui-first-offense',name:'Driving While Intoxicated',code:'49.04(b)',classification:'misdemeanor'}]}}}));
   await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'tx-dui-first-offense'}],count:1,totalAvailable:1}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
 });
+
+for (const locale of ['en','es','zh'] as const) {
+  test(`New York held case-only selection survives an enrichment refresh in ${locale}`, async ({page})=>{
+    await setup(page,locale);
+    let calls=0;
+    await page.route('**/api/legal-guidance/design-results', route=>{
+      const first=++calls===1;
+      return route.fulfill({json:{success:true,
+        ...(first ? {case:{jurisdiction:'N.Y.', charges:['ny-petit-larceny','ny-minor-in-possession']}} : {}),
+        guidance:{...guidance,overview:'HISTORICAL_UNSAFE',chargeClassifications:[],
+          caseData:{...guidance.caseData,jurisdiction:'',charges:''},
+          validation:{sourceEnrichment:{status:first?'pending':'complete'}}},
+      }});
+    });
+    await page.goto('/case-guidance?session=design-results');
+    const status=page.getByTestId('guidance-dashboard').getByRole('status');
+    await expect(status).toBeVisible();
+    await expect.poll(()=>calls).toBeGreaterThan(1);
+    await expect(status).toBeVisible();
+    await expect(page.getByText('HISTORICAL_UNSAFE')).toHaveCount(0);
+    await expect(page.getByTestId('button-export-pdf')).toHaveCount(0);
+    const notice=await status.innerText();
+    await page.emulateMedia({media:'print'});
+    await expect(page.getByTestId('print-guidance-plan')).toHaveText(notice);
+  });
+}

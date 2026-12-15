@@ -21,7 +21,9 @@ for(const language of ['en','es','zh'] as const) for(const theme of ['light','da
    await expect(detail).toHaveAttribute('open','');await expect(summary).toBeFocused();
   }
   // Existing prose is an independent pre-refresh capture, not imported from the rewritten component.
-  // Two explicit technical-copy edits: current backend domain and intro punctuation.
+  const aiTools = root.locator('#developer-pages details').filter({ hasText: 'AI-Assisted Tools' });
+  await expect(aiTools).not.toContainText('/letter-generator');
+  await expect(root).not.toContainText('question-answering service');
   for(const text of published.text) await expect(root).toContainText(text
     .replace('https://opendefender.io','https://opendefender.net')
     .replace('platform — not a personalized guidance or advice engine.','platform. It is not a personalized guidance or advice engine.'));

@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(1137);
+  expect(charges).toHaveLength(1225);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -573,4 +573,118 @@ test('Texas smuggling preserves all conduct routes, conditional minima and conti
  expect(ordinary.maxPenalty).toContain('substantial likelihood that the smuggled individual will suffer serious bodily injury or death');
  expect(ordinary.maxPenalty).toContain('younger than 18 at the time of the offense');
  expect(ordinary.maxPenalty).toContain('Actual injury is not required');
+});
+
+
+test("Texas stash-house choices preserve both conduct routes and conditional higher grades", async ({request}) => {
+  const charges = await allTexasCharges(request);
+  const packet = JSON.parse(readFileSync("shared/texas-stash-house.json", "utf8"));
+  for (const row of packet) {
+    const selected = charges.find((charge: {id:string}) => charge.id === row.id);
+    expect(selected).toMatchObject({id:row.id,name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty});
+  }
+  expect(charges.find((charge:{id:string}) => charge.id === "tx-pc-20-07-rent-ordinary").maxPenalty).toContain("Third-degree felony: five to ten");
+  expect(charges.find((charge:{id:string}) => charge.id === "tx-pc-20-07-use-continuous-or-compelling").maxPenalty).toContain("Second-degree felony: five to twenty");
+});
+
+test("Texas public danger choices preserve conduct, grade and attendance thresholds", async ({request}) => {
+  const charges = await allTexasCharges(request);
+  const packet = JSON.parse(readFileSync("shared/texas-public-danger.json", "utf8"));
+  expect(packet).toHaveLength(6);
+  for (const row of packet) {
+    const selected = charges.filter((charge: {id:string}) => charge.id === row.id);
+    expect(selected).toHaveLength(1);
+    expect(selected[0]).toMatchObject({name:row.name,code:row.code,category:row.category,description:row.conduct,maxPenalty:row.penalty});
+  }
+  const byId = (id: string) => charges.find(c=>c.id==="tx-pc-"+id);
+  expect(byId("22-08-ordinary").description).toContain("166.096");
+  expect(byId("22-08-qualifying-result").maxPenalty).toContain("180 days to two years");
+  expect(byId("22-09-ordinary").maxPenalty).toContain("Second-degree felony");
+  expect(byId("22-09-serious-injury").maxPenalty).toContain("First-degree felony");
+  expect(byId("22-09-threat").maxPenalty).toContain("Third-degree felony");
+  expect(byId("22-10-unattended").description).toContain("longer than five minutes");
+  for (const suffix of ["ordinary","serious-injury","threat"]) {
+    const row=byId("22-09-"+suffix);
+    expect(row.description).toContain("to make it probable that the consumer product will cause serious bodily injury");
+    expect(row.maxPenalty).toContain("If the judgment contains that deadly-weapon finding, Government Code §508.145(d)");
+  }
+  const groupedIds=async (group:string) => {
+    const response=await request.get("/api/criminal-charges",{params:{jurisdiction:"TX",group,limit:500}});
+    expect(response.ok()).toBe(true);
+    const body=await response.json();
+    expect(body.pagination.nextOffset).toBeNull();
+    return body.charges.map((c:{id:string})=>c.id);
+  };
+  const assault=await groupedIds("Assault Crimes");
+  for (const row of packet) expect(assault).toContain(row.id);
+  expect(await groupedIds("Public Order")).toContain("tx-pc-22-10-unattended");
+  expect(await groupedIds("Violent Crimes")).not.toContain("tx-pc-22-08-ordinary");
+  expect(await groupedIds("DUI & Traffic")).not.toContain("tx-pc-22-10-unattended");
+});
+
+test('Texas recruitment, real property fraud and disaster choices retain exact conduct, grade and group membership',async({request})=>{
+  const charges = await allTexasCharges(request);
+  const packet = JSON.parse(readFileSync('shared/texas-fraud-recruitment.json','utf8'));
+  expect(packet).toHaveLength(48);
+  const response=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group:'Fraud',limit:500}});
+  expect(response.ok()).toBe(true);
+  const filtered=await response.json();
+  expect(filtered.pagination.nextOffset).toBeNull();
+  const groupIds=new Set(filtered.charges.map((row:{id:string})=>row.id));
+  for(const row of packet){
+    const actual=charges.filter(c=>c.id===row.id);
+    expect(actual, row.id).toHaveLength(1);
+    expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+    expect(groupIds.has(row.id)).toBe(true);
+  }
+  const find=(suffix:string)=>{
+    const id='tx-pc-32-'+suffix;
+    const charge=charges.find(c=>c.id===id);
+    expect(charge, id).toBeDefined();
+    return charge!;
+  };
+  expect(find('441-a-e-1').description).toContain('60th day');
+  expect(find('441-b-e-7').maxPenalty).toContain('First-degree felony');
+  expect(find('60-b-2-b-ii-low-d-2').description).toContain('residence homestead');
+  expect(find('60-b-2-b-i-high').description).toContain('without a §32.60(d) increase');
+  expect(find('61-b-3-d').maxPenalty).toContain('First-degree felony');
+  expect(find('61-b-4-e').description).toContain('missing because of the disaster');
+});
+
+test('Texas custody, enticement and support choices preserve all nine applications and exclude legacy nonsupport',async({request})=>{
+  const all = await allTexasCharges(request);
+  const rows = JSON.parse(readFileSync('shared/texas-family-duty.json','utf8'));
+  expect(rows).toHaveLength(9);
+  const result=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group:'Public Order',limit:500}});
+  expect(result.ok()).toBe(true);
+  const {charges,pagination}=await result.json();
+  expect(pagination.nextOffset).toBeNull();
+  for(const catalog of [all,charges]){
+    expect(catalog.some((c:{id:string})=>c.id==='tx-failure-to-pay-child-support')).toBe(false);
+    for(const row of rows){
+      const actual=catalog.filter((c:{id:string})=>c.id===row.id);
+      expect(actual,row.id).toHaveLength(1);
+      expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+    }
+  }
+});
+
+test('Chapter 25 relationship choices retain exact subdivisions in their category and statewide',async({request})=>{
+  const all=await allTexasCharges(request);
+  const rows=JSON.parse(readFileSync('shared/texas-family-relationships.json','utf8'));
+  expect(rows).toHaveLength(18);
+  for(const [section,group] of [['25.01','Public Order'],['25.02','Sexual Offenses']]){
+    const result=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group,limit:500}});
+    expect(result.ok()).toBe(true);
+    const {charges,pagination}=await result.json();
+    expect(pagination.nextOffset).toBeNull();
+    for(const row of rows){
+      if(!row.code.startsWith(section))continue;
+      for(const catalog of [all,charges]){
+        const actual=catalog.filter((c:{id:string})=>c.id===row.id);
+        expect(actual,row.id).toHaveLength(1);
+        expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:'felony'});
+      }
+    }
+  }
 });
