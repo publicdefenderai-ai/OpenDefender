@@ -1,0 +1,194 @@
+{
+  "status": "research_only",
+  "sourceComparison": [
+    {
+      "sourceKey": "ny:PEN:165.40",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/165.40",
+      "officialTitle": "Criminal possession of stolen property in the fifth degree",
+      "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+      "pageSha256": "5c0c06752d40e3d61c895ef5b77648627c4c07db80be299e8fcf57082978cbb7",
+      "retrievedAt": "2026-12-16T07:39:05.251607+00:00"
+    },
+    {
+      "sourceKey": "ny:PEN:165.55",
+      "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/165.55",
+      "officialTitle": "Criminal possession of stolen property; presumptions",
+      "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+      "pageSha256": "e1533c9ad1dd6c5df867f0c470a2cff2d26dc5c247284b50afa6c64c20254e78",
+      "retrievedAt": "2026-12-16T07:39:05.511743+00:00"
+    }
+  ],
+  "instructionMethod": "Official court PDF reader text only. Hash the complete explanatory sentence beginning “This means that, if the People” through the period, excluding editorial brackets and footnote numbers. Collapse whitespace to single spaces. Original PDF bytes were unavailable by direct download.",
+  "instructionDate": "2026-12-15",
+  "records": [
+    {
+      "id": "ny-criminal-possession-of-stolen-property",
+      "section": "165.40",
+      "scope": "PEN 165.55(1) for PEN 165.40",
+      "subdivision": "(1)",
+      "dependency": "ny:PEN:165.55",
+      "inference": "intent",
+      "condition": "Knowing possession of stolen property must already be proved. The possible inference is intent to benefit the possessor or another nonowner, or to impede recovery by an owner.",
+      "permissive": true,
+      "requiresPredicateProofBeyondReasonableDoubt": true,
+      "bindings": [
+        {
+          "sourceKey": "ny:PEN:165.40",
+          "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+          "start": 0,
+          "end": 399,
+          "text": "§ 165.40 Criminal possession of stolen property in the fifth degree.\n\nA person is guilty of criminal possession of stolen property in the\nfifth degree when he knowingly possesses stolen property, with intent to\nbenefit himself or a person other than an owner thereof or to impede the\nrecovery by an owner thereof.\n\nCriminal possession of stolen property in the fifth degree is a class\nA misdemeanor."
+        },
+        {
+          "sourceKey": "ny:PEN:165.55",
+          "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+          "start": 64,
+          "end": 259,
+          "text": "1. A person who knowingly possesses stolen property is presumed to\npossess it with intent to benefit himself or a person other than an\nowner thereof or to impede the recovery by an owner thereof."
+        }
+      ],
+      "instruction": {
+        "subdivision": "1",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/165-40.pdf",
+        "page": 2,
+        "footnote": 6,
+        "sentenceSha256": "da1ce00a147fc1d5000bcfd3598887dae5f7116552417c8c950c448b60917d2f",
+        "rawDocumentRetained": false
+      },
+      "status": "conditional_research_only",
+      "publicationReady": false,
+      "clearsHold": false
+    },
+    {
+      "id": "ny-criminal-possession-of-stolen-property",
+      "section": "165.40",
+      "scope": "PEN 165.55(2) for PEN 165.40",
+      "subdivision": "(2)",
+      "dependency": "ny:PEN:165.55",
+      "inference": "knowledge_property_was_stolen",
+      "condition": "A collateral loan broker or person in the business of buying, selling or otherwise dealing in property possesses stolen property obtained without determining through reasonable inquiry that the supplier had a legal right to possess it.",
+      "permissive": true,
+      "requiresPredicateProofBeyondReasonableDoubt": true,
+      "bindings": [
+        {
+          "sourceKey": "ny:PEN:165.40",
+          "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+          "start": 0,
+          "end": 399,
+          "text": "§ 165.40 Criminal possession of stolen property in the fifth degree.\n\nA person is guilty of criminal possession of stolen property in the\nfifth degree when he knowingly possesses stolen property, with intent to\nbenefit himself or a person other than an owner thereof or to impede the\nrecovery by an owner thereof.\n\nCriminal possession of stolen property in the fifth degree is a class\nA misdemeanor."
+        },
+        {
+          "sourceKey": "ny:PEN:165.55",
+          "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+          "start": 261,
+          "end": 589,
+          "text": "2. A collateral loan broker or a person in the business of buying,\nselling or otherwise dealing in property who possesses stolen property\nis presumed to know that such property was stolen if he obtained it\nwithout having ascertained by reasonable inquiry that the person from\nwhom he obtained it had a legal right to possess it."
+        },
+        {
+          "sourceKey": "ny:GBS:52",
+          "contentSha256": "46175bc54a806fe3439ae2c766c1f19c6f40c0f0ec87838b04d883798f60a913",
+          "start": 0,
+          "end": 602,
+          "text": "§ 52. Term \"collateral loan broker\", how to be construed. The term\n\"collateral loan broker\" contained in this article shall be construed so\nas to include any person, partnership, or corporation: (1) loaning money\non deposit or pledge of personal property, other than securities or\nprinted evidences of indebtedness; or (2) dealing in the purchasing of\npersonal property on condition of selling back at a stipulated price; or\n(3) designated or doing business as furniture storage warehousemen, and\nloaning and advancing money upon goods, wares or merchandise pledged or\ndeposited as collateral security."
+        }
+      ],
+      "instruction": {
+        "subdivision": "2",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/AC.CPSP.Presumptions.pdf",
+        "page": 2,
+        "footnote": 3,
+        "sentenceSha256": "3bea13b653a28900c5139a723db0d3f139783454fc18a652e3b178b2e7b23f25",
+        "rawDocumentRetained": false
+      },
+      "definitionReference": {
+        "page": 2,
+        "footnote": 4,
+        "sourceKey": "ny:GBS:52",
+        "limitation": "The instruction cites the article-specific definition. The separate dealer alternative remains distinct."
+      },
+      "status": "conditional_research_only",
+      "publicationReady": false,
+      "clearsHold": false
+    },
+    {
+      "id": "ny-criminal-possession-of-stolen-property",
+      "section": "165.40",
+      "scope": "PEN 165.55(3) for PEN 165.40",
+      "subdivision": "(3)",
+      "dependency": "ny:PEN:165.55",
+      "inference": "knowledge_property_was_stolen",
+      "condition": "The person possesses two or more stolen credit, debit or public benefit cards. The property must be stolen.",
+      "permissive": true,
+      "requiresPredicateProofBeyondReasonableDoubt": true,
+      "bindings": [
+        {
+          "sourceKey": "ny:PEN:165.40",
+          "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+          "start": 0,
+          "end": 399,
+          "text": "§ 165.40 Criminal possession of stolen property in the fifth degree.\n\nA person is guilty of criminal possession of stolen property in the\nfifth degree when he knowingly possesses stolen property, with intent to\nbenefit himself or a person other than an owner thereof or to impede the\nrecovery by an owner thereof.\n\nCriminal possession of stolen property in the fifth degree is a class\nA misdemeanor."
+        },
+        {
+          "sourceKey": "ny:PEN:165.55",
+          "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+          "start": 591,
+          "end": 778,
+          "text": "3. A person who possesses two or more stolen credit cards, debit cards\nor public benefit cards is presumed to know that such credit cards,\ndebit cards or public benefit cards were stolen."
+        }
+      ],
+      "instruction": {
+        "subdivision": "3",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/AC.CPSP.Presumptions.pdf",
+        "page": 1,
+        "footnote": 2,
+        "sentenceSha256": "340c0ab824a010ab9849dc83e9a3a2ac0e578c4e5a86f3d3219f0d163f3f5282",
+        "rawDocumentRetained": false
+      },
+      "status": "conditional_research_only",
+      "publicationReady": false,
+      "clearsHold": false
+    },
+    {
+      "id": "ny-criminal-possession-of-stolen-property",
+      "section": "165.40",
+      "scope": "PEN 165.55(4) for PEN 165.40",
+      "subdivision": "(4)",
+      "dependency": "ny:PEN:165.55",
+      "inference": "knowledge_property_was_stolen",
+      "condition": "The person possesses at least three air transportation tickets or equivalent instruments stolen by acquiring them from the issuer or its agent using at least one stolen or forged credit card.",
+      "permissive": true,
+      "requiresPredicateProofBeyondReasonableDoubt": true,
+      "bindings": [
+        {
+          "sourceKey": "ny:PEN:165.40",
+          "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+          "start": 0,
+          "end": 399,
+          "text": "§ 165.40 Criminal possession of stolen property in the fifth degree.\n\nA person is guilty of criminal possession of stolen property in the\nfifth degree when he knowingly possesses stolen property, with intent to\nbenefit himself or a person other than an owner thereof or to impede the\nrecovery by an owner thereof.\n\nCriminal possession of stolen property in the fifth degree is a class\nA misdemeanor."
+        },
+        {
+          "sourceKey": "ny:PEN:165.55",
+          "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+          "start": 780,
+          "end": 1115,
+          "text": "4. A person who possesses three or more tickets or equivalent\ninstrument for air transportation service, which tickets or instruments\nwere stolen by reason of having been obtained from the issuer or agent\nthereof by the use of one or more stolen or forged credit cards, is\npresumed to know that such tickets or instruments were stolen."
+        }
+      ],
+      "instruction": {
+        "subdivision": "4",
+        "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/AC.CPSP.Presumptions.pdf",
+        "page": 1,
+        "footnote": 1,
+        "sentenceSha256": "e3049440ebc556992bcf49ab09c0c8ef65c2f686a6254a057d613730af8d54dd",
+        "rawDocumentRetained": false
+      },
+      "status": "conditional_research_only",
+      "publicationReady": false,
+      "clearsHold": false
+    }
+  ],
+  "limits": [
+    "No required inference or change in the burden of proof. No automatic inference from mere possession.",
+    "Higher degrees, offense-date applicability, independent application review, authority API comparison, language review and integration remain open."
+  ]
+}

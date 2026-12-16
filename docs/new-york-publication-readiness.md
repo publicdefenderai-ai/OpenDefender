@@ -81,12 +81,12 @@ node scripts/data-review/new-york-readiness/review.mjs --first-publication-inven
 node scripts/data-review/new-york-readiness/review.mjs --collect-first-publication /tmp/ny-first-candidate-UNIQUE
 ```
 
-The bounded view compares **17 unique statutory keys for four existing identities**, including the ownership definition added in the prerequisite branch. It retains every text version and occurrence of those keys from the full research inventory; conflicts are not hidden by choosing the first-pass version. The broader packet list remains provenance context, not four-identity publication coverage. Publication-ready count remains zero. No actual API collection was performed locally.
+The bounded view compares **18 unique statutory keys for four existing identities**, including the ownership definition added in the prerequisite branch. It retains every text version and occurrence of those keys from the full research inventory; conflicts are not hidden by choosing the first-pass version. The broader packet list remains provenance context, not four-identity publication coverage. Publication-ready count remains zero. No actual API collection was performed locally.
 
 | Identity | Research supplied | Still unresolved |
 |---|---|---|
 | `ny-petit-larceny` | §155.25 with applicable definitions and judicially qualified claim of right | Theory-specific application/instructions, higher-degree selection, applicable chronology and common integration requirements |
-| `ny-criminal-possession-of-stolen-property` | §165.40 knowledge and either intent, with optional §165.55(1) intent inference | Other presumptions, higher-degree selection, applicable chronology and common integration requirements |
+| `ny-criminal-possession-of-stolen-property` | §165.40 knowledge and either intent, with optional §165.55(1) intent inference | [Additional inference application](#stolen-property-inferences), higher-degree selection, applicable chronology and common integration requirements |
 | `ny-vandalism` | §145.00(1)–(4), including abandoned-building certification qualification | Applicable chronology, certification facts, translation review and product integration; parent cannot be installed wholesale |
 | `ny-trespass-after-warning` | §140.10(a)–(g) with distinct school, camp, housing and railroad applications | Camp instruction/regulatory applicability, railroad-purpose gloss, chronology, identity/citation reconciliation and product integration |
 
@@ -220,3 +220,25 @@ node scripts/data-review/new-york-property-preview/language-review.mjs --check e
 ```
 
 The report lists every pending or flagged field by ID. A successful check means the file fits the candidate, even if some marks are pending. It cannot authenticate a reviewer, establish that the work was independent, clear application holds, validate English legal claims or approve publication. A changed local source pin, hold, draft, field order or reference text requires a new worksheet. Unrelated inventory changes alone do not invalidate the review. These files do not enter the product or update the source packets.
+
+## Stolen property inferences
+
+The [qualification profile](../scripts/data-review/new-york-stolen-property-inferences/candidate-profile.json) attaches only to the fifth-degree [§165.40](https://www.nysenate.gov/legislation/laws/PEN/165.40) research identity. It creates no additional charges. Each [§165.55](https://www.nysenate.gov/legislation/laws/PEN/165.55) paragraph has a separate statutory span, predicate and court page. The inferences are optional, with the predicate facts proved beyond a reasonable doubt.
+
+| Paragraph | Predicate | Possible inference |
+|---|---|---|
+| (1) | Knowing possession of stolen property | Intent to benefit the possessor or another nonowner, or to impede an owner's recovery |
+| (2) | Broker or dealer, possession of stolen property and the specified failure to establish the supplier's right to possess it through reasonable inquiry | Knowledge the property was stolen |
+| (3) | Possession of at least two stolen credit, debit or public benefit cards | Knowledge the cards were stolen |
+| (4) | Possession of three or more air transportation tickets or equivalents stolen through use of a stolen or forged credit card to obtain them from the issuer or its agent | Knowledge the tickets or instruments were stolen |
+
+Page 1 of the [fifth-degree model](https://www.nycourts.gov/judges/cji/2-PenalLaw/165/165-40.pdf) directs the reader to the [additional instructions](https://www.nycourts.gov/judges/cji/2-PenalLaw/165/AC.CPSP.Presumptions.pdf). Footnote 4 on page 2 of the additional instructions cites [General Business Law §52](https://www.nysenate.gov/legislation/laws/GBS/52) for the broker definition. Its three alternatives are retained in full. The separate dealer route does not require broker status.
+
+The two Penal Law texts and titles matched the Senate publisher pages. GBS §52 brings the full comparison to 141 keys and the four-record checkpoint to 18. These are human-facing web sources. The credentialed API comparison is pending.
+
+Both court documents were readable through the official PDF text view. Direct downloads returned HTTP 403. The profile records page-specific sentence hashes and footnotes, with no claim of PDF-byte verification. The following checks run offline.
+
+- Run `node scripts/data-review/new-york-stolen-property-inferences/review.mjs --check` to replay the retained profile and compare the existing intent excerpt.
+- To compare independently acquired additional-instruction text, pipe a JSON array of two strings, one per page in order, to the same script with `--check-instruction`. Whitespace is collapsed. The command checks sentences, not the identity or completeness of a PDF.
+
+The product preview remains unchanged. Date applicability, higher degrees, individual application, translation, source comparison and publication approval remain separate.

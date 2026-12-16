@@ -15,12 +15,12 @@
     "recordMappings": 200,
     "consequenceStatements": 13,
     "heldApplications": 37,
-    "uniqueStatuteKeys": 140,
-    "retainedTextVersions": 140,
+    "uniqueStatuteKeys": 141,
+    "retainedTextVersions": 141,
     "conflictingKeys": 0,
     "publicationReady": 0,
     "dependencyProfiles": 1,
-    "qualificationProfiles": 9
+    "qualificationProfiles": 10
   },
   "directoryCounts": {
     "CONSOLIDATED": 94,

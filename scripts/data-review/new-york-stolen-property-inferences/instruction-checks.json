@@ -1,0 +1,38 @@
+{
+  "observedOn": "2026-12-15",
+  "method": "Official court PDF reader text only. Hash the complete explanatory sentence beginning “This means that, if the People” through the period, excluding editorial brackets and footnote numbers. Collapse whitespace to single spaces. Original PDF bytes were unavailable by direct download.",
+  "checks": [
+    {
+      "subdivision": "1",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/165-40.pdf",
+      "page": 2,
+      "footnote": 6,
+      "sentenceSha256": "da1ce00a147fc1d5000bcfd3598887dae5f7116552417c8c950c448b60917d2f",
+      "rawDocumentRetained": false
+    },
+    {
+      "subdivision": "2",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/AC.CPSP.Presumptions.pdf",
+      "page": 2,
+      "footnote": 3,
+      "sentenceSha256": "3bea13b653a28900c5139a723db0d3f139783454fc18a652e3b178b2e7b23f25",
+      "rawDocumentRetained": false
+    },
+    {
+      "subdivision": "3",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/AC.CPSP.Presumptions.pdf",
+      "page": 1,
+      "footnote": 2,
+      "sentenceSha256": "340c0ab824a010ab9849dc83e9a3a2ac0e578c4e5a86f3d3219f0d163f3f5282",
+      "rawDocumentRetained": false
+    },
+    {
+      "subdivision": "4",
+      "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/165/AC.CPSP.Presumptions.pdf",
+      "page": 1,
+      "footnote": 1,
+      "sentenceSha256": "e3049440ebc556992bcf49ab09c0c8ef65c2f686a6254a057d613730af8d54dd",
+      "rawDocumentRetained": false
+    }
+  ]
+}
