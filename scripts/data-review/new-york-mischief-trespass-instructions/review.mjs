@@ -1,4 +1,5 @@
 /** Offline instruction qualification candidate; no runtime or authority writes. */
+import {checkEnclosureCourt} from './enclosure-court.mjs';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
@@ -36,6 +37,7 @@ export function build(){
   const a=source.text.indexOf(start),b=source.text.indexOf(end,a+start.length);if(a<0||b<=a)throw Error('Statutory span missing');
   return {id,section,subdivision,status:'instruction_qualification_only',content:{en:{text:en,translationDraft:false},es:{text:es,translationDraft:true},zh:{text:zh,translationDraft:true}},statutoryLead:source.text.slice(0,source.text.indexOf(section==='145.00'?'1. Intentionally':'(a) which')),statutoryEvidence:{sourceKey:source.sourceKey,contentSha256:source.contentSha256,retrievedAt:source.retrievedAt,start:a,end:b,text:source.text.slice(a,b)},mentalStateEvidence:mental,instructionEvidence:docs.find(d=>d.section===section+subdivision)};
  });
+ checkEnclosureCourt(records.find(r=>r.section==='140.10'&&r.subdivision==='(a)'),originals.find(s=>s.sourceKey==='ny:PEN:140.00'));
  return {status:'candidate_instructions_no_publication_or_activation',instructionPackageSha256:hash(bytes),records,remainingRequirements:['Complete raw CJI packaging and applicable chronology','Other145.00 and140.10 subdivisions not cleared by these excerpts','API comparison, exact identity and citation integration','Language review and saved-guidance/print/PDF integration','Existing runtime holds unchanged']};
 }
 export function validate(p){if(JSON.stringify(p)!==JSON.stringify(build()))throw Error('Instruction candidate mismatch');return true;}
