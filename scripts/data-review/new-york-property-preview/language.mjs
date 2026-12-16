@@ -8,8 +8,8 @@ const digest = value => createHash('sha256').update(JSON.stringify(value)).diges
 const sourcePins = new Map([
   ['ny-petit-larceny', '47154a5d3c094d32cca6e6f0757c6b7f6c4dfc916af86806b92cbf13eb648c75'],
   ['ny-criminal-possession-of-stolen-property', '59afa7807257f89f32082e3c56e1f8c005a8a1bf3b9ed361b427fc095750bfec'],
-  ['ny-vandalism', '921f0e1d6071888df06ad38c1e251445d19984769aee2ea6fb6b1d5a2a5b48b3'],
-  ['ny-trespass-after-warning', '7bd722f078fe635010ae2337a8044787273c6b365233fae0ff487162adfa35eb'],
+  ['ny-vandalism', '7dee29d1efff6d319669a3b8c8956dd544dee33beb737bcfa71dccd806147072'],
+  ['ny-trespass-after-warning', 'd806c168c2020eb412c2f6362880453b59c2efff0c2e25b6c0f378596586baa8'],
 ]);
 const copy = JSON.parse(readFileSync(new URL('./draft-copy.json', import.meta.url), 'utf8'));
 const copyPin = 'adab9f15839181d9d8337d94c33c05fb7aba0e78b8087165a687072cca30e53c';

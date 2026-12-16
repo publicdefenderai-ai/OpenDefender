@@ -327,14 +327,15 @@
       "scope": "140.10(g)",
       "status": "unresolved_source_discrepancy_no_publication",
       "excerptId": "unresolved-gloss",
-      "reason": "CJI cites140.00(5) for a railroad-purpose passage; the retained and current official statute contains special school language, not this railroad passage. No conclusion that either source is invalid; independent reconciliation required."
+      "reason": "Footnotes 3 and 4 require separate reconciliation with §140.00(5). The instruction includes a railroad-purpose passage where the statute addresses schools. The instruction refers to partly open real property where the statute refers to a partly open building."
     }
   ],
   "remainingRequirements": [
     "Complete raw CJI packaging and applicable chronology",
     "School/camp140.10(b)-(d) not covered",
     "API comparison, exact identities/citations and product integration",
-    "Resolve railroad-purpose gloss before clearing140.10(g)",
+    "Reconcile the railroad-purpose passage before clearing §140.10(g)",
+    "Reconcile the partly open real property and partly open building wording before clearing §140.10(g)",
     "Draft translations and existing runtime holds remain"
   ]
 }

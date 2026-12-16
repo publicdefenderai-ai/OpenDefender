@@ -17,9 +17,13 @@ For cargo, §31.18(d) includes any vehicle stolen or damaged in the same crimina
 - [S.B. 1828 §§3, 4](https://capitol.texas.gov/tlodocs/84R/billtext/html/SB01828F.htm) added §31.18 effective September 1, 2015. [S.B. 1488 §§15.001, 25.001](https://capitol.texas.gov/tlodocs/85R/billtext/html/SB01488F.htm) corrected the driver cross-reference on September 1, 2017.
 - [S.B. 1871 §§1, 2](https://capitol.texas.gov/tlodocs/85R/billtext/html/SB01871F.htm) added §31.19 effective September 1, 2017. [S.B. 1806 §§4, 6, 8, 9](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01806F.htm) amended the offense effective September 1, 2025. Earlier law governs if any element occurred before that date. The separate seizure transition in §6 does not set the offense date.
 
+## Earlier petroleum grades
+
+The 2017 version covered handling and connection conduct in former §31.19(b)(1) and (2). For those two paths each penalty gives the former ordinary range before the current range. Former (d)(1) was state jail below $10,000, (d)(2) third degree from $10,000 to under $100,000, (d)(3) second degree from $100,000 to under $300,000 and (d)(4) first degree at $300,000 or more. The 2025 amendment introduced separate (b)(2)–(4) and (b-1) routes. Their new grades do not apply to earlier conduct. The selector identifies the version and does not infer an offense date.
+
 ## Reproduction
 
-The [comparison](../scripts/data-review/output/texas-cargo-petroleum-comparison.json) covers 31 section texts, including 27 retained objects. The [enrolled excerpts](../scripts/data-review/output/texas-cargo-petroleum-enactments.json) identify the section spans and the full document hashes. The compact manifest appends 874 bindings after 1,408 unchanged records. The in-memory seed has 1,456 records, 1,366 selectable IDs, 90 holds, 558 sources and 18,579 bindings. These figures describe local checks only.
+The [comparison](../scripts/data-review/output/texas-cargo-petroleum-comparison.json) covers 31 section texts, including 27 retained objects. The [enrolled excerpts](../scripts/data-review/output/texas-cargo-petroleum-enactments.json) identify the section spans and the full document hashes. The compact manifest appends 880 bindings after 1,408 unchanged records. The in-memory seed has 1,456 records, 1,366 selectable IDs, 90 holds, 558 sources and 18,585 bindings. These figures describe local checks only.
 
 ```sh
 node --import tsx scripts/data-review/texas-verification/replay-assault-intoxication.ts cargo-petroleum

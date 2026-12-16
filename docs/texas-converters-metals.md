@@ -22,7 +22,7 @@ Each increased grade requires a trial showing and is third degree. Section 15.02
 
 ## Evidence and checks
 
-The [official comparisons](../scripts/data-review/output/texas-converters-metals-comparison.json) cover 36 statutory texts including 26 reused evidence objects. The [enrolled acts](../scripts/data-review/output/texas-converters-metals-enactments.json) retain the document hashes and selected section offsets. The local seed adds 381 bindings after 1,456 unchanged manifest records, for 1,474 records, 1,384 locally selectable IDs, 90 holds, 568 sources and 18,960 bindings. Production eligibility is untested.
+The [official comparisons](../scripts/data-review/output/texas-converters-metals-comparison.json) cover 36 statutory texts including 26 reused evidence objects. The [enrolled acts](../scripts/data-review/output/texas-converters-metals-enactments.json) retain the document hashes and selected section offsets. The local seed adds 381 bindings after 1,456 unchanged manifest records, for 1,474 records, 1,384 locally selectable IDs, 90 holds, 568 sources and 18,966 bindings. Production eligibility is untested.
 
 ```sh
 node --import tsx scripts/data-review/texas-verification/replay-assault-intoxication.ts converters-metals

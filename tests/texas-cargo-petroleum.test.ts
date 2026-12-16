@@ -17,8 +17,8 @@ const manifest=loadTexasAuthorityManifest();
 const family=(sec:string)=>rows.filter(r=>r.references[0].section===sec);
 const docs=evidence as Record<string,(typeof evidence)['PE:31.17']>;
 
-it('replays all 874 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
-  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(874);
+it('replays all 880 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
+  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(880);
   const bound=new Set<string>();
   for(const row of rows){
     const charge=getChargeById(row.id)!;
@@ -50,8 +50,8 @@ it('preserves all 1408 prior manifest records, ninety holds and exact seed total
   expect(manifest.catalogRecords).toHaveLength(1474);
   expect(seed.selectableChargeIds).toHaveLength(1384);
   expect(seed.sources).toHaveLength(568);
-  expect(seed.snapshots).toHaveLength(18960);
-  expect(seed.links).toHaveLength(18960);
+  expect(seed.snapshots).toHaveLength(18966);
+  expect(seed.links).toHaveLength(18966);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 
@@ -175,7 +175,20 @@ it('separates petroleum and equipment grades, mental states and the any-element 
     for(const [i,r] of group.entries()){
       expect(r.citation.endsWith('§31.19'+(equipment?'(e)':'(d)')+'('+(i+1)+')')).toBe(true);
       expect(r.conduct).toContain('appropriated must be '+['under $10,000','$10,000 to under $100,000','$100,000 or more'][i]);
-      expect(r.penalty.startsWith(['Third','Second','First'][i]+'-degree felony')).toBe(true);
+      expect(r.name).toContain('Sept. 1, 2025 law');
+      expect(r.penalty.startsWith('If any element occurred before September 1, 2025, earlier law governs.')).toBe(true);
+      const [prior,current]=r.penalty.split(' Only if all elements occurred on or after September 1, 2025, the following ranges apply. ');
+      expect(current.startsWith(['Third','Second','First'][i]+'-degree felony')).toBe(true);
+      if(sub.startsWith('(b)(1)')){
+        expect(prior).toContain('former §31.19(b)'+(sub.endsWith('(A)')?'(1)':'(2)'));
+        expect(prior).toContain('former §31.19(d)('+(i+1)+')');
+        expect(prior).toContain(['state jail felony with 180 days to two years','third-degree felony with two to ten years','$100,000 to under $300,000 was ordinarily a second-degree felony with two to twenty years'][i]);
+        if(i===2)expect(prior).toContain('former §31.19(d)(4), $300,000 or more was a first-degree felony with life or five to 99 years');
+        expect(r.references.map(v=>v.section)).toContain(['12.35','12.34','12.33'][i]);
+      } else {
+        expect(prior).toContain('No earlier grade under this branch applies');
+        expect(prior).not.toContain('felony');
+      }
       expect(r.conduct.includes('intending to deprive')).toBe(specific);
       expect(r.references.some(v=>v.section==='6.02')).toBe(!specific);
       expect(r.conduct).toContain('but not both');
@@ -183,4 +196,17 @@ it('separates petroleum and equipment grades, mental states and the any-element 
       expect(r.conduct).toContain('September 1, 2025. Earlier law governs if any element occurred before that date.');
     }
   }
+});
+
+it('keeps Chapter 31 primary and dependency-only sections in sync with the local manifest',()=>{
+  const ledger=JSON.parse(readFileSync('docs/state-completion/texas.json','utf8'));
+  const chapter=ledger.penalChapters.find((c:any)=>c.chapter==='CHAPTER 31. THEFT');
+  const sections=manifest.catalogRecords.flatMap(r=>r.provisions).filter(v=>v.lawId==='PE'&&v.section.startsWith('31.'));
+  const primaries=new Set(sections.filter(p=>p.supportRole==='offense').map(p=>p.section));
+  expect(chapter.primaryOffenseSections).toEqual([...primaries].sort());
+  expect(chapter.dependencyOnlySections).toEqual([...new Set(sections.map(p=>p.section).filter(s=>!primaries.has(s)))].sort());
+  const universe=[...chapter.primaryOffenseSections,...chapter.noPrimaryOffenseBinding];
+  expect(new Set(universe).size).toBe(chapter.uniqueSectionNumbers);
+  expect(universe).toHaveLength(chapter.uniqueSectionNumbers);
+  for(const section of chapter.unmappedOffenseTextCandidates)expect(chapter.noPrimaryOffenseBinding).toContain(section);
 });

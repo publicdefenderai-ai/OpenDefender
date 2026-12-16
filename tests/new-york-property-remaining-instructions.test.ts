@@ -27,6 +27,10 @@ describe('Remaining bounded NY property instruction scopes',()=>{
  it('retains designated posted railroad scope and holds the unverified purpose gloss',()=>{
   const r=packet.records[3];expect(r.content.en.text).toContain('designated and conspicuously posted');expect(r.content.en.text).toContain('Mere proximity');expect(r.status).toBe('partial_candidate_instruction_gloss_held');expect(r.incorporatedExcerptIds).toEqual(['zone']);
   expect(packet.holds).toHaveLength(1);expect(packet.holds[0].scope).toBe('140.10(g)');expect(packet.holds[0].status).toBe('unresolved_source_discrepancy_no_publication');
+  for(const issue of ['railroad-purpose','partly open real property','partly open building']){
+    expect(packet.holds[0].reason).toContain(issue);
+    expect(packet.remainingRequirements.some((s:string)=>s.includes(issue)&&s.includes('140.10(g)'))).toBe(true);
+  }
   expect(r.instructionEvidence.excerpts[1].text).toContain('purpose relating to the operation of the railroad');expect(r.dependencies[0].text).not.toContain('operation of the railroad');expect(r.dependencies[0].text).toContain('operation of the school');
   for(const l of ['en','es','zh'])expect(r.content[l].text).not.toContain('legitimate reason');
  });
@@ -77,9 +81,42 @@ it('pins the same railroad evidence in the full inventory and first publication'
  const limited=await firstPublication(research);
  const full=research.inventory.qualificationProfiles.find((p:any)=>p.name==='new-york-property-remaining-instructions');
  for(const bundle of [full.artifacts, limited.inventory.firstPublicationPrerequisites.artifacts]){
-   for(const file of ['railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']){
+   for(const file of ['railroad-court.mjs','railroad-court.json','railroad-court.pdf','railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']){
      const item=bundle.find((a:any)=>a.path===path+file);
      expect(item?.sha256,file).toBe(createHash('sha256').update(fs.readFileSync(path+file)).digest('hex'));
    }
  }
+});
+
+import {checkRailroadCourt, compareCourt} from '../scripts/data-review/new-york-property-remaining-instructions/railroad-court.mjs';
+import {buildInventory} from '../scripts/source-monitor/ny-tx-inventory.mjs';
+
+const court=JSON.parse(fs.readFileSync(path+'railroad-court.json','utf8'));
+const rail=packet.records.find((r:any)=>r.subdivision==='(g)');
+
+it('checks both excerpts against the later three-page PDF and preserves the original acquisition',async()=>{
+  expect(checkRailroadCourt(rail)).toEqual({
+    scope:'140.10(g)', pdfSha256:createHash('sha256').update(fs.readFileSync(path+'railroad-court.pdf')).digest('hex'),
+    matched:['zone','unresolved-gloss'],held:'railroad-purpose-gloss',unresolvedFootnotes:[3,4],publicationReady:false
+  });
+  expect(rail.instructionEvidence.rawDocumentRetained).toBe(false);
+  expect(rail.incorporatedExcerptIds).toEqual(['zone']);
+  const source=(await buildInventory('NY')).sources.find((s:any)=>s.url===court.sourceUrl);
+  expect(source?.rawHashes).toEqual([court.pageSha256]);
+  expect(source?.dependents).toContainEqual(expect.objectContaining({id:rail.id,scope:'(g)'}));
+},30000);
+
+it('rejects an altered element, purpose passage, footnote, scope or date independently of file hashes',()=>{
+  for(const [page,needle] of [[0,'January 16, 2012'],[0,'right-of-way'],[1,'legitimate'],[1,'partly open'],[1,'140.00'],[2,'knowingly']] as const){
+    const copy=structuredClone(court);
+    copy.pages[page]=copy.pages[page].replace(needle,'changed');
+    expect(()=>compareCourt(rail,copy),needle).toThrow();
+  }
+  expect(()=>compareCourt({...rail,subdivision:'(f)'},court)).toThrow(/identity/);
+  expect(()=>compareCourt({...rail,incorporatedExcerptIds:['zone','unresolved-gloss']},court)).toThrow(/hold/);
+  const row=structuredClone(rail);
+  const dependency=row.dependencies[0];
+  dependency.text=dependency.text.replace('building which is only partly','property which is only partly');
+  dependency.contentSha256=hash(dependency.text);
+  expect(()=>compareCourt(row,court)).toThrow(/statutory scope/);
 });
