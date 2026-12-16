@@ -1,0 +1,2504 @@
+[
+  {
+    "id": "tx-pc-31-21-ordinary",
+    "name": "Removed catalytic converter, unauthorized possession: ordinary grade",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CATALYTIC CONVERTER.",
+    "code": "31.21(a)",
+    "citation": "Tex. Penal Code §31.21(a); §31.21(d)",
+    "conduct": "The person allegedly intentionally or knowingly possessed a catalytic converter removed from a motor vehicle without authorization under §31.21(b). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Authorization is presumed for the vehicle owner or someone possessing the converter in the ordinary course of business, including the examples in Occupations Code §1956.123(1). The owner can be the titleholder, a conditional purchaser or lessee with both a right to purchase on meeting the terms and an immediate right to possess, or a mortgagor entitled to possession. Knowing the converter was unlawfully removed or otherwise unlawfully obtained defeats the business presumption under (c). Under §2.05(b), sufficient evidence generally requires submitting a favorable presumption to the jury unless the evidence as a whole clearly precludes finding the presumed fact beyond a reasonable doubt. When submitted, the presumption applies unless the state disproves its supporting facts beyond a reasonable doubt. Section 31.21 took effect May 29, 2023. This grade assumes no finding under §31.21(e). If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(d),(a)(1)-(2),(b)(1)-(2),(c),(e),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "601.002",
+        "subdivision": "(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.123",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-21-prior",
+    "name": "Removed catalytic converter, unauthorized possession: prior conviction under this section",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CATALYTIC CONVERTER.",
+    "code": "31.21(a)",
+    "citation": "Tex. Penal Code §31.21(a); §31.21(e)(1)",
+    "conduct": "The person allegedly intentionally or knowingly possessed a catalytic converter removed from a motor vehicle without authorization under §31.21(b). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Authorization is presumed for the vehicle owner or someone possessing the converter in the ordinary course of business, including the examples in Occupations Code §1956.123(1). The owner can be the titleholder, a conditional purchaser or lessee with both a right to purchase on meeting the terms and an immediate right to possess, or a mortgagor entitled to possession. Knowing the converter was unlawfully removed or otherwise unlawfully obtained defeats the business presumption under (c). Under §2.05(b), sufficient evidence generally requires submitting a favorable presumption to the jury unless the evidence as a whole clearly precludes finding the presumed fact beyond a reasonable doubt. When submitted, the presumption applies unless the state disproves its supporting facts beyond a reasonable doubt. Section 31.21 took effect May 29, 2023. For the higher grade, the following must be shown at trial. The person had a previous conviction under §31.21. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(e)(1),(a)(1)-(2),(b)(1)-(2),(c),(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "601.002",
+        "subdivision": "(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.123",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-21-mischief",
+    "name": "Removed catalytic converter, unauthorized possession: conspiracy to commit criminal mischief",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CATALYTIC CONVERTER.",
+    "code": "31.21(a)",
+    "citation": "Tex. Penal Code §31.21(a); §31.21(e)(2)",
+    "conduct": "The person allegedly intentionally or knowingly possessed a catalytic converter removed from a motor vehicle without authorization under §31.21(b). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Authorization is presumed for the vehicle owner or someone possessing the converter in the ordinary course of business, including the examples in Occupations Code §1956.123(1). The owner can be the titleholder, a conditional purchaser or lessee with both a right to purchase on meeting the terms and an immediate right to possess, or a mortgagor entitled to possession. Knowing the converter was unlawfully removed or otherwise unlawfully obtained defeats the business presumption under (c). Under §2.05(b), sufficient evidence generally requires submitting a favorable presumption to the jury unless the evidence as a whole clearly precludes finding the presumed fact beyond a reasonable doubt. When submitted, the presumption applies unless the state disproves its supporting facts beyond a reasonable doubt. Section 31.21 took effect May 29, 2023. For the higher grade, the following must be shown at trial. In connection with this offense, the person engaged in conduct constituting conspiracy to commit §28.03 criminal mischief concerning a catalytic converter. Section 15.02 requires intent that a felony be committed, an agreement with at least one other person for one or more of them to commit it and an overt act by at least one of them to carry out the agreement. The agreement can be inferred from the parties’ acts. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(e)(2),(a)(1)-(2),(b)(1)-(2),(c),(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "601.002",
+        "subdivision": "(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.123",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a),(b)(4)(E)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-21-theft",
+    "name": "Removed catalytic converter, unauthorized possession: conspiracy to commit theft",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CATALYTIC CONVERTER.",
+    "code": "31.21(a)",
+    "citation": "Tex. Penal Code §31.21(a); §31.21(e)(2)",
+    "conduct": "The person allegedly intentionally or knowingly possessed a catalytic converter removed from a motor vehicle without authorization under §31.21(b). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Authorization is presumed for the vehicle owner or someone possessing the converter in the ordinary course of business, including the examples in Occupations Code §1956.123(1). The owner can be the titleholder, a conditional purchaser or lessee with both a right to purchase on meeting the terms and an immediate right to possess, or a mortgagor entitled to possession. Knowing the converter was unlawfully removed or otherwise unlawfully obtained defeats the business presumption under (c). Under §2.05(b), sufficient evidence generally requires submitting a favorable presumption to the jury unless the evidence as a whole clearly precludes finding the presumed fact beyond a reasonable doubt. When submitted, the presumption applies unless the state disproves its supporting facts beyond a reasonable doubt. Section 31.21 took effect May 29, 2023. For the higher grade, the following must be shown at trial. In connection with this offense, the person engaged in conduct constituting conspiracy to commit §31.03 theft concerning a catalytic converter. Section 15.02 requires intent that a felony be committed, an agreement with at least one other person for one or more of them to commit it and an overt act by at least one of them to carry out the agreement. The agreement can be inferred from the parties’ acts. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(e)(2),(a)(1)-(2),(b)(1)-(2),(c),(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "601.002",
+        "subdivision": "(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.123",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b),(e)(4)(G),(f-1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-21-firearm",
+    "name": "Removed catalytic converter, unauthorized possession: firearm possession",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CATALYTIC CONVERTER.",
+    "code": "31.21(a)",
+    "citation": "Tex. Penal Code §31.21(a); §31.21(e)(3)",
+    "conduct": "The person allegedly intentionally or knowingly possessed a catalytic converter removed from a motor vehicle without authorization under §31.21(b). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Authorization is presumed for the vehicle owner or someone possessing the converter in the ordinary course of business, including the examples in Occupations Code §1956.123(1). The owner can be the titleholder, a conditional purchaser or lessee with both a right to purchase on meeting the terms and an immediate right to possess, or a mortgagor entitled to possession. Knowing the converter was unlawfully removed or otherwise unlawfully obtained defeats the business presumption under (c). Under §2.05(b), sufficient evidence generally requires submitting a favorable presumption to the jury unless the evidence as a whole clearly precludes finding the presumed fact beyond a reasonable doubt. When submitted, the presumption applies unless the state disproves its supporting facts beyond a reasonable doubt. Section 31.21 took effect May 29, 2023. For the higher grade, the following must be shown at trial. The person possessed a firearm during the offense. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(a)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.21",
+        "subdivision": "(e)(3),(a)(1)-(2),(b)(1)-(2),(c),(d),(f)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "601.002",
+        "subdivision": "(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.123",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.05",
+        "subdivision": "(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-ordinary",
+    "name": "Copper or brass material, unauthorized possession: ordinary grade",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(e)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. This grade assumes no finding under §31.22(f). If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(e),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(f),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-facility",
+    "name": "Copper or brass material, unauthorized possession: critical infrastructure facility",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(1)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. The material was unlawfully obtained from a critical infrastructure facility. Section 31.01(15) as added by S.B. 1646 requires a listed facility with the applicable barrier or posting. The pipeline and oil or gas sites in part (B) require the specified physical barrier. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(1),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-prior",
+    "name": "Copper or brass material, unauthorized possession: prior conviction under this section",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(A)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. The person had a previous conviction under §31.22. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(A),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-prior-mischief",
+    "name": "Copper or brass material, unauthorized possession: prior §28.03 criminal mischief",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(B)(i)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. The person had a previous conviction for §28.03 criminal mischief concerning copper or brass material. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(B)(i),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a),(b),(g)(10),(l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-prior-conspiracy-mischief",
+    "name": "Copper or brass material, unauthorized possession: prior conspiracy to commit §28.03 criminal mischief",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(B)(ii)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. The person had a previous conviction for conspiracy to commit §28.03 criminal mischief concerning copper or brass material. Section 15.02 requires intent that a felony be committed, an agreement with at least one other person for one or more of them to commit it and an overt act by at least one of them to carry out the agreement. The agreement can be inferred from the parties’ acts. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(B)(ii),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a),(b),(g)(10),(l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-conspiracy-mischief",
+    "name": "Copper or brass material, unauthorized possession: conspiracy to commit §28.03 criminal mischief",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(C)(i)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. In connection with this offense, the person engaged in conduct constituting conspiracy to commit §28.03 criminal mischief concerning copper or brass material. Section 15.02 requires intent that a felony be committed, an agreement with at least one other person for one or more of them to commit it and an overt act by at least one of them to carry out the agreement. The agreement can be inferred from the parties’ acts. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(C)(i),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a),(b),(g)(10),(l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-prior-theft",
+    "name": "Copper or brass material, unauthorized possession: prior §31.03 theft",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(B)(i)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. The person had a previous conviction for §31.03 theft concerning copper or brass material. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(B)(i),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b),(e)(4)(F),(f-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-prior-conspiracy-theft",
+    "name": "Copper or brass material, unauthorized possession: prior conspiracy to commit §31.03 theft",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(B)(ii)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. The person had a previous conviction for conspiracy to commit §31.03 theft concerning copper or brass material. Section 15.02 requires intent that a felony be committed, an agreement with at least one other person for one or more of them to commit it and an overt act by at least one of them to carry out the agreement. The agreement can be inferred from the parties’ acts. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(B)(ii),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b),(e)(4)(F),(f-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-conspiracy-theft",
+    "name": "Copper or brass material, unauthorized possession: conspiracy to commit §31.03 theft",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(C)(i)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. In connection with this offense, the person engaged in conduct constituting conspiracy to commit §31.03 theft concerning copper or brass material. Section 15.02 requires intent that a felony be committed, an agreement with at least one other person for one or more of them to commit it and an overt act by at least one of them to carry out the agreement. The agreement can be inferred from the parties’ acts. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(C)(i),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(a)-(b),(e)(4)(F),(f-2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-prior-chapter",
+    "name": "Copper or brass material, unauthorized possession: prior Chapter 71 conviction",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(B)(iii)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. The person had a previous conviction for a Penal Code Chapter 71 offense concerning copper or brass material. The particular Chapter 71 offense and applicable version must be identified. Group membership by itself is insufficient. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(B)(iii),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.022",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-conspiracy-chapter",
+    "name": "Copper or brass material, unauthorized possession: conspiracy to commit a Chapter 71 felony",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(C)(i)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. In connection with this offense, the person engaged in conduct constituting conspiracy to commit a Penal Code Chapter 71 felony concerning copper or brass material. Section 15.02 requires intent that a felony be committed, an agreement with at least one other person for one or more of them to commit it and an overt act by at least one of them to carry out the agreement. The agreement can be inferred from the parties’ acts. The particular Chapter 71 offense and applicable version must be identified. Group membership by itself is insufficient. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(C)(i),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "15.02",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.022",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-chapter",
+    "name": "Copper or brass material, unauthorized possession: Chapter 71 conduct",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(C)(ii)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. In connection with this offense, the person engaged in conduct constituting a Penal Code Chapter 71 offense concerning copper or brass material. The particular Chapter 71 offense and applicable version must be identified. Group membership by itself is insufficient. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(C)(ii),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.01",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.02",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.022",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "71.023",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-22-firearm",
+    "name": "Copper or brass material, unauthorized possession: firearm possession",
+    "category": "felony",
+    "officialTitle": "UNAUTHORIZED POSSESSION OF CERTAIN COPPER OR BRASS MATERIAL.",
+    "code": "31.22(b)",
+    "citation": "Tex. Penal Code §31.22(b); §31.22(f)(2)(D)",
+    "conduct": "The person allegedly intentionally or knowingly possessed qualifying copper or brass material without authorization under §31.22(c). Possession means actual care, custody, control or management. It is voluntary if the person knowingly obtained or received the item or was aware of control long enough to end it. Only Occupations Code §1956.001(4)(A) and (B) count here. They cover specified power inverters, bus bars and wire or cable meeting composition and use criteria, and copper or brass items of a type commonly used in construction or by the listed providers or utilities. The separate pipe or tubing category (C) alone is insufficient. Under §1.07(a)(35)(A), an owner can be someone who has title, has possession (lawful or not), or has a greater right to possession than the person accused. Authorized categories include the owner, public utilities, common carriers, qualifying telecommunications, cable or video providers, ordinary-course sellers, carriers for hire acting within scope with a bill of lading or transport-verifying contract, registered recyclers acting within scope, and ordinary-course businesses lawfully acquiring installed or contained material during building or structure construction, remodeling, demolition or salvage. Agents acting within their authority for these categories also qualify. Knowledge that the material was unlawfully obtained defeats these authorizations. The act took effect May 30, 2025, but its Penal Code changes apply only if no element occurred before September 1, 2025. For the higher grade, the following must be shown at trial. The person possessed a firearm during the offense. If the same conduct also violates another law, prosecution may be under this section, the other law or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(b)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.22",
+        "subdivision": "(f)(2)(D),(a)(1),(b)(1)-(2),(c)(1)-(10),(d),(e),(a)(2),(g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.01",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.001",
+        "subdivision": "(4)(A)-(B),(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1956.021",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "51.002",
+        "subdivision": "(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "UT",
+        "section": "66.002",
+        "subdivision": "(3),(11)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "8.07",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.50",
+        "subdivision": "(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.053",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]

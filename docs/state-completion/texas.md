@@ -4,7 +4,7 @@ Snapshot: December 7, 2026. Merged base `b02486a9e2c7009922b43933267638a326233d6
 
 See the [coordinated plan and forecast](../state-completion-ledger.md). [Detailed evidence/accounting](texas.json) includes all family IDs, the 79 legacy holds, 15 baseline identities and official chapter/section discovery results.
 
-The Chapter 31 census now reflects the 1,456-record local manifest, including §§31.05 and 31.12–31.14. Fourteen of 23 sections have primary bindings. The statewide snapshot below remains dated.
+The Chapter 31 census now reflects the 1,474-record local manifest, including §§31.05 and 31.12–31.14. Sixteen of 23 sections have primary bindings. The statewide snapshot below remains dated.
 
 ## Accounting
 
@@ -42,7 +42,7 @@ These are coherent work groups; many require more than one review PR. The sectio
 | TX-04 | Remaining sexual offenses and recording: §§21.02–21.03,21.09,21.12,21.15–21.19 | Full consent/age/educator/media boundaries and constitutional exclusions, including unenforceable§21.06 as no-choice disposition. | 3–5 |
 | TX-05 | Remaining Chapter 25 family offenses | [Nine custody, enticement and support choices](../texas-family-duty.md) prepared. [Eighteen relationship choices](../texas-family-relationships.md) prepared. [Forty-four runaway, placement and guardian choices](../texas-family-placement.md) prepared. Residual subdivisions, agency rules, authorizations and dates remain. | 1 |
 | TX-06 | Remaining assault and chapter closeout | [Six §§22.08–22.10 choices](../texas-public-danger.md) prepared. Check §22.01(b-4), §22.02(a) and (b), adult and aggravating scopes in §§22.011 and 22.021, and all remaining subdivision gaps. | 1–2 |
-| TX-07 | Special theft and property: §§31.21–31.23; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements | [49 trade-secret and multichannel choices](../texas-special-theft.md) and [48 financial information, cargo, petroleum and equipment choices](../texas-cargo-petroleum.md) prepared. Converters, metals, real-property theft and licensed-carry trespass remain. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review. | 1–3 |
+| TX-07 | Special theft and property: §31.23; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements | [49 trade-secret and multichannel choices](../texas-special-theft.md) and [48 financial information, cargo, petroleum and equipment choices](../texas-cargo-petroleum.md) prepared. [18 converter and copper or brass possession choices](../texas-converters-metals.md) also prepared. Real-property theft and licensed-carry trespass remain. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review. | 1–3 |
 | TX-08 | Remaining fraud statutes at §§32.441, 32.60 and 32.61 | [48 choices prepared](../texas-fraud-recruitment.md). Resolve TX-H01, TX-H02, TX-H03 and TX-H07 separately before closing the family. | 1–2 |
 | TX-09 | Interception, tracking, computer and telecommunications: Chapter 16 §§16.02–16.06 plus §16.01 residuals; Chapters 33/33A except reviewed 33.07 | Intercepted communications, tracking and pen-register conduct; security, solicitation, interference/data/decryption, voting machines, access devices and caller ID. Preserve judicial limits and TX-H06. | 3–6 |
 | TX-10 | Financial/insurance/health-care closeout: Chapters34/35/35A | Existing baseline laundering/insurance rows require full subtype/value and defense audit; health-care fraud is an untouched family. | 2–3 |
