@@ -1,9 +1,11 @@
 import specialTheftRows from "../../../shared/texas-special-theft.json";
 import cargoPetroleumRows from "../../../shared/texas-cargo-petroleum.json";
 import convertersMetalsRows from "../../../shared/texas-converters-metals.json";
+import realtyTheftRows from "../../../shared/texas-realty-theft.json";
 import specialTheftEvidence from "../output/texas-special-theft-evidence.json";
 import cargoPetroleumEvidence from "../output/texas-cargo-petroleum-evidence.json";
 import convertersMetalsEvidence from "../output/texas-converters-metals-evidence.json";
+import realtyTheftEvidence from "../output/texas-realty-theft-evidence.json";
 import familyPlacementRows from "../../../shared/texas-family-placement.json";
 import familyPlacementEvidence from "../output/texas-family-placement-evidence.json";
 import familyRelationshipsRows from "../../../shared/texas-family-relationships.json";
@@ -150,6 +152,7 @@ const batches = new Map([
   ["special-theft", {rows:specialTheftRows,evidence:Object.entries(specialTheftEvidence)}],
   ["cargo-petroleum", {rows:cargoPetroleumRows,evidence:Object.entries(cargoPetroleumEvidence)}],
   ["converters-metals", {rows:convertersMetalsRows,evidence:Object.entries(convertersMetalsEvidence)}],
+  ["realty-theft", {rows:realtyTheftRows,evidence:Object.entries(realtyTheftEvidence)}],
   ["family-placement", {rows:familyPlacementRows,evidence:Object.entries(familyPlacementEvidence)}],
   ["family-relationships", {rows:familyRelationshipsRows,evidence:Object.entries(familyRelationshipsEvidence)}],
   ["family-duty", {rows:familyDutyRows,evidence:Object.entries(familyDutyEvidence)}],

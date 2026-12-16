@@ -3015,7 +3015,8 @@
         "31.19",
         "31.20",
         "31.21",
-        "31.22"
+        "31.22",
+        "31.23"
       ],
       "dependencyOnlySections": [
         "31.01",
@@ -3029,15 +3030,12 @@
         "31.06",
         "31.08",
         "31.09",
-        "31.10",
-        "31.23"
+        "31.10"
       ],
-      "unmappedOffenseTextCandidates": [
-        "31.23"
-      ],
+      "unmappedOffenseTextCandidates": [],
       "stage": "partly_bound",
       "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings.",
-      "bindingScope": "Chapter 31 refreshed against the 1,474-record local manifest. Statewide counts above retain their dated snapshot."
+      "bindingScope": "Chapter 31 refreshed against the 1,491-record local manifest. Statewide counts above retain their dated snapshot."
     },
     {
       "chapter": "CHAPTER 32. FRAUD",
@@ -3843,12 +3841,12 @@
     {
       "id": "TX-07",
       "family": "Special theft and property",
-      "scope": "§31.23; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements",
+      "scope": "§31.23(e) upper bands; §§30.06–30.07; Chapters 28–29 residual subdivisions, definitions and enhancements",
       "packetEquivalentRange": [
         1,
         3
       ],
-      "nextAction": "49 trade-secret and multichannel choices and 48 financial information, cargo, petroleum and equipment choices prepared. 18 converter and copper or brass possession choices also prepared. Real-property theft and licensed-carry trespass remain. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review.",
+      "nextAction": "49 trade-secret and multichannel choices and 48 financial information, cargo, petroleum and equipment choices prepared. 18 converter and copper or brass possession choices also prepared. 17 real-property theft choices prepared. Eight first-degree combinations under §31.23(e), unresolved value cases and licensed-carry trespass remain. Existing primary bindings in Chapters 28–29 do not complete residual subdivision review.",
       "owner": "Texas research lane",
       "status": "remaining_scope_review"
     },

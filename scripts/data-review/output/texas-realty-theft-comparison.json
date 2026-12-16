@@ -1,0 +1,242 @@
+[
+  {
+    "key": "PE:31.23",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.23",
+    "comparedAt": "2026-12-16T19:46:01.625Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "f28c0a59d650fdde4d8328e2078789cecc6a54afbfddb5a27a65e599620522f4",
+    "retainedRetrievedAt": "2026-12-16T19:46:01.625Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PE:31.01",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.01",
+    "comparedAt": "2026-12-16T19:46:01.625Z",
+    "currentChapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+    "currentTextSha256": "20f66e3f2485e1da8ae117fc66166f1e59c7b07e22ffbe8f4be6f8c3211f476a",
+    "retainedRetrievedAt": "2026-11-18T16:45:29.450Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:1.07",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+    "comparedAt": "2026-12-16T20:27:02.817Z",
+    "currentChapterSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+    "currentTextSha256": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+    "retainedRetrievedAt": "2026-11-19T16:53:05.440Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:6.03",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.03",
+    "comparedAt": "2026-12-16T20:27:02.742Z",
+    "currentChapterSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+    "currentTextSha256": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+    "retainedRetrievedAt": "2026-11-19T16:53:06.102Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:22.04",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.22.htm#22.04",
+    "comparedAt": "2026-12-16T19:46:01.631Z",
+    "currentChapterSha256": "003a726b550541141c252164fec707bc4e043554afc873ec01df2b53e31a5ebf",
+    "currentTextSha256": "300285c23db0f7c002d9145ecd86e5f455958eaf601242d230bd11671cdf6556",
+    "retainedRetrievedAt": "2026-11-19T21:52:56.628Z",
+    "reusedFrom": "texas-child-sexual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PR:12.019",
+    "url": "https://tcss.legis.texas.gov/resources/PR/htm/PR.12.htm#12.019",
+    "comparedAt": "2026-12-16T19:46:01.527Z",
+    "currentChapterSha256": "6cea8bbf2f7e8cfc58b707166c4d3dcf284c0cb090c67266ebad4aeb44e7470d",
+    "currentTextSha256": "b37c82e5f4d1e2f5822838d42497fc5c6185add6f9b65f971138f3b550e6b354",
+    "retainedRetrievedAt": "2026-12-16T19:46:01.527Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "TX:11.13",
+    "url": "https://tcss.legis.texas.gov/resources/TX/htm/TX.11.htm#11.13",
+    "comparedAt": "2026-12-16T19:46:01.720Z",
+    "currentChapterSha256": "d3b3e1825764e0fa5b2f4965d6ee0cbcc46d7865bdfc6796d4b0b2c7730c4a82",
+    "currentTextSha256": "c7a0de95a7f6f26a1d82a8f8ad69c689bb7208ca5a407ce7d95c3a823fc168d5",
+    "retainedRetrievedAt": "2026-12-14T05:08:09.962Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "IN:1355.001",
+    "url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.1355.htm#1355.001",
+    "comparedAt": "2026-12-16T20:27:03.303Z",
+    "currentChapterSha256": "dc5ea07d00f90aec45ae3abc9aad7572f71cb1f81f5db590810c44ddf5891a0c",
+    "currentTextSha256": "6a85a26ac86a330f438fe4278534df988b63647e8db91294ad521fc69aa78097",
+    "retainedRetrievedAt": "2026-11-18T06:12:55.943Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "HR:112.042",
+    "url": "https://tcss.legis.texas.gov/resources/HR/htm/HR.112.htm#112.042",
+    "comparedAt": "2026-12-16T20:27:03.174Z",
+    "currentChapterSha256": "b29854762532cf35a808da25bc683c737fb138edc5e445f40fecfa4967c51b32",
+    "currentTextSha256": "76cbbf9515cab84c8f7d6f50b85182dada9dd3fcf48391c563913e27cc6db232",
+    "retainedRetrievedAt": "2026-11-18T06:12:56.699Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "HS:591.003",
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.591.htm#591.003",
+    "comparedAt": "2026-12-16T20:27:03.706Z",
+    "currentChapterSha256": "fbf4a770bf04c974180b9faa35b15b03d95dbcc98db0dc172aa9d528286060e5",
+    "currentTextSha256": "83454f1f15f253904baa6ab71569665bdff2d4911ac44b5cf690f15796f2d39e",
+    "retainedRetrievedAt": "2026-11-18T06:12:32.968Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "FA:261.001",
+    "url": "https://tcss.legis.texas.gov/resources/FA/htm/FA.261.htm#261.001",
+    "comparedAt": "2026-12-16T20:27:03.834Z",
+    "currentChapterSha256": "25ea0002ce06c0fd321e9c8cd4fb4e35d51ddfa0283414e90ebaf9d70bbcbe99",
+    "currentTextSha256": "de17b7eadb0607bdc111f09ee595c2072038476f4cc126571f8c1caebf23a730",
+    "retainedRetrievedAt": "2026-11-19T06:29:55.686Z",
+    "reusedFrom": "texas-family-duty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "HS:92.001",
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.92.htm#92.001",
+    "comparedAt": "2026-12-16T20:27:03.698Z",
+    "currentChapterSha256": "817135c50bec6faa6033451214c8cdb66097fe4a5cadb1fd0c941cab8ca4caf7",
+    "currentTextSha256": "71eca8144c0afa6b7e395ed2cc9e76308f7048e9d44ff24f0477e86a34e5ded3",
+    "retainedRetrievedAt": "2026-11-18T06:12:58.203Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "HS:571.003",
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.571.htm#571.003",
+    "comparedAt": "2026-12-16T20:27:03.763Z",
+    "currentChapterSha256": "f3a9c3865ac7316c35606455dcda1bcdb3188ad26935bd847a4d119a1944c98a",
+    "currentTextSha256": "64b1d5b129a4ea71bd512d2ccb21ac7dc391560ff9e2904f047670463e56a94c",
+    "retainedRetrievedAt": "2026-11-18T06:12:59.040Z",
+    "reusedFrom": "texas-commitment-custody-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.04",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.04",
+    "comparedAt": "2026-12-16T19:46:01.567Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "0d430ab218af79cb05624c898947ea80c364fd8cdfe73341b7f57e89139c24b0",
+    "retainedRetrievedAt": "2026-11-20T22:42:53.421Z",
+    "reusedFrom": "texas-fiduciary-property-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.32",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.32",
+    "comparedAt": "2026-12-16T19:46:01.567Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "d11c9f9ce33f4c00280fb1724fe68b4ea56fe2bba437767a3418fad7e75dc0cd",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.33",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.33",
+    "comparedAt": "2026-12-16T19:46:01.567Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "90f9a341c0ce34fc3ffdcf97b4b8b8d42173b742b366a41e43a463a0ef43d826",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.34",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.34",
+    "comparedAt": "2026-12-16T19:46:01.567Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "89b416ee03ce94492a136fad127b94a3a9df33b69958383ffe40e87f707f9dee",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.42",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+    "comparedAt": "2026-12-16T19:46:01.567Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:42.0376",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42.htm#42.0376",
+    "comparedAt": "2026-12-16T20:27:04.296Z",
+    "currentChapterSha256": "d8e6a07328658e88f8c8b04db2d42f95bcab64629ac4a4a916d5d9850a61a2fb",
+    "currentTextSha256": "ee63b9e4bfacb71221689bf6471834ead97e1edc4ade48ac1d4bd3b737e2fb34",
+    "retainedRetrievedAt": "2026-12-14T05:08:09.824Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:5C.001",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.5C.htm#5C.001",
+    "comparedAt": "2026-12-16T20:27:04.143Z",
+    "currentChapterSha256": "51751afd828b38ef41c949ca43a63d033449b5635d14edf50eacbcb24818b2e0",
+    "currentTextSha256": "283bdfbaffd1e0f0616e4784a5e06b8bab4a8fd5234da1a1287470fb64c67cbf",
+    "retainedRetrievedAt": "2026-12-14T05:08:52.264Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:5C.002",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.5C.htm#5C.002",
+    "comparedAt": "2026-12-16T20:27:04.143Z",
+    "currentChapterSha256": "51751afd828b38ef41c949ca43a63d033449b5635d14edf50eacbcb24818b2e0",
+    "currentTextSha256": "193094de8880aa8aabf33925c4f6936df992d2e892c647b9c7d6963f6cfc076d",
+    "retainedRetrievedAt": "2026-12-14T05:08:52.264Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:5C.003",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.5C.htm#5C.003",
+    "comparedAt": "2026-12-16T20:27:04.143Z",
+    "currentChapterSha256": "51751afd828b38ef41c949ca43a63d033449b5635d14edf50eacbcb24818b2e0",
+    "currentTextSha256": "1c856cb01a96e810651c328cd26dd0d7073e54f54fd7b43e3ce797f10455828c",
+    "retainedRetrievedAt": "2026-12-14T05:08:52.264Z",
+    "reusedFrom": "texas-fraud-recruitment-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:42A.054",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.054",
+    "comparedAt": "2026-12-16T20:27:04.346Z",
+    "currentChapterSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+    "currentTextSha256": "eaf30a36057797a52781159c9c62f3b412372b49c5b7c2c2b0068c02c67e1a67",
+    "retainedRetrievedAt": "2026-11-18T16:45:33.123Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  },
+  {
+    "key": "GV:508.145",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.508.htm#508.145",
+    "comparedAt": "2026-12-16T20:27:04.868Z",
+    "currentChapterSha256": "93811a30eb6af47263d2ff0804cd0531db4dd043ad2964bdf524896fbd3e414c",
+    "currentTextSha256": "9eaff80e5cfcb6bc74804268eaa02da1855fe417c7a5254cd23a92d06cb7646c",
+    "retainedRetrievedAt": "2026-12-08T16:02:21.330Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
+  }
+]
