@@ -15,7 +15,7 @@ const parent = 'ny:PEN:165.40';
 const broker = 'ny:GBS:52';
 
 function span(source, start, end) {
-  if (!Number.isInteger(start) || start < 0 || end <= start || end > source.text.length)
+  if (!Number.isInteger(start) || start < 0 || !Number.isInteger(end) || end <= start || end > source.text.length)
     throw Error('Invalid statutory span');
   const {sourceKey, contentSha256} = source;
   return {sourceKey, contentSha256, start, end, text:source.text.slice(start,end)};
@@ -29,7 +29,7 @@ const conditions = [
 ];
 
 export function build() {
-  const originals = read('../new-york-first-pass/candidate-sources.json');
+  const originals = read('../new-york-first-pass/candidate-sources.json','14311ab2b982245dbec8c9b22bf20a29edfcfb1530e49b5140fa42ae2311b8d3');
   const comparisons = read('comparison.json','85febe6d819c8c8c157c19c1afdee74219f79709364cd156987664b118607564');
   const [definition] = read('candidate-sources.json','76d9f10b70b762186109876294613bdb074a6ed9afefa50f2c63a9c824847d57');
   const instructions = read('instruction-checks.json','9c2246b14e5d0edafa9c918f2f910b3de5a72acb594ea6c1643c579fdd9cd4b0');
@@ -43,7 +43,7 @@ export function build() {
   });
   if(definition.sourceKey!==broker || sha(definition.text)!==definition.contentSha256)
     throw Error('Missing broker definition');
-  const existing = read('../new-york-informational-copy/stolen-property-instruction-excerpts.json');
+  const existing = read('../new-york-informational-copy/stolen-property-instruction-excerpts.json','8901eaa7e98c1cae9002d916fc3a71a6b9bfba9510a9b91e5293c5e86f21cadb');
   const intent = existing.excerpts.find(e=>e.id==='permissive-intent');
   if(!intent || sha(intent.text)!==instructions.checks[0].sentenceSha256 ||
      intent.page!==instructions.checks[0].page || existing.sourceUrl!==instructions.checks[0].sourceUrl)
@@ -69,7 +69,7 @@ export function build() {
   });
   return {status:'research_only', sourceComparison:comparisons, instructionMethod:instructions.method,
     instructionDate:instructions.observedOn, records,
-    limits:['No required inference or change in the burden of proof. No automatic inference from mere possession.',
+    remainingRequirements:['No required inference or change in the burden of proof. No automatic inference from mere possession.',
       'Higher degrees, offense-date applicability, independent application review, authority API comparison, language review and integration remain open.']};
 }
 

@@ -239,6 +239,6 @@ The two Penal Law texts and titles matched the Senate publisher pages. GBS §52 
 Both court documents were readable through the official PDF text view. Direct downloads returned HTTP 403. The profile records page-specific sentence hashes and footnotes, with no claim of PDF-byte verification. The following checks run offline.
 
 - Run `node scripts/data-review/new-york-stolen-property-inferences/review.mjs --check` to replay the retained profile and compare the existing intent excerpt.
-- To compare independently acquired additional-instruction text, pipe a JSON array of two strings, one per page in order, to the same script with `--check-instruction`. Whitespace is collapsed. The command checks sentences, not the identity or completeness of a PDF.
+- To compare independently acquired additional-instruction text, pipe a JSON array of two strings, one per page in order, to the same script with `--check-instruction`. Input should omit editorial brackets and footnote numbers as recorded in the extraction method. Whitespace is collapsed. The check is limited to the three recorded sentences, each ending at the first period. It cannot establish the identity or completeness of a PDF.
 
 The product preview remains unchanged. Date applicability, higher degrees, individual application, translation, source comparison and publication approval remain separate.

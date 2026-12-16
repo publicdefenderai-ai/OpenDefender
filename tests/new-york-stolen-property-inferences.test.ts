@@ -39,6 +39,11 @@ it('requires the broker source in the broad and bounded comparisons without chan
   const research=await loadResearch();
   const bounded=await firstPublication(research);
   for(const view of [research,bounded]){
+    const profile=view.inventory.qualificationProfiles.find((item:any)=>item.name===name);
+    expect(profile?.remainingRequirements).toEqual(build().remainingRequirements);
+    for(const requirement of ['Higher degrees','offense-date applicability','independent application review','authority API comparison','language review','integration']){
+      expect(profile.remainingRequirements.join(' ')).toContain(requirement);
+    }
     const rows=view.inventory.records.filter((r:any)=>r.researchQualifications?.some((q:any)=>q.profile===name));
     expect(rows.map((r:any)=>r.id)).toEqual([id]);
     expect(rows[0].researchQualifications.filter((q:any)=>q.profile===name)).toHaveLength(4);

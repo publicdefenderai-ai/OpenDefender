@@ -187,7 +187,7 @@
       "clearsHold": false
     }
   ],
-  "limits": [
+  "remainingRequirements": [
     "No required inference or change in the burden of proof. No automatic inference from mere possession.",
     "Higher degrees, offense-date applicability, independent application review, authority API comparison, language review and integration remain open."
   ]
