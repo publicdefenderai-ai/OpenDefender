@@ -47,11 +47,11 @@ it('preserves all 1234 prior manifest records, ninety holds and exact seed total
   expect(sha(JSON.stringify(m.catalogRecords.slice(0,1234)))).toBe('b31d0d8e599b97ac3b8393be43c51f8321ec415421ea7710110a6d1239b2fba4');
   expect(m.catalogRecords.slice(1234,1240).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
   const seed=buildTexasSourceDatabaseSeed(manifest);
-  expect(manifest.catalogRecords).toHaveLength(1491);
-  expect(seed.selectableChargeIds).toHaveLength(1401);
-  expect(seed.sources).toHaveLength(570);
-  expect(seed.snapshots).toHaveLength(19280);
-  expect(seed.links).toHaveLength(19280);
+  expect(manifest.catalogRecords).toHaveLength(1509);
+  expect(seed.selectableChargeIds).toHaveLength(1419);
+  expect(seed.sources).toHaveLength(573);
+  expect(seed.snapshots).toHaveLength(19579);
+  expect(seed.links).toHaveLength(19579);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 
