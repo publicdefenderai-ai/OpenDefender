@@ -1,13 +1,12 @@
 import { protectPrivateResponses } from './utils/private-responses';
-import { createPrivateSessionStore } from "./utils/private-session-store";
-import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
+import { browserSession } from "./utils/private-session-store";
 import { requestLogger } from "./utils/request-log";
 import "dotenv/config";
 import { execSync } from "child_process";
 import express, { type Request, Response, NextFunction } from "express";
 import helmet from "helmet";
 import cookieParser from "cookie-parser";
-import session from "express-session";
+import { SessionClear } from "./utils/session-clear";
 import { registerRoutes } from "./routes";
 import { registerV1Routes } from "./routes-v1";
 import { setupVite, serveStatic, log } from "./vite";
@@ -85,19 +84,8 @@ app.use(cookieParser());
 // The dev-only fallback secret below is unreachable in production — the
 // startup guard above already refused to boot if SESSION_SECRET is unset.
 // ============================================================================
-app.use(session({
-  name: 'od.sid',
-  store: createPrivateSessionStore(),
-  secret: process.env.SESSION_SECRET || 'dev-only-secret-change-in-production',
-  resave: false,
-  saveUninitialized: true, // issue a session ID to every visitor (needed for ownership binding)
-  cookie: {
-    httpOnly: true,
-    sameSite: 'lax',
-    secure: process.env.NODE_ENV === 'production',
-    maxAge: PRIVATE_RECORD_TTL_MS, // Six-hour cookie lifetime
-  },
-}));
+const sessionSecret = process.env.SESSION_SECRET || 'dev-only-secret-change-in-production';
+app.use(browserSession(sessionSecret, process.env.NODE_ENV === 'production'));
 
 // ============================================================================
 // SECURITY: CSRF Protection for API endpoints
@@ -170,7 +158,10 @@ app.use(requestLogger(log));
     await initializeCostTracker();
   }
   registerV1Routes(app);
-  const server = await registerRoutes(app);
+  const sessionClear = SessionClear.required()
+    ? new SessionClear((await import('./db')).pool, sessionSecret)
+    : undefined;
+  const server = await registerRoutes(app, { sessionClear });
 
   app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
     const status = err.status || err.statusCode || 500;

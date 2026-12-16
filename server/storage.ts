@@ -165,7 +165,7 @@ export class MemStorage implements IStorage {
       if (flag.sessionIdHash === hash) this.guidanceFlags.delete(id);
     }
     this.feedbackBySession.delete(sessionId);
-    devLog('privacy', `Session data deleted for session: ${sessionId.substring(0, 8)}...`);
+    devLog('privacy', 'Session data deleted');
   }
 
   stopCleanup() {

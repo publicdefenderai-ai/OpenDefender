@@ -655,7 +655,7 @@ export default {
           "juryInstructions": { "title": "Referencias de instrucciones al jurado", "summary": "Series, números y rutas públicas seleccionadas asociadas con registros de cargos.", "freshness": "La cobertura es selectiva; confirme con el tribunal emisor.", "limitation": "Algunas series son de pago y no todos los cargos o jurisdicciones tienen referencia.", "evidence": "La capa contiene referencias seleccionadas; un número no prueba que el texto actual sea igual." },
           "validation": { "title": "Servicios externos de validación", "summary": "Consultas opcionales apoyan verificaciones de citas, casos, estatutos y ordenanzas municipales.", "freshness": "La disponibilidad y respuesta del proveedor cambia al consultar.", "limitation": "La validación condicional no garantiza exactitud legal. Cobertura, autenticación, límites y consulta afectan el resultado.", "evidence": "Se documentan CourtListener, OpenLaws y LOCUS-v1. LOCUS solo complementa cargos de ordenanzas locales." },
           "statistics": { "title": "Estadísticas citadas en el contenido", "summary": "Referencias estadísticas públicas usadas en contenido educativo y de apoyo, separadas de las bases de reglas legales.", "freshness": "Las estadísticas pueden envejecer aunque la publicación siga disponible; importa la edición citada.", "limitation": "Los análisis BJS y las API de estadísticas delictivas en vivo no son fuentes activas del producto. Las cifras históricas no predicen un caso individual.", "evidence": "Las referencias incluyen el Sourcebook FY 2024 de la U.S. Sentencing Commission y estudios BJS sobre acusados de delitos graves y detención previa al juicio; revise el alcance y fecha de cada publicación." },
-          "ai": { "title": "Proveedor de orientación de IA", "summary": "Divulgación del proveedor externo usado para orientación, resúmenes y documentos.", "freshness": "Los detalles del proveedor pueden cambiar; revise la divulgación actual.", "limitation": "La IA puede estar incompleta, estimada, mal traducida o equivocada. No es abogado ni asesoría legal.", "evidence": "Proveedor: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) por API. Antes de procesar, OpenDefender intenta ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social, pero puede omitir datos. Los prompts de la API no se usan para entrenar modelos; Anthropic puede conservar datos de la API hasta 30 días bajo sus términos estándar. OpenDefender conserva temporalmente casos y comentarios en la memoria del servidor, normalmente hasta 6 horas o un reinicio. No existe privilegio abogado-cliente." }
+          "ai": { "title": "Proveedor de orientación de IA", "summary": "Divulgación del proveedor externo usado para orientación, resúmenes y documentos.", "freshness": "Los detalles del proveedor pueden cambiar; revise la divulgación actual.", "limitation": "La IA puede estar incompleta, estimada, mal traducida o equivocada. No es abogado ni asesoría legal.", "evidence": "Proveedor: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) por API. Antes de procesar, OpenDefender intenta ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social, pero puede omitir datos. Los prompts de la API no se usan para entrenar modelos; Anthropic generalmente elimina los datos de la API en un plazo de 30 días, con excepciones por seguridad o requisitos legales. OpenDefender conserva temporalmente casos y comentarios en la memoria del servidor, normalmente hasta 6 horas o un reinicio. No existe privilegio abogado-cliente." }
         }
       }
     },
@@ -2569,7 +2569,7 @@ export default {
         "cardARecommended": "Recomendado",
         "cardABody": "Analiza sus cargos específicos, estado y etapa del caso para crear una hoja de ruta a su medida.",
         "cardATime": "Tarda entre 30 y 60 segundos.",
-        "cardADisclosure": "Sus respuestas son procesadas por el servicio de IA de Anthropic y pueden ser retenidas hasta 30 días por razones de seguridad y operativas. No se establece ninguna relación abogado-cliente.",
+        "cardADisclosure": "Sus respuestas son procesadas por el servicio de IA de Anthropic y generalmente se eliminan en un plazo de 30 días, con excepciones por seguridad o requisitos legales. No se establece ninguna relación abogado-cliente.",
         "cardAButton": "Continuar con orientación mediante IA →",
         "cardBTitle": "Orientación Inmediata",
         "cardBBody": "Orientación preparada para su estado y tipo de cargo, basada en nuestra base de datos de investigación legal. Sin IA.",
@@ -2816,7 +2816,7 @@ export default {
         "criminalWarning": "Nada de lo que escriba aquí es privado ni confidencial. No está protegido por el secreto profesional entre abogado y cliente.",
         "notPrivate": "Esta herramienta no necesita saber lo que ocurrió para ayudarle. Podemos explicarle sus derechos, qué sigue, a quién llamar y qué esperar sin que comparta ningún detalle de su caso.",
         "recommendation": "Para la mayoría de las personas, la opción más segura es omitir este campo. La orientación que reciba seguirá adaptada a sus cargos, la etapa de su caso y su estado.",
-        "governmentWarning": "Si comparte detalles, sus mensajes serán procesados por la IA de Anthropic y pueden almacenarse hasta 30 días. Si un tribunal o una agencia gubernamental los solicita, pueden divulgarse.",
+        "governmentWarning": "Si comparte detalles, sus mensajes serán procesados por la IA de Anthropic y generalmente se eliminan en un plazo de 30 días, con excepciones por seguridad o requisitos legales. Si un tribunal o una agencia gubernamental los solicita, pueden divulgarse.",
         "continueAnyway": "Entiendo, añadir detalles de todas formas",
         "skipAndGetGuidance": "Obtener orientación sin compartir detalles",
         "findLawyer": "Ayúdeme a encontrar un abogado"
@@ -2824,7 +2824,7 @@ export default {
       "clearSession": {
         "button": "Borrar mi sesión",
         "confirm": "¿Borrar los datos del caso?",
-        "description": "Esto eliminará inmediatamente de nuestros servidores cualquier registro de orientación completa del caso. Esta acción no se puede deshacer.",
+        "description": "Se solicitará el borrado de la orientación de esta sesión del navegador. Espere la confirmación.",
         "cancel": "Cancelar",
         "cleared": "Sesión eliminada correctamente"
       }
@@ -3103,14 +3103,16 @@ export default {
     },
     "clearSession": {
       "title": "Borrar Datos de Sesión",
-      "message": "Se borrará de la memoria de OpenDefender toda la orientación sobre casos de esta sesión del navegador. Se borrarán los chats y las respuestas guardadas en las pestañas abiertas, se detendrá la orientación en curso y se solicitará la cancelación de los lotes de documentos. No cambia la retención de datos por proveedores ni por motivos operativos descrita en la Política de Privacidad.",
+      "message": "Se solicitará el borrado de la orientación de esta sesión del navegador. Se borrarán los chats y las respuestas guardadas en las pestañas abiertas, se detendrá la orientación en curso y se solicitará la cancelación de los lotes de documentos. La Política de Privacidad explica los plazos de conservación de los proveedores y de los registros operativos.",
       "confirm": "Borrar Sesión",
       "clearing": "Borrando…",
       "cancel": "Cancelar",
+      "localTitle": "Se borraron las respuestas locales",
+      "localMessage": "No se encontraron registros activos en el servidor para esta sesión del navegador.",
       "successTitle": "Sesión Borrada",
       "successMessage": "Se borró la orientación sobre casos de esta sesión del navegador.",
       "errorTitle": "Error",
-      "errorMessage": "Se borraron las respuestas de recuperación de esta pestaña. No se pudo confirmar la eliminación en el servidor. Inténtelo de nuevo cuando tenga conexión."
+      "errorMessage": "No se pudo confirmar el borrado en el servidor. Vuelva a intentarlo."
     },
     "sessionExpired": {
       "answersCleared": "Esta sesión terminó. Se borraron las respuestas guardadas en esta pestaña.",
@@ -5562,7 +5564,7 @@ export default {
       },
       "autoDelete": {
         "title": "Registros de casos de corta duración",
-        "description": "Los registros de casos, comentarios y consentimientos asociados caducan en la memoria del servidor de OpenDefender después de unas seis horas. Un reinicio puede eliminarlos antes. Los registros de infraestructura y de proveedores de IA tienen prácticas de conservación distintas."
+        "description": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Los registros operativos y de proveedores tienen plazos de conservación distintos."
       },
       "serverRestart": {
         "title": "Formularios y herramientas que funcionan en su navegador",
@@ -5646,7 +5648,7 @@ export default {
       "title": "Detalles Técnicos",
       "sessions": {
         "title": "Datos de Sesión y Cookies",
-        "description": "OpenDefender usa una cookie de sesión esencial, od.sid, normalmente válida durante seis horas, para la seguridad y la titularidad de los registros. El almacenamiento del navegador también recuerda ajustes como idioma y tema, y algunos límites de uso de herramientas. No usamos cookies publicitarias ni píxeles de seguimiento entre sitios."
+        "description": "OpenDefender usa una cookie de sesión esencial, od.sid, normalmente válida durante seis horas, para la seguridad y la titularidad de los registros. El almacenamiento del navegador también recuerda ajustes como idioma y tema, y algunos límites de uso de herramientas. No usamos cookies publicitarias ni píxeles de seguimiento entre sitios. Si se interrumpe la orientación de su caso, esta pestaña puede guardar temporalmente sus respuestas para recuperarlas. Caducan a las seis horas. Si la pestaña está suspendida, puede borrarlas al reanudarse."
       },
       "logs": {
         "title": "Registros del Servidor",
@@ -6008,8 +6010,8 @@ export default {
     "custodyQuestion": "¿Está actualmente bajo custodia o ha sido liberado?",
     "attorneyQuestion": "¿Tiene un abogado o defensor público?",
     "descriptionPrompt": "Gracias por esa información. Ahora, describa brevemente lo que pasó; esto ayuda a dar orientación más relevante.\n\n(Su información es analizada por IA. Intentamos ocultar identificadores comunes, pero la redacción puede omitir datos. Evite información sensible innecesaria. La retención temporal y de Anthropic se explica en la Política de Privacidad.)",
-    "descriptionPromptWithWarning": "Gracias. Antes del siguiente paso — **no necesita decirle qué pasó.**\n\nPodemos explicarle sus derechos, qué sigue y a quién llamar sin conocer ningún detalle de su caso.\n\nSi decide compartir detalles: nada aquí es privado o confidencial. No existe protección de privilegio abogado-cliente. Anthropic puede almacenar sus mensajes hasta 30 días y pueden ser divulgados si un tribunal o agencia gubernamental los solicita.\n\nLa opción más segura para la mayoría: omita los detalles. Su orientación seguirá siendo específica para sus cargos y estado.",
-    "privilegeWarning": "Gracias. Antes del siguiente paso — **no necesita decirle qué pasó.**\n\nPodemos explicarle sus derechos, qué sigue y a quién llamar sin conocer ningún detalle de su caso.\n\nSi decide compartir detalles: nada aquí es privado o confidencial. No existe protección de privilegio abogado-cliente. Anthropic puede almacenar sus mensajes hasta 30 días y pueden ser divulgados si un tribunal o agencia gubernamental los solicita.\n\nLa opción más segura para la mayoría: omita los detalles. Su orientación seguirá siendo específica para sus cargos y estado.",
+    "descriptionPromptWithWarning": "Gracias. Antes del siguiente paso — **no necesita decirle qué pasó.**\n\nPodemos explicarle sus derechos, qué sigue y a quién llamar sin conocer ningún detalle de su caso.\n\nSi decide compartir detalles: nada aquí es privado o confidencial. No existe protección de privilegio abogado-cliente. Anthropic generalmente elimina sus mensajes en un plazo de 30 días, con excepciones por seguridad o requisitos legales. Pueden divulgarse si un tribunal o agencia gubernamental los solicita.\n\nLa opción más segura para la mayoría: omita los detalles. Su orientación seguirá siendo específica para sus cargos y estado.",
+    "privilegeWarning": "Gracias. Antes del siguiente paso — **no necesita decirle qué pasó.**\n\nPodemos explicarle sus derechos, qué sigue y a quién llamar sin conocer ningún detalle de su caso.\n\nSi decide compartir detalles: nada aquí es privado o confidencial. No existe protección de privilegio abogado-cliente. Anthropic generalmente elimina sus mensajes en un plazo de 30 días, con excepciones por seguridad o requisitos legales. Pueden divulgarse si un tribunal o agencia gubernamental los solicita.\n\nLa opción más segura para la mayoría: omita los detalles. Su orientación seguirá siendo específica para sus cargos y estado.",
     "privilegeAcknowledged": "Entendido. Adelante — tómese su tiempo.",
     "concernsQuestion": "¿Qué es lo que más le preocupa? Seleccione todas las que apliquen:",
     "generating": "Gracias. Ahora estoy revisando su situación y preparando su orientación personalizada. Esto puede tomar un momento...",
@@ -8700,7 +8702,7 @@ export default {
       "p1": "Las funciones identificadas como asistidas por IA usan Claude Sonnet 4.6 de Anthropic. Incluyen la Hoja de Ruta y chat, pulido de narrativas de mitigación, resúmenes de documentos, y generación y resumen de documentos para abogados.",
       "p2": "La Hoja de Ruta incluye un modo basado en reglas y puede usarlo si la IA no está disponible. En ese modo no se envían datos de la Hoja de Ruta a Anthropic. La mayoría de las demás funciones asistidas por IA muestran un error si Anthropic no está disponible.",
       "p3": "Las páginas estáticas de derechos, apoyo, evaluación y recursos no generan texto con IA en el momento de la solicitud. Su contenido se basa en fuentes legales públicas y datos seleccionados o a veces sintetizados, y puede estar incompleto, estimado, desactualizado, mal traducido o ser incorrecto.",
-      "p4": "Los registros de caso y comentarios se guardan en memoria del servidor, no en una base permanente, y generalmente caducan en 6 horas o al reiniciar. Algunos metadatos de consentimiento, auditoría, seguridad y operación pueden permanecer hasta el reinicio o en registros de proveedores.",
+      "p4": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Los registros operativos y de proveedores tienen plazos de conservación distintos.",
       "p5": "El texto generado por IA no sustituye el asesoramiento de un abogado y no se adapta a todos los hechos. La IA puede omitir información, equivocarse o producir citas desactualizadas. Verifique detalles, plazos y citas importantes con un abogado y fuentes oficiales vigentes.",
       "p6_pre": "Antes del procesamiento con IA intentamos ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social. La redacción automática puede omitir datos sensibles; evite información personal innecesaria. Consulte nuestra",
       "p6_post": "para obtener detalles completos sobre el manejo de datos."
@@ -8710,7 +8712,7 @@ export default {
       "p1": "El Verificador de Elegibilidad para la Eliminación de Antecedentes es un árbol de decisiones — no usa IA ni realiza llamadas al servidor. Se ejecuta completamente en su navegador. No se transmiten ni almacenan datos.",
       "p2": "El Verificador de Consecuencias Colaterales es un cuestionario de sí/no que identifica riesgos en áreas de vida (vivienda, empleo, inmigración, custodia y más) según sus respuestas. No usa IA ni realiza llamadas al servidor. Todo se ejecuta en su navegador — ningún dato sale de su dispositivo.",
       "p3": "La Lista de Verificación de Admisión del Defensor Público es un formulario de admisión electrónico para abogados y defensores. Se ejecuta completamente en su navegador, no realiza llamadas al servidor y genera un archivo .docx descargable localmente en su dispositivo. No se transmiten ni almacenan datos en nuestros servidores.",
-      "p4": "El formulario principal y la exportación local .docx del Constructor de Memorandos funcionan en su navegador. El Pulido con IA opcional envía los campos completados mediante nuestro servidor a Claude de Anthropic. OpenDefender no guarda esa solicitud en una base permanente de memorandos, pero se aplica el procesamiento operativo estándar y Anthropic puede retener datos de API hasta 30 días bajo sus términos estándar.",
+      "p4": "El formulario principal y la exportación local .docx del Constructor de Memorandos funcionan en su navegador. El Pulido con IA opcional envía los campos completados mediante nuestro servidor a Claude de Anthropic. OpenDefender no guarda esa solicitud en una base permanente de memorandos, pero se aplica el procesamiento operativo estándar y Anthropic generalmente elimina los datos de la API en un plazo de 30 días, con excepciones por seguridad o requisitos legales.",
       "p5": "La Guía de Identificación de Errores en Hojas de Antecedentes y la información sobre derechos de la FCRA son únicamente informativas. Describen procesos y derechos generales. Verifique todos los procedimientos de disputa y plazos directamente con la agencia correspondiente — el FBI, el repositorio penal de su estado, o la empresa de verificación de antecedentes."
     },
     "publicApi": {

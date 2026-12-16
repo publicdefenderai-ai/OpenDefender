@@ -1,4 +1,6 @@
-import { createPrivateSessionStore } from '../server/utils/private-session-store';
+import type { Pool } from 'pg';
+import { SessionClear } from '../server/utils/session-clear';
+import { browserSession, createPrivateSessionStore } from '../server/utils/private-session-store';
 import express from 'express';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -82,3 +84,59 @@ describe('private data lifecycle', () => {
   expect(write).toHaveBeenCalledTimes(1);
   expect(write.mock.calls[0][0]).toMatch(/^POST \/api\/mitigation\/:sessionId 200 in \d+ms$/);
  });
+
+describe('multi-server public deletion safeguards', () => {
+  afterEach(() => { vi.useRealTimers(); vi.unstubAllEnvs(); });
+
+  it('restores only the verified identity on a new instance, without extending its lifetime', async () => {
+    vi.useFakeTimers({ toFake: ['Date'] });
+    function worker(secret: string) {
+      const app = express();
+      app.use(browserSession(secret, false));
+      app.get('/', (req, res) => {
+        const values = req.session as typeof req.session & { marker?: string };
+        const prior = values.marker;
+        values.marker = 'local';
+        res.json({ id: req.sessionID, prior });
+      });
+      return app;
+    }
+    const a = worker('shared');
+    const b = worker('shared');
+    const first = await request(a).get('/');
+    const cookie = first.headers['set-cookie'][0].split(';')[0];
+    const id = first.body.id;
+    expect(id).toMatch(/^od1-/);
+    expect((await request(worker('different')).get('/').set('Cookie', cookie)).body.id).not.toBe(id);
+    vi.setSystemTime(Date.now() + PRIVATE_RECORD_TTL_MS - 1000);
+    expect((await request(b).get('/').set('Cookie', cookie)).body).toEqual({ id });
+    vi.setSystemTime(Date.now() + 1001);
+    for (const app of [a,b,worker('shared')]) {
+      expect((await request(app).get('/').set('Cookie', cookie)).body.id).not.toBe(id);
+    }
+  });
+
+  it('does not silently switch off coordination for production without a database', () => {
+    vi.stubEnv('NODE_ENV', 'production');
+    vi.stubEnv('DATABASE_URL', '');
+    vi.stubEnv('RELEASE_CHECK', 'true');
+    expect(SessionClear.required()).toBe(true);
+  });
+
+  it('times out a stalled connection without starting a late deletion', async () => {
+    vi.useFakeTimers();
+    let connect!: (client: unknown) => void;
+    const waiting = new Promise(resolve => { connect = resolve; });
+    const service = new SessionClear({ connect: () => waiting } as unknown as Pool, 'test');
+    service.close();
+    const clearing = service.clear('owner');
+    await vi.advanceTimersByTimeAsync(3501);
+    expect(await clearing).toBe(false);
+    const queries: string[] = [];
+    const release = vi.fn();
+    connect({ query: async (sql: string) => { queries.push(sql); }, release });
+    await vi.advanceTimersByTimeAsync(1);
+    expect(release).toHaveBeenCalled();
+    expect(queries.join(' ')).not.toContain('UPDATE');
+  });
+});

@@ -250,7 +250,7 @@ const contentPages = [
   },
   {
     section: "AI-Assisted Tools",
-    note: "Identified features use Claude (claude-sonnet-4-6) through the Anthropic API and require ANTHROPIC_API_KEY. OpenDefender holds some inputs and outputs temporarily in server memory; Anthropic may retain API data for up to 30 days under its standard terms.",
+    note: "Identified features use Claude (claude-sonnet-4-6) through the Anthropic API and require ANTHROPIC_API_KEY. OpenDefender holds some inputs and outputs temporarily in server memory; Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions.",
     pages: [
       {
         route: "/case-guidance",
@@ -603,7 +603,7 @@ export default function TechDocs() {
               <div>
                 <p>
                   Available at <code className="bg-muted px-1 rounded text-xs">/document-summarizer</code>. Users select an allowed category and confirm that the file and its attachments are permitted. OpenDefender processes images locally on the server and sends extracted text to Anthropic after automated redaction, which may miss identifying details.
-                  Document bytes and extracted text are processed temporarily in server memory rather than saved to a persistent document database. Anthropic may retain API inputs for up to 30 days under its standard terms.
+                  Document bytes and extracted text are processed temporarily in server memory rather than saved to a persistent document database. Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions.
                   Uses prompt caching on the system prompt to reduce latency on repeated calls.
                 </p>
               </div>
@@ -826,7 +826,7 @@ export default function TechDocs() {
                 <ul className="space-y-1 list-none">
                   <li>• Case and feedback records are held in server memory and generally expire within 6 hours</li>
                   <li>• Some consent and audit metadata may remain in memory until service restart; infrastructure providers may retain operational logs</li>
-                  <li>• Anthropic may retain AI inputs and outputs for up to 30 days under its standard commercial API terms</li>
+                  <li>• Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions</li>
                   <li>• No analytics identifiers or fingerprinting</li>
                   <li>• An essential <code className="bg-muted px-1 rounded text-xs">od.sid</code> cookie, normally valid for 6 hours, provides session security and record ownership</li>
                   <li>• An NLP-based redactor (<code className="bg-muted px-1 rounded text-xs">compromise.js</code>) attempts to remove common identifiers before AI processing, but automated redaction may miss sensitive details</li>

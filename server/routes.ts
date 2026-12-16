@@ -1,3 +1,4 @@
+import { SessionClear } from './utils/session-clear';
 import { BatchAccess } from './utils/batch-access';
 import { protectPrivateResponses } from './utils/private-responses';
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
@@ -92,6 +93,7 @@ function guidanceCaseData(caseData: any) {
 }
 
 export interface RegisterRoutesDependencies {
+  sessionClear?: SessionClear;
   buildPublicSourceCoverageReport?: typeof buildPublicSourceCoverageReport;
 }
 
@@ -99,6 +101,10 @@ export async function registerRoutes(
   app: Express,
   dependencies: RegisterRoutesDependencies = {},
 ): Promise<Server> {
+  const coordinator = dependencies.sessionClear;
+  if (!coordinator && SessionClear.required()) {
+    throw new Error('Production requires session coordination');
+  }
   protectPrivateResponses(app);
   const publicBatches = new BatchAccess(PRIVATE_RECORD_TTL_MS, cancelSummaryBatch);
   const attorneyBatches = new BatchAccess(60 * 60 * 1000, cancelSummaryBatch);
@@ -110,11 +116,13 @@ export async function registerRoutes(
   // SECURITY: Guidance Session Ownership Map
   // Maps case sessionId → express session ID to enforce ownership on retrieval.
   // In-memory only, bounded by the six-hour private-record lifetime.
-  // Cases created before a server restart lose their binding and are accessible
-  // only by UUID knowledge (compensating control: rate limiting + 128-bit entropy).
-  // Full DB-backed binding is tracked in: docs/security-controls.md
+  // Public production reads also require an active coordination ticket.
   // ============================================================================
   const guidanceSessionOwners = new ExpiringMap<string, string>();
+  const caseTickets = new ExpiringMap<string, string>();
+  function unconfirmed(res: Response) {
+    return res.status(503).json({ success: false, code: 'SESSION_UNCONFIRMED', error: 'Session operation could not be confirmed.' });
+  }
 
   // ============================================================================
   // SECURITY: Rate Limiters
@@ -1867,11 +1875,11 @@ export async function registerRoutes(
     }
   });
 
-  // Register before asynchronous intake checks. Clearing invalidates just this
+  // Register after rate limiting and before asynchronous intake checks. Clearing invalidates just this
   // browser's pending requests, including retries with no case ID yet.
   const pendingGuidance = new Map<string, Set<Response>>();
   const providerRequests = new WeakMap<Response, AbortController>();
-  const trackGuidance = (req: Request, res: Response, next: NextFunction) => {
+  const trackGuidance = async (req: Request, res: Response, next: NextFunction) => {
     const provider = new AbortController();
     providerRequests.set(res, provider);
     res.once('close', () => {
@@ -1886,6 +1894,25 @@ export async function registerRoutes(
         requests.delete(res);
         if (!requests.size && pendingGuidance.get(owner) === requests) pendingGuidance.delete(owner);
       });
+    }
+    const caseId = randomUUID();
+    res.locals.guidanceCaseId = caseId;
+    if (coordinator) {
+      try {
+        const ticket = await coordinator.register(owner, caseId, removeCase.bind(null, owner, caseId));
+        if (!ticket) return unconfirmed(res);
+        if (guidanceWasCleared(req, res)) {
+          await coordinator.discard(ticket);
+          return endExpiredGuidance(res);
+        }
+        res.once('close', () => {
+          if (!caseTickets.has(caseId)) void coordinator.discard(ticket)
+            .catch(() => errLog('Unable to retire intake registration'));
+        });
+        res.locals.clearTicket = ticket;
+      } catch {
+        return unconfirmed(res);
+      }
     }
     next();
   };
@@ -1942,13 +1969,12 @@ export async function registerRoutes(
   }
 
   // Personalized Legal Guidance API (rate limited - expensive AI operations)
-  app.post("/api/legal-guidance", trackGuidance,
+  app.post("/api/legal-guidance",
     // 10 KB matches the shared Claude prompt-smuggling boundary.
     aiBodySizeLimit(TEN_KB),
-    requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
-    const sessionId = randomUUID();
+    aiRateLimiter, trackGuidance, requireServiceBudget('claude-guidance'), aiDailyLimiter, requireCaptcha, async (req, res) => {
+    const sessionId: string = res.locals.guidanceCaseId;
     try {
-      res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
@@ -1985,6 +2011,7 @@ export async function registerRoutes(
       // contain PII (names, addresses, witnesses) that must not persist even in
       // session memory after guidance generation is complete.
       const { incidentDescription: _dropped, ...storableData } = validatedData;
+      if (coordinator && !await coordinator.active(res.locals.clearTicket)) return endExpiredGuidance(res);
       if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableData,
@@ -1992,13 +2019,9 @@ export async function registerRoutes(
         guidance,
       });
 
-      // Ownership binding, in memory only; intentional: no session persistence.
-      // If the process restarts, the binding is gone and retrieval falls back to
-      // UUID-as-token security (see GET handler below). Users are warned before
-      // navigating away from unsaved guidance and offered an export, so losing
-      // the binding on restart has a UX mitigation already in place upstream.
       if (req.sessionID) {
         guidanceSessionOwners.set(sessionId, req.sessionID);
+        if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
       startOptionalSourceEnrichment(
@@ -2029,10 +2052,10 @@ export async function registerRoutes(
   });
 
   // Streaming Legal Guidance (SSE) — identical middleware, streams tokens as they arrive
-  app.post("/api/legal-guidance/stream", trackGuidance,
+  app.post("/api/legal-guidance/stream",
     // 10 KB matches the non-streaming intake route because both build the same prompt.
     aiBodySizeLimit(TEN_KB),
-    requireServiceBudget('claude-guidance'), aiRateLimiter, aiDailyLimiter, requireCaptcha, async (req, res) => {
+    aiRateLimiter, trackGuidance, requireServiceBudget('claude-guidance'), aiDailyLimiter, requireCaptcha, async (req, res) => {
     // Set SSE headers before writing anything
     res.setHeader('Content-Type', 'text/event-stream');
     res.setHeader('Cache-Control', 'no-store');
@@ -2045,9 +2068,8 @@ export async function registerRoutes(
       res.write(`data: ${JSON.stringify(data)}\n\n`);
     };
 
-    const sessionId = randomUUID();
+    const sessionId: string = res.locals.guidanceCaseId;
     try {
-      res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
@@ -2132,6 +2154,7 @@ export async function registerRoutes(
 
       // C-1: Strip incidentDescription before storing (same fix as non-stream route)
       const { incidentDescription: _droppedStream, ...storableStreamData } = validatedData;
+      if (coordinator && !await coordinator.active(res.locals.clearTicket)) return endExpiredGuidance(res);
       if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableStreamData,
@@ -2142,6 +2165,7 @@ export async function registerRoutes(
       // Ownership binding, in memory only (same pattern as non-stream route above).
       if (req.sessionID) {
         guidanceSessionOwners.set(sessionId, req.sessionID);
+        if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
       startOptionalSourceEnrichment(
@@ -2173,10 +2197,9 @@ export async function registerRoutes(
   // Applies the same schema validation and charge-lookup pipeline as the stream endpoint
   // so the response shape is equivalent and the dashboard renders identically.
   // No CAPTCHA required (no AI service involved); standard rate limits apply.
-  app.post("/api/legal-guidance/rules", trackGuidance, searchRateLimiter, async (req, res) => {
-    const sessionId = randomUUID();
+  app.post("/api/legal-guidance/rules", searchRateLimiter, trackGuidance, async (req, res) => {
+    const sessionId: string = res.locals.guidanceCaseId;
     try {
-      res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
@@ -2237,6 +2260,7 @@ export async function registerRoutes(
       }, guidanceCaseData(caseDataWithFlags));
 
       const { incidentDescription: _droppedRules, ...storableRulesData } = validatedData;
+      if (coordinator && !await coordinator.active(res.locals.clearTicket)) return endExpiredGuidance(res);
       if (discardLateGuidance(req, res, sessionId)) return;
       const legalCase = await storage.createLegalCase({
         ...storableRulesData,
@@ -2244,6 +2268,7 @@ export async function registerRoutes(
       });
       if (req.sessionID) {
         guidanceSessionOwners.set(sessionId, req.sessionID);
+        if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
       startOptionalSourceEnrichment(
@@ -2274,13 +2299,7 @@ export async function registerRoutes(
   // Ownership check: compare the requesting session against the one recorded at creation.
   // Returns 403 (not 404) on mismatch to avoid confirming session existence.
   //
-  // In-memory only, by design: this project intentionally does not persist session
-  // bindings (or legal case data — see MemStorage in server/storage.ts) beyond the
-  // running process. A restart clears the binding, and that case falls back to
-  // UUID-as-token security (128-bit entropy + rate limiting — see
-  // docs/security-controls.md). This is an accepted tradeoff, not a gap to be
-  // closed: the UI warns users before they navigate away from unsaved guidance
-  // and offers an export, so nothing depends on the binding surviving a restart.
+  // Restart drops both the record and its local ownership binding.
   app.get("/api/legal-guidance/:sessionId", searchRateLimiter, async (req, res) => {
     try {
       const { sessionId } = req.params;
@@ -2293,6 +2312,12 @@ export async function registerRoutes(
         return res.status(403).json({ success: false, code: 'SESSION_EXPIRED', error: 'Your session has expired.' });
       }
 
+      if (coordinator) {
+        const ticket = caseTickets.get(sessionId);
+        if (!ticket || !recordedOwner || recordedOwner !== req.sessionID || !await coordinator.active(ticket)) {
+          return res.status(404).json({ success: false, error: 'Session not found or expired' });
+        }
+      }
       const legalCase = await storage.getLegalCase(sessionId);
 
       if (!legalCase) {
@@ -2317,6 +2342,13 @@ export async function registerRoutes(
   });
 
   // Case Feedback API - Submit feedback on precedent case helpfulness
+  // Feedback or consent can land on a different worker from the parent case.
+  async function registerAssociated(req: Request, id: string) {
+    if (!coordinator) return true;
+    const ticket = await coordinator.register(req.sessionID, id, storage.deleteSessionData.bind(storage, id), true);
+    return !!ticket && coordinator.active(ticket);
+  }
+
   app.post("/api/case-feedback", writeRateLimiter, async (req, res) => {
     try {
       // Use Zod schema for validation
@@ -2350,6 +2382,7 @@ export async function registerRoutes(
         });
       }
       
+      if (!await registerAssociated(req, sessionId)) return unconfirmed(res);
       const feedback = await storage.createCaseFeedback({
         sessionId,
         caseId,
@@ -2422,6 +2455,7 @@ export async function registerRoutes(
       const ip = req.ip || req.socket.remoteAddress || '';
       const ipHash = ip ? crypto.createHash('sha256').update(ip).digest('hex').slice(0, 16) : null;
       
+      if (!await registerAssociated(req, sessionId)) return unconfirmed(res);
       const consent = await storage.recordPrivacyConsent({
         sessionHash,
         consentType,
@@ -2452,6 +2486,36 @@ export async function registerRoutes(
   });
 
   // Session Data Cleanup - Delete all data for a session (privacy feature)
+  // A ticket always purges exactly its original operation, even if a new
+  // request has started in the same browser while a remote clear was waiting.
+  async function removeCase(owner: string, sessionId: string) {
+    const pending = pendingGuidance.get(owner);
+    if (pending) for (const response of pending) {
+      if (response.locals.guidanceCaseId !== sessionId) continue;
+      pending.delete(response);
+      providerRequests.get(response)?.abort();
+      if (response.locals.guidanceStarted) endExpiredGuidance(response);
+    }
+    await storage.deleteSessionData(sessionId);
+    clearSessionCache(sessionId);
+    guidanceSessionOwners.delete(sessionId);
+    caseTickets.delete(sessionId);
+  }
+
+  async function confirmedClear(req: Request, res: Response, caseId?: string) {
+    if (!coordinator || !req.sessionID || res.locals.newBrowserSession) return unconfirmed(res);
+    try {
+      const confirmed = await coordinator.clear(req.sessionID, caseId, caseId ? undefined : req.body?.sessionId);
+      if (confirmed === 'empty') {
+        return res.status(404).json({ success: false, code: 'NO_ACTIVE_RECORDS' });
+      }
+      if (!confirmed) return unconfirmed(res);
+      return res.json({ success: true, message: 'Session data deleted', timestamp: new Date().toISOString() });
+    } catch {
+      return unconfirmed(res);
+    }
+  }
+
   app.delete("/api/session/:sessionId", writeRateLimiter, async (req, res) => {
     try {
       const { sessionId } = req.params;
@@ -2460,9 +2524,8 @@ export async function registerRoutes(
         return res.status(400).json({ success: false, error: "Valid session ID required" });
       }
 
-      // A live ownership binding prevents another browser session from
-      // deleting a case it cannot access. Cases created before a restart have
-      // no binding and retain the UUID-as-token behavior used by GET.
+      // Reject local mismatches early. The shared check also binds each
+      // ticket to its original browser, including after a worker restart.
       const recordedOwner = guidanceSessionOwners.get(sessionId);
       if (recordedOwner && req.sessionID && req.sessionID !== recordedOwner) {
         return res.status(403).json({
@@ -2472,22 +2535,8 @@ export async function registerRoutes(
         });
       }
 
-      // Start New Session affects only this case, after checking ownership.
-      // The explicit browser-wide clear below also revokes public batches.
-      const pending = req.sessionID && pendingGuidance.get(req.sessionID);
-      if (pending) {
-        for (const response of pending) {
-          if (response.locals.guidanceCaseId !== sessionId) continue;
-          pending.delete(response);
-          providerRequests.get(response)?.abort();
-          if (response.locals.guidanceStarted) endExpiredGuidance(response);
-        }
-      }
-      await storage.deleteSessionData(sessionId);
-
-      // Clear AI guidance cache (uses singleton already imported at top)
-      clearSessionCache(sessionId);
-      guidanceSessionOwners.delete(sessionId);
+      if (coordinator) return confirmedClear(req, res, sessionId);
+      await removeCase(req.sessionID, sessionId);
 
       res.json({
         success: true,
@@ -2512,7 +2561,7 @@ export async function registerRoutes(
 
       // The caller can relinquish its own access even when the given case
       // is stale or foreign. Never revoke using the requested case's owner.
-      revokeBrowserWork(req.sessionID);
+      if (!coordinator) revokeBrowserWork(req.sessionID);
       const recordedOwner = requestedSessionId
         ? guidanceSessionOwners.get(requestedSessionId)
         : undefined;
@@ -2524,6 +2573,7 @@ export async function registerRoutes(
         });
       }
 
+      if (coordinator) return confirmedClear(req, res);
       // A supplied ID is an ownership check, not a limit on an explicit clear.
       const sessionIds = new Set<string>();
       if (requestedSessionId) sessionIds.add(requestedSessionId);
@@ -3203,7 +3253,7 @@ export async function registerRoutes(
       privacyNotice: {
         weStore: false,
         anthropicTrains: false,
-        anthropicRetention: "Anthropic may temporarily retain data for up to 30 days for operational and safety purposes, then it is automatically deleted.",
+        anthropicRetention: "Anthropic generally deletes API inputs and outputs within 30 days, with exceptions for safety and legal requirements.",
         recommendation: "For maximum privacy, avoid including unnecessary personal information in documents you upload."
       }
     });
@@ -3492,9 +3542,30 @@ export async function registerRoutes(
    * Submit a batch of documents for asynchronous summarization (public).
    * Accepts up to 10 files via multipart/form-data field "documents".
    */
+  const batchTickets = new ExpiringMap<string, { key: string; ticket: string }>();
+  async function trackBatch(req: Request, res: Response, next: NextFunction) {
+    if (!coordinator) return next();
+    const key = randomUUID();
+    const state = { binding: '' };
+    try {
+      const ticket = await coordinator.register(req.sessionID, undefined, async () => {
+        publicBatches.revoke(key);
+        if (state.binding) batchTickets.delete(state.binding);
+      });
+      if (!ticket) return unconfirmed(res);
+      res.locals.batch = { ticket, key, state };
+      res.once('finish', () => {
+        if (!state.binding) void coordinator.discard(ticket).catch(() => errLog('Batch registration cleanup failed'));
+      });
+      next();
+    } catch {
+      return unconfirmed(res);
+    }
+  }
   app.post("/api/document-summary/batch",
     requireServiceBudget('document-summarizer'),
     batchSubmitRateLimiter,
+    trackBatch,
     requireCaptcha,
     (req, res, next) => {
       batchDocumentUpload.array('documents')(req, res, (err) => {
@@ -3541,12 +3612,19 @@ export async function registerRoutes(
           summaryType,
         }));
 
+        const owner = req.sessionID;
+        const { ticket, key, state } = res.locals.batch ?? { key: owner };
+        if (coordinator && (!ticket || !await coordinator.active(ticket))) return unconfirmed(res);
         const result = await publicBatches.submit(
-          req.sessionID, () => createSummaryBatch(documents),
+          key, () => createSummaryBatch(documents),
         );
         (req as any).files = null;
 
         if (!result) return res.status(403).json({ success: false, error: 'Session unavailable.' });
+        if (ticket) {
+          state.binding = owner + '/' + result.batchId;
+          batchTickets.set(state.binding, { key, ticket });
+        }
         res.json({
           success: true,
           ...result,
@@ -3579,10 +3657,11 @@ export async function registerRoutes(
           return res.status(400).json({ success: false, error: 'Invalid batch ID.' });
         }
 
-        const status = await publicBatches.poll(
-          req.sessionID, batchId, getSummaryBatchStatus,
-        );
-        if (!status) return res.status(404).json({ success: false, error: 'Batch unavailable.' });
+        const binding = batchTickets.get(req.sessionID + '/' + batchId);
+        const { key, ticket } = binding ?? { key: req.sessionID };
+        const status = coordinator && (!ticket || !await coordinator.active(ticket)) ? null
+          : await publicBatches.poll(key, batchId, getSummaryBatchStatus);
+        if (!status || (coordinator && ticket && !await coordinator.active(ticket))) return res.status(404).json({ success: false, error: 'Batch unavailable.' });
         res.json({ success: true, ...status });
       } catch (error) {
         errLog('[BatchSummary] Status error:', error);
@@ -3710,6 +3789,7 @@ export async function registerRoutes(
       let sessionIdHash: string | undefined;
       if (parsed.data.sessionIdHash) {
         const { createHash } = await import('crypto');
+        if (!await registerAssociated(req, parsed.data.sessionIdHash)) return unconfirmed(res);
         sessionIdHash = createHash('sha256').update(parsed.data.sessionIdHash).digest('hex');
       }
 
@@ -3917,6 +3997,7 @@ export async function registerRoutes(
   );
 
   const httpServer = createServer(app);
+  httpServer.once('close', () => coordinator?.close());
   return httpServer;
 }
 

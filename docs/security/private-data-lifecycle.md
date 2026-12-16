@@ -30,6 +30,22 @@ The OCR subprocess has no provider credentials, uses bundled English/Spanish/Sim
 
 Scheduled deletion depends on a running event loop. These limits provide a buffer before 24 hours, not a guarantee of secure physical memory erasure. Restart discards process-local stores. Aggregate reference data, billing/metrics and daily abuse-control counters have separate purposes; this change does not delete those datasets or weaken daily limits. Infrastructure logs/backups and AI-provider retention are not controlled by these timers.
 
+## Public session deletion across instances
+
+A signed `od.sid` contains an opaque random ID with a fixed deadline. A different worker can verify browser ownership without copying session privileges. Case retrieval and document batch polling still need the worker that holds the data. Deletion works from any participating worker.
+
+Production requires the shared PostgreSQL table in [0006_session_clear.sql](../../migrations/0006_session_clear.sql). Workers register random operation and worker IDs, keyed tags of browser and case IDs, expiry and cleanup flags. This is pseudonymous operational metadata. It excludes case contents, raw session IDs, provider IDs and documents. Active tickets expire after six hours. Acknowledged tickets remain valid for retry for up to five minutes. Running workers sweep expired rows every five minutes. Suspension can delay cleanup and infrastructure backups can outlive these windows.
+
+Registration and the deletion snapshot take the same per-browser transaction lock. A single-case delete revokes the case and its associated records. Browser clear covers registered work for that browser, including pending guidance and public batch access. Later operations have their own tickets. Revoked tickets block subsequent reads. Every worker with local tickets checks for revocations once per second and acknowledges after local cleanup. Cancellation of provider work is best effort. Confirmation covers removal of the application's records and access, without implying provider deletion or physical erasure.
+
+The caller waits up to 3.5 seconds for confirmation. Missing acknowledgement or unavailable coordination returns an unconfirmed result. An offline worker may retain inaccessible records until it wakes or exits. A restarted worker cannot acknowledge its predecessor's cleanup. A browser-wide request with a verified cookie and no active tickets reports only local cleanup. A missing or invalid cookie cannot establish ownership.
+
+### Rollout checks
+
+1. In an isolated environment, apply the migration before the new build. Verify that every instance uses the same writable PostgreSQL primary and session secret. A missing table blocks registrations and confirmations. The single-process release preview with its dummy database cannot exercise coordination.
+2. Run `OD_TEST_PG_SOCKET=/absolute/local/socket-directory OD_TEST_PG_PORT=5432 npx vitest run tests/session-clear-postgres.test.ts` against a disposable local PostgreSQL cluster with an odprivacy role allowed to create test databases. The test creates and drops a randomly named database and uses two Node processes and synthetic data. It ignores the app's database URL.
+3. Repeat both removal paths across isolated hosted workers with synthetic records before rollout. Check revoked reads, missing acknowledgements, retries and polling load. For deployment, retire all earlier workers without overlapping traffic. Previous cookies are replaced and old workers cannot participate. Keep the shared secret stable while tickets are active.
+
 ## Verification
 
 Fictional identifiers only; provider SDK intercepted and database writes forbidden in the privacy boundary checks. Fake clocks exercise untouched-record deletion, explicit deletion, stopped-timer read expiry, metadata removal, and fixed session deadlines. Real isolated HTTP requests verify safe logging and rejection of retired questions. Browser checks cover document output/download, all letter types, mitigation entry and guidance recovery. Validation results and environment limitations are recorded in the PR. No production data, configuration or deployment changes are performed by these tests.

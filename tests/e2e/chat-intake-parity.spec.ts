@@ -157,6 +157,41 @@ test('chat clear-session uses the shared confirmation and clears recovery data',
   expect(await page.evaluate(() => sessionStorage.getItem('open-defender:case-guidance-recovery'))).toBeNull();
 });
 
+test('an empty session reports local cleanup without claiming server deletion', async ({ page }) => {
+  await setup(page);
+  await page.route('**/api/session/clear', route => route.fulfill({
+    status: 404, json: { success: false, code: 'NO_ACTIVE_RECORDS' },
+  }));
+  await page.goto('/chat?flow=case-roadmap');
+  await page.getByTestId('button-choose-rules').click();
+  await page.getByTestId('button-open-clear-session').click();
+  await page.getByTestId('button-confirm-clear-session').click();
+  await expect(page).toHaveURL(/\/chat$/);
+  await expect(page.getByText('Local answers cleared', { exact: true }).first()).toBeVisible();
+  await expect(page.getByText('Session Cleared', { exact: true })).toHaveCount(0);
+});
+
+test('an unconfirmed deletion leaves clear available for retry', async ({ page }) => {
+  await setup(page);
+  let attempts = 0;
+  await page.route('**/api/session/clear', route => {
+    attempts++;
+    return route.fulfill({ status: attempts === 1 ? 503 : 200, json: { success: attempts === 3 } });
+  });
+  await page.goto('/chat?flow=case-roadmap');
+  await page.getByTestId('button-choose-rules').click();
+  await page.getByTestId('button-open-clear-session').click();
+  const confirm = page.getByTestId('button-confirm-clear-session');
+  for (let retry = 0; retry < 2; retry++) {
+    await confirm.click();
+    await expect.poll(() => attempts).toBe(retry + 1);
+    await expect(confirm).toBeEnabled();
+    await expect(page).toHaveURL(/flow=case-roadmap/);
+  }
+  await confirm.click();
+  await expect(page).toHaveURL(/\/chat$/);
+});
+
 test('expired recovery answers are removed instead of restored', async ({ page }) => {
   await setup(page);
   await page.addInitScript(() => sessionStorage.setItem('open-defender:case-guidance-recovery', JSON.stringify({
