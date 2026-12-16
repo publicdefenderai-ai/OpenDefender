@@ -380,11 +380,37 @@
         "unresolved": [
           "Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules",
           "Actual building use, age, supervision, activities, posted rules and license/privilege facts",
-          "Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application",
+          "Earlier-conduct application of the original references and the 2001 amendment, including definition versions",
           "Complete source/API comparison, judicial application, translations and runtime integration"
         ],
         "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.",
         "publicationReady": false,
+        "offenseChronology": {
+          "section": "140.10",
+          "subdivision": "(b)",
+          "evidenceSha256": "30eaefff21a4f8db63bda5d0155c1e66cc39a71b30f2423eca53a14f328f2bdb",
+          "initial": {
+            "bill": "A1578B",
+            "signed": "10/04/2000 signed chap.533",
+            "effectiveDate": "2000-10-04",
+            "commencementSection": 3,
+            "amendingSection": 1,
+            "text": "(b) where the building is utilized as an elementary or secondary school or a children's overnight camp as defined in section one thousand three hundred ninety-one of the public health law or a summer day camp as defined in section one thousand three hundred ninety-six of the public health law in violation of conspicuously posted rules or regulations governing entry and use thereof; or",
+            "contentSha256": "8369f8ca6e361ab4f7bf708919eaad5e495b45e80c8ec981c7b42825c9e95aa8",
+            "printedReference": "PBH §1391"
+          },
+          "correction": {
+            "bill": "A1867",
+            "signed": "09/19/2001 signed chap.350",
+            "effectiveDate": "2001-09-19",
+            "commencementSection": 7,
+            "amendingSection": 1,
+            "text": "(b) where the building is utilized as an elementary or secondary school or a children's overnight camp as defined in section one thousand three hundred ninety-two of the public health law or a summer day camp as defined in section one thousand three hundred ninety-two of the public health law in violation of conspicuously posted rules or regulations governing entry and use thereof; or",
+            "contentSha256": "59fa88745542cfd5dfc0cd79e8df1de03502240e2fa5b4fca4492696b3eca73e",
+            "printedReference": "PBH §1392"
+          },
+          "publicationReady": false
+        },
         "definitionEvidence": {
           "role": "overnight_camp_definition",
           "sourceKey": "ny:PBH:1392",
@@ -396,7 +422,7 @@
         },
         "definitionQualification": "PBH §1392(1) covers the specified camp property occupied by persons under eighteen under general supervision for organized indoor or outdoor activities, with provision for overnight occupancy. Its commissioner exception power remains. The 2009 day-camp amendment does not establish an overnight-definition commencement.",
         "chronology": {
-          "status": "initial_overnight_definition_and_offense_chronology_unresolved",
+          "status": "initial_overnight_definition_unresolved",
           "effectiveDate": null
         }
       },
@@ -728,11 +754,37 @@
         "unresolved": [
           "Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules",
           "Actual building use, age, supervision, activities, posted rules and license/privilege facts",
-          "Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application",
+          "Earlier-conduct application of the original references and the 2001 amendment, including definition versions",
           "Complete source/API comparison, judicial application, translations and runtime integration"
         ],
         "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.",
         "publicationReady": false,
+        "offenseChronology": {
+          "section": "140.10",
+          "subdivision": "(b)",
+          "evidenceSha256": "30eaefff21a4f8db63bda5d0155c1e66cc39a71b30f2423eca53a14f328f2bdb",
+          "initial": {
+            "bill": "A1578B",
+            "signed": "10/04/2000 signed chap.533",
+            "effectiveDate": "2000-10-04",
+            "commencementSection": 3,
+            "amendingSection": 1,
+            "text": "(b) where the building is utilized as an elementary or secondary school or a children's overnight camp as defined in section one thousand three hundred ninety-one of the public health law or a summer day camp as defined in section one thousand three hundred ninety-six of the public health law in violation of conspicuously posted rules or regulations governing entry and use thereof; or",
+            "contentSha256": "8369f8ca6e361ab4f7bf708919eaad5e495b45e80c8ec981c7b42825c9e95aa8",
+            "printedReference": "PBH §1396"
+          },
+          "correction": {
+            "bill": "A1867",
+            "signed": "09/19/2001 signed chap.350",
+            "effectiveDate": "2001-09-19",
+            "commencementSection": 7,
+            "amendingSection": 1,
+            "text": "(b) where the building is utilized as an elementary or secondary school or a children's overnight camp as defined in section one thousand three hundred ninety-two of the public health law or a summer day camp as defined in section one thousand three hundred ninety-two of the public health law in violation of conspicuously posted rules or regulations governing entry and use thereof; or",
+            "contentSha256": "59fa88745542cfd5dfc0cd79e8df1de03502240e2fa5b4fca4492696b3eca73e",
+            "printedReference": "PBH §1392"
+          },
+          "publicationReady": false
+        },
         "definitionEvidence": {
           "role": "summer_day_camp_definition",
           "sourceKey": "ny:PBH:1392",
@@ -1393,11 +1445,37 @@
         "unresolved": [
           "Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules",
           "Actual building use, age, supervision, activities, posted rules and license/privilege facts",
-          "Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application",
+          "Earlier-conduct application of the original references and the 2001 amendment, including definition versions",
           "Complete source/API comparison, judicial application, translations and runtime integration"
         ],
         "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.",
         "publicationReady": false,
+        "offenseChronology": {
+          "section": "140.10",
+          "subdivision": "(b)",
+          "evidenceSha256": "30eaefff21a4f8db63bda5d0155c1e66cc39a71b30f2423eca53a14f328f2bdb",
+          "initial": {
+            "bill": "A1578B",
+            "signed": "10/04/2000 signed chap.533",
+            "effectiveDate": "2000-10-04",
+            "commencementSection": 3,
+            "amendingSection": 1,
+            "text": "(b) where the building is utilized as an elementary or secondary school or a children's overnight camp as defined in section one thousand three hundred ninety-one of the public health law or a summer day camp as defined in section one thousand three hundred ninety-six of the public health law in violation of conspicuously posted rules or regulations governing entry and use thereof; or",
+            "contentSha256": "8369f8ca6e361ab4f7bf708919eaad5e495b45e80c8ec981c7b42825c9e95aa8",
+            "printedReference": "PBH §1391"
+          },
+          "correction": {
+            "bill": "A1867",
+            "signed": "09/19/2001 signed chap.350",
+            "effectiveDate": "2001-09-19",
+            "commencementSection": 7,
+            "amendingSection": 1,
+            "text": "(b) where the building is utilized as an elementary or secondary school or a children's overnight camp as defined in section one thousand three hundred ninety-two of the public health law or a summer day camp as defined in section one thousand three hundred ninety-two of the public health law in violation of conspicuously posted rules or regulations governing entry and use thereof; or",
+            "contentSha256": "59fa88745542cfd5dfc0cd79e8df1de03502240e2fa5b4fca4492696b3eca73e",
+            "printedReference": "PBH §1392"
+          },
+          "publicationReady": false
+        },
         "definitionEvidence": {
           "role": "overnight_camp_definition",
           "sourceKey": "ny:PBH:1392",
@@ -1409,7 +1487,7 @@
         },
         "definitionQualification": "PBH §1392(1) covers the specified camp property occupied by persons under eighteen under general supervision for organized indoor or outdoor activities, with provision for overnight occupancy. Its commissioner exception power remains. The 2009 day-camp amendment does not establish an overnight-definition commencement.",
         "chronology": {
-          "status": "initial_overnight_definition_and_offense_chronology_unresolved",
+          "status": "initial_overnight_definition_unresolved",
           "effectiveDate": null
         }
       },
@@ -1709,11 +1787,37 @@
         "unresolved": [
           "Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules",
           "Actual building use, age, supervision, activities, posted rules and license/privilege facts",
-          "Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application",
+          "Earlier-conduct application of the original references and the 2001 amendment, including definition versions",
           "Complete source/API comparison, judicial application, translations and runtime integration"
         ],
         "applicationBoundary": "The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.",
         "publicationReady": false,
+        "offenseChronology": {
+          "section": "140.10",
+          "subdivision": "(b)",
+          "evidenceSha256": "30eaefff21a4f8db63bda5d0155c1e66cc39a71b30f2423eca53a14f328f2bdb",
+          "initial": {
+            "bill": "A1578B",
+            "signed": "10/04/2000 signed chap.533",
+            "effectiveDate": "2000-10-04",
+            "commencementSection": 3,
+            "amendingSection": 1,
+            "text": "(b) where the building is utilized as an elementary or secondary school or a children's overnight camp as defined in section one thousand three hundred ninety-one of the public health law or a summer day camp as defined in section one thousand three hundred ninety-six of the public health law in violation of conspicuously posted rules or regulations governing entry and use thereof; or",
+            "contentSha256": "8369f8ca6e361ab4f7bf708919eaad5e495b45e80c8ec981c7b42825c9e95aa8",
+            "printedReference": "PBH §1396"
+          },
+          "correction": {
+            "bill": "A1867",
+            "signed": "09/19/2001 signed chap.350",
+            "effectiveDate": "2001-09-19",
+            "commencementSection": 7,
+            "amendingSection": 1,
+            "text": "(b) where the building is utilized as an elementary or secondary school or a children's overnight camp as defined in section one thousand three hundred ninety-two of the public health law or a summer day camp as defined in section one thousand three hundred ninety-two of the public health law in violation of conspicuously posted rules or regulations governing entry and use thereof; or",
+            "contentSha256": "59fa88745542cfd5dfc0cd79e8df1de03502240e2fa5b4fca4492696b3eca73e",
+            "printedReference": "PBH §1392"
+          },
+          "publicationReady": false
+        },
         "definitionEvidence": {
           "role": "summer_day_camp_definition",
           "sourceKey": "ny:PBH:1392",
@@ -1743,13 +1847,13 @@
         }
       }
     ],
-    "printedDateDisposition": "The CJI label October 4, 2000 is retained as document text only. It is not a substitute for the unretained initial and 2001 primary enactments.",
+    "printedDateDisposition": "The CJI label October 4, 2000 is retained as document text only. It is not a substitute for the independent chapter 533 and chapter 350 signing and commencement evidence.",
     "baselineDisposition": "The original November 30 instruction package remains an unchanged historical acquisition record. The later court PDF matches the official reader text. The regulatory/application hold is not cleared."
   },
   "licenseQualification": "PEN §140.00(5) governs license or privilege, including lawful personal orders for public premises and school permission/legitimate-purpose qualifications. No blanket requirement to produce identification or written permission is inferred for every school visitor. School-specific wording is not automatically applied to camps.",
   "remainingRequirements": [
     "Complete CJI document acquisition; operative regulatory definitions/exceptions and case-specific camp application",
-    "Independent enacted chronology for each branch and applicable conduct date; printed CJI dates are not enactment proof",
+    "Remaining school and definition chronology, earlier conduct and applicable versions, since printed CJI dates are not enactment proof",
     "API comparison and exact identity/citation integration",
     "Language and product review; this packet is English research, not translated published content",
     "All runtime holds and prior separate qualification holds remain unchanged"
