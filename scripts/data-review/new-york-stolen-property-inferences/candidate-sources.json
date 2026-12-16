@@ -1,0 +1,15 @@
+[
+  {
+    "sourceKey": "ny:GBS:52",
+    "sourceUrl": "https://www.nysenate.gov/legislation/laws/GBS/52",
+    "section": "52",
+    "officialTitle": "Term \"collateral loan broker\", how to be construed",
+    "text": "§ 52. Term \"collateral loan broker\", how to be construed. The term\n\"collateral loan broker\" contained in this article shall be construed so\nas to include any person, partnership, or corporation: (1) loaning money\non deposit or pledge of personal property, other than securities or\nprinted evidences of indebtedness; or (2) dealing in the purchasing of\npersonal property on condition of selling back at a stipulated price; or\n(3) designated or doing business as furniture storage warehousemen, and\nloaning and advancing money upon goods, wares or merchandise pledged or\ndeposited as collateral security.",
+    "contentSha256": "46175bc54a806fe3439ae2c766c1f19c6f40c0f0ec87838b04d883798f60a913",
+    "pageSha256": "1ab9cf971f89f43e01da06b6df4a00d8d0c2aff39fad60764350682ac8552031",
+    "retrievedAt": "2026-12-16T07:40:42.311330+00:00",
+    "effectiveDateStart": null,
+    "versionStatus": "current_publisher_page_no_independent_amendment_chronology",
+    "acquisitionChannel": "senate_human_page_research_only_not_authority_API"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "sourceKey": "ny:PEN:165.40",
+    "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/165.40",
+    "officialTitle": "Criminal possession of stolen property in the fifth degree",
+    "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+    "pageSha256": "5c0c06752d40e3d61c895ef5b77648627c4c07db80be299e8fcf57082978cbb7",
+    "retrievedAt": "2026-12-16T07:39:05.251607+00:00"
+  },
+  {
+    "sourceKey": "ny:PEN:165.55",
+    "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/165.55",
+    "officialTitle": "Criminal possession of stolen property; presumptions",
+    "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+    "pageSha256": "e1533c9ad1dd6c5df867f0c470a2cff2d26dc5c247284b50afa6c64c20254e78",
+    "retrievedAt": "2026-12-16T07:39:05.511743+00:00"
+  }
+]
