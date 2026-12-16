@@ -8,7 +8,7 @@ vi.mock('../server/services/cost-tracker',()=>({recordAICost:vi.fn(),isRequestCo
 import { summarizeDocument, createSummaryBatch, getSupportedFileTypes, answerDocumentQuestion, buildBoundedDocumentTextContent } from '../server/services/document-summarizer';
 import { generateLetter } from '../server/services/letter-generator';
 import { polishMitigationNarrative } from '../server/services/mitigation-polisher';
-import { redactText } from '../server/services/pii-redactor';
+import { redactText, redactCaseDetails } from '../server/services/pii-redactor';
 const privateText='My name is Avery Exampleton. Email avery@example.invalid. Phone 202-555-0147. SSN 123-45-6789. Address 123 Fictional Street. DOB: 01/02/1990.';
 function assertSanitized(){
  const request=JSON.stringify(mocks.create.mock.calls.at(-1)?.[0]);
@@ -124,4 +124,76 @@ it.each(['法律引用：18 U.S.C. § 1343','开庭日期：2030年12月10日','
 it('handles many CRLF blank lines without reinterpreting CRLF as two competing separators',()=>{
  const input='\u59d3\u540d:'+ '\r\n'.repeat(300) + '18 U.S.C. \u00a7 1343';
  expect(redactText(input)).toBe(input);
+});
+
+describe('Chinese names in narratives', () => {
+  it.each([
+    ['我和李明远一起去了法院。', '我和[REDACTED_NAME]一起去了法院。'],
+    ['我和李明远去了法院。', '我和[REDACTED_NAME]去了法院。'],
+    ['李明远和我一起出庭。', '[REDACTED_NAME]和我一起出庭。'],
+    ['我和李明远在法院见面。', '我和[REDACTED_NAME]在法院见面。'],
+    ['我叫张三未能按时出庭。', '我叫[REDACTED_NAME]未能按时出庭。'],
+    ['我和李明远都没有出庭。', '我和[REDACTED_NAME]都没有出庭。'],
+    ['律师王小明表示无异议。', '律师[REDACTED_NAME]表示无异议。'],
+    ['我与李明远见面了。', '我与[REDACTED_NAME]见面了。'],
+    ['张三从未出庭。', '[REDACTED_NAME]从未出庭。'],
+    ['张三未出庭。', '[REDACTED_NAME]未出庭。'],
+    ['王芳昨天没有出庭。', '[REDACTED_NAME]昨天没有出庭。'],
+    ['证人王芳不出庭。', '证人[REDACTED_NAME]不出庭。'],
+    ['被告王芳没出庭。', '被告[REDACTED_NAME]没出庭。'],
+    ['我叫李明远昨天去过法院。', '我叫[REDACTED_NAME]昨天去过法院。'],
+    ['我跟王芳一同出庭。', '我跟[REDACTED_NAME]一同出庭。'],
+    ['我 与 欧 阳 晓 明 一 起 去 了 法 院 。', '我 与 [REDACTED_NAME] 一 起 去 了 法 院 。'],
+    ['我與陳小明一起去了法院。', '我與[REDACTED_NAME]一起去了法院。'],
+    ['证人张三表示没有看到。', '证人[REDACTED_NAME]表示没有看到。'],
+    ['被告人：李明远，案号 CR1234567。', '被告人：[REDACTED_NAME]，案号 CR1234567。'],
+    ['我叫王芳今天出庭。', '我叫[REDACTED_NAME]今天出庭。'],
+    ['我联系了周小雨。', '我联系了[REDACTED_NAME]。'],
+    ['李明远说他会出庭。', '[REDACTED_NAME]说他会出庭。'],
+    ['我和王芳一起到了法院，王芳说她会出庭。', '我和[REDACTED_NAME]一起到了法院，[REDACTED_NAME]说她会出庭。'],
+  ])('redacts only the name in %s', (input, expected) => {
+    expect(redactText(input)).toBe(expected);
+    expect(redactText(expected)).toBe(expected);
+  });
+
+  it.each([
+    '我和律师一起去了法院。被告人未出庭。证人保护计划。',
+    '证人陈述。曾经出庭。被告人于今天出庭。被告人向法院表示同意。被告人于周一出庭。',
+    '我与法院联系了。检方和辩方一起出庭。律师说要核对日期。',
+    '我和高院一起开会。王律师表示同意。申请法律援助。',
+    '今天出庭。刑法第十三条。何时出庭？申请人应当出庭。',
+    '证人：\n开庭日期：2030年12月10日。案号 CR1234567。18 U.S.C. § 1343',
+    '我和\n李明远\n一起。日期：2030年12月10日。',
+  ])('preserves legal text, roles and line boundaries in %s', input => {
+    expect(redactText(input)).toBe(input);
+  });
+
+  it('uses the same rule for structured guidance narrative fields', () => {
+    const {redactedDetails, stats} = redactCaseDetails({
+      jurisdiction: 'CA', caseStage: 'arrest', custodyStatus: 'released', charges: [],
+      incidentDescription: '我和李明远一起去了法院。', evidenceNotes: '证人张三表示没有看到。',
+    });
+    expect(stats.name).toBe(2);
+    expect(redactedDetails.incidentDescription).toBe('我和[REDACTED_NAME]一起去了法院。');
+    expect(redactedDetails.evidenceNotes).toBe('证人[REDACTED_NAME]表示没有看到。');
+  });
+
+  it('keeps names out of single, batch and mitigation provider requests while preserving the legal context', async () => {
+    const text = '我和李明远一起去了法院。开庭日期：2030年12月10日。案号 CR1234567。18 U.S.C. § 1343';
+    const document = { file: Buffer.from(text), mimeType:'text/plain', filename:'fictional.txt', language:'zh' as const };
+    mocks.batchCreate.mockResolvedValue({id:'synthetic-batch',created_at:'2030-01-01'});
+    await summarizeDocument(document);
+    await createSummaryBatch([document]);
+    const payloads = [mocks.create.mock.calls.at(-1)?.[0], mocks.batchCreate.mock.calls.at(-1)?.[0]];
+    mocks.create.mockClear();
+    await polishMitigationNarrative({additionalContext: text});
+    payloads.push(mocks.create.mock.calls.at(-1)?.[0]);
+    for (const payload of payloads) {
+      const body = JSON.stringify(payload);
+      expect(body).not.toContain('李明远');
+      for (const part of ['[REDACTED_NAME]', '一起去了法院', '2030年12月10日', 'CR1234567', '18 U.S.C. § 1343']) {
+        expect(body).toContain(part);
+      }
+    }
+  });
 });

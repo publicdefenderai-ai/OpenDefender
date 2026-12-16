@@ -16,9 +16,8 @@
  * - **Names**: NLP-detected person names + context-based patterns
  * - **Organizations**: Detected but preserved for legal context
  * 
- * **Privacy Guarantee:**
- * All NLP processing runs locally using compromise.js - no external API calls.
- * User data never leaves this server.
+ * Detection runs locally. Redacted text can be sent for AI processing.
+ * Context and identifiers can remain, especially in unstructured text.
  */
 
 import { Redactor } from '@redactpii/node';
@@ -258,6 +257,51 @@ const LABELLED_BIRTH_DATE = new RegExp(
   'giu',
 );
 
+// Chinese prose has no reliable word separators. Require both a plausible
+// surname and a person-specific context. A surname alone is too ambiguous.
+// Keep OCR spacing local to the match and never span separate form lines.
+const hanGap = String.raw`[ \t\u00a0\u3000]{0,4}`;
+const surnames = '王李张張刘劉陈陳杨楊黄黃赵趙吴吳周徐孙孫马馬朱胡郭何林高罗羅郑鄭梁谢謝宋唐许許韩韓冯馮邓鄧曹彭曾肖田董袁潘于余叶葉蒋蔣杜苏蘇魏程吕呂丁沈任姚卢盧傅钟鍾鐘姜崔谭譚廖范範汪陆陸金石戴贾賈韦韋夏邱方侯邹鄒熊孟秦白江阎閻薛尹段雷黎史龙龍陶贺賀顾顧毛郝龚龔邵万萬钱錢严嚴赖賴萧蕭蔡洪葛邢安易常温溫施鲁魯庄莊莫孔向康齐齊梅蓝藍艾童邝鄺';
+const compoundSurnames = ['欧阳', '歐陽', '司马', '司馬', '上官', '诸葛', '諸葛', '夏侯', '慕容'];
+const spacedWords = (words: string[]) => '(?:' + words.map(word => [...word].join(hanGap)).join('|') + ')';
+const familyName = `(?:${spacedWords(compoundSurnames)}|[${surnames}])`;
+const fullName = String.raw`${familyName}(?:${hanGap}\p{Script=Han}){1,2}?`;
+const personCue = spacedWords([
+  '我和', '我与', '我與', '我跟', '我叫', '他叫', '她叫', '名叫', '陪同', '联系了', '聯繫了', '见到了', '見到了',
+  '律师', '律師', '证人', '證人', '被告人', '被告', '原告', '当事人', '當事人', '申请人', '申請人', '受害人', '嫌疑人',
+]);
+// Try the shorter name first. Include modifiers in the lookahead so that
+// 张三未出庭 keeps 未 (did not) with the verb, never with the name.
+const modifier = spacedWords([
+  '从未', '從未', '按时', '按時', '准时', '準時', '都', '并没有', '並沒有', '没有', '沒有', '并未', '並未', '不能', '未能', '未曾', '不会', '不會',
+  '已经', '已經', '昨天', '今天', '明天', '当天', '當天', '当时', '當時', '曾经', '曾經',
+  '没', '沒', '未', '不', '已', '将', '將', '要', '应', '應', '能', '会', '會', '也', '曾', '仍', '才', '在',
+]);
+const action = spacedWords([
+  '见面', '見面', '一起', '一同', '表示', '告诉我', '告訴我', '说', '說', '作证', '作證', '出庭', '到庭',
+  '被捕', '被拘留', '被逮捕', '签字', '簽字', '去了法院', '去过法院', '去過法院', '去法院',
+  '去开庭', '去開庭', '在法院', '在法庭', '在场', '在場', '和我', '与我', '與我', '是我的',
+]);
+const personAction = `(?:${modifier}${hanGap}){0,2}${action}`;
+const punctuation = '[，。；：！？,.;:!?]';
+const afterCue = new RegExp(
+  `(${personCue}${hanGap}(?:[:：]${hanGap})?)(${fullName})(?=${hanGap}(?:${personAction}|${punctuation}|$))`, 'gmu',
+);
+const actingSubject = new RegExp(
+  `((?:^|${punctuation})${hanGap})(${fullName})(?=${hanGap}${personAction})`, 'gmu',
+);
+
+// Common roles, institutions and time expressions can start with a surname.
+function maskChineseName(match: string, before: string, name: string) {
+  const compact = name.replace(/\s/gu, '');
+  // Prefer a missed match to dropping a trailing negation or qualifier.
+  if (/[未没沒不无無非否勿才已还還仍也曾将將应應会會能要在]$/u.test(compact)) return match;
+  if (/^(?:何时|何時|何人|高院|高法院|高等|陈述|陳述|曾经|曾經|曾于|曾於|曾多次|向法院|向法庭)$/u.test(compact)) return match;
+  if (/^[于於](?:周.|週.|当日|當日|今[日天]|明[日天]|昨[日天]|本月|次日|当庭|當庭)$/u.test(compact)) return match;
+  if (/(?:律师|律師|法官|警官|检方|檢方|警方|法院|法庭)$/u.test(compact)) return match;
+  return before + '[REDACTED_NAME]';
+}
+
 /**
  * Redact text using NLP-based detection, @redactpii/node, and custom patterns
  */
@@ -271,6 +315,8 @@ export function redactText(text: string | undefined): string {
   // Remove labelled birth dates first; a nearby name match must not hide their label.
   text = text
     .replace(LABELLED_BIRTH_DATE, '$1[REDACTED_DOB]')
+    .replace(afterCue, maskChineseName)
+    .replace(actingSubject, maskChineseName)
     .replace(CHINESE_MULTILINE_NAME, '$1[REDACTED_NAME]')
     .replace(/(\b(?:my name is|client name|full name|me llamo|mi nombre es|nombre completo)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
     .replace(/(^[ \t]*(?:name|nombre)\s*:[ \t]*)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/gimu, '$1[REDACTED_NAME]')
@@ -437,8 +483,7 @@ export function redactCaseDetails(caseDetails: CaseDetails): RedactionResult {
  * Check if PII redaction is enabled
  *
  * SECURITY: PII redaction is now MANDATORY and cannot be disabled.
- * This protects user privacy by ensuring sensitive information is always
- * scrubbed before being sent to external AI services.
+ * The filter runs before AI processing, but detection is best effort.
  *
  * Previously this could be disabled via DISABLE_PII_REDACTION env var,
  * but that option has been removed to prevent accidental exposure of

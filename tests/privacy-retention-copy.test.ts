@@ -45,3 +45,25 @@ for (const [lang, locale] of Object.entries({ en, es, zh })) {
     expect(JSON.stringify(locale.translation.legalGuidance)).toMatch(/exceptions|excepciones|法律要求/);
   });
 }
+
+for (const [lang, locale] of Object.entries({ en, es, zh })) {
+  it('limits privacy assurances to the relevant data and tools in ' + lang, () => {
+    const { privacyPolicy, disclaimers } = locale.translation;
+    const { anonymizedData } = privacyPolicy.principles;
+    expect(anonymizedData.title).toMatch(/aggregate|agregada|汇总/i);
+    expect(JSON.stringify(anonymizedData)).not.toMatch(/anonym|anonimiz|匿名/i);
+    const logs = privacyPolicy.technical.logs.description;
+    expect(logs).toContain('IP');
+    expect(logs).toMatch(/session identifiers|identificadores de sesión|会话标识符/);
+    expect(logs).not.toMatch(/not used to identify|no se utilizan para identificar|不会用于识别/i);
+    for (const text of [privacyPolicy.caseData.piiRedaction.description, disclaimers.aiDisclosure.p6_pre]) {
+      expect(text).toMatch(/case numbers|números de caso|案号/);
+      expect(text).toMatch(/may remain|pueden quedar|可能保留/i);
+    }
+    const tools = disclaimers.screeningTools;
+    expect([tools.p1,tools.p2,tools.p3].join(' ')).not.toMatch(/no server calls|no realiza llamadas|不.*服务器/);
+    expect(tools.browserRequests).toMatch(/ordinary requests|solicitudes habituales|常规网站请求/);
+    expect(tools.browserRequests).toMatch(/do not send your answers|no envían sus respuestas|不会将您的回答/);
+    expect(disclaimers.publicApi.item1).toMatch(/search terms|términos de búsqueda|搜索词/);
+  });
+}

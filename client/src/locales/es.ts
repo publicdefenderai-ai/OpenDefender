@@ -5538,12 +5538,12 @@ export default {
         "description": "La orientación pública no requiere nombre, correo electrónico ni teléfono. Usamos una cookie de sesión esencial de seis horas para la seguridad y la titularidad de los registros. Los registros del caso permanecen en la memoria temporal del servidor y caducan después de unas seis horas, o antes si se reinicia el servicio."
       },
       "anonymizedData": {
-        "title": "Solo Datos Anonimizados",
-        "description": "Podemos recopilar datos anonimizados y agregados para los siguientes propósitos:",
+        "title": "Información de uso agregada",
+        "description": "Puede usar la orientación pública sin crear una cuenta. Agrupamos datos de uso de distintas visitas para mejorar el servicio. Podemos usar estos resúmenes con los siguientes fines.",
         "usage": {
           "metrics": "Comprender cómo se utiliza nuestra plataforma para mejorar la experiencia del usuario",
           "improvements": "Identificar características y recursos que son más útiles",
-          "integrations": "Proporcionar información anonimizada a terceros que deseen integrar nuestros servicios en sus plataformas"
+          "integrations": "Compartir información de uso agregada con organizaciones que quieran integrar nuestros servicios"
         }
       },
       "noSharing": {
@@ -5560,7 +5560,7 @@ export default {
       },
       "piiRedaction": {
         "title": "Medida adicional: redacción automática antes del procesamiento de IA",
-        "description": "Antes del procesamiento con IA, intentamos ocultar identificadores comunes como teléfonos, correos y números de Seguro Social. La redacción automática puede omitir datos sensibles; es una protección, no una garantía. Anthropic procesa las entradas de IA."
+        "description": "Antes de enviar información a Anthropic para su procesamiento con IA, intentamos eliminar identificadores comunes como números de teléfono, direcciones de correo electrónico y números de Seguro Social. Pueden quedar nombres, números de caso y otros datos que permitan identificar a una persona."
       },
       "autoDelete": {
         "title": "Registros de casos de corta duración",
@@ -5652,7 +5652,7 @@ export default {
       },
       "logs": {
         "title": "Registros del Servidor",
-        "description": "Nuestros servidores web pueden recopilar temporalmente información técnica estándar como direcciones IP, tipo de navegador y tiempos de acceso con fines de seguridad y resolución de problemas. Estos registros se conservan por un tiempo limitado y no se utilizan para identificar usuarios individuales."
+        "description": "OpenDefender y su proveedor de alojamiento pueden tratar direcciones IP, identificadores de sesión, tipos de navegador y horas de acceso por motivos de seguridad y para resolver problemas técnicos. Los registros técnicos tienen plazos de conservación distintos de los datos del caso."
       },
       "external": {
         "title": "Fuentes de Datos Externas",
@@ -8704,21 +8704,22 @@ export default {
       "p3": "Las páginas estáticas de derechos, apoyo, evaluación y recursos no generan texto con IA en el momento de la solicitud. Su contenido se basa en fuentes legales públicas y datos seleccionados o a veces sintetizados, y puede estar incompleto, estimado, desactualizado, mal traducido o ser incorrecto.",
       "p4": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Los registros operativos y de proveedores tienen plazos de conservación distintos.",
       "p5": "El texto generado por IA no sustituye el asesoramiento de un abogado y no se adapta a todos los hechos. La IA puede omitir información, equivocarse o producir citas desactualizadas. Verifique detalles, plazos y citas importantes con un abogado y fuentes oficiales vigentes.",
-      "p6_pre": "Antes del procesamiento con IA intentamos ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social. La redacción automática puede omitir datos sensibles; evite información personal innecesaria. Consulte nuestra",
+      "p6_pre": "Intentamos eliminar identificadores comunes antes del procesamiento con IA. Pueden quedar nombres, números de caso y otros datos identificativos. Evite compartir información personal innecesaria. Consulte nuestra",
       "p6_post": "para obtener detalles completos sobre el manejo de datos."
     },
     "screeningTools": {
       "title": "Herramientas de Evaluación y Elegibilidad",
-      "p1": "El Verificador de Elegibilidad para la Eliminación de Antecedentes es un árbol de decisiones — no usa IA ni realiza llamadas al servidor. Se ejecuta completamente en su navegador. No se transmiten ni almacenan datos.",
-      "p2": "El Verificador de Consecuencias Colaterales es un cuestionario de sí/no que identifica riesgos en áreas de vida (vivienda, empleo, inmigración, custodia y más) según sus respuestas. No usa IA ni realiza llamadas al servidor. Todo se ejecuta en su navegador — ningún dato sale de su dispositivo.",
-      "p3": "La Lista de Verificación de Admisión del Defensor Público es un formulario de admisión electrónico para abogados y defensores. Se ejecuta completamente en su navegador, no realiza llamadas al servidor y genera un archivo .docx descargable localmente en su dispositivo. No se transmiten ni almacenan datos en nuestros servidores.",
+      "p1": "La herramienta de evaluación para la eliminación de antecedentes procesa sus respuestas en su navegador mediante un árbol de decisiones, sin usar IA.",
+      "p2": "La herramienta de evaluación de consecuencias colaterales también procesa sus respuestas en su navegador sin usar IA. Señala posibles efectos en la vivienda, el empleo, la inmigración, la custodia y otros ámbitos.",
+      "p3": "La lista de admisión de la defensa pública permite a abogados y defensores ingresar respuestas y crear un archivo .docx en su navegador. Los archivos descargados permanecen en el dispositivo.",
+      "browserRequests": "Estas tres herramientas no envían sus respuestas a nuestros servidores. El navegador sigue haciendo las solicitudes habituales para cargar las páginas.",
       "p4": "El formulario principal y la exportación local .docx del Constructor de Memorandos funcionan en su navegador. El Pulido con IA opcional envía los campos completados mediante nuestro servidor a Claude de Anthropic. OpenDefender no guarda esa solicitud en una base permanente de memorandos, pero se aplica el procesamiento operativo estándar y Anthropic generalmente elimina los datos de la API en un plazo de 30 días, con excepciones por seguridad o requisitos legales.",
       "p5": "La Guía de Identificación de Errores en Hojas de Antecedentes y la información sobre derechos de la FCRA son únicamente informativas. Describen procesos y derechos generales. Verifique todos los procedimientos de disputa y plazos directamente con la agencia correspondiente — el FBI, el repositorio penal de su estado, o la empresa de verificación de antecedentes."
     },
     "publicApi": {
       "title": "API Pública",
       "intro": "OpenDefender ofrece una API pública gratuita y de solo lectura en /api/v1/ que permite a desarrolladores externos y organizaciones de asistencia legal incorporar nuestros datos de referencia legal — cargos, estatutos, programas de desviación y términos del glosario — en sus propias herramientas y sitios web.",
-      "item1": "Todos los puntos de acceso de la API son de solo lectura — no se envían ni recopilan datos de usuarios a través de la API",
+      "item1": "La API pública permite consultar datos de referencia en modo de solo lectura. Las solicitudes pueden incluir términos de búsqueda e información técnica como direcciones IP.",
       "item2": "La orientación basada en IA no está disponible a través de la API pública — requiere el uso directo del sitio",
       "item3": "Los datos devueltos por la API son información de referencia legal general — no son asesoramiento legal y no establecen una relación abogado-cliente",
       "item4": "Los terceros que incorporen nuestros datos o componentes son responsables de incluir las exenciones de responsabilidad apropiadas en sus propias aplicaciones",
