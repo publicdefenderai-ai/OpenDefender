@@ -1,4 +1,5 @@
 /** Replayed research qualifications attached to the full inventory; never clearance. */
+import {originalFiles} from './property-court.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL,fileURLToPath} from 'node:url';
@@ -24,12 +25,15 @@ export async function loadQualifications(){
   const directory=path.join(root,name),raw=fs.readFileSync(path.join(directory,file),'utf8'),packet=JSON.parse(raw);
   const module=await import(pathToFileURL(path.join(directory,'review.mjs')).href);
   if(JSON.stringify(module.build())!==JSON.stringify(packet))throw Error('Qualification research replay mismatch');
-  const artifacts=[file,'review.mjs',...extra].map(f=>({path:`scripts/data-review/${name}/${f}`,sha256:hash(fs.readFileSync(path.join(directory,f)))}));
+  const artifacts=[file,'review.mjs',...extra,...originalFiles(name)].map(f=>({path:`scripts/data-review/${name}/${f}`,sha256:hash(fs.readFileSync(path.join(directory,f)))}));
+  if(originalFiles(name).length)for(const shared of ['property-court.mjs','check-property-court.py']){
+   artifacts.push({path:'scripts/data-review/new-york-readiness/'+shared,sha256:hash(fs.readFileSync(path.join(root,'new-york-readiness',shared)))});
+  }
   profiles.push({name,kind,rowsField,packetHash:hash(raw),artifacts,packet});
  }
  return profiles;
 }
-function checkBindings(value,sources){
+export function checkBindings(value,sources){
  if(!value||typeof value!=='object')return;
  if(typeof value.sourceKey==='string'&&/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT|EDN|MHY|SOS|PBG|CVP|GMU|PBS|EXC):/.test(value.sourceKey)){
   const source=sources.find(s=>s.sourceKey===value.sourceKey);

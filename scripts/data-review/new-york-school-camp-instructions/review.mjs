@@ -1,3 +1,4 @@
+import {replayOriginals} from '../new-york-readiness/property-court.mjs';
 /** Candidate-only subdivision qualifications. Never writes runtime or receipt paths. */
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
@@ -17,6 +18,7 @@ const specs=[
  ['day-camp-posted','b','day','The summer-day-camp application of §140.10(b) retains the building and conspicuously posted-rule requirements. PBH §1392(2) specifies scheduled use between June 1 and September 15 by children under sixteen, supervised organized activities involving nonpassive recreation with significant injury risk as defined by departmental rules, less than twenty-four hours per day, and no overnight provision. Regulatory definitions and exception powers remain material; not every summer activity is a qualifying camp. The separately defined traveling camp is not silently substituted. The camp instruction text is supplied in the follow-up; operative regulatory and case-specific applicability remain held.']
 ];
 export function build(){
+ replayOriginals('new-york-school-camp-instructions');
  const sources=JSON.parse(fs.readFileSync(new URL('../new-york-first-pass/candidate-sources.json',here),'utf8'));
  const mental=JSON.parse(fs.readFileSync(new URL('../new-york-trespass-order/candidate-sources.json',here),'utf8')).find(x=>x.sourceKey==='ny:PEN:15.05');
  const deps=['ny:PEN:140.10','ny:PEN:140.00','ny:PBH:1392'].map(k=>sources.find(x=>x.sourceKey===k)).concat(mental);

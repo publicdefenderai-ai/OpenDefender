@@ -34,12 +34,28 @@ export function compareMischief({bill,checked,rows},source) {
   if (first.slice(0,2).join(' ') !== 'Section 1. Section 145.00 of the penal law, as amended by chapter 496 of the laws of 1983, is amended to read as follows:' ||
       second.slice(4).join(' ') !== '§ 2. This act shall take effect on the sixtieth day after it shall have become a law.')
     throw Error('Mischief enactment or effective clause mismatch');
-  // Only the two bracketed deletions on numbered lines are omitted. Verify the
-  // added words independently of the visible plain text and its digest.
-  const marked = [...bill.selectedBlockHtml.matchAll(/^\s*(\d+)[ \t]+(.+)$/gm)].filter(m=>/<U>/i.test(m[2]));
-  const added = marked.filter(m=>Number(m[1])>=13 || Number(m[1])<=3);
-  if (added.length !== 11 || !added.every(m=>/^<B><U>[^<>]+<\/U><\/B>$/i.test(m[2].trim())) ||
-      !bill.selectedBlockHtml.includes('[<B><S>particpates</S></B>] <B><U>participates</U></B>') ||
+  // Read addition and deletion marks on every numbered line, including
+  // corrections to existing text. The line counter restarts on page two.
+  const printed = [...bill.selectedBlockHtml.matchAll(/^[ \t]+(\d+)[ \t]+(.+)$/gm)];
+  const whole = line => /^<B><U>[^<>]+<\/U><\/B>$/i.test(line);
+  const inline = new Map([[5,['U:or']],[6,['U:she','U:or she']],
+    [8,['S:particpates','U:participates']],[12,['S:.','U:; or']]]);
+  if (printed.length !== 26) throw Error('Mischief markup line count changed');
+  const changes = printed.map((match,i)=>{
+    const line = match[2].trim();
+    const marks = [...line.matchAll(/<B><([US])>([^<>]+)<\/\1><\/B>/gi)];
+    const additions = marks.map(m=>m[1].toUpperCase()+':'+compact(m[2]));
+    const added = whole(line);
+    const expectedNumber = i<20 ? i+1 : i-19;
+    const residual = marks.reduce((s,m)=>s.replace(m[0],''),line);
+    if (Number(match[1])!==expectedNumber || /[<>]/.test(residual) ||
+        added!==(i>=12 && i<23) ||
+        (!added && JSON.stringify(additions)!==JSON.stringify(inline.get(i+1)??[])))
+      throw Error('Mischief amendment markup mismatch');
+    return added ? 'new_emergency_branch' : 'existing_branch_amended_section';
+  });
+  const branchLines = [7,8,11,15,18];
+  if (!bill.selectedBlockHtml.includes('[<B><S>particpates</S></B>] <B><U>participates</U></B>') ||
       !bill.selectedBlockHtml.includes('[<B><S>.</S></B>]<B><U>; or</U></B>') ||
       compact(billHtmlText(bill.selectedBlockHtml)) !== compact(bill.text))
     throw Error('Mischief amendment markup mismatch');
@@ -61,7 +77,7 @@ export function compareMischief({bill,checked,rows},source) {
     status:'amendment_replay_only', evidenceSha256:pin, chapter:'L. 2008 ch. 69', bill:'A614',
     signedDate:'2008-05-07', effectiveDate:effective.toISOString().slice(0,10),
     lead:span(0,offsets[0]), grade:span(grade,source.text.length),
-    records:rows.map((r,i)=>({...r, amendment:i<3?'existing_branch_amended_section':'new_emergency_branch',
+    records:rows.map((r,i)=>({...r, amendment:changes[branchLines[i]-1],
       provision:span(offsets[i],i===2?common:offsets[i+1]),
       ...(i>=3?{sharedEmergencyElements:span(common,offsets[3]),ownership:span(offsets[5],grade)}:{}),
       clearsHold:false,publicationReady:false})),
