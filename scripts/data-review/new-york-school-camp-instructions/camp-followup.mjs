@@ -1,5 +1,5 @@
-import {campOffense} from './camp-offense.mjs';
 /** Exact camp applications and bounded definition chronology, not publication clearance. */
+import {campOffense} from './camp-offense.mjs';
 import {compareCampSources,campApplication} from './camp-comparison.mjs';
 import {campRegulations, regulationSources} from './camp-regulations.mjs';
 import fs from 'node:fs';

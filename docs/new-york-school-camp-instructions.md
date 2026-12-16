@@ -75,7 +75,7 @@ For independent verification of all 17 retained page extractions, run `python3 s
 
 The packet retains Assembly bill text with legislative markup and signing rows. Replay checks the numbered §1 boundaries, additions and deletions, prior language against chapter 533, corrected language against retained §140.10(b), and each commencement clause. Both publication inventories pin the inputs. Neither application clears its hold. Earlier conduct, definition versions and regulatory applicability still require review.
 
-\`\`\`sh
+```sh
 node scripts/data-review/new-york-school-camp-instructions/review.mjs --check
 npx vitest run tests/new-york-camp-*.test.ts
-\`\`\`
+```
