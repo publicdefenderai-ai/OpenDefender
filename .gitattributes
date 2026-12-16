@@ -1,0 +1,2 @@
+# Preserve the original bytes of the pinned court and bill evidence.
+scripts/data-review/new-york-property-remaining-instructions/** -text
