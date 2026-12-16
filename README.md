@@ -260,16 +260,14 @@ Any PR that adds data collection, third-party integrations, or modifies user-fac
 
 ## License
 
-This project uses a dual-license structure:
+- **Code**. OpenDefender’s own code is available under the [MIT License](LICENSE). Include the copyright and permission notices in all copies or substantial portions of the software.
+- **Content**. Under [CC0 1.0 Universal](LICENSE-CONTENT), we dedicate to the public domain all rights in non-code content that we have the authority to release.
 
-- **Code** (MIT License): All source code is free to use, modify, and distribute. See [LICENSE](LICENSE).
-- **Content** (CC0 1.0 Universal): All non-code content — legal information, educational materials, translations — is released to the public domain. See [LICENSE-CONTENT](LICENSE-CONTENT).
-
-The CC0 license for content is intentional: it maximizes adoption for access-to-justice initiatives so that other legal aid organizations can incorporate this material without restriction.
+Third-party rights and license terms still apply. This includes third-party code, data, images and text, even when we quote, translate or adapt them. Check the credits and source terms for the material you want to reuse.
 
 ### Trademark notice
 
-The CC0 dedication does **not** apply to the "OpenDefender" name or associated logos. Those are trademarks and are not included in the public domain dedication. You are free to use, adapt, and redistribute the content and code, but please do not use the OpenDefender name or logo in a way that implies your project is officially affiliated with or endorsed by this project.
+The CC0 dedication does **not** apply to the "OpenDefender" name or associated logos. Those are trademarks and are not included in the public domain dedication. Please do not use the OpenDefender name or logo in a way that implies your project is officially affiliated with or endorsed by this project.
 
 ### No endorsement
 

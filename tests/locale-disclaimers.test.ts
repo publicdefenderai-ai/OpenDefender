@@ -65,3 +65,17 @@ describe('Locale disclaimer length ratios (EN/ES/ZH)', () => {
     });
   }
 });
+
+describe('scope of the reuse notices', () => {
+  const locales = { en, es, zh };
+  for (const [language, locale] of Object.entries(locales)) {
+    it(`preserves third-party rights and both MIT notices in ${language}`, () => {
+      const { openSourceLicensing, trademark } = locale.translation.disclaimers;
+      expect(openSourceLicensing.contentLicenseBody).toMatch(/authority to release|podemos ceder|有权放弃/);
+      expect(openSourceLicensing.contentLicenseBody).toMatch(/third-party rights|derechos y las condiciones de licencia de terceros|第三方的权利/i);
+      expect(openSourceLicensing.codeLicenseBody).toMatch(/copyright and permission notices|derechos de autor y de permiso|版权声明和许可声明/);
+      expect(trademark.body).toContain('CC0');
+      expect(trademark.body).toContain('OpenDefender');
+    });
+  }
+});

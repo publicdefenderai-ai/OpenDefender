@@ -5266,7 +5266,7 @@ export default {
       "title": "Hoja de Ruta de Desarrollo",
       "subtitle": "Nuestra Visión para el Futuro",
       "description": "Siga nuestro progreso mientras construimos la plataforma de asistencia legal gratuita más completa. Esta hoja de ruta es transparente, basada en datos y enfocada en expandir el acceso a la justicia.",
-      "openSourceNote": "Este proyecto es de código abierto (Licencia MIT para código, CC0 para documentación) y se construye en público. Estamos comprometidos con la transparencia en el desarrollo y la toma de decisiones.",
+      "openSourceNote": "OpenDefender se desarrolla de forma pública. Nuestro código usa la licencia MIT. Dedicamos al dominio público nuestros derechos sobre la documentación mediante CC0. Siguen vigentes las condiciones de terceros.",
       "progressTitle": "Progreso de Desarrollo"
     },
     "mission": {
@@ -8733,7 +8733,7 @@ export default {
     "aboutProject": {
       "title": "Acerca de Este Proyecto",
       "p1": "OpenDefender es un recurso gratuito y de código abierto para personas que navegan el sistema de justicia penal e inmigración de EE.UU., y para las disrupciones prácticas de vida que esos sistemas crean. Proporciona información general sobre derechos, orientación temprana de defensa y recursos prácticos de apoyo que cubren vivienda, empleo, finanzas, familia, salud mental, inmigración y eliminación de antecedentes. No es un servicio legal y no proporciona asesoramiento legal.",
-      "p2": "Puede usarlo, compartirlo, modificarlo o construir sobre él como desee."
+      "p2": "Puede compartir, adaptar y ampliar estos recursos de acuerdo con las condiciones de la sección de licencias que aparece más adelante."
     },
     "noGuarantees": {
       "title": "Sin Garantías",
@@ -8793,16 +8793,16 @@ export default {
       "title": "Licencias de Código Abierto",
       "intro": "OpenDefender utiliza una estructura de doble licencia para maximizar tanto la reutilización del código como el acceso a la justicia:",
       "codeLicenseLabel": "Código (Licencia MIT):",
-      "codeLicenseBody": "Todo el código fuente es de código abierto bajo la Licencia MIT, que permite el uso libre, la modificación y la distribución con atribución.",
+      "codeLicenseBody": "Puede usar, modificar y distribuir el código propio de OpenDefender. Incluya los avisos de derechos de autor y de permiso en todas las copias o partes sustanciales del software.",
       "contentLicenseLabel": "Contenido (Dominio Público CC0):",
-      "contentLicenseBody": "Todo el contenido que no es código — recursos informativos, guías prácticas y plantillas — se entrega al dominio público bajo CC0, lo que significa que cualquiera puede usarlo sin restricciones ni requisitos de atribución.",
+      "contentLicenseBody": "Mediante CC0, dedicamos al dominio público todos los derechos que podemos ceder sobre el contenido que no es código. Se mantienen los derechos y las condiciones de licencia de terceros, incluso en los materiales que citamos, traducimos o adaptamos.",
       "githubPre": "El repositorio público está disponible",
       "githubLink": "en GitHub",
       "githubPost": "."
     },
     "trademark": {
       "title": "Aviso de Marca Registrada",
-      "body": "La dedicación al dominio público CC0 no se aplica al nombre o logotipo de \"OpenDefender\". Esos son marcas registradas y no están incluidos. Puede usar, adaptar y compartir el contenido y el código, pero por favor no use el nombre o logotipo de OpenDefender de manera que sugiera que su proyecto es parte oficial de este o está afiliado con él."
+      "body": "El nombre y el logotipo de OpenDefender quedan fuera de CC0. Evite usar estas marcas de forma que sugiera una afiliación o un respaldo oficial."
     },
     "noEndorsement": {
       "title": "Sin Respaldo",

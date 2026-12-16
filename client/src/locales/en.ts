@@ -5264,7 +5264,7 @@ export default {
       "title": "Development Roadmap",
       "subtitle": "Our Vision for the Future",
       "description": "Track our progress as we build the most comprehensive free legal assistance platform. This roadmap is transparent, data-driven, and focused on expanding access to justice.",
-      "openSourceNote": "This project is open-source (MIT License for code, CC0 for documentation) and built in public. We're committed to transparency in development and decision-making.",
+      "openSourceNote": "OpenDefender is developed in public. Our code uses the MIT License. We dedicate our rights in documentation to the public domain under CC0. Third-party terms still apply.",
       "progressTitle": "Development Progress"
     },
     "mission": {
@@ -8727,7 +8727,7 @@ export default {
     "aboutProject": {
       "title": "About This Project",
       "p1": "OpenDefender is a free, open source resource for people navigating the U.S. criminal justice and immigration systems, and for the practical life disruptions those systems create. It provides general rights information, early advocacy guidance, and practical support resources covering housing, employment, finances, family, mental health, immigration, and record clearing. It is not a legal service and does not provide legal advice.",
-      "p2": "You're welcome to use it, share it, change it, or build on it however you'd like."
+      "p2": "You can share, adapt and build on these resources under the terms described in the licensing section below."
     },
     "noGuarantees": {
       "title": "No Guarantees",
@@ -8787,16 +8787,16 @@ export default {
       "title": "Open Source Licensing",
       "intro": "OpenDefender uses a dual-license structure to maximize both code reuse and access to justice:",
       "codeLicenseLabel": "Code (MIT License):",
-      "codeLicenseBody": "All source code is open source under the MIT License, allowing free use, modification, and distribution with attribution.",
+      "codeLicenseBody": "You can use, change and share OpenDefender’s own code. Include the copyright and permission notices in all copies or substantial portions of the software.",
       "contentLicenseLabel": "Content (CC0 Public Domain):",
-      "contentLicenseBody": "All non-code content — informational resources, practical guides, and templates — is released to the public domain under CC0, meaning anyone can use it without restrictions or attribution requirements.",
+      "contentLicenseBody": "Under CC0, we dedicate to the public domain all rights in non-code content that we have the authority to release. Third-party rights and license terms still apply, including to material we quote, translate or adapt.",
       "githubPre": "The public repository is available",
       "githubLink": "on GitHub",
       "githubPost": "."
     },
     "trademark": {
       "title": "Trademark Notice",
-      "body": "The CC0 public domain dedication does not apply to the \"OpenDefender\" name or logo. Those are trademarks and are not included. You are free to use, adapt, and share the content and code, but please don't use the OpenDefender name or logo in a way that suggests your project is officially part of or affiliated with this one."
+      "body": "CC0 excludes the OpenDefender name and logo. Please avoid using these marks in a way that suggests official affiliation or endorsement."
     },
     "noEndorsement": {
       "title": "No Endorsement",
