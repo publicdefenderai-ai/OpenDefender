@@ -132,6 +132,8 @@ it('keeps individual metal predicates separate from the two statutory material c
     expect(r.citation).toBe('Tex. Penal Code §31.22(b); §31.22'+grade);
     expect(r.penalty.startsWith(suffix==='ordinary'?'State jail':'Third-degree')).toBe(true);
     expect(r.references.find(b=>b.section==='1956.001')?.subdivision).toBe('(4)(A)-(B),(7)');
+    expect(r.conduct).toContain('possession (lawful or not), or has a greater right to possession');
+    expect(r.references.find(b=>b.section==='1.07')?.subdivision).toContain('(a)(35)');
     expect(r.conduct).toContain('category (C) alone is insufficient');
     expect(r.conduct).toContain('May 30, 2025');
     expect(r.conduct).toContain('no element occurred before September 1, 2025');
