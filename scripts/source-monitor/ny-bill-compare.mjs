@@ -156,7 +156,7 @@ function senateGroups(html, identity) {
       const group=stack.findLast(x=>x.kind==='text'),memo=stack.some(x=>x.kind==='memo');
       if(memo){if(group)throw Error('Memo nested inside bill text');continue;}
       const expand=stack.findLast(x=>x.id?.startsWith('expand-'));
-      if(group)group.blocks.push({text,semantic:legislativeHtml(m[1]),expand:expand?.id});else loose.push({text,semantic:legislativeHtml(m[1])});
+      if(group)group.blocks.push({text,semantic:legislativeHtml(m[1]),expand:expand?.id});else loose.push({text,html:m[1]});
     }else if(/^<\//.test(tag)){if(!stack.length)throw Error('Unbalanced bill containers');stack.pop();}
     else{
       const id=attribute(tag,'id'),entry={id,kind:id?.startsWith('full-text-')?'text':id?.startsWith('sponsor-memo-')?'memo':null,blocks:[]};
@@ -173,10 +173,12 @@ function senateGroups(html, identity) {
   if(groups.length){if(loose.length)throw Error('Unbound bill text outside containers');return groups;}
   // Small legacy pages may expose pre blocks directly; bind continuations explicitly.
   let active=null,memo=false;
-  for(const block of loose){
-    const {text}=block;
+  for(const {text,html} of loose){
+    // Legacy pages lack sponsor-memo containers. Recognize the memo before
+    // interpreting its visual formatting as legislative additions/deletions.
     if(/^BILL\s+NUMBER\s*:/i.test(text)){memo=true;active=null;continue;}
     const version=header(text,identity);
+    const block={text,semantic:legislativeHtml(html)};
     if(version){active={legacy:true,blocks:[block]};groups.push(active);memo=false;}
     else if(memo)throw Error('Unbound memorandum continuation');
     else{

@@ -1,5 +1,5 @@
 /** Conservative source comparison. None of these outcomes grants freshness or eligibility. */
-import {compareBillPage} from './ny-bill-compare.mjs';
+import {billHtmlText,compareBillPage} from './ny-bill-compare.mjs';
 import {hash} from './ny-tx-inventory.mjs';
 import {fetchDocument} from '../data-review/new-york-readiness/review.mjs';
 import {parseAnchor} from '../data-review/new-york-scope-inventory/review.mjs';
@@ -29,9 +29,20 @@ export function accessBlockedPage(text,contentType=''){
     const parts=text.trim().split(/\r?\n|:\s*/,2);
     return text.length<1000&&denial.test(parts[0].trim())&&/\b(?:request blocked|reference\s*(?:#|id)|ref\s*#|ray id|captcha|challenge)\b/i.test(text.slice(parts[0].length));
   }
-  const headings=[...text.matchAll(/<(title|h1)\b[^>]*>([^]*?)<\/\1\s*>/gi)].map(m=>m[2].replace(/<[^>]*>/g,'').trim());
+  // Match a gateway heading together with independent provider evidence.
+  // A discussion of access restrictions in ordinary legal text is insufficient.
+  const visible=value=>normalize(billHtmlText(value.replace(/<[^>]+>/g,' ')));
+  const headings=[...text.matchAll(/<(title|h1|h2)\b[^>]*>([^]*?)<\/\1\s*>/gi)].map(m=>visible(m[2]));
+  const denied=headings.some(h=>denial.test(h.split(/\s+(?:\||-)\s+/,1)[0]));
+  const error1020=/^error(?:\s+code)?\s*:?\s*1020\b/i;
+  const code=headings.some(h=>h.split(/\s+(?:\||-)\s+/).some(part=>error1020.test(part)));
+  if(!denied&&!code)return false;
+  const body=visible(text.replace(/<!--[^]*?-->|<(script|style)\b[^>]*>[^]*?<\/\1\s*>/gi,''));
+  const cloudflare=/\bcloudflare\b|\bray id\s*:/i.test(body);
   const challenge=/<(?:form|div)\b[^>]*(?:id|class)=["'][^"']*(?:challenge-form|cf-challenge|cf-error-details|g-recaptcha|h-captcha)[^"']*["']|\/cdn-cgi\/challenge-platform\//i.test(text);
-  return headings.some(s=>denial.test(s))&&challenge;
+  const gateway=/\breference\s*#\s*[a-z\d][a-z\d.-]*|\byou (?:do not|don['’]t) have permission to access\b|\brequest (?:was )?blocked\b|\berrors\.edgesuite\.net\b/i.test(body);
+  const access1020=/\berror(?:\s+code)?\s*:?\s*1020\b/i.test(body)&&/\baccess denied\b/i.test(body);
+  return (denied&&(challenge||gateway||cloudflare||access1020))||(code&&(cloudflare||access1020));
 }
 
 export function createTransport({fetcher=fetch, apiKey, wait=ms=>new Promise(r=>setTimeout(r,ms)), onResponse=()=>{}, maxBytes=12_000_000, timeoutMs=20_000}={}) {
@@ -97,7 +108,7 @@ export function navigationEntries(source, html) {
   }
   return {entries};
 }
-export async function observe(source, transport, {apiKey, previous}={}) {
+export async function observe(source, transport, {apiKey, previous, readLegacyBill}={}) {
   try {
     if(source.retainedErrors?.length)return {status:'unavailable',failure:'retained_auxiliary_evidence_invalid',retainedErrors:source.retainedErrors,reviewRequired:true};
     if(source.kind==='tx-stale-dependency') {
@@ -140,7 +151,22 @@ export async function observe(source, transport, {apiKey, previous}={}) {
         result=compareBillPage(source,raw.text);
         result.billContentSha256=result.current.sha256;
         result.retainedComparisonStatus=result.status;
-        const prior=previous?.lastSuccess?.billContentSha256;
+        const last=previous?.lastSuccess;
+        let prior=last?.billContentSha256;
+        if(last?.rawSha256&&!prior){
+          // The old monitor stored raw document hashes. Only compare equivalent
+          // projections. Keep incomplete evidence reviewable even at migration.
+          const old=readLegacyBill?.(last.rawSha256);
+          if(old!==undefined){
+            if(hash(old)!==last.rawSha256)throw new CollectionError('legacy_bill_hash_mismatch');
+            try {
+              prior=compareBillPage(source,old.toString('utf8')).current.sha256;
+              result.billMigration='prior_page_replayed';
+            } catch {
+              result.billMigration='prior_page_unparseable';
+            }
+          } else result.billMigration='prior_page_missing';
+        }
         result.observationStatus=!prior?'no_prior_semantic_observation':prior===result.billContentSha256?'same':'changed';
         if(['bill_evidence_unchanged','bill_baseline_incomplete'].includes(result.status)&&result.observationStatus==='changed')result.status='bill_observed_content_changed';
       } else if(source.kind==='tx-statute') {
@@ -183,8 +209,12 @@ export function nextState(result, previous) {
   if(result.retainedErrors?.length)fields.push(result.retainedErrors);
   const fingerprint=hash(JSON.stringify(fields));
   const failures=result.status==='unavailable'?(previous?.failures??0)+1:0;
+  // The raw-to-semantic transition alone is not a change notification.
+  // Always notify on an actual delta, retained conflict or first-ever observation.
+  const initializingBill=!!previous?.lastSuccess?.rawSha256&&!previous.lastSuccess.billContentSha256&&
+    !!result.billContentSha256&&result.status==='bill_baseline_incomplete'&&result.observationStatus!=='changed';
   return {status:result.status,fingerprint,failures,
-    notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : result.reviewRequired&&previous?.fingerprint!==fingerprint,
+    notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : !initializingBill&&result.reviewRequired&&previous?.fingerprint!==fingerprint,
     lastSuccess:result.status!=='unavailable'&&result.rawSha256?{rawSha256:result.rawSha256,...(result.billContentSha256?{billContentSha256:result.billContentSha256}:{}),...(result.publisherMetadata?{publisherMetadata:result.publisherMetadata}:{}),retrievedAt:result.retrievedAt}:previous?.lastSuccess??null};
 }
 

@@ -28,10 +28,20 @@ export async function collect({directory,state='both',previousFile,limit,prepare
   const saved=new Set(),transport=createTransport({fetcher,apiKey,wait,onResponse:({body,rawSha256})=>{
     if(!saved.has(rawSha256)){fs.writeFileSync(path.join(output,'raw',rawSha256),body,{flag:'wx'});saved.add(rawSha256);}
   }});
+  // A state file may be supplied alone, or with the earlier raw/ directory.
+  // Use only hash-addressed data beside that state. No additional fetch.
+  const readLegacyBill=digest=>{
+    if(!previousFile||!/^[a-f0-9]{64}$/.test(digest))return;
+    const file=path.join(path.dirname(previousFile),'raw',digest);
+    const stat=fs.lstatSync(file,{throwIfNoEntry:false});
+    if(!stat)return;
+    if(!stat.isFile()||stat.size>12_000_000)throw Error('Invalid prior bill artifact');
+    return fs.readFileSync(file);
+  };
   const startedAt=new Date().toISOString(),deadline=Date.now()+deadlineMs,results=[],observations={};
   for(const source of selected) {
     if(Date.now()>=deadline)break;
-    const result=await observe(source,transport,{apiKey,previous:previous.observations[source.id]});
+    const result=await observe(source,transport,{apiKey,readLegacyBill,previous:previous.observations[source.id]});
     const observation=nextState(result,previous.observations[source.id]);observations[source.id]=observation;
     results.push({id:source.id,state:source.state,sourceUrl:source.url,kind:source.kind,artifacts:source.artifacts,
       dependents:source.dependents,...result,notify:observation.notify,consecutiveFailures:observation.failures});

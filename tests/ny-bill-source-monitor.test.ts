@@ -156,3 +156,68 @@ it.each(['Attention Required! | Cloudflare','Access Denied | Publisher','403 For
  const r=await observe(source(),transport(`<html><title>${title}</title><body>Request blocked.</body></html>`));
  expect(r.status).toBe('unavailable');expect(r.failure).toBe('acquisition_or_identity_validation_failed');
 });
+
+describe('upgrade from raw document observations',()=>{
+ const legacy=(html:string)=>{
+  const rawSha256=hash(html),status='document_bytes_changed';
+  return {status,failures:0,fingerprint:hash(JSON.stringify([status,null,null,null,null,rawSha256,null])),
+    lastSuccess:{rawSha256,retrievedAt:'2026-12-01T00:00:00Z'}};
+ };
+ it('ignores an unclosed underline in a legacy sponsor memo but rejects it in the legislative text',()=>{
+  const memo=page().replace('Memorandum.','<u>Memorandum.');
+  expect(extractBillPage(memo,url)).toEqual(extractBillPage(page(),url));
+  expect(()=>extractBillPage(page().replace('An act:', '<u>An act:'),url)).toThrow('Unclosed legislative markup');
+ });
+ it.each([
+  '<html><title>Access Denied</title><h1>Access Denied</h1>You don&#39;t have permission to access this page on this server.<p>Reference #18.123abc.456</p></html>',
+  '<html><title>Access denied | example.gov used Cloudflare to restrict access</title><h1>Error <span>1020</span></h1><p>Cloudflare Ray ID: 12345</p></html>',
+  '<html><title>Access Denied</title><body>Reference&#32;#18.abcdef.1234</body></html>',
+  '<html><title>Error 1020: Access denied</title><body>Restricted by the site owner.</body></html>',
+  '<html><title>Access Denied</title><body>Reference #1234</body></html>',
+  '<html><title>Access denied | Error 1020</title><h2>Access denied</h2>Cloudflare</html>',
+  '<html><title>Attention Required! | Cloudflare</title><h1>Sorry, you have been blocked</h1><div class="cf-error-details"></div></html>'
+ ])('does not save a successful-status denial as raw evidence %#',async html=>{
+   const previous=legacy('previous court page');
+   const result=await observe({id:'raw',kind:'document',url:'https://www.nycourts.gov/decision',rawHashes:[]},transport(html),{previous});
+   expect(result).toMatchObject({status:'unavailable',failure:'empty_or_access_blocked'});
+   expect(nextState(result,previous).lastSuccess).toEqual(previous.lastSuccess);
+ });
+ it('distinguishes a legacy raw-only upgrade from a new bill and a real retained change',async()=>{
+  const previous=legacy(page()),s=source({billBaselines:[]});
+  const body=page(bill,signing,'new-noise');
+  const r=await observe(s,transport(body),{previous});
+  expect(r.status).toBe('bill_baseline_incomplete');expect(r.reviewRequired).toBe(true);
+  expect(r.billMigration).toBe('prior_page_missing');
+  const corrupt=await observe(s,transport(body),{previous,readLegacyBill:()=>Buffer.from('wrong page')});
+  expect(corrupt).toMatchObject({status:'unavailable',failure:'legacy_bill_hash_mismatch'});
+  expect(nextState(corrupt,previous).lastSuccess).toEqual(previous.lastSuccess);
+  const seeded=nextState(r,previous);
+  expect(seeded.notify).toBe(false);
+  expect(seeded.lastSuccess.billContentSha256).toBe(r.current.sha256);
+  expect(nextState(await observe(s,transport(body))).notify).toBe(true);
+  const changed=page(bill.replace('not guilty','guilty'));
+  expect(nextState(await observe(s,transport(changed),{previous:seeded}),seeded).notify).toBe(true);
+  for(const html of [changed,page(bill,signing.replace('259','260')),page().replace('not guilty','<u>not guilty</u>')]){
+    expect(nextState(await observe(source(),transport(html),{previous}),previous).notify).toBe(true);
+  }
+ });
+ it('uses a verified old response to catch a real change during migration even without retained text',async()=>{
+  const base=fs.mkdtempSync(path.join(os.tmpdir(),'bill-upgrade-'));
+  try {
+    const s=source({billBaselines:[],artifacts:[],dependents:[]}),previous=legacy(page());
+    const state={schemaVersion:1,scope:'NY',inventorySha256:hash('old'),sourceIds:[s.id],observations:{[s.id]:previous}};
+    const previousFile=path.join(base,'state.json');
+    fs.writeFileSync(previousFile,JSON.stringify({...state,stateSha256:hash(JSON.stringify(state))}));
+    fs.mkdirSync(path.join(base,'raw'));
+    fs.writeFileSync(path.join(base,'raw',previous.lastSuccess.rawSha256),page());
+    for(const [index,html] of [page(bill,signing,'other token'),page(bill+' New clause.')].entries()){
+      const report=await collect({state:'NY',directory:path.join(base,String(index)),previousFile,
+        prepared:{scope:'NY',sources:[s],inventorySha256:hash('new'),limitations:[]},apiKey:undefined,
+        fetcher:async()=>new Response(html,{headers:{'content-type':'text/html'}}),wait:async()=>{}});
+      expect(report.results[0].observationStatus).toBe(index?'changed':'same');
+      expect(report.counts.notifications).toBe(index);
+      expect(report.counts.reviewRequired).toBe(1);
+    }
+  } finally {fs.rmSync(base,{recursive:true,force:true});}
+ });
+});

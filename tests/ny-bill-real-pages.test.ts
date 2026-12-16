@@ -31,6 +31,14 @@ describe('retained official Senate and Assembly page corpus',()=>{
   expect(result.status).toBe(record.expectedStatus);
   expect(result.current.signingRows.length).toBeGreaterThan(0);
  });
+ it.each(manifest.map((record,index)=>({record,index})))('upgrades raw observations without masking retained differences: $record.url',async({record,index})=>{
+  const old=bytes(index),digest=hash(old);
+  const previous={status:'document_bytes_changed',failures:0,lastSuccess:{rawSha256:digest,retrievedAt:'2026-12-01T00:00:00Z'},
+    fingerprint:hash(JSON.stringify(['document_bytes_changed',null,null,null,null,digest,null]))};
+  const response=await observe(source(index),transport(html(index)+'<!-- different request token -->'),{previous,readLegacyBill:()=>old});
+  expect(response).toMatchObject({status:record.expectedStatus,billMigration:'prior_page_replayed',observationStatus:'same'});
+  expect(nextState(response,previous).notify).toBe(record.expectedStatus==='bill_text_changed');
+ });
  it('preserves the omitted A6772A footer as an explicit retained-text difference, not new law',()=>{
   const r=compareBillPage(source(18),html(18));expect(r.status).toBe('bill_text_changed');
   const c=r.comparisons[0];expect(c.after).toContain('EXPLANATION--Matter');
