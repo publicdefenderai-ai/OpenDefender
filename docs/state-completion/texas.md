@@ -4,6 +4,8 @@ Snapshot: December 7, 2026. Merged base `b02486a9e2c7009922b43933267638a326233d6
 
 See the [coordinated plan and forecast](../state-completion-ledger.md). [Detailed evidence/accounting](texas.json) includes all family IDs, the 79 legacy holds, 15 baseline identities and official chapter/section discovery results.
 
+The Chapter 31 census now reflects the 1,456-record local manifest, including §§31.05 and 31.12–31.14. Fourteen of 23 sections have primary bindings. The statewide snapshot below remains dated.
+
 ## Accounting
 
 - Merged base: 1,089 configured identities, 1,010 offline-eligible identities and 79 exact-reselection holds.

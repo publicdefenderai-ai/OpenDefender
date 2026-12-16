@@ -37,7 +37,7 @@ it('preserves all 1174 prior records and independently asserts the expanded cata
  expect(expanded.catalogRecords.slice(1174,1183).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
  const seed=buildTexasSourceDatabaseSeed(manifest);
  expect(manifest.catalogRecords).toHaveLength(1456);expect(seed.selectableChargeIds).toHaveLength(1366);
- expect(seed.sources).toHaveLength(558);expect(seed.links).toHaveLength(18579);expect(seed.snapshots).toHaveLength(18579);
+ expect(seed.sources).toHaveLength(558);expect(seed.links).toHaveLength(18585);expect(seed.snapshots).toHaveLength(18585);
  expect(manifest.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('requires exact saved identities, preserves both custody-hearing branches and marks language fallback honestly',()=>{

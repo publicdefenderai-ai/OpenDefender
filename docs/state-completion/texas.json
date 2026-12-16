@@ -3002,10 +3002,17 @@
       "primaryOffenseSections": [
         "31.03",
         "31.04",
+        "31.05",
         "31.07",
         "31.11",
+        "31.12",
+        "31.13",
+        "31.14",
         "31.15",
         "31.16",
+        "31.17",
+        "31.18",
+        "31.19",
         "31.20"
       ],
       "dependencyOnlySections": [
@@ -3017,35 +3024,22 @@
       "noPrimaryOffenseBinding": [
         "31.01",
         "31.02",
-        "31.05",
         "31.06",
         "31.08",
         "31.09",
         "31.10",
-        "31.12",
-        "31.13",
-        "31.14",
-        "31.17",
-        "31.18",
-        "31.19",
         "31.21",
         "31.22",
         "31.23"
       ],
       "unmappedOffenseTextCandidates": [
-        "31.05",
-        "31.12",
-        "31.13",
-        "31.14",
-        "31.17",
-        "31.18",
-        "31.19",
         "31.21",
         "31.22",
         "31.23"
       ],
       "stage": "partly_bound",
-      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings."
+      "note": "Presence of one primary binding is not completion of all subdivisions; candidates are textual triage, not validated offenses or enforceability findings.",
+      "bindingScope": "Chapter 31 refreshed against the 1,456-record local manifest. Statewide counts above retain their dated snapshot."
     },
     {
       "chapter": "CHAPTER 32. FRAUD",
