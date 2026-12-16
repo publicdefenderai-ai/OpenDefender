@@ -14,7 +14,7 @@ const artifactSpecs=[
  ['new-york-mischief-history','candidate-profile.json',['A614.json']],
  ['new-york-mischief-trespass-instructions','candidate-instructions.json',['instruction-excerpts.json','enclosure-court.mjs','enclosure-court.json','enclosure-court.pdf','check-enclosure.py']],
  ['new-york-property-remaining-instructions','candidate-instructions.json',['railroad-court.mjs','railroad-court.json','railroad-court.pdf','railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']],
- ['new-york-school-camp-instructions','candidate-instructions.json',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
+ ['new-york-school-camp-instructions','candidate-instructions.json',['instruction-excerpts.json','camp-offense.mjs','camp-offense.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
 ];
 async function replayArtifacts(){
  const artifacts=[];const packets={};
