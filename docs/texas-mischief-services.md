@@ -10,7 +10,7 @@ The [39 choices](../shared/texas-mischief-services.json) pair one conduct provis
 | (b)(4)(D)(ii) | Public communications or public gas diversion, loss below $30,000 | 6 |
 | (b)(5)(D)(i) and (ii) | Impairment or interruption of property used for public power supply, or diversion of that supply, loss below $150,000 | 6 |
 
-The (a)(2) consequence remains separate from the grading condition. Section 28.03(c) and the permissive jury rule in §2.05(a) travel together on the eight applicable tampering choices only. Water grades omit §28.06. The service definition in (d) is separate from dam and flood control property. The choices do not pick a controlling grade when multiple conditions overlap.
+The (a)(2) consequence remains separate from the grading condition. Section 28.03(c) and the permissive jury rule in §2.05(a) travel together on the eight applicable tampering choices only. Water tampering retains §28.06 for the offense element. The water condition alone does not settle a competing dollar grade. Each choice excludes the overriding grades in §28.03(f), (h), (i), (j) and (l). The service definition in (d) is separate from dam and flood control property. The choices do not pick a controlling grade when multiple conditions overlap.
 
 ## Changes to §28.03 since the 2015 thresholds
 
@@ -22,7 +22,7 @@ The [earlier packet](../scripts/data-review/output/texas-mischief-special-enactm
 | H.B. 1257 §1 | September 1, 2017 | Added flood control property and dams in (b)(4)(D)(i). |
 | H.B. 2817 §2 | September 1, 2017 | Livestock death under (b)(5)(B) and the (k) exception. |
 | S.B. 516 §§1, 2 | September 1, 2021 | ATM access under (b)(5)(C) and definition in (g). |
-| S.B. 705 §36 | September 1, 2021 | Livestock disease under (i). |
+| S.B. 705 §36 | September 1, 2021 | Livestock disease under (i). Date from the §28.03 history, outside the retained bill excerpt. |
 | S.B. 224 §2.01 | May 29, 2023 | Converter removal or attempted removal under (b)(4)(E). |
 | H.B. 1833 §1 | September 1, 2023 | Moved public power out of (b)(4)(D) to (b)(5)(D). Public gas remains in (b)(4)(D). |
 | S.B. 1646 §§1.01, 1.02, 3.03, 3.04 | May 30, 2025 | Added (g)(10) and (l). The Penal Code changes apply to offenses from September 1, 2025. |
@@ -33,7 +33,7 @@ H.B. 1833's printed (b) does not include S.B. 224's converter addition. [Governm
 
 ## Offline checks
 
-The [21 comparisons](../scripts/data-review/output/texas-mischief-services-comparison.json) reuse existing sources. The seed appends 593 bindings after 1,509 unchanged records for 1,548 records, 1,458 locally selectable choices, 90 holds, 573 sources and 20,172 links. Production eligibility is untested.
+The [21 comparisons](../scripts/data-review/output/texas-mischief-services-comparison.json) reuse existing sources. The seed appends 595 bindings after 1,509 unchanged records for 1,548 records, 1,458 locally selectable choices, 90 holds, 573 sources and 20,174 links. Production eligibility is untested.
 
 ```sh
 node --import tsx scripts/data-review/texas-verification/replay-assault-intoxication.ts mischief-services

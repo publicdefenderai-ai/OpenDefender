@@ -16,8 +16,8 @@ const read=(name:string)=>JSON.parse(readFileSync('scripts/data-review/output/'+
 const manifest=loadTexasAuthorityManifest();
 const docs=evidence as Record<string,(typeof evidence)['PE:28.03']>;
 
-it('replays all 593 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
-  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(593);
+it('replays all 595 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
+  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(595);
   const bound=new Set<string>();
   for(const row of rows){
     const charge=getChargeById(row.id)!;
@@ -49,8 +49,8 @@ it('preserves all 1509 prior manifest records, ninety holds and exact seed total
   expect(manifest.catalogRecords).toHaveLength(1548);
   expect(seed.selectableChargeIds).toHaveLength(1458);
   expect(seed.sources).toHaveLength(573);
-  expect(seed.snapshots).toHaveLength(20172);
-  expect(seed.links).toHaveLength(20172);
+  expect(seed.snapshots).toHaveLength(20174);
+  expect(seed.links).toHaveLength(20174);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 
@@ -107,13 +107,16 @@ it('keeps thirteen grades and service applications distinct for all three conduc
       expect(r.citation).toBe('Tex. Penal Code §'+r.code+'; §28.03'+grade);
       expect(r.penalty.startsWith(penalty)).toBe(true);
       expect(r.conduct).toContain(threshold);
+      expect(r.conduct).toContain('does not apply when §28.03(f), (h), (i), (j) or (l) governs');
+      expect(r.references[1].subdivision).toContain('(f), (h), (i), (j), (l)');
+      if(slug.startsWith('water'))expect(r.conduct).toContain('does not resolve a competing dollar or special grade');
       const refs=r.references.map(v=>v.section);
       const meter=kind==='tamper' && /^(water|communications|gas|power)-/.test(slug);
       expect(refs.includes('2.05')).toBe(meter);
       expect(r.conduct.includes('may but need not')).toBe(meter);
       expect(r.references[1].subdivision?.includes('(c)(1)-(3)')).toBe(meter);
-      expect(refs.includes('28.06')).toBe(!slug.startsWith('water'));
-      expect(r.conduct.includes('§28.06')).toBe(!slug.startsWith('water'));
+      expect(refs.includes('28.06')).toBe(!slug.startsWith('water') || kind==='tamper');
+      expect(r.conduct.includes('§28.06')).toBe(!slug.startsWith('water') || kind==='tamper');
       expect(r.conduct.includes('§28.03(d)')).toBe(!/^(flood|dam|inconvenience)/.test(slug));
       expect(r.penalty.includes('September 1, 2023')).toBe(/^(gas|power)-/.test(slug));
       expect(r.penalty.includes('September 1, 2017')).toBe(/^(flood|dam)-/.test(slug));
@@ -123,7 +126,7 @@ it('keeps thirteen grades and service applications distinct for all three conduc
   }
 });
 
-it('pins the six intervening acts alongside the four special-property acts and checks applicability dates',()=>{
+it('checks seven service-packet bills against section history and four special-property acts with one shared bill',()=>{
   const acts=read('texas-mischief-services-enactments.json').documents;
   const prior=read('texas-mischief-special-enactments.json').documents;
   expect(acts.map((a:any)=>a.id)).toEqual(['HB01396F','HB01257F','HB02817F','SB00705F','HB01833F','SB00766F','SB01333F']);

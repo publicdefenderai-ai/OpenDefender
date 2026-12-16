@@ -805160,7 +805160,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(1)(B), (b), (f), (h), (b)(3)(A)-(B), (e)",
+          "subdivision": "(b)(1)(B), (b), (f), (h), (i), (j), (l), (b)(3)(A)-(B), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-inconvenience-damage",
             "catalogLabel": "Criminal mischief: substantial inconvenience to others, damage or destruction",
@@ -805612,7 +805612,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(1)(B), (b), (f), (h), (b)(3)(A)-(B), (e)",
+          "subdivision": "(b)(1)(B), (b), (f), (h), (i), (j), (l), (b)(3)(A)-(B), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-inconvenience-tamper",
             "catalogLabel": "Criminal mischief: substantial inconvenience to others, tampering",
@@ -806064,7 +806064,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(1)(B), (b), (f), (h), (b)(3)(A)-(B), (e)",
+          "subdivision": "(b)(1)(B), (b), (f), (h), (i), (j), (l), (b)(3)(A)-(B), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-inconvenience-mark",
             "catalogLabel": "Criminal mischief: substantial inconvenience to others, markings",
@@ -806516,7 +806516,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(3)(B), (b), (f), (h), (d)",
+          "subdivision": "(b)(3)(B), (b), (f), (h), (i), (j), (l), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-water-interrupt-damage",
             "catalogLabel": "Criminal mischief: public water supply impairment or interruption, damage or destruction",
@@ -806928,7 +806928,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(3)(B), (b), (f), (h), (d), (c)(1)-(3)",
+          "subdivision": "(b)(3)(B), (b), (f), (h), (i), (j), (l), (d), (c)(1)-(3)",
           "metadata": {
             "chargeId": "tx-pc-28-03-water-interrupt-tamper",
             "catalogLabel": "Criminal mischief: public water supply impairment or interruption, tampering",
@@ -807111,6 +807111,46 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "049eba8c3f41c382c87c1f52ef99e4651ba06ed1c3de143641149b5368648b69",
+            "manifestImportedAt": "2026-12-10T22:34:17.799Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:28.06",
+          "lawId": "PE",
+          "section": "28.06",
+          "citation": "Tex. Penal Code § 28.06",
+          "officialTitle": "AMOUNT OF PECUNIARY LOSS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.28.htm#28.06",
+          "contentRef": "34f97003b35db42bee27bdab48dc7582c868448b1e335a862ad71dc9b41adedb",
+          "contentHash": "3dc22db58b5d5cccb9dccbc78136eecf30e3bb92825c00925a1489014f2e64a3",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-17T06:17:02.871Z",
+          "effectiveDateStart": "September 1, 2015",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)-(e)",
+          "metadata": {
+            "chargeId": "tx-pc-28-03-water-interrupt-tamper",
+            "catalogLabel": "Criminal mischief: public water supply impairment or interruption, tampering",
+            "catalogCode": "28.03(a)(2)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2015"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "b8dc575e06c6449ebb189af196faa9b23029e23c3558b5d2e6f62dfc3cd19f6f",
             "manifestImportedAt": "2026-12-10T22:34:17.799Z"
           }
         },
@@ -807380,7 +807420,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(3)(B), (b), (f), (h), (d)",
+          "subdivision": "(b)(3)(B), (b), (f), (h), (i), (j), (l), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-water-interrupt-mark",
             "catalogLabel": "Criminal mischief: public water supply impairment or interruption, markings",
@@ -807792,7 +807832,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(3)(B), (b), (f), (h), (d)",
+          "subdivision": "(b)(3)(B), (b), (f), (h), (i), (j), (l), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-water-divert-damage",
             "catalogLabel": "Criminal mischief: public water supply diversion, damage or destruction",
@@ -808204,7 +808244,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(3)(B), (b), (f), (h), (d), (c)(1)-(3)",
+          "subdivision": "(b)(3)(B), (b), (f), (h), (i), (j), (l), (d), (c)(1)-(3)",
           "metadata": {
             "chargeId": "tx-pc-28-03-water-divert-tamper",
             "catalogLabel": "Criminal mischief: public water supply diversion, tampering",
@@ -808387,6 +808427,46 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "049eba8c3f41c382c87c1f52ef99e4651ba06ed1c3de143641149b5368648b69",
+            "manifestImportedAt": "2026-12-10T22:34:17.799Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:28.06",
+          "lawId": "PE",
+          "section": "28.06",
+          "citation": "Tex. Penal Code § 28.06",
+          "officialTitle": "AMOUNT OF PECUNIARY LOSS.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.28.htm#28.06",
+          "contentRef": "34f97003b35db42bee27bdab48dc7582c868448b1e335a862ad71dc9b41adedb",
+          "contentHash": "3dc22db58b5d5cccb9dccbc78136eecf30e3bb92825c00925a1489014f2e64a3",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-17T06:17:02.871Z",
+          "effectiveDateStart": "September 1, 2015",
+          "effectiveDateEnd": null,
+          "supportRole": "grading",
+          "subdivision": "(a)-(e)",
+          "metadata": {
+            "chargeId": "tx-pc-28-03-water-divert-tamper",
+            "catalogLabel": "Criminal mischief: public water supply diversion, tampering",
+            "catalogCode": "28.03(a)(2)",
+            "catalogClassification": "misdemeanor",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2015"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "b8dc575e06c6449ebb189af196faa9b23029e23c3558b5d2e6f62dfc3cd19f6f",
             "manifestImportedAt": "2026-12-10T22:34:17.799Z"
           }
         },
@@ -808656,7 +808736,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(3)(B), (b), (f), (h), (d)",
+          "subdivision": "(b)(3)(B), (b), (f), (h), (i), (j), (l), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-water-divert-mark",
             "catalogLabel": "Criminal mischief: public water supply diversion, markings",
@@ -809068,7 +809148,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-flood-interrupt-damage",
             "catalogLabel": "Criminal mischief: property used for flood control purposes impairment or interruption, damage or destruction",
@@ -809760,7 +809840,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-flood-interrupt-tamper",
             "catalogLabel": "Criminal mischief: property used for flood control purposes impairment or interruption, tampering",
@@ -810452,7 +810532,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-flood-interrupt-mark",
             "catalogLabel": "Criminal mischief: property used for flood control purposes impairment or interruption, markings",
@@ -811144,7 +811224,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-dam-interrupt-damage",
             "catalogLabel": "Criminal mischief: a dam impairment or interruption, damage or destruction",
@@ -811836,7 +811916,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-dam-interrupt-tamper",
             "catalogLabel": "Criminal mischief: a dam impairment or interruption, tampering",
@@ -812528,7 +812608,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e)",
           "metadata": {
             "chargeId": "tx-pc-28-03-dam-interrupt-mark",
             "catalogLabel": "Criminal mischief: a dam impairment or interruption, markings",
@@ -813220,7 +813300,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-communications-interrupt-damage",
             "catalogLabel": "Criminal mischief: public communications impairment or interruption, damage or destruction",
@@ -813912,7 +813992,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d), (c)(1)-(3)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d), (c)(1)-(3)",
           "metadata": {
             "chargeId": "tx-pc-28-03-communications-interrupt-tamper",
             "catalogLabel": "Criminal mischief: public communications impairment or interruption, tampering",
@@ -814644,7 +814724,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-communications-interrupt-mark",
             "catalogLabel": "Criminal mischief: public communications impairment or interruption, markings",
@@ -815336,7 +815416,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-communications-divert-damage",
             "catalogLabel": "Criminal mischief: public communications diversion, damage or destruction",
@@ -816028,7 +816108,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (e), (d), (c)(1)-(3)",
+          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d), (c)(1)-(3)",
           "metadata": {
             "chargeId": "tx-pc-28-03-communications-divert-tamper",
             "catalogLabel": "Criminal mischief: public communications diversion, tampering",
@@ -816760,7 +816840,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-communications-divert-mark",
             "catalogLabel": "Criminal mischief: public communications diversion, markings",
@@ -817452,7 +817532,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-transport-interrupt-damage",
             "catalogLabel": "Criminal mischief: public transportation impairment or interruption, damage or destruction",
@@ -818144,7 +818224,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-transport-interrupt-tamper",
             "catalogLabel": "Criminal mischief: public transportation impairment or interruption, tampering",
@@ -818836,7 +818916,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-transport-interrupt-mark",
             "catalogLabel": "Criminal mischief: public transportation impairment or interruption, markings",
@@ -819528,7 +819608,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-gas-interrupt-damage",
             "catalogLabel": "Criminal mischief: public gas supply impairment or interruption, damage or destruction",
@@ -820220,7 +820300,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d), (c)(1)-(3)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d), (c)(1)-(3)",
           "metadata": {
             "chargeId": "tx-pc-28-03-gas-interrupt-tamper",
             "catalogLabel": "Criminal mischief: public gas supply impairment or interruption, tampering",
@@ -820952,7 +821032,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-gas-interrupt-mark",
             "catalogLabel": "Criminal mischief: public gas supply impairment or interruption, markings",
@@ -821644,7 +821724,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-gas-divert-damage",
             "catalogLabel": "Criminal mischief: public gas supply diversion, damage or destruction",
@@ -822336,7 +822416,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (e), (d), (c)(1)-(3)",
+          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d), (c)(1)-(3)",
           "metadata": {
             "chargeId": "tx-pc-28-03-gas-divert-tamper",
             "catalogLabel": "Criminal mischief: public gas supply diversion, tampering",
@@ -823068,7 +823148,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-gas-divert-mark",
             "catalogLabel": "Criminal mischief: public gas supply diversion, markings",
@@ -823760,7 +823840,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-other-interrupt-damage",
             "catalogLabel": "Criminal mischief: other public service impairment or interruption, damage or destruction",
@@ -824452,7 +824532,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-other-interrupt-tamper",
             "catalogLabel": "Criminal mischief: other public service impairment or interruption, tampering",
@@ -825144,7 +825224,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(4)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-other-interrupt-mark",
             "catalogLabel": "Criminal mischief: other public service impairment or interruption, markings",
@@ -825836,7 +825916,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(5)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(5)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-power-interrupt-damage",
             "catalogLabel": "Criminal mischief: property used for public power supply impairment or interruption, damage or destruction",
@@ -826408,7 +826488,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(5)(D)(i), (b), (f), (h), (e), (d), (c)(1)-(3)",
+          "subdivision": "(b)(5)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d), (c)(1)-(3)",
           "metadata": {
             "chargeId": "tx-pc-28-03-power-interrupt-tamper",
             "catalogLabel": "Criminal mischief: property used for public power supply impairment or interruption, tampering",
@@ -827020,7 +827100,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(5)(D)(i), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(5)(D)(i), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-power-interrupt-mark",
             "catalogLabel": "Criminal mischief: property used for public power supply impairment or interruption, markings",
@@ -827592,7 +827672,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(5)(D)(ii), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(5)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-power-divert-damage",
             "catalogLabel": "Criminal mischief: public power supply diversion, damage or destruction",
@@ -828164,7 +828244,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(5)(D)(ii), (b), (f), (h), (e), (d), (c)(1)-(3)",
+          "subdivision": "(b)(5)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d), (c)(1)-(3)",
           "metadata": {
             "chargeId": "tx-pc-28-03-power-divert-tamper",
             "catalogLabel": "Criminal mischief: public power supply diversion, tampering",
@@ -828776,7 +828856,7 @@
           "effectiveDateStart": "September 1, 2025",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(b)(5)(D)(ii), (b), (f), (h), (e), (d)",
+          "subdivision": "(b)(5)(D)(ii), (b), (f), (h), (i), (j), (l), (e), (d)",
           "metadata": {
             "chargeId": "tx-pc-28-03-power-divert-mark",
             "catalogLabel": "Criminal mischief: public power supply diversion, markings",
