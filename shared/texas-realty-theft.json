@@ -1,0 +1,2090 @@
+[
+  {
+    "id": "tx-pc-31-23-property-1-ordinary",
+    "name": "Real property theft: transfer, appraisal roll under $300,000, no increase",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(1)",
+    "citation": "Tex. Penal Code §31.23(b)(1); §31.23(c)(1)",
+    "conduct": "The person allegedly brought about or tried to bring about a transfer or purported transfer to any actual or intended recipient without the property or interest owner’s effective consent and with intent to deprive that owner of it. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The trial showing concerns the real property’s market value on the local appraisal district roll for the offense tax year, under $300,000. No §31.23(e) finding applies to this choice. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can bring the first-degree range of life or five to 99 years. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(1) generally covers the value of the real property or interest. That part is barred if, before entry, the defendant is the listed owner, executes a conveyance back to the owner, files it for recording and gives the court a certified copy of the recorded instrument. Title-company or insurer payments to the owner (the person owed restitution) for a claim based on this conduct reduce that part. Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(c)(1), (a)(1)-(4), (e), (f), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-property-1-elderly",
+    "name": "Real property theft: transfer, appraisal roll under $300,000, owner 65 or older",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(1)",
+    "citation": "Tex. Penal Code §31.23(b)(1); §31.23(c)(1); §31.23(e)(1)(A)",
+    "conduct": "The person allegedly brought about or tried to bring about a transfer or purported transfer to any actual or intended recipient without the property or interest owner’s effective consent and with intent to deprive that owner of it. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The trial showing concerns the real property’s market value on the local appraisal district roll for the offense tax year, under $300,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit was at least 65. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(1) generally covers the value of the real property or interest. That part is barred if, before entry, the defendant is the listed owner, executes a conveyance back to the owner, files it for recording and gives the court a certified copy of the recorded instrument. Title-company or insurer payments to the owner (the person owed restitution) for a claim based on this conduct reduce that part. Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(c)(1), (e)(1)(A), (a)(1)-(4), (e), (f), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-property-1-disabled",
+    "name": "Real property theft: transfer, appraisal roll under $300,000, disabled owner",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(1)",
+    "citation": "Tex. Penal Code §31.23(b)(1); §31.23(c)(1); §31.23(e)(1)(B)",
+    "conduct": "The person allegedly brought about or tried to bring about a transfer or purported transfer to any actual or intended recipient without the property or interest owner’s effective consent and with intent to deprive that owner of it. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The trial showing concerns the real property’s market value on the local appraisal district roll for the offense tax year, under $300,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit met §22.04(c)(3). It covers six statutorily defined conditions or substantial inability due to age, disease, defect or injury to protect oneself from harm or provide oneself food, shelter or medical care. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(1) generally covers the value of the real property or interest. That part is barred if, before entry, the defendant is the listed owner, executes a conveyance back to the owner, files it for recording and gives the court a certified copy of the recorded instrument. Title-company or insurer payments to the owner (the person owed restitution) for a claim based on this conduct reduce that part. Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(c)(1), (e)(1)(B), (a)(1)-(4), (e), (f), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": "(1-a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": "(7-a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": "(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": "(14)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-property-1-nonprofit",
+    "name": "Real property theft: transfer, appraisal roll under $300,000, nonprofit owner",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(1)",
+    "citation": "Tex. Penal Code §31.23(b)(1); §31.23(c)(1); §31.23(e)(1)(C)",
+    "conduct": "The person allegedly brought about or tried to bring about a transfer or purported transfer to any actual or intended recipient without the property or interest owner’s effective consent and with intent to deprive that owner of it. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The trial showing concerns the real property’s market value on the local appraisal district roll for the offense tax year, under $300,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit was a nonprofit organization. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(1) generally covers the value of the real property or interest. That part is barred if, before entry, the defendant is the listed owner, executes a conveyance back to the owner, files it for recording and gives the court a certified copy of the recorded instrument. Title-company or insurer payments to the owner (the person owed restitution) for a claim based on this conduct reduce that part. Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(c)(1), (e)(1)(C), (a)(1)-(4), (e), (f), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-property-1-homestead",
+    "name": "Real property theft: transfer, appraisal roll under $300,000, homestead exemption",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(1)",
+    "citation": "Tex. Penal Code §31.23(b)(1); §31.23(c)(1); §31.23(e)(2)",
+    "conduct": "The person allegedly brought about or tried to bring about a transfer or purported transfer to any actual or intended recipient without the property or interest owner’s effective consent and with intent to deprive that owner of it. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The trial showing concerns the real property’s market value on the local appraisal district roll for the offense tax year, under $300,000. The increase requires a trial showing of the following circumstance at the time of the offense. The property had a Tax Code Chapter 11, Subchapter B exemption as an individual’s residence homestead within §11.13(j). Residence alone is insufficient. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(1) generally covers the value of the real property or interest. That part is barred if, before entry, the defendant is the listed owner, executes a conveyance back to the owner, files it for recording and gives the court a certified copy of the recorded instrument. Title-company or insurer payments to the owner (the person owed restitution) for a claim based on this conduct reduce that part. Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(c)(1), (e)(2), (a)(1)-(4), (e), (f), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-property-2-ordinary",
+    "name": "Real property theft: transfer, appraisal roll $300,000 or more, no increase",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(1)",
+    "citation": "Tex. Penal Code §31.23(b)(1); §31.23(c)(2)",
+    "conduct": "The person allegedly brought about or tried to bring about a transfer or purported transfer to any actual or intended recipient without the property or interest owner’s effective consent and with intent to deprive that owner of it. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The trial showing concerns the real property’s market value on the local appraisal district roll for the offense tax year, $300,000 or more. No §31.23(e) finding applies to this choice. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(1) generally covers the value of the real property or interest. That part is barred if, before entry, the defendant is the listed owner, executes a conveyance back to the owner, files it for recording and gives the court a certified copy of the recorded instrument. Title-company or insurer payments to the owner (the person owed restitution) for a claim based on this conduct reduce that part. Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(c)(2), (a)(1)-(4), (e), (f), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-1-ordinary",
+    "name": "Real property theft: benefit received under $30,000, no increase",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(1)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be under $30,000. No §31.23(e) finding applies to this choice. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can bring the second-degree range of two to twenty years. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(1), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-1-elderly",
+    "name": "Real property theft: benefit received under $30,000, owner 65 or older",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(1); §31.23(e)(1)(A)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be under $30,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit was at least 65. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can bring the first-degree range of life or five to 99 years. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(1), (e)(1)(A), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-1-disabled",
+    "name": "Real property theft: benefit received under $30,000, disabled owner",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(1); §31.23(e)(1)(B)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be under $30,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit met §22.04(c)(3). It covers six statutorily defined conditions or substantial inability due to age, disease, defect or injury to protect oneself from harm or provide oneself food, shelter or medical care. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can bring the first-degree range of life or five to 99 years. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(1), (e)(1)(B), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": "(1-a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": "(7-a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": "(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": "(14)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-1-nonprofit",
+    "name": "Real property theft: benefit received under $30,000, nonprofit owner",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(1); §31.23(e)(1)(C)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be under $30,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit was a nonprofit organization. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can bring the first-degree range of life or five to 99 years. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(1), (e)(1)(C), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-1-homestead",
+    "name": "Real property theft: benefit received under $30,000, homestead exemption",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(1); §31.23(e)(2)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be under $30,000. The increase requires a trial showing of the following circumstance at the time of the offense. The property had a Tax Code Chapter 11, Subchapter B exemption as an individual’s residence homestead within §11.13(j). Residence alone is insufficient. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can bring the first-degree range of life or five to 99 years. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(1), (e)(2), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-2-ordinary",
+    "name": "Real property theft: benefit received $30,000 to under $150,000, no increase",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(2)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be $30,000 to under $150,000. No §31.23(e) finding applies to this choice. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "Second-degree felony: two to twenty years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can bring the first-degree range of life or five to 99 years. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(2), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(b),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-2-elderly",
+    "name": "Real property theft: benefit received $30,000 to under $150,000, owner 65 or older",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(2); §31.23(e)(1)(A)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be $30,000 to under $150,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit was at least 65. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(2), (e)(1)(A), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-2-disabled",
+    "name": "Real property theft: benefit received $30,000 to under $150,000, disabled owner",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(2); §31.23(e)(1)(B)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be $30,000 to under $150,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit met §22.04(c)(3). It covers six statutorily defined conditions or substantial inability due to age, disease, defect or injury to protect oneself from harm or provide oneself food, shelter or medical care. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(2), (e)(1)(B), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "IN",
+        "section": "1355.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HR",
+        "section": "112.042",
+        "subdivision": "(1-a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "591.003",
+        "subdivision": "(7-a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "FA",
+        "section": "261.001",
+        "subdivision": "(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "92.001",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "571.003",
+        "subdivision": "(14)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-2-nonprofit",
+    "name": "Real property theft: benefit received $30,000 to under $150,000, nonprofit owner",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(2); §31.23(e)(1)(C)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be $30,000 to under $150,000. The increase requires a trial showing of the following circumstance at the time of the offense. The owner of the property, interest or benefit was a nonprofit organization. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(2), (e)(1)(C), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-2-homestead",
+    "name": "Real property theft: benefit received $30,000 to under $150,000, homestead exemption",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(2); §31.23(e)(2)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be $30,000 to under $150,000. The increase requires a trial showing of the following circumstance at the time of the offense. The property had a Tax Code Chapter 11, Subchapter B exemption as an individual’s residence homestead within §11.13(j). Residence alone is insufficient. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(2), (e)(2), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-31-23-benefit-3-ordinary",
+    "name": "Real property theft: benefit received $150,000 or more, no increase",
+    "category": "felony",
+    "officialTitle": "REAL PROPERTY THEFT.",
+    "code": "31.23(b)(2)",
+    "citation": "Tex. Penal Code §31.23(b)(2); §31.23(d)(3)",
+    "conduct": "The person allegedly sold, otherwise transferred or encumbered the property, or attempted to do so, to or with respect to someone in exchange for a benefit from anyone, without the benefit owner’s effective consent and with intent to deprive that owner of the benefit. A benefit can be an economic gain or advantage. The property may be real estate, title or a nonpossessory interest, including one conveyable by quitclaim deed or conditional transfer. Transfer includes transactions such as a sale, lease or mortgage. A deceased owner’s estate and known successors in interest are included. Consent may come from an authorized person. Deception, coercion and other circumstances listed in §31.01(3) can make consent ineffective. Intent to deprive can include keeping property permanently or long enough to lose a major part of its use or value, demanding compensation for its return or disposing of it so recovery is unlikely. The value of the benefit received must be shown at trial to be $150,000 or more. No §31.23(e) finding applies to this choice. Prosecution may also proceed under another applicable law, or both.",
+    "penalty": "First-degree felony: life or five to 99 years in prison. A fine of up to $10,000 is also possible. A qualifying prior final felony can raise the minimum term of years to 15. A state jail felony punishable under §12.35(a) does not qualify for that increase. Two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. Section 31.23 applies only if all elements occurred on or after December 4, 2025. Earlier law governs otherwise. Conviction or deferred adjudication requires property and recorded-document identifiers in the judgment or order. The prosecutor or court clerk must file the required materials with the county clerk by the tenth day after entry. Noncompliance alone does not invalidate the judgment or order. Restitution under art. 42.0376(a)(2) covers the value of the benefit to its owner. The conveyance exception in (b) and payment reduction in (c) apply only to (a)(1). Other applicable restitution includes title-company or insurer claim payments, reasonably foreseeable losses and reasonable attorney fees and court costs for qualifying title or possession litigation.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(b)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "31.23",
+        "subdivision": "(d)(3), (a)(1)-(4), (e), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(1)-(3),(5)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(7),(9),(11),(35)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "12.019",
+        "subdivision": "(a)(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.04",
+        "subdivision": "(c)(2)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TX",
+        "section": "11.13",
+        "subdivision": "(j)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.001",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.002",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "5C.003",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42.0376",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.32",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(c)(1),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]
