@@ -11,6 +11,7 @@ const artifactSpecs=[
  ['new-york-first-pass','candidate-review.json',['candidate-sources.json','overlay-baseline.json','baseline.json']],
  ['new-york-informational-copy','candidate-copy.json',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
  ['new-york-misdemeanor-chronology','candidate-chronology.json',['enactments.json']],
+ ['new-york-mischief-history','candidate-profile.json',['A614.json']],
  ['new-york-mischief-trespass-instructions','candidate-instructions.json',['instruction-excerpts.json','enclosure-court.mjs','enclosure-court.json','enclosure-court.pdf','check-enclosure.py']],
  ['new-york-property-remaining-instructions','candidate-instructions.json',['railroad-court.mjs','railroad-court.json','railroad-court.pdf','railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']],
  ['new-york-school-camp-instructions','candidate-instructions.json',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
@@ -48,7 +49,7 @@ export async function firstPublication(research){
  const scopes={
   'ny-petit-larceny':{proposedScope:'155.25 with applicable155.05 theories and judicially qualified155.15; no value ceiling invented',unresolved:['Theory-specific instruction/application review beyond the claim-of-right qualification; higher-degree selection boundaries']},
   'ny-criminal-possession-of-stolen-property':{proposedScope:'165.40 knowing possession and either statutory intent with separate 165.55(1) intent and (2)–(4) knowledge research',unresolved:['Additional knowledge inferences excluded from product copy pending review. Offense and dependency chronology and higher-degree boundaries remain open.']},
-  'ny-vandalism':{proposedScope:'145.00(1)–(4) research applications with separate subdivision qualifications; no product scope approved',unresolved:['145.00(2) abandoned-building research supplied; certification/application, chronology, translation review and product integration remain pending; parent candidate cannot be installed wholesale']},
+  'ny-vandalism':{proposedScope:'145.00(1)–(4) research applications with separate subdivision qualifications; no product scope approved',unresolved:['2008 chapter 69 and 145.00(2) abandoned-building research supplied; certification/application, chronology, translation review and product integration remain pending; parent candidate cannot be installed wholesale']},
   'ny-trespass-after-warning':{proposedScope:'140.10(a)–(g) research applications with school/camp/housing/railroad distinctions; no product scope approved',unresolved:['School and housing instruction research supplied; camp instruction/regulatory applicability and railroad-purpose gloss remain held; chronology and product integration remain pending; parent candidate cannot be installed wholesale','Exact citation correction140.05→140.10 remains candidate-only; generic warning does not establish subsection(a)']}
  };
  const records=firstIds.map(id=>{

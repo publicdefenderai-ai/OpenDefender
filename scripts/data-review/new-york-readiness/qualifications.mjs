@@ -13,6 +13,7 @@ export const qualificationSpecs=[
  ['new-york-religious-property','candidate-profile.json','records','religious_property_incorporation_and_application',['enactment.json','pins.json','candidate-sources.json']],
  ['new-york-informational-copy','candidate-copy.json','rows','informational_copy',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
  ['new-york-misdemeanor-chronology','candidate-chronology.json','records','2019_misdemeanor_imprisonment_chronology',['enactments.json']],
+ ['new-york-mischief-history','candidate-profile.json','records','mischief_amendment_2008',['A614.json']],
  ['new-york-mischief-trespass-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json','enclosure-court.mjs','enclosure-court.json','enclosure-court.pdf','check-enclosure.py']],
  ['new-york-property-remaining-instructions','candidate-instructions.json','records','instruction_qualifications',['railroad-court.mjs','railroad-court.json','railroad-court.pdf','railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']],
  ['new-york-school-camp-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
