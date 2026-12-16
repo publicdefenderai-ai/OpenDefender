@@ -91,6 +91,15 @@ it('binds exact identities across the two filters and guidance, with English fal
   }
 });
 
+it('limits the art. 42.0376(c) claim offset to the owner owed restitution under (a)(1)',()=>{
+  const property=rows.filter(row=>row.code==='31.23(b)(1)');
+  expect(property).toHaveLength(6);
+  for(const row of rows){
+    expect(row.penalty).not.toContain('payments to the recipient');
+    expect(row.penalty.includes('payments to the owner (the person owed restitution) for a claim based on this conduct reduce that part.')).toBe(property.includes(row));
+  }
+});
+
 it('binds the conduct, valuation, trial findings and restitution to each route',()=>{
   const paths=[
     ['(b)(1)','(c)(1)','under $300,000',2],['(b)(1)','(c)(2)','$300,000 or more',1],
