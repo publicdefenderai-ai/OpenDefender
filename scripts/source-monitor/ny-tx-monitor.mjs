@@ -15,7 +15,9 @@ export function readPrevious(file, scope) {
     state.sourceIds.some(id=>typeof id!=='string')||!state.observations||typeof state.observations!=='object'||Array.isArray(state.observations)) throw Error('Invalid previous observation state');
   for(const [id,value]of Object.entries(state.observations)) {
     if(!state.sourceIds.includes(id)||!Number.isSafeInteger(value.failures)||value.failures<0||typeof value.status!=='string'||
-      !/^[a-f0-9]{64}$/.test(value.fingerprint)||value.lastSuccess&&((value.lastSuccess.billContentSha256!==undefined&&!/^[a-f0-9]{64}$/.test(value.lastSuccess.billContentSha256))||!/^[a-f0-9]{64}$/.test(value.lastSuccess.rawSha256)||!Number.isFinite(Date.parse(value.lastSuccess.retrievedAt)))) throw Error('Invalid prior observation');
+      !/^[a-f0-9]{64}$/.test(value.fingerprint)||value.lastSuccess&&(
+        (value.lastSuccess.fingerprint!==undefined&&!/^[a-f0-9]{64}$/.test(value.lastSuccess.fingerprint))||
+        (value.lastSuccess.billContentSha256!==undefined&&!/^[a-f0-9]{64}$/.test(value.lastSuccess.billContentSha256))||!/^[a-f0-9]{64}$/.test(value.lastSuccess.rawSha256)||!Number.isFinite(Date.parse(value.lastSuccess.retrievedAt)))) throw Error('Invalid prior observation');
   }
   return state;
 }

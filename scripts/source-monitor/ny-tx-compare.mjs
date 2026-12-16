@@ -209,13 +209,19 @@ export function nextState(result, previous) {
   if(result.retainedErrors?.length)fields.push(result.retainedErrors);
   const fingerprint=hash(JSON.stringify(fields));
   const failures=result.status==='unavailable'?(previous?.failures??0)+1:0;
+  // Keep the last good comparison separate from consecutive outage alerts.
+  // Backfill only comparable semantic bill observations. Legacy raw pages still need migration.
+  const last=previous?.lastSuccess;
+  const baseline=last?.fingerprint??previous?.fingerprint;
+  const lastSuccess=last?.billContentSha256 && last.fingerprint===undefined && previous.status!=='unavailable'
+    ? {...last,fingerprint:previous.fingerprint} : last;
   // The raw-to-semantic transition alone is not a change notification.
   // Always notify on an actual delta, retained conflict or first-ever observation.
   const initializingBill=!!previous?.lastSuccess?.rawSha256&&!previous.lastSuccess.billContentSha256&&
     !!result.billContentSha256&&result.status==='bill_baseline_incomplete'&&result.observationStatus!=='changed';
   return {status:result.status,fingerprint,failures,
-    notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : !initializingBill&&result.reviewRequired&&previous?.fingerprint!==fingerprint,
-    lastSuccess:result.status!=='unavailable'&&result.rawSha256?{rawSha256:result.rawSha256,...(result.billContentSha256?{billContentSha256:result.billContentSha256}:{}),...(result.publisherMetadata?{publisherMetadata:result.publisherMetadata}:{}),retrievedAt:result.retrievedAt}:previous?.lastSuccess??null};
+    notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : !initializingBill&&result.reviewRequired&&baseline!==fingerprint,
+    lastSuccess:result.status!=='unavailable'&&result.rawSha256?{fingerprint,rawSha256:result.rawSha256,...(result.billContentSha256?{billContentSha256:result.billContentSha256}:{}),...(result.publisherMetadata?{publisherMetadata:result.publisherMetadata}:{}),retrievedAt:result.retrievedAt}:lastSuccess??null};
 }
 
 /** A release rollover or failed second index check invalidates all affected federal observations. */

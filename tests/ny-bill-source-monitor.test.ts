@@ -221,3 +221,35 @@ describe('upgrade from raw document observations',()=>{
   } finally {fs.rmSync(base,{recursive:true,force:true});}
  });
 });
+
+describe('successful observation across intermittent outages',()=>{
+ it.each([1,2,3])('compares recovery with the last successful bill after %i failures',async count=>{
+  const s=source({billBaselines:[]});
+  const start=nextState(await observe(s,transport(page())));
+  const steady=nextState(await observe(s,transport(page()),{previous:start}),start);
+  expect(steady).toMatchObject({status:'bill_baseline_incomplete',notify:false});
+  let state=steady;
+  for(let i=1;i<=count;i++){
+   const failed=await observe(s,createTransport({fetcher:async()=>new Response('Denied',{status:403}),wait:async()=>{}}),{previous:state});
+   state=JSON.parse(JSON.stringify(nextState(failed,state)));
+   expect(state).toMatchObject({status:'unavailable',failures:i,notify:i===2});
+   expect(state.lastSuccess).toEqual(steady.lastSuccess);
+  }
+  const same=await observe(s,transport(page(bill,signing,'new token')),{previous:state});
+  expect(same.reviewRequired).toBe(true);
+  expect(nextState(same,state)).toMatchObject({notify:false,failures:0});
+  const changed=await observe(s,transport(page(bill+' New clause.')),{previous:state});
+  const updated=nextState(changed,state);
+  expect(updated).toMatchObject({notify:true,failures:0});
+  expect(nextState(await observe(s,transport(page(bill+' New clause.')),{previous:updated}),updated).notify).toBe(false);
+ });
+ it('retains the old success fingerprint when the first upgraded fetch fails',async()=>{
+  const s=source({billBaselines:[]});
+  const result=await observe(s,transport(page()));
+  const old=JSON.parse(JSON.stringify(nextState(result)));
+  delete old.lastSuccess.fingerprint;
+  const down=nextState({status:'unavailable',failure:'http_403',reviewRequired:true},old);
+  expect(nextState(result,down).notify).toBe(false);
+  expect(nextState(result,nextState({status:'unavailable',failure:'http_403'})).notify).toBe(true);
+ });
+});
