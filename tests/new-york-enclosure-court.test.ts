@@ -44,8 +44,15 @@ it('rejects missing or different subdivisions, substituted dependencies and chan
   const changed = structuredClone(row);
   changed.instructionEvidence.excerpts[0].page = 1;
   expect(() => compareEnclosure(changed,definitions,court)).toThrow('knowing-unlawfulness');
-  const text = definitions.text.replace('partly open','fully open');
-  expect(() => compareEnclosure(row,{...definitions,text,contentSha256:sha(text)},court)).toThrow('definition');
+  const text = definitions.text.replace('ordinary meaning','unusual meaning');
+  expect(() => compareEnclosure(row,{...definitions,text,contentSha256:sha(text)},court)).toThrow('dependency');
+});
+
+it('rejects malformed court records and a substituted PDF download URL with an identity error', () => {
+  for (const invalid of [null, {}, {...court,pages:null}, {...court,pages:['a',null,'c']},
+    {...court,opinion:null}, {...court,downloadUrl:court.downloadUrl.replace('%28a%29','%28g%29')}]) {
+    expect(() => compareEnclosure(row,definitions,invalid)).toThrow('identity');
+  }
 });
 
 it('pins all four new artifacts in both inventories without adding publication approvals', async () => {
@@ -61,11 +68,14 @@ it('pins all four new artifacts in both inventories without adding publication a
   }
 },30000);
 
-it('routes PDF and opinion changes to the fenced premises branch without inventing a raw opinion hash', async () => {
+it('routes both sources conservatively to the entire packet without inventing a raw opinion hash', async () => {
   const {sources} = await buildInventory('NY');
   for (const evidence of [court,court.opinion]) {
     const source = sources.find((s:any) => s.url === evidence.sourceUrl);
     expect(source?.rawHashes).toEqual(evidence === court ? [court.pageSha256] : []);
-    expect(source?.dependents).toContainEqual(expect.objectContaining({id:row.id,scope:'(a)',packet:folder}));
+    const affected = source?.dependents.filter((r:any) => r.packet === folder);
+    expect(affected.map((r:any) => r.id + r.scope).sort()).toEqual([
+      'ny-trespass-after-warning(a)','ny-vandalism(1)','ny-vandalism(3)','ny-vandalism(4)'
+    ]);
   }
 },30000);

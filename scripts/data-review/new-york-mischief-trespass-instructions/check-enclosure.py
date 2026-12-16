@@ -22,7 +22,7 @@ with pymupdf.open(pdf) as pages:
         raise ValueError("Instruction page extraction mismatch")
 print("Section 140.10(a) matched all three pages")
 if args.check_opinion:
-    sentence = " ".join(sys.stdin.read().split())
+    sentence = " ".join(sys.stdin.buffer.read().decode("utf-8").split())
     if sha256(sentence.encode("utf-8")).hexdigest() != court["opinion"]["sentenceSha256"]:
         raise ValueError("Cajigas sentence mismatch")
     print("Cajigas sentence matched")

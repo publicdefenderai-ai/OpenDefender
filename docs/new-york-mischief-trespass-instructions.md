@@ -36,12 +36,10 @@ From the repository root, with PyMuPDF 1.26.5 installed, run the following check
 ```sh
 node scripts/data-review/new-york-mischief-trespass-instructions/review.mjs --check
 python3 scripts/data-review/new-york-mischief-trespass-instructions/check-enclosure.py
-npx vitest run tests/new-york-enclosure-court.test.ts tests/new-york-mischief-trespass-instructions.test.ts
+npx vitest run tests/new-york-enclosure-court.test.ts tests/new-york-mischief-trespass-instructions.test.ts tests/new-york-first-pass.test.ts tests/new-york-informational-copy.test.ts tests/new-york-readiness.test.ts tests/new-york-qualified-readiness.test.ts tests/new-york-first-publication-scope.test.ts
 ```
 
-The Python check compares all three extracted pages with the retained PDF. To verify the independent opinion digest as well, add `--check-opinion` and supply the single sentence specified in `enclosure-court.json` on standard input. Whitespace is collapsed before hashing. Punctuation is preserved.
+The Python extraction check is manual. CI verifies the file fingerprints and excerpt comparisons without extracting the PDF. The Python command independently compares all three extracted pages with the retained PDF. To verify the independent opinion digest as well, add `--check-opinion` and supply the single sentence specified in `enclosure-court.json` on standard input. Whitespace is collapsed before hashing. Punctuation is preserved.
 
-
-Run the packet's `review.mjs --check` and `tests/new-york-mischief-trespass-instructions.test.ts`, plus the first-pass, informational-copy and readiness tests. Independent checks cover exact identities/subdivisions, original statutory spans/dates, intent and damage thresholds, voluntariness qualification, both emergency-equipment intents, the narrow stay-away-order passage, translated status and coordinated tamper rejection. The readiness collector does not count this qualification packet as new offense research or clear its blockers.
 
 No runtime catalog, receipt, source activation, import, database or publication changes are included.

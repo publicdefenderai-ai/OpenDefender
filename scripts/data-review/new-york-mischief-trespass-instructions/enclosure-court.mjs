@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const read = name => readFileSync(new URL(name, import.meta.url));
 const compact = text => text.replace(/\s+/gu, ' ').trim();
+const definitionsPin = 'c7cd579ded50b32cd28c39123e520b89acac12d5686a550988560284011efd37';
 const pin = 'f4aa03f8eb2e725a8f8b536d35822ebcab527f8eaacdcec78c0362c7c45843dd';
 
 function excerpt(record, page, number, id, start, stop) {
@@ -18,9 +19,12 @@ function excerpt(record, page, number, id, start, stop) {
 
 export function compareEnclosure(record, definitions, court) {
   if (record?.id !== 'ny-trespass-after-warning' || record.section !== '140.10' || record.subdivision !== '(a)' ||
-      record.statutoryEvidence.sourceKey !== 'ny:PEN:140.10' || court.section !== '140.10(a)' ||
+      record.statutoryEvidence?.sourceKey !== 'ny:PEN:140.10' || court?.section !== '140.10(a)' ||
       record.instructionEvidence?.section !== court.section || court.sourceUrl !== record.instructionEvidence.sourceUrl ||
-      court.pages.length !== 3) throw Error('Enclosure record or court identity mismatch');
+      !Array.isArray(record.instructionEvidence.excerpts) || !Array.isArray(court.pages) ||
+      court.pages.length !== 3 || !court.pages.every(page => typeof page === 'string') ||
+      !court.opinion || court.sourceUrl !== 'https://www.nycourts.gov/judges/cji/2-PenalLaw/140/140-10(a).pdf' ||
+      court.downloadUrl !== court.sourceUrl.replace('(', '%28').replace(')', '%29')) throw Error('Enclosure record or court identity mismatch');
   const [first, second, third] = court.pages.map(compact);
   const fence = 'which is fenced or otherwise enclosed in a manner designed to exclude intruders';
   if (!first.includes('Penal Law § 140.10(a)') || !first.includes('knowingly enters [remains]2 unlawfully in a building [or upon real property] ' + fence) ||
@@ -37,7 +41,7 @@ export function compareEnclosure(record, definitions, court) {
       court.opinion.rawDocumentRetained !== false) throw Error('Enclosure opinion attribution mismatch');
 
   const mental = record.mentalStateEvidence;
-  if (definitions?.sourceKey !== 'ny:PEN:140.00' || hash(definitions.text) !== definitions.contentSha256 ||
+  if (definitions?.sourceKey !== 'ny:PEN:140.00' || definitions.contentSha256 !== definitionsPin || hash(definitions.text) !== definitionsPin ||
       mental?.sourceKey !== 'ny:PEN:15.05' || hash(mental.text) !== mental.contentSha256)
     throw Error('Enclosure statutory dependency mismatch');
   const definition = compact(definitions.text);
