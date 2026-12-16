@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "tx-pc-28-03-worship-damage",
+    "name": "Criminal mischief: place of worship, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(f)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The damage or destruction was inflicted on a place of worship. The financial loss to real or tangible personal property was at least $750 but under $30,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(f), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-burial-damage",
+    "name": "Criminal mischief: place of human burial, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(f)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The damage or destruction was inflicted on a place of human burial. The financial loss to real or tangible personal property was at least $750 but under $30,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(f), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-monument-damage",
+    "name": "Criminal mischief: public monument, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(f)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The damage or destruction was inflicted on a public monument. The financial loss to real or tangible personal property was at least $750 but under $30,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(f), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-community-damage",
+    "name": "Criminal mischief: community center providing medical, social or educational programs, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(f)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The damage or destruction was inflicted on a community center providing medical, social or educational programs. The financial loss to real or tangible personal property was at least $750 but under $30,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(f), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-elementary-damage",
+    "name": "Criminal mischief: public or private elementary school, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(h)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The damage or destruction was inflicted on a public or private elementary school. The financial loss to real or tangible personal property was at least $750 but under $30,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(h), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-secondary-damage",
+    "name": "Criminal mischief: public or private secondary school, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(h)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The damage or destruction was inflicted on a public or private secondary school. The financial loss to real or tangible personal property was at least $750 but under $30,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(h), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-higher-damage",
+    "name": "Criminal mischief: institution of higher education, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(h)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The damage or destruction was inflicted on an institution of higher education. The financial loss to real or tangible personal property was at least $750 but under $30,000. The institution must fit Education Code §61.003(8), which lists specified public institutions, medical or dental units and other defined higher education agencies. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(h), (e), (g)(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "ED",
+        "section": "61.003",
+        "subdivision": "(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-converter-damage",
+    "name": "Criminal mischief: vehicle during converter removal, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(b)(4)(E)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The property was a motor vehicle damaged, destroyed or tampered with during removal or attempted removal of a catalytic converter from it. Financial loss was under $30,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after May 29, 2023. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(4)(E), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-converter-tamper",
+    "name": "Criminal mischief: vehicle during converter removal, tampering",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(2)",
+    "citation": "Tex. Penal Code §28.03(a)(2); §28.03(b)(4)(E)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly tampered with tangible property of the owner and caused financial loss or substantial inconvenience to the owner or a third person. The property was a motor vehicle damaged, destroyed or tampered with during removal or attempted removal of a catalytic converter from it. Financial loss was under $30,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "State jail felony: 180 days to two years in state jail. A fine of up to $10,000 is also possible. Section 12.35(c) requires third-degree punishment for a qualifying prior conviction or qualifying deadly-weapon involvement. Section 12.425 can require third- or second-degree punishment depending on the current offense and the type, number and sequence of prior final convictions. Those ranges are two to ten years and two to twenty years respectively, each with a possible fine up to $10,000. Under §12.44(a), a court may impose Class A confinement of up to one year after considering the statutory factors. Class A prosecution under §12.44(b) requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after May 29, 2023. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(4)(E), (e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-atm-damage",
+    "name": "Criminal mischief: ATM access, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(b)(5)(C)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The conduct caused total or partial impairment or interruption of access to an automated teller machine, regardless of financial loss. This includes an automated banking machine within §31.03(h)(4). An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2021. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(5)(C), (e), (g)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(h)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-atm-tamper",
+    "name": "Criminal mischief: ATM access, tampering",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(2)",
+    "citation": "Tex. Penal Code §28.03(a)(2); §28.03(b)(5)(C)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly tampered with tangible property of the owner and caused financial loss or substantial inconvenience to the owner or a third person. The conduct caused total or partial impairment or interruption of access to an automated teller machine, regardless of financial loss. This includes an automated banking machine within §31.03(h)(4). An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2021. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(5)(C), (e), (g)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(h)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-atm-mark",
+    "name": "Criminal mischief: ATM access, markings",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(3)",
+    "citation": "Tex. Penal Code §28.03(a)(3); §28.03(b)(5)(C)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly made markings on tangible property of the owner. The conduct caused total or partial impairment or interruption of access to an automated teller machine, regardless of financial loss. This includes an automated banking machine within §31.03(h)(4). An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2021. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(5)(C), (e), (g)(9)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.03",
+        "subdivision": "(h)(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-transport-equipment-damage",
+    "name": "Criminal mischief: transport signal equipment, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(j)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The property itself was transportation communications equipment. Qualifying equipment includes official traffic-control devices, railroad signs or signals, traffic-control signals and signs, signals or devices erected by a railroad, public body or public officer to direct a railroad train. Loss to the tangible property was under $150,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(j), (e), (j)(1)-(2), (g)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.304",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.202",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-transport-equipment-tamper",
+    "name": "Criminal mischief: transport signal equipment, tampering",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(2)",
+    "citation": "Tex. Penal Code §28.03(a)(2); §28.03(j)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly tampered with tangible property of the owner and caused financial loss or substantial inconvenience to the owner or a third person. The property itself was transportation communications equipment. Qualifying equipment includes official traffic-control devices, railroad signs or signals, traffic-control signals and signs, signals or devices erected by a railroad, public body or public officer to direct a railroad train. Loss to the tangible property was under $150,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(j), (e), (j)(1)-(2), (g)(7)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.304",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.202",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-transport-device-damage",
+    "name": "Criminal mischief: item attached to transport signal equipment, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(j)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The affected item was attached to transportation communications equipment. This includes attached aluminum, bronze or copper wiring as defined in §28.03(g)(4) through (6). Qualifying equipment includes official traffic-control devices, railroad signs or signals, traffic-control signals and signs, signals or devices erected by a railroad, public body or public officer to direct a railroad train. Loss to the tangible property was under $150,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(j), (e), (j)(1)-(2), (g)(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.304",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.202",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-transport-device-tamper",
+    "name": "Criminal mischief: item attached to transport signal equipment, tampering",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(2)",
+    "citation": "Tex. Penal Code §28.03(a)(2); §28.03(j)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly tampered with tangible property of the owner and caused financial loss or substantial inconvenience to the owner or a third person. The affected item was attached to transportation communications equipment. This includes attached aluminum, bronze or copper wiring as defined in §28.03(g)(4) through (6). Qualifying equipment includes official traffic-control devices, railroad signs or signals, traffic-control signals and signs, signals or devices erected by a railroad, public body or public officer to direct a railroad train. Loss to the tangible property was under $150,000. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2015. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(j), (e), (j)(1)-(2), (g)(4)-(8)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.304",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "TN",
+        "section": "541.202",
+        "subdivision": "(1)-(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-metal-damage",
+    "name": "Criminal mischief: facility copper or brass, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(l)(1)(A)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The property was a copper or brass component of a qualifying critical infrastructure facility. The damage or destruction caused at least partial impairment or interruption of the facility, equipment or communication wires. The facility definition in §31.01(15) added by chapter 319 requires a listed type and either a complete qualifying barrier or qualifying posted signs for group (A). Group (B) requires a qualifying fence or barrier. The merchant definition with the same number does not apply. The act took effect May 30, 2025 with a separate Penal Code application date. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(l)(1)(A), (e), (l)(2), (g)(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B) as added by 2025 ch. 319",
+        "supportRole": "grading"
+      },
+      {
+        "code": "WA",
+        "section": "26.048",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "771.001",
+        "subdivision": "(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-wires-damage",
+    "name": "Criminal mischief: facility equipment or communications wires, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(l)(1)(B)",
+    "conduct": "Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. The equipment or communication wires were appurtenant to or connected to a copper or brass component of a qualifying critical infrastructure facility, or the facility depended on them to function properly. The equipment or wires themselves need not be fenced. The damage or destruction caused at least partial impairment or interruption of the facility, equipment or communication wires. The facility definition in §31.01(15) added by chapter 319 requires a listed type and either a complete qualifying barrier or qualifying posted signs for group (A). Group (B) requires a qualifying fence or barrier. The merchant definition with the same number does not apply. The act took effect May 30, 2025 with a separate Penal Code application date. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. An interest in the property is no defense if someone else has an interest the person had no right to infringe. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined.",
+    "penalty": "Third-degree felony: two to ten years in prison. A fine of up to $10,000 is also possible. Under §12.42(a), one qualifying prior final felony brings the second-degree range of two to twenty years, with a possible fine up to $10,000. A prior state jail felony punishable under §12.35(a) does not qualify for that increase. Under §12.42(d), two qualifying prior final felonies can mean life or 25 to 99 years if the second prior offense occurred after the first conviction became final. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47. A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. This grading provision applies to offenses on or after September 1, 2025. Earlier law governs if any element occurred before that date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(l)(1)(B), (e), (l)(2), (g)(10)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "31.01",
+        "subdivision": "(15)(A)-(B) as added by 2025 ch. 319",
+        "supportRole": "grading"
+      },
+      {
+        "code": "WA",
+        "section": "26.048",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "771.001",
+        "subdivision": "(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "22.01",
+        "subdivision": "(e)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a),(d),(f)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]
