@@ -1,0 +1,120 @@
+{
+  "extraction": "Windows-1252, strip <[^>]+> tags, HTML entity decode, join whitespace-separated tokens with one space. Positions are half-open offsets in the complete normalized document. Text joins only the selected section spans with one newline.",
+  "documents": [
+    {
+      "id": "HB01215",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/82R/billtext/html/HB01215F.htm",
+      "acquiredAt": "2026-12-15T15:57:20.761244+00:00",
+      "htmlSha256": "00dc20f8965fc4fc93fab70e05278c1f4833fe6e2a3ec25b2868b047e09b1ebc",
+      "normalizedSha256": "735ad2eb9fa11bdfbc03069ca55f03323b9b3efb00810d80f60dca924dbd092a",
+      "sections": [
+        {
+          "section": "1",
+          "start": 329,
+          "end": 1831
+        },
+        {
+          "section": "4",
+          "start": 3277,
+          "end": 3328
+        }
+      ],
+      "text": "SECTION 1. Chapter 31, Penal Code, is amended by adding Section 31.17 to read as follows: Sec. 31.17. UNAUTHORIZED ACQUISITION OR TRANSFER OF CERTAIN FINANCIAL INFORMATION. (a) In this section: (1) \"Check\" has the meaning assigned by Section 3.104, Business & Commerce Code. (2) \"Credit card\" and \"debit card\" have the meanings assigned by Section 32.31. (3) \"Financial sight order or payment card information\" means financial information that is: (A) contained on either side of a check or similar sight order, check card, debit card, or credit card; or (B) encoded on the magnetic strip or stripe of a check card, debit card, or credit card. (b) A person commits an offense if the person, knowing that the person is not entitled to obtain or possess that financial information: (1) obtains the financial sight order or payment card information of another by use of an electronic, photographic, visual imaging, recording, or other device capable of accessing, reading, recording, capturing, copying, imaging, scanning, reproducing, or storing in any manner the financial sight order or payment card information; or (2) transfers to a third party information obtained as described by Subdivision (1). (c) An offense under Subsection (b)(1) is a Class B misdemeanor. An offense under Subsection (b)(2) is a Class A misdemeanor. (d) If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section or the other law.\nSECTION 4. This Act takes effect September 1, 2011.",
+      "textSha256": "e262bed006c394a1cacab9e6591ba2055e52e90a9b429fadda81023705c6e90d"
+    },
+    {
+      "id": "SB01828",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/84R/billtext/html/SB01828F.htm",
+      "acquiredAt": "2026-12-15T15:57:21.009947+00:00",
+      "htmlSha256": "f4b93958015a007971f326d0b4ba8e2a71733db86c3671e54fbc0ebdc0a5aa6d",
+      "normalizedSha256": "f2d5a91987be92319f58fb797735487fa12703a186aaef5f5f19c8cda7dbb778",
+      "sections": [
+        {
+          "section": "3",
+          "start": 683,
+          "end": 3943
+        },
+        {
+          "section": "4",
+          "start": 3944,
+          "end": 3995
+        }
+      ],
+      "text": "SECTION 3. Chapter 31, Penal Code, is amended by adding Section 31.18 to read as follows: Sec. 31.18. CARGO THEFT. (a) In this section: (1) \"Cargo\" means goods, as defined by Section 7.102, Business & Commerce Code, that constitute, wholly or partly, a commercial shipment of freight moving in commerce. A shipment is considered to be moving in commerce if the shipment is located at any point between the point of origin and the final point of destination regardless of any temporary stop that is made for the purpose of transshipment or otherwise. (2) \"Vehicle\" has the meaning assigned by Section 541.201, Transportation Code. (b) A person commits an offense if the person: (1) knowingly or intentionally conducts, promotes, or facilitates an activity in which the person receives, possesses, conceals, stores, barters, sells, abandons, or disposes of: (A) stolen cargo; or (B) cargo explicitly represented to the person as being stolen cargo; or (2) is employed as a driver lawfully contracted to transport a specific cargo by vehicle from a known point of origin to a known point of destination and, with the intent to conduct, promote, or facilitate an activity described by Subsection (b)(1), knowingly or intentionally: (A) fails to deliver the entire cargo to the known point of destination as contracted; or (B) causes the seal to be broken on the vehicle or on an intermodal container containing any part of the cargo. (c) An offense under this section is: (1) a state jail felony if the total value of the cargo involved in the activity is $1,500 or more but less than $10,000; (2) a felony of the third degree if the total value of the cargo involved in the activity is $10,000 or more but less than $100,000; (3) a felony of the second degree if the total value of the cargo involved in the activity is $100,000 or more but less than $200,000; or (4) a felony of the first degree if the total value of the cargo involved in the activity is $200,000 or more. (d) For purposes of Subsection (c), the total value of the cargo involved in the activity includes the value of any vehicle stolen or damaged in the course of the same criminal episode as the conduct that is the subject of the prosecution. (e) An offense described for purposes of punishment by Subsections (c)(1)-(3) is increased to the next higher category of offense if it is shown on the trial of the offense that the person organized, supervised, financed, or managed one or more other persons engaged in an activity described by Subsection (b). (f) It is not a defense to prosecution under this section that: (1) the offense occurred as a result of a deception or strategy on the part of a law enforcement agency, including the use of: (A) an undercover operative or peace officer; or (B) a bait vehicle; (2) the actor was provided by a law enforcement agency with a facility in which to commit the offense or with an opportunity to engage in conduct constituting the offense; or (3) the actor was solicited to commit the offense by a peace officer, and the solicitation was of a type that would encourage a person predisposed to commit the offense to actually commit the offense but would not encourage a person not predisposed to commit the offense to actually commit the offense.\nSECTION 4. This Act takes effect September 1, 2015.",
+      "textSha256": "82871604ccd01a78a4e9d6215eebec5ddd59bd06fc90dda708ab9b8382b3acba"
+    },
+    {
+      "id": "SB01488",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/85R/billtext/html/SB01488F.htm",
+      "acquiredAt": "2026-12-15T15:57:21.998758+00:00",
+      "htmlSha256": "93f5b326538a4635b7ddbea69799962f40a94eff0d7ddd7ed51c528a32f8ab14",
+      "normalizedSha256": "f9d8ad8002ac6f01548e4f75ab3c438c7256e433eb7a21cb13fab214cf9c8c52",
+      "sections": [
+        {
+          "section": "15.001",
+          "start": 162726,
+          "end": 163643
+        },
+        {
+          "section": "25.001",
+          "start": 421083,
+          "end": 421139
+        }
+      ],
+      "text": "SECTION 15.001. Section 31.18(b), Penal Code, is amended to correct a reference to read as follows: (b) A person commits an offense if the person: (1) knowingly or intentionally conducts, promotes, or facilitates an activity in which the person receives, possesses, conceals, stores, barters, sells, abandons, or disposes of: (A) stolen cargo; or (B) cargo explicitly represented to the person as being stolen cargo; or (2) is employed as a driver lawfully contracted to transport a specific cargo by vehicle from a known point of origin to a known point of destination and, with the intent to conduct, promote, or facilitate an activity described by Subdivision (1) [Subsection (b)(1)], knowingly or intentionally: (A) fails to deliver the entire cargo to the known point of destination as contracted; or (B) causes the seal to be broken on the vehicle or on an intermodal container containing any part of the cargo.\nSECTION 25.001. This Act takes effect September 1, 2017.",
+      "textSha256": "6ad7b2014e8a13a3722dd5a8c86995005f2f1add5b057d3cebd22236def350b0"
+    },
+    {
+      "id": "SB01871",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/85R/billtext/html/SB01871F.htm",
+      "acquiredAt": "2026-12-15T15:57:22.212651+00:00",
+      "htmlSha256": "ad70f4f6f8ac062768acad85609f1a91563b5c34c95130428f6faa19cbff5ab6",
+      "normalizedSha256": "b6a1c53271a43d4ab7a558003d6e6cef26caa4b5fc52c62e43579de4da5e7e27",
+      "sections": [
+        {
+          "section": "1",
+          "start": 287,
+          "end": 1605
+        },
+        {
+          "section": "2",
+          "start": 1606,
+          "end": 1657
+        }
+      ],
+      "text": "SECTION 1. Chapter 31, Penal Code, is amended by adding Section 31.19 to read as follows: Sec. 31.19. THEFT OF PETROLEUM PRODUCT. (a) In this section, \"petroleum product\" means crude oil, natural gas, or condensate. (b) A person commits an offense if the person unlawfully appropriates a petroleum product with intent to deprive the owner of the petroleum product by: (1) possessing, removing, delivering, receiving, purchasing, selling, moving, concealing, or transporting the petroleum product; or (2) making or causing a connection to be made with, or drilling or tapping or causing a hole to be drilled or tapped in, a pipe, pipeline, or tank used to store or transport a petroleum product. (c) Appropriation of a petroleum product is unlawful if it is without the owner's effective consent. (d) An offense under this section is: (1) a state jail felony if the total value of the petroleum product appropriated is less than $10,000; (2) a felony of the third degree if the total value of the petroleum product appropriated is $10,000 or more but less than $100,000; (3) a felony of the second degree if the total value of the petroleum product appropriated is $100,000 or more but less than $300,000; or (4) a felony of the first degree if the total value of the petroleum product appropriated is $300,000 or more.\nSECTION 2. This Act takes effect September 1, 2017.",
+      "textSha256": "8e04591e6c32c1a8d5c8026a5fc33118843a4df481e32c024e5fe2fb8c319014"
+    },
+    {
+      "id": "SB01806",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01806F.htm",
+      "acquiredAt": "2026-12-15T15:57:22.669758+00:00",
+      "htmlSha256": "661663dc79943dc6ca3e5789b26d42077ef96aa87516f962065e6abe7b766e4a",
+      "normalizedSha256": "aa8fd8c10153abf9a70e1362f94cda2e49b73268d8bf3e34922e74ea2ac04efc",
+      "sections": [
+        {
+          "section": "4",
+          "start": 3566,
+          "end": 6701
+        },
+        {
+          "section": "6",
+          "start": 7756,
+          "end": 8308
+        },
+        {
+          "section": "8",
+          "start": 8469,
+          "end": 8985
+        },
+        {
+          "section": "9",
+          "start": 8986,
+          "end": 9037
+        }
+      ],
+      "text": "SECTION 4. Section 31.19, Penal Code, is amended to read as follows: Sec. 31.19. THEFT OF PETROLEUM PRODUCT OR OIL AND GAS EQUIPMENT. (a) In this section: (1) \"Oil and gas equipment\" means machinery, drilling equipment, welding equipment, pipeline equipment, fittings, pumps, vehicles, or other equipment and materials that are part of or incident to the exploration, development, maintenance, and operation of oil and gas properties, including oil and gas wells, oil and gas leases, gasoline plants, and refineries. (2) \"Petroleum[, \"petroleum] product\" means crude oil, natural gas, or condensate. (b) A person commits an offense if the person: (1) unlawfully appropriates a petroleum product with intent to deprive the owner of the petroleum product by: (A) [(1)] possessing, removing, delivering, receiving, purchasing, selling, moving, concealing, or transporting the petroleum product; or (B) [(2)] making or causing a connection to be made with, or drilling or tapping or causing a hole to be drilled or tapped in, a pipe, pipeline, or tank used to store or transport a petroleum product; (2) transports to a waste disposal location a petroleum product for which the person cannot identify the petroleum product's initial owner; (3) purchases a petroleum product from a person that is not authorized by the Railroad Commission of Texas to sell the petroleum product; or (4) stores, purchases, or trades a petroleum product for financial benefit by means of a method that is not authorized by the Railroad Commission of Texas. (b-1) A person commits an offense if the person unlawfully appropriates oil and gas equipment with intent to deprive the owner of the oil and gas equipment by possessing, removing, delivering, receiving, purchasing, selling, moving, concealing, or transporting the oil and gas equipment. (c) Appropriation of a petroleum product or oil and gas equipment is unlawful if it is without the owner's effective consent. (d) An offense under Subsection (b) [this section] is: (1) a [state jail] felony of the third degree if the total value of the petroleum product appropriated is less than $10,000; (2) a felony of the second [third] degree if the total value of the petroleum product appropriated is $10,000 or more but less than $100,000; or (3) a felony of the first [second] degree if the total value of the petroleum product appropriated is $100,000 or more [but less than $300,000; or [(4) a felony of the first degree if the total value of the petroleum product appropriated is $300,000 or more]. (e) An offense under Subsection (b-1) is: (1) a felony of the third degree if the total value of the oil and gas equipment appropriated is less than $10,000; (2) a felony of the second degree if the total value of the oil and gas equipment appropriated is $10,000 or more but less than $100,000; or (3) a felony of the first degree if the total value of the oil and gas equipment appropriated is $100,000 or more. (f) If conduct that constitutes an offense under this section also constitutes an offense under any other law, the actor may be prosecuted under this section or the other law, but not both.\nSECTION 6. Article 47.07, Code of Criminal Procedure, as amended by this Act, and Article 47.13, Code of Criminal Procedure, as added by this Act, apply only to property seized on or after the effective date of this Act. Property seized before the effective date of this Act is governed by the law in effect on the date the property was seized, and the former law is continued in effect for that purpose. For purposes of this section, property was seized before the effective date of this Act if any portion of the property was seized before that date.\nSECTION 8. Except as provided by Section 6 of this Act, the changes in law made by this Act apply only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense was committed before that date.\nSECTION 9. This Act takes effect September 1, 2025.",
+      "textSha256": "e049cff3a4ea388d777d894ac5e55ce375adab10990bb45b4acaa0dff00f4138"
+    }
+  ]
+}
