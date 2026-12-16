@@ -27,6 +27,10 @@ describe('Remaining bounded NY property instruction scopes',()=>{
  it('retains designated posted railroad scope and holds the unverified purpose gloss',()=>{
   const r=packet.records[3];expect(r.content.en.text).toContain('designated and conspicuously posted');expect(r.content.en.text).toContain('Mere proximity');expect(r.status).toBe('partial_candidate_instruction_gloss_held');expect(r.incorporatedExcerptIds).toEqual(['zone']);
   expect(packet.holds).toHaveLength(1);expect(packet.holds[0].scope).toBe('140.10(g)');expect(packet.holds[0].status).toBe('unresolved_source_discrepancy_no_publication');
+  for(const issue of ['railroad-purpose','partly open real property','partly open building']){
+    expect(packet.holds[0].reason).toContain(issue);
+    expect(packet.remainingRequirements.some((s:string)=>s.includes(issue)&&s.includes('140.10(g)'))).toBe(true);
+  }
   expect(r.instructionEvidence.excerpts[1].text).toContain('purpose relating to the operation of the railroad');expect(r.dependencies[0].text).not.toContain('operation of the railroad');expect(r.dependencies[0].text).toContain('operation of the school');
   for(const l of ['en','es','zh'])expect(r.content[l].text).not.toContain('legitimate reason');
  });
