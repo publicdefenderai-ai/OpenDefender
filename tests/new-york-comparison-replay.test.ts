@@ -17,7 +17,7 @@ async function prepare(output:string, change=false) {
     const source = research.sources.find((s:any)=>s.sourceKey==='ny:'+lawId+':'+docLevelId)!;
     const v = source.versions[0];
     const title = v.officialTitles[0]+(change && source.sourceKey==='ny:COR:168-A' ? ' different' : '');
-    const text = v.text+(change && ['ny:PEN:145.00','ny:PEN:145.13','ny:PBH:1392','ny:CPL:400.15'].includes(source.sourceKey) ? ' changed' : '\n');
+    const text = v.text+(change && ['ny:PEN:145.00','ny:PEN:145.13','ny:PBH:1392','ny:CPL:400.15','ny:GBS:52'].includes(source.sourceKey) ? ' changed' : '\n');
     return Response.json({success:true,result:{lawId,docLevelId,title,text}});
   };
   await collect(output,{apiKey:'fixture-placeholder-only',prepared:research,fetcher,wait:async()=>{}});
@@ -27,8 +27,8 @@ beforeAll(async()=>{await prepare(directory)},30000);
 
 it('derives the property checkpoint without a second acquisition or any publication clearance',async()=>{
   const result = await replayComparison(directory);
-  expect(result.counts).toEqual({requested:140,completed:140,differences:0,publicationReady:0});
-  expect(result.propertyCheckpoint.keys).toHaveLength(17);
+  expect(result.counts).toEqual({requested:141,completed:141,differences:0,publicationReady:0});
+  expect(result.propertyCheckpoint.keys).toHaveLength(18);
   expect(result.propertyCheckpoint.ids).toHaveLength(4);
   expect(result.propertyCheckpoint.publicationReady).toBe(0);
 },30000);
@@ -37,12 +37,13 @@ it('routes both title and body differences to their packets, preserving the subd
   const output=path.join(root,'differences');
   await prepare(output,true);
   const result=await replayComparison(output);
-  expect(result.counts.differences).toBe(5);
-  expect(result.propertyCheckpoint.differences).toEqual(['ny:PBH:1392','ny:PEN:145.00','ny:PEN:145.13']);
+  expect(result.counts.differences).toBe(6);
+  expect(result.propertyCheckpoint.differences).toEqual(['ny:GBS:52','ny:PBH:1392','ny:PEN:145.00','ny:PEN:145.13']);
   const item=result.differences.find((d:any)=>d.sourceKey==='ny:PEN:145.00')!;
   expect(item.packetScope).toContainEqual(expect.objectContaining({id:'ny-vandalism',section:'145.00',scope:expect.any(String)}));
   const scope=(key:string)=>result.differences.find((d:any)=>d.sourceKey===key)!.packetScope;
   expect(item.packetScope.find((r:any)=>r.id==='ny-vandalism')).not.toHaveProperty('applications');
+  expect(scope('ny:GBS:52').map((r:any)=>r.id)).toEqual(['ny-criminal-possession-of-stolen-property']);
   const ownership=scope('ny:PEN:145.13');
   expect(ownership.map((r:any)=>r.id).sort()).toEqual(['ny-pen-145-05-1','ny-pen-145-05-2','ny-vandalism']);
   expect(ownership).toContainEqual(expect.objectContaining({id:'ny-vandalism',applications:['(1)','(2)','(3)','(4)']}));

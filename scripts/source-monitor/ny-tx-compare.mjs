@@ -1,4 +1,5 @@
 /** Conservative source comparison. None of these outcomes grants freshness or eligibility. */
+import {billHtmlText,compareBillPage} from './ny-bill-compare.mjs';
 import {hash} from './ny-tx-inventory.mjs';
 import {fetchDocument} from '../data-review/new-york-readiness/review.mjs';
 import {parseAnchor} from '../data-review/new-york-scope-inventory/review.mjs';
@@ -19,6 +20,31 @@ export function allowedUrl(value) {
   if (url.protocol !== 'https:' || !approved || url.username || url.password || url.port) throw new CollectionError('unapproved_source_host');
   url.hash='';return url.href;
 }
+// These phrases can occur inside statutes and bills. Treat them as access failures
+// only in a page-level denial/challenge surface, never by scanning legislative bodies.
+export function accessBlockedPage(text,contentType=''){
+  if(text.startsWith('%PDF-'))return false;
+  const denial=/^(?:access denied|403 forbidden|forbidden|verify you are human|just a moment(?:\.\.\.)?|attention required!?|captcha|sorry, you have been blocked)[.!:]?$/i;
+  if(!/<[a-z][^>]*>/i.test(text)){
+    const parts=text.trim().split(/\r?\n|:\s*/,2);
+    return text.length<1000&&denial.test(parts[0].trim())&&/\b(?:request blocked|reference\s*(?:#|id)|ref\s*#|ray id|captcha|challenge)\b/i.test(text.slice(parts[0].length));
+  }
+  // Match a gateway heading together with independent provider evidence.
+  // A discussion of access restrictions in ordinary legal text is insufficient.
+  const visible=value=>normalize(billHtmlText(value.replace(/<[^>]+>/g,' ')));
+  const headings=[...text.matchAll(/<(title|h1|h2)\b[^>]*>([^]*?)<\/\1\s*>/gi)].map(m=>visible(m[2]));
+  const denied=headings.some(h=>denial.test(h.split(/\s+(?:\||-)\s+/,1)[0]));
+  const error1020=/^error(?:\s+code)?\s*:?\s*1020\b/i;
+  const code=headings.some(h=>h.split(/\s+(?:\||-)\s+/).some(part=>error1020.test(part)));
+  if(!denied&&!code)return false;
+  const body=visible(text.replace(/<!--[^]*?-->|<(script|style)\b[^>]*>[^]*?<\/\1\s*>/gi,''));
+  const cloudflare=/\bcloudflare\b|\bray id\s*:/i.test(body);
+  const challenge=/<(?:form|div)\b[^>]*(?:id|class)=["'][^"']*(?:challenge-form|cf-challenge|cf-error-details|g-recaptcha|h-captcha)[^"']*["']|\/cdn-cgi\/challenge-platform\//i.test(text);
+  const gateway=/\breference\s*#\s*[a-z\d][a-z\d.-]*|\byou (?:do not|don['’]t) have permission to access\b|\brequest (?:was )?blocked\b|\berrors\.edgesuite\.net\b/i.test(body);
+  const access1020=/\berror(?:\s+code)?\s*:?\s*1020\b/i.test(body)&&/\baccess denied\b/i.test(body);
+  return (denied&&(challenge||gateway||cloudflare||access1020))||(code&&(cloudflare||access1020));
+}
+
 export function createTransport({fetcher=fetch, apiKey, wait=ms=>new Promise(r=>setTimeout(r,ms)), onResponse=()=>{}, maxBytes=12_000_000, timeoutMs=20_000}={}) {
   const cache = new Map();let requests=0;
   async function get(value,{refresh=false}={}) {
@@ -33,7 +59,7 @@ export function createTransport({fetcher=fetch, apiKey, wait=ms=>new Promise(r=>
       try {while(true){const {done,value}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>maxBytes)throw new CollectionError('response_too_large');chunks.push(value);}}
       finally {await reader.cancel().catch(()=>{});reader.releaseLock();}
       const body=Buffer.concat(chunks), text=body.toString('utf8'),contentType=response.headers.get('content-type')??'';
-      if (!bytes || /access denied|403 forbidden|verify you are human|captcha|just a moment/i.test(text)) throw new CollectionError('empty_or_access_blocked');
+      if (!bytes) throw new CollectionError('empty_or_access_blocked');
       if (apiKey && [apiKey,encodeURIComponent(apiKey)].some(key=>text.includes(key))) throw new CollectionError('credential_echo');
       if (/html/i.test(contentType) && !/<\/html\s*>/i.test(text)) throw new CollectionError('incomplete_html');
       const rawSha256=hash(body),result={body,text,rawSha256,contentType,retrievedAt:new Date().toISOString()};
@@ -82,8 +108,9 @@ export function navigationEntries(source, html) {
   }
   return {entries};
 }
-export async function observe(source, transport, {apiKey, previous}={}) {
+export async function observe(source, transport, {apiKey, previous, readLegacyBill}={}) {
   try {
+    if(source.retainedErrors?.length)return {status:'unavailable',failure:'retained_auxiliary_evidence_invalid',retainedErrors:source.retainedErrors,reviewRequired:true};
     if(source.kind==='tx-stale-dependency') {
       return {status:'unavailable',failure:source.failure,reviewRequired:true};
     }
@@ -120,7 +147,29 @@ export async function observe(source, transport, {apiKey, previous}={}) {
       if(result.metadataStatus==='changed'&&['text_unchanged','whitespace_only'].includes(result.status))result.status='publisher_metadata_changed';
     } else {
       raw=await transport.get(source.url);
-      if(source.kind==='tx-statute') {
+      if(source.kind==='ny-bill') {
+        result=compareBillPage(source,raw.text);
+        result.billContentSha256=result.current.sha256;
+        result.retainedComparisonStatus=result.status;
+        const last=previous?.lastSuccess;
+        let prior=last?.billContentSha256;
+        if(last?.rawSha256&&!prior){
+          // The old monitor stored raw document hashes. Only compare equivalent
+          // projections. Keep incomplete evidence reviewable even at migration.
+          const old=readLegacyBill?.(last.rawSha256);
+          if(old!==undefined){
+            if(hash(old)!==last.rawSha256)throw new CollectionError('legacy_bill_hash_mismatch');
+            try {
+              prior=compareBillPage(source,old.toString('utf8')).current.sha256;
+              result.billMigration='prior_page_replayed';
+            } catch {
+              result.billMigration='prior_page_unparseable';
+            }
+          } else result.billMigration='prior_page_missing';
+        }
+        result.observationStatus=!prior?'no_prior_semantic_observation':prior===result.billContentSha256?'same':'changed';
+        if(['bill_evidence_unchanged','bill_baseline_incomplete'].includes(result.status)&&result.observationStatus==='changed')result.status='bill_observed_content_changed';
+      } else if(source.kind==='tx-statute') {
         const url=new URL(source.url);
         if(url.hash!==`#${source.section}`||!url.pathname.startsWith(`/resources/${source.code}/`)) throw Error('Texas source identity mismatch');
         // Reject non-adjacent repeated anchors rather than accepting extractDocument's first group.
@@ -133,6 +182,9 @@ export async function observe(source, transport, {apiKey, previous}={}) {
       } else if(source.entries) {
         const current=navigationEntries(source,raw.text);result=compareEntries(source,current.entries,current.printedOccurrences);
       } else {
+        // Structured sources above validate their own expected identity/container.
+        // Phrase heuristics apply only to unstructured document observations.
+        if(accessBlockedPage(raw.text,raw.contentType))throw new CollectionError('empty_or_access_blocked');
         const pdf=raw.body.subarray(0,5).toString()==='%PDF-';
         if(/\.pdf(?:$|[?#])/i.test(source.url)&&!pdf) throw Error('Expected PDF content');
         if(!pdf&&!/text\/|json|xml/i.test(raw.contentType)) throw Error('Unexpected document type');
@@ -144,19 +196,32 @@ export async function observe(source, transport, {apiKey, previous}={}) {
           limitation:source.limitation??'Raw bytes only: extracted excerpts, legal interpretation and effective dates are not verified'};
       }
     }
-    return {...result,rawSha256:raw.rawSha256,retrievedAt:raw.retrievedAt,reviewRequired:!['text_unchanged','whitespace_only','inventory_unchanged','document_bytes_unchanged'].includes(result.status)};
+    return {...result,rawSha256:raw.rawSha256,retrievedAt:raw.retrievedAt,reviewRequired:!['text_unchanged','whitespace_only','inventory_unchanged','document_bytes_unchanged','bill_evidence_unchanged'].includes(result.status)};
   } catch (error) {
     // Do not propagate network/JSON errors that may contain an API key or source content.
     return {status:'unavailable',failure:error instanceof CollectionError?error.code:error?.name==='TimeoutError'?'transport_timeout':'acquisition_or_identity_validation_failed',reviewRequired:true};
   }
 }
 export function nextState(result, previous) {
-  const fingerprint=hash(JSON.stringify([result.status,result.current?.sha256,result.current?.title,result.publisherMetadata,result.entries,
-    result.status.startsWith('document')?result.rawSha256:null,result.failure]));
+  const fields=[result.retainedComparisonStatus??result.status,result.current?.sha256,result.current?.title,result.publisherMetadata,result.entries,
+    result.status.startsWith('document')?result.rawSha256:null,result.failure];
+  // Preserve pre-existing fingerprints unless quarantined evidence actually exists.
+  if(result.retainedErrors?.length)fields.push(result.retainedErrors);
+  const fingerprint=hash(JSON.stringify(fields));
   const failures=result.status==='unavailable'?(previous?.failures??0)+1:0;
+  // Keep the last good comparison separate from consecutive outage alerts.
+  // Backfill only comparable semantic bill observations. Legacy raw pages still need migration.
+  const last=previous?.lastSuccess;
+  const baseline=last?.fingerprint??previous?.fingerprint;
+  const lastSuccess=last?.billContentSha256 && last.fingerprint===undefined && previous.status!=='unavailable'
+    ? {...last,fingerprint:previous.fingerprint} : last;
+  // The raw-to-semantic transition alone is not a change notification.
+  // Always notify on an actual delta, retained conflict or first-ever observation.
+  const initializingBill=!!previous?.lastSuccess?.rawSha256&&!previous.lastSuccess.billContentSha256&&
+    !!result.billContentSha256&&result.status==='bill_baseline_incomplete'&&result.observationStatus!=='changed';
   return {status:result.status,fingerprint,failures,
-    notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : result.reviewRequired&&previous?.fingerprint!==fingerprint,
-    lastSuccess:result.status!=='unavailable'&&result.rawSha256?{rawSha256:result.rawSha256,...(result.publisherMetadata?{publisherMetadata:result.publisherMetadata}:{}),retrievedAt:result.retrievedAt}:previous?.lastSuccess??null};
+    notify:result.status==='unavailable' ? failures===2 || (previous?.fingerprint!==fingerprint&&failures>2) : !initializingBill&&result.reviewRequired&&baseline!==fingerprint,
+    lastSuccess:result.status!=='unavailable'&&result.rawSha256?{fingerprint,rawSha256:result.rawSha256,...(result.billContentSha256?{billContentSha256:result.billContentSha256}:{}),...(result.publisherMetadata?{publisherMetadata:result.publisherMetadata}:{}),retrievedAt:result.retrievedAt}:lastSuccess??null};
 }
 
 /** A release rollover or failed second index check invalidates all affected federal observations. */
