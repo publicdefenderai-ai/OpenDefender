@@ -1,0 +1,29 @@
+{
+  "section": "145.00(2)",
+  "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(2).pdf",
+  "downloadUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00%282%29.pdf",
+  "retrievedAt": "2026-12-16T22:51:46.029628+00:00",
+  "timing": "browser_export_file_last_write_utc",
+  "acquisitionMethod": "official_court_browser_pdf_export",
+  "rawDocumentRetained": true,
+  "pageSha256": "45c6c2f47d42183a3e09b870b5d234132d066a00beb929d705e2b11c536b5b40",
+  "extraction": "PyMuPDF 1.26.5 get_text() default, complete pages",
+  "pages": [
+    " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n \n \n \n \n  \n \n \n \n \n  \nCRIMINAL MISCHIEF IN THE FOURTH DEGREE \n(Destruction of Abandoned Building) \nPenal Law § 145.00(2) \n(Committed on or after Sept. 1, 1983) \nThe (specify) count is Criminal Mischief in the Fourth \nDegree. \nUnder our law, a person is guilty of Criminal Mischief in the \nFourth Degree when that person, having no right to do so nor any \nreasonable ground to believe that he or she has such right, \nintentionally participates in the destruction of an abandoned \nbuilding. \nThe following terms used in that definition have a special \nmeaning: \nIntent means conscious objective or purpose. Thus a \nperson INTENTIONALLY participates in the destruction of an \nabandoned building when his or her conscious objective or \npurpose is to participate in the destruction of an abandoned \nbuilding.1 \nABANDONED BUILDING means a dwelling, which has \nbeen certified by the municipality as being abandoned.2 \nDESTRUCTION OF AN ABANDONED BUILDING occurs \nwhen a person intentionally removes or damages any fixture or \npart of the structure of an abandoned building.3 \nIn order for you to find the defendant guilty of this crime, the \nPeople are required to prove, from all of the evidence in the case \nbeyond a reasonable doubt, both of the following two elements: \n1See Penal Law § 15.05(1). \n2See Real Property Actions and Proceedings Law § 1971. \n3See Real Property Actions and Proceedings Law § 1971-a. \n",
+    " \n \n  \n  \n \n  \n \n  \n   \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n1. \nThat on or about (date) , in the county of (county), the \ndefendant, (defendant's name) , intentionally participated \nin the destruction of an abandoned building; and \n2. \nThat the defendant had no right to do so nor any \nreasonable ground to believe that he/she had such right. \nIf you find the People have proven beyond a reasonable \ndoubt both of those elements, you must find the defendant guilty \nof this crime. \nIf you find the People have not proven beyond a reasonable \ndoubt either one or both of those elements, you must find the \ndefendant not guilty of this crime. \n2 \n"
+  ],
+  "matches": [
+    {
+      "id": "certification",
+      "page": 1
+    },
+    {
+      "id": "destruction",
+      "page": 1
+    },
+    {
+      "id": "intent",
+      "page": 1
+    }
+  ]
+}
