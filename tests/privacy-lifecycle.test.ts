@@ -97,7 +97,7 @@ describe('multi-server public deletion safeguards', () => {
         const values = req.session as typeof req.session & { marker?: string };
         const prior = values.marker;
         values.marker = 'local';
-        res.json({ id: req.sessionID, prior });
+        res.json({ id: req.sessionID, prior, ...(req.query.age ? { age: req.session.cookie.originalMaxAge } : {}) });
       });
       return app;
     }
@@ -108,7 +108,13 @@ describe('multi-server public deletion safeguards', () => {
     const id = first.body.id;
     expect(id).toMatch(/^od1-/);
     expect((await request(worker('different')).get('/').set('Cookie', cookie)).body.id).not.toBe(id);
-    vi.setSystemTime(Date.now() + PRIVATE_RECORD_TTL_MS - 1000);
+    const issued = Date.now();
+    vi.setSystemTime(issued - 1000);
+    expect((await request(worker('shared')).get('/?age=1').set('Cookie', cookie)).body)
+      .toEqual({ id, age: PRIVATE_RECORD_TTL_MS });
+    vi.setSystemTime(issued - 60_001);
+    expect((await request(worker('shared')).get('/').set('Cookie', cookie)).body.id).not.toBe(id);
+    vi.setSystemTime(issued + PRIVATE_RECORD_TTL_MS - 1000);
     expect((await request(b).get('/').set('Cookie', cookie)).body).toEqual({ id });
     vi.setSystemTime(Date.now() + 1001);
     for (const app of [a,b,worker('shared')]) {

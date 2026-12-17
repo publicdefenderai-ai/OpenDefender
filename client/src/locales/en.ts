@@ -5562,7 +5562,7 @@ export default {
       },
       "autoDelete": {
         "title": "Short-lived case records",
-        "description": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Operational logs and provider records follow separate retention schedules."
+        "description": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules."
       },
       "serverRestart": {
         "title": "Forms and tools that work in your browser",
@@ -5646,7 +5646,7 @@ export default {
       "title": "Technical Details",
       "sessions": {
         "title": "Session Data and Cookies",
-        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels. If Case Guidance is interrupted, this tab may temporarily save your answers for recovery. They expire after six hours. A suspended tab may clear them when it resumes."
+        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels. If Case Guidance is interrupted, this tab may temporarily save your answers for recovery. They expire after six hours. In a suspended tab, saved answers may remain beyond six hours until the tab resumes."
       },
       "logs": {
         "title": "Server Logs",
@@ -8696,7 +8696,7 @@ export default {
       "p1": "Features identified as AI-assisted use Anthropic's Claude Sonnet 4.6. They include Case Roadmap and chat guidance, mitigation narrative polishing, document summaries, and attorney document generation and summarization.",
       "p2": "The Case Roadmap includes a rules-based mode and can use that mode if AI is unavailable. In rules-based mode, no Roadmap input is sent to Anthropic. Most other AI-assisted features return an error if Anthropic is unavailable rather than silently substituting non-AI output.",
       "p3": "Static rights, support, screening, and resource pages do not generate their text with AI at request time. Their content draws from public legal sources and curated or sometimes synthesized datasets, and may still be incomplete, estimated, outdated, mistranslated, or wrong.",
-      "p4": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Operational logs and provider records follow separate retention schedules.",
+      "p4": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules.",
       "p5": "AI-generated text is not a substitute for advice from a licensed attorney and is not tailored to every fact. AI can omit information, make mistakes, or produce outdated citations. Verify important details, deadlines, and citations with an attorney and current official sources.",
       "p6_pre": "Before AI processing, we attempt to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers. Automated redaction may miss sensitive details, so avoid submitting unnecessary personal information. See our",
       "p6_post": "for the full details on data handling."

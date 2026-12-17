@@ -13,7 +13,8 @@ const coordinator = new SessionClear(pool, 'synthetic-worker-test-secret', 1800)
 const server = await registerRoutes(app, { sessionClear: coordinator });
 server.listen(0, '127.0.0.1', () => process.send!(server.address()));
 process.on('message', async ({ read, pause, drain, related }) => {
-  if (pause) coordinator.close();
+  // Simulate a stalled poller without performing graceful shutdown.
+  if (pause) clearInterval(coordinator['timer']);
   if (drain) await coordinator.drain();
   if (related) {
     process.send!([

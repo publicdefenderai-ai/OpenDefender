@@ -38,6 +38,10 @@ for (const [lang, locale] of Object.entries({ en, es, zh })) {
   it('distinguishes local recovery, deletion coordination and external retention in ' + lang, () => {
     const policy = locale.translation.privacyPolicy;
     expect(policy.technical.sessions.description).toMatch(/temporarily save|guardar temporalmente|暂存/);
+    for (const copy of [policy, locale.translation.disclaimers]) {
+      expect(JSON.stringify(copy)).toMatch(/audit and security metadata|auditoría y seguridad|审计和安全/);
+    }
+    expect(policy.technical.sessions.description).toMatch(/beyond six hours|más de seis horas|暂停/);
     expect(JSON.stringify(policy)).toMatch(/shared database|base de datos compartida|共享数据库/);
     expect(JSON.stringify(locale.translation.disclaimers)).toMatch(/shared database|base de datos compartida|共享数据库/);
     expect(privacySupplementCopy[lang as keyof typeof privacySupplementCopy].government.body)

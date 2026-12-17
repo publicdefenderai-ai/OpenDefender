@@ -1,5 +1,10 @@
 -- Apply explicitly before enabling the release on every instance.
 -- Opaque coordination tokens only. No content, raw identifiers or provider IDs.
+-- A lapsed worker ID cannot renew. Its old tickets stay fenced on resume.
+CREATE TABLE IF NOT EXISTS public.session_clear_workers (
+  worker uuid PRIMARY KEY,
+  lease_until timestamptz NOT NULL
+);
 CREATE TABLE IF NOT EXISTS public.session_clear_tickets (
   ticket uuid PRIMARY KEY,
   worker uuid NOT NULL,
