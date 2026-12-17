@@ -55,7 +55,7 @@
     "content:review:resources": "tsx scripts/content-review/review-content.ts resources",
     "content:report": "tsx scripts/content-review/generate-report.ts",
     "content:all": "npm run content:review && npm run content:report",
-    "test:batch-consistency": "vitest run tests/public-source-coverage.test.ts tests/source-readiness-contract.test.ts tests/guidance-route.test.ts",
+    "test:batch-consistency": "vitest run tests/state-guidance-output.test.ts tests/public-source-coverage.test.ts tests/source-readiness-contract.test.ts tests/guidance-route.test.ts",
     "prepare:ocr": "node scripts/privacy/prepare-ocr-models.mjs"
   },
   "dependencies": {

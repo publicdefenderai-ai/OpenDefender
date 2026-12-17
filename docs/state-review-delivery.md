@@ -18,6 +18,8 @@ Use the existing source inventories to acquire each distinct identity once per c
 
 ## Review handoff and verification
 
+Every state handoff includes [Case Guidance output evidence](state-guidance-verification.md). Reconcile earlier reviews against the same standard. The research lane supplies expected facts and holds. Integration owns output checks and outstanding delivery evidence. Keep gaps visible through state closeout.
+
 Before handoff, refresh remote references, resolve exact base/head SHAs, inspect combined merge order and run:
 
 ```sh
