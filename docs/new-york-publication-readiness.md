@@ -223,6 +223,8 @@ The report lists every pending or flagged field by ID. A successful check means 
 
 ## Stolen property inferences
 
+The [court-original comparison](new-york-theft-court.md) now supplies the six PDFs for both theft identities. Earlier reader-only acquisition limits describe the original packets. The first-publication and statewide inventories both replay the new evidence.
+
 The [qualification profile](../scripts/data-review/new-york-stolen-property-inferences/candidate-profile.json) attaches only to the fifth-degree [§165.40](https://www.nysenate.gov/legislation/laws/PEN/165.40) research identity. It creates no additional charges. Each [§165.55](https://www.nysenate.gov/legislation/laws/PEN/165.55) paragraph has a separate statutory span, predicate and court page. The inferences are optional, with the predicate facts proved beyond a reasonable doubt.
 
 | Paragraph | Predicate | Possible inference |

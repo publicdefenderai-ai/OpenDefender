@@ -1,0 +1,12 @@
+{
+  "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/155/AC.155.Obtain.pdf",
+  "retrievedAt": "2026-12-17T16:01:53.731296+00:00",
+  "timing": "browser_export_file_last_write_utc",
+  "acquisitionMethod": "official_court_browser_pdf_export",
+  "rawDocumentRetained": true,
+  "pageSha256": "7198f1909cbbc8a841c65c846f14eebbfba79ea9a66da243b619d3235707952d",
+  "extraction": "PyMuPDF 1.26.5 get_text() default, complete pages",
+  "pages": [
+    " \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \nDEFINITION OF OBTAIN \nIf necessary, the definition of “obtain” can be added: \nOBTAIN includes, but is not limited to, the bringing about of \na transfer or purported transfer of property or of a legal interest \ntherein, whether to the obtainer or another.1 \n1 Penal Law § 155.00(2). \n"
+  ]
+}

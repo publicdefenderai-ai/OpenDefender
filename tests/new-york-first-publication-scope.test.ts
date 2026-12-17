@@ -18,7 +18,7 @@ describe('bounded NY prerequisite view of existing collector',()=>{
   const {inventory:i}=await firstPublication(await loadResearch());
   for(const a of i.firstPublicationPrerequisites.artifacts)expect(hash(fs.readFileSync(a.path))).toBe(a.sha256);
   expect(i.records[2].unresolved.join(' ')).toContain('145.00(2) abandoned-building research supplied');expect(i.records[3].unresolved.join(' ')).toContain('camp instruction/regulatory applicability and railroad-purpose gloss remain held');
-  expect(i.firstPublicationPrerequisites.incorporated.map((p:any)=>p.pr)).toEqual([442,332,334]);
+  expect(i.firstPublicationPrerequisites.incorporated.map((p:any)=>p.pr ?? p.packet)).toEqual(['new-york-theft-court',442,332,334]);
   expect(i.firstPublicationPrerequisites.incorporated.every((p:any)=>p.clearsHold===false)).toBe(true);
  });
  it('does not discard same-key retained conflicts or mutate broad inventory',async()=>{

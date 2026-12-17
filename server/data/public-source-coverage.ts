@@ -782,9 +782,15 @@ function buildCoverageTargets(
     });
 }
 
-export function buildPublicSourceCoverageReport(): PublicSourceCoverageReport {
+/** Offline candidates for coverage and guidance checks. Runtime freshness
+ * and deployment eligibility are evaluated separately. */
+export function buildPublicSourceCoverageInputs(): CoverageInput[] {
   assertPublicSourceCoverageRegistry();
-  const inputs = [buildCaliforniaInput(), ...buildCoverageInputs()];
+  return [buildCaliforniaInput(), ...buildCoverageInputs()];
+}
+
+export function buildPublicSourceCoverageReport(): PublicSourceCoverageReport {
+  const inputs = buildPublicSourceCoverageInputs();
   const jurisdictions = CURRENT_PUBLIC_SOURCE_JURISDICTIONS.map((jurisdiction) => {
     const input = inputs.find((candidate) => candidate.jurisdiction === jurisdiction);
     if (!input) throw new Error(`Missing public-source coverage input for ${jurisdiction}`);

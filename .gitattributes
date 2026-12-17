@@ -5,3 +5,8 @@ scripts/data-review/new-york-mischief-history/A614.json -text
 scripts/data-review/new-york-school-camp-instructions/camp-offense.json -text
 scripts/data-review/new-york-*-instructions/court-?.json -text
 scripts/data-review/new-york-*-instructions/court-originals/*.pdf binary
+scripts/data-review/new-york-strangulation/court-*.json -text
+scripts/data-review/new-york-strangulation/court-originals/*.pdf binary
+
+scripts/data-review/new-york-theft-court/*.json -text
+scripts/data-review/new-york-theft-court/*.pdf binary
