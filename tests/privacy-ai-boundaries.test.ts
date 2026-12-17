@@ -128,6 +128,41 @@ it('handles many CRLF blank lines without reinterpreting CRLF as two competing s
 
 describe('Chinese names in narratives', () => {
   it.each([
+    ...'关關汤湯武乔喬文聂聶柳包甘祝翁季伍麦麥区區甄霍岳柯纪紀',
+    '司徒', '东方', '東方', '皇甫', '公孙', '公孫', '令狐',
+  ])('covers surname %s in person context', surname => {
+    expect(redactText('证人'+surname+'明远看到。')).toBe('证人[REDACTED_NAME]看到。');
+  });
+
+  it.each([
+    '被告于上午出庭', '被告于下周出庭', '周一出庭', '律师马上出庭', '万一不能出庭',
+    '被告向我说明情况', '被告于周日出庭', '律師馬上出庭', '週五出庭', '週末出庭',
+    ...['方面','于是','安排','常常','高法','江苏','江蘇','上午','下午','晚上','凌晨','当晚','同日','本周','上周','下周','白天'].map(word => '被告'+word+'出庭'),
+  ])('preserves non-name expressions in %s', text => expect(redactText(text)).toBe(text));
+
+  it.each([
+    ['证人张三和李四都出庭', '证人[REDACTED_NAME]和[REDACTED_NAME]都出庭'],
+    ['证人王芳、李明远都出庭', '证人[REDACTED_NAME]、[REDACTED_NAME]都出庭'],
+    ['李明远对我说', '[REDACTED_NAME]对我说'],
+    ['被告人李明远被判有罪', '被告人[REDACTED_NAME]被判有罪'],
+    ['证人李明远看到了', '证人[REDACTED_NAME]看到了'],
+    ['后来李明远说', '后来[REDACTED_NAME]说'],
+    ['李明远还没有', '[REDACTED_NAME]还没有'],
+    ['“李明远”说', '“[REDACTED_NAME]”说'],
+    ['证人（李明远）', '证人（[REDACTED_NAME]）'],
+    ['「李明遠」說', '「[REDACTED_NAME]」說'],
+    ['证人王芳说。', '证人[REDACTED_NAME]说。'],
+    ['我和王芳都出庭', '我和[REDACTED_NAME]都出庭'],
+    ['我和周一鸣一起', '我和[REDACTED_NAME]一起'],
+    ['证人张国才说', '证人[REDACTED_NAME]说'],
+    ['我和王才一起', '我和[REDACTED_NAME]一起'],
+    ['我叫张国才说', '我叫[REDACTED_NAME]说'],
+  ])('keeps the predicate when redacting %s', (input, expected) => {
+    expect(redactText(input)).toBe(expected);
+    expect(redactText(expected)).toBe(expected);
+  });
+
+  it.each([
     ['我和李明远一起去了法院。', '我和[REDACTED_NAME]一起去了法院。'],
     ['我和李明远去了法院。', '我和[REDACTED_NAME]去了法院。'],
     ['李明远和我一起出庭。', '[REDACTED_NAME]和我一起出庭。'],
@@ -179,7 +214,7 @@ describe('Chinese names in narratives', () => {
   });
 
   it('keeps names out of single, batch and mitigation provider requests while preserving the legal context', async () => {
-    const text = '我和李明远一起去了法院。开庭日期：2030年12月10日。案号 CR1234567。18 U.S.C. § 1343';
+    const text = '证人张国才说。被告于上午出庭。证人王芳、李明远都出庭。我和李明远一起去了法院。开庭日期：2030年12月10日。案号 CR1234567。18 U.S.C. § 1343';
     const document = { file: Buffer.from(text), mimeType:'text/plain', filename:'fictional.txt', language:'zh' as const };
     mocks.batchCreate.mockResolvedValue({id:'synthetic-batch',created_at:'2030-01-01'});
     await summarizeDocument(document);
@@ -190,7 +225,8 @@ describe('Chinese names in narratives', () => {
     payloads.push(mocks.create.mock.calls.at(-1)?.[0]);
     for (const payload of payloads) {
       const body = JSON.stringify(payload);
-      expect(body).not.toContain('李明远');
+      expect(body).not.toMatch(/李明远|张国才|王芳/);
+      expect(body).toContain('证人[REDACTED_NAME]说。被告于上午出庭。证人[REDACTED_NAME]、[REDACTED_NAME]都出庭。');
       for (const part of ['[REDACTED_NAME]', '一起去了法院', '2030年12月10日', 'CR1234567', '18 U.S.C. § 1343']) {
         expect(body).toContain(part);
       }

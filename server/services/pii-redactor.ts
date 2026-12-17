@@ -261,43 +261,63 @@ const LABELLED_BIRTH_DATE = new RegExp(
 // surname and a person-specific context. A surname alone is too ambiguous.
 // Keep OCR spacing local to the match and never span separate form lines.
 const hanGap = String.raw`[ \t\u00a0\u3000]{0,4}`;
-const surnames = '王李张張刘劉陈陳杨楊黄黃赵趙吴吳周徐孙孫马馬朱胡郭何林高罗羅郑鄭梁谢謝宋唐许許韩韓冯馮邓鄧曹彭曾肖田董袁潘于余叶葉蒋蔣杜苏蘇魏程吕呂丁沈任姚卢盧傅钟鍾鐘姜崔谭譚廖范範汪陆陸金石戴贾賈韦韋夏邱方侯邹鄒熊孟秦白江阎閻薛尹段雷黎史龙龍陶贺賀顾顧毛郝龚龔邵万萬钱錢严嚴赖賴萧蕭蔡洪葛邢安易常温溫施鲁魯庄莊莫孔向康齐齊梅蓝藍艾童邝鄺';
-const compoundSurnames = ['欧阳', '歐陽', '司马', '司馬', '上官', '诸葛', '諸葛', '夏侯', '慕容'];
+// Include the top 100 from Taiwan's 2018 household registration statistics,
+// plus mainland and diaspora variants. Spelling is a cue, never proof of a name.
+// https://www.ris.gov.tw/documents/data/5/2/107namestat.pdf
+// Compound surname examples from the 2021 national name report:
+// https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html
+const frequent = '陳林黃張李王吳劉蔡楊許鄭謝洪郭邱曾廖賴徐周葉蘇莊呂江何蕭羅高潘簡朱鍾游彭詹胡施沈' +
+  '余盧梁趙顏柯翁魏孫戴范方宋鄧杜傅侯曹薛丁卓阮馬董温唐藍石蔣古紀姚連馮歐程湯黄田康' +
+  '姜白汪鄒尤巫钟黎涂龔嚴韓袁金童陸夏柳凃邵';
+const surnames = frequent + '陈黄张吴刘杨许郑谢赖叶苏庄吕萧罗简钟鐘卢赵颜孙邓马溫蓝蒋纪连冯欧汤邹龚严韩陆' +
+  '肖于任崔谭譚範贾賈韦韋熊孟秦阎閻尹段雷史龙龍陶贺賀顾顧毛郝万萬钱錢葛邢安易常鲁魯莫孔向齐齊梅艾邝鄺' +
+  '关關武乔喬文聂聶包甘祝季伍麦麥区區甄霍岳';
+const compoundSurnames = ['欧阳', '歐陽', '司马', '司馬', '上官', '诸葛', '諸葛', '夏侯', '慕容',
+  '司徒', '东方', '東方', '皇甫', '公孙', '公孫', '令狐', '尉迟', '尉遲', '申屠', '端木'];
 const spacedWords = (words: string[]) => '(?:' + words.map(word => [...word].join(hanGap)).join('|') + ')';
 const familyName = `(?:${spacedWords(compoundSurnames)}|[${surnames}])`;
-const fullName = String.raw`${familyName}(?:${hanGap}\p{Script=Han}){1,2}?`;
+// Stop before a complete predicate (王芳都出庭, 王芳说). Never treat
+// 才 as a boundary on its own, so 张国才说 and 王才一起 keep the full name masked.
+const given = String.raw`(?![未没沒不无無非否勿已还還仍也曾将將应應会會能要在])\p{Script=Han}`;
+const fullName = `${familyName}${hanGap}${given}(?:${hanGap}${given})??`;
 const personCue = spacedWords([
-  '我和', '我与', '我與', '我跟', '我叫', '他叫', '她叫', '名叫', '陪同', '联系了', '聯繫了', '见到了', '見到了',
+  '后来', '後來', '随后', '隨後', '之后', '之後', '我和', '我与', '我與', '我跟', '我叫', '他叫', '她叫', '名叫', '陪同', '联系了', '聯繫了', '见到了', '見到了',
   '律师', '律師', '证人', '證人', '被告人', '被告', '原告', '当事人', '當事人', '申请人', '申請人', '受害人', '嫌疑人',
 ]);
-// Try the shorter name first. Include modifiers in the lookahead so that
-// 张三未出庭 keeps 未 (did not) with the verb, never with the name.
 const modifier = spacedWords([
   '从未', '從未', '按时', '按時', '准时', '準時', '都', '并没有', '並沒有', '没有', '沒有', '并未', '並未', '不能', '未能', '未曾', '不会', '不會',
   '已经', '已經', '昨天', '今天', '明天', '当天', '當天', '当时', '當時', '曾经', '曾經',
-  '没', '沒', '未', '不', '已', '将', '將', '要', '应', '應', '能', '会', '會', '也', '曾', '仍', '才', '在',
+  '没', '沒', '未', '不', '已', '将', '將', '要', '应', '應', '能', '会', '會', '也', '曾', '仍', '在', '还', '還',
 ]);
 const action = spacedWords([
-  '见面', '見面', '一起', '一同', '表示', '告诉我', '告訴我', '说', '說', '作证', '作證', '出庭', '到庭',
+  '对我说', '對我說', '被判', '看到了', '看到', '看见', '看見', '还没有', '還沒有', '还没', '還沒', '见面', '見面', '一起', '一同', '表示', '告诉我', '告訴我', '说', '說', '作证', '作證', '出庭', '到庭',
   '被捕', '被拘留', '被逮捕', '签字', '簽字', '去了法院', '去过法院', '去過法院', '去法院',
   '去开庭', '去開庭', '在法院', '在法庭', '在场', '在場', '和我', '与我', '與我', '是我的',
 ]);
 const personAction = `(?:${modifier}${hanGap}){0,2}${action}`;
-const punctuation = '[，。；：！？,.;:!?]';
+// A conjunction is a name boundary only before another plausible name.
+const nextName = `[和与與]${hanGap}${fullName}(?=${hanGap}${personAction})`;
+const punctuation = '[，。；：！？、,.;:!?]';
+const opening = String.raw`[“‘「『《【（"'(\[]`;
+const closing = String.raw`[”’」』》】）"')\]]`;
+// A quotation or list may contain just a name. Plain prose at a
+// sentence boundary still needs an action, even for common surnames.
 const afterCue = new RegExp(
-  `(${personCue}${hanGap}(?:[:：]${hanGap})?)(${fullName})(?=${hanGap}(?:${personAction}|${punctuation}|$))`, 'gmu',
+  `((?:${personCue}${hanGap}(?:[:：]${hanGap})?|、|${opening})${hanGap})(${fullName})` +
+  `(?=${hanGap}(?:${personAction}|${nextName}|${punctuation}|${closing}|$))`, 'gmu',
 );
 const actingSubject = new RegExp(
-  `((?:^|${punctuation})${hanGap})(${fullName})(?=${hanGap}${personAction})`, 'gmu',
+  `((?:^|${punctuation})${hanGap})(${fullName})(?=${hanGap}(?:${personAction}|${nextName}|、))`, 'gmu',
 );
 
-// Common roles, institutions and time expressions can start with a surname.
+const joinedSubject = new RegExp(
+  String.raw`(\[REDACTED_NAME\]${hanGap}[和与與]${hanGap})(${fullName})(?=${hanGap}${personAction})`, 'gu',
+);
+const timeExpression = /^(?:于|於)?(?:上午|下午|晚上|早上|凌晨|中午|当晚|當晚|同日|白天|马上|馬上|当日|當日|今[日天]|明[日天]|昨[日天]|本月|次日|当庭|當庭|[本上下这這]?[周週][一二三四五六日天末]?|星期[一二三四五六日天])$/u;
+const ordinaryExpression = /^(?:万一|萬一|向我|向我说|向我說|向我说明|方面|于是|於是|安排|常常|高法|江苏|江蘇|何时|何時|何人|高院|高法院|高等|陈述|陳述|曾经|曾經|曾于|曾於|曾多次|向法院|向法庭)$/u;
 function maskChineseName(match: string, before: string, name: string) {
   const compact = name.replace(/\s/gu, '');
-  // Prefer a missed match to dropping a trailing negation or qualifier.
-  if (/[未没沒不无無非否勿才已还還仍也曾将將应應会會能要在]$/u.test(compact)) return match;
-  if (/^(?:何时|何時|何人|高院|高法院|高等|陈述|陳述|曾经|曾經|曾于|曾於|曾多次|向法院|向法庭)$/u.test(compact)) return match;
-  if (/^[于於](?:周.|週.|当日|當日|今[日天]|明[日天]|昨[日天]|本月|次日|当庭|當庭)$/u.test(compact)) return match;
+  if (timeExpression.test(compact) || ordinaryExpression.test(compact)) return match;
   if (/(?:律师|律師|法官|警官|检方|檢方|警方|法院|法庭)$/u.test(compact)) return match;
   return before + '[REDACTED_NAME]';
 }
@@ -317,6 +337,7 @@ export function redactText(text: string | undefined): string {
     .replace(LABELLED_BIRTH_DATE, '$1[REDACTED_DOB]')
     .replace(afterCue, maskChineseName)
     .replace(actingSubject, maskChineseName)
+    .replace(joinedSubject, maskChineseName)
     .replace(CHINESE_MULTILINE_NAME, '$1[REDACTED_NAME]')
     .replace(/(\b(?:my name is|client name|full name|me llamo|mi nombre es|nombre completo)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
     .replace(/(^[ \t]*(?:name|nombre)\s*:[ \t]*)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/gimu, '$1[REDACTED_NAME]')

@@ -5539,7 +5539,7 @@ export default {
       },
       "anonymizedData": {
         "title": "Información de uso agregada",
-        "description": "Puede usar la orientación pública sin crear una cuenta. Agrupamos datos de uso de distintas visitas para mejorar el servicio. Podemos usar estos resúmenes con los siguientes fines.",
+        "description": "Puede usar la orientación pública sin crear una cuenta. Podemos usar información de uso agregada para mejorar el servicio con los siguientes fines.",
         "usage": {
           "metrics": "Comprender cómo se utiliza nuestra plataforma para mejorar la experiencia del usuario",
           "improvements": "Identificar características y recursos que son más útiles",
@@ -8709,9 +8709,9 @@ export default {
     },
     "screeningTools": {
       "title": "Herramientas de Evaluación y Elegibilidad",
-      "p1": "La herramienta de evaluación para la eliminación de antecedentes procesa sus respuestas en su navegador mediante un árbol de decisiones, sin usar IA.",
-      "p2": "La herramienta de evaluación de consecuencias colaterales también procesa sus respuestas en su navegador sin usar IA. Señala posibles efectos en la vivienda, el empleo, la inmigración, la custodia y otros ámbitos.",
-      "p3": "La lista de admisión de la defensa pública permite a abogados y defensores ingresar respuestas y crear un archivo .docx en su navegador. Los archivos descargados permanecen en el dispositivo.",
+      "p1": "El Evaluador de Elegibilidad para Eliminación de Antecedentes procesa sus respuestas en su navegador mediante un árbol de decisiones, sin usar IA.",
+      "p2": "El Verificador de consecuencias colaterales también procesa sus respuestas en su navegador sin usar IA. Señala posibles efectos en la vivienda, el empleo, la inmigración, la custodia y otros ámbitos.",
+      "p3": "La Lista de Verificación de Admisión permite a abogados y defensores ingresar respuestas y crear un archivo .docx en su navegador. Los archivos descargados permanecen en el dispositivo.",
       "browserRequests": "Estas tres herramientas no envían sus respuestas a nuestros servidores. El navegador sigue haciendo las solicitudes habituales para cargar las páginas.",
       "p4": "El formulario principal y la exportación local .docx del Constructor de Memorandos funcionan en su navegador. El Pulido con IA opcional envía los campos completados mediante nuestro servidor a Claude de Anthropic. OpenDefender no guarda esa solicitud en una base permanente de memorandos, pero se aplica el procesamiento operativo estándar y Anthropic generalmente elimina los datos de la API en un plazo de 30 días, con excepciones por seguridad o requisitos legales.",
       "p5": "La Guía de Identificación de Errores en Hojas de Antecedentes y la información sobre derechos de la FCRA son únicamente informativas. Describen procesos y derechos generales. Verifique todos los procedimientos de disputa y plazos directamente con la agencia correspondiente — el FBI, el repositorio penal de su estado, o la empresa de verificación de antecedentes."

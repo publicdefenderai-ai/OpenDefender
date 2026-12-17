@@ -5537,7 +5537,7 @@ export default {
       },
       "anonymizedData": {
         "title": "Aggregate usage information",
-        "description": "You can use public guidance without creating an account. We combine usage information across visits to help improve the service. We may use these summaries for the following purposes.",
+        "description": "You can use public guidance without creating an account. We may use aggregate usage information to improve the service in the following ways.",
         "usage": {
           "metrics": "Understanding how our platform is used to improve user experience",
           "improvements": "Identifying features and resources that are most helpful",

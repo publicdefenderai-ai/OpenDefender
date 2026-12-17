@@ -64,7 +64,14 @@ for (const [lang, locale] of Object.entries({ en, es, zh })) {
       expect(text).toMatch(/case numbers|números de caso|案号/);
       expect(text).toMatch(/may remain|pueden quedar|可能保留/i);
     }
+    expect(anonymizedData.description).toMatch(/may use aggregate|Podemos usar información de uso agregada|可能会使用汇总/);
+    expect(anonymizedData.description).not.toMatch(/across visits|distintas visitas|多次访问/);
     const tools = disclaimers.screeningTools;
+    if (lang !== 'en') {
+      expect(tools.p1).toContain(locale.translation.screener.title);
+      expect(tools.p2).toContain(locale.translation.home.doors.door2.link3);
+      expect(tools.p3).toContain(locale.translation.howTo.sections.attorneyTools.intakeChecklist.title);
+    }
     expect([tools.p1,tools.p2,tools.p3].join(' ')).not.toMatch(/no server calls|no realiza llamadas|不.*服务器/);
     expect(tools.browserRequests).toMatch(/ordinary requests|solicitudes habituales|常规网站请求/);
     expect(tools.browserRequests).toMatch(/do not send your answers|no envían sus respuestas|不会将您的回答/);
