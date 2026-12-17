@@ -593,11 +593,11 @@ export const JURISDICTION_PROCEDURE_RULES: Record<string, JurisdictionProcedureR
 
   // ── Arizona ───────────────────────────────────────────────────────────────
   AZ: {
-    arraignment: '24 hours',
+    arraignment: 'Within 10 days in custody or 30 days out of custody after filing, subject to Rule 14.2 exceptions',
     speedy_trial: '150 days (felony, in custody) / 180 days (felony, not in custody) / 90 days (misdemeanor)',
     bail_hearing: '24 hours',
-    arraignmentHours: 24,
-    arraignmentSource: 'Ariz. R. Crim. P. 4.1 — initial appearance within 24 hours of arrest',
+    arraignmentHours: 240, // In-custody filing interval only. Never an arrest-based clock.
+    arraignmentSource: 'Ariz. R. Crim. P. 14.2',
     bailHearingHours: 24,
     bailHearingSource: 'Ariz. R. Crim. P. 4.1; bail set at initial appearance',
     speedyTrialDays: {
@@ -614,8 +614,8 @@ export const JURISDICTION_PROCEDURE_RULES: Record<string, JurisdictionProcedureR
     },
     bailStructure: 'cash_bail',
     notes: 'Arizona has a constitutional right to bail except for capital offenses or offenses showing proof evident. Ariz. Const. Art. II § 22.',
-    preliminaryHearing: 'Within 10 days if in custody (Ariz. R. Crim. P. 5.1)',
-    discoveryDeadline: '10 days after arraignment (Ariz. R. Crim. P. 15.1)',
+    preliminaryHearing: 'For felony complaints, 10 days in custody or 20 days out of custody after initial appearance, subject to exceptions (Rule 5.1)',
+    discoveryDeadline: 'Prosecution disclosures in superior court generally within 30 days of arraignment (Rule 15.1)',
     publicDefenderIncome: 'Case-by-case determination',
     bailSystem: 'Traditional bail system',
     dataConfidence: 'high',
@@ -2040,6 +2040,15 @@ export function buildJurisdictionContextBlock(jurisdiction: string): string | nu
   if (!rule || rule.dataConfidence === 'low') {
     return null; // Do not inject; let Claude use its training data with uncertainty flagging
   }
+
+  // Initial appearance and arraignment have different triggering events.
+  if (key === 'AZ') return [
+    'JURISDICTION CONTEXT — AZ (Arizona Rules of Criminal Procedure)',
+    'Rule 4.1: initial appearance within 24 hours of arrest if held. This is not an arraignment deadline.',
+    'Rule 5.1: ' + rule.preliminaryHearing + '. Indictment can bypass a preliminary hearing.',
+    'Rule 14.2: arraignment follows the charging process. ' + rule.arraignment + ' (indictment, information or complaint).',
+    'Do not assume that any of these events occurred based solely on release.',
+  ].join('\n');
 
   const qualifier = rule.dataConfidence === 'medium'
     ? 'generally'

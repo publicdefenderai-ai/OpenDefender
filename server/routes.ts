@@ -1,3 +1,4 @@
+import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import { BatchAccess } from './utils/batch-access';
 import { protectPrivateResponses } from './utils/private-responses';
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
@@ -1951,7 +1952,7 @@ export async function registerRoutes(
       res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
-      const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      const resolvedChargeInput = await resolveChargeInput(req.body.chargesUnknown === true ? [] : validatedData.charges, validatedData.jurisdiction);
       if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
@@ -2050,7 +2051,7 @@ export async function registerRoutes(
       res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
-      const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      const resolvedChargeInput = await resolveChargeInput(req.body.chargesUnknown === true ? [] : validatedData.charges, validatedData.jurisdiction);
       if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         sendEvent({
@@ -2089,7 +2090,8 @@ export async function registerRoutes(
         try {
           guidance = await streamClaudeGuidance(
             caseDataWithFlags as any,
-            (text) => sendEvent({ type: 'chunk', text }),
+            // Progress only. Raw provider text has not passed the output guards.
+            (text) => sendEvent({ type: 'chunk', text: '', characters: text.length }),
             sessionId,
             providerRequests.get(res)?.signal,
           );
@@ -2179,7 +2181,7 @@ export async function registerRoutes(
       res.locals.guidanceCaseId = sessionId;
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
-      const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      const resolvedChargeInput = await resolveChargeInput(req.body.chargesUnknown === true ? [] : validatedData.charges, validatedData.jurisdiction);
       if (discardLateGuidance(req, res)) return;
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
@@ -3920,7 +3922,7 @@ export async function registerRoutes(
   return httpServer;
 }
 
-async function resolveChargeInput(charges: string[] | string | undefined): Promise<{
+async function resolveChargeInput(charges: string[] | string | undefined, jurisdiction: string): Promise<{
   ids: string[];
   hasUnresolved: boolean;
 }> {
@@ -3931,9 +3933,8 @@ async function resolveChargeInput(charges: string[] | string | undefined): Promi
   const currentAuthoritySelectableIds = await getCurrentAuthoritySelectableChargeIds();
   const isRuntimeSelectable = (id: string) => {
     const charge = getChargeById(id);
-    return Boolean(charge) && (
-      currentAuthoritySelectableIds.has(id)
-    );
+    return !!charge && normalizeJurisdictionCode(charge.jurisdiction) === normalizeJurisdictionCode(jurisdiction) &&
+      currentAuthoritySelectableIds.has(id);
   };
   const recognizedIds = ids.filter((id) => Boolean(id) && isRuntimeSelectable(id));
   return {

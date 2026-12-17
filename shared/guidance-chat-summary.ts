@@ -1,3 +1,4 @@
+import { retiredArizonaAssault, needsArizonaReselection, arizonaReselectionNotice } from './arizona-assault';
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice, requiresNewYorkReselection } from './new-york-placeholder-hold';
 import { hasHeldTexasBaseline, texasBaselineNotice } from './texas-baseline-hold';
 import { ohioChargesAreCurrent, ohioReselectionNotice, requiresOhioChargeConfirmation } from './ohio-guidance-output';
@@ -74,11 +75,13 @@ const casePlanLabels = (language: string) => {
 // Keep the hold even if the rendered names omit an older selection.
 export function normalizeChatPlan(raw: unknown, overrides: Partial<GuidanceViewModel['caseData']>, ids?: string[]) {
   const plan = normalizeGuidance(raw, overrides);
+  if (ids?.some(id => retiredArizonaAssault.has(id))) plan.arizonaReselectionRequired = true;
   if (requiresNewYorkReselection(plan, {charges: ids})) plan.newYorkReselectionRequired = true;
   return plan;
 }
 
 export function guidanceHoldNotice(plan: GuidanceViewModel, language: string, ohioIds?: ReadonlySet<string>) {
+  if (needsArizonaReselection(plan)) return arizonaReselectionNotice(language);
   if (hasHeldNewYorkPlaceholder(plan)) return newYorkPlaceholderNotice(language);
   if (hasHeldTexasBaseline(plan)) return texasBaselineNotice(language);
   if (requiresOhioChargeConfirmation(plan) && (!ohioIds || !ohioChargesAreCurrent(plan, ohioIds))) {

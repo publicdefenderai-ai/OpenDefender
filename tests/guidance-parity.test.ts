@@ -148,9 +148,9 @@ describe('normalized guidance surface parity', () => {
     ].forEach(value => expect(summary).toContain(value));
 
     const orderedValues = [
-      'PARITY_OVERVIEW', 'PARITY_ALERT', 'PARITY_ACTION', 'PARITY_STAGE', 'PARITY_DEADLINE',
-      'PARITY_AVOID', 'PARITY_EVIDENCE', 'PARITYCOURTPREP', 'parity-charge', 'PARITY_RIGHT',
-      'PARITY_WARNING', 'PARITY_COLLATERAL', 'PARITY_QUESTION', 'PARITY_NEXT',
+      'PARITY_OVERVIEW', 'PARITY_ALERT', 'PARITY_ACTION', 'PARITY_NEXT', 'PARITY_STAGE', 'PARITY_DEADLINE',
+      'PARITY_AVOID', 'PARITY_EVIDENCE', 'PARITY_WARNING', 'PARITYCOURTPREP', 'parity-charge', 'PARITY_RIGHT',
+      'PARITY_COLLATERAL', 'PARITY_QUESTION',
       'PARITY_UNCERTAINTY', 'PARITY_RESOURCE',
     ];
     let previous = -1;
@@ -418,5 +418,44 @@ describe('normalized guidance surface parity', () => {
       'County Bail Amounts',
       'County Sentencing Practices',
     ]);
+  });
+});
+
+describe('case-plan consolidation', () => {
+  it('keeps distinct triggers, treatment, dates, and urgent context across normalization', () => {
+    const plan = normalizeGuidance({
+      criticalAlerts: ['**Release**: Check the order.'],
+      immediateActions: [{ action: 'Release: Check the order.', urgency: 'urgent' }],
+      warnings: ['Release: Check the order.', 'A condition may apply after conviction.'],
+      nextSteps: ['A condition may apply after arrest.', 'A condition may apply after conviction.'],
+      timeline: [{ stage: 'Hearing', description: 'Confirm locally.', timeframe: 'Pending', completed: false }],
+      deadlines: [{ event: 'Hearing', description: 'Confirm locally.', timeframe: 'Pending', priority: 'critical' }],
+    });
+    expect(plan.immediateActions).toEqual([]);
+    expect(plan.criticalAlerts).toHaveLength(1);
+    expect(plan.warnings).toEqual(['A condition may apply after conviction.']);
+    expect(plan.nextSteps).toEqual(['A condition may apply after arrest.']);
+    expect(plan.timeline).toEqual([]);
+    expect(plan.deadlines[0].priority).toBe('critical');
+    expect(normalizeGuidance(plan)).toEqual(plan);
+  });
+
+  it('retains the most urgent treatment of a repeated point', () => {
+    const plan = normalizeGuidance({ immediateActions: [
+      { action: 'Reporting terms', urgency: 'low' },
+      { action: '**Reporting terms**', urgency: 'urgent' },
+    ] });
+    expect(plan.immediateActions.map(a => a.urgency)).toEqual(['urgent']);
+  });
+
+  it('requires fresh selection for obsolete degree labels without substituting a charge', async () => {
+    for (const degree of ['first', 'second', 'third']) {
+      const id = 'az-assault-in-the-' + degree + '-degree';
+      expect(getChargeById(id)).toBeUndefined();
+      const plan = normalizeGuidance({ overview: 'Obsolete narrative', caseData: { jurisdiction: 'AZ', charges: id } });
+      expect(buildGuidanceChatSummary(plan)).toContain('match the charge');
+      expect(renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan }))).not.toContain('Obsolete narrative');
+      await expect(generateGuidancePDF(plan)).rejects.toThrow('match the charge');
+    }
   });
 });

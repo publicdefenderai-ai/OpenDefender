@@ -861,6 +861,19 @@ describe('POST /api/legal-guidance/rules — error handling', () => {
     expect(res.body.stack).toBeUndefined();
   });
 
+  it('rejects an otherwise selectable charge from a different jurisdiction', async () => {
+    const res = await request(testApp).post('/api/legal-guidance/rules')
+      .send({ ...VALID_BODY, jurisdiction: 'AZ', charges: [CANONICAL_SUBDIVISION_CHARGE] }).expect(400);
+    expect(res.body.success).toBe(false);
+  });
+
+  it('ignores stale IDs when the charge is unknown', async () => {
+    const res = await request(testApp).post('/api/legal-guidance/rules')
+      .send({ ...VALID_BODY, chargesUnknown: true, charges: [CANONICAL_SUBDIVISION_CHARGE] }).expect(200);
+    expect(res.body.guidance.chargeClassifications ?? []).toEqual([]);
+    expect(JSON.stringify(res.body)).not.toContain(CANONICAL_SUBDIVISION_CHARGE);
+  });
+
   it('rejects a held Texas baseline ID even when stored eligibility still lists it', async () => {
     authoritySelectableIds.add('tx-money-laundering');
     try {
@@ -1275,7 +1288,8 @@ describe('clear-session ownership and guidance races', () => {
         expect(vi.mocked(streamClaudeGuidance).mock.calls.at(-1)?.[3]?.aborted).toBe(false);
         finish();
         const result = await late;
-        expect(result.text).toContain('late-content');
+        expect(result.text).toContain(JSON.stringify({ type: 'chunk', text: '', characters: 'late-content'.length }));
+        expect(result.text).not.toContain('late-content');
         expect(result.text).toContain('complete');
         expect(result.text).not.toContain('SESSION_EXPIRED');
         return;

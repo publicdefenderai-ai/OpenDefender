@@ -1,3 +1,4 @@
+import { arizonaAssault, arizonaAssaultPenalty } from './arizona-assault';
 import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
 import { texasStashHouseCaseSources } from "./texas-stash-house-sources";
 import { texasKidnappingCaseSources } from "./texas-kidnapping-sources";
@@ -3807,6 +3808,23 @@ export function getChargeExplanation(
   language?: string,
   canonicalChargeId?: string,
 ): ChargeExplanationWithJurisdiction | null {
+  if (normalizeJurisdictionCode(jurisdiction ?? '') === 'az' &&
+      (canonicalChargeId === 'az-aggravated-assault' || canonicalChargeId === 'az-assault-misdemeanor')) {
+    const section = canonicalChargeId === 'az-aggravated-assault' ? '1204' : '1203';
+    const lang = language?.startsWith('zh') ? 'zh' : language?.startsWith('es') ? 'es' : 'en';
+    const citation = `A.R.S. § 13-${section}`;
+    const url = `https://www.azleg.gov/ars/13/0${section}.htm`;
+    const summary = arizonaAssault[canonicalChargeId][lang];
+    return {
+      canonicalChargeId, jurisdiction: 'AZ', chargePattern: /$^/, slug: canonicalChargeId,
+      plainSummary: summary, keyTerms: [], degreeContext: arizonaAssaultPenalty[lang],
+      sources: [{ citation, url, jurisdiction: 'AZ' }],
+      jurisdictionDetail: { citation, keyRule: summary, penaltyClass: arizonaAssaultPenalty[lang],
+        source: 'Arizona State Legislature', sourceUrl: url, dataConfidence: 'high', lastVerified: '2026-12' },
+      jurisdictionDetailMissing: false, translationDraft: lang !== 'en', pendingAttorneyReview: true,
+      dataConfidence: 'high', lastVerified: '2026-12',
+    };
+  }
   if (isHeldTexasBaseline({id:canonicalChargeId,name:chargeName},jurisdiction)) return null;
   if (canonicalChargeId && texasHeldDeliveryIds.has(canonicalChargeId)) return null;
   if (canonicalChargeId === texasHeldThreatId || canonicalChargeId === texasHeldOfficerId || texasHeldFraudIds.has(canonicalChargeId ?? "") || canonicalChargeId === texasHeldRoadId || canonicalChargeId === texasHeldCarryId || canonicalChargeId === texasHeldTheftId) return null;

@@ -1,3 +1,4 @@
+import { retiredArizonaAssault } from './arizona-assault';
 import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
 import { isHeldNewYorkPlaceholder } from './new-york-placeholder-hold';
 import { needsTexasChargeReselection } from "./texas-reviewed";
@@ -27,6 +28,7 @@ export function resolveGuidanceCharge(
   jurisdiction?: string,
 ): CriminalCharge | undefined {
   jurisdiction = jurisdiction?.trim();
+  if (retiredArizonaAssault.has(classification.id ?? '')) return undefined;
   if (isHeldNewYorkPlaceholder(classification, jurisdiction)) return undefined;
   const state = normalizeJurisdictionCode(jurisdiction ?? "");
   const isNewYork = state === "ny";

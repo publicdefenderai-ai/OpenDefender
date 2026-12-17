@@ -452,31 +452,31 @@ const p1NewStateDeadlineScenarios: EvalScenario[] = [
 
   // ── Arizona ──
   {
-    label: 'P1-38: AZ × arrest — arraignment deadline matches jurisdiction rule (24 hours)',
-    input: { ...baseMapped, jurisdiction: 'AZ', charges: 'theft' },
+    label: 'P1-38: AZ × arrest — initial appearance while held (24 hours)',
+    input: { ...baseMapped, jurisdiction: 'AZ', charges: 'az-aggravated-assault' },
     expect: {
-      deadlineTimeframeKeywords: ['24 hours'],
-      deadlineEventKeywords: ['Arraignment'],
+      deadlineTimeframeKeywords: ['24 hours of arrest', '10 days of filing'],
+      deadlineEventKeywords: ['Initial appearance', 'Arraignment'],
       noDeadlineIsEstimate: true,
       absentUncertaintyAreas: ['Jurisdiction-Specific Deadlines'],
     },
   },
   {
-    label: 'P1-39: AZ × arraignment stage — preliminary hearing deadline present',
-    input: { ...baseMapped, jurisdiction: 'AZ', charges: 'assault', caseStage: 'arraignment', custodyStatus: 'released' },
+    label: 'P1-39: AZ × released felony complaint — conditional preliminary hearing',
+    input: { ...baseMapped, jurisdiction: 'AZ', charges: 'az-aggravated-assault', caseStage: 'arrest', custodyStatus: 'released' },
     expect: {
       deadlineEventKeywords: ['Preliminary Hearing'],
-      deadlineTimeframeKeywords: ['10 days'],
+      deadlineTimeframeKeywords: ['20 days of the initial appearance', '30 days of filing'],
       noDeadlineIsEstimate: true,
       absentUncertaintyAreas: ['Jurisdiction-Specific Deadlines'],
     },
   },
   {
     label: 'P1-40: AZ × arraignment stage — discovery deadline present',
-    input: { ...baseMapped, jurisdiction: 'AZ', charges: 'drug possession', caseStage: 'arraignment', custodyStatus: 'released' },
+    input: { ...baseMapped, jurisdiction: 'AZ', charges: 'az-assault-misdemeanor', caseStage: 'arraignment', custodyStatus: 'released' },
     expect: {
-      deadlineEventKeywords: ['Discovery'],
-      deadlineTimeframeKeywords: ['10 days'],
+      deadlineEventKeywords: ['Disclosure'],
+      deadlineTimeframeKeywords: ['court order', 'Rule 15.1'],
       noDeadlineIsEstimate: true,
       absentUncertaintyAreas: ['Jurisdiction-Specific Deadlines'],
     },

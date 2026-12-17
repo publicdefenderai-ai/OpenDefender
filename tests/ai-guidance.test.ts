@@ -627,3 +627,66 @@ describe('questionnaire facts sent to the mocked provider', () => {
       expect(prompt).not.toContain('In public or subsidized housing:');
     });
 });
+
+describe('Arizona source boundaries', () => {
+  const answers = { ...BASE_CASE, jurisdiction: 'AZ', charges: ['az-aggravated-assault'],
+    custodyStatus: 'ownRecognizance', caseStage: 'arrest', supervisionStatus: 'probation' };
+  it.each(['stream', 'standard'])('uses local facts before validating the %s plan', async variant => {
+    const response = makeMockApiResponse({
+      ...VALID_CLAUDE_JSON,
+      overview: 'First-degree assault carries up to 20 years in prison. Release conditions and existing probation can overlap.',
+      chargeClassifications: [{ name: 'Wrong provider charge', maxPenalty: '20 years' }],
+      warnings: ['Maricopa County has a local process.', 'Arraignment within 24 hours of arrest.', 'A separate reporting condition may apply.'],
+      deadlines: [
+        { event: 'Arraignment', timeframe: 'Within 24 hours', description: 'Bad timing', priority: 'important' },
+        { event: 'Probation reporting', timeframe: 'Check the order', description: 'Separate requirement', priority: 'important' },
+      ],
+      collateralConsequences: [{ category: 'benefits', consequence: 'SNAP is restricted during supervision.', timing: 'Now', actionNote: 'Incorrect claim' }],
+    });
+    const streaming = variant === 'stream';
+    if (streaming) mockMessagesStream.mockReturnValueOnce({
+      async *[Symbol.asyncIterator]() {
+        yield {type:'content_block_delta', delta:{type:'text_delta', text:response.content[0].text}};
+      },
+      finalMessage: async () => response,
+    });
+    else mockMessagesCreate.mockResolvedValueOnce(response);
+    const result = streaming
+      ? await streamClaudeGuidance(answers, () => {}, 'az-test-stream')
+      : await generateClaudeGuidance(answers, 'az-test-standard');
+    const prompt = (streaming ? mockMessagesStream : mockMessagesCreate).mock.calls.at(-1)![0].messages[0].content;
+    expect(prompt).toContain('Aggravated Assault (A.R.S. § 13-1204)');
+    expect(prompt).toContain('Supervision status: probation');
+    expect(prompt).not.toMatch(/20 years|Modified ban|Ban applies during supervision|Maricopa/);
+    expect(result.overview).toBe('Release conditions and existing probation can overlap.');
+    expect(result.warnings).toEqual(['A separate reporting condition may apply.']);
+    expect(result.chargeClassifications?.[0].title).toBe('Aggravated Assault');
+    expect(result.timeline.map(s => s.stage)).toEqual(['Release', 'Preliminary hearing or indictment', 'Arraignment', 'Pretrial and possible trial']);
+    expect(result.deadlines.map(d => d.event)).toEqual(['Preliminary hearing', 'Arraignment', 'Probation reporting']);
+    expect(result.deadlines[0].timeframe).toContain('20 days');
+    expect(result.deadlines[1].timeframe).toContain('30 days');
+    expect(JSON.stringify(result)).not.toMatch(/20 years|First-degree|24 hours|Wrong provider|SNAP|Incorrect claim/);
+  });
+
+  it.each([
+    ['es', 'Agresión de primer grado.', 'Hay condiciones de libertad.'],
+    ['zh', '一级袭击罪。', '释放条件可能适用。'],
+  ])('keeps the useful %s context without a fictitious degree or dangling contact', (language, bad, good) => {
+    const scoped = scopeGuidanceToSelectedCharges({
+      overview: bad + ' ' + good, resources: [{type: 'court', description: 'Maricopa County', contact: 'x'}],
+    }, { ...answers, language });
+    expect(scoped.overview).toBe(good);
+    expect(scoped.resources).toEqual([]);
+  });
+
+  it('keeps unknowns and non-felony complaints separate from known felony and custody facts', () => {
+    const rules = (extra: Partial<typeof answers>) => generateEnhancedGuidance({ ...answers, ...extra });
+    expect(rules({ custodyStatus: 'detained' }).deadlines.map(d => d.timeframe)).toEqual([
+      'If held, within 24 hours of arrest', 'Generally within 10 days of the initial appearance', 'Generally within 10 days of filing',
+    ]);
+    expect(rules({ caseStage: 'unsure' }).deadlines).toEqual([]);
+    expect(rules({ custodyStatus: 'unsure' }).timeline.every(t => !t.completed)).toBe(true);
+    expect(rules({ charges: ['az-assault-misdemeanor'] }).timeline.map(t => t.stage)).not.toContain('Preliminary hearing or indictment');
+    expect(rules({}).deadlines).toEqual(expect.arrayContaining([expect.objectContaining({ timeframe: 'Generally within 20 days of the initial appearance' })]));
+  });
+});

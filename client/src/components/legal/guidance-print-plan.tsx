@@ -1,3 +1,6 @@
+import { guidancePdfLabels } from '../../locales/guidance-pdf';
+import { priorityLabel, topicLabel } from '../../locales/guidance-topics';
+import { needsArizonaReselection, arizonaReselectionNotice } from '@shared/arizona-assault';
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../../locales/guidance-reader";
@@ -10,25 +13,6 @@ import {
   type GuidanceViewModel,
 } from "@shared/guidance-view-model";
 import { renderGuidanceRichText } from "./guidance-rich-text";
-
-const SECTION_LABELS: Record<GuidanceSectionId, string> = {
-  criticalAlerts: "Urgent Takeaways",
-  overview: "Overview",
-  charges: "Understanding Your Charges",
-  immediateActions: "What Matters Now",
-  timeline: "Case Timeline & Process",
-  deadlines: "Important Dates",
-  rights: "Your Legal Rights",
-  nextSteps: "Recommended Next Steps",
-  evidenceToGather: "Evidence to Gather",
-  warnings: "Important Warnings",
-  courtPreparation: "Court Preparation Checklist",
-  collateralConsequences: "Beyond the Sentence: What Else May Be at Risk",
-  mockQA: "Practice Questions for Your Case",
-  avoidActions: "Actions to Avoid",
-  uncertainties: "Areas of Uncertainty",
-  resources: "Legal Resources & Contacts",
-};
 
 const immediateActionLabels = (language: string) => {
   if (language.startsWith("es")) {
@@ -93,6 +77,16 @@ const immediateActionLabels = (language: string) => {
 
 function sectionLabels(language: string): Record<GuidanceSectionId, string> {
   const actions = immediateActionLabels(language);
+  const locale = language.startsWith("es") ? "es" : language.startsWith("zh") ? "zh" : "en";
+  const pdf = guidancePdfLabels[locale];
+  const reader = guidanceReaderCopy(language);
+  const SECTION_LABELS = {
+    overview: pdf.overview, criticalAlerts: pdf.urgentTakeaways, charges: pdf.understandingCharges,
+    rights: pdf.yourRights, timeline: pdf.timeline, deadlines: pdf.importantDates,
+    nextSteps: pdf.nextSteps, warnings: pdf.warnings, resources: pdf.resources,
+    mockQA: pdf.practiceQA, collateralConsequences: reader.readerConsequences,
+    uncertainties: locale === "zh" ? "尚不确定的事项" : locale === "es" ? "Puntos por confirmar" : "What to confirm with a lawyer",
+  };
   if (language.startsWith("es")) {
     return {
       ...SECTION_LABELS,
@@ -125,6 +119,9 @@ function list(items: string[]) {
 }
 
 function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel, language: string) {
+  const es = language.startsWith('es'), zh = language.startsWith('zh');
+  const pdf = guidancePdfLabels[zh ? 'zh' : es ? 'es' : 'en'];
+  const completed = zh ? '已完成' : es ? 'Completado' : 'Completed';
   switch (section) {
     case "criticalAlerts":
       return guidance.criticalAlerts.length ? list(guidance.criticalAlerts) : null;
@@ -150,7 +147,7 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
           <h3>{actions.practical}</h3>
           <ol>
             {guidance.practicalStarterSteps.map((step) => <li key={step}>{actions[step]}</li>)}
-             {practicalActions.map((item, index) => <li key={`generated-${index}`}><strong>{item.urgency}:</strong> {renderGuidanceRichText(item.action)}</li>)}
+             {practicalActions.map((item, index) => <li key={`generated-${index}`}><strong>{priorityLabel(item.urgency, language)}:</strong> {renderGuidanceRichText(item.action)}</li>)}
           </ol>
           <h3>{actions.resources}</h3>
           <ul>
@@ -164,7 +161,7 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
             <>
               <h3>{actions.legal}</h3>
               <p>{actions.note}</p>
-               <ul>{legalInformationActions.map((item, index) => <li key={index}><strong>{item.urgency}:</strong> {renderGuidanceRichText(item.action)}</li>)}</ul>
+               <ul>{legalInformationActions.map((item, index) => <li key={index}><strong>{priorityLabel(item.urgency, language)}:</strong> {renderGuidanceRichText(item.action)}</li>)}</ul>
             </>
           )}
         </>
@@ -172,13 +169,13 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
     case "timeline":
       return guidance.timeline.length ? (
         <ol>{guidance.timeline.map((item, index) => (
-          <li key={index}><strong>{renderGuidanceRichText(item.stage)}:</strong> {renderGuidanceRichText(item.description)} ({item.isEstimate ? "~" : ""}{renderGuidanceRichText(item.timeframe)}){item.completed ? ", completed" : ""}</li>
+          <li key={index}><strong>{renderGuidanceRichText(item.stage)}:</strong> {renderGuidanceRichText(item.description)} ({item.isEstimate ? "~" : ""}{renderGuidanceRichText(item.timeframe ?? "")}){item.completed && !/^(completed|completado|已完成)$/i.test((item.timeframe ?? '').trim()) ? ", " + completed : ""}</li>
         ))}</ol>
       ) : null;
     case "deadlines":
       return guidance.deadlines.length ? (
         <ul>{guidance.deadlines.map((item, index) => (
-          <li key={index}><strong>{renderGuidanceRichText(item.event)}:</strong> {item.isEstimate ? "~" : ""}{renderGuidanceRichText(item.timeframe)} [{item.priority}], {renderGuidanceRichText(item.description)}</li>
+          <li key={index}><strong>{renderGuidanceRichText(item.event)}:</strong> {item.isEstimate ? "~" : ""}{renderGuidanceRichText(item.timeframe)} [{priorityLabel(item.priority, language)}], {renderGuidanceRichText(item.description)}</li>
         ))}</ul>
       ) : null;
     case "rights":
@@ -194,7 +191,7 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
     case "collateralConsequences":
       return guidance.collateralConsequences.length ? (
         <ul>{guidance.collateralConsequences.map((item, index) => (
-           <li key={index}><strong>{item.category}: {renderGuidanceRichText(item.consequence)}</strong> ({renderGuidanceRichText(item.timing)}): {renderGuidanceRichText(item.actionNote)}</li>
+           <li key={index}><strong>{topicLabel(item.category, language)}: {renderGuidanceRichText(item.consequence)}</strong> ({renderGuidanceRichText(item.timing)}): {renderGuidanceRichText(item.actionNote)}</li>
         ))}</ul>
       ) : null;
     case "mockQA":
@@ -202,8 +199,8 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
         <ol>{guidance.mockQA.map((item, index) => (
           <li key={index}>
              <strong>{renderGuidanceRichText(item.question)}</strong>
-             <div>Suggested response: {renderGuidanceRichText(item.suggestedResponse)}</div>
-             <div>Why: {renderGuidanceRichText(item.explanation)}</div>
+             <div>{pdf.suggestedResponse}: {renderGuidanceRichText(item.suggestedResponse)}</div>
+             <div>{pdf.explanation}: {renderGuidanceRichText(item.explanation)}</div>
           </li>
         ))}</ol>
       ) : null;
@@ -217,7 +214,7 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
       return guidance.resources.length ? (
         <ul>{guidance.resources.map((item, index) => (
           <li key={index}>
-             <strong>{renderGuidanceRichText(item.type)}:</strong> {renderGuidanceRichText(item.description)}, {renderGuidanceRichText(item.contact)}
+             <strong>{topicLabel(item.type, language)}:</strong> {renderGuidanceRichText(item.description)}{item.contact && item.contact !== item.website && <>, {renderGuidanceRichText(item.contact)}</>}
              {item.hours && <>, {renderGuidanceRichText(item.hours)}</>}
              {item.website && <>, {renderGuidanceRichText(item.website)}</>}
           </li>
@@ -235,8 +232,8 @@ export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetail
   if (hasHeldTexasBaseline(guidance)) {
     return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{texasBaselineNotice(language)}</p></article>;
   }
-  if (hasHeldNewYorkPlaceholder(guidance)) {
-    return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{newYorkPlaceholderNotice(language)}</p></article>;
+  if (needsArizonaReselection(guidance) || hasHeldNewYorkPlaceholder(guidance)) {
+    return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{needsArizonaReselection(guidance) ? arizonaReselectionNotice(language) : newYorkPlaceholderNotice(language)}</p></article>;
   }
   if (requiresOhioChargeConfirmation(guidance) && !ohioVerified) {
     const printHint = language.startsWith("es") ? "Use el botón Imprimir de la hoja de ruta para comprobar el cargo."
@@ -250,7 +247,7 @@ export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetail
     );
   }
   const reader = guidanceReaderCopy(language);
-  const labels = { ...sectionLabels(language), courtPreparation: reader.readerPrepare, collateralConsequences: reader.readerConsequences };
+  const labels = { ...sectionLabels(language), courtPreparation: reader.readerPrepare };
   const questions = lawyerQuestions(language, guidance.chargeClassifications.length > 0, guidance.caseData.custodyStatus, guidance.caseData.selectedConcerns);
   const printLabels = immediateActionLabels(language);
   return (
@@ -264,9 +261,12 @@ export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetail
       {GUIDANCE_SECTION_ORDER.map(section => {
         const content = sectionContent(section, guidance, language);
         if (!content) return null;
+        const subheading = (section === "deadlines" && guidance.timeline.length > 0) ||
+          section === "nextSteps" || (guidance.avoidActions.length > 0 && (section === "warnings" || section === "evidenceToGather"));
         return (
           <section key={section} data-guidance-section={section}>
-            <h2>{labels[section]}</h2>
+            {subheading
+              ? <h3 className="font-semibold">{labels[section]}</h3> : <h2>{labels[section]}</h2>}
             {section === "charges" && chargeDetails ? chargeDetails : content}
           </section>
         );

@@ -1,3 +1,5 @@
+import { arizonaSchedule } from './arizona-guidance';
+import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Enhanced Legal Guidance Generation Engine
 // Implements charge-specific, jurisdiction-specific, and case-stage guidance
@@ -6,6 +8,7 @@ import { criminalCharges, getChargeById, normalizeChargeId, getVerifiedCitation 
 import { JURISDICTION_PROCEDURE_RULES, PRELIMINARY_HEARING_ESTIMATE_JURISDICTIONS, DISCOVERY_DEADLINE_ESTIMATE_JURISDICTIONS } from '../../shared/jurisdiction-procedure-rules';
 
 interface CaseData {
+  language?: string;
   jurisdiction: string;
   charges: string | string[];
   caseStage: string;
@@ -547,7 +550,9 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
   const { jurisdiction, charges, caseStage, custodyStatus, hasAttorney } = caseData;
   
   // Get jurisdiction-specific rules
-  const jurisdictionData = jurisdictionRules[jurisdiction as keyof typeof jurisdictionRules] || jurisdictionRules['federal'];
+  const az = normalizeJurisdictionCode(jurisdiction) === 'az';
+  const schedule = arizonaSchedule(caseData);
+  const jurisdictionData = jurisdictionRules[az ? 'AZ' : jurisdiction as keyof typeof jurisdictionRules] || jurisdictionRules['federal'];
   
   // Handle multiple charges - get specific charge data
   const chargeIds = (Array.isArray(charges) ? charges : [charges]).map(normalizeChargeId);
@@ -580,19 +585,55 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
     criticalAlerts: buildCriticalAlertsForCharges(caseData, jurisdictionData, specificCharges),
     immediateActions: buildImmediateActionsForCharges(caseData, stageData, specificCharges, fallbackChargeData),
     nextSteps: buildNextSteps(caseData, stageData),
-    deadlines: isUnknownStage(caseStage) ? [] : buildDeadlines(caseData, jurisdictionData, stageData),
+    deadlines: schedule?.deadlines ?? (isUnknownStage(caseStage) ? [] : buildDeadlines(caseData, jurisdictionData, stageData)),
     rights: buildRightsForCharges(specificCharges, caseStage),
     resources: buildResources(jurisdiction, hasAttorney),
     warnings: buildWarningsForCharges(caseData, specificCharges, fallbackChargeData),
     evidenceToGather: buildEvidenceForCharges(specificCharges, fallbackChargeData),
     courtPreparation: (stageData as any)?.courtPreparation || [],
     avoidActions: buildAvoidActionsForCharges(specificCharges, stageData),
-    timeline: isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, jurisdictionData, jurisdiction),
+    timeline: schedule?.timeline ?? (isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, jurisdictionData, az ? 'AZ' : jurisdiction)),
     mockQA: buildMockQA(caseData, specificCharges),
     collateralConsequences: buildCollateralConsequences(caseData, chargeTypeList),
     uncertainties: buildUncertainties(caseData, jurisdictionData, chargeTypeList),
   };
   
+  // A released person should not receive the arrest template about booking,
+  // cellmates and police at the scene. Keep other charge types' material intact.
+  if (schedule?.released && chargeIds.length &&
+      chargeIds.every(id => id === 'az-aggravated-assault' || id === 'az-assault-misdemeanor')) {
+    const supervised = ['probation', 'parole', 'both'].includes(caseData.supervisionStatus ?? '');
+    const release = custodyStatus === 'ownRecognizance' ? 'Release on your own recognizance' : 'Release';
+    guidance.overview = supervised
+      ? release + ' and existing supervision can involve separate conditions. A reporting requirement in one order may have a different deadline from your next court appearance.'
+      : release + ' may come with conditions that apply before the next hearing. The charging papers can clarify which form of assault is alleged and how the case may proceed.';
+    guidance.mockQA = [{
+      question: 'Do you have a copy of the release conditions?',
+      suggestedResponse: 'Could the court explain how to get a copy or clarify a condition?',
+      explanation: 'A hearing can be an opportunity to clarify what applies while the case is pending.',
+      category: 'procedural',
+    }];
+    guidance.criticalAlerts = [];
+    guidance.immediateActions = [{
+      action: supervised ? 'Which reporting dates appear in the supervision terms and which appear in the release papers?'
+        : 'Do the release papers list limits on travel, contact or where you can go?',
+      urgency: 'high', treatment: 'legal-information',
+    }];
+    guidance.nextSteps = [];
+    guidance.warnings = [];
+    guidance.avoidActions = [
+      'If a contact restriction applies, what does it cover, including messages through another person or social media?',
+      'If a location is off limits, how might that affect work, housing or family arrangements?',
+      'What would signing a statement or waiver mean for this case?',
+    ];
+    guidance.evidenceToGather = ['If medical records, video or witness accounts exist, how can a lawyer address preservation and access?'];
+    guidance.courtPreparation = [
+      'The court notice identifies the hearing, location and time. The clerk can explain check-in and interpreter arrangements.',
+      'Release papers' + (supervised ? ' and supervision terms' : '') + ' can help a lawyer identify any conflicting requirements before the hearing.',
+      hasAttorney === true ? 'Your lawyer can explain what the court may ask at this appearance.'
+        : 'The court or defender office can explain what documents are needed for an appointed lawyer application.',
+    ];
+  }
   return guidance;
 }
 
@@ -764,7 +805,7 @@ function buildCriticalAlertsForCharges(caseData: CaseData, jurisdictionData: any
   // Add stage-specific alerts
   if (caseData.caseStage === 'arrest') {
     alerts.push('**Right to Silence**: Answering questions before consulting an attorney is something legal professionals consistently advise against; anything said can be used in the case.');
-    if (caseData.custodyStatus === 'detained') {
+    if (caseData.custodyStatus === 'detained' && normalizeJurisdictionCode(jurisdiction) !== 'az') {
       alerts.push(`Arraignment is required ${jurisdictionData.arraignmentDeadline}`);
     }
   }
@@ -1081,7 +1122,7 @@ function buildDeadlines(caseData: CaseData, jurisdictionData: any, stageData: an
     });
   }
 
-  if (caseData.caseStage === 'arraignment') {
+  if (caseData.caseStage === 'arraignment' && normalizeJurisdictionCode(jurisdiction) !== 'az') {
     const isIndiana = jurisdiction === 'IN';
     deadlines.push({
       event: isIndiana ? 'Initial Hearing' : 'Preliminary Hearing',
@@ -1095,6 +1136,7 @@ function buildDeadlines(caseData: CaseData, jurisdictionData: any, stageData: an
     });
   }
 
+  if (normalizeJurisdictionCode(jurisdiction) === 'az') return [{ event: 'Disclosure', timeframe: 'See court order and Rule 15.1', description: 'Timing depends on the court and the materials involved.', priority: 'normal' }];
   deadlines.push({
     event: 'Discovery Deadline',
     timeframe: jurisdictionData.discoveryDeadline,
@@ -1255,6 +1297,15 @@ function buildCaseTimeline(caseStage: string, jurisdictionData: any, jurisdictio
     }
   ];
   
+  // The Arizona arrest schedule is built separately. For later stages avoid
+  // treating booking, a plea, or a preliminary hearing as completed facts.
+  if (jurisdiction === 'AZ') {
+    return [
+      ...(caseStage === 'arraignment' ? [{ stage: 'Arraignment', description: 'The court addresses the charges and plea.', timeframe: 'See court notice', completed: false }] : []),
+      { stage: 'Disclosure', description: 'Exchange of evidence and information', timeframe: 'See court order', completed: false },
+      { stage: 'Possible trial', description: 'The case may be resolved before trial.', timeframe: 'Depends on the court schedule', completed: false },
+    ];
+  }
   return timeline;
 }
 
