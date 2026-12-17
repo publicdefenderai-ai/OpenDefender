@@ -2697,6 +2697,33 @@ export default {
         "continue": "Continue"
       },
       "background": {
+        "title": "Your Situation",
+        "description": "These questions are optional. Your answers help us identify topics that may affect housing, benefits or professional licenses.",
+        "priorUnsure": "Not sure / prefer not to say",
+        "preferNot": "Prefer not to say",
+        "supervisionQuestion": "Are you currently on probation or parole?",
+        "supervisionOptions": {
+          "none": "No",
+          "probation": "Yes, probation",
+          "parole": "Yes, parole",
+          "both": "Yes, both",
+          "unsure": "Not sure"
+        },
+        "citizenshipQuestion": "What is your citizenship or immigration status?",
+        "citizenshipOptions": {
+          "citizen": "U.S. citizen",
+          "non_citizen": "Non-citizen (green card, visa, DACA, etc.)"
+        },
+        "childrenQuestion": "Do you have minor children in your care?",
+        "licenseQuestion": "Do you hold a professional license?",
+        "licenseExamples": "(nursing, teaching, CDL, contractor, etc.)",
+        "housingQuestion": "Are you in public or subsidized housing?",
+        "priorLabel": "Prior convictions",
+        "childrenLabel": "Minor children in your care",
+        "licenseLabel": "Professional license",
+        "housingLabel": "Public or subsidized housing",
+        "supervisionLabel": "Probation or parole",
+        "citizenshipLabel": "Citizenship or immigration status",
         "priorQuestion": "Have you had prior convictions?",
         "priorYes": "Yes",
         "priorNo": "No",
@@ -3023,7 +3050,8 @@ export default {
       "description": "Tell us your state, charges, and where you are in the process. Get a plain-language overview of what typically happens at your stage.",
       "startButton": "Get Started",
       "startHere": "Start here",
-      "alternativeStartPrefix": "Or start with",
+      "alternativeStartPrefix": "Start with",
+      "alternativeOr": "or",
       "alternativeStartLabel": "First 24 Hours Guide",
       "privacyNote": "Your responses are held temporarily in server memory and generally expire within 6 hours"
     },
@@ -3088,7 +3116,7 @@ export default {
       "sessionOnlyTitle": "AI provider retention",
       "sessionOnlyDesc": "If you use AI guidance, Anthropic may keep your inputs and its responses longer than OpenDefender does.",
       "autoDeleteTitle": "Case expiration",
-      "autoDeleteDesc": "Your case record expires on OpenDefender within 6 hours. It may expire sooner if the service restarts.",
+      "autoDeleteDesc": "Your OpenDefender case record normally expires after about 6 hours. It may expire sooner if the service restarts.",
       "anonymousTitle": "No Public Account",
       "anonymousDesc": "No public account is required; an essential session cookie and operational metadata are used",
       "disclaimer": "This tool provides general legal information and guidance only. It is not a substitute for professional legal advice. Always consult with a qualified attorney for advice specific to your case.",

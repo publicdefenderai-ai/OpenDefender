@@ -2699,6 +2699,33 @@ export default {
         "continue": "Continuar"
       },
       "background": {
+        "title": "Su situación",
+        "description": "Estas preguntas son opcionales. Sus respuestas nos ayudan a identificar temas que pueden afectar la vivienda, los beneficios o las licencias profesionales.",
+        "priorUnsure": "No estoy seguro/a o prefiero no decirlo",
+        "preferNot": "Prefiero no decirlo",
+        "supervisionQuestion": "¿Está actualmente en libertad condicional (probation o parole)?",
+        "supervisionOptions": {
+          "none": "No",
+          "probation": "Sí, probation (libertad vigilada)",
+          "parole": "Sí, parole (libertad bajo palabra)",
+          "both": "Sí, ambas",
+          "unsure": "No estoy seguro/a"
+        },
+        "citizenshipQuestion": "¿Cuál es su ciudadanía o situación migratoria?",
+        "citizenshipOptions": {
+          "citizen": "Ciudadano/a de EE. UU.",
+          "non_citizen": "No soy ciudadano/a de EE. UU. (residencia permanente, visa, DACA, etc.)"
+        },
+        "childrenQuestion": "¿Tiene menores de edad a su cargo?",
+        "licenseQuestion": "¿Tiene una licencia profesional?",
+        "licenseExamples": "(enfermería, docencia, licencia de conducir comercial, contratista, etc.)",
+        "housingQuestion": "¿Vive en una vivienda pública o subsidiada?",
+        "priorLabel": "Condenas anteriores",
+        "childrenLabel": "Menores a su cargo",
+        "licenseLabel": "Licencia profesional",
+        "housingLabel": "Vivienda pública o subsidiada",
+        "supervisionLabel": "Libertad condicional",
+        "citizenshipLabel": "Ciudadanía o situación migratoria",
         "priorQuestion": "¿Ha tenido condenas anteriores?",
         "priorYes": "Sí",
         "priorNo": "No",
@@ -3025,7 +3052,8 @@ export default {
       "description": "Responda algunas preguntas sobre su situación para recibir orientación legal personalizada, próximos pasos y recursos específicos para su caso y jurisdicción.",
       "startButton": "Iniciar Evaluación Personalizada",
       "startHere": "Comience aquí",
-      "alternativeStartPrefix": "O empiece con",
+      "alternativeStartPrefix": "Empiece con",
+      "alternativeOr": "o",
       "alternativeStartLabel": "Guía de las primeras 24 horas",
       "privacyNote": "Sus respuestas se guardan temporalmente en memoria y generalmente caducan en 6 horas"
     },
@@ -3090,7 +3118,7 @@ export default {
       "sessionOnlyTitle": "Retención por el proveedor de IA",
       "sessionOnlyDesc": "Si usa la orientación con IA, Anthropic puede conservar lo que usted envía y las respuestas durante más tiempo que OpenDefender.",
       "autoDeleteTitle": "Vencimiento del registro",
-      "autoDeleteDesc": "El registro de su caso caduca en OpenDefender en un máximo de 6 horas. Puede caducar antes si se reinicia el servicio.",
+      "autoDeleteDesc": "El registro de su caso en OpenDefender normalmente caduca al cabo de unas 6 horas. Puede caducar antes si se reinicia el servicio.",
       "anonymousTitle": "Sin Cuenta Pública",
       "anonymousDesc": "No se requiere una cuenta pública; se usa una cookie esencial y metadatos operativos",
       "disclaimer": "Esta herramienta proporciona información y orientación legal general únicamente. No sustituye el asesoramiento legal profesional. Siempre consulte con un abogado calificado para obtener asesoramiento específico a su caso.",

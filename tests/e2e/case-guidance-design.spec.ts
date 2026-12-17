@@ -54,15 +54,36 @@ for (const language of ['en', 'es', 'zh']) {
         }
         await page.getByTestId('button-continue-status').click();
         await checkStep(page, 5);
-        const prior = page.getByTestId('select-prior-convictions');
-        await expect(prior).toHaveAttribute('data-placeholder', '');
-        await prior.click();
-        const neutral = page.getByRole('option').last();
-        const answer = await neutral.innerText();
-        await neutral.click();
-        await expect(prior).toHaveText(answer);
+        const fields = ['prior-convictions', 'minor-children', 'professional-license', 'housing-assistance'];
+        const answers: string[] = [];
+        await expect(page.getByTestId('qa-step-label')).toContainText({
+          en: 'Your Situation', es: 'Su situación', zh: '您的情况',
+        }[language]!);
+        for (const field of fields) {
+          const trigger = page.getByTestId('select-' + field);
+          await expect(trigger).toHaveAttribute('data-placeholder', '');
+          if (mode === 'rules') continue; // Leave every optional field untouched.
+          await trigger.click();
+          const neutral = page.getByRole('option').last();
+          const answer = await neutral.innerText();
+          answers.push(answer);
+          await neutral.click();
+          await expect(trigger).toHaveText(answer);
+          expect(await trigger.locator('span').first().evaluate(el => el.scrollHeight <= el.clientHeight + 1)).toBe(true);
+        }
         await page.getByTestId('button-continue-background').click();
         await checkStep(page, 6);
+        if (surface === 'conversation') {
+          const lines = page.locator('.intake-answer').last().locator('li');
+          if (mode === 'rules') {
+            await expect(lines).toHaveText([{
+              en: 'No optional information added', es: 'No se agregó información opcional', zh: '未添加可选信息',
+            }[language]!]);
+          } else {
+            await expect(lines).toHaveCount(4);
+            await expect(lines).toContainText(answers);
+          }
+        }
         await page.locator('.case-intake .case-continue').click();
         await checkStep(page, 7);
         await expect(page.getByTestId('guidance-ready')).toHaveText({
@@ -72,7 +93,11 @@ for (const language of ['en', 'es', 'zh']) {
         await page.getByTestId('button-prev-civil-emergencies').click();
         await checkStep(page, 6);
         await page.getByTestId('button-prev-additional-details').click();
-        await expect(prior).toHaveText(answer);
+        for (const [i, field] of fields.entries()) {
+          const trigger = page.getByTestId('select-' + field);
+          if (mode === 'rules') await expect(trigger).toHaveAttribute('data-placeholder', '');
+          else await expect(trigger).toHaveText(answers[i]);
+        }
         await page.getByTestId('button-prev-background').click();
         await page.getByTestId('button-prev-status').click();
         await checkStep(page, 3);

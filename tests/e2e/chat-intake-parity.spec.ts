@@ -86,7 +86,12 @@ for (const mode of ['ai', 'rules']) for (const known of [true, false]) {
     }
     expect(wrongEndpoint).toBe(0);
     expect(payloads).toHaveLength(2);
-    if (!known) expect(payloads[0]).toMatchObject({ priorConvictions: null });
+    if (!known) {
+      expect(payloads[0]).toMatchObject({ priorConvictions: null });
+      for (const key of ['hasMinorChildren', 'hasProfessionalLicense', 'hasHousingAssistance']) {
+        expect(payloads[0]).not.toHaveProperty(key);
+      }
+    }
     expect(payloads[1]).toEqual(payloads[0]);
     expect(payloads[1]).toMatchObject({ guidanceMode: mode, consentGiven: true, jurisdiction: known ? 'NY' : 'PR', chargesUnknown: !known, charges: known ? [chargeId] : [], hasAttorney: false,
       ...(known ? { schoolZoneStatus: 'yes', supervisionStatus: 'probation', priorConvictions: true, citizenshipStatus: 'non_citizen', hasMinorChildren: true, hasProfessionalLicense: true, hasHousingAssistance: true, selectedConcerns: ['housing', 'immigration'], civilUrgency: { housing: 'active', immigration: 'emergency' } } : { selectedConcerns: [], civilUrgency: {}, schoolZoneStatus: '' }),
@@ -452,3 +457,32 @@ test('a retry click after the deadline explains why the answers were cleared', a
   expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).toBeNull();
   expect(submissions).toBe(0);
 });
+
+for (const legacy of [true, false]) {
+  test(`recovered background distinguishes ${legacy ? 'ambiguous old blanks' : 'explicit neutral answers'}`, async ({ page }) => {
+    await setup(page);
+    await page.addInitScript(({ key, legacy }) => sessionStorage.setItem(key, JSON.stringify({
+      ...(legacy ? {} : { answerVersion: 2 }),
+      expiresAt: Date.now() + 60_000, reviewingTimedOutAnswers: true, guidanceTimedOut: false,
+      pendingGuidanceData: {
+        guidanceMode: 'ai', consentGiven: true, jurisdiction: 'PR', charges: [], chargesUnknown: true,
+        caseStage: 'pretrial', custodyStatus: 'released', selectedConcerns: [], civilUrgency: {},
+        priorConvictions: null, hasMinorChildren: false, hasProfessionalLicense: true, hasHousingAssistance: null,
+      },
+    })), { key: recoveryKey, legacy });
+    await page.goto('/chat?flow=case-roadmap');
+    await page.getByTestId('button-prev-civil-emergencies').click();
+    await page.getByTestId('button-prev-additional-details').click();
+    await expect(page.getByTestId('select-minor-children')).toHaveText('No');
+    await expect(page.getByTestId('select-professional-license')).toHaveText('Yes');
+    await expect(page.getByTestId('select-prior-convictions')).toHaveText(legacy ? 'Select an option' : 'Not sure / prefer not to say');
+    await expect(page.getByTestId('select-housing-assistance')).toHaveText(legacy ? 'Select an option' : 'Prefer not to say');
+    await page.getByTestId('button-continue-background').click();
+    const answers = page.locator('.intake-answer').last().locator('li');
+    await expect(answers).toHaveText([
+      ...(legacy ? [] : ['Prior convictions: Not sure / prefer not to say']),
+      'Minor children in your care: No', 'Professional license: Yes',
+      ...(legacy ? [] : ['Public or subsidized housing: Prefer not to say']),
+    ]);
+  });
+}

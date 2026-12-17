@@ -311,6 +311,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       window.sessionStorage.setItem(
         GUIDANCE_RECOVERY_STORAGE_KEY,
         JSON.stringify({
+          answerVersion: 2,
           expiresAt: recoveryDeadline.current,
           pendingGuidanceData,
           guidanceTimedOut,
@@ -1430,6 +1431,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           <div className="case-start-alternatives">
             <span>{t('case.hero.alternativeStartPrefix')}</span>
             <Link href="/first-24-hours">{t('case.hero.alternativeStartLabel')}</Link>
+            <span>{t('case.hero.alternativeOr')}</span>
             <Link href="/rights-info" data-testid="button-learn-rights">{t('case.privacy.learnRightsButton')}</Link>
           </div>
         </div>

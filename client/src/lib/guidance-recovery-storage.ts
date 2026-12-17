@@ -1,6 +1,7 @@
 export const GUIDANCE_RECOVERY_STORAGE_KEY = 'open-defender:case-guidance-recovery';
 
 export interface StoredGuidanceRecovery {
+  answerVersion: 2;
   expiresAt: number;
   pendingGuidanceData: any;
   guidanceTimedOut: boolean;
@@ -30,7 +31,15 @@ export function readStoredGuidanceRecovery(): StoredGuidanceRecovery | null {
       return null;
     }
 
+    // Older forms used null for both untouched and declined answers. Preserve
+    // explicit booleans but don't attribute a choice to an ambiguous old blank.
+    if (parsed.answerVersion === undefined) {
+      for (const key of ['priorConvictions', 'hasMinorChildren', 'hasProfessionalLicense', 'hasHousingAssistance']) {
+        if (parsed.pendingGuidanceData[key] === null) delete parsed.pendingGuidanceData[key];
+      }
+    }
     return {
+      answerVersion: 2,
       expiresAt: parsed.expiresAt!,
       pendingGuidanceData: parsed.pendingGuidanceData as Record<string, unknown>,
       guidanceTimedOut: parsed.guidanceTimedOut === true,

@@ -2699,6 +2699,33 @@ export default {
         "continue": "继续"
       },
       "background": {
+        "title": "您的情况",
+        "description": "以下问题均可跳过。您的回答有助于我们找出可能影响住房、福利或职业执照的事项。",
+        "priorUnsure": "不确定／不愿回答",
+        "preferNot": "不愿回答",
+        "supervisionQuestion": "您目前是否处于缓刑或假释期间？",
+        "supervisionOptions": {
+          "none": "否",
+          "probation": "是，缓刑",
+          "parole": "是，假释",
+          "both": "是，两者都有",
+          "unsure": "不确定"
+        },
+        "citizenshipQuestion": "您的公民身份或移民身份是什么？",
+        "citizenshipOptions": {
+          "citizen": "美国公民",
+          "non_citizen": "非美国公民（绿卡、签证、DACA 等）"
+        },
+        "childrenQuestion": "您是否在照顾未成年子女？",
+        "licenseQuestion": "您是否持有职业执照？",
+        "licenseExamples": "（如护士、教师、商用驾驶员或承包商执照）",
+        "housingQuestion": "您是否住在公共住房或补贴住房中？",
+        "priorLabel": "以往定罪记录",
+        "childrenLabel": "您照顾的未成年子女",
+        "licenseLabel": "职业执照",
+        "housingLabel": "公共住房或补贴住房",
+        "supervisionLabel": "缓刑或假释",
+        "citizenshipLabel": "公民身份或移民身份",
         "priorQuestion": "您以前是否被判过罪？",
         "priorYes": "是",
         "priorNo": "否",
@@ -3026,6 +3053,7 @@ export default {
       "startButton": "开始使用",
       "startHere": "从这里开始",
       "alternativeStartPrefix": "也可以先查看",
+      "alternativeOr": "或",
       "alternativeStartLabel": "最初24小时指南",
       "privacyNote": "你的回答暂存在服务器内存中，通常在6小时内过期"
     },
@@ -3090,7 +3118,7 @@ export default {
       "sessionOnlyTitle": "AI 服务提供商的数据保留期限",
       "sessionOnlyDesc": "如果您使用 AI 指引，Anthropic 保存您输入的内容和 AI 回复的时间可能比 OpenDefender 更长。",
       "autoDeleteTitle": "案件记录有效期",
-      "autoDeleteDesc": "OpenDefender 上的案件记录会在6小时内到期。服务重启时，记录可能提前失效。",
+      "autoDeleteDesc": "您在 OpenDefender 的案件记录通常会在约6小时后到期。服务重启时，记录可能提前失效。",
       "anonymousTitle": "无需公众账户",
       "anonymousDesc": "无需公众账户；会使用必要的会话 Cookie 和运营元数据",
       "disclaimer": "本工具仅提供一般性法律信息和指导。它不能替代专业法律建议。请务必就你案件的具体情况咨询合格的律师。",
