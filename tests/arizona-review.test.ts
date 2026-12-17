@@ -26,7 +26,7 @@ it.each([
   ['unsure','24 hours',true], ['detained','10 days after arrest',true],
 ] as const)('checks AZ arraignment for %s at %s',async(custodyStatus,timeframe,warning)=>{
   const result=await validateLegalGuidance({overview:'',deadlines:[{event:'Arraignment',timeframe,description:'',priority:'normal'}]} as any,
-    {jurisdiction:'AZ',charges:[],custodyStatus},{includeExternalSources:false});
+    {jurisdiction:'AZ',charges:[],custodyStatus},{includeExternalSources:false,providerNarrative:null});
   expect(invalidArizonaArraignment(timeframe,custodyStatus,240,720)).toBe(warning);
   expect(result.issues.some(i=>i.type==='timeline_issue')).toBe(false);
 });

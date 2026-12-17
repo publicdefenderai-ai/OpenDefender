@@ -88,9 +88,9 @@ describe('confirmed facts survive normalization and validation', () => {
 
   it('matches complete local shorthand but never a prefix, different code or unrelated federal section', async () => {
     for (const [overview, total, verified] of [
-      ['Cal. Penal Code § 242.', 1, 1], ['§ 242', 1, 1], ['Section 242', 1, 1],
+      ['California Penal Code § 242', 1, 1], ['Cal. Penal Code § 242.', 1, 1], ['§ 242', 1, 1], ['Section 242', 1, 1],
       ['§ 24', 1, 0], ['§ 242.1', 1, 0], ['§ 242(a)', 1, 0], ['Tex. Penal Code § 242', 1, 0],
-      ['§ 999', 1, 0], ['Section 8 housing support', 0, 0],
+      ['§ 999', 1, 0], ['Section 8 housing support', 0, 0], ['Section 8 benefits', 0, 0],
     ] as const) {
       const result = await validateLegalGuidance({ overview }, ca, options);
       expect(result.validatedData, overview).toMatchObject({ citationsTotal: total, citationsVerified: verified });
@@ -169,3 +169,54 @@ it('does not use a default arrest clock for a released person, or borrow federal
     expect(JSON.stringify(result)).not.toMatch(/daysFromNow|within \d+ (hours|days)|taken into custody and booked/i);
   }
 });
+
+import { referenceMatch } from '../shared/guidance-references';
+import { hasProceduralClock, hasSentencingClaim } from '../shared/guidance-claims';
+
+it('keeps authored descriptions and reviewed defenses for every selectable identity',()=>{
+  const missing:string[]=[];
+  for(const row of getSelectableCharges().filter(canOfferCharge)){
+    const shown=publicCharge(row);
+    if(row.description && !shown.description) missing.push(row.id);
+    if(hasReviewedPenalty(row) && (row.description!==shown.description || row.descriptionEs!==shown.descriptionEs ||
+        row.descriptionZh!==shown.descriptionZh || row.commonDefenses!==shown.commonDefenses ||
+        row.urgentActions!==shown.urgentActions || row.specificRights!==shown.specificRights)) missing.push(row.id);
+    if(row.id.endsWith('-recidivist-enhancement')){
+      expect(shown.urgentActions.join(' '),row.id).toMatch(/lawyer|attorney/i);
+      expect(shown.urgentActions.join(' ')).not.toMatch(/life in prison|15-year minimum/);
+    }
+  }
+  expect(missing).toEqual([]);
+});
+
+it('distinguishes section navigation from subsection verification',()=>{
+  expect(referenceMatch('California Penal Code § 242(a)','Cal. Penal Code § 242',true)).toBe('child');
+  expect(referenceMatch('§ 242','Cal. Penal Code § 242(a)',true)).toBe('parent');
+  expect(referenceMatch('§ 242(a)','Cal. Penal Code § 242(b)',true)).toBe('none');
+  expect(referenceMatch('§ 242','18 USC § 242',true)).toBe('none');
+});
+
+it.each(['AZ','SC'])('scores the provider text independently of %s application timing',async jurisdiction=>{
+  const input={jurisdiction,charges:jurisdiction==='AZ'?['az-aggravated-assault']:[],caseStage:'arrest',custodyStatus:'yes'};
+  const actual=generateEnhancedGuidance(input);
+  if(jurisdiction==='SC') expect(actual.criticalAlerts.join(' ')).toContain('10 days after notice');
+  else expect(actual.deadlines.some(d=>d.timeframe.includes('10 days'))).toBe(true);
+  const rulesResult=await validateLegalGuidance(actual,input,{...options,providerNarrative:null});
+  expect(rulesResult.issues.some(i=>i.type==='timeline_issue')).toBe(false);
+  const plan={overview:'Court appearance within 24 hours.',criticalAlerts:['Request a hearing within 10 days.']};
+  const context={jurisdiction,charges:[]};
+  for(const providerNarrative of [null,{overview:'Court notice'}]){
+    const res=await validateLegalGuidance(plan,context,{...options,providerNarrative});
+    expect(res.issues.some(i=>i.type==='timeline_issue')).toBe(false);
+  }
+  const unsafe=await validateLegalGuidance(plan,context,{...options,providerNarrative:plan});
+  expect(unsafe.issues.some(i=>i.type==='timeline_issue')).toBe(true);
+});
+
+it('bounds work for long numeric, whitespace and ideographic runs',()=>{
+  for(const run of ['8',' ','一']){
+    const text='court '+run.repeat(50000)+'!';
+    expect(hasProceduralClock(text)).toBe(false);
+    expect(hasSentencingClaim(text)).toBe(false);
+  }
+},2000);

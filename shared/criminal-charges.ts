@@ -1,4 +1,3 @@
-import { hasSentencingClaim, hasProceduralClock } from './guidance-claims';
 import { canOfferCharge } from "./guidance-degree";
 import { arizonaAssault, arizonaAssaultPenalty, retiredArizonaAssault } from './arizona-assault';
 import { TEXAS_BASELINE_HOLD_IDS } from "./texas-baseline-hold";
@@ -94460,35 +94459,41 @@ export function hasReviewedPenalty(charge: CriminalCharge): boolean {
 export function publicCharge(charge: CriminalCharge): CriminalCharge {
   const citation = getVerifiedCitation(charge);
   const reviewed = hasReviewedPenalty(charge);
-  const safeText = (text: string) => !hasProceduralClock(text) && (reviewed || !hasSentencingClaim(text));
-  const description = (value?: string) => value && !safeText(value) ? '' : value;
+  // Explicit legacy exceptions. A generic prior-record template and these
+  // two federal summaries contain unsupported penalty/threshold claims.
+  const repeat = !reviewed && charge.id.endsWith('-recidivist-enhancement');
+  const description = reviewed ? charge.description
+    : repeat ? 'This entry concerns a possible sentence enhancement based on prior convictions. Which convictions qualify depends on the applicable law.'
+    : charge.id === 'federal-firearm-in-felony-enhancement' ? 'This entry concerns a firearm allegation linked to an underlying offense. The charging document identifies the alleged conduct and underlying offense.'
+    : charge.id === 'federal-rico' ? 'This entry concerns an alleged pattern of racketeering activity involving an enterprise. The charging document identifies the alleged acts.'
+    : charge.description;
+  // Catalog text can contain offense elements, durations and exception periods.
+  // Do not run the provider narrative classifier over authored fields.
   const title = (charge.jurisdiction === 'NY' && NEW_YORK_CANONICAL_TITLES[charge.id]) ||
     (charge.jurisdiction === 'TX' && TEXAS_CANONICAL_TITLES[charge.id]) || charge.name;
   return {
-    ...charge, name: title,
+    ...charge, name: title, description,
     // The raw number can disagree with the verified overlay. Never send
     // both as if they were independent citations for the same selection.
     code: citation && citation.split(/[\s,;§]+/).some(part =>
       part === charge.code || part.startsWith(charge.code + '(')
     ) ? charge.code : '',
     ...(!citation && { statuteCitations: undefined, sourceUrls: undefined }),
-    description: description(charge.description) ?? '',
-    descriptionEs: description(charge.descriptionEs),
-    descriptionZh: description(charge.descriptionZh),
-    specificRights: charge.specificRights.filter(safeText),
-    urgentActions: [...new Set(charge.urgentActions.flatMap(action => {
-      if (safeText(action)) return [action];
-      if (!hasProceduralClock(action)) return [];
+    specificRights: !reviewed && charge.id==='wa-dui' ? charge.specificRights.map(right=>
+      right==='Right to DOL hearing within 7 days' ? 'The DOL notice may give a short deadline to request a hearing.' : right) : charge.specificRights,
+    commonDefenses: !reviewed && charge.id==='federal-illegal-reentry-1326' ? charge.commonDefenses.map(item=>
+      item.startsWith('Statute of limitations') ? 'Whether the applicable time limit for prosecution has expired' : item) : charge.commonDefenses,
+    // Handle legacy, unreviewed administrative hearing instructions by field.
+    // Keep each agency and the opportunity to request a hearing.
+    urgentActions: reviewed ? charge.urgentActions : [...new Set(charge.urgentActions.map(action => {
+      if (repeat && /^(Contact a criminal defense attorney|Retain a federal criminal defense attorney)/i.test(action))
+        return 'A defense lawyer can check which prior convictions count and how they affect the possible sentence.';
+      if (!/hearing/i.test(action) || !/\b\d{1,4}[ -]*(?:days?|hours?|weeks?)\b/i.test(action)) return action;
       const agency = action.match(/\b(?:DMV|MVD|MVA|DPS|BMV|ALS|DOL)\b/i)?.[0];
-      if (/hearing/i.test(action)) {
-        const kind = agency ?? (/license|administrative/i.test(action) ? 'administrative' : '');
-        return ['The deadline to request a ' + (kind ? kind + ' ' : '') +
-          'hearing can be short. The notice or issuing agency may give the deadline.'];
-      }
-      return ['A procedural deadline may be short. The relevant notice or court papers may give the date.'];
+      const kind = agency ?? (/license|administrative/i.test(action) ? 'administrative' : '');
+      return 'The deadline to request a ' + (kind ? kind + ' ' : '') +
+        'hearing can be short. The notice or issuing agency may give the deadline.';
     }))],
-    commonDefenses: charge.commonDefenses.filter(safeText),
-    evidenceToGather: charge.evidenceToGather.filter(safeText),
     ...(!reviewed && (charge.maxPenalty === arizonaAssaultPenalty.en
       ? { maxPenaltyEs: arizonaAssaultPenalty.es, maxPenaltyZh: arizonaAssaultPenalty.zh }
       : { maxPenalty: '', maxPenaltyEs: undefined, maxPenaltyZh: undefined })),

@@ -226,7 +226,7 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
 // Only reorder a simple, selected offense title. A degree belonging to
 // another offense (including an aggravated variant) is not interchangeable.
 function degreeAliases(title: string): string[] {
-  const normalized = title.toLowerCase().replace(/-/g, ' ');
+  const normalized = title.toLowerCase().replace(/[:-]/g, ' ').replace(/\s+/g,' ').trim();
   const match = normalized.match(/^(assault|murder|theft|robbery|burglary) (?:in the )?(\w+) degree$/);
   const reversed = normalized.match(/^(\w+) degree (assault|murder|theft|robbery|burglary)$/);
   const noun = match?.[1] ?? reversed?.[2];
@@ -234,15 +234,20 @@ function degreeAliases(title: string): string[] {
   if (!noun || !number) return [];
   const index = ['first','second','third','fourth','fifth'].indexOf(number);
   if (index < 0) return [];
-  const aliases = [number + '-degree ' + noun, number + ' degree ' + noun,
-    noun + ' in the ' + number + ' degree', noun + ' ' + number + ' degree'];
-  if (noun === 'assault') {
-    const ordinal = ['primer','segundo','tercer','cuarto','quinto'][index];
-    for (const term of ['agresión', 'asalto']) {
-      for (const link of [' en ', ' de ', ' ']) aliases.push(term + link + ordinal + ' grado');
-    }
-    for (const term of ['袭击', '攻击', '伤害']) aliases.push('一二三四五'[index] + '级' + term);
-  }
+  const short = ['1st','2nd','3rd','4th','5th'][index];
+  const aliases = [number, short].flatMap(n=>[n + '-degree ' + noun, n + ' degree ' + noun,
+    noun + ' in the ' + n + ' degree', noun + ' ' + n + ' degree']);
+  const translations: Record<string,[string[],string[]]> = {
+    assault:[['agresión','asalto'],['袭击','攻击','伤害']],
+    murder:[['asesinato','homicidio'],['谋杀','杀人']],
+    robbery:[['robo'],['抢劫']],
+    burglary:[['allanamiento de morada','robo con allanamiento'],['入室盗窃','入室行窃']],
+    theft:[['hurto'],['盗窃']],
+  };
+  const [es,zh]=translations[noun];
+  for(const term of es) for(const link of [' en ', ' de ', ' '])
+    aliases.push(term+link+['primer','segundo','tercer','cuarto','quinto'][index]+' grado');
+  for(const term of zh) aliases.push('一二三四五'[index]+'级'+term);
   return aliases;
 }
 
@@ -259,6 +264,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   // degree and class assertions, including in states with a reviewed catalog.
   const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh, ...degreeAliases(c.name)])
     .filter((label): label is string => !!label)
+    .sort((a,b)=>b.length-a.length)
     .map(label => new RegExp(escapeRegExp(label), 'gi'));
   const unknownGrade = (text: string) => {
     const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
@@ -267,7 +273,11 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   };
   const citations = selected.map(getVerifiedCitation).filter((value): value is string => !!value);
   // Match complete numeric references. A prefix such as § 123 is not § 123.4.
-  const references = new Set(citations.flatMap(citation => citation.match(/[0-9][\w.-]*(?:\(\w+\))*/g) ?? []));
+  const references = new Set(citations.flatMap(citation =>
+    (citation.match(/[0-9][\w.-]*(?:\(\w+\))*/g) ?? []).flatMap(token => {
+      const parts = token.split('(');
+      return parts.map((_,i) => parts.slice(0,i+1).join('('));
+    })));
   const unsupportedSection = (text: string) => Array.from(
     withoutHousingProgram(text).matchAll(/(?:§+|\bsection|\bsección)\s*([0-9][\w.-]*(?:\(\w+\))*)/gi)
   ).some(match => !references.has(match[1].replace(/\.$/, '')));
@@ -298,7 +308,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
       blocked.push(/(?:first|second|third|[123](?:st|nd|rd))[ -]degree (?:aggravated )?assault|assault (?:in the )?(?:first|second|third) degree|(?:agresión|asalto) (?:en |de )?(?:primer|segundo|tercer) grado|[一二三]级(?:袭击|攻击|伤害)/i,
         /\bclass [1-6] felony|delito grave de clase [1-6]|[一二三四五六1-6]级重罪/i);
     }
-    blocked.push(/(?:\b(?:\d+|twenty|veinte)[ -]*(?:years?|months?|años?|meses)\b|(?:\d+|二十)年).{0,50}(?:prison|incarcerat|imprison|jail|prisión|cárcel|监禁|徒刑)|(?:maxim(?:um|o)|máximo|faces?|carr(?:ies|y)|up to|prison|sentence|prisión|最高|面临).{0,60}(?:\d+|twenty|veinte|二十)[ -]*(?:years?|months?|años?|meses|年)/i,
+    blocked.push(/(?:\b(?:\d{1,12}|twenty|veinte)[ -]*(?:years?|months?|años?|meses)\b|(?:\d{1,12}|二十)年).{0,50}(?:prison|incarcerat|imprison|jail|prisión|cárcel|监禁|徒刑)|(?:maxim(?:um|o)|máximo|faces?|carr(?:ies|y)|up to|prison|sentence|prisión|最高|面临).{0,60}(?:\d+|twenty|veinte|二十)[ -]*(?:years?|months?|años?|meses|年)/i,
       /(?:SNAP|food stamps|cupones de alimentos|食品券).{0,140}(?:ban|ineligib|disqualif|restrict|prohibit|supervision|probation|parole|supervisión|缓刑|假释|资格)|(?:probation|supervision|parole|supervisión|缓刑|假释).{0,140}(?:SNAP|food stamps|食品券)/i,
       /(?:arraignment|lectura de cargos|提审).{0,60}24\s*(?:hours?|horas?|小时)|24\s*(?:hours?|horas?|小时).{0,60}(?:arraignment|lectura de cargos|提审)/i);
   }
@@ -426,6 +436,24 @@ function isEarlierArizonaDeadline(deadline: ClaudeGuidance['deadlines'][number])
   return motion.test(text) && !laterMotion.test(text);
 }
 
+// Only grade provider rows that survive into the plan. Rows inserted by the
+// server have different identities, even when their event names are identical.
+function assemblePlan(data: ClaudeGuidance, answers: CaseDetails) {
+  const provider = {...data};
+  applySourceFacts(data, answers);
+  const kept = <T>(before: T[], after: T[]) => {
+    const live = new Set(after);
+    return before.filter(row => live.has(row));
+  };
+  return {
+    ...provider,
+    deadlines: kept(provider.deadlines, data.deadlines),
+    timeline: kept(provider.timeline, data.timeline),
+    resources: kept(provider.resources, data.resources),
+    uncertainties: provider.uncertainties?.filter(u=>data.uncertainties?.some(r=>r.note===u.note)),
+  };
+}
+
 // Apply the same source boundary before local validation on both SDK paths.
 function applySourceFacts(data: ClaudeGuidance, answers: CaseDetails) {
   data.chargeClassifications = classifyChargesForGuidance(selectedCharges(answers).map(c => c.id));
@@ -497,6 +525,7 @@ function startOptionalSourceEnrichment(
   // Synthetic release checks must not contact live enrichment providers.
   void validateLegalGuidance(guidance, context, {
     includeExternalSources: process.env.RELEASE_CHECK !== "true",
+    providerNarrative: null, // assembled plan, already checked at generation
   })
     .then(async (validationResult) => {
       if (!current()) return;
@@ -1315,7 +1344,7 @@ export async function generateClaudeGuidance(
 
     // Validate response structure
     validateClaudeResponse(parsedData);
-    applySourceFacts(parsedData, processedDetails);
+    const providerNarrative = assemblePlan(parsedData, processedDetails);
 
     // Calculate costs (Sonnet 4.6 pricing: $3/MTok input, $15/MTok output)
     // With prompt caching: cache writes = $3.75/MTok (+25%), cache reads = $0.30/MTok (-90%)
@@ -1367,7 +1396,7 @@ export async function generateClaudeGuidance(
         charges: processedDetails.charges,
         caseStage: processedDetails.caseStage,
         custodyStatus: processedDetails.custodyStatus,
-      }, { includeExternalSources: false });
+      }, { includeExternalSources: false, providerNarrative });
       setGuidanceValidation(guidance, validationResult);
       opsLog('guidance', `Core validation completed in ${Date.now() - validationStart}ms`);
     } catch (validationError) {
@@ -1541,7 +1570,7 @@ export async function streamClaudeGuidance(
     parsedData = scopeGuidanceToSelectedCharges(parsedData, processedDetails);
 
     validateClaudeResponse(parsedData);
-    applySourceFacts(parsedData, processedDetails);
+    const providerNarrative = assemblePlan(parsedData, processedDetails);
 
     // Cost tracking
     const regularInputCost = (finalMessage.usage.input_tokens / 1_000_000) * 3.0;
@@ -1589,7 +1618,7 @@ export async function streamClaudeGuidance(
         charges: processedDetails.charges,
         caseStage: processedDetails.caseStage,
         custodyStatus: processedDetails.custodyStatus,
-      }, { includeExternalSources: false });
+      }, { includeExternalSources: false, providerNarrative });
       setGuidanceValidation(guidance, validationResult);
       opsLog('guidance', `Stream core validation completed in ${Date.now() - validationStart}ms`);
     } catch (validationError) {

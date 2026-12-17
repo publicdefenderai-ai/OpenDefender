@@ -31,7 +31,7 @@ import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims'
 import { openLawsClient } from './openlaws-client';
 import { caseLawValidator, type PrecedentCase, type CaseLawValidationResult } from './case-law-validator';
 import { devLog, opsLog } from '../utils/dev-logger';
-import { withoutHousingProgram } from '@shared/guidance-references';
+import { referenceMatch, withoutHousingProgram } from '@shared/guidance-references';
 import { recordProviderMetric } from './operations-metrics';
 
 const LIVE_SOURCE_TIMEOUT_MS = 12_000;
@@ -86,6 +86,9 @@ export interface ValidationResult {
 }
 
 export interface LegalValidationOptions {
+  // Set only by server call sites. A missing option checks the input as
+  // untrusted prose. null means assembled rules or already screened output.
+  providerNarrative?: GuidanceToValidate | null;
   /** Skip network providers during the fast, user-facing validation phase. */
   includeExternalSources?: boolean;
 }
@@ -110,20 +113,16 @@ export interface CaseContext {
 }
 
 // Prefer one qualified citation to overlapping fragments (e.g. USC and §).
-const legalReference = /(?:\b\d+\s+U\.?S\.?C\.?\s*§?|\b(?:(?:Cal|N\.?Y|Tex|Fla)\.?\s*)?(?:(?:Penal|Pen\.?)\s*(?:Code|Law)|Stat\.?|Statutes?)\s*§?|§+|\bsection\b)\s*\d[\w-]*(?:\.[\w-]+)*(?:\(\w+\))*/gi;
+const legalReference = /(?:\b\d+\s+U\.?S\.?C\.?\s*§?|\b(?:(?:Cal(?:ifornia)?|New York|N\.?Y|Tex(?:as)?|Fla|Florida)\.?\s*)?(?:(?:Penal|Pen\.?)\s*(?:Code|Law)|Stat\.?|Statutes?)\s*§?|§+|\bsection\b)\s*\d[\w-]*(?:\.[\w-]+)*(?:\(\w+\))*/gi;
 function extractCitations(text: string): string[] {
   return [...new Set(withoutHousingProgram(text).match(legalReference) ?? [])];
 }
 
 function sameCitation(reference: string, stored: string, allowShort: boolean) {
-  const key = (value: string) => value.toLowerCase().replace(/\s+/g, '').replace(/\.$/, '');
-  if (key(reference) === key(stored)) return true;
-  if (!allowShort || !/^(?:§|section\b)/i.test(reference)) return false;
-  // A state shorthand never verifies a federal title, a prefix or a sibling.
-  const section = reference.replace(/^(?:§+|section)\s*/i, '');
-  return extractCitations(stored).some(full =>
-    !/u\.?s\.?c/i.test(full) &&
-    full.match(/\d[\w-]*(?:\.[\w-]+)*(?:\(\w+\))*$/)?.[0] === section);
+  return [stored, ...extractCitations(stored)].some(full => {
+    const match = referenceMatch(reference, full, allowShort);
+    return match === 'exact' || match === 'parent';
+  });
 }
 
 async function validateCitations(
@@ -378,7 +377,7 @@ async function validateLegalGuidanceInternal(
   let tier1ChecksPerformed = 0;
   let tier1ChecksPassed = 0;
   
-  const citationResult = await validateCitations(guidance, context.jurisdiction, includeExternalSources);
+  const citationResult = await validateCitations(options.providerNarrative ?? guidance, context.jurisdiction, includeExternalSources);
   tier1Issues.push(...citationResult.issues);
   if (citationResult.total > 0) {
     tier1ChecksPerformed += citationResult.total;
@@ -386,7 +385,16 @@ async function validateLegalGuidanceInternal(
   }
 
   const { issues, charges: chargeResult, penalties: penaltyResult } = checkCatalog(guidance, context);
-  const narrative = checkNarrative(guidance);
+  const prose = options.providerNarrative === undefined ? guidance : options.providerNarrative;
+  if (prose && normalizeJurisdictionCode(context.jurisdiction)==='az') {
+    const rules=JURISDICTION_DEADLINE_RULES.AZ;
+    for(const d of prose.deadlines ?? []) {
+      if (/arraignment|lectura de cargos|提审/i.test(d.event) && typeof d.timeframe==='string' &&
+          rules.releasedArraignmentHours && invalidArizonaArraignment(d.timeframe,context.custodyStatus,rules.arraignmentHours,rules.releasedArraignmentHours))
+        devLog('validator','Arizona arraignment timing needs context');
+    }
+  }
+  const narrative = prose ? checkNarrative(prose) : [];
   tier1Issues.push(...issues, ...narrative);
   tier1ChecksPerformed += chargeResult.total + penaltyResult.total + narrative.length;
   tier1ChecksPassed += chargeResult.verified + penaltyResult.verified;

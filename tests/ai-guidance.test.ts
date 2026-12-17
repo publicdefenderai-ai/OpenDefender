@@ -679,6 +679,10 @@ describe('Arizona source boundaries', () => {
     expect(result.timeline.map(s => s.stage)).toEqual(['Release', 'Preliminary hearing or indictment', 'Arraignment', 'Pretrial and possible trial']);
     expect(result.deadlines.map(d => d.event)).toEqual(['Preliminary hearing', 'Arraignment', 'Probation reporting']);
     expect(result.deadlines[0].timeframe).toContain('20 days');
+    const {validateLegalGuidance}=await import('../server/services/legal-accuracy-validator');
+    const args=vi.mocked(validateLegalGuidance).mock.calls.at(-1)!;
+    expect(args[2]?.providerNarrative?.deadlines?.map(d=>d.event)).not.toContain('Arraignment');
+    expect(args[2]?.providerNarrative?.deadlines?.map(d=>d.event)).toContain('Probation reporting');
     expect(result.deadlines[1].timeframe).toContain('30 days');
     expect(JSON.stringify(result)).not.toMatch(/20 years|First-degree|24 hours|Wrong provider|SNAP|Incorrect claim/);
   });
@@ -844,5 +848,28 @@ describe('Selected locations, stages and audit charges', () => {
       const prompt=mockMessagesCreate.mock.calls.at(-1)![0].messages[0].content;
       expect(prompt).toContain('- Charges: '+charge.name);
     }
+  });
+});
+
+describe('provider fact boundary corpus',()=>{
+  const scoped=(text:string,id='ny-assault-in-the-second-degree',jurisdiction='NY')=>
+    scopeGuidanceToSelectedCharges({warnings:[text]},{...BASE_CASE,jurisdiction,charges:[id]}).warnings;
+  it.each(['En un plazo de 10 días','dentro de los 10 días','10 days later','30-day appeal window',
+    'allow 10 days for an appeal','Mil quinientos dólares','medio año de cárcel',
+    'First-degree assault','Agresión de primer grado','一级袭击罪'])('withholds %s',text=>{
+    expect(scoped(text)).toEqual([]);
+  });
+  it.each(['If you have 2 years of steady employment, court records may help.',
+    'Si tiene 5 años de empleo, el tribunal puede pedir registros.', '两年前被捕过',
+    'Section 8 benefits','2nd-degree assault','Agresión de segundo grado','二级袭击罪'])('preserves %s',text=>{
+    expect(scoped(text)).toEqual([text]);
+  });
+  it.each(['First-degree murder','1st-degree murder','Asesinato de primer grado','一级谋杀罪'])('keeps only the selected degree for %s',text=>{
+    expect(scoped(text,'ca-murder-in-the-first-degree','CA')).toEqual([text]);
+    expect(scoped(text,'ca-murder-in-the-second-degree','CA')).toEqual([]);
+  });
+  it('supports the selected parent without authorizing siblings',()=>{
+    expect(scoped('See § 782.04.','fl-murder-in-the-first-degree','FL')).toEqual(['See § 782.04.']);
+    expect(scoped('See § 782.04(2).','fl-murder-in-the-first-degree','FL')).toEqual([]);
   });
 });
