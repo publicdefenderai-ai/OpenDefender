@@ -58,6 +58,38 @@ function commencement(authorities,sources){
  if(normalize(laterText).toLowerCase()!==normalize(defense).toLowerCase())throw Error('Current medical defense amendment does not match');
  return {initial:{sourceKey:act.sourceKey,contentSha256:act.contentSha256,bill:act.bill,chapter:act.chapter,signedDate:act.signedDate,effectiveDate:effective,rule:'Section 16: ninetieth day after enactment; the bill action supplies August 13, 2010.',offenseTextMatches:matches},medicalDefense2020:{sourceKey:later.sourceKey,contentSha256:later.contentSha256,bill:later.bill,chapter:later.chapter,effectiveDate:later.effectiveDate,rule:'Sections 3 and 5 extend the listed defense to 121.13-a, effective immediately on June 12, 2020. This does not change the separately retained elements of 121.11, 121.12 or 121.13.'},limit:'This binds the initial offense enactment and the identified defense amendment. It is not certification of every intervening sentencing, consequence or judicial change. CJI printed dates and Senate revision dates are not independent enactment evidence.'};
 }
+const courtPins = {
+  "121.11": "bc58553fc2127519822b30aacd76359c0f868e9155d5c428199b418a95a65c59",
+  "121.12": "6485de1ed7bf8d13a9ad17878a9b3c6335bb243c14d5254b51ffb2daadfb8968",
+  "121.13": "4ed9e7c8e6c28bd635c088670c319be6787d59bde0a521b700615fb959057582"
+};
+const compact = value => value.replace(/\s/gu, '');
+
+export function compareCourt(section, source, court, pdf) {
+ const url = 'https://www.nycourts.gov/judges/cji/2-PenalLaw/121/'+section+'.pdf';
+ const pages = section==='121.11' ? 3 : 4;
+ if (!Object.hasOwn(courtPins,section) || source?.section!==section || source.sourceUrl!==url ||
+     source.sourceKey!=='ny:instruction:cji'+section.slice(-2) || source.kind!=='instruction' ||
+     court?.section!==section || court.sourceUrl!==url || court.rawDocumentRetained!==true ||
+     !Array.isArray(court.pages) || court.pages.length!==pages ||
+     court.pages.some(p=>typeof p!=='string' || !p.trim())) throw Error('Court instruction identity mismatch');
+ if (hash(pdf)!==court.pageSha256) throw Error('Court PDF mismatch for '+section);
+ if (hash(source.text)!==source.contentSha256 || compact(source.text)!==compact(court.pages.join('')))
+   throw Error('Court reader text mismatch for '+section);
+ const elements=select(source,'instruction_elements','Under our law, a person is guilty',section==='121.11'?'The term “intent”':'Some of the terms').text;
+ if (!compact(court.pages[0]).includes(compact(elements))) throw Error('Court element page mismatch for '+section);
+ if (section==='121.13' && !normalize(court.pages[1]).includes('loss of impairment of the function of any bodily organ'))
+   throw Error('Court injury definition mismatch');
+ return {pageSha256:court.pageSha256, pageCount:pages, elementsPage:1, comparison:'full_text_except_whitespace'};
+}
+
+function replayCourt(source) {
+ const section=source.section;
+ const raw=read('court-'+section+'.json');
+ if (hash(raw)!==courtPins[section]) throw Error('Court extraction changed for '+section);
+ return compareCourt(section,source,JSON.parse(raw),fs.readFileSync(new URL('court-originals/'+section+'.pdf',here)));
+}
+
 function buildCandidate({sources,authorities}){
  const get=section=>sources.find(s=>s.sourceKey==='ny:PEN:'+section);
  const getA=id=>authorities.find(a=>a.id===id);
@@ -70,7 +102,8 @@ function buildCandidate({sources,authorities}){
    ...(section==='121.11'?[]:[select(get('10.00'),'physical_injury_definition','9. "Physical injury"','\n\n10.'),...(section==='121.13'?[select(get('10.00'),'serious_physical_injury_definition','10. "Serious physical injury"','\n\n11.')]:[])])];
  };
  const defense='Section 121.14 supplies an affirmative defense for conduct performed for a valid medical or dental purpose. If raised at trial, the defendant must establish it by a preponderance of the evidence under 25.00(2). The prosecution still must prove the offense elements beyond a reasonable doubt. The separately applicable physician justification in 35.10(5) requires its licensed-physician/direction, recognized-treatment, reasonable-belief and consent or emergency conditions; it is not automatic for any medical label. Under 35.00 and 25.00(1), that ordinary defense, if raised at trial, must be disproved by the prosecution beyond a reasonable doubt. The two defenses and burdens are not interchangeable.';
- const commonLimits=['Official API comparison and raw-document acquisition remain outstanding','Applicable later-law and judicial currentness review, special sentencing and consequences','Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification'];
+ const commonLimits=['Official API comparison and outstanding non-CJI source acquisition remain pending','Applicable later-law and judicial currentness review, special sentencing and consequences','Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification'];
+ const originals=new Map(Object.keys(courtPins).map(section=>[section,replayCourt(getA('cji'+section.slice(-2)))]));
  const qualifications=[...existing,...added].map(([section,scope,id])=>{
   const cji=getA('cji'+section.slice(-2)),b=bindings(section,scope);
   const summaries={
@@ -79,9 +112,9 @@ function buildCandidate({sources,authorities}){
    '121.13':'The selected obstruction act and intent must cause serious physical injury. Intent to impede breathing or circulation is required; a separate intent to cause serious injury is not added. The result uses the statutory serious-injury definition and is not established merely by the lesser result sufficient for 121.12.'};
   const judicial=section==='121.12'?[select(getA('Carte'),'causation_and_intent','We further find legally sufficient evidence','Finally, viewing'),select(getA('Chiddick'),'substantial_pain','Of course "substantial pain"','Accordingly,')]:[];
   return {id,section,scope,subdivision:section==='121.11'?'('+scope+')':scope,status:'instruction_and_identified_chronology_supplied_review_pending',publicationReady:false,summary:summaries[section],defense,bindings:b,
-   instruction:{sourceKey:cji.sourceKey,sourceUrl:cji.sourceUrl,contentSha256:cji.contentSha256,rawDocumentRetained:false,selectedText:select(cji,'instruction_elements','Under our law, a person is guilty',section==='121.11'?'The term “intent”':'Some of the terms').text},
+   instruction:{courtComparison:originals.get(section),sourceKey:cji.sourceKey,sourceUrl:cji.sourceUrl,contentSha256:cji.contentSha256,rawDocumentRetained:false,selectedText:select(cji,'instruction_elements','Under our law, a person is guilty',section==='121.11'?'The term “intent”':'Some of the terms').text},
    chronology,judicial,judicialScope:section==='121.12'?'Carte (Third Department, 2013) applies causation and intent to its particular evidence; Chiddick (Court of Appeals, 2007) addresses substantial pain. Treatment and pain reports are relevant factors, not mandatory boxes or automatic proof. Neither opinion clears every future factual application or substitutes for later-authority review.':null,
-   sourceDiscrepancy:section==='121.13'?'The reader-rendered CJI says "loss of impairment" in its serious-injury definition. The candidate uses exact PEN10.00(10) statutory text, "loss or impairment"; raw PDF/visual reconciliation of that reader wording remains outstanding.':null,
+   sourceDiscrepancy:section==='121.13'?'Page 2 of the court PDF and its reader text both say "loss of impairment". The candidate uses the PEN 10.00(10) statutory wording "loss or impairment".':null,
    translationDisposition:{en:'research_only',es:'untranslated_English_research_fallback',zh:'untranslated_English_research_fallback'},remainingRequirements:commonLimits};
  });
  const sentenceBindings=[select(get('70.02'),'C_violent_classification','(b) Class C violent','\n\n(c) Class D'),select(get('70.02'),'pre_2027_authorization','* (a) Except as provided','\n\n* (a) The sentence'),select(get('70.02'),'ordinary_C_range','(b) For a class C felony','\n\n(c) For a class D'),select(get('70.45'),'ordinary_C_PRS','(f) such period','\n\n2-a.')];

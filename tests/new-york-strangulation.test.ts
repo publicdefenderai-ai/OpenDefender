@@ -2,7 +2,9 @@ import {describe,it,expect} from 'vitest';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 // @ts-ignore research module
-import {build,validate,evidence} from '../scripts/data-review/new-york-strangulation/review.mjs';
+import {buildInventory} from '../scripts/source-monitor/ny-tx-inventory.mjs';
+// @ts-ignore research module
+import {build,validate,evidence,compareCourt} from '../scripts/data-review/new-york-strangulation/review.mjs';
 // @ts-ignore research module
 import {loadResearch,compareDocument,makeInventory} from '../scripts/data-review/new-york-readiness/review.mjs';
 // @ts-ignore research module
@@ -36,12 +38,53 @@ describe('New York strangulation conduct, instructions and enacted chronology',(
   expect(q[4].summary).toContain('serious physical injury');
   expect(q[4].summary).toContain('a separate intent to cause serious injury is not added');
  });
- it('uses the statutory serious-injury definition and discloses the reader discrepancy',()=>{
-  const q=build().qualifications[4];
-  expect(q.bindings.find((b:any)=>b.role==='serious_physical_injury_definition').text).toContain('loss or impairment');
-  expect(q.sourceDiscrepancy).toContain('reader-rendered CJI says "loss of impairment"');
-  expect(q.sourceDiscrepancy).toContain('raw PDF/visual reconciliation');
+ it('keeps the printed discrepancy separate from both statutory serious-injury definitions',()=>{
+  const first=build().qualifications.filter((q:any)=>q.section==='121.13');
+  expect(first).toHaveLength(2);
+  for (const q of first) {
+   expect(q.bindings.find((b:any)=>b.role==='serious_physical_injury_definition').text).toContain('loss or impairment');
+   expect(q.sourceDiscrepancy).toContain('Page 2 of the court PDF and its reader text both say "loss of impairment"');
+  }
  });
+ it.each(['121.11','121.12','121.13'])('rejects changed instructions, pages, section identities and reader text for %s',section=>{
+  const raw=fs.readFileSync(directory+'court-originals/'+section+'.pdf');
+  const court=JSON.parse(fs.readFileSync(directory+'court-'+section+'.json','utf8'));
+  const source=evidence().authorities.find((a:any)=>a.kind==='instruction' && a.section===section);
+  const result=compareCourt(section,source,court,raw);
+  expect(result.pageCount).toBe(section==='121.11'?3:4);
+  expect(()=>compareCourt(section,source,court,raw.subarray(1))).toThrow(/PDF mismatch/);
+  expect(()=>compareCourt(section,source,{...court,section:'121.14'},raw)).toThrow(/identity/);
+  expect(()=>compareCourt(section,source,{...court,sourceUrl:source.sourceUrl+'x'},raw)).toThrow(/identity/);
+  const text=source.text.replace('pressure','changed');
+  expect(()=>compareCourt(section,{...source,text,contentSha256:hash(text)},court,raw)).toThrow(/reader text/);
+  for(let i=0;i<court.pages.length;i++){
+   const pages=[...court.pages];
+   pages[i]+='altered';
+   expect(()=>compareCourt(section,source,{...court,pages},raw)).toThrow(/reader text/);
+  }
+  const rows=build().qualifications.filter((q:any)=>q.section===section);
+  expect(rows.map((q:any)=>q.subdivision)).toEqual(section==='121.11'?['(a)','(b)']:['121.11(a)','121.11(b)']);
+  for(const row of rows){
+   expect(row.instruction.courtComparison).toEqual(result);
+   expect(row.publicationReady).toBe(false);
+  }
+ });
+ it('includes the new raw baselines in the monitor and the evidence in statewide readiness',async()=>{
+  const {inventory}=await loadResearch();
+  const {sources}=await buildInventory('NY');
+  expect(inventory.counts).toMatchObject({heldApplications:37,publicationReady:0});
+  const files=inventory.qualificationProfiles.find((p:any)=>p.name==='new-york-strangulation').artifacts;
+  for (const file of ['check-court.py',...['121.11','121.12','121.13'].flatMap(s=>['court-'+s+'.json','court-originals/'+s+'.pdf'])]) {
+   const path=directory+file;
+   expect(files.find((item:any)=>item.path===path)?.sha256).toBe(createHash('sha256').update(fs.readFileSync(path)).digest('hex'));
+   if (!file.endsWith('.json')) continue;
+   const court=JSON.parse(fs.readFileSync(path,'utf8'));
+   const monitored=sources.find((item:any)=>item.url===court.sourceUrl);
+   expect(monitored?.rawHashes).toEqual([court.pageSha256]);
+   const consumers=build().qualifications.filter((q:any)=>q.section===court.section);
+   for (const q of consumers) expect(monitored.dependents).toContainEqual(expect.objectContaining({id:q.id,scope:q.scope}));
+  }
+ },30000);
  it('binds the valid medical/dental affirmative defense and its preponderance burden',()=>{
   for(const q of build().qualifications){
    expect(q.bindings.find((b:any)=>b.role==='medical_dental_affirmative_defense').text).toContain('valid medical or dental purpose');
@@ -143,6 +186,6 @@ describe('New York strangulation conduct, instructions and enacted chronology',(
   const {newYorkInventory}=await import('../scripts/source-monitor/ny-tx-inventory.mjs');
   const inventory=await newYorkInventory();
   for(const key of ['ny:PEN:121.13','ny:PEN:35.00','ny:PEN:35.10'])expect(inventory.find((s:any)=>s.id===key).dependents.some((d:any)=>d.id==='ny-pen-121-13-12111a')).toBe(true);
-  const cji=inventory.find((s:any)=>s.url.endsWith('/121/121.13.pdf'));expect(cji.rawHashes).toEqual([]);expect(cji.dependents.some((d:any)=>d.id==='ny-pen-121-13-12111b')).toBe(true);
+  const cji=inventory.find((s:any)=>s.url.endsWith('/121/121.13.pdf'));expect(cji.rawHashes).toEqual([createHash('sha256').update(fs.readFileSync(directory+'court-originals/121.13.pdf')).digest('hex')]);expect(cji.dependents.some((d:any)=>d.id==='ny-pen-121-13-12111b')).toBe(true);
  });
 });

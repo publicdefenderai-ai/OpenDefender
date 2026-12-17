@@ -48,9 +48,9 @@ describe('Official NY opinion browser captures',()=>{
   });
  });
  it('preserves every charge record and all qualification wording outside the replaced evidence',()=>{
-  // Baseline includes #407's explicit omitted-paragraph and split-date clarification.
+  // Baseline includes #407 plus the three original CJI comparisons, updated acquisition scope and printed discrepancy.
   const p=build();expect(hash(JSON.stringify(p.records))).toBe('af3d5d511112fe55fcbeda81602ce4614bea74cb50268056a45a5f7813d8ad7a');
-  expect(hash(JSON.stringify(p.qualifications.map(({judicial,...q}:any)=>q)))).toBe('16cdba74738336089552fb21062037671f5a53b5def7c55b8bcf7f396bfcc3a4');
+  expect(hash(JSON.stringify(p.qualifications.map(({judicial,...q}:any)=>q)))).toBe('cfb5ec1aab643b02560d8b4adaf316b534ac81fe7fb1abe175a02261a5bf0369');
   expect(p.qualifications.every((q:any)=>q.publicationReady===false)).toBe(true);
   const authorities=new Map(p.authorities.map((a:any)=>[a.sourceKey,a]));
   for(const q of p.qualifications)for(const b of q.judicial){const a:any=authorities.get(b.sourceKey);expect(a.text.slice(b.start,b.end)).toBe(b.text);expect(b.contentSha256).toBe(a.contentSha256);expect(b.text).not.toMatch(/[【】]/u);}
