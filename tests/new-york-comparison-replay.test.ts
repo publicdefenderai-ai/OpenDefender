@@ -28,7 +28,7 @@ beforeAll(async()=>{await prepare(directory)},30000);
 it('derives the property checkpoint without a second acquisition or any publication clearance',async()=>{
   const result = await replayComparison(directory);
   expect(result.counts).toEqual({requested:141,completed:141,differences:0,publicationReady:0});
-  expect(result.propertyCheckpoint.keys).toHaveLength(18);
+  expect(result.propertyCheckpoint.keys).toHaveLength(20);
   expect(result.propertyCheckpoint.ids).toHaveLength(4);
   expect(result.propertyCheckpoint.publicationReady).toBe(0);
 },30000);

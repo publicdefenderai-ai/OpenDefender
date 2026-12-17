@@ -81,7 +81,7 @@ node scripts/data-review/new-york-readiness/review.mjs --first-publication-inven
 node scripts/data-review/new-york-readiness/review.mjs --collect-first-publication /tmp/ny-first-candidate-UNIQUE
 ```
 
-The bounded view compares **18 unique statutory keys for four existing identities**, including the ownership definition added in the prerequisite branch. It retains every text version and occurrence of those keys from the full research inventory; conflicts are not hidden by choosing the first-pass version. The broader packet list remains provenance context, not four-identity publication coverage. Publication-ready count remains zero. No actual API collection was performed locally.
+The bounded view compares **20 unique statutory keys for four existing identities**, including the ownership definition and the §155.30 and §155.40 boundaries. It retains every text version and occurrence of those keys from the full research inventory; conflicts are not hidden by choosing the first-pass version. The broader packet list remains provenance context, not four-identity publication coverage. Publication-ready count remains zero. No actual API collection was performed locally.
 
 | Identity | Research supplied | Still unresolved |
 |---|---|---|
@@ -223,7 +223,7 @@ The report lists every pending or flagged field by ID. A successful check means 
 
 ## Stolen property inferences
 
-The [court-original comparison](new-york-theft-court.md) now supplies the six PDFs for both theft identities. Earlier reader-only acquisition limits describe the original packets. The first-publication and statewide inventories both replay the new evidence.
+The [court-original comparison](new-york-theft-court.md) now supplies eight PDFs for both theft identities, including both grand larceny models for extortion. Earlier reader-only acquisition limits describe the original packets. The first-publication and statewide inventories both replay the new evidence.
 
 The [qualification profile](../scripts/data-review/new-york-stolen-property-inferences/candidate-profile.json) attaches only to the fifth-degree [§165.40](https://www.nysenate.gov/legislation/laws/PEN/165.40) research identity. It creates no additional charges. Each [§165.55](https://www.nysenate.gov/legislation/laws/PEN/165.55) paragraph has a separate statutory span, predicate and court page. The inferences are optional, with the predicate facts proved beyond a reasonable doubt.
 
