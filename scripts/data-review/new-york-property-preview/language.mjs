@@ -6,7 +6,7 @@ const digest = value => createHash('sha256').update(JSON.stringify(value)).diges
 // Pin each upstream record, including bindings, instruction applications,
 // chronology, flags and original text, independently of unrelated NY packets.
 const sourcePins = new Map([
-  ['ny-petit-larceny', '47154a5d3c094d32cca6e6f0757c6b7f6c4dfc916af86806b92cbf13eb648c75'],
+  ['ny-petit-larceny', '199edaa2701e707d9db410dbb45794190a95d7ddec6316b3e22e0bc4fcc52d5a'],
   ['ny-criminal-possession-of-stolen-property', '59afa7807257f89f32082e3c56e1f8c005a8a1bf3b9ed361b427fc095750bfec'],
   ['ny-vandalism', '7dee29d1efff6d319669a3b8c8956dd544dee33beb737bcfa71dccd806147072'],
   ['ny-trespass-after-warning', '5df94d2045be7a40934a9f3ebdba685cf8e5dc7b724cddcce9d8381a51d95cb5'],

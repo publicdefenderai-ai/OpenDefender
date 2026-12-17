@@ -7,3 +7,6 @@ scripts/data-review/new-york-*-instructions/court-?.json -text
 scripts/data-review/new-york-*-instructions/court-originals/*.pdf binary
 scripts/data-review/new-york-strangulation/court-*.json -text
 scripts/data-review/new-york-strangulation/court-originals/*.pdf binary
+
+scripts/data-review/new-york-theft-court/*.json -text
+scripts/data-review/new-york-theft-court/*.pdf binary
