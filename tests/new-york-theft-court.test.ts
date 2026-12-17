@@ -26,6 +26,10 @@ it('keeps every statutory alternative separate and confines claim of right to tw
   for (const row of theft.routes) {
     const part=row.subdivision.match(/\([a-z]+\)$/)[0];
     expect(row.binding.text.startsWith(part+' ')).toBe(true);
+    if (/\([eg]\)/.test(row.subdivision)) {
+      expect(row.leadIn.text).toMatch(row.role==='extortion' ? /^\(e\) By extortion/ : /^\(g\) By deed theft/);
+      expect(row.leadIn.end).toBeLessThanOrEqual(row.binding.start);
+    }
     if (!row.source) expect(row.pending).toContain('extortion');
   }
   expect(possession.applications.map((r:any)=>[r.subdivision,r.inference,r.source.page,r.permissive])).toEqual([
@@ -70,6 +74,12 @@ it('checks both inventories, monitor baselines, same 37 holds and no approval',a
     }
   }
   for(const {inventory} of [research,bounded]){
+    const held=inventory.qualificationHolds.filter((h:any)=>h.profile===name);
+    expect(held.map((h:any)=>h.subdivision)).toEqual([
+      '155.05(2)(c)',...['i','ii','iii','iv','v','vi','vii','viii','ix'].map(i=>'155.05(2)(e)('+i+')'),
+      '155.05(2)(f)',...['i','ii','iii'].map(i=>'155.05(2)(g)('+i+')')
+    ]);
+    expect(held.every((h:any)=>h.id==='ny-petit-larceny' && h.reason && !h.clearsHold)).toBe(true);
     expect(inventory.counts.publicationReady).toBe(0);
     const parents=inventory.records.filter((r:any)=>r.researchQualifications?.some((q:any)=>q.profile===name));
     expect(parents.map((p:any)=>p.id).sort()).toEqual(['ny-criminal-possession-of-stolen-property','ny-petit-larceny']);

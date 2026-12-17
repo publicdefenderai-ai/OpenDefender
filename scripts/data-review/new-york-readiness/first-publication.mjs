@@ -43,6 +43,9 @@ export async function firstPublication(research){
  // Knowledge definition used by the merged instruction packet is not in all parent bindings.
  needed.add('ny:PEN:15.05');
  needed.add('ny:PEN:145.13');
+ // Keep the obtain and claim-of-right evidence even if the original parent bindings change.
+ needed.add('ny:PEN:155.00');
+ needed.add('ny:PEN:155.15');
  const inferences=packets['new-york-stolen-property-inferences'].records;
  for(const row of inferences)for(const b of row.bindings)needed.add(b.sourceKey);
  const sources=research.sources.filter(s=>needed.has(s.sourceKey));

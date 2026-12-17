@@ -1,6 +1,6 @@
 # First-publication theft instruction comparison
 
-NY-P07 supplies original court evidence for two research identities. The six documents, complete page extractions and [application profile](../scripts/data-review/new-york-theft-court/candidate-profile.json) supplement the original reader excerpts. The dates printed on court forms do not establish enactment or commencement. No grade, public wording, selection, hold or receipt has changed.
+NY-P07 supplies original court evidence for two research identities. The six documents, complete page extractions and [application profile](../scripts/data-review/new-york-theft-court/candidate-profile.json) supplement the original reader excerpts. The dates printed on court forms do not establish enactment or commencement. Both inventories now report 14 supplemental qualification holds for the bad-check, extortion, wage and deed routes. The 37 underlying holds, grades, public wording, selections and receipts are unchanged.
 
 ## Petit larceny
 

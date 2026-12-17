@@ -98,12 +98,14 @@ export function compare(docs,sources,prior) {
     branch('d','false_promise',cite('theories',3,'LARCENY BY FALSE PROMISE','fact alone','moral certainty')),
     ...['i','ii','iii','iv','v','vi','vii','viii','ix'].map((part,i,list)=>({
       subdivision:'155.05(2)(e)('+part+')',role:'extortion',source:null,
+      leadIn:bind('155.05','(e) By extortion.','(i) Cause physical injury'),
       binding:bind('155.05','('+part+') ',i===8?'(f) ':'('+list[i+1]+') '),
       pending:'No extortion model in these six documents. Separate higher-degree and defense review required.'
     })),
     branch('f','wage_theft',cite('theories',4,'LARCENY BY WAGE THEFT','155.05 (2)(f)','multiple counties'),{pending:'Aggregation, venue and applicable grade'}),
     ...['i','ii','iii'].map((part,i,list)=>({
       subdivision:'155.05(2)(g)('+part+')',role:['instrument','impersonation','title_transfer'][i],
+      leadIn:bind('155.05','(g) By deed theft.','(i) Intentionally'),
       source:cite('theories',2,'LARCENY BY DEED THEFT',['Intentionally alters','misrepresents themselves','transfers title or ownership'][i]),
       binding:bind('155.05','('+part+') '+['Intentionally','with intent to defraud, misrepresents','with intent to defraud, takes'][i],
         i===2?undefined:'('+list[i+1]+') with intent to defraud'),
@@ -143,9 +145,16 @@ export function build(){
   const docs=originals();
   const records=compare(docs,JSON.parse(read('../new-york-first-pass/candidate-sources.json')),
     JSON.parse(read('../new-york-informational-copy/stolen-property-instruction-excerpts.json')));
-  return {records,remainingRequirements:['Independent legal, date, authority, translation and product checks. No automatic selection from a theory.']};
+  const theft=records.find(row=>row.id==='ny-petit-larceny');
+  const holds=theft.routes.filter(route=>route.pending).map(route=>({
+    id:theft.id,section:theft.section,subdivision:route.subdivision,scope:route.subdivision,
+    status:'theory_application_hold',reason:route.pending
+  }));
+  return {records,holds,remainingRequirements:['Independent legal, date, authority, translation and product checks. No automatic selection from a theory.']};
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
+  if(process.argv.length!==3 || !['--check','--write'].includes(process.argv[2]))
+    throw Error('Usage: node scripts/data-review/new-york-theft-court/review.mjs --check | --write');
   const path=new URL('candidate-profile.json',import.meta.url);
   const data=JSON.stringify(build(),null,2)+'\n';
   if(process.argv[2]==='--write')writeFileSync(path,data);
