@@ -2384,6 +2384,13 @@ export async function registerRoutes(
     return !!ticket && await coordinator.active(ticket) && coordinator.usable(ticket);
   }
 
+  async function ownsFeedback(req: Request, id: string) {
+    if (!req.sessionID || !id) return false;
+    if (coordinator) return coordinator.ownsLiveCase(req.sessionID, id);
+    return guidanceSessionOwners.get(id) === req.sessionID &&
+      !!(await storage.getLegalCase(id)) && guidanceSessionOwners.get(id) === req.sessionID;
+  }
+
   app.post("/api/case-feedback", writeRateLimiter, async (req, res) => {
     try {
       // Use Zod schema for validation
@@ -2407,6 +2414,9 @@ export async function registerRoutes(
         });
       }
       
+      if (!await ownsFeedback(req, sessionId)) {
+        return res.status(404).json({ success: false, error: 'Session not found or expired' });
+      }
       // Check for duplicate feedback (one vote per session per case) — O(1) index lookup
       const alreadyVoted = (storage as any).hasSessionVotedOnCase?.(sessionId, caseId)
         ?? (await storage.getCaseFeedbackBySession(sessionId)).some(f => f.caseId === caseId);
@@ -2451,10 +2461,17 @@ export async function registerRoutes(
   });
 
   // Get User's Case Feedback by Session
-  app.get("/api/case-feedback/session/:sessionId", async (req, res) => {
+  app.get("/api/case-feedback/session/:sessionId", searchRateLimiter, async (req, res) => {
     try {
       const { sessionId } = req.params;
+      if (!await ownsFeedback(req, sessionId)) {
+        return res.status(404).json({ success: false, error: 'Session not found or expired' });
+      }
       const feedback = await storage.getCaseFeedbackBySession(sessionId);
+      // The case may have expired or been cleared during the read.
+      if (!await ownsFeedback(req, sessionId)) {
+        return res.status(404).json({ success: false, error: 'Session not found or expired' });
+      }
       
       res.json({ success: true, feedback });
     } catch (error) {
