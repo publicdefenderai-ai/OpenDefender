@@ -289,7 +289,8 @@ export class MemStorage implements IStorage {
   async createLegalCase(insertCase: InsertLegalCase): Promise<LegalCase> {
     const id = randomUUID();
     const now = new Date();
-    const expiresAt = new Date(now.getTime() + PRIVATE_RECORD_TTL_MS); // Six hours
+    const expiresAt = new Date(Math.min(now.getTime() + PRIVATE_RECORD_TTL_MS,
+      insertCase.expiresAt?.getTime() ?? Infinity));
     
     const legalCase: LegalCase = {
       ...insertCase,

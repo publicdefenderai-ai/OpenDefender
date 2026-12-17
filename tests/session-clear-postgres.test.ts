@@ -1,9 +1,10 @@
 import { SessionClear } from '../server/utils/session-clear';
 import { CALIFORNIA_CANONICAL_RECORDS } from '../shared/california-authority';
 import { fork, type ChildProcess } from 'node:child_process';
+import { request } from 'node:http';
 import { once } from 'node:events';
 import { readFileSync } from 'node:fs';
-import { randomBytes } from 'node:crypto';
+import { createHmac, randomBytes } from 'node:crypto';
 import { Pool } from 'pg';
 import { describe, expect, it } from 'vitest';
 
@@ -50,6 +51,20 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       const empty = await call(b,'session/clear',unused,'POST');
       expect(empty.status).toBe(404);
       expect(await empty.json()).toEqual({ success:false, code:'NO_ACTIVE_RECORDS' });
+      // Headers arrive on A before B clears an empty browser. Completing
+      // the body afterwards cannot turn it into a post-clear request.
+      const startedOnA = once(workers[0], 'message');
+      const slow = request(a + '/api/legal-guidance/rules', { method: 'POST', headers: {
+        Cookie: unused, 'Content-Type': 'application/json', 'X-Test-Slow-Body': '1',
+      } });
+      const finished = once(slow, 'response');
+      slow.flushHeaders();
+      expect((await startedOnA)[0]).toBe('headers received');
+      expect((await call(b, 'session/clear', unused, 'POST')).status).toBe(404);
+      slow.end(JSON.stringify({ jurisdiction: 'CA', charges: [], caseStage: 'arraignment' }));
+      const [lateResponse] = await finished;
+      lateResponse.resume();
+      expect(lateResponse.statusCode).toBe(503);
       const noCookie = await call(a,'session/clear','','POST');
       expect(noCookie.status).toBe(404);
       expect((await noCookie.json()).code).toBe('NO_ACTIVE_RECORDS');
@@ -118,6 +133,23 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect(advanced.rowCount).toBe(1);
       expect((await call(successor,'session/clear',stopped.cookie,'POST')).status).toBe(200);
 
+      // A case created near the end of the signed lifetime must not get a new six hours.
+      const deadline = Date.now() + 600_000;
+      const owner = 'od1-' + deadline + '-' + randomBytes(24).toString('hex');
+      const signature = createHmac('sha256','synthetic-worker-test-secret')
+        .update(owner).digest('base64').replace(/=+$/, '');
+      const lateCookie = 'od.sid=' + encodeURIComponent('s:' + owner + '.' + signature);
+      const late = await create(successor, lateCookie);
+      const data = await (await call(successor,'legal-guidance/' + late.id,lateCookie)).json();
+      expect(Date.parse(data.case.expiresAt)).toBe(deadline);
+      const record = (await pool.query('SELECT expires_at, worker FROM public.session_clear_tickets WHERE case_tag=$1',
+        [workerTag['tag']('case',late.id)])).rows[0];
+      expect(record.expires_at.getTime()).toBe(deadline);
+      const shutdown = once(workers[2], 'exit');
+      workers[2].kill('SIGTERM');
+      expect(await shutdown).toEqual([0, null]);
+      expect((await pool.query('SELECT 1 FROM public.session_clear_workers WHERE worker=$1',[record.worker])).rowCount).toBe(0);
+
       // Block the first purge, then register a case after the snapshot.
       const local = new SessionClear(pool, 'synthetic-test-secret');
       clearInterval(local['timer']);
@@ -131,6 +163,7 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
         await lock.query('BEGIN');
         await lock.query('SELECT pg_advisory_xact_lock(hashtextextended($1,0))', [local['tag']('browser','locked')]);
         await expect(local.register('locked','late',async () => {})).rejects.toThrow('Clear in progress');
+        await expect(local.clear('locked')).rejects.toMatchObject({ code: '55P03' });
       } finally {
         await lock.query('ROLLBACK');
         lock.release();
@@ -168,6 +201,11 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
 
       const replacement = new SessionClear(pool, 'synthetic-test-secret');
       try {
+        const started = performance.now();
+        expect(await replacement.clear('remoteRace')).toBe('empty');
+        expect(await local.register('remoteRace','late',async () => {},false,started)).toBeNull();
+        const next = await local.register('remoteRace','new',async () => {});
+        expect(await local.active(next!)).toBe(true);
         const workerId = local['worker'];
         await local.close();
         expect((await pool.query('SELECT 1 FROM public.session_clear_workers WHERE worker=$1',[workerId])).rowCount).toBe(0);
@@ -183,7 +221,7 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
         expect(await replacement.register('crash','before',async () => {},true)).toBeNull();
         expect(await replacement.clear('crash')).toBe(true);
         old['nextBeat'] = 0;
-        await old.drain();
+        await expect(old.drain()).rejects.toThrow('Worker lease unavailable');
         expect(removed).toBe(true);
         expect(await old.active(before!)).toBe(false);
         const after = await old.register('crash','after',async () => {});

@@ -1129,7 +1129,7 @@ describe('coordinated registration races', () => {
     app.use(express.json());
     const operations = {
       register, discard: vi.fn(async (_ticket: string) => {}),
-      active: vi.fn(async () => true), clear: vi.fn(async () => true), close: async () => {},
+      usable: vi.fn(() => true), active: vi.fn(async () => true), clear: vi.fn(async () => true), close: async () => {},
     };
     const server = await registerRoutes(app, {
       sessionClear: operations as unknown as import('../server/utils/session-clear').SessionClear,
@@ -1137,6 +1137,23 @@ describe('coordinated registration races', () => {
     await new Promise<void>(resolve => server.listen(0, '127.0.0.1', resolve));
     return { server, operations };
   }
+
+  it('reports a retryable failure if the lease lapses after a positive DB check', async () => {
+    const { server, operations } = await fixture(async () => 'lease-test');
+    try {
+      operations.active.mockImplementationOnce(async () => {
+        operations.usable.mockReturnValue(false);
+        return true;
+      });
+      const response = await request(server).post('/api/legal-guidance/rules').send(VALID_BODY);
+      expect(operations.active).toHaveBeenCalledWith('lease-test');
+      expect(response.status).toBe(503);
+      expect(response.body).toEqual({ success: false, code: 'SESSION_UNAVAILABLE' });
+      expect(operations.discard).toHaveBeenCalledWith('lease-test');
+    } finally {
+      server.close();
+    }
+  });
 
   it('discards a local intake even if its registration resolves after a confirmed clear', async () => {
     let release!: (value: string) => void;

@@ -824,7 +824,7 @@ export default function TechDocs() {
               <div>
                 <p>The platform is designed for users in legal distress who may be at risk. It minimizes data but still uses an essential session cookie, temporary in-memory records, standard operational logs, and disclosed third-party processors.</p>
                 <ul className="space-y-1 list-none">
-                  <li>• Case and feedback records are held in server memory and generally expire within 6 hours</li>
+                  <li>• Case and feedback records are held in server memory for up to 6 hours. Temporary coded records in a shared database coordinate deletion across servers without storing case details</li>
                   <li>• Some consent and audit metadata may remain in memory until service restart; infrastructure providers may retain operational logs</li>
                   <li>• Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions</li>
                   <li>• No analytics identifiers or fingerprinting</li>

@@ -10,6 +10,14 @@ export const users = pgTable("users", {
 });
 
 // Ephemeral deletion coordination only. Never add private payloads or raw identifiers.
+export const sessionClearBarriers = pgTable("session_clear_barriers", {
+  ownerTag: text("owner_tag").primaryKey(),
+  clearedAt: timestamp("cleared_at", { withTimezone: true }).notNull(),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+}, table => ({
+  expiry: index("session_clear_barrier_expiry").on(table.expiresAt),
+}));
+
 export const sessionClearWorkers = pgTable("session_clear_workers", {
   worker: uuid("worker").primaryKey(),
   leaseUntil: timestamp("lease_until", { withTimezone: true }).notNull(),

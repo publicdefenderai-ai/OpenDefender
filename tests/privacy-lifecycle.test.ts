@@ -129,6 +129,48 @@ describe('multi-server public deletion safeguards', () => {
     expect(SessionClear.required()).toBe(true);
   });
 
+  it('purges offline even with heartbeat blocked and refuses a stale renewal', async () => {
+    vi.useFakeTimers({ toFake: ['performance','setInterval','clearInterval','Date'] });
+    let release!: (value: { rowCount: number }) => void;
+    const stalled = new Promise(resolve => { release = resolve; });
+    const query = vi.fn(() => stalled);
+    const service = new SessionClear({ query } as unknown as Pool, 'test');
+    const purge = vi.fn(async () => {});
+    service['worker'] = 'paused';
+    service['deadline'] = performance.now() + 90_000;
+    service['local'].set('old', { worker: 'paused', expires: Date.now() + 180_000, purge });
+    await vi.advanceTimersByTimeAsync(30_000);
+    expect(query).toHaveBeenCalledTimes(1);
+    expect(service.usable('old')).toBe(true);
+    expect(purge).not.toHaveBeenCalled();
+    const renewal = service['heartbeat']!;
+    await vi.advanceTimersByTimeAsync(60_001);
+    expect(purge).toHaveBeenCalledWith('unavailable');
+    expect(service.usable('old')).toBe(false);
+    expect(service['local'].size).toBe(0);
+    release({ rowCount: 1 });
+    await expect(renewal).rejects.toThrow('Worker lease unavailable');
+    expect(service['worker']).toBeUndefined();
+    await service.close();
+  });
+
+  it('rejects a positive reply when a stalled worker resumes past the local deadline before polling', async () => {
+    let release!: (value: unknown) => void;
+    const pending = new Promise(resolve => { release = resolve; });
+    const service = new SessionClear({ query: () => pending } as unknown as Pool, 'test');
+    clearInterval(service['timer']);
+    const purge = vi.fn(async () => {});
+    service['worker'] = 'stalled';
+    service['deadline'] = performance.now() + 90_000;
+    service['local'].set('old', { worker: 'stalled', expires: Date.now() + 180_000, purge });
+    const check = service.active('old');
+    service['deadline'] = performance.now() - 1;
+    release({ rowCount: 1, rows: [{ revoked: false }] });
+    expect(await check).toBe(false);
+    expect(purge).toHaveBeenCalledWith('unavailable');
+    await service.close();
+  });
+
   it('times out a stalled connection without starting a late deletion', async () => {
     vi.useFakeTimers();
     let connect!: (client: unknown) => void;
