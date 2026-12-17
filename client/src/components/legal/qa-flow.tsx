@@ -49,7 +49,8 @@ export interface QAFormData {
   selectedConcerns: string[];
   civilUrgency: Record<string, 'none' | 'active' | 'emergency'>;
   supervisionStatus: string;
-  priorConvictions: boolean | null;
+  // Untouched is distinct from an explicit neutral answer (null).
+  priorConvictions?: boolean | null;
   citizenshipStatus: string;
   hasMinorChildren: boolean | null;
   hasProfessionalLicense: boolean | null;
@@ -1405,22 +1406,22 @@ function BackgroundStep({ formData, updateFormData, onNext, onPrev }: any) {
           )}
 
           <div>
-            <Label className="mb-1.5 block">Have you had prior convictions?</Label>
+            <Label htmlFor="prior-convictions" className="mb-1.5 block">{t('legalGuidance.qaFlow.background.priorQuestion')}</Label>
             <Select
-              value={formData.priorConvictions === true ? "yes" : formData.priorConvictions === false ? "no" : ""}
+              value={formData.priorConvictions === true ? "yes" : formData.priorConvictions === false ? "no" : formData.priorConvictions === null ? "unsure" : ""}
               onValueChange={(v) => {
                 if (v === "yes") updateFormData("priorConvictions", true);
                 else if (v === "no") updateFormData("priorConvictions", false);
                 else updateFormData("priorConvictions", null);
               }}
             >
-              <SelectTrigger data-testid="select-prior-convictions">
-                <SelectValue placeholder="Select an option" />
+              <SelectTrigger id="prior-convictions" data-testid="select-prior-convictions">
+                <SelectValue placeholder={t('legalGuidance.qaFlow.background.selectOption')} />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="yes">Yes</SelectItem>
-                <SelectItem value="no">No</SelectItem>
-                <SelectItem value="unsure">Not sure / prefer not to say</SelectItem>
+                <SelectItem value="yes">{t('legalGuidance.qaFlow.background.priorYes')}</SelectItem>
+                <SelectItem value="no">{t('legalGuidance.qaFlow.background.priorNo')}</SelectItem>
+                <SelectItem value="unsure">{t('legalGuidance.qaFlow.background.schoolZoneOptions.unsure')}</SelectItem>
               </SelectContent>
             </Select>
           </div>
@@ -1757,22 +1758,15 @@ function CivilEmergenciesStep({ formData, updateFormData, onNext, onPrev, isLast
 
   return (
     <div className="space-y-6">
-      <div>
-        <h3 className="text-lg font-semibold mb-1">
-          {t('legalGuidance.qaFlow.civilEmergencies.title')}
+      {activeQuestions.length === 0 ? (
+        <h3 className="text-lg font-semibold" data-testid="guidance-ready">
+          {t('legalGuidance.qaFlow.civilEmergencies.noConcerns')}
         </h3>
-        <p className="text-sm text-muted-foreground mb-5">
-          {t('legalGuidance.qaFlow.civilEmergencies.subtitle')}
-        </p>
-      </div>
-
-      {activeQuestions.length === 0 && (
-        <p className="rounded-lg border border-dashed border-border px-4 py-3 text-sm text-muted-foreground">
-          {t(
-            'legalGuidance.qaFlow.civilEmergencies.noConcerns',
-            'No urgent support concerns were selected. You can continue to generate your guidance.'
-          )}
-        </p>
+      ) : (
+        <div>
+          <h3 className="text-lg font-semibold mb-1">{t('legalGuidance.qaFlow.civilEmergencies.title')}</h3>
+          <p className="text-sm text-muted-foreground mb-5">{t('legalGuidance.qaFlow.civilEmergencies.subtitle')}</p>
+        </div>
       )}
 
       {activeQuestions.map(({ key, field }) => {
@@ -1839,7 +1833,6 @@ const EMPTY_FORM_DATA: QAFormData = {
   selectedConcerns: [],
   civilUrgency: {},
   supervisionStatus: "",
-  priorConvictions: null,
   citizenshipStatus: "",
   hasMinorChildren: null,
   hasProfessionalLicense: null,

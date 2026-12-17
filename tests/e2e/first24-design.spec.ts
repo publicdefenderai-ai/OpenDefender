@@ -32,3 +32,24 @@ for (const language of ['en', 'es', 'zh']) {
     });
   }
 }
+
+test('the desktop section menu stays available after consecutive jumps', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 768 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/first-24-hours');
+  const menu = page.locator('.first24-reading aside');
+  for (const id of ['step-arraignment', 'step-booking', 'step-ongoing']) {
+    const link = menu.locator(`[data-step-target="${id}"]`);
+    await link.click();
+    await expect(link).toHaveAttribute('aria-current', 'step');
+    await expect(page.locator(`#${id}-trigger`)).toBeFocused();
+    await expect(page.locator(`#${id}-content`)).toBeVisible();
+    await expect(menu).toBeInViewport({ ratio: 0.99 });
+    await expect(menu.locator('[data-step-target="step-arrest"]')).toBeInViewport();
+  }
+  await page.setViewportSize({ width: 1080, height: 480 });
+  await expect(menu).toBeInViewport({ ratio: 0.99 });
+  await expect(menu.getByRole('link').last()).toBeVisible();
+  await menu.getByRole('link').last().focus();
+  await expect(menu.getByRole('link').last()).toBeInViewport();
+});

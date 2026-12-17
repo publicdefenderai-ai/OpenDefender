@@ -27,6 +27,12 @@ for (const language of ['en', 'es', 'zh']) {
         await expect(page.locator('html')).toHaveClass(new RegExp(`\\b${theme}\\b`));
         if (surface === 'form') {
           await expect(page.getByTestId('heading-case-title')).not.toContainText('design.case');
+          await expect(page.locator('.case-entry button[data-testid^="button-start-guidance"]')).toHaveCount(1);
+          const alternatives = page.locator('.case-entry-actions a');
+          await expect(alternatives).toHaveCount(2);
+          await expect(alternatives.first()).toHaveAttribute('href', '/first-24-hours');
+          await expect(alternatives.last()).toHaveAttribute('href', '/rights-info');
+          expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
           await page.getByTestId('button-start-guidance').click();
         }
         await checkStep(page, 1);
@@ -48,13 +54,25 @@ for (const language of ['en', 'es', 'zh']) {
         }
         await page.getByTestId('button-continue-status').click();
         await checkStep(page, 5);
+        const prior = page.getByTestId('select-prior-convictions');
+        await expect(prior).toHaveAttribute('data-placeholder', '');
+        await prior.click();
+        const neutral = page.getByRole('option').last();
+        const answer = await neutral.innerText();
+        await neutral.click();
+        await expect(prior).toHaveText(answer);
         await page.getByTestId('button-continue-background').click();
         await checkStep(page, 6);
         await page.locator('.case-intake .case-continue').click();
         await checkStep(page, 7);
+        await expect(page.getByTestId('guidance-ready')).toHaveText({
+          en: 'You can generate your guidance now.', es: 'Ya puede generar su orientación.', zh: '现在可以生成您的指引了。',
+        }[language]!);
+        await expect(page.getByTestId('button-generate-guidance')).toBeEnabled();
         await page.getByTestId('button-prev-civil-emergencies').click();
         await checkStep(page, 6);
         await page.getByTestId('button-prev-additional-details').click();
+        await expect(prior).toHaveText(answer);
         await page.getByTestId('button-prev-background').click();
         await page.getByTestId('button-prev-status').click();
         await checkStep(page, 3);

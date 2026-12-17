@@ -40,7 +40,10 @@ async function intake(page: Page, mode: string, known: boolean) {
     await choose(page, 'select-prior-convictions', 'Yes');
     await choose(page, 'select-citizenship-status', /Non-citizen/);
     for (const id of ['select-minor-children', 'select-professional-license', 'select-housing-assistance']) await choose(page, id, 'Yes');
-  } else await expect(page.getByTestId('select-school-zone-status')).toHaveCount(0);
+  } else {
+    await expect(page.getByTestId('select-school-zone-status')).toHaveCount(0);
+    await choose(page, 'select-prior-convictions', /not sure/i);
+  }
   await page.getByTestId('button-continue-background').click();
   if (known) {
     await page.getByTestId('button-select-concerns').click();
@@ -85,7 +88,7 @@ for (const mode of ['ai', 'rules']) for (const known of [true, false]) {
     expect(payloads).toHaveLength(2);
     expect(payloads[1]).toEqual(payloads[0]);
     expect(payloads[1]).toMatchObject({ guidanceMode: mode, consentGiven: true, jurisdiction: known ? 'NY' : 'PR', chargesUnknown: !known, charges: known ? [chargeId] : [], hasAttorney: false,
-      ...(known ? { schoolZoneStatus: 'yes', supervisionStatus: 'probation', priorConvictions: true, citizenshipStatus: 'non_citizen', hasMinorChildren: true, hasProfessionalLicense: true, hasHousingAssistance: true, selectedConcerns: ['housing', 'immigration'], civilUrgency: { housing: 'active', immigration: 'emergency' } } : { selectedConcerns: [], civilUrgency: {}, schoolZoneStatus: '' }),
+      ...(known ? { schoolZoneStatus: 'yes', supervisionStatus: 'probation', priorConvictions: true, citizenshipStatus: 'non_citizen', hasMinorChildren: true, hasProfessionalLicense: true, hasHousingAssistance: true, selectedConcerns: ['housing', 'immigration'], civilUrgency: { housing: 'active', immigration: 'emergency' } } : { priorConvictions: null, selectedConcerns: [], civilUrgency: {}, schoolZoneStatus: '' }),
     });
   });
 }

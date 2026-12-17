@@ -2699,6 +2699,9 @@ export default {
         "continue": "Continuar"
       },
       "background": {
+        "priorQuestion": "¿Ha tenido condenas anteriores?",
+        "priorYes": "Sí",
+        "priorNo": "No",
         "schoolZoneQuestion": "¿Los documentos de acusación mencionan una escuela, terrenos escolares u otra acusación relacionada con drogas y basada en el lugar?",
         "schoolZoneDescription": "Esta pregunta es opcional. Seleccione sí solo si los documentos o su abogado identificaron este asunto; no lo suponga basándose únicamente en el nombre del cargo.",
         "selectOption": "Seleccione una opción",
@@ -2783,7 +2786,7 @@ export default {
       "civilEmergencies": {
         "title": "¿Qué está pasando ahora mismo?",
         "subtitle": "Para cada área que mencionó, díganos si ya está ocurriendo algo. Esto nos ayuda a identificar lo que es más urgente.",
-        "noConcerns": "No seleccionó ninguna preocupación urgente de apoyo. Puede continuar para generar su orientación.",
+        "noConcerns": "Ya puede generar su orientación.",
         "back": "Volver",
         "generate": "Obtener Mi Orientación Legal",
         "housing": {
@@ -3022,8 +3025,8 @@ export default {
       "description": "Responda algunas preguntas sobre su situación para recibir orientación legal personalizada, próximos pasos y recursos específicos para su caso y jurisdicción.",
       "startButton": "Iniciar Evaluación Personalizada",
       "startHere": "Comience aquí",
-      "alternativeStartPrefix": "O comience con la guía de",
-      "alternativeStartLabel": "las primeras 24 horas",
+      "alternativeStartPrefix": "O empiece con",
+      "alternativeStartLabel": "Guía de las primeras 24 horas",
       "privacyNote": "Sus respuestas se guardan temporalmente en memoria y generalmente caducan en 6 horas"
     },
     "howItWorks": {
@@ -3080,19 +3083,19 @@ export default {
       "rulesPhase": "Preparando la guía basada en reglas"
     },
     "privacy": {
-      "title": "Su Privacidad Está Protegida",
+      "title": "Cómo manejamos su información",
       "subtitle": "Tomamos su privacidad en serio. Así es como protegemos su información.",
       "noStorageTitle": "Procesamiento Temporal",
       "noStorageDesc": "Los datos del caso usan memoria temporal del servidor y pueden enviarse a Anthropic para orientación con IA",
-      "sessionOnlyTitle": "Retención Informada",
-      "sessionOnlyDesc": "Los registros del caso suelen caducar en 6 horas; los registros de proveedores pueden durar más",
-      "autoDeleteTitle": "Eliminación Automática",
-      "autoDeleteDesc": "Los registros temporales suelen caducar en 6 horas o al reiniciar el servicio",
+      "sessionOnlyTitle": "Retención por el proveedor de IA",
+      "sessionOnlyDesc": "Si usa la orientación con IA, Anthropic puede conservar lo que usted envía y las respuestas durante más tiempo que OpenDefender.",
+      "autoDeleteTitle": "Vencimiento del registro",
+      "autoDeleteDesc": "El registro de su caso caduca en OpenDefender en un máximo de 6 horas. Puede caducar antes si se reinicia el servicio.",
       "anonymousTitle": "Sin Cuenta Pública",
       "anonymousDesc": "No se requiere una cuenta pública; se usa una cookie esencial y metadatos operativos",
       "disclaimer": "Esta herramienta proporciona información y orientación legal general únicamente. No sustituye el asesoramiento legal profesional. Siempre consulte con un abogado calificado para obtener asesoramiento específico a su caso.",
       "getStartedButton": "Comenzar Ahora",
-      "learnRightsButton": "Aprenda Primero Sobre Sus Derechos",
+      "learnRightsButton": "Conozca sus derechos",
       "footerBanner": "Usamos una cookie de 6 horas y registros temporales de caso en memoria. Consulte la Política de Privacidad."
     },
     "exitWarning": {
