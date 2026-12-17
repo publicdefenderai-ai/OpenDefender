@@ -128,6 +128,36 @@ it('handles many CRLF blank lines without reinterpreting CRLF as two competing s
 
 describe('Chinese names in narratives', () => {
   it.each([
+    '证人曾拒绝作证', '被告人向检察官说明了案情', '被告人于法院门口等候',
+    '被告于当天出庭', '被告于十月出庭', '被告于五日出庭', '被告于月底出庭', '于五日', '于月底',
+    '被告人于该日出庭', '被告人於當天出庭', '被告人于十二月出庭', '被告人于二十五号出庭',
+    '被告向他表示同意', '被告向她表示同意', '证人曾说他看到了', '被告曾被捕。', '万一他不出庭',
+    '（武汉）', '（安徽）', '毒品、武器、现金', '犯罪时间、地点、金额', '文件还没有签字',
+    '被告人曾被捕。', '证人曾说她看到了', '嫌疑人向你表示同意', '（武器）和“现金”', '案件、金额、地点',
+  ])('keeps factual context intact in %s', text => expect(redactText(text)).toBe(text));
+
+  it.each([
+    '王会明', '张无忌', '李在明', '王志能', '刘应明', '陈非凡', '王會明', '張無忌', '李明远',
+  ])('keeps the full name masked for %s in a person context', name => {
+    for (const verb of ['吃饭', '认为', '指出', '告诉', '乘车', '']) {
+      const text = '我和' + name + verb + '。';
+      const expected = '我和[REDACTED_NAME]' + verb + '。';
+      expect(redactText(text)).toBe(expected);
+      expect(redactText(expected)).toBe(expected);
+    }
+  });
+
+  it.each([
+    ['我和李明远吃饭','我和[REDACTED_NAME]吃饭'],
+    ['被告人王志能指出','被告人[REDACTED_NAME]指出'],
+    ['证人李在明搭乘地铁','证人[REDACTED_NAME]搭乘地铁'],
+    ['我和王芳会出庭','我和[REDACTED_NAME]会出庭'],
+    ['证人王芳能作证','证人[REDACTED_NAME]能作证'],
+    ['证人王芳、李四、陈三、张五都出庭','证人[REDACTED_NAME]、[REDACTED_NAME]、[REDACTED_NAME]、[REDACTED_NAME]都出庭'],
+    ['证人王芳、李四都出庭','证人[REDACTED_NAME]、[REDACTED_NAME]都出庭'],
+  ])('protects names without consuming the verb in %s', (text,expected) => expect(redactText(text)).toBe(expected));
+
+  it.each([
     ...'关關汤湯武乔喬文聂聶柳包甘祝翁季伍麦麥区區甄霍岳柯纪紀',
     '司徒', '东方', '東方', '皇甫', '公孙', '公孫', '令狐',
   ])('covers surname %s in person context', surname => {

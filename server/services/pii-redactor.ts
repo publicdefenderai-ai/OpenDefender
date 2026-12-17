@@ -2,7 +2,7 @@
  * PII (Personally Identifiable Information) Redaction Service
  * 
  * Enhanced with NLP-based name detection using compromise.js for ML-powered
- * entity recognition. All processing happens locally - no data sent externally.
+ * entity recognition. Detection runs locally. Redacted input can still be sent to the AI provider.
  * 
  * Scrubs sensitive information from user input before sending to Claude AI.
  * Uses category-aware placeholders to preserve narrative context while removing identifiers.
@@ -278,8 +278,11 @@ const spacedWords = (words: string[]) => '(?:' + words.map(word => [...word].joi
 const familyName = `(?:${spacedWords(compoundSurnames)}|[${surnames}])`;
 // Stop before a complete predicate (王芳都出庭, 王芳说). Never treat
 // 才 as a boundary on its own, so 张国才说 and 王才一起 keep the full name masked.
-const given = String.raw`(?![未没沒不无無非否勿已还還仍也曾将將应應会會能要在])\p{Script=Han}`;
-const fullName = `${familyName}${hanGap}${given}(?:${hanGap}${given})??`;
+const given = String.raw`(?![他她你我您未没沒不否勿已还還仍也曾将將要])\p{Script=Han}`;
+// 能 can end a given name or introduce a verb. Prefer an identified
+// two-character given name before interpreting a suffix as a modal.
+const knownGiven = spacedWords(['志能', '建能', '家能']);
+const fullName = `${familyName}${hanGap}(?:${knownGiven}|${given}(?:${hanGap}${given})??)`;
 const personCue = spacedWords([
   '后来', '後來', '随后', '隨後', '之后', '之後', '我和', '我与', '我與', '我跟', '我叫', '他叫', '她叫', '名叫', '陪同', '联系了', '聯繫了', '见到了', '見到了',
   '律师', '律師', '证人', '證人', '被告人', '被告', '原告', '当事人', '當事人', '申请人', '申請人', '受害人', '嫌疑人',
@@ -290,7 +293,7 @@ const modifier = spacedWords([
   '没', '沒', '未', '不', '已', '将', '將', '要', '应', '應', '能', '会', '會', '也', '曾', '仍', '在', '还', '還',
 ]);
 const action = spacedWords([
-  '对我说', '對我說', '被判', '看到了', '看到', '看见', '看見', '还没有', '還沒有', '还没', '還沒', '见面', '見面', '一起', '一同', '表示', '告诉我', '告訴我', '说', '說', '作证', '作證', '出庭', '到庭',
+  '吃饭', '吃飯', '认为', '認為', '指出', '告诉', '告訴', '对我说', '對我說', '被判', '看到了', '看到', '看见', '看見', '还没有', '還沒有', '还没', '還沒', '见面', '見面', '一起', '一同', '表示', '告诉我', '告訴我', '说', '說', '作证', '作證', '出庭', '到庭',
   '被捕', '被拘留', '被逮捕', '签字', '簽字', '去了法院', '去过法院', '去過法院', '去法院',
   '去开庭', '去開庭', '在法院', '在法庭', '在场', '在場', '和我', '与我', '與我', '是我的',
 ]);
@@ -300,23 +303,45 @@ const nextName = `[和与與]${hanGap}${fullName}(?=${hanGap}${personAction})`;
 const punctuation = '[，。；：！？、,.;:!?]';
 const opening = String.raw`[“‘「『《【（"'(\[]`;
 const closing = String.raw`[”’」』》】）"')\]]`;
-// A quotation or list may contain just a name. Plain prose at a
-// sentence boundary still needs an action, even for common surnames.
+// Match a known predicate first, leaving its modifiers in the sentence.
+// A role or self-introduction can also introduce a full name before an
+// unfamiliar verb. Sequence words and punctuation alone cannot do that.
+const strongCue = spacedWords([
+  '我和','我与','我與','我跟','我叫','他叫','她叫','名叫','证人','證人','被告人',
+  '原告','当事人','當事人','申请人','申請人','受害人','嫌疑人',
+]);
+const boundary = `(?:${personAction}|${nextName}|${punctuation}|${closing}|$)`;
 const afterCue = new RegExp(
-  `((?:${personCue}${hanGap}(?:[:：]${hanGap})?|、|${opening})${hanGap})(${fullName})` +
-  `(?=${hanGap}(?:${personAction}|${nextName}|${punctuation}|${closing}|$))`, 'gmu',
+  `(${personCue}${hanGap}(?:[:：]${hanGap})?(?:${opening}${hanGap})?)(${fullName})(?=${hanGap}${boundary})`, 'gmu',
+);
+const knownEnding = new RegExp(`${knownGiven}$`, 'u');
+const uncertainBoundary = new RegExp(`${hanGap}[无無非应應在会會能]${hanGap}$`, 'u');
+const fullAfterStrongCue = new RegExp(
+  `(${strongCue}${hanGap}(?:[:：]${hanGap})?)(${familyName}${hanGap}${given}${hanGap}${given})(?=\\p{Script=Han})`, 'gu',
+);
+// A bare bracket or list entry is weak evidence. Only allow a restricted
+// three-character form. A second name in an established list can be shorter.
+const weakFamily = '王李张張刘劉陈陳杨楊黄黃赵趙吴吳周徐孙孫马馬朱胡郭林罗羅郑鄭梁谢謝宋唐许許韩韓冯馮萧蕭潘';
+const weakName = `[${weakFamily}]${hanGap}${given}${hanGap}(?!${modifier})${given}`;
+const punctuatedName = new RegExp(
+  `((?:${opening}|、)${hanGap})(${weakName})(?=${hanGap}${boundary})`, 'gmu',
 );
 const actingSubject = new RegExp(
-  `((?:^|${punctuation})${hanGap})(${fullName})(?=${hanGap}(?:${personAction}|${nextName}|、))`, 'gmu',
+  `((?:^|[，。；：！？,.;:!?])${hanGap})(${fullName})(?=${hanGap}(?:${personAction}|${nextName}))`, 'gmu',
+);
+const listMember = new RegExp(
+  String.raw`(、${hanGap})(${fullName})(?=${hanGap}${boundary})`, 'gmu',
 );
 
 const joinedSubject = new RegExp(
   String.raw`(\[REDACTED_NAME\]${hanGap}[和与與]${hanGap})(${fullName})(?=${hanGap}${personAction})`, 'gu',
 );
-const timeExpression = /^(?:于|於)?(?:上午|下午|晚上|早上|凌晨|中午|当晚|當晚|同日|白天|马上|馬上|当日|當日|今[日天]|明[日天]|昨[日天]|本月|次日|当庭|當庭|[本上下这這]?[周週][一二三四五六日天末]?|星期[一二三四五六日天])$/u;
+const timeExpression = /^(?:于|於)?(?:[一二两兩三四五六七八九十廿卅零〇]+[日月号號年时時点點]|当天|當天|该日|該日|月底|月初|年初|年底|当月|當月|上午|下午|晚上|早上|凌晨|中午|当晚|當晚|同日|白天|马上|馬上|当日|當日|今[日天]|明[日天]|昨[日天]|本月|次日|当庭|當庭|[本上下这這]?[周週][一二三四五六日天末]?|星期[一二三四五六日天])$/u;
 const ordinaryExpression = /^(?:万一|萬一|向我|向我说|向我說|向我说明|方面|于是|於是|安排|常常|高法|江苏|江蘇|何时|何時|何人|高院|高法院|高等|陈述|陳述|曾经|曾經|曾于|曾於|曾多次|向法院|向法庭)$/u;
 function maskChineseName(match: string, before: string, name: string) {
   const compact = name.replace(/\s/gu, '');
+  if (/^(?:于|於)(?:[一二两兩三四五六七八九十廿卅零〇]|[今明昨当當該该本次上下]?[日天月年周週]|星期)/u.test(compact)) return match;
+  if (/^(?:高院|高法|方面|于是|於是|安排|常常|江苏|江蘇|曾[被经經说說向在于於拒表做去到看出]|向[法警检檢]|文件|武器|金额|金額|武汉|武漢|安徽|陈述|陳述|万一|萬一|何时|何時|律师|律師|法庭|法院)/u.test(compact)) return match;
   if (timeExpression.test(compact) || ordinaryExpression.test(compact)) return match;
   if (/(?:律师|律師|法官|警官|检方|檢方|警方|法院|法庭)$/u.test(compact)) return match;
   return before + '[REDACTED_NAME]';
@@ -333,10 +358,29 @@ export function redactText(text: string | undefined): string {
   // Chinese OCR can space the label, connector and individual name characters.
   // Match only the labelled name span; never remove spaces from the whole document.
   // Remove labelled birth dates first; a nearby name match must not hide their label.
+  let lastNameEnd = -1;
   text = text
     .replace(LABELLED_BIRTH_DATE, '$1[REDACTED_DOB]')
     .replace(afterCue, maskChineseName)
+    .replace(fullAfterStrongCue, (match, before, name) => {
+      // Never extend a rejected two-character phrase over the start of
+      // a known predicate or consume a temporal or negative modifier.
+      // Without a recognized predicate, these common prepositions and
+      // adverbs are too ambiguous to treat as evidence of a surname.
+      if (/^[于於向曾常]/u.test(name)) return match;
+      if (uncertainBoundary.test(name) && !knownEnding.test(name)) return match;
+      return maskChineseName(match, before, name);
+    })
     .replace(actingSubject, maskChineseName)
+    .replace(listMember, (match, before, name, offset, input) => {
+      // Only continue a recognized person list across adjacent entries.
+      const prior = input.slice(Math.max(0, offset - 24), offset).trimEnd();
+      if (!prior.endsWith('[REDACTED_NAME]') && offset !== lastNameEnd) return match;
+      const masked = maskChineseName(match, before, name);
+      if (masked !== match) lastNameEnd = offset + match.length;
+      return masked;
+    })
+    .replace(punctuatedName, maskChineseName)
     .replace(joinedSubject, maskChineseName)
     .replace(CHINESE_MULTILINE_NAME, '$1[REDACTED_NAME]')
     .replace(/(\b(?:my name is|client name|full name|me llamo|mi nombre es|nombre completo)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
