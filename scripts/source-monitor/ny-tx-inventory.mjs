@@ -144,6 +144,18 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
     if (enactment) items.push({id:`TX:document:${p.sourceUrl}`,state:'TX',kind:'document',url:p.sourceUrl,
       dependents:[{id:r.chargeId,packet:'tx-source-manifest',scope:p.subdivision,role:'enactment',binding:'exact_manifest_provision'}]});
   }
+  // H.B. 1902 adds the jugging offense. The other IDs in the same
+  // content packet are robbery and restraint, neither amended by this act.
+  const juggingPath='scripts/data-review/output/texas-chapter-29-comparison.json';
+  const {bill,applications}=read(juggingPath);
+  const juggingUrl='https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01902F.htm';
+  const verifiedBill=bill?.sourceUrl===juggingUrl && typeof bill.html==='string' && hash(bill.html)===bill.htmlSha256;
+  items.push({id:'TX:document:'+juggingUrl,state:'TX',kind:'document',url:juggingUrl,
+    rawHashes:verifiedBill?[bill.htmlSha256]:[],artifacts:[juggingPath],
+    retainedErrors:verifiedBill?[]:[{artifact:juggingPath,code:'jugging_enactment_invalid'}],
+    dependents:applications.filter(row=>row.grade.startsWith('29.04(')).map(row=>({
+      id:row.id,packet:'texas-robbery-restraint',scope:row.grade,role:'enactment',binding:'jugging_grade'
+    }))});
   // Research-only livestock paths have no selectable IDs. Route changes to
   // each conduct subdivision and disease path, including the statutory cross-reference.
   const livestockPath='scripts/data-review/output/texas-mischief-livestock-holds.json';

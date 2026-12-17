@@ -1,0 +1,324 @@
+{
+  "comparison": [
+    {
+      "key": "CR:42A.054",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.054",
+      "acquiredAt": "2026-12-17T22:26:49.142072+00:00",
+      "chapterSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+      "textSha256": "eaf30a36057797a52781159c9c62f3b412372b49c5b7c2c2b0068c02c67e1a67",
+      "match": true
+    },
+    {
+      "key": "CR:42A.055",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.055",
+      "acquiredAt": "2026-12-17T22:26:49.142072+00:00",
+      "chapterSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+      "textSha256": "393787527b550b94bc074709beb56799158da4b2ce4a1f2ac55e18fb9ecd9ef1",
+      "match": true
+    },
+    {
+      "key": "CR:42A.056",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.056",
+      "acquiredAt": "2026-12-17T22:26:49.142072+00:00",
+      "chapterSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+      "textSha256": "a352229dedb28f094395dae0c9c425f54107723b17d56535b2839869cedef87e",
+      "match": true
+    },
+    {
+      "key": "FI:201.002",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/FI/htm/FI.201.htm#201.002",
+      "acquiredAt": "2026-12-17T22:26:49.604095+00:00",
+      "chapterSha256": "bc430eb036a7a596d4f32a88483bed6f879bd51821e47e81fc69e6fee970c35a",
+      "textSha256": "af1e46e81132e822c97f594b4798c5f651b7591120aa45bf173022a6e40e7636",
+      "match": true
+    },
+    {
+      "key": "FI:201.101",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/FI/htm/FI.201.htm#201.101",
+      "acquiredAt": "2026-12-17T22:26:49.604095+00:00",
+      "chapterSha256": "bc430eb036a7a596d4f32a88483bed6f879bd51821e47e81fc69e6fee970c35a",
+      "textSha256": "c4dd674e8f6692a7507434ccf646278c2a1086280c5687c10fcfc588b756a01a",
+      "match": true
+    },
+    {
+      "key": "PE:1.07",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+      "acquiredAt": "2026-12-17T22:26:49.974279+00:00",
+      "chapterSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+      "textSha256": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+      "match": true
+    },
+    {
+      "key": "PE:12.32",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.32",
+      "acquiredAt": "2026-12-17T22:26:50.342681+00:00",
+      "chapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "d11c9f9ce33f4c00280fb1724fe68b4ea56fe2bba437767a3418fad7e75dc0cd",
+      "match": true
+    },
+    {
+      "key": "PE:12.33",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.33",
+      "acquiredAt": "2026-12-17T22:26:50.342681+00:00",
+      "chapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "90f9a341c0ce34fc3ffdcf97b4b8b8d42173b742b366a41e43a463a0ef43d826",
+      "match": true
+    },
+    {
+      "key": "PE:12.34",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.34",
+      "acquiredAt": "2026-12-17T22:26:50.342681+00:00",
+      "chapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "89b416ee03ce94492a136fad127b94a3a9df33b69958383ffe40e87f707f9dee",
+      "match": true
+    },
+    {
+      "key": "PE:12.35",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.35",
+      "acquiredAt": "2026-12-17T22:26:50.342681+00:00",
+      "chapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "ca59c8b1bc9f8863a24dff9c1451e64e0ad17bed58279f13e707ee0b26abac01",
+      "match": true
+    },
+    {
+      "key": "PE:12.41",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.41",
+      "acquiredAt": "2026-12-17T22:26:50.342681+00:00",
+      "chapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "c335d54c4fb989e22d5843d6d054041f1935a5238da7a455cbda5045176238ce",
+      "match": true
+    },
+    {
+      "key": "PE:12.42",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+      "acquiredAt": "2026-12-17T22:26:50.342681+00:00",
+      "chapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+      "match": true
+    },
+    {
+      "key": "PE:12.425",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.425",
+      "acquiredAt": "2026-12-17T22:26:50.342681+00:00",
+      "chapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+      "textSha256": "777e08023f9233f64eacce51e67d68497a5ea8e72a69b8ea0ea3a141b7c9fb13",
+      "match": true
+    },
+    {
+      "key": "PE:16.01",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.16.htm#16.01",
+      "acquiredAt": "2026-12-17T22:26:50.715828+00:00",
+      "chapterSha256": "d878fe5ef4ffe3075a557296fd3f8b5699830612b3402fdf34de6849c1a8b040",
+      "textSha256": "c0cba86ae90163454ddec2f6fbe694b30f6302665d257d15add117d6eee4503d",
+      "match": true
+    },
+    {
+      "key": "PE:29.01",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.29.htm#29.01",
+      "acquiredAt": "2026-12-17T22:26:51.064038+00:00",
+      "chapterSha256": "322cd167dd8b5c7ca1666f6551c0e9cd6d3f19b7babf787f3c8b3c922adc5f99",
+      "textSha256": "7d024581853aa39b3ac9b996ab52d078c97eee5ca6e090094afc846f8a6feef9",
+      "match": true
+    },
+    {
+      "key": "PE:29.02",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.29.htm#29.02",
+      "acquiredAt": "2026-12-17T22:26:51.064038+00:00",
+      "chapterSha256": "322cd167dd8b5c7ca1666f6551c0e9cd6d3f19b7babf787f3c8b3c922adc5f99",
+      "textSha256": "efa42cb6bfbfd25e27e485e2c4480e6ecbf1bbb4a905fec78c86e992c525b58f",
+      "match": true
+    },
+    {
+      "key": "PE:29.03",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.29.htm#29.03",
+      "acquiredAt": "2026-12-17T22:26:51.064038+00:00",
+      "chapterSha256": "322cd167dd8b5c7ca1666f6551c0e9cd6d3f19b7babf787f3c8b3c922adc5f99",
+      "textSha256": "8b7d5a5ae9e23657c20a114df3d38e138197ff367a7a35f03dce3cf0bd10d9f5",
+      "match": true
+    },
+    {
+      "key": "PE:29.04",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.29.htm#29.04",
+      "acquiredAt": "2026-12-17T22:26:51.064038+00:00",
+      "chapterSha256": "322cd167dd8b5c7ca1666f6551c0e9cd6d3f19b7babf787f3c8b3c922adc5f99",
+      "textSha256": "470d5ee3f9e369cdd9291a1876be017d6d8a687a035459a192c2e35886fe3da3",
+      "match": true
+    },
+    {
+      "key": "PE:30.01",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm#30.01",
+      "acquiredAt": "2026-12-17T22:26:51.499871+00:00",
+      "chapterSha256": "c2f80fd50a95a10cd28c9974a369df675aaa2f4e347c24ba72cb881ef61fdb23",
+      "textSha256": "5277914629772d6fff2e261c2cc7cc5689814686062cc173242db0b7104221b7",
+      "match": true
+    },
+    {
+      "key": "PE:30.04",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm#30.04",
+      "acquiredAt": "2026-12-17T22:26:51.499871+00:00",
+      "chapterSha256": "c2f80fd50a95a10cd28c9974a369df675aaa2f4e347c24ba72cb881ef61fdb23",
+      "textSha256": "b555d04b5f3994169d45dc773e0745a7619c52f591e4dad8f953fbca0ab1b376",
+      "match": true
+    },
+    {
+      "key": "PE:31.01",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.01",
+      "acquiredAt": "2026-12-17T22:26:51.934384+00:00",
+      "chapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+      "textSha256": "20f66e3f2485e1da8ae117fc66166f1e59c7b07e22ffbe8f4be6f8c3211f476a",
+      "match": true
+    },
+    {
+      "key": "PE:31.03",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.31.htm#31.03",
+      "acquiredAt": "2026-12-17T22:26:51.934384+00:00",
+      "chapterSha256": "697248cc174fedf7832ff68c9edf1e3cf1ce856fa4e9332682ce0b992c68c53a",
+      "textSha256": "11983a7957deee7d4638c577d1efa7a497bdade2d00c030a28a9561b6b7f62d0",
+      "match": true
+    },
+    {
+      "key": "PE:6.03",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.03",
+      "acquiredAt": "2026-12-17T22:26:52.256814+00:00",
+      "chapterSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+      "textSha256": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+      "match": true
+    }
+  ],
+  "bill": {
+    "id": "HB01902F",
+    "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01902F.htm",
+    "acquiredAt": "2026-12-17T22:26:48.557735+00:00",
+    "htmlSha256": "79e4a411aff359fd5ce8eb2ece1b70fc7b83a735a37b9df9404e480784b79d28",
+    "html": "<html xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns:fn=\"http://www.w3.org/2004/07/xpath-functions\" xmlns:xdt=\"http://www.w3.org/2004/07/xpath-datatypes\">\n   <head>\n      <meta http-equiv=\"Content-Type\" content=\"text/html; charset=US-ASCII\">\n      <title>89(R) HB 1902 - Enrolled version - Bill Text</title>\n      <style type=\"text/css\">td { font-family: Courier, Arial, sans-serif; font-size: 10pt; } table { empty-cells:show; } </style>\n   </head>\n   <body>\n      <table width=\"680\" cellpadding=\"0\" cellspacing=\"0\">\n         <tr>\n            <td width=\"65\" valign=\"top\">&#xA0;</td>\n            <td width=\"615\" valign=\"top\" colspan=\"2\"></td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">&#xA0;</td>\n            <td width=\"615\" valign=\"top\" colspan=\"2\" align=\"right\">H.B.&#xA0;No.&#xA0;1902</td>\n         </tr>\n      </table>\n      <table width=\"680\" cellpadding=\"0\" cellspacing=\"0\">\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-1\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\" align=\"center\">\n               <center>AN ACT</center>\n            </td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-2\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">relating to creating the criminal offense of jugging.</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-3\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS:</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-4\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;SECTION&#xA0;1.&#xA0;&#xA0;Chapter 29, Penal Code, is amended by adding </td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-5\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">Section 29.04 to read as follows:</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-6\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;<u>Sec.</u><u>&#xA0;</u><u>29.04.</u><u>&#xA0;</u><u>&#xA0;</u><u>JUGGING.  (a) </u><u>&#xA0;</u><u>A person commits an offense if, </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-7\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>with the intent to commit theft of another person's money, the </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-8\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>person:</u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-9\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;<u>(1)</u><u>&#xA0;</u><u>&#xA0;</u><u>knowingly travels from a commercial business or </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-10\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>financial institution, as defined by Section 201.101, Finance Code, </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-11\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>on the same path or route as another person without substantially </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-12\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>deviating from that path or route; and</u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-13\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;<u>(2)</u><u>&#xA0;</u><u>&#xA0;</u><u>is in possession of two or more criminal </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-14\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>instruments, as defined by Section 16.01.</u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-15\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;<u>(b)</u><u>&#xA0;</u><u>&#xA0;</u><u>An offense under this section is a state jail felony, </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-16\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>except that the offense is:</u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-17\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;<u>(1)</u><u>&#xA0;</u><u>&#xA0;</u><u>a felony of the third degree if, during the </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-18\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>commission of the offense, the actor commits an offense under </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-19\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>Section 30.04; or</u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-20\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;<u>(2)</u><u>&#xA0;</u><u>&#xA0;</u><u>a felony of the first degree if, during the </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-21\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>commission of the offense, the actor commits an offense under </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-22\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>Section 29.02.</u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-23\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;<u>(c)</u><u>&#xA0;</u><u>&#xA0;</u><u>If conduct constituting an offense under this section </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"1-24\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>also constitutes an offense under another section of this code, the </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"2-1\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>actor may be prosecuted under either section or under both </u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"2-2\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\"><u>sections.</u></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"2-3\">&#xA0;\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;SECTION&#xA0;2.&#xA0;&#xA0;This Act takes effect September 1, 2025.</td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">&#xA0;</td>\n            <td width=\"300\" valign=\"top\">______________________________</td>\n            <td width=\"300\" valign=\"top\" align=\"right\">______________________________</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">&#xA0;</td>\n            <td width=\"300\" valign=\"top\">&#xA0;&#xA0;&#xA0;President of the Senate</td>\n            <td width=\"300\" valign=\"top\" align=\"right\">Speaker of the House&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;</td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;I certify that H.B. No. 1902 was passed by the House on May 7, </td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">2025, by the following vote:&#xA0;&#xA0;Yeas 140, Nays 2, 2 present, not </td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">voting.</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\" align=\"right\"></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\" align=\"right\">______________________________</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\" align=\"right\">Chief Clerk of the House&#xA0;&#xA0;&#xA0;</td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td colspan=\"3\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;I certify that H.B. No. 1902 was passed by the Senate on May </td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">23, 2025, by the following vote:&#xA0;&#xA0;Yeas 31, Nays 0.</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\" align=\"right\"></td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\" align=\"right\">______________________________</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\" align=\"right\">Secretary of the Senate&#xA0;&#xA0;&#xA0;&#xA0;</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">APPROVED:&#xA0;&#xA0;_____________________</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;Date&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;_____________________</td>\n         </tr>\n         <tr>\n            <td width=\"65\" valign=\"top\">\n               <META name=\"PGLN\" contents=\"\">&#xA0;\t\t\n\t\t\t</td>\n            <td width=\"615\" colspan=\"2\" valign=\"top\">&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;Governor&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;&#xA0;</td>\n         </tr>\n      </table>\n   </body>\n</html>"
+  },
+  "applications": [
+    {
+      "id": "tx-robbery-in-the-second-degree",
+      "conduct": [
+        "29.02(a)(1)"
+      ],
+      "grade": "29.02(b)",
+      "ordinaryPunishment": "12.33"
+    },
+    {
+      "id": "tx-robbery-in-the-second-degree",
+      "conduct": [
+        "29.02(a)(2)"
+      ],
+      "grade": "29.02(b)",
+      "ordinaryPunishment": "12.33"
+    },
+    {
+      "id": "tx-robbery-in-the-first-degree",
+      "conduct": [
+        "29.02(a)(1)",
+        "29.03(a)(1)"
+      ],
+      "grade": "29.03(b)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-robbery-in-the-first-degree",
+      "conduct": [
+        "29.02(a)(1)",
+        "29.03(a)(2)"
+      ],
+      "grade": "29.03(b)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-robbery-in-the-first-degree",
+      "conduct": [
+        "29.02(a)(1)",
+        "29.03(a)(3)(A)"
+      ],
+      "grade": "29.03(b)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-robbery-in-the-first-degree",
+      "conduct": [
+        "29.02(a)(1)",
+        "29.03(a)(3)(B)"
+      ],
+      "grade": "29.03(b)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-robbery-in-the-first-degree",
+      "conduct": [
+        "29.02(a)(2)",
+        "29.03(a)(1)"
+      ],
+      "grade": "29.03(b)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-robbery-in-the-first-degree",
+      "conduct": [
+        "29.02(a)(2)",
+        "29.03(a)(2)"
+      ],
+      "grade": "29.03(b)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-robbery-in-the-first-degree",
+      "conduct": [
+        "29.02(a)(2)",
+        "29.03(a)(3)(A)"
+      ],
+      "grade": "29.03(b)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-robbery-in-the-first-degree",
+      "conduct": [
+        "29.02(a)(2)",
+        "29.03(a)(3)(B)"
+      ],
+      "grade": "29.03(b)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-pc-29-04-ordinary",
+      "conduct": [
+        "29.04(a)(1)",
+        "29.04(a)(2)"
+      ],
+      "grade": "29.04(b)",
+      "ordinaryPunishment": "12.35"
+    },
+    {
+      "id": "tx-pc-29-04-vehicle",
+      "conduct": [
+        "29.04(a)(1)",
+        "29.04(a)(2)",
+        "30.04(a)"
+      ],
+      "grade": "29.04(b)(1)",
+      "ordinaryPunishment": "12.34"
+    },
+    {
+      "id": "tx-pc-29-04-robbery",
+      "conduct": [
+        "29.04(a)(1)",
+        "29.04(a)(2)",
+        "29.02(a)(1)"
+      ],
+      "grade": "29.04(b)(2)",
+      "ordinaryPunishment": "12.32"
+    },
+    {
+      "id": "tx-pc-29-04-robbery",
+      "conduct": [
+        "29.04(a)(1)",
+        "29.04(a)(2)",
+        "29.02(a)(2)"
+      ],
+      "grade": "29.04(b)(2)",
+      "ordinaryPunishment": "12.32"
+    }
+  ]
+}
