@@ -65,6 +65,7 @@ describe('New York strangulation conduct, instructions and enacted chronology',(
   const rows=build().qualifications.filter((q:any)=>q.section===section);
   expect(rows.map((q:any)=>q.subdivision)).toEqual(section==='121.11'?['(a)','(b)']:['121.11(a)','121.11(b)']);
   for(const row of rows){
+   expect(row.instruction.rawDocumentRetained).toBe(true);
    expect(row.instruction.courtComparison).toEqual(result);
    expect(row.publicationReady).toBe(false);
   }

@@ -59,9 +59,9 @@ function commencement(authorities,sources){
  return {initial:{sourceKey:act.sourceKey,contentSha256:act.contentSha256,bill:act.bill,chapter:act.chapter,signedDate:act.signedDate,effectiveDate:effective,rule:'Section 16: ninetieth day after enactment; the bill action supplies August 13, 2010.',offenseTextMatches:matches},medicalDefense2020:{sourceKey:later.sourceKey,contentSha256:later.contentSha256,bill:later.bill,chapter:later.chapter,effectiveDate:later.effectiveDate,rule:'Sections 3 and 5 extend the listed defense to 121.13-a, effective immediately on June 12, 2020. This does not change the separately retained elements of 121.11, 121.12 or 121.13.'},limit:'This binds the initial offense enactment and the identified defense amendment. It is not certification of every intervening sentencing, consequence or judicial change. CJI printed dates and Senate revision dates are not independent enactment evidence.'};
 }
 const courtPins = {
-  "121.11": "bc58553fc2127519822b30aacd76359c0f868e9155d5c428199b418a95a65c59",
-  "121.12": "6485de1ed7bf8d13a9ad17878a9b3c6335bb243c14d5254b51ffb2daadfb8968",
-  "121.13": "4ed9e7c8e6c28bd635c088670c319be6787d59bde0a521b700615fb959057582"
+  "121.11": "c9d1bc2d8ee547defd66191361252f98022069e338bdf5cd3c4b19609a6d022a",
+  "121.12": "1fa3c63b2873be4e6582e1564806a6044636bc31423ab95d93e00a206c097f75",
+  "121.13": "63cf5e91ff394f6676381a1ffea62fd7b0ac164e4ece82da9ec7e62cf36f1771"
 };
 const compact = value => value.replace(/\s/gu, '');
 
@@ -112,7 +112,7 @@ function buildCandidate({sources,authorities}){
    '121.13':'The selected obstruction act and intent must cause serious physical injury. Intent to impede breathing or circulation is required; a separate intent to cause serious injury is not added. The result uses the statutory serious-injury definition and is not established merely by the lesser result sufficient for 121.12.'};
   const judicial=section==='121.12'?[select(getA('Carte'),'causation_and_intent','We further find legally sufficient evidence','Finally, viewing'),select(getA('Chiddick'),'substantial_pain','Of course "substantial pain"','Accordingly,')]:[];
   return {id,section,scope,subdivision:section==='121.11'?'('+scope+')':scope,status:'instruction_and_identified_chronology_supplied_review_pending',publicationReady:false,summary:summaries[section],defense,bindings:b,
-   instruction:{courtComparison:originals.get(section),sourceKey:cji.sourceKey,sourceUrl:cji.sourceUrl,contentSha256:cji.contentSha256,rawDocumentRetained:false,selectedText:select(cji,'instruction_elements','Under our law, a person is guilty',section==='121.11'?'The term “intent”':'Some of the terms').text},
+   instruction:{courtComparison:originals.get(section),sourceKey:cji.sourceKey,sourceUrl:cji.sourceUrl,contentSha256:cji.contentSha256,rawDocumentRetained:true,selectedText:select(cji,'instruction_elements','Under our law, a person is guilty',section==='121.11'?'The term “intent”':'Some of the terms').text},
    chronology,judicial,judicialScope:section==='121.12'?'Carte (Third Department, 2013) applies causation and intent to its particular evidence; Chiddick (Court of Appeals, 2007) addresses substantial pain. Treatment and pain reports are relevant factors, not mandatory boxes or automatic proof. Neither opinion clears every future factual application or substitutes for later-authority review.':null,
    sourceDiscrepancy:section==='121.13'?'Page 2 of the court PDF and its reader text both say "loss of impairment". The candidate uses the PEN 10.00(10) statutory wording "loss or impairment".':null,
    translationDisposition:{en:'research_only',es:'untranslated_English_research_fallback',zh:'untranslated_English_research_fallback'},remainingRequirements:commonLimits};
