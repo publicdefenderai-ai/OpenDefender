@@ -76,6 +76,8 @@ describe('scope of the reuse notices', () => {
       expect(openSourceLicensing.codeLicenseBody).toMatch(/copyright and permission notices|derechos de autor y de permiso|版权声明和许可声明/);
       expect(openSourceLicensing.contentLicenseBody).toMatch(/LOCUS-v1.*CC BY-NC 4.0|CC BY-NC 4.0.*LOCUS-v1/);
       expect(locale.translation.missionStatement.hero.subtitle2).toContain('MIT');
+      expect(openSourceLicensing.creditEnd).toBe(language === 'zh' ? '。' : '.');
+      expect(locale.translation.disclaimers.aboutProject.p1).not.toMatch(/open source|código abierto|开源/i);
       expect(trademark.body).toContain('CC0');
       expect(trademark.body).toContain('OpenDefender');
     });

@@ -8725,7 +8725,7 @@ export default {
     },
     "aboutProject": {
       "title": "About This Project",
-      "p1": "OpenDefender is a free, open source resource for people navigating the U.S. criminal justice and immigration systems, and for the practical life disruptions those systems create. It provides general rights information, early advocacy guidance, and practical support resources covering housing, employment, finances, family, mental health, immigration, and record clearing. It is not a legal service and does not provide legal advice.",
+      "p1": "OpenDefender is a free resource for people navigating the U.S. criminal justice and immigration systems, and for the practical life disruptions those systems create. It provides general rights information, early advocacy guidance, and practical support resources covering housing, employment, finances, family, mental health, immigration, and record clearing. It is not a legal service and does not provide legal advice.",
       "p2": "You can share, adapt and build on these resources under the terms described in the licensing section below."
     },
     "noGuarantees": {
@@ -8790,6 +8790,7 @@ export default {
       "codeLicenseBody": "You can use, change and share OpenDefender’s own code. Include the copyright and permission notices in all copies or substantial portions of the software.",
       "contentLicenseLabel": "Content (CC0 Public Domain):",
       "contentLicenseBody": "Under CC0, we dedicate to the public domain all rights in non-code content that we have the authority to release. Third-party rights and license terms still apply, including to material we quote, translate or adapt. LOCUS-v1 ordinance data is licensed under CC BY-NC 4.0 for noncommercial use with attribution. See the credits in",
+      "creditEnd": ".",
       "githubPre": "The public repository is available",
       "githubLink": "on GitHub",
       "githubPost": "."

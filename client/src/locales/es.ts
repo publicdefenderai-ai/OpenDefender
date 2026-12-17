@@ -8731,7 +8731,7 @@ export default {
     },
     "aboutProject": {
       "title": "Acerca de Este Proyecto",
-      "p1": "OpenDefender es un recurso gratuito y de código abierto para personas que navegan el sistema de justicia penal e inmigración de EE.UU., y para las disrupciones prácticas de vida que esos sistemas crean. Proporciona información general sobre derechos, orientación temprana de defensa y recursos prácticos de apoyo que cubren vivienda, empleo, finanzas, familia, salud mental, inmigración y eliminación de antecedentes. No es un servicio legal y no proporciona asesoramiento legal.",
+      "p1": "OpenDefender es un recurso gratuito para personas que navegan el sistema de justicia penal e inmigración de EE.UU., y para las disrupciones prácticas de vida que esos sistemas crean. Proporciona información general sobre derechos, orientación temprana de defensa y recursos prácticos de apoyo que cubren vivienda, empleo, finanzas, familia, salud mental, inmigración y eliminación de antecedentes. No es un servicio legal y no proporciona asesoramiento legal.",
       "p2": "Puede compartir, adaptar y ampliar estos recursos de acuerdo con las condiciones de la sección de licencias que aparece más adelante."
     },
     "noGuarantees": {
@@ -8796,6 +8796,7 @@ export default {
       "codeLicenseBody": "Puede usar, modificar y distribuir el código propio de OpenDefender. Incluya los avisos de derechos de autor y de permiso en todas las copias o partes sustanciales del software.",
       "contentLicenseLabel": "Contenido (Dominio Público CC0):",
       "contentLicenseBody": "Mediante CC0, dedicamos al dominio público todos los derechos sobre el contenido que no es código a los que podemos renunciar. Se mantienen los derechos y las condiciones de licencia de terceros, incluso en los materiales que citamos, traducimos o adaptamos. La licencia CC BY-NC 4.0 permite el uso no comercial de los datos de ordenanzas de LOCUS-v1 con atribución. Los créditos figuran en",
+      "creditEnd": ".",
       "githubPre": "El repositorio público está disponible",
       "githubLink": "en GitHub",
       "githubPost": "."
