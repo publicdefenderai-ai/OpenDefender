@@ -161,7 +161,7 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
       versions:[{text:d.text,title:d.title,sha256:d.textSha256}],artifacts,dependents:heldScopes(id)});
   }
   items.push({id:'TX:document:'+livestock.act.sourceUrl,state:'TX',kind:'document',url:livestock.act.sourceUrl,
-    rawHashes:[livestock.act.htmlSha256],artifacts:[livestockPath],dependents:heldScopes('tx:PE:28.03')});
+    rawHashes:[livestock.act.htmlSha256],artifacts:[livestockPath],dependents:heldScopes('tx:AG:161.041')});
   // Unpublished direct-trafficking research has no charge IDs yet. Retain
   // scope associations separately from the manifest's exact bindings.
   const comparisonPath='scripts/data-review/texas-trafficking/comparison.json';

@@ -18,8 +18,8 @@ const read=(name:string)=>JSON.parse(readFileSync('scripts/data-review/output/'+
 const manifest=loadTexasAuthorityManifest();
 const docs=evidence as Record<string,(typeof evidence)['PE:28.03']>;
 
-it('replays all 117 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
-  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(117);
+it('replays all 123 bindings and refuses changed, omitted, reordered or substituted provisions',()=>{
+  expect(rows.reduce((n,r)=>n+r.references.length,0)).toBe(123);
   const bound=new Set<string>();
   for(const row of rows){
     const charge=getChargeById(row.id)!;
@@ -51,14 +51,14 @@ it('preserves all 1569 prior manifest records, ninety holds and exact seed total
   expect(manifest.catalogRecords).toHaveLength(1575);
   expect(seed.selectableChargeIds).toHaveLength(1485);
   expect(seed.sources).toHaveLength(574);
-  expect(seed.snapshots).toHaveLength(20654);
-  expect(seed.links).toHaveLength(20654);
+  expect(seed.snapshots).toHaveLength(20660);
+  expect(seed.links).toHaveLength(20660);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 
 it('checks official comparison hashes, timestamps, source identity and retained objects',()=>{
   expect(comparison.map(c=>c.key).sort()).toEqual(Object.keys(docs).sort());
-  expect(comparison).toHaveLength(19);
+  expect(comparison).toHaveLength(20);
   expect(comparison.filter(c=>!c.reusedFrom).map(c=>c.key)).toEqual([]);
   for(const c of comparison){
     expect(c.match, c.key).toBe(true);
@@ -121,6 +121,11 @@ it('requires the exact result, exception, grade, definitions and dates on every 
       if(i)expect(conduct).toContain(i===1?'Tampering alone does not':'Markings alone do not');
       expect(penalty).toContain(gun?'A firearm is a deadly weapon':'must separately meet §1.07(a)(17)');
       expect(penalty).toContain('Section 12.35(c) requires third-degree punishment');
+      expect(references).toContainEqual({code:'PE',section:'12.42',subdivision:'(a), (d)',supportRole:'penalty'});
+      expect(penalty).toContain('§12.42(d) can require 25 to 99 years or life');
+      expect(penalty).toContain('second offense occurred after the first conviction became final');
+      expect(penalty).toContain('§12.425(c)');
+      expect(penalty).toContain('whether a §12.44 reduction is available');
       expect(penalty).toContain('180 days to two years');
       expect(penalty).toContain('September 1, 2015');
       expect(penalty).toContain('September 1, 2025');
@@ -178,9 +183,11 @@ it('keeps six livestock applications outside the selector and routes their sourc
     expect(a.requirements.includes('subsection_k_exclusions')).toBe(i<3);
     all.push(subdivision+' / 28.03(i) / '+path);
   }
-  for(const id of ['tx:AG:1.003','tx:AG:161.001','tx:PE:28.03','TX:document:'+hold.act.sourceUrl]){
+  for(const id of ['tx:AG:1.003','tx:AG:161.001','tx:PE:28.03']){
     expect(scopes(id),id).toEqual(all.sort());
   }
+  expect(sha(hold.act.text)).toBe('0b9bf31ab945dd66b978d1e5ababfdc9479571d9ed31940d5e761ddd9a22e1a6');
+  expect(scopes('TX:document:'+hold.act.sourceUrl)).toEqual(all.filter(x=>x.endsWith('commission_listed')));
   expect(scopes('tx:AG:161.041')).toEqual(all.filter(x=>x.endsWith('commission_listed')));
   expect(rows.every(row=>row.references[1].subdivision?.startsWith('(b)(4)(B)'))).toBe(true);
 });

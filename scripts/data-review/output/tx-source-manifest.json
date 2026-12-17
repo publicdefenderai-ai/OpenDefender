@@ -844587,6 +844587,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.42",
+          "lawId": "PE",
+          "section": "12.42",
+          "citation": "Tex. Penal Code § 12.42",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL FELONY OFFENDERS ON TRIAL FOR FIRST, SECOND, OR THIRD DEGREE FELONY.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+          "contentRef": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+          "contentHash": "194da94062eafd983638136b59168256fd6210ba4cd3e60adc425bb9471291dd",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(a), (d)",
+          "metadata": {
+            "chargeId": "tx-pc-28-03-habitation-firearm-damage",
+            "catalogLabel": "Criminal mischief: habitation damaged or destroyed by a firearm, damage or destruction",
+            "catalogCode": "28.03(a)(1)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c16a77589e758ace1fd9fe9cbfe281b96aed09be22cc693c0d9e5699adb4549e",
+            "manifestImportedAt": "2026-12-10T22:34:17.799Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:12.425",
           "lawId": "PE",
           "section": "12.425",
@@ -845395,6 +845435,46 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "9fe792f2d5eca942e908c5d1edd264b5feccfe0368747fd73c193f731890c4b8",
+            "manifestImportedAt": "2026-12-10T22:34:17.799Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:12.42",
+          "lawId": "PE",
+          "section": "12.42",
+          "citation": "Tex. Penal Code § 12.42",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL FELONY OFFENDERS ON TRIAL FOR FIRST, SECOND, OR THIRD DEGREE FELONY.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+          "contentRef": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+          "contentHash": "194da94062eafd983638136b59168256fd6210ba4cd3e60adc425bb9471291dd",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(a), (d)",
+          "metadata": {
+            "chargeId": "tx-pc-28-03-habitation-firearm-tamper",
+            "catalogLabel": "Criminal mischief: habitation damaged or destroyed by a firearm, tampering",
+            "catalogCode": "28.03(a)(2)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c16a77589e758ace1fd9fe9cbfe281b96aed09be22cc693c0d9e5699adb4549e",
             "manifestImportedAt": "2026-12-10T22:34:17.799Z"
           }
         },
@@ -846211,6 +846291,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.42",
+          "lawId": "PE",
+          "section": "12.42",
+          "citation": "Tex. Penal Code § 12.42",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL FELONY OFFENDERS ON TRIAL FOR FIRST, SECOND, OR THIRD DEGREE FELONY.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+          "contentRef": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+          "contentHash": "194da94062eafd983638136b59168256fd6210ba4cd3e60adc425bb9471291dd",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(a), (d)",
+          "metadata": {
+            "chargeId": "tx-pc-28-03-habitation-firearm-mark",
+            "catalogLabel": "Criminal mischief: habitation damaged or destroyed by a firearm, markings",
+            "catalogCode": "28.03(a)(3)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c16a77589e758ace1fd9fe9cbfe281b96aed09be22cc693c0d9e5699adb4549e",
+            "manifestImportedAt": "2026-12-10T22:34:17.799Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:12.425",
           "lawId": "PE",
           "section": "12.425",
@@ -846979,6 +847099,46 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "9fe792f2d5eca942e908c5d1edd264b5feccfe0368747fd73c193f731890c4b8",
+            "manifestImportedAt": "2026-12-10T22:34:17.799Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:12.42",
+          "lawId": "PE",
+          "section": "12.42",
+          "citation": "Tex. Penal Code § 12.42",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL FELONY OFFENDERS ON TRIAL FOR FIRST, SECOND, OR THIRD DEGREE FELONY.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+          "contentRef": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+          "contentHash": "194da94062eafd983638136b59168256fd6210ba4cd3e60adc425bb9471291dd",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(a), (d)",
+          "metadata": {
+            "chargeId": "tx-pc-28-03-habitation-explosive-damage",
+            "catalogLabel": "Criminal mischief: habitation damaged or destroyed by an explosive weapon, damage or destruction",
+            "catalogCode": "28.03(a)(1)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c16a77589e758ace1fd9fe9cbfe281b96aed09be22cc693c0d9e5699adb4549e",
             "manifestImportedAt": "2026-12-10T22:34:17.799Z"
           }
         },
@@ -847755,6 +847915,46 @@
           }
         },
         {
+          "sourceKey": "tx:PE:12.42",
+          "lawId": "PE",
+          "section": "12.42",
+          "citation": "Tex. Penal Code § 12.42",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL FELONY OFFENDERS ON TRIAL FOR FIRST, SECOND, OR THIRD DEGREE FELONY.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+          "contentRef": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+          "contentHash": "194da94062eafd983638136b59168256fd6210ba4cd3e60adc425bb9471291dd",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(a), (d)",
+          "metadata": {
+            "chargeId": "tx-pc-28-03-habitation-explosive-tamper",
+            "catalogLabel": "Criminal mischief: habitation damaged or destroyed by an explosive weapon, tampering",
+            "catalogCode": "28.03(a)(2)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c16a77589e758ace1fd9fe9cbfe281b96aed09be22cc693c0d9e5699adb4549e",
+            "manifestImportedAt": "2026-12-10T22:34:17.799Z"
+          }
+        },
+        {
           "sourceKey": "tx:PE:12.425",
           "lawId": "PE",
           "section": "12.425",
@@ -848523,6 +848723,46 @@
             },
             "attorneyReview": "pending",
             "fingerprint": "9fe792f2d5eca942e908c5d1edd264b5feccfe0368747fd73c193f731890c4b8",
+            "manifestImportedAt": "2026-12-10T22:34:17.799Z"
+          }
+        },
+        {
+          "sourceKey": "tx:PE:12.42",
+          "lawId": "PE",
+          "section": "12.42",
+          "citation": "Tex. Penal Code § 12.42",
+          "officialTitle": "PENALTIES FOR REPEAT AND HABITUAL FELONY OFFENDERS ON TRIAL FOR FIRST, SECOND, OR THIRD DEGREE FELONY.",
+          "sourceUrl": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+          "contentRef": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+          "contentHash": "194da94062eafd983638136b59168256fd6210ba4cd3e60adc425bb9471291dd",
+          "hashBasis": "source_content",
+          "retrievedAt": "2026-11-19T16:53:07.129Z",
+          "effectiveDateStart": "September 1, 2025",
+          "effectiveDateEnd": null,
+          "supportRole": "penalty",
+          "subdivision": "(a), (d)",
+          "metadata": {
+            "chargeId": "tx-pc-28-03-habitation-explosive-mark",
+            "catalogLabel": "Criminal mischief: habitation damaged or destroyed by an explosive weapon, markings",
+            "catalogCode": "28.03(a)(3)",
+            "catalogClassification": "felony",
+            "elements": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "grading": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "penalty": {
+              "basis": "verbatim_official_text",
+              "source": "tcss_html"
+            },
+            "currentnessEvidence": {
+              "effectiveDateStart": "September 1, 2025"
+            },
+            "attorneyReview": "pending",
+            "fingerprint": "c16a77589e758ace1fd9fe9cbfe281b96aed09be22cc693c0d9e5699adb4549e",
             "manifestImportedAt": "2026-12-10T22:34:17.799Z"
           }
         },
