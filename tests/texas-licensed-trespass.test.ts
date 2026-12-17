@@ -137,7 +137,7 @@ it('keeps the two entry elements together and separates notice routes, defenses 
       expect(conduct).toContain('unexpired training certificate');
       expect(penalty).toContain('September 1, 2025');
       expect(penalty).toContain('any element occurred before then');
-      expect(ref('PE:46.03')?.subdivision).toContain('(c)(3), (c)(4)');
+      expect(ref('PE:46.03')?.subdivision).toBe('(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)');
       expect(ref('LG:179.002')?.subdivision).toBe('(1)-(2)');
       expect(ref('GV:411.1884')?.subdivision).toBe('(a)-(d)');
       expect(ref('PE:2.02')).toBeDefined();
@@ -202,4 +202,17 @@ it('checks enrolled-act spans, version boundaries and monitor coverage for both 
   expect(text('HB01927F')).toContain('September 1, 2021');
   expect(text('HB04995F')).toContain('September 1, 2025');
   for(const sub of ['(f-2)','(g-2)'])expect(text('HB04995F')).toContain(sub);
+});
+
+it('matches every table notice route to both carry citations',()=>{
+  const table=readFileSync('docs/texas-licensed-trespass.md','utf8').split('\n')
+    .filter(line=>/^\| (?:§30\.06|Same)/.test(line)).map(line=>line.split('|').map(cell=>cell.trim()));
+  expect(table.map(c=>c[3])).toEqual(['oral','document','sign','remain']);
+  expect(table[0][1]).toBe('§30.06(a) concealed or §30.07(a) open');
+  for(const row of rows){
+    const [,section,mode]=row.id.match(/^tx-pc-30-(06|07)-(\w+)$/)!;
+    const cells=table.find(c=>c[3]===mode)!;
+    const notice=cells[2].match(/^\(b\), (?:\(c\)\(3\)\([AB]\), )?\(d\)/)?.[0];
+    expect(row.citation,row.id).toBe('Tex. Penal Code §30.'+section+'(a)(1)-(2), '+notice);
+  }
 });

@@ -849512,7 +849512,7 @@
           "effectiveDateStart": "September 1, 2023",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(a)-(a-4), (b), (c)(3), (c)(4), (d)-(f), (h)-(i)",
+          "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
           "metadata": {
             "chargeId": "tx-pc-30-06-oral",
             "catalogLabel": "Handgun trespass by license holder: concealed carry, oral notice",
@@ -850444,7 +850444,7 @@
           "effectiveDateStart": "September 1, 2023",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(a)-(a-4), (b), (c)(3), (c)(4), (d)-(f), (h)-(i)",
+          "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
           "metadata": {
             "chargeId": "tx-pc-30-06-document",
             "catalogLabel": "Handgun trespass by license holder: concealed carry, card or document notice",
@@ -851376,7 +851376,7 @@
           "effectiveDateStart": "September 1, 2023",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(a)-(a-4), (b), (c)(3), (c)(4), (d)-(f), (h)-(i)",
+          "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
           "metadata": {
             "chargeId": "tx-pc-30-06-sign",
             "catalogLabel": "Handgun trespass by license holder: concealed carry, posted sign",
@@ -852308,7 +852308,7 @@
           "effectiveDateStart": "September 1, 2023",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(a)-(a-4), (b), (c)(3), (c)(4), (d)-(f), (h)-(i)",
+          "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
           "metadata": {
             "chargeId": "tx-pc-30-06-remain",
             "catalogLabel": "Handgun trespass by license holder: concealed carry, personal oral notice after entry and failure to leave",
@@ -853560,7 +853560,7 @@
           "effectiveDateStart": "September 1, 2023",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(a)-(a-4), (b), (c)(3), (c)(4), (d)-(f), (h)-(i)",
+          "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
           "metadata": {
             "chargeId": "tx-pc-30-07-oral",
             "catalogLabel": "Handgun trespass by license holder: open carry, oral notice",
@@ -854492,7 +854492,7 @@
           "effectiveDateStart": "September 1, 2023",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(a)-(a-4), (b), (c)(3), (c)(4), (d)-(f), (h)-(i)",
+          "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
           "metadata": {
             "chargeId": "tx-pc-30-07-document",
             "catalogLabel": "Handgun trespass by license holder: open carry, card or document notice",
@@ -855424,7 +855424,7 @@
           "effectiveDateStart": "September 1, 2023",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(a)-(a-4), (b), (c)(3), (c)(4), (d)-(f), (h)-(i)",
+          "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
           "metadata": {
             "chargeId": "tx-pc-30-07-sign",
             "catalogLabel": "Handgun trespass by license holder: open carry, posted sign",
@@ -856356,7 +856356,7 @@
           "effectiveDateStart": "September 1, 2023",
           "effectiveDateEnd": null,
           "supportRole": "grading",
-          "subdivision": "(a)-(a-4), (b), (c)(3), (c)(4), (d)-(f), (h)-(i)",
+          "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
           "metadata": {
             "chargeId": "tx-pc-30-07-remain",
             "catalogLabel": "Handgun trespass by license holder: open carry, personal oral notice after entry and failure to leave",
