@@ -1,3 +1,4 @@
+import { browserDeadline } from './utils/private-session-store';
 import { SessionClear } from './utils/session-clear';
 import { BatchAccess } from './utils/batch-access';
 import { protectPrivateResponses } from './utils/private-responses';
@@ -106,6 +107,7 @@ export async function registerRoutes(
     throw new Error('Production requires session coordination');
   }
   protectPrivateResponses(app);
+  if (coordinator) app.use(SessionClear.markStart);
   const publicBatches = new BatchAccess(PRIVATE_RECORD_TTL_MS, cancelSummaryBatch);
   const attorneyBatches = new BatchAccess(60 * 60 * 1000, cancelSummaryBatch);
   const buildSourceCoverageReport =
@@ -1875,7 +1877,7 @@ export async function registerRoutes(
     }
   });
 
-  // Register after rate limiting and before asynchronous intake checks. Clearing invalidates just this
+  // Register after intake guards. Clearing invalidates just this
   // browser's pending requests, including retries with no case ID yet.
   const pendingGuidance = new Map<string, Set<Response>>();
   const providerRequests = new WeakMap<Response, AbortController>();
@@ -1899,8 +1901,8 @@ export async function registerRoutes(
     res.locals.guidanceCaseId = caseId;
     if (coordinator) {
       try {
-        const ticket = await coordinator.register(owner, caseId, removeCase.bind(null, owner, caseId));
-        if (!ticket) return unconfirmed(res);
+        const ticket = await coordinator.register(owner, caseId, removeCase.bind(null, owner, caseId), false, res.locals.sessionOperationStarted);
+        if (!ticket) return retryGuidance(res);
         if (guidanceWasCleared(req, res)) {
           await coordinator.discard(ticket);
           return endExpiredGuidance(res);
@@ -1911,7 +1913,7 @@ export async function registerRoutes(
         });
         res.locals.clearTicket = ticket;
       } catch {
-        return unconfirmed(res);
+        return retryGuidance(res);
       }
     }
     next();
@@ -1919,6 +1921,15 @@ export async function registerRoutes(
 
   function guidanceWasCleared(req: Request, res: Response) {
     return res.destroyed || (!!req.sessionID && !pendingGuidance.get(req.sessionID)?.has(res));
+  }
+
+  function retryGuidance(res: Response) {
+    if (res.destroyed || res.writableEnded) return;
+    if (res.headersSent) {
+      res.end('data: {"type":"error","code":"SESSION_UNAVAILABLE"}\n\n');
+    } else {
+      res.status(503).json({ success: false, code: 'SESSION_UNAVAILABLE' });
+    }
   }
 
   function endExpiredGuidance(res: Response) {
@@ -1972,13 +1983,14 @@ export async function registerRoutes(
   app.post("/api/legal-guidance",
     // 10 KB matches the shared Claude prompt-smuggling boundary.
     aiBodySizeLimit(TEN_KB),
-    aiRateLimiter, trackGuidance, requireServiceBudget('claude-guidance'), aiDailyLimiter, requireCaptcha, async (req, res) => {
+    aiRateLimiter, requireServiceBudget('claude-guidance'), aiDailyLimiter, requireCaptcha, trackGuidance, async (req, res) => {
     const sessionId: string = res.locals.guidanceCaseId;
     try {
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
           success: false,
@@ -2011,10 +2023,12 @@ export async function registerRoutes(
       // contain PII (names, addresses, witnesses) that must not persist even in
       // session memory after guidance generation is complete.
       const { incidentDescription: _dropped, ...storableData } = validatedData;
-      if (coordinator && !await coordinator.active(res.locals.clearTicket)) return endExpiredGuidance(res);
+      if (coordinator && !await coordinator.active(res.locals.clearTicket).catch(() => false)) return retryGuidance(res);
       if (discardLateGuidance(req, res, sessionId)) return;
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       const legalCase = await storage.createLegalCase({
         ...storableData,
+        expiresAt: new Date(browserDeadline(req.sessionID)),
         charges: resolvedChargeInput.ids,
         guidance,
       });
@@ -2024,6 +2038,10 @@ export async function registerRoutes(
         if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) {
+        await removeCase(req.sessionID, sessionId, 'unavailable');
+        return retryGuidance(res);
+      }
       startOptionalSourceEnrichment(
         legalCase.guidance as any,
         {
@@ -2055,7 +2073,7 @@ export async function registerRoutes(
   app.post("/api/legal-guidance/stream",
     // 10 KB matches the non-streaming intake route because both build the same prompt.
     aiBodySizeLimit(TEN_KB),
-    aiRateLimiter, trackGuidance, requireServiceBudget('claude-guidance'), aiDailyLimiter, requireCaptcha, async (req, res) => {
+    aiRateLimiter, requireServiceBudget('claude-guidance'), aiDailyLimiter, requireCaptcha, trackGuidance, async (req, res) => {
     // Set SSE headers before writing anything
     res.setHeader('Content-Type', 'text/event-stream');
     res.setHeader('Cache-Control', 'no-store');
@@ -2065,6 +2083,7 @@ export async function registerRoutes(
 
     const sendEvent = (data: object) => {
       if (guidanceWasCleared(req, res)) return;
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       res.write(`data: ${JSON.stringify(data)}\n\n`);
     };
 
@@ -2074,6 +2093,7 @@ export async function registerRoutes(
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         sendEvent({
           type: 'error',
@@ -2154,10 +2174,12 @@ export async function registerRoutes(
 
       // C-1: Strip incidentDescription before storing (same fix as non-stream route)
       const { incidentDescription: _droppedStream, ...storableStreamData } = validatedData;
-      if (coordinator && !await coordinator.active(res.locals.clearTicket)) return endExpiredGuidance(res);
+      if (coordinator && !await coordinator.active(res.locals.clearTicket).catch(() => false)) return retryGuidance(res);
       if (discardLateGuidance(req, res, sessionId)) return;
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       const legalCase = await storage.createLegalCase({
         ...storableStreamData,
+        expiresAt: new Date(browserDeadline(req.sessionID)),
         charges: resolvedChargeInput.ids,
         guidance,
       });
@@ -2168,6 +2190,10 @@ export async function registerRoutes(
         if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) {
+        await removeCase(req.sessionID, sessionId, 'unavailable');
+        return retryGuidance(res);
+      }
       startOptionalSourceEnrichment(
         legalCase.guidance as any,
         {
@@ -2204,6 +2230,7 @@ export async function registerRoutes(
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
           success: false,
@@ -2260,10 +2287,12 @@ export async function registerRoutes(
       }, guidanceCaseData(caseDataWithFlags));
 
       const { incidentDescription: _droppedRules, ...storableRulesData } = validatedData;
-      if (coordinator && !await coordinator.active(res.locals.clearTicket)) return endExpiredGuidance(res);
+      if (coordinator && !await coordinator.active(res.locals.clearTicket).catch(() => false)) return retryGuidance(res);
       if (discardLateGuidance(req, res, sessionId)) return;
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       const legalCase = await storage.createLegalCase({
         ...storableRulesData,
+        expiresAt: new Date(browserDeadline(req.sessionID)),
         guidance,
       });
       if (req.sessionID) {
@@ -2271,6 +2300,10 @@ export async function registerRoutes(
         if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
+      if (coordinator && !coordinator.usable(res.locals.clearTicket)) {
+        await removeCase(req.sessionID, sessionId, 'unavailable');
+        return retryGuidance(res);
+      }
       startOptionalSourceEnrichment(
         legalCase.guidance as any,
         {
@@ -2297,15 +2330,14 @@ export async function registerRoutes(
 
   // Get Legal Guidance by Session
   // Ownership check: compare the requesting session against the one recorded at creation.
-  // Returns 403 (not 404) on mismatch to avoid confirming session existence.
+  // Known ownership mismatches return 403. Missing cases return 404.
   //
   // Restart drops both the record and its local ownership binding.
   app.get("/api/legal-guidance/:sessionId", searchRateLimiter, async (req, res) => {
     try {
       const { sessionId } = req.params;
 
-      // If express-session middleware is absent, req.sessionID is undefined and
-      // the check is skipped entirely (fail-safe fallback to UUID-as-token security).
+      // Production requires a matching signed browser, local case binding and live ticket.
       const recordedOwner = guidanceSessionOwners.get(sessionId);
       if (recordedOwner && req.sessionID && req.sessionID !== recordedOwner) {
         opsLog('security', 'Guidance session ownership mismatch');
@@ -2319,6 +2351,7 @@ export async function registerRoutes(
         }
       }
       const legalCase = await storage.getLegalCase(sessionId);
+      if (coordinator && !coordinator.usable(caseTickets.get(sessionId) ?? '')) return unconfirmed(res);
 
       if (!legalCase) {
         return res.status(404).json({ success: false, error: "Session not found or expired" });
@@ -2345,8 +2378,8 @@ export async function registerRoutes(
   // Feedback or consent can land on a different worker from the parent case.
   async function registerAssociated(req: Request, id: string) {
     if (!coordinator) return true;
-    const ticket = await coordinator.register(req.sessionID, id, storage.deleteSessionData.bind(storage, id), true);
-    return !!ticket && coordinator.active(ticket);
+    const ticket = await coordinator.register(req.sessionID, id, storage.deleteSessionData.bind(storage, id), true, req.res?.locals.sessionOperationStarted);
+    return !!ticket && await coordinator.active(ticket) && coordinator.usable(ticket);
   }
 
   app.post("/api/case-feedback", writeRateLimiter, async (req, res) => {
@@ -2488,13 +2521,14 @@ export async function registerRoutes(
   // Session Data Cleanup - Delete all data for a session (privacy feature)
   // A ticket always purges exactly its original operation, even if a new
   // request has started in the same browser while a remote clear was waiting.
-  async function removeCase(owner: string, sessionId: string) {
+  async function removeCase(owner: string, sessionId: string, reason: 'unavailable' | 'clear' = 'clear') {
     const pending = pendingGuidance.get(owner);
     if (pending) for (const response of pending) {
       if (response.locals.guidanceCaseId !== sessionId) continue;
       pending.delete(response);
       providerRequests.get(response)?.abort();
-      if (response.locals.guidanceStarted) endExpiredGuidance(response);
+      if (reason === 'unavailable') retryGuidance(response);
+      else if (response.locals.guidanceStarted) endExpiredGuidance(response);
     }
     await storage.deleteSessionData(sessionId);
     clearSessionCache(sessionId);
@@ -3544,7 +3578,7 @@ export async function registerRoutes(
       const ticket = await coordinator.register(req.sessionID, undefined, async () => {
         publicBatches.revoke(key);
         if (state.binding) batchTickets.delete(state.binding);
-      });
+      }, false, res.locals.sessionOperationStarted);
       if (!ticket) return unconfirmed(res);
       const retire = () => {
         if (res.writableFinished && state.binding) return;
@@ -3614,12 +3648,17 @@ export async function registerRoutes(
         const { ticket, key, state } = res.locals.batch ?? { key: owner };
         if (coordinator && (!ticket || !await coordinator.active(ticket))) return unconfirmed(res);
         if (res.destroyed) return;
+        if (coordinator && !coordinator.usable(ticket)) return unconfirmed(res);
         const result = await publicBatches.submit(
           key, () => createSummaryBatch(documents),
         );
         (req as any).files = null;
 
         if (res.destroyed) return;
+        if (coordinator && !coordinator.usable(ticket)) {
+          publicBatches.revoke(key);
+          return unconfirmed(res);
+        }
         if (!result) return res.status(403).json({ success: false, error: 'Session unavailable.' });
         if (ticket) {
           state.binding = owner + '/' + result.batchId;
@@ -3661,7 +3700,7 @@ export async function registerRoutes(
         const { key, ticket } = binding ?? { key: req.sessionID };
         const status = coordinator && (!ticket || !await coordinator.active(ticket)) ? null
           : await publicBatches.poll(key, batchId, getSummaryBatchStatus);
-        if (!status || (coordinator && ticket && !await coordinator.active(ticket))) return res.status(404).json({ success: false, error: 'Batch unavailable.' });
+        if (!status || (coordinator && ticket && (!await coordinator.active(ticket) || !coordinator.usable(ticket)))) return res.status(404).json({ success: false, error: 'Batch unavailable.' });
         res.json({ success: true, ...status });
       } catch (error) {
         errLog('[BatchSummary] Status error:', error);

@@ -3112,7 +3112,7 @@ export default {
       "successTitle": "会话已清除",
       "successMessage": "已清除此浏览器会话中的案件指引。",
       "errorTitle": "错误",
-      "errorMessage": "无法确认服务器是否已删除数据。请重试。"
+      "errorMessage": "已清除此标签页中保存的回答。无法确认服务器是否已删除数据。请重试。"
     },
     "sessionExpired": {
       "answersCleared": "本次会话已结束。此标签页中保存的回答已清除。",

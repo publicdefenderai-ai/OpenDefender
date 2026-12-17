@@ -7,10 +7,16 @@ import { SessionClear } from '../../server/utils/session-clear';
 import { storage } from '../../server/storage';
 
 const app = express();
+app.use(SessionClear.markStart);
+app.use((req, _res, next) => {
+  if (req.get('X-Test-Slow-Body')) process.send!('headers received');
+  next();
+});
 app.use(express.json());
 app.use(browserSession('synthetic-worker-test-secret', false));
 const coordinator = new SessionClear(pool, 'synthetic-worker-test-secret', 1800);
 const server = await registerRoutes(app, { sessionClear: coordinator });
+coordinator.installShutdown(server);
 server.listen(0, '127.0.0.1', () => process.send!(server.address()));
 process.on('message', async ({ read, pause, drain, related }) => {
   // Simulate a stalled poller without performing graceful shutdown.

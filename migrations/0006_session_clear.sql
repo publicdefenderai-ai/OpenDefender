@@ -1,6 +1,12 @@
 -- Apply explicitly before enabling the release on every instance.
 -- Opaque coordination tokens only. No content, raw identifiers or provider IDs.
--- A lapsed worker ID cannot renew. Its old tickets stay fenced on resume.
+-- Opaque cutoffs prevent stale registrations across workers.
+CREATE TABLE IF NOT EXISTS public.session_clear_barriers (
+  owner_tag text PRIMARY KEY,
+  cleared_at timestamptz NOT NULL,
+  expires_at timestamptz NOT NULL
+);
+CREATE INDEX IF NOT EXISTS session_clear_barrier_expiry ON public.session_clear_barriers (expires_at);
 CREATE TABLE IF NOT EXISTS public.session_clear_workers (
   worker uuid PRIMARY KEY,
   lease_until timestamptz NOT NULL

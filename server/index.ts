@@ -71,6 +71,7 @@ app.use(helmet({
 protectPrivateResponses(app);
 
 // SECURITY: Explicit request size limits to prevent DoS attacks
+app.use(SessionClear.markStart);
 app.use(express.json({ limit: '1mb' }));
 app.use(express.urlencoded({ extended: false, limit: '1mb' }));
 
@@ -162,6 +163,7 @@ app.use(requestLogger(log));
     ? new SessionClear((await import('./db')).pool, sessionSecret)
     : undefined;
   const server = await registerRoutes(app, { sessionClear });
+  if (sessionClear) sessionClear.installShutdown(server);
 
   app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {
     const status = err.status || err.statusCode || 500;

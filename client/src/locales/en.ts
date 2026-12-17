@@ -3110,7 +3110,7 @@ export default {
       "successTitle": "Session Cleared",
       "successMessage": "Case guidance for this browser session has been cleared.",
       "errorTitle": "Error",
-      "errorMessage": "Server deletion could not be confirmed. Please try again."
+      "errorMessage": "Saved answers were cleared from this tab. Server deletion could not be confirmed. Please try again."
     },
     "sessionExpired": {
       "answersCleared": "This session ended. Saved answers were cleared from this tab.",

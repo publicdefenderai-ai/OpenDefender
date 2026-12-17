@@ -16,6 +16,12 @@ export function createPrivateSessionStore() {
   });
 }
 
+// Called only with the session ID produced or verified by express-session.
+export function browserDeadline(owner: string, now = Date.now()) {
+  const deadline = /^od1-(\d{13})-[a-f0-9]{48}$/.exec(owner);
+  return Math.min(now + PRIVATE_RECORD_TTL_MS, deadline ? Number(deadline[1]) : Infinity);
+}
+
 // express-session verifies the cookie signature before store.get. Only the
 // opaque browser ID and its fixed deadline travel across processes. Never
 // restore privileges or application data on a store miss.
@@ -44,7 +50,8 @@ export function browserSession(secret: string, secure: boolean) {
     name: 'od.sid', secret, store, resave: false, saveUninitialized: true,
     genid(req) {
       if (req.res) req.res.locals.newBrowserSession = true;
-      return 'od1-' + (Date.now() + PRIVATE_RECORD_TTL_MS) + '-' + randomBytes(24).toString('hex');
+      const deadline = Date.now() + PRIVATE_RECORD_TTL_MS;
+      return 'od1-' + deadline + '-' + randomBytes(24).toString('hex');
     },
     cookie: options,
   });

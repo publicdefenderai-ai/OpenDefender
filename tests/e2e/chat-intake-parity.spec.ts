@@ -375,6 +375,23 @@ test('a successful retry retires its deadline before the next intake', async ({ 
 });
 
 for (const mode of ['rules', 'stream', 'stream-http'] as const) {
+  test('coordination outages keep recovery on ' + mode, async ({ page }) => {
+    await openTimedOutRecovery(page);
+    const rules = mode === 'rules';
+    const url = '**/api/legal-guidance/' + (rules ? 'rules' : 'stream');
+    await page.route(url, route => mode === 'stream'
+      ? route.fulfill({ contentType: 'text/event-stream',
+          body: 'data: {"type":"chunk","text":"synthetic"}\n\ndata: {"type":"error","code":"SESSION_UNAVAILABLE"}\n\n' })
+      : route.fulfill({ status: 503, json: { success: false, code: 'SESSION_UNAVAILABLE' } }));
+    const response = page.waitForResponse(url);
+    await page.getByTestId(rules ? 'button-use-rules-guidance' : 'button-retry-ai-guidance').click();
+    await response;
+    await expect(page.getByTestId('button-review-guidance-answers')).toBeVisible();
+    expect(await page.evaluate(key => sessionStorage.getItem(key), recoveryKey)).not.toBeNull();
+    await page.reload();
+    await expect(page.getByTestId('button-review-guidance-answers')).toBeVisible();
+  });
+
   test('another tab ending the session clears recovery on ' + mode, async ({ page }) => {
     await openTimedOutRecovery(page);
     const rules = mode === 'rules';

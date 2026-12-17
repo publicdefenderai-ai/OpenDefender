@@ -3112,7 +3112,7 @@ export default {
       "successTitle": "Sesión Borrada",
       "successMessage": "Se borró la orientación sobre casos de esta sesión del navegador.",
       "errorTitle": "Error",
-      "errorMessage": "No se pudo confirmar el borrado en el servidor. Vuelva a intentarlo."
+      "errorMessage": "Se borraron las respuestas guardadas en esta pestaña. No se pudo confirmar el borrado en el servidor. Vuelva a intentarlo."
     },
     "sessionExpired": {
       "answersCleared": "Esta sesión terminó. Se borraron las respuestas guardadas en esta pestaña.",
