@@ -121,11 +121,14 @@ it('matches seven conditions independently to each of the three conduct subdivis
     if(home){
       expect(r.conduct).toContain('at least $1,000 but under $300,000');
       expect(r.conduct).toContain('shown at trial');
-      expect(r.conduct).toContain('damaged or destroyed must be a habitation');
+      expect(r.conduct).toMatch(/^This grade requires damage to or destruction of a habitation during criminal trespass/);
+      expect(r.conduct).toContain('That range alone does not establish the $1,000 minimum for this grade.');
+      if(verb!=='damage')expect(r.conduct).toContain((verb==='mark'?'Markings':'Tampering')+' alone do not establish that damage or destruction.');
       expect(r.conduct).toContain(slug.endsWith('1')?'notice that entry was forbidden':'notice to depart and failing to do so');
       expect(r.references.find(v=>v.section==='30.05')?.subdivision?.split(',')[0]).toBe('(a)('+slug.at(-1)+')');
       expect(r.citation).toContain('§30.05(a)('+slug.at(-1)+')');
     }else if(animal){
+      expect(r.conduct).toMatch(/^This grade requires that the person caused the death/);
       expect(r.conduct).toContain('at least one head of cattle or bison or at least one horse');
       expect(r.conduct).toContain(verb==='mark'?'names (a)(1) and (a)(2) only':'regular agricultural labor');
     }else{
