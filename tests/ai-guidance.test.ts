@@ -743,21 +743,60 @@ import { getChargeById } from '../shared/criminal-charges';
 
 describe('Selected locations, stages and audit charges', () => {
   const az = { ...BASE_CASE, jurisdiction:'AZ', charges:['az-aggravated-assault'] };
-  it.each(['Phoenix, AZ','Maricopa County','Phoenix','Tucson','', 'Maricopa, AZ'])('scopes the local contact to %s', arrestLocation => {
+  it.each(['Phoenix, AZ','Maricopa County','Phoenix','Tucson','', 'Maricopa, AZ'])('does not infer an office from an uncollected location %s', arrestLocation => {
     const contact = { type:'defender', description:'Maricopa County Public Defender', contact:'Phoenix' };
     const plan = scopeGuidanceToSelectedCharges({resources:[contact],overview:'第一句。第二句。'}, {...az,arrestLocation});
-    expect(plan.resources).toEqual(['Phoenix, AZ','Maricopa County','Phoenix'].includes(arrestLocation) ? [contact] : []);
+    expect(plan.resources).toEqual([]);
     expect(plan.overview).toBe('第一句。第二句。');
+  });
+  it.each([
+    ['yes', 'es', '10 días', '10 días', 'Referencias legales'],
+    ['no', 'zh', '20天', '30天', '法律引用'],
+    ['bail', 'en', '20 days', '30 days', 'Statute Citations'],
+    ['recognizance', 'en', '20 days', '30 days', 'Statute Citations'],
+  ])('uses chat custody %s for both rules and model output', async (custodyStatus, language, preliminary, filing, area) => {
+    const answers = {...az, caseStage:'arrest', custodyStatus, language};
+    mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
+      deadlines:[],
+      uncertainties:[{area:'  STATUTE CITATIONS ',note:'Model wording'}, {area, note:'Another wording'}],
+      resources:[{type:'Legal assistance', description:'Court contact', contact:'Maricopa County', website:'https://wrong.invalid'}],
+    }));
+    for (const result of [generateEnhancedGuidance(answers), await generateClaudeGuidance(answers, 'chat-'+custodyStatus)]) {
+      expect(result.deadlines.at(-2)?.timeframe).toContain(preliminary);
+      expect(result.deadlines.at(-1)?.timeframe).toContain(filing);
+      expect(result.uncertainties?.filter(item => item.area === area)).toHaveLength(1);
+      expect(result.resources[0].website).toContain('search.211arizona.org/');
+      expect(JSON.stringify(result)).not.toMatch(/Maricopa|wrong.invalid|Model wording|Another wording/);
+    }
   });
   it.each(['trial','sentencing','appeal'])('avoids earlier steps at %s in both paths',async caseStage=>{
     const answers = {...az,caseStage};
     mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
-      deadlines:[{event:'Disclosure',timeframe:'before trial',description:'Discovery',priority:'normal'}]}));
+      deadlines:['Disclosure', 'Pre-Trial Motions Deadline', 'Grand jury', 'Indictment', 'Plea offer', 'Motion deadline',
+        'Conferencia previa al juicio', 'Gran jurado', '认罪协商', '审前动议', 'Court date']
+        .map(event => ({event, timeframe:'See notice', description:event === 'Court date' ? 'Pre-trial deadline' : 'See order', priority:'normal'}))}));
     for(const result of [generateEnhancedGuidance(answers),await generateClaudeGuidance(answers,'later-'+caseStage)]){
       expect(result.timeline?.map(item=>item.stage.toLowerCase())).toEqual([caseStage]);
       expect(result.deadlines).toEqual([]);
       expect(result.uncertainties?.some(item=>item.area==='Statute Citations')).toBe(true);
     }
+  });
+  it.each([['es', 'La puesta en libertad', 'Divulgación de pruebas'], ['zh', '获释', '证据披露']])(
+    'localizes release facts and subsequent disclosure for %s', (language, release, disclosure) => {
+      const answers = {...az, language, custodyStatus:'no'};
+      const early = generateEnhancedGuidance({...answers,caseStage:'arrest'});
+      expect(early.overview).toContain(release);
+      expect(early.mockQA[0].question).toMatch(/condiciones de libertad|释放条件/);
+      const pretrial = generateEnhancedGuidance({...answers,caseStage:'pretrial'});
+      expect(pretrial.timeline[0].stage).toBe(disclosure);
+      expect(pretrial.deadlines[0].event).toBe(disclosure);
+    });
+  it('keeps independent and post-trial deadlines at a later stage', async () => {
+    const events = ['Probation reporting', 'Motion for new trial', 'Notice of appeal'];
+    mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
+      deadlines:events.map(event => ({event,timeframe:'See order',description:'See notice',priority:'normal'}))}));
+    const result = await generateClaudeGuidance({...az,caseStage:'sentencing'},'later-keep');
+    expect(result.deadlines.map(d => d.event)).toEqual(events);
   });
   it.each(EQUITY_TEST_SCENARIOS)('resolves both prompts for $id', async pair=>{
     const id=pair.scenarioA.caseDetails.charges[0];

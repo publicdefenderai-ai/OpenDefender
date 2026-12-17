@@ -1933,6 +1933,13 @@ export async function registerRoutes(
     return true;
   }
 
+  // Language is a delivery preference, never a free-text prompt or a stored case field.
+  function guidanceLanguage(value: unknown): 'en' | 'es' | 'zh' {
+    if (typeof value !== 'string') return 'en';
+    const language = /^(es|zh)(?:[-_][a-z0-9]{2,8})*$/i.exec(value)?.[1].toLowerCase();
+    return language === 'es' || language === 'zh' ? language : 'en';
+  }
+
   // Each submission creates a fresh case, including retries. The browser's
   // session owns the result but cannot select the case or cache identity.
   function parseNewGuidanceCase(body: Request['body'], sessionId: string) {
@@ -1973,6 +1980,7 @@ export async function registerRoutes(
       const guidanceInput = {
         ...validatedData,
         charges: resolvedChargeInput.ids,
+        language: guidanceLanguage(req.body.language),
         caseStage: validatedData.caseStage.trim() || 'unsure',
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
@@ -2010,6 +2018,7 @@ export async function registerRoutes(
           jurisdiction: guidanceInput.jurisdiction,
           charges: guidanceInput.charges,
           caseStage: guidanceInput.caseStage,
+          custodyStatus: guidanceInput.custodyStatus ?? undefined,
         },
         Date.now(),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
@@ -2070,6 +2079,7 @@ export async function registerRoutes(
       const caseDataWithFlags = {
         ...validatedData,
         charges: resolvedChargeInput.ids,
+        language: guidanceLanguage(req.body.language),
         caseStage: validatedData.caseStage.trim() || 'unsure',
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
@@ -2122,6 +2132,7 @@ export async function registerRoutes(
             jurisdiction: caseDataWithFlags.jurisdiction,
             charges: caseDataWithFlags.charges,
             caseStage: caseDataWithFlags.caseStage,
+            custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
           }, { includeExternalSources: false });
         } catch {
           opsLog('guidance', 'Stream core validation failed before response');
@@ -2154,6 +2165,7 @@ export async function registerRoutes(
           jurisdiction: caseDataWithFlags.jurisdiction,
           charges: caseDataWithFlags.charges,
           caseStage: caseDataWithFlags.caseStage,
+          custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
         },
         Date.now(),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
@@ -2200,6 +2212,7 @@ export async function registerRoutes(
       const caseDataWithFlags = {
         ...validatedData,
         charges: resolvedChargeInput.ids,
+        language: guidanceLanguage(req.body.language),
         caseStage: validatedData.caseStage.trim() || 'unsure',
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
@@ -2227,6 +2240,7 @@ export async function registerRoutes(
           jurisdiction: caseDataWithFlags.jurisdiction,
           charges: caseDataWithFlags.charges,
           caseStage: caseDataWithFlags.caseStage,
+          custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
         },
         { includeExternalSources: false },
       );
@@ -2256,6 +2270,7 @@ export async function registerRoutes(
           jurisdiction: caseDataWithFlags.jurisdiction,
           charges: caseDataWithFlags.charges,
           caseStage: caseDataWithFlags.caseStage,
+          custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
         },
         Date.now(),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
@@ -4003,6 +4018,7 @@ async function generateLegalGuidance(caseData: any, signal?: AbortSignal) {
       jurisdiction: caseData.jurisdiction,
       charges: caseData.charges,
       caseStage: caseData.caseStage,
+      custodyStatus: caseData.custodyStatus ?? undefined,
     }, { includeExternalSources: false });
     
     validation = {

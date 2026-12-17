@@ -23,6 +23,7 @@ import { JURISDICTION_DEADLINE_RULES } from '@shared/jurisdiction-procedure-rule
  * Fails silently if the API key is not configured.
  */
 
+import { arizonaCustody } from './arizona-guidance';
 import { storage } from '../storage';
 import { classifyChargesForGuidance, getChargeById } from '@shared/criminal-charges';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
@@ -100,7 +101,7 @@ interface GuidanceToValidate {
   timeline?: Array<{ stage: string; description: string; timeframe: string; completed: boolean }>;
 }
 
-interface CaseContext {
+export interface CaseContext {
   jurisdiction: string;
   charges: string | string[];
   caseStage?: string;
@@ -268,17 +269,8 @@ function checkArizonaFiling(guidance: GuidanceToValidate, context: CaseContext):
   const rules = JURISDICTION_DEADLINE_RULES.AZ;
   const issues: ValidationIssue[] = [];
   for (const deadline of guidance.deadlines ?? []) {
-    if (/arraignment/i.test(deadline.event) && typeof deadline.timeframe === 'string') {
-      const timeframeLower = deadline.timeframe.toLowerCase();
-      const released = ['released','ownRecognizance','recognizance','bail','out_on_bail','on_bail','released_on_bail','or_release'].includes(custodyStatus ?? '');
-      const expected = rules.releasedArraignmentHours
-        ? custodyStatus === 'detained' ? [rules.arraignmentHours] : released ? [rules.releasedArraignmentHours]
-          : [rules.arraignmentHours, rules.releasedArraignmentHours]
-        : [rules.arraignmentHours];
-      const mentionedHours = extractHoursFromTimeframe(timeframeLower);
-
-      const wrongTrigger = /\b(?:arrest|booking)\b/.test(timeframeLower);
-      if (wrongTrigger || (mentionedHours !== null && expected.every(hours => Math.abs(mentionedHours - hours) > 0))) {
+    if (/arraignment|lectura de cargos|提审/iu.test(deadline.event) && typeof deadline.timeframe === 'string') {
+      if (rules.releasedArraignmentHours && invalidArizonaArraignment(deadline.timeframe.toLowerCase(), custodyStatus, rules.arraignmentHours, rules.releasedArraignmentHours)) {
         issues.push({
           type: 'timeline_issue',
           severity: 'warning',
@@ -295,14 +287,25 @@ function checkArizonaFiling(guidance: GuidanceToValidate, context: CaseContext):
   return issues;
 }
 
-function extractHoursFromTimeframe(timeframe: string): number | null {
-  const hoursMatch = timeframe.match(/(\d+)\s*hours?/i);
-  if (hoursMatch) return parseInt(hoursMatch[1]);
-
-  const daysMatch = timeframe.match(/(\d+)\s*days?/i);
-  if (daysMatch) return parseInt(daysMatch[1]) * 24;
-
-  return null;
+// Rule 14.2(a): the filing starts the clock. A correct statement may show
+// both alternatives. Check each explicitly labelled interval against its
+// own condition, and an unqualified interval against the supplied answer.
+function invalidArizonaArraignment(text: string, status: string | undefined, held: number, out: number) {
+  const trigger = text.replace(/\b(?:not|never)\s+(?:(?:measured|counted)\s+)?(?:from|after|of)\s+(?:the\s+)?(?:arrest|booking)\b|no (?:desde|después de) (?:el )?arresto|并非从逮捕|不是从逮捕/gu, '');
+  if (/\b(?:from|after|of|following|upon|since)\s+(?:(?:the|your)\s+)?(?:arrest|booking)\b|\b(?:arrest|booking)\s+(?:starts|triggers)|(?:desde|después de) (?:el )?arresto|逮捕后|从逮捕/u.test(trigger)) return true;
+  const custody = arizonaCustody(status);
+  const clauses = text.split(/\b(?:or|and|o|y)\b|[;,，；或]/u);
+  for (const clause of clauses) {
+    const released = /\b(?:released|out of custody|not in custody|on bail|en libertad)\b|获释|未被羁押/u.test(clause);
+    const detained = !released && /\b(?:detained|held|in custody|bajo custodia)\b|被羁押/u.test(clause);
+    const expected = released ? out : detained ? held :
+      custody === 'released' ? out : custody === 'detained' ? held : undefined;
+    for (const [, amount, unit] of clause.matchAll(/(\d+)\s*(days?|días?|天|hours?|horas?|小时)/gu)) {
+      const hours = Number(amount) * (/^(?:day|día|天)/u.test(unit) ? 24 : 1);
+      if (expected === undefined ? hours !== held && hours !== out : hours !== expected) return true;
+    }
+  }
+  return false;
 }
 
 function checkNarrative(guidance: GuidanceToValidate): ValidationIssue[] {
