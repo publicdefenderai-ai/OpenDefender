@@ -414,16 +414,22 @@ async function validateCharges(
 // Rule 14.2(a): the filing starts the clock. A correct statement may show
 // both alternatives. Check each explicitly labelled interval against its
 // own condition, and an unqualified interval against the supplied answer.
-function invalidArizonaArraignment(text: string, status: string | undefined, held: number, out: number) {
-  const trigger = text.replace(/\b(?:not|never)\s+(?:(?:measured|counted)\s+)?(?:from|after|of)\s+(?:the\s+)?(?:arrest|booking)\b|no (?:desde|después de) (?:el )?arresto|并非从逮捕|不是从逮捕/gu, '');
-  if (/\b(?:from|after|of|following|upon|since)\s+(?:(?:the|your)\s+)?(?:arrest|booking)\b|\b(?:arrest|booking)\s+(?:starts|triggers)|(?:desde|después de) (?:el )?arresto|逮捕后|从逮捕/u.test(trigger)) return true;
+export function invalidArizonaArraignment(text: string, status: string | undefined, held: number, out: number) {
+  const trigger = text.toLowerCase().replace(/\b(?:not|never)\s+(?:(?:measured|counted)\s+)?(?:from|after|of)\s+(?:(?:the|your)\s+)?(?:arrest|booking)\b|no (?:desde|después de|del) (?:el )?arresto|(?:并非|不是)(?:从)?(?:逮捕|被捕)后?/gu, '');
+  if (/\b(?:from|after|of|following|upon|since)\s+(?:(?:the|your|you were|being)\s+)?(?:arrest(?:ed)?|booking)\b|\b(?:arrest|booking)\s+(?:starts|triggers)|(?:desde|después de|del) (?:el )?arresto|(?:逮捕|被捕)后|从逮捕/u.test(trigger)) return true;
   const custody = arizonaCustody(status);
-  const clauses = text.split(/\b(?:or|and|o|y)\b|[;,，；或]/u);
+  // Only separate comma-delimited phrases that each have an interval.
+  // A prefix such as "if held," belongs with the duration that follows.
+  const clauses = text.toLowerCase().split(/\b(?:or|and|o|y)\b|[;；或]/u).flatMap(part => {
+    const pieces = part.split(/[,，]/);
+    const count = pieces.filter(p => /\d/.test(p)).length;
+    return count > 1 ? pieces : [part];
+  });
   for (const clause of clauses) {
-    const released = /\b(?:released|out of custody|not in custody|on bail|en libertad)\b|获释|未被羁押/u.test(clause);
+    const released = /\b(?:released|out of custody|not in custody|not held|not detained|on bail|en libertad)\b|获释|未被羁押/u.test(clause);
     const detained = !released && /\b(?:detained|held|in custody|bajo custodia)\b|被羁押/u.test(clause);
     const expected = released ? out : detained ? held :
-      custody === 'released' ? out : custody === 'detained' ? held : undefined;
+      custody === 'released' || custody === 'not in custody' ? out : custody === 'detained' ? held : undefined;
     for (const [, amount, unit] of clause.matchAll(/(\d+)\s*(days?|días?|天|hours?|horas?|小时)/gu)) {
       const hours = Number(amount) * (/^(?:day|día|天)/u.test(unit) ? 24 : 1);
       if (expected === undefined ? hours !== held && hours !== out : hours !== expected) return true;
@@ -453,7 +459,11 @@ function validateTimelines(
       const mismatch = az && rules.releasedArraignmentHours
         ? invalidArizonaArraignment(timeframeLower, custodyStatus, rules.arraignmentHours, rules.releasedArraignmentHours)
         : hours !== null && Math.abs(hours - rules.arraignmentHours) > 24;
-      if (mismatch) {
+      if (mismatch && az) {
+        // A free-text heuristic cannot reliably adjudicate alternative conditions.
+        // Never log the user's text or lower their score for this diagnostic.
+        devLog('validator', 'Arizona arraignment timing needs context');
+      } else if (mismatch) {
         issues.push({
           type: 'timeline_issue',
           severity: 'warning',

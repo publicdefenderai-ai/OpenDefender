@@ -344,7 +344,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
     // Remove fragments of a rejected assertion (e.g. county-specific contact
     // details left behind after removing an unsupported local provider).
     for (const [field, required] of Object.entries({
-      resources: ['type', 'description'], uncertainties: ['area', 'note'],
+      resources: ['type', 'description'], uncertainties: ['note'],
       immediateActions: ['action'], deadlines: ['event', 'timeframe'],
       mockQA: ['question', 'suggestedResponse', 'explanation'],
     })) {
@@ -360,8 +360,9 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
 }
 
 function isEarlierArizonaDeadline(deadline: ClaudeGuidance['deadlines'][number]) {
-  const text = [deadline.event, deadline.timeframe, deadline.description].join(' ')
+  const text = deadline.event
     .replace(/[-\u2010-\u2015]/g, ' ');
+  if (/pre\s*trial services|probation|restitution|revocation|revoke|restitución|libertad condicional|缓刑|赔偿/i.test(text)) return false;
   if (/arraign|initial appearance|preliminary hearing|disclosure|discovery|pre\s*trial|grand jury|indictment|\bpleas?\b|before trial|lectura de cargos|comparecencia inicial|audiencia preliminar|divulgación|intercambio de pruebas|antes del juicio|previ[ao] al juicio|gran jurado|acusación formal|declaración de culpabilidad|提审|首次出庭|预审|证据披露|审前|大陪审团|起诉书|认罪/i.test(text)) return true;
   const motion = /\bmotions?\b|moci[oó]n(?:es)?|动议/i;
   const laterMotion = /post\s*trial|new trial|sentenc|appeal|reconsider|nuevo juicio|apelación|重新审判|重审|量刑|上诉/i;
@@ -373,11 +374,15 @@ function applySourceFacts(data: ClaudeGuidance, answers: CaseDetails) {
   data.chargeClassifications = classifyChargesForGuidance(selectedCharges(answers).map(c => c.id));
   const reminder = citationReminder(answers.language);
   const citationAreas = ['en','es','zh'].map(lang => citationReminder(lang).area.toLowerCase());
-  data.uncertainties = [...(Array.isArray(data.uncertainties) ? data.uncertainties : []).filter(u =>
-    typeof u?.area === 'string' && !citationAreas.includes(u.area.trim().toLowerCase()) && u.note !== reminder.note), reminder];
+  const other = answers.language?.startsWith('zh') ? '其他' : answers.language?.startsWith('es') ? 'Otros' : 'Other';
+  const notes = (Array.isArray(data.uncertainties) ? data.uncertainties : [])
+    .filter(u => typeof u?.note === 'string' && u.note.trim() && u.note !== reminder.note)
+    .map(u => ({...u, area: typeof u.area === 'string' && u.area.trim() ? u.area : other}))
+    .filter(u => !citationAreas.includes(u.area.trim().toLowerCase()));
+  data.uncertainties = [...notes, reminder];
   if (normalizeJurisdictionCode(answers.jurisdiction) === 'az') {
     const directory = arizonaDefenseDirectory(answers.language);
-    data.resources = [directory, ...data.resources.filter(r => r.website !== directory.website)];
+    data.resources = [...(answers.hasAttorney === true ? [] : [directory]), ...data.resources.filter(r => r.website !== directory.website)];
   }
   const later = laterArizonaStage(answers);
   if (later) {
