@@ -1,0 +1,97 @@
+{
+  "documents": [
+    {
+      "id": "HB01396F",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/84R/billtext/html/HB01396F.htm",
+      "acquiredAt": "2026-12-16T22:23:45.074844+00:00",
+      "htmlSha256": "bd541832054e7b0c9a470b078b62aa3bfd1757c3cc8c13c26cd0bc7a3ea2417f",
+      "normalizedSha256": "bd17df496503059dea3325e571dbef0d68004a440054da21be1690a4badaca79",
+      "sections": [
+        {
+          "section": "5",
+          "start": 6328,
+          "endExclusive": 9636,
+          "sha256": "afcf9b3109d8bad1728e617f2bc498cebe063a011eb1b64ba003d440002c5d47"
+        },
+        {
+          "section": "6",
+          "start": 9637,
+          "endExclusive": 9919,
+          "sha256": "8fc7722eeedf90ee52655223c41018598d7b388cccd699059e52aa8071fe2ca8"
+        },
+        {
+          "section": "30",
+          "start": 40497,
+          "endExclusive": 41378,
+          "sha256": "9c78675022fb7efd65eef0a7525409a4aa530d6f067300815e425ecb69cd7dd8"
+        },
+        {
+          "section": "31",
+          "start": 41379,
+          "endExclusive": 41431,
+          "sha256": "04a7f9e779283f2c121b117d152ddda877b63afedd33700eea68e13203fe0d38"
+        }
+      ],
+      "text": "SECTION 5. Sections 28.03(b), (f), (h), and (j), Penal Code, are amended to read as follows: (b) Except as provided by Subsections (f) and (h), an offense under this section is: (1) a Class C misdemeanor if: (A) the amount of pecuniary loss is less than $100 [ $50 ]; or (B) except as provided in Subdivision (3)(A) or (3)(B), it causes substantial inconvenience to others; (2) a Class B misdemeanor if the amount of pecuniary loss is $100 [ $50 ] or more but less than $750 [ $500 ]; (3) a Class A misdemeanor if: (A) the amount of pecuniary loss is $750 [ $500 ] or more but less than $2,500 [ $1,500 ]; or (B) the actor causes in whole or in part impairment or interruption of any public water supply, or causes to be diverted in whole, in part, or in any manner, including installation or removal of any device for any such purpose, any public water supply, regardless of the amount of the pecuniary loss; (4) a state jail felony if the amount of pecuniary loss is: (A) $2,500 [ $1,500 ] or more but less than $30,000 [ $20,000 ]; (B) less than $2,500 [ $1,500 ], if the property damaged or destroyed is a habitation and if the damage or destruction is caused by a firearm or explosive weapon; (C) less than $2,500 [ $1,500 ], if the property was a fence used for the production or containment of: (i) cattle, bison, horses, sheep, swine, goats, exotic livestock, or exotic poultry; or (ii) game animals as that term is defined by Section 63.001, Parks and Wildlife Code; or (D) less than $30,000 [ $20,000 ] and the actor causes wholly or partly impairment or interruption of public communications, public transportation, public gas or power supply, or other public service, or causes to be diverted wholly, partly, or in any manner, including installation or removal of any device for any such purpose, any public communications or public gas or power supply; (5) a felony of the third degree if the amount of the pecuniary loss is $30,000 [ $20,000 ] or more but less than $150,000 [ $100,000 ]; (6) a felony of the second degree if the amount of pecuniary loss is $150,000 [ $100,000 ] or more but less than $300,000 [ $200,000 ]; or (7) a felony of the first degree if the amount of pecuniary loss is $300,000 [ $200,000 ] or more. (f) An offense under this section is a state jail felony if the damage or destruction is inflicted on a place of worship or human burial, a public monument, or a community center that provides medical, social, or educational programs and the amount of the pecuniary loss to real property or to tangible personal property is $750 or more but less than $30,000 [ $20,000 ]. (h) An offense under this section is a state jail felony if the amount of the pecuniary loss to real property or to tangible personal property is $750 [ $1,500 ] or more but less than $30,000 [ $20,000 ] and the damage or destruction is inflicted on a public or private elementary school, secondary school, or institution of higher education. (j) Notwithstanding Subsection (b), an offense under this section is a felony of the third degree if: (1) the tangible property damaged, destroyed, or tampered with is transportation communications equipment or a transportation communications device; and (2) the amount of the pecuniary loss to the tangible property is less than $150,000 [ $100,000 ].\nSECTION 6. Section 28.06(d), Penal Code, is amended to read as follows: (d) If the amount of pecuniary loss cannot be ascertained by the criteria set forth in Subsections (a) through (c), the amount of loss is deemed to be greater than $750 [ $500 ] but less than $2,500 [ $1,500 ].\nSECTION 30. (a) The changes in law made by this Act to the Penal Code apply only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this subsection, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. (b) The change in law made by Section 311.035, Government Code, as added by this Act, applies only to a criminal proceeding that commences on or after the effective date of this Act. A criminal proceeding that commences before the effective date of this Act is governed by the law in effect on the date the proceeding commenced, and the former law is continued in effect for that purpose.\nSECTION 31. This Act takes effect September 1, 2015.",
+      "textSha256": "1689bad21647ae2763f1bc770c0ee9d5fafe9a991486ac0910b6f1a6b02bade5"
+    },
+    {
+      "id": "HB02817F",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/85R/billtext/html/HB02817F.htm",
+      "acquiredAt": "2026-12-16T22:25:26.026931+00:00",
+      "htmlSha256": "bee0e6a1d1445a5420d7244421c140de73a8c9b5448b9aa09b01b468535a7684",
+      "normalizedSha256": "b84c77b1647a6d82625a3a44ed9fb3172c37940e28904b68e49525ee0d4c7ad1",
+      "sections": [
+        {
+          "section": "2",
+          "start": 3357,
+          "endExclusive": 6024,
+          "sha256": "5876d456df0506b2cfe7907162309b53aedd28a96318212d6b75516572bb8608"
+        },
+        {
+          "section": "3",
+          "start": 6025,
+          "endExclusive": 6508,
+          "sha256": "cf0185c0330e458f347a3af99b1b3ce7418f3b6bec674f353bcbb2d11f3c296f"
+        },
+        {
+          "section": "4",
+          "start": 6509,
+          "endExclusive": 6560,
+          "sha256": "fd7296a9fde9f19a97c8c038aa5ac97da351c90bf16b33a90bfae6e1a96ed2d4"
+        }
+      ],
+      "text": "SECTION 2. Section 28.03, Penal Code, is amended by amending Subsection (b) and adding Subsection (k) to read as follows: (b) Except as provided by Subsections (f) and (h), an offense under this section is: (1) a Class C misdemeanor if: (A) the amount of pecuniary loss is less than $100; or (B) except as provided in Subdivision (3)(A) or (3)(B), it causes substantial inconvenience to others; (2) a Class B misdemeanor if the amount of pecuniary loss is $100 or more but less than $750; (3) a Class A misdemeanor if: (A) the amount of pecuniary loss is $750 or more but less than $2,500; or (B) the actor causes in whole or in part impairment or interruption of any public water supply, or causes to be diverted in whole, in part, or in any manner, including installation or removal of any device for any such purpose, any public water supply, regardless of the amount of the pecuniary loss; (4) a state jail felony if the amount of pecuniary loss is: (A) $2,500 or more but less than $30,000; (B) less than $2,500, if the property damaged or destroyed is a habitation and if the damage or destruction is caused by a firearm or explosive weapon; (C) less than $2,500, if the property was a fence used for the production or containment of: (i) cattle, bison, horses, sheep, swine, goats, exotic livestock, or exotic poultry; or (ii) game animals as that term is defined by Section 63.001, Parks and Wildlife Code; or (D) less than $30,000 and the actor causes wholly or partly impairment or interruption of public communications, public transportation, public gas or power supply, or other public service, or causes to be diverted wholly, partly, or in any manner, including installation or removal of any device for any such purpose, any public communications or public gas or power supply; (5) a felony of the third degree if : (A) the amount of the pecuniary loss is $30,000 or more but less than $150,000; or (B) the actor, by discharging a firearm or other weapon or by any other means, causes the death of one or more head of cattle or bison or one or more horses; (6) a felony of the second degree if the amount of pecuniary loss is $150,000 or more but less than $300,000; or (7) a felony of the first degree if the amount of pecuniary loss is $300,000 or more. (k) Subsection (a)(1) or (2) does not apply if the tangible personal property of the owner was a head of cattle or bison killed, or a horse killed, in the course of the actor's: (1) actual discharge of official duties as a member of the United States armed forces or the state military forces as defined by Section 437.001, Government Code; or (2) regular agricultural labor duties and practices.\nSECTION 3. Section 28.03, Penal Code, as amended by this Act, applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date.\nSECTION 4. This Act takes effect September 1, 2017.",
+      "textSha256": "387ab41ab0bfc4d5929445422025cc6bed4d54668fb1d60366ee54e3b463d8e9"
+    },
+    {
+      "id": "SB01333F",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01333F.htm",
+      "acquiredAt": "2026-12-16T22:23:45.028838+00:00",
+      "htmlSha256": "7b713c02bde0334740213208392be966994e866d1c9d0fe9ef7725351e577451",
+      "normalizedSha256": "f79eea9c895b9758eb60475845299d921b643b9ffa2347a39dbb701f7ffcbc64",
+      "sections": [
+        {
+          "section": "1",
+          "start": 506,
+          "endExclusive": 3745,
+          "sha256": "7875216b2905e3951ccc01de0519c5129fca746933f188b7fdb610dd49959b3a"
+        },
+        {
+          "section": "4",
+          "start": 12819,
+          "endExclusive": 13302,
+          "sha256": "cbe6e51ce36341c89c871ca5a0e19b5da8d958e01116072af9b04671b3f87dcd"
+        },
+        {
+          "section": "5",
+          "start": 13303,
+          "endExclusive": 13354,
+          "sha256": "d9089d5a7898553dc8048abc9c72f937ce47087c0914cc90839715a5f494a2f8"
+        }
+      ],
+      "text": "SECTION 1. Section 28.03(b), Penal Code, is amended to read as follows: (b) Except as provided by Subsections (f) and (h), an offense under this section is: (1) a Class C misdemeanor if: (A) the amount of pecuniary loss is less than $100; or (B) except as provided in Subdivision (3)(A) or (3)(B), it causes substantial inconvenience to others; (2) a Class B misdemeanor if the amount of pecuniary loss is $100 or more but less than $750; (3) a Class A misdemeanor if: (A) the amount of pecuniary loss is $750 or more but less than $2,500; or (B) the actor causes in whole or in part impairment or interruption of any public water supply, or causes to be diverted in whole, in part, or in any manner, including installation or removal of any device for any such purpose, any public water supply, regardless of the amount of the pecuniary loss; (4) a state jail felony if the amount of pecuniary loss is: (A) $2,500 or more but less than $30,000; (B) except as provided in Subdivision (6)(B), less than $2,500, if the property damaged or destroyed is a habitation and if the damage or destruction is caused by a firearm or explosive weapon; (C) less than $2,500, if the property was a fence used for the production or containment of: (i) cattle, bison, horses, sheep, swine, goats, exotic livestock, or exotic poultry; or (ii) game animals as that term is defined by Section 63.001, Parks and Wildlife Code; (D) less than $30,000 and the actor: (i) causes wholly or partly impairment or interruption of property used for flood control purposes or a dam or of public communications, public transportation, public gas supply, or other public service; or (ii) causes to be diverted wholly, partly, or in any manner, including installation or removal of any device for any such purpose, any public communications or public gas supply; or (E) less than $30,000, if the property is a motor vehicle that is damaged, destroyed, or tampered with during the removal or attempted removal of a catalytic converter from the motor vehicle; (5) a felony of the third degree if: (A) the amount of the pecuniary loss is $30,000 or more but less than $150,000; (B) the actor, by discharging a firearm or other weapon or by any other means, causes the death of one or more head of cattle or bison or one or more horses; (C) the actor causes wholly or partly impairment or interruption of access to an automated teller machine, regardless of the amount of the pecuniary loss; or (D) the amount of pecuniary loss is less than $150,000 and the actor: (i) causes wholly or partly impairment or interruption of property used for public power supply; or (ii) causes to be diverted wholly, partly, or in any manner, including installation or removal of any device for any such purpose, any public power supply; (6) a felony of the second degree if the amount of pecuniary loss is : (A) $150,000 or more but less than $300,000; or (B) $1,000 or more but less than $300,000, if: (i) the property damaged or destroyed is a habitation; and (ii) it is shown on the trial of the offense that the actor committed the offense in the course of committing an offense under Section 30.05; or (7) a felony of the first degree if the amount of pecuniary loss is $300,000 or more.\nSECTION 4. Section 28.03, Penal Code, as amended by this Act, applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date.\nSECTION 5. This Act takes effect September 1, 2025.",
+      "textSha256": "52409fb43786a188fe777dbb96c3a7f777b9de4ed02c61404e9cf9c1f83a0d3d"
+    }
+  ]
+}

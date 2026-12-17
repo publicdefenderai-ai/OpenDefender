@@ -36,8 +36,11 @@ for (const [language, locale] of Object.entries({ en, es, zh })) {
         await summary.click();
       }
       expect(await article.locator("section a").evaluateAll(nodes => nodes.map(node => node.getAttribute("href"))))
-        .toEqual(["/privacy-policy", "https://huggingface.co/datasets/LocalLaws/LOCUS-v1",
-          "https://creativecommons.org/licenses/by-nc/4.0/", "/privacy-policy", "https://github.com/publicdefenderai-ai/OpenDefender"]);
+        .toEqual(["/privacy-policy", "https://arxiv.org/abs/2606.19334", "https://huggingface.co/datasets/LocalLaws/LOCUS-v1",
+          "https://creativecommons.org/licenses/by-nc/4.0/", "/privacy-policy", "#legal-data-sources", "https://github.com/publicdefenderai-ai/OpenDefender"]);
+      await article.locator('section a[href="#legal-data-sources"]').click();
+      await expect(article.locator('#legal-data-sources')).toBeFocused();
+      await expect(article.locator('li').filter({ hasText: "Denis Peskoff" })).toContainText("CC BY-NC 4.0");
     });
   }
 }

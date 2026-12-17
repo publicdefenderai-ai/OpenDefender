@@ -204,8 +204,11 @@ export default function Disclaimers() {
             <li>
               <strong>LOCUS-v1 (LocalLaws / UC Berkeley):</strong>{" "}
               {t('disclaimers.legalDataSources.locusDesc')}{" "}
-              <em>Freeing the Law with LOCUS</em>, arXiv:2606.19334.
-              Dataset:{" "}
+              Denis Peskoff, Joe Barrow, Christopher Vu &amp; Diag Davenport (2026).{" "}
+              <a href="https://arxiv.org/abs/2606.19334" target="_blank" rel="noopener noreferrer" lang="en">
+                <em>Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States</em>
+              </a>.{" "}
+              {t('disclaimers.legalDataSources.locusDataset')}{" "}
               <a
                 href="https://huggingface.co/datasets/LocalLaws/LOCUS-v1"
                 target="_blank"
@@ -219,7 +222,7 @@ export default function Disclaimers() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                CC-BY-NC-4.0
+                CC BY-NC 4.0
               </a>.
             </li>
             <li>
@@ -297,7 +300,9 @@ export default function Disclaimers() {
           </p>
           <ul>
             <li><strong>{t('disclaimers.openSourceLicensing.codeLicenseLabel')}</strong> {t('disclaimers.openSourceLicensing.codeLicenseBody')}</li>
-            <li><strong>{t('disclaimers.openSourceLicensing.contentLicenseLabel')}</strong> {t('disclaimers.openSourceLicensing.contentLicenseBody')}</li>
+            <li><strong>{t('disclaimers.openSourceLicensing.contentLicenseLabel')}</strong> {t('disclaimers.openSourceLicensing.contentLicenseBody')}{" "}
+              <a href="#legal-data-sources">{t('disclaimers.legalDataSources.title')}</a>{t('disclaimers.openSourceLicensing.creditEnd')}
+            </li>
           </ul>
           <p>
             {t('disclaimers.openSourceLicensing.githubPre')}{" "}

@@ -1,0 +1,144 @@
+{
+  "documents": [
+    {
+      "id": "HB01396F",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/84R/billtext/html/HB01396F.htm",
+      "acquiredAt": "2026-12-16T21:56:15.099593+00:00",
+      "htmlSha256": "bd541832054e7b0c9a470b078b62aa3bfd1757c3cc8c13c26cd0bc7a3ea2417f",
+      "normalizedSha256": "bd17df496503059dea3325e571dbef0d68004a440054da21be1690a4badaca79",
+      "sections": [
+        {
+          "section": "5",
+          "start": 6328,
+          "endExclusive": 9636,
+          "sha256": "afcf9b3109d8bad1728e617f2bc498cebe063a011eb1b64ba003d440002c5d47"
+        },
+        {
+          "section": "6",
+          "start": 9637,
+          "endExclusive": 9919,
+          "sha256": "8fc7722eeedf90ee52655223c41018598d7b388cccd699059e52aa8071fe2ca8"
+        },
+        {
+          "section": "30",
+          "start": 40497,
+          "endExclusive": 41378,
+          "sha256": "9c78675022fb7efd65eef0a7525409a4aa530d6f067300815e425ecb69cd7dd8"
+        },
+        {
+          "section": "31",
+          "start": 41379,
+          "endExclusive": 41431,
+          "sha256": "04a7f9e779283f2c121b117d152ddda877b63afedd33700eea68e13203fe0d38"
+        }
+      ],
+      "text": "SECTION 5. Sections 28.03(b), (f), (h), and (j), Penal Code, are amended to read as follows: (b) Except as provided by Subsections (f) and (h), an offense under this section is: (1) a Class C misdemeanor if: (A) the amount of pecuniary loss is less than $100 [ $50 ]; or (B) except as provided in Subdivision (3)(A) or (3)(B), it causes substantial inconvenience to others; (2) a Class B misdemeanor if the amount of pecuniary loss is $100 [ $50 ] or more but less than $750 [ $500 ]; (3) a Class A misdemeanor if: (A) the amount of pecuniary loss is $750 [ $500 ] or more but less than $2,500 [ $1,500 ]; or (B) the actor causes in whole or in part impairment or interruption of any public water supply, or causes to be diverted in whole, in part, or in any manner, including installation or removal of any device for any such purpose, any public water supply, regardless of the amount of the pecuniary loss; (4) a state jail felony if the amount of pecuniary loss is: (A) $2,500 [ $1,500 ] or more but less than $30,000 [ $20,000 ]; (B) less than $2,500 [ $1,500 ], if the property damaged or destroyed is a habitation and if the damage or destruction is caused by a firearm or explosive weapon; (C) less than $2,500 [ $1,500 ], if the property was a fence used for the production or containment of: (i) cattle, bison, horses, sheep, swine, goats, exotic livestock, or exotic poultry; or (ii) game animals as that term is defined by Section 63.001, Parks and Wildlife Code; or (D) less than $30,000 [ $20,000 ] and the actor causes wholly or partly impairment or interruption of public communications, public transportation, public gas or power supply, or other public service, or causes to be diverted wholly, partly, or in any manner, including installation or removal of any device for any such purpose, any public communications or public gas or power supply; (5) a felony of the third degree if the amount of the pecuniary loss is $30,000 [ $20,000 ] or more but less than $150,000 [ $100,000 ]; (6) a felony of the second degree if the amount of pecuniary loss is $150,000 [ $100,000 ] or more but less than $300,000 [ $200,000 ]; or (7) a felony of the first degree if the amount of pecuniary loss is $300,000 [ $200,000 ] or more. (f) An offense under this section is a state jail felony if the damage or destruction is inflicted on a place of worship or human burial, a public monument, or a community center that provides medical, social, or educational programs and the amount of the pecuniary loss to real property or to tangible personal property is $750 or more but less than $30,000 [ $20,000 ]. (h) An offense under this section is a state jail felony if the amount of the pecuniary loss to real property or to tangible personal property is $750 [ $1,500 ] or more but less than $30,000 [ $20,000 ] and the damage or destruction is inflicted on a public or private elementary school, secondary school, or institution of higher education. (j) Notwithstanding Subsection (b), an offense under this section is a felony of the third degree if: (1) the tangible property damaged, destroyed, or tampered with is transportation communications equipment or a transportation communications device; and (2) the amount of the pecuniary loss to the tangible property is less than $150,000 [ $100,000 ].\nSECTION 6. Section 28.06(d), Penal Code, is amended to read as follows: (d) If the amount of pecuniary loss cannot be ascertained by the criteria set forth in Subsections (a) through (c), the amount of loss is deemed to be greater than $750 [ $500 ] but less than $2,500 [ $1,500 ].\nSECTION 30. (a) The changes in law made by this Act to the Penal Code apply only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this subsection, an offense was committed before the effective date of this Act if any element of the offense occurred before that date. (b) The change in law made by Section 311.035, Government Code, as added by this Act, applies only to a criminal proceeding that commences on or after the effective date of this Act. A criminal proceeding that commences before the effective date of this Act is governed by the law in effect on the date the proceeding commenced, and the former law is continued in effect for that purpose.\nSECTION 31. This Act takes effect September 1, 2015.",
+      "textSha256": "1689bad21647ae2763f1bc770c0ee9d5fafe9a991486ac0910b6f1a6b02bade5"
+    },
+    {
+      "id": "SB00516F",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/87R/billtext/html/SB00516F.htm",
+      "acquiredAt": "2026-12-16T21:56:15.010515+00:00",
+      "htmlSha256": "0a65a9917ee0aa08cd6a0bb986e565fc05f95b596e75a6553f60d8f1f6f18d1d",
+      "normalizedSha256": "dbe3e7f339d995ed07503e3ba58d41caebd6d24d6cd9101a974c1e3a7132f6b3",
+      "sections": [
+        {
+          "section": "1",
+          "start": 373,
+          "endExclusive": 2820,
+          "sha256": "096cd919cd71a0b944263b2f7559bd9b9e5e406e6ebc2d1c9795d9b5d61ec994"
+        },
+        {
+          "section": "2",
+          "start": 2821,
+          "endExclusive": 2992,
+          "sha256": "79790ab160f6da6442ea9db5d5b3335d93b88de83c8e7ef0a7f04e107f4eeb42"
+        },
+        {
+          "section": "3",
+          "start": 2993,
+          "endExclusive": 3453,
+          "sha256": "cb260e8accd97fb985f9f13406ac37fd731436574ae752cc3705ad7dc2294c5c"
+        },
+        {
+          "section": "4",
+          "start": 3454,
+          "endExclusive": 3505,
+          "sha256": "d85deedb2697d743340d824c2ec7fff48fec725edf3f2447f4b0777a44fb8dab"
+        }
+      ],
+      "text": "SECTION 1. Section 28.03(b), Penal Code, is amended to read as follows: (b) Except as provided by Subsections (f) and (h), an offense under this section is: (1) a Class C misdemeanor if: (A) the amount of pecuniary loss is less than $100; or (B) except as provided in Subdivision (3)(A) or (3)(B), it causes substantial inconvenience to others; (2) a Class B misdemeanor if the amount of pecuniary loss is $100 or more but less than $750; (3) a Class A misdemeanor if: (A) the amount of pecuniary loss is $750 or more but less than $2,500; or (B) the actor causes in whole or in part impairment or interruption of any public water supply, or causes to be diverted in whole, in part, or in any manner, including installation or removal of any device for any such purpose, any public water supply, regardless of the amount of the pecuniary loss; (4) a state jail felony if the amount of pecuniary loss is: (A) $2,500 or more but less than $30,000; (B) less than $2,500, if the property damaged or destroyed is a habitation and if the damage or destruction is caused by a firearm or explosive weapon; (C) less than $2,500, if the property was a fence used for the production or containment of: (i) cattle, bison, horses, sheep, swine, goats, exotic livestock, or exotic poultry; or (ii) game animals as that term is defined by Section 63.001, Parks and Wildlife Code; or (D) less than $30,000 and the actor: (i) causes wholly or partly impairment or interruption of property used for flood control purposes or a dam or of public communications, public transportation, public gas or power supply, or other public service; or (ii) causes to be diverted wholly, partly, or in any manner, including installation or removal of any device for any such purpose, any public communications or public gas or power supply; (5) a felony of the third degree if: (A) the amount of the pecuniary loss is $30,000 or more but less than $150,000; [ or ] (B) the actor, by discharging a firearm or other weapon or by any other means, causes the death of one or more head of cattle or bison or one or more horses; or (C) the actor causes wholly or partly impairment or interruption of access to an automated teller machine, regardless of the amount of the pecuniary loss; (6) a felony of the second degree if the amount of pecuniary loss is $150,000 or more but less than $300,000; or (7) a felony of the first degree if the amount of pecuniary loss is $300,000 or more.\nSECTION 2. Section 28.03(g), Penal Code, is amended by adding Subdivision (9) to read as follows: (9) \"Automated teller machine\" has the meaning assigned by Section 31.03.\nSECTION 3. The change in law made by this Act applies only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect when the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date.\nSECTION 4. This Act takes effect September 1, 2021.",
+      "textSha256": "deb7b237124cd82e739810e991ca95f70269fa5b8a72d2b5c0f00b8aae2e00b2"
+    },
+    {
+      "id": "SB00224F",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/88R/billtext/html/SB00224F.htm",
+      "acquiredAt": "2026-12-16T21:56:15.098515+00:00",
+      "htmlSha256": "76c5f2f8a43f6085ab3eebfc81b6b24fd5979c921880ecc473084fe11e685312",
+      "normalizedSha256": "34104527fb932dfd851ea2d2bf9e0e25c18dbb6e2d5fe02cdfd3e9747fe64721",
+      "sections": [
+        {
+          "section": "2.01",
+          "start": 540,
+          "endExclusive": 3182,
+          "sha256": "5b2839f668d121e581a90f78083d7b97a96860ab014f8b391381de409d358661"
+        },
+        {
+          "section": "4.05",
+          "start": 37485,
+          "endExclusive": 38003,
+          "sha256": "1933aac13d7c98d131e242b30526dd60e96bca22577333cc84efc727c16d49e5"
+        },
+        {
+          "section": "6.01",
+          "start": 40612,
+          "endExclusive": 41078,
+          "sha256": "232f3a6cd61984910a11a2024b890eb097cfb08fef74fa6e73efaa1c0eb6e0c2"
+        }
+      ],
+      "text": "SECTION 2.01. Section 28.03(b), Penal Code, is amended to read as follows: (b) Except as provided by Subsections (f) and (h), an offense under this section is: (1) a Class C misdemeanor if: (A) the amount of pecuniary loss is less than $100; or (B) except as provided in Subdivision (3)(A) or (3)(B), it causes substantial inconvenience to others; (2) a Class B misdemeanor if the amount of pecuniary loss is $100 or more but less than $750; (3) a Class A misdemeanor if: (A) the amount of pecuniary loss is $750 or more but less than $2,500; or (B) the actor causes in whole or in part impairment or interruption of any public water supply, or causes to be diverted in whole, in part, or in any manner, including installation or removal of any device for any such purpose, any public water supply, regardless of the amount of the pecuniary loss; (4) a state jail felony if the amount of pecuniary loss is: (A) $2,500 or more but less than $30,000; (B) less than $2,500, if the property damaged or destroyed is a habitation and if the damage or destruction is caused by a firearm or explosive weapon; (C) less than $2,500, if the property was a fence used for the production or containment of: (i) cattle, bison, horses, sheep, swine, goats, exotic livestock, or exotic poultry; or (ii) game animals as that term is defined by Section 63.001, Parks and Wildlife Code; [ or ] (D) less than $30,000 and the actor: (i) causes wholly or partly impairment or interruption of property used for flood control purposes or a dam or of public communications, public transportation, public gas or power supply, or other public service; or (ii) causes to be diverted wholly, partly, or in any manner, including installation or removal of any device for any such purpose, any public communications or public gas or power supply; or (E) less than $30,000, if the property is a motor vehicle that is damaged, destroyed, or tampered with during the removal or attempted removal of a catalytic converter from the motor vehicle; (5) a felony of the third degree if: (A) the amount of the pecuniary loss is $30,000 or more but less than $150,000; (B) the actor, by discharging a firearm or other weapon or by any other means, causes the death of one or more head of cattle or bison or one or more horses; or (C) the actor causes wholly or partly impairment or interruption of access to an automated teller machine, regardless of the amount of the pecuniary loss; (6) a felony of the second degree if the amount of pecuniary loss is $150,000 or more but less than $300,000; or (7) a felony of the first degree if the amount of pecuniary loss is $300,000 or more.\nSECTION 4.05. The changes in law made by this Act to Sections 28.03, 31.03, and 71.02, Penal Code, apply only to an offense committed on or after the effective date of this Act. An offense committed before the effective date of this Act is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before the effective date of this Act if any element of the offense occurred before that date.\nSECTION 6.01. (a) This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution. If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2023. (b) Sections 1956.001(6-b) and (7), Occupations Code, as amended by this Act, and Section 1956.030, Occupations Code, as added by this Act, take effect July 1, 2023.",
+      "textSha256": "eadc630f2fedfd24b2d5aed4b5ab5cb1b7aedf2d3e805f6755e79b9a282f4aa6"
+    },
+    {
+      "id": "SB01646F",
+      "sourceUrl": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01646F.htm",
+      "acquiredAt": "2026-12-16T21:56:15.096633+00:00",
+      "htmlSha256": "9e55eb8bf50c757286e02093e4ddab4506b8654033095b5c94465d38b7e7171b",
+      "normalizedSha256": "cc459135df8c677a7e2b7705c5ea1be9ab7be500f6d53914206dae9cd8be3f26",
+      "sections": [
+        {
+          "section": "1.01",
+          "start": 761,
+          "endExclusive": 945,
+          "sha256": "54b5b47461752c54e305ec9957e92c6dee79550ca860a88211903d8b7a10750d"
+        },
+        {
+          "section": "1.02",
+          "start": 946,
+          "endExclusive": 1697,
+          "sha256": "9e4fa27b84612a06485b981e095be830a294a04d35e582a2d14e0b4b48f9ea47"
+        },
+        {
+          "section": "1.03",
+          "start": 1698,
+          "endExclusive": 4041,
+          "sha256": "430e69e184e19d691c8378cfae20c76f20c2a1245935c5e0fc1ed75ed198d4e6"
+        },
+        {
+          "section": "3.03",
+          "start": 21217,
+          "endExclusive": 21667,
+          "sha256": "01d867ca717fbf892f1303955477a0b84e1653aecfdf641a0c6121b468f446b9"
+        },
+        {
+          "section": "3.04",
+          "start": 21668,
+          "endExclusive": 21964,
+          "sha256": "aefd22c8bf63f53d6dc169b6de932b7b330ae1b0b0780a78e43f1f24581d1870"
+        }
+      ],
+      "text": "SECTION 1.01. Section 28.03(g), Penal Code, is amended by adding Subdivision (10) to read as follows: (10) \"Critical infrastructure facility\" has the meaning assigned by Section 31.01.\nSECTION 1.02. Section 28.03, Penal Code, is amended by adding Subsection (l) to read as follows: (l) Notwithstanding Subsection (b), an offense under this section is a felony of the third degree if: (1) the actor committed the offense by damaging or destroying: (A) a copper or brass component of a critical infrastructure facility; or (B) equipment or communication wires appurtenant to or connected to a copper or brass component of the facility or on which the facility depends to properly function, regardless of whether the equipment or communication wires are enclosed by a fence or other barrier; and (2) the damage or destruction causes, wholly or partly, the impairment or interruption of the facility or the equipment or communication wires.\nSECTION 1.03. Section 31.01, Penal Code, is amended by adding Subdivision (15) to read as follows: (15) \"Critical infrastructure facility\" means: (A) one of the following, if completely enclosed by a fence or other physical barrier that is obviously designed to exclude intruders, or if clearly marked with a sign or signs that are posted on the property, are reasonably likely to come to the attention of intruders, and indicate that entry is forbidden: (i) a petroleum or alumina refinery; (ii) an electrical power generating facility, substation, switching station, or electrical control center; (iii) a chemical, polymer, or rubber manufacturing facility; (iv) a water intake structure, water treatment facility, wastewater treatment plant, or pump station; (v) a natural gas compressor station; (vi) a liquid natural gas terminal or storage facility; (vii) a telecommunications central switching office or any structure used as part of a system to provide wired or wireless telecommunications services, cable or video services, or Internet access services; (viii) a port, a railroad switching yard, a trucking terminal, or any other freight transportation facility; (ix) a gas processing plant, including a plant used in the processing, treatment, or fractionation of natural gas; (x) a transmission facility used by a federally licensed radio or television station; (xi) a steelmaking facility that uses an electric arc furnace to make steel; (xii) a dam that is classified as a high hazard by the Texas Commission on Environmental Quality; (xiii) a concentrated animal feeding operation, as defined by Section 26.048, Water Code; or (xiv) any component of a system: (a) on which a 9-1-1 service, as defined by Section 771.001, Health and Safety Code, depends to properly function; or (b) that enables interoperable communications between emergency services personnel, as defined by Section 22.01, during an emergency or disaster; or (B) if enclosed by a fence or other physical barrier obviously designed to exclude intruders: (i) any portion of an aboveground oil, gas, or chemical pipeline; (ii) an oil or gas drilling site; (iii) a group of tanks used to store crude oil, such as a tank battery; (iv) an oil, gas, or chemical production facility; (v) an oil or gas wellhead; or (vi) any oil and gas facility that has an active flare.\nSECTION 3.03. The changes in law made by this Act to the Penal Code apply only to an offense committed on or after September 1, 2025. An offense committed before September 1, 2025, is governed by the law in effect on the date the offense was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense was committed before September 1, 2025, if any element of the offense occurred before that date.\nSECTION 3.04. This Act takes effect immediately if it receives a vote of two-thirds of all the members elected to each house, as provided by Section 39, Article III, Texas Constitution. If this Act does not receive the vote necessary for immediate effect, this Act takes effect September 1, 2025.",
+      "textSha256": "6f54b809eba34698d8c434c42198a7848f518dfe89c207503c9db9a0adf8543d"
+    }
+  ]
+}

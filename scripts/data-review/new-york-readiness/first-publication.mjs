@@ -1,4 +1,6 @@
 /** Bounded view of the existing collector. This is not a publication decision. */
+import {originalFiles} from './property-court.mjs';
+import {checkBindings} from './qualifications.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL,fileURLToPath} from 'node:url';
@@ -11,9 +13,10 @@ const artifactSpecs=[
  ['new-york-first-pass','candidate-review.json',['candidate-sources.json','overlay-baseline.json','baseline.json']],
  ['new-york-informational-copy','candidate-copy.json',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
  ['new-york-misdemeanor-chronology','candidate-chronology.json',['enactments.json']],
+ ['new-york-mischief-history','candidate-profile.json',['A614.json']],
  ['new-york-mischief-trespass-instructions','candidate-instructions.json',['instruction-excerpts.json','enclosure-court.mjs','enclosure-court.json','enclosure-court.pdf','check-enclosure.py']],
  ['new-york-property-remaining-instructions','candidate-instructions.json',['railroad-court.mjs','railroad-court.json','railroad-court.pdf','railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']],
- ['new-york-school-camp-instructions','candidate-instructions.json',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
+ ['new-york-school-camp-instructions','candidate-instructions.json',['instruction-excerpts.json','camp-offense.mjs','camp-offense.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
 ];
 async function replayArtifacts(){
  const artifacts=[];const packets={};
@@ -22,7 +25,11 @@ async function replayArtifacts(){
   const module=await import(pathToFileURL(path.join(dir,'review.mjs')).href),packet=JSON.parse(raw);
   if(JSON.stringify(module.build())!==JSON.stringify(packet))throw Error('First-publication prerequisite replay mismatch');
   packets[folder]=packet;
-  for(const f of [file,...extra,'review.mjs']){const relative=`scripts/data-review/${folder}/${f}`;artifacts.push({path:relative,sha256:digest(fs.readFileSync(path.join(root,relative))),status:'replayed_research_not_legal_clearance'});}
+  for(const f of [file,...extra,...originalFiles(folder),'review.mjs']){const relative=`scripts/data-review/${folder}/${f}`;artifacts.push({path:relative,sha256:digest(fs.readFileSync(path.join(root,relative))),status:'replayed_research_not_legal_clearance'});}
+ }
+ for(const shared of ['property-court.mjs','check-property-court.py']){
+  const relative='scripts/data-review/new-york-readiness/'+shared;
+  artifacts.push({path:relative,sha256:digest(fs.readFileSync(path.join(root,relative))),status:'replayed_research_not_legal_clearance'});
  }
  return {artifacts,packets};
 }
@@ -39,6 +46,7 @@ export async function firstPublication(research){
  const sources=research.sources.filter(s=>needed.has(s.sourceKey));
  if(sources.length!==needed.size)throw Error('Missing bounded comparison dependency');
  for(const s of sources){if(s.sourceKey!==`ny:${s.lawId}:${s.section}`||!s.versions.length)throw Error('Invalid bounded identity');for(const v of s.versions)if(digest(v.text)!==v.contentSha256)throw Error('Bounded source hash mismatch');}
+ checkBindings(packets['new-york-mischief-history'],sources);
  const instructionRecords=packets['new-york-mischief-trespass-instructions'].records;
  for(const r of instructionRecords){const b=r.mentalStateEvidence,s=sources.find(s=>s.sourceKey===b.sourceKey);if(!s?.versions.some(v=>v.contentSha256===b.contentSha256))throw Error('Instruction dependency missing from retained versions');}
  const ownership=research.inventory.dependencyProfiles?.find(p=>p.name==='new-york-property-ownership');
@@ -48,7 +56,7 @@ export async function firstPublication(research){
  const scopes={
   'ny-petit-larceny':{proposedScope:'155.25 with applicable155.05 theories and judicially qualified155.15; no value ceiling invented',unresolved:['Theory-specific instruction/application review beyond the claim-of-right qualification; higher-degree selection boundaries']},
   'ny-criminal-possession-of-stolen-property':{proposedScope:'165.40 knowing possession and either statutory intent with separate 165.55(1) intent and (2)–(4) knowledge research',unresolved:['Additional knowledge inferences excluded from product copy pending review. Offense and dependency chronology and higher-degree boundaries remain open.']},
-  'ny-vandalism':{proposedScope:'145.00(1)–(4) research applications with separate subdivision qualifications; no product scope approved',unresolved:['145.00(2) abandoned-building research supplied; certification/application, chronology, translation review and product integration remain pending; parent candidate cannot be installed wholesale']},
+  'ny-vandalism':{proposedScope:'145.00(1)–(4) research applications with separate subdivision qualifications; no product scope approved',unresolved:['2008 chapter 69 and 145.00(2) abandoned-building research supplied; certification/application, chronology, translation review and product integration remain pending; parent candidate cannot be installed wholesale']},
   'ny-trespass-after-warning':{proposedScope:'140.10(a)–(g) research applications with school/camp/housing/railroad distinctions; no product scope approved',unresolved:['School and housing instruction research supplied; camp instruction/regulatory applicability and railroad-purpose gloss remain held; chronology and product integration remain pending; parent candidate cannot be installed wholesale','Exact citation correction140.05→140.10 remains candidate-only; generic warning does not establish subsection(a)']}
  };
  const records=firstIds.map(id=>{
@@ -56,6 +64,7 @@ export async function firstPublication(research){
   return {...r,...scopes[id],evidenceStatus:'research_supplied_not_publication_clearance',publicationReady:false,remainingRequirements:['API_source_comparison','offense_date_and_amendment_application','judicial_and_CJI_limits','exact_legacy_identity_and_citation_reconciliation','informational_content_and_translations','selector_saved_guidance_print_export_tests','explicit_bounded_product_scope_and_owner_review','existing_holds_preserved_no_automatic_ID_substitution']};
  });
  const incorporated=[
+  {pr:442,scope:'145.00(1)–(3) and (4)(a)–(b), chapter 69',path:'scripts/data-review/new-york-mischief-history/candidate-profile.json'},
   {pr:332,scope:'145.00(2);140.10(e)–(g)',path:'scripts/data-review/new-york-property-remaining-instructions/candidate-instructions.json'},
   {pr:334,scope:'140.10(b)–(d) school/camp applications',path:'scripts/data-review/new-york-school-camp-instructions/candidate-instructions.json'}
  ].map(x=>({...x,status:'replayed_research_incorporated_product_integration_pending',clearsHold:false}));

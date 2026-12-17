@@ -1,4 +1,5 @@
 /** Exact camp applications and bounded definition chronology, not publication clearance. */
+import {campOffense} from './camp-offense.mjs';
 import {compareCampSources,campApplication} from './camp-comparison.mjs';
 import {campRegulations, regulationSources} from './camp-regulations.mjs';
 import fs from 'node:fs';
@@ -67,6 +68,7 @@ export function campFollowup(sources, schoolInstruction, bytes = evidenceBytes) 
   const end = cleanedAct.indexOf('S 2.', start);
   if (start < 0 || end <= start || normalize(cleanedAct.slice(start, end)).toLowerCase() !== normalize(day.text).toLowerCase()) throw Error('Enacted day-camp definition differs from retained current text');
   const conduct = span(docs.get('ny:PEN:140.10'), 'posted_camp_building_conduct', '(b) ', '\n\n(c) ');
+  const offense = campOffense(conduct);
   const regulations = regulationSources();
   const consolidated = compareCampSources(regulations);
   const common = {
@@ -77,7 +79,7 @@ export function campFollowup(sources, schoolInstruction, bytes = evidenceBytes) 
     knowledgeQualification: 'The camp instruction incorporates the school model with the appropriate camp reference and PBH §1392 definition. Its knowledge explanation requires awareness of both lacking license or privilege and violating the conspicuously posted rules. The statutory building requirement remains; the broader definition of camp property does not make every outdoor tract a building.',
     unresolved: ['Applicable conduct-date versions of the regulatory definitions and exclusions, commissioner determinations and exception rules',
       'Actual building use, age, supervision, activities, posted rules and license/privilege facts',
-      'Initial camp offense enactment and subsequent 2001 amendment; earlier-conduct application',
+      'Earlier-conduct application of the original references and the 2001 amendment, including definition versions',
       'Complete source/API comparison, judicial application, translations and runtime integration'],
     applicationBoundary: 'The factual predicates guide conditional application. Publishing an accurate conditional explanation does not require knowing every future user’s facts. Regulatory version and scope confirmation and incomplete source, chronology and integration review are separate publication prerequisites.',
     publicationReady: false
@@ -90,17 +92,17 @@ export function campFollowup(sources, schoolInstruction, bytes = evidenceBytes) 
     acquisitionLimits: evidence.acquisitionLimits,
     applications: [
       {scope: 'overnight-camp-posted', consolidatedApplication: campApplication('overnight-camp-posted',consolidated), regulatoryEvidence: campRegulations('overnight-camp-posted', regulations), section: '140.10', subdivision: '(b)', ...common,
-        definitionEvidence: overnight,
+        offenseChronology: offense.overnight, definitionEvidence: overnight,
         definitionQualification: 'PBH §1392(1) covers the specified camp property occupied by persons under eighteen under general supervision for organized indoor or outdoor activities, with provision for overnight occupancy. Its commissioner exception power remains. The 2009 day-camp amendment does not establish an overnight-definition commencement.',
-        chronology: {status: 'initial_overnight_definition_and_offense_chronology_unresolved', effectiveDate: null}},
+        chronology: {status: 'initial_overnight_definition_unresolved', effectiveDate: null}},
       {scope: 'day-camp-posted', consolidatedApplication: campApplication('day-camp-posted',consolidated), regulatoryEvidence: campRegulations('day-camp-posted', regulations), section: '140.10', subdivision: '(b)', ...common,
-        definitionEvidence: day, travelingCampEvidence: traveling,
+        offenseChronology: offense.day, definitionEvidence: day, travelingCampEvidence: traveling,
         definitionQualification: 'PBH §1392(2) retains scheduled June 1 through September 15 use by children under sixteen, general supervision, organized indoor or outdoor group activities involving nonpassive recreation with significant injury risk as defined by departmental rules, less than twenty-four hours per day, and no overnight provision. The exception power remains. Section 1392(3) separately describes a traveling summer day camp with a May 15 through September 15 period; its label or calendar is not automatically substituted for the subsection (2) application.',
         chronology: {status: '2009_day_definition_amendment_bound_not_initial_offense_date', sourceKey: evidence.enactment.sourceKey,
           contentSha256: evidence.enactment.contentSha256, effectiveDate: '2011-04-01', enactedText: cleanedAct.slice(start, end).trim(),
           meaning: 'Chapter 439 section 1 matches the retained day-camp definition; section 3 takes effect April 1, 2011. This date concerns the definition amendment, not the initial camp-trespass offense or a complete intervening-law certification.'}}
     ],
-    printedDateDisposition: 'The CJI label October 4, 2000 is retained as document text only. It is not a substitute for the unretained initial and 2001 primary enactments.',
+    printedDateDisposition: 'The CJI label October 4, 2000 is retained as document text only. It is not a substitute for the independent chapter 533 and chapter 350 signing and commencement evidence.',
     baselineDisposition: 'The original November 30 instruction package remains an unchanged historical acquisition record. The later court PDF matches the official reader text. The regulatory/application hold is not cleared.'
   };
 }

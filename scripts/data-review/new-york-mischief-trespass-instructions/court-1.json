@@ -1,0 +1,25 @@
+{
+  "section": "145.00(1)",
+  "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00(1).pdf",
+  "downloadUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/145/145-00%281%29.pdf",
+  "retrievedAt": "2026-12-16T22:51:45.857517+00:00",
+  "timing": "browser_export_file_last_write_utc",
+  "acquisitionMethod": "official_court_browser_pdf_export",
+  "rawDocumentRetained": true,
+  "pageSha256": "6e791c3352d8985c571baeb73c34a12c85eb5a4d78963debd84327ed97e4b1e4",
+  "extraction": "PyMuPDF 1.26.5 get_text() default, complete pages",
+  "pages": [
+    " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n   \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n   \n \n \n \n \n \n \n \n \n \n  \n \n \n \n \n \n \n  \n  \n \n \n \n \n \n \n \n \n  \n \n  \n \n \n  \n \n \n \n  \n \n \n  \n \n \n   \n \n \n \n \n \n \n \n \n \n \n \n  \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \nCRIMINAL MISCHIEF IN THE FOURTH DEGREE \n(Intentionally Damaging Another's Property) \nPenal Law § 145.00(1) \n(Committed on or after Sept. 1, 1967) \n(Revised January 5, 2009)1 \n(Revised December 17, 2009)2 \nThe (specify) count is Criminal Mischief in the Fourth \nDegree. \nUnder our law, a person is guilty of Criminal Mischief in the \nFourth Degree when, having no right to do so nor any reasonable \nground to believe that he or she has such right, that person \nintentionally damages3 property of another person. \nThe following term(s) used in that definition has/have a \nspecial meaning: \nIntent means conscious objective or purpose. Thus, a \nperson INTENTIONALLY damages property of another person \nwhen that person's conscious objective or purpose is to damage \nproperty of another person.4 \n[PROPERTY OF ANOTHER includes all property in which \nanother person has an ownership interest, whether or not a \nperson who damages the property, or any other person, may also \n1 \nThis charge was revised in January, 2009 to incorporate the \nlegislative enactment of a statutory definition of “property of another” (Penal \nLaw § 145.13). \n2 This charge was revised in December, 2009 to incorporate the \nlegislative enactment of an amendment to the statutory definition of “property \nof another” (Penal Law § 145.13; L. 2009, c. 45, §2). \n3 People v. Hills, 95 N.Y.2d 947 (2000) held that “While the extent of \ndamage necessary to sustain a conviction for fourth degree criminal mischief \nis slight, some amount of damage is required.” \n4 See Penal Law § 15.05(1). \n",
+    " \n \n \n \n \n  \n \n \n \n \n \n \n \n \n \n \n \n  \n \n \n \n  \n  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n     \n \n  \n  \n \n \n \n \n  \n \n \n \n \n \n \nhave an interest in the property.] 5 \nIn order for you to find the defendant guilty of this crime, the \nPeople are required to prove, from all the evidence in the case \nbeyond a reasonable doubt, both of the following two elements: \n1. \nThat on or about (date) , in the county of (county), \nthe defendant, (defendant's name) , intentionally \ndamaged property of another person; and \n2. \nThat the defendant had no right to do so nor any \nreasonable ground to believe he/she had such right. \nIf you find the People have proven beyond a reasonable \ndoubt both of those elements, you must find the defendant guilty \nof this crime. \nIf you find the People have not proven beyond a reasonable \ndoubt either one or both of those elements, you must find the \ndefendant not guilty of this crime. \n5 \nPenal Law § 145.13. The modifying word “such” contained in the \nstatute has been replaced here with “the” for clarity. \n2 \n"
+  ],
+  "matches": [
+    {
+      "id": "intent",
+      "page": 1
+    },
+    {
+      "id": "actual-damage",
+      "page": 1
+    }
+  ]
+}

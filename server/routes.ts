@@ -1,5 +1,5 @@
 import { browserDeadline } from './utils/private-session-store';
-import { SessionClear } from './utils/session-clear';
+import { SessionClear, RegistrationCleared } from './utils/session-clear';
 import { BatchAccess } from './utils/batch-access';
 import { protectPrivateResponses } from './utils/private-responses';
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
@@ -1902,7 +1902,7 @@ export async function registerRoutes(
     if (coordinator) {
       try {
         const ticket = await coordinator.register(owner, caseId, removeCase.bind(null, owner, caseId), false, res.locals.sessionOperationStarted);
-        if (!ticket) return retryGuidance(res);
+        if (!ticket) return guidanceWasCleared(req, res) ? endExpiredGuidance(res) : retryGuidance(res);
         if (guidanceWasCleared(req, res)) {
           await coordinator.discard(ticket);
           return endExpiredGuidance(res);
@@ -1912,7 +1912,8 @@ export async function registerRoutes(
             .catch(() => errLog('Unable to retire intake registration'));
         });
         res.locals.clearTicket = ticket;
-      } catch {
+      } catch (error) {
+        if (error instanceof RegistrationCleared || guidanceWasCleared(req, res)) return endExpiredGuidance(res);
         return retryGuidance(res);
       }
     }
@@ -2378,7 +2379,8 @@ export async function registerRoutes(
   // Feedback or consent can land on a different worker from the parent case.
   async function registerAssociated(req: Request, id: string) {
     if (!coordinator) return true;
-    const ticket = await coordinator.register(req.sessionID, id, storage.deleteSessionData.bind(storage, id), true, req.res?.locals.sessionOperationStarted);
+    const ticket = await coordinator.register(req.sessionID, id, storage.deleteSessionData.bind(storage, id), true, req.res?.locals.sessionOperationStarted)
+      .catch(error => { if (error instanceof RegistrationCleared) return null; throw error; });
     return !!ticket && await coordinator.active(ticket) && coordinator.usable(ticket);
   }
 

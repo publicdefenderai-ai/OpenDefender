@@ -1,3 +1,7 @@
 # Preserve the original bytes of the pinned court and bill evidence.
 scripts/data-review/new-york-property-remaining-instructions/** -text
 scripts/data-review/new-york-mischief-trespass-instructions/enclosure-court.* -text
+scripts/data-review/new-york-mischief-history/A614.json -text
+scripts/data-review/new-york-school-camp-instructions/camp-offense.json -text
+scripts/data-review/new-york-*-instructions/court-?.json -text
+scripts/data-review/new-york-*-instructions/court-originals/*.pdf binary

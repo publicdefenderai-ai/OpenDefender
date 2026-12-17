@@ -6,6 +6,9 @@ import { PRIVATE_CLEANUP_INTERVAL_MS } from '../config/privacy-retention';
 import { errLog } from './dev-logger';
 
 const LEASE_MS = 90_000;
+const LOCAL_LEASE_MS = LEASE_MS - 10_000;
+const HEARTBEAT_TIMEOUT_MS = 4_000;
+export class RegistrationCleared extends Error {}
 type Cleanup = (reason: 'unavailable' | 'clear') => Promise<void>;
 type Entry = { worker: string; purge: Cleanup; expires: number; purged?: boolean; clearing?: Promise<void> };
 
@@ -20,7 +23,7 @@ export class SessionClear {
   private deadline = 0;
   private shutdown?: Promise<void>;
   private closed = false;
-  private readonly registering = new Set<{ tag: string; cancelled: boolean }>();
+  private readonly registering = new Set<{ tag: string; cancelled: boolean; cleared: boolean }>();
   private readonly local = new Map<string, Entry>();
   private readonly timer: NodeJS.Timeout;
   private polling = false;
@@ -65,12 +68,11 @@ export class SessionClear {
       // HTTP close hook and bound shutdown if PostgreSQL is unavailable.
       const limit = setTimeout(() => process.exit(1), 8000);
       const stopped = new Promise<void>(resolve => server.close(() => resolve()));
-      void Promise.all([stopped, this.close()]).then(() => {
+      void Promise.allSettled([stopped, this.close()]).then(results => {
         clearTimeout(limit);
-        process.exit(0);
-      }, () => {
-        errLog('Session cleanup unavailable during shutdown');
-        process.exit(1);
+        const failed = results.some(result => result.status === 'rejected');
+        if (failed) errLog('Session cleanup unavailable during shutdown');
+        process.exit(failed ? 1 : 0);
       });
     });
   }
@@ -96,6 +98,7 @@ export class SessionClear {
   private expireLocal() {
     if (this.worker && performance.now() >= this.deadline) {
       this.worker = undefined;
+      this.heartbeat = undefined;
       this.nextBeat = 0;
       for (const attempt of this.registering) attempt.cancelled = true;
     }
@@ -113,19 +116,29 @@ export class SessionClear {
     const previous = this.worker;
     const worker = previous ?? randomUUID();
     const start = performance.now();
-    const result = await this.pool.query(previous
+    const text = previous
       ? `UPDATE public.session_clear_workers SET lease_until=clock_timestamp()+$2*interval '1 millisecond'
          WHERE worker=$1 AND lease_until > clock_timestamp()`
       : `INSERT INTO public.session_clear_workers (worker, lease_until)
-         VALUES ($1, clock_timestamp()+$2*interval '1 millisecond')`, [worker, LEASE_MS]);
-    if (!result.rowCount || this.worker !== previous || performance.now() >= start + LEASE_MS ||
+         VALUES ($1, clock_timestamp()+$2*interval '1 millisecond')`;
+    // Bound both pool checkout and the query itself. Only the winning reply
+    // can change the in-memory identity, even if the socket wakes up later.
+    let timer: NodeJS.Timeout | undefined;
+    const query = { text, values: [worker, LEASE_MS], query_timeout: HEARTBEAT_TIMEOUT_MS };
+    const result = await Promise.race([
+      this.pool.query(query),
+      new Promise<never>((_, reject) => {
+        timer = setTimeout(() => reject(Error('Worker heartbeat timeout')), HEARTBEAT_TIMEOUT_MS);
+      }),
+    ]).finally(() => clearTimeout(timer));
+    if (!result.rowCount || this.worker !== previous || performance.now() >= start + LOCAL_LEASE_MS ||
         (previous && performance.now() >= this.deadline) || this.closed) {
       if (previous === this.worker) this.deadline = 0;
       this.expireLocal();
       throw Error('Worker lease unavailable');
     }
     this.worker = worker;
-    this.deadline = start + LEASE_MS;
+    this.deadline = start + LOCAL_LEASE_MS;
     this.nextBeat = start + 5000;
     return worker;
   }
@@ -133,7 +146,13 @@ export class SessionClear {
   private lease() {
     this.expireLocal();
     if (this.worker && performance.now() < this.nextBeat) return Promise.resolve(this.worker);
-    return this.heartbeat ??= this.renew().finally(() => { this.heartbeat = undefined; });
+    if (!this.heartbeat) {
+      const pending = this.renew().finally(() => {
+        if (this.heartbeat === pending) this.heartbeat = undefined;
+      });
+      this.heartbeat = pending;
+    }
+    return this.heartbeat;
   }
 
   // Call again at the point of use after awaiting a DB read or local storage.
@@ -182,10 +201,11 @@ export class SessionClear {
     if (expires <= Date.now()) return null;
     const tag = this.tag('browser', owner);
     if (this.closed) throw new Error('Session coordination closed');
-    const attempt = { tag, cancelled: false };
+    const attempt = { tag, cancelled: false, cleared: false };
     this.registering.add(attempt);
     try {
       const worker = await this.lease();
+      if (attempt.cleared) throw new RegistrationCleared();
       if (attempt.cancelled) return null;
       const values = [ticket, worker, tag,
         caseId ? this.tag('case', caseId) : null, new Date(expires), !!caseId && !associated];
@@ -194,27 +214,29 @@ export class SessionClear {
         if (attempt.cancelled) return false;
         // Subtract elapsed local monotonic time from a DB clock sample.
         // This conservative lower bound includes waits before pool checkout.
-        const sample = await client.query('SELECT clock_timestamp()::text AS sampled');
+        const sample = await client.query(
+          'SELECT EXTRACT(EPOCH FROM (clock_timestamp() - cleared_at)) * 1000 AS elapsed_ms FROM public.session_clear_barriers WHERE owner_tag=$1', [tag]);
         const elapsed = Math.max(0, performance.now() - started);
+        if (sample.rowCount && Number(sample.rows[0].elapsed_ms) <= elapsed) throw new RegistrationCleared();
         if (attempt.cancelled || !this.usable(ticket)) return false;
         const result = await client.query(
           `INSERT INTO public.session_clear_tickets (ticket, worker, owner_tag, case_tag, expires_at, parent_case)
            SELECT $1, $2, $3, $4, $5, $6
-           WHERE NOT EXISTS (SELECT 1 FROM public.session_clear_barriers
-             WHERE owner_tag=$3 AND cleared_at >= $7::timestamptz - $8 * interval '1 millisecond')
-           AND EXISTS (SELECT 1 FROM public.session_clear_workers
+           WHERE EXISTS (SELECT 1 FROM public.session_clear_workers
              WHERE worker=$2 AND lease_until > clock_timestamp())` + (associated ? `
            AND EXISTS (SELECT 1 FROM public.session_clear_tickets JOIN public.session_clear_workers USING (worker)
              WHERE owner_tag=$3 AND case_tag=$4 AND parent_case AND NOT revoked
-               AND expires_at > clock_timestamp() AND lease_until > clock_timestamp())` : ''), [...values, sample.rows[0].sampled, elapsed]);
+               AND expires_at > clock_timestamp() AND lease_until > clock_timestamp())` : ''), values);
         return !!result.rowCount;
       }, true);
       if (!inserted) {
         this.local.delete(ticket);
+        if (attempt.cleared) throw new RegistrationCleared();
         return null;
       }
       if (attempt.cancelled || !this.usable(ticket)) {
         await this.discard(ticket);
+        if (attempt.cleared) throw new RegistrationCleared();
         return null;
       }
       return ticket;
@@ -305,7 +327,7 @@ export class SessionClear {
   async clear(owner: string, caseId?: string) {
     const tag = this.tag('browser', owner);
     if (!caseId) for (const attempt of this.registering) {
-      if (attempt.tag === tag) attempt.cancelled = true;
+      if (attempt.tag === tag) attempt.cleared = attempt.cancelled = true;
     }
     // A stalled connection or cleanup must not leave the caller waiting forever.
     const limit = Date.now() + this.timeoutMs;

@@ -1,4 +1,5 @@
 /** Replayed research qualifications attached to the full inventory; never clearance. */
+import {originalFiles} from './property-court.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL,fileURLToPath} from 'node:url';
@@ -13,9 +14,10 @@ export const qualificationSpecs=[
  ['new-york-religious-property','candidate-profile.json','records','religious_property_incorporation_and_application',['enactment.json','pins.json','candidate-sources.json']],
  ['new-york-informational-copy','candidate-copy.json','rows','informational_copy',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
  ['new-york-misdemeanor-chronology','candidate-chronology.json','records','2019_misdemeanor_imprisonment_chronology',['enactments.json']],
+ ['new-york-mischief-history','candidate-profile.json','records','mischief_amendment_2008',['A614.json']],
  ['new-york-mischief-trespass-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json','enclosure-court.mjs','enclosure-court.json','enclosure-court.pdf','check-enclosure.py']],
  ['new-york-property-remaining-instructions','candidate-instructions.json','records','instruction_qualifications',['railroad-court.mjs','railroad-court.json','railroad-court.pdf','railroad.mjs','railroad.json','S3451B.pdf','check-railroad.py','instruction-excerpts.json']],
- ['new-york-school-camp-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
+ ['new-york-school-camp-instructions','candidate-instructions.json','records','instruction_qualifications',['instruction-excerpts.json','camp-offense.mjs','camp-offense.json','camp-followup.mjs','camp-followup-evidence.json','camp-regulations.mjs','camp-regulations.json','regulations/historical.pdf','regulations/committee.pdf','regulations/adoption.pdf','camp-comparison.mjs','camp-browser.json','regulations/final.pdf','check-camp-pages.py','camp-court.json','court/camp.pdf']]
 ];
 export async function loadQualifications(){
  const profiles=[];
@@ -23,12 +25,15 @@ export async function loadQualifications(){
   const directory=path.join(root,name),raw=fs.readFileSync(path.join(directory,file),'utf8'),packet=JSON.parse(raw);
   const module=await import(pathToFileURL(path.join(directory,'review.mjs')).href);
   if(JSON.stringify(module.build())!==JSON.stringify(packet))throw Error('Qualification research replay mismatch');
-  const artifacts=[file,'review.mjs',...extra].map(f=>({path:`scripts/data-review/${name}/${f}`,sha256:hash(fs.readFileSync(path.join(directory,f)))}));
+  const artifacts=[file,'review.mjs',...extra,...originalFiles(name)].map(f=>({path:`scripts/data-review/${name}/${f}`,sha256:hash(fs.readFileSync(path.join(directory,f)))}));
+  if(originalFiles(name).length)for(const shared of ['property-court.mjs','check-property-court.py']){
+   artifacts.push({path:'scripts/data-review/new-york-readiness/'+shared,sha256:hash(fs.readFileSync(path.join(root,'new-york-readiness',shared)))});
+  }
   profiles.push({name,kind,rowsField,packetHash:hash(raw),artifacts,packet});
  }
  return profiles;
 }
-function checkBindings(value,sources){
+export function checkBindings(value,sources){
  if(!value||typeof value!=='object')return;
  if(typeof value.sourceKey==='string'&&/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT|EDN|MHY|SOS|PBG|CVP|GMU|PBS|EXC):/.test(value.sourceKey)){
   const source=sources.find(s=>s.sourceKey===value.sourceKey);

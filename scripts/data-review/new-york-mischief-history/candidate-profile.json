@@ -1,0 +1,132 @@
+{
+  "status": "amendment_replay_only",
+  "evidenceSha256": "7d98a623e7b0a3bcddaaea4d0c32b2d68bf4ba25a8c51cb96ea02d043411f8bb",
+  "chapter": "L. 2008 ch. 69",
+  "bill": "A614",
+  "signedDate": "2008-05-07",
+  "effectiveDate": "2008-07-06",
+  "lead": {
+    "sourceKey": "ny:PEN:145.00",
+    "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+    "start": 0,
+    "end": 222,
+    "text": "§ 145.00 Criminal mischief in the fourth degree.\n\nA person is guilty of criminal mischief in the fourth degree when,\nhaving no right to do so nor any reasonable ground to believe that he or\nshe has such right, he or she:\n\n"
+  },
+  "grade": {
+    "sourceKey": "ny:PEN:145.00",
+    "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+    "start": 1281,
+    "end": 1345,
+    "text": "Criminal mischief in the fourth degree is a class A misdemeanor."
+  },
+  "records": [
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(1)",
+      "amendment": "existing_branch_amended_section",
+      "provision": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 222,
+        "end": 279,
+        "text": "1. Intentionally damages property of another person; or\n\n"
+      },
+      "clearsHold": false,
+      "publicationReady": false
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(2)",
+      "amendment": "existing_branch_amended_section",
+      "provision": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 279,
+        "end": 469,
+        "text": "2. Intentionally participates in the destruction of an abandoned\nbuilding as defined in section one thousand nine hundred seventy-one-a\nof the real property actions and proceedings law; or\n\n"
+      },
+      "clearsHold": false,
+      "publicationReady": false
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(3)",
+      "amendment": "existing_branch_amended_section",
+      "provision": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 469,
+        "end": 572,
+        "text": "3. Recklessly damages property of another person in an amount\nexceeding two hundred fifty dollars; or\n\n"
+      },
+      "clearsHold": false,
+      "publicationReady": false
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(4)(a)",
+      "amendment": "new_emergency_branch",
+      "provision": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 774,
+        "end": 940,
+        "text": "(a) is\nattempting to seek or is engaged in the process of seeking emergency\nassistance from police, law enforcement, fire or emergency medical\nservices personnel; or "
+      },
+      "sharedEmergencyElements": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 572,
+        "end": 774,
+        "text": "4. With intent to prevent a person from communicating a request for\nemergency assistance, intentionally disables or removes telephonic, TTY\nor similar communication sending equipment while that person: "
+      },
+      "ownership": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 1143,
+        "end": 1281,
+        "text": "The fact that the defendant has an ownership interest\nin such equipment shall not be a defense to a charge pursuant to this\nsubdivision.\n\n"
+      },
+      "clearsHold": false,
+      "publicationReady": false
+    },
+    {
+      "id": "ny-vandalism",
+      "section": "145.00",
+      "subdivision": "(4)(b)",
+      "amendment": "new_emergency_branch",
+      "provision": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 940,
+        "end": 1143,
+        "text": "(b) is attempting to seek or is engaged in the\nprocess of seeking emergency assistance from another person or entity in\norder to protect himself, herself or a third person from imminent\nphysical injury. "
+      },
+      "sharedEmergencyElements": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 572,
+        "end": 774,
+        "text": "4. With intent to prevent a person from communicating a request for\nemergency assistance, intentionally disables or removes telephonic, TTY\nor similar communication sending equipment while that person: "
+      },
+      "ownership": {
+        "sourceKey": "ny:PEN:145.00",
+        "contentSha256": "8d0783b51b9deab32d317d01f8726193c4028f0a0fc1dcbadd0f20889afef7e2",
+        "start": 1143,
+        "end": 1281,
+        "text": "The fact that the defendant has an ownership interest\nin such equipment shall not be a defense to a charge pursuant to this\nsubdivision.\n\n"
+      },
+      "clearsHold": false,
+      "publicationReady": false
+    }
+  ],
+  "remainingRequirements": [
+    "Earlier versions and applicable dates",
+    "Judicial and instruction scope",
+    "Language and product review"
+  ]
+}
