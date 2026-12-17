@@ -35,3 +35,7 @@ node --import tsx scripts/source-monitor/ny-tx-monitor.mjs --inventory --state b
 npx vitest run tests/texas-mischief-*.test.ts tests/ny-tx-source-monitor.test.ts
 npm run test:batch-consistency
 ```
+
+## Punishment boundaries
+
+[Penal Code Chapter 12](https://tcss.legis.texas.gov/docs/PE/htm/PE.12.htm) separates the two ordinary state jail priors in §12.425(a) from the two other, sequential felony priors in (b). The latter sequence also matters under §12.42(d), which excludes §12.35(a) state jail felonies as current and prior offenses. Section 12.425(c) has its own one-prior rule for a current §12.35(c) offense. The application of §12.44 to enhanced punishment remains open for each of the six choices.

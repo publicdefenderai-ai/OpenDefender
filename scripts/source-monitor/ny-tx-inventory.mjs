@@ -125,6 +125,12 @@ export async function newYorkInventory() {
     entries:navigation.filter(n => n.kind === 'penal_article').map(n => ({id:n.id})),dependents:[]});
   return mergeSources(items);
 }
+export function livestockExcerptErrors(act,artifact) {
+  const expected='0b9bf31ab945dd66b978d1e5ababfdc9479571d9ed31940d5e761ddd9a22e1a6';
+  return typeof act.text==='string' && hash(act.text)===expected && act.textSha256===expected ? []
+    : [{artifact,recordSha256:hash(JSON.stringify(act)),code:'retained_livestock_excerpt_mismatch'}];
+}
+
 export function texasInventory(raw = read('scripts/data-review/output/tx-source-manifest.json'), ledger = read('docs/state-completion/texas.json')) {
   const manifest = expandTexasManifest(raw), items = [];
   for (const r of manifest.catalogRecords) for (const p of r.provisions) {
@@ -161,7 +167,8 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
       versions:[{text:d.text,title:d.title,sha256:d.textSha256}],artifacts,dependents:heldScopes(id)});
   }
   items.push({id:'TX:document:'+livestock.act.sourceUrl,state:'TX',kind:'document',url:livestock.act.sourceUrl,
-    rawHashes:[livestock.act.htmlSha256],artifacts:[livestockPath],dependents:heldScopes('tx:AG:161.041')});
+    rawHashes:[livestock.act.htmlSha256],artifacts:[livestockPath],retainedErrors:livestockExcerptErrors(livestock.act,livestockPath),
+    dependents:heldScopes('tx:act:SB00705F')});
   // Unpublished direct-trafficking research has no charge IDs yet. Retain
   // scope associations separately from the manifest's exact bindings.
   const comparisonPath='scripts/data-review/texas-trafficking/comparison.json';
