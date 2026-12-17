@@ -653,7 +653,7 @@ export default {
           "juryInstructions": { "title": "Jury-instruction references", "summary": "Selected instruction-series names, numbers, and public document paths associated with charge records.", "freshness": "Coverage is maintained selectively and should be checked against the issuing court.", "limitation": "Some series are paywalled and not all charges or jurisdictions have an instruction reference.", "evidence": "The overlay contains selected instruction references; a citation number is not proof that the current instruction has that wording." },
           "validation": { "title": "External validation services", "summary": "Optional provider lookups support citation, case-law, statute, and municipal-ordinance checks.", "freshness": "Provider availability and responses can change at request time.", "limitation": "Conditional validation is not guaranteed legal accuracy. Provider coverage, authentication, rate limits, and query quality affect results.", "evidence": "The documented services include CourtListener, OpenLaws, and LOCUS-v1. LOCUS is supplementary for local ordinances only." },
           "statistics": { "title": "Statistics cited in content", "summary": "Public statistical references used in educational and support content, separate from the legal-rule datasets.", "freshness": "Statistics can age even when the publication remains available; the cited edition matters.", "limitation": "BJS analytics and live crime-statistics APIs are not active product data sources. Historical statistics do not predict an individual case.", "evidence": "Named references include the U.S. Sentencing Commission FY 2024 Sourcebook and BJS studies on felony defendants and pretrial detention; check the cited publication for scope and date." },
-          "ai": { "title": "AI guidance provider", "summary": "Disclosure of the external provider used for case guidance, summaries, and document assistance.", "freshness": "Provider and model details can change; review the current product disclosure.", "limitation": "AI output may be incomplete, estimated, mistranslated, or wrong. It is not a lawyer, legal advice, or a substitute for the cited source.", "evidence": "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before processing, OpenDefender attempts to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers, but redaction may miss details. API prompts are not used to train models; Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged." }
+          "ai": { "title": "AI guidance provider", "summary": "Disclosure of the external provider used for case guidance, summaries, and document assistance.", "freshness": "Provider and model details can change; review the current product disclosure.", "limitation": "AI output may be incomplete, estimated, mistranslated, or wrong. It is not a lawyer, legal advice, or a substitute for the cited source.", "evidence": "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before AI processing, OpenDefender tries to remove common identifiers such as phone numbers, email addresses and Social Security numbers. Names, case numbers and other identifying details may remain. API prompts are not used to train models; Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged." }
         }
       }
     },
@@ -5535,12 +5535,12 @@ export default {
         "description": "Public guidance does not require a name, email address, or phone number. We use an essential six-hour session cookie for security and record ownership. Case records are held in temporary server memory and expire after about six hours, or sooner on service restart."
       },
       "anonymizedData": {
-        "title": "Anonymized Data Only",
-        "description": "We may collect anonymized, aggregated data for the following purposes:",
+        "title": "Aggregate usage information",
+        "description": "You can use public guidance without creating an account. We may use aggregate usage information to improve the service in the following ways.",
         "usage": {
           "metrics": "Understanding how our platform is used to improve user experience",
           "improvements": "Identifying features and resources that are most helpful",
-          "integrations": "Providing anonymized insights to third parties who wish to integrate our services into their platforms"
+          "integrations": "Sharing aggregate usage information with organizations that want to integrate our services"
         }
       },
       "noSharing": {
@@ -5557,7 +5557,7 @@ export default {
       },
       "piiRedaction": {
         "title": "Additional safeguard: automated redaction before AI processing",
-        "description": "Before AI processing, we attempt to redact common identifiers such as phone numbers, email addresses, and Social Security numbers. Automated redaction may miss sensitive details, so it is a safeguard, not a guarantee. AI inputs are processed by Anthropic."
+        "description": "Before sending information to Anthropic for AI processing, we try to remove common identifiers such as phone numbers, email addresses and Social Security numbers. Names, case numbers and other identifying details may remain."
       },
       "autoDelete": {
         "title": "Short-lived case records",
@@ -5649,7 +5649,7 @@ export default {
       },
       "logs": {
         "title": "Server Logs",
-        "description": "Our web servers may temporarily collect standard technical information such as IP addresses, browser type, and access times for security and troubleshooting purposes. These logs are retained for a limited time and are not used to identify individual users."
+        "description": "OpenDefender and its hosting provider may process IP addresses, session identifiers, browser type and access times for security and troubleshooting. Technical logs have separate retention periods from case records."
       },
       "external": {
         "title": "External Data Sources",
@@ -8697,21 +8697,22 @@ export default {
       "p3": "Static rights, support, screening, and resource pages do not generate their text with AI at request time. Their content draws from public legal sources and curated or sometimes synthesized datasets, and may still be incomplete, estimated, outdated, mistranslated, or wrong.",
       "p4": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules.",
       "p5": "AI-generated text is not a substitute for advice from a licensed attorney and is not tailored to every fact. AI can omit information, make mistakes, or produce outdated citations. Verify important details, deadlines, and citations with an attorney and current official sources.",
-      "p6_pre": "Before AI processing, we attempt to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers. Automated redaction may miss sensitive details, so avoid submitting unnecessary personal information. See our",
+      "p6_pre": "We try to remove common identifiers before AI processing. Names, case numbers and other identifying details may remain. Avoid sharing unnecessary personal information. See our",
       "p6_post": "for the full details on data handling."
     },
     "screeningTools": {
       "title": "Screening and Eligibility Tools",
-      "p1": "The Record Clearance Eligibility Screener is a decision tree — it uses no AI and makes no server calls. It runs entirely in your browser. No data is transmitted or stored.",
-      "p2": "The Collateral Consequences Screener is a yes/no questionnaire that flags life-area risks (housing, employment, immigration, custody, and more) based on your answers. It uses no AI and makes no server calls. Everything runs in your browser — no data leaves your device.",
-      "p3": "The Public Defender Intake Checklist is an electronic intake form for attorneys and advocates. It runs entirely in your browser, makes no server calls, and generates a downloadable .docx file locally on your device. No data is transmitted or stored on our servers.",
+      "p1": "The Record Clearance Eligibility Screener uses a decision tree to process your answers in your browser without AI.",
+      "p2": "The Collateral Consequences Screener also processes your answers in your browser without AI. It flags possible effects on housing, employment, immigration, custody and other areas of life.",
+      "p3": "The Public Defender Intake Checklist lets attorneys and advocates enter answers and create a .docx file in their browser. Downloads remain on the device.",
+      "browserRequests": "These three tools do not send your answers to our servers. Your browser still makes ordinary requests to load the pages.",
       "p4": "The Mitigation Memo Builder's core form and local .docx export run in your browser. Its optional AI Polish feature sends populated fields through our server to Anthropic's Claude. OpenDefender does not write that request to a persistent memo database, but standard operational processing applies and Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions.",
       "p5": "The Rap Sheet Error Identification Guide and FCRA rights information are informational only. They describe general processes and rights. Verify all dispute procedures and deadlines directly with the relevant agency — the FBI, your state criminal repository, or the background check company."
     },
     "publicApi": {
       "title": "Public API",
       "intro": "OpenDefender offers a free, read-only public API at /api/v1/ that lets third-party developers and legal aid organizations embed our legal reference data — charges, statutes, diversion programs, and glossary terms — into their own tools and websites.",
-      "item1": "All API endpoints are read-only — no user data is submitted or collected through the API",
+      "item1": "The public API provides read-only access to reference data. Requests can include search terms and technical information such as IP addresses.",
       "item2": "AI-powered guidance is not available through the public API — it requires direct use of the site",
       "item3": "Data returned through the API is general legal reference information — it is not legal advice and does not establish an attorney-client relationship",
       "item4": "Third parties who embed our data or widgets are responsible for including appropriate disclaimers in their own applications",

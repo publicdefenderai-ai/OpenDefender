@@ -49,3 +49,35 @@ for (const [lang, locale] of Object.entries({ en, es, zh })) {
     expect(JSON.stringify(locale.translation.legalGuidance)).toMatch(/exceptions|excepciones|法律要求/);
   });
 }
+
+for (const [lang, locale] of Object.entries({ en, es, zh })) {
+  it('limits privacy assurances to the relevant data and tools in ' + lang, () => {
+    const { privacyPolicy, disclaimers } = locale.translation;
+    const { anonymizedData } = privacyPolicy.principles;
+    expect(anonymizedData.title).toMatch(/aggregate|agregada|汇总/i);
+    expect(JSON.stringify(anonymizedData)).not.toMatch(/anonym|anonimiz|匿名/i);
+    const logs = privacyPolicy.technical.logs.description;
+    expect(logs).toContain('IP');
+    expect(logs).toMatch(/session identifiers|identificadores de sesión|会话标识符/);
+    expect(logs).not.toMatch(/not used to identify|no se utilizan para identificar|不会用于识别/i);
+    const sourceNotice = locale.translation.home.dataSources.transparency.items.ai.evidence;
+    for (const text of [privacyPolicy.caseData.piiRedaction.description, disclaimers.aiDisclosure.p6_pre, sourceNotice]) {
+      expect(text).toMatch(/names|nombres|姓名/i);
+      if (lang === 'zh') expect(text).toMatch(/AI 处理前.*遮盖/);
+      expect(text).toMatch(/case numbers|números de caso|案号/);
+      expect(text).toMatch(/may remain|pueden quedar|可能保留/i);
+    }
+    expect(anonymizedData.description).toMatch(/may use aggregate|Podemos usar información de uso agregada|可能会使用汇总/);
+    expect(anonymizedData.description).not.toMatch(/across visits|distintas visitas|多次访问/);
+    const tools = disclaimers.screeningTools;
+    if (lang !== 'en') {
+      expect(tools.p1).toContain(locale.translation.screener.title);
+      expect(tools.p2).toContain(locale.translation.home.doors.door2.link3);
+      expect(tools.p3).toContain(locale.translation.howTo.sections.attorneyTools.intakeChecklist.title);
+    }
+    expect([tools.p1,tools.p2,tools.p3].join(' ')).not.toMatch(/no server calls|no realiza llamadas|不.*服务器/);
+    expect(tools.browserRequests).toMatch(/ordinary requests|solicitudes habituales|常规网站请求/);
+    expect(tools.browserRequests).toMatch(/do not send your answers|no envían sus respuestas|不会将您的回答/);
+    expect(disclaimers.publicApi.item1).toMatch(/search terms|términos de búsqueda|搜索词/);
+  });
+}
