@@ -811,3 +811,18 @@ describe('Selected locations, stages and audit charges', () => {
     }
   });
 });
+
+describe('guidance claim boundaries', () => {
+  it.each([
+    ['en', ['Section 8 housing may be affected.', 'For help with fines call 211.', 'Under 18 years old, juvenile court may apply.', 'Bring 3 months of pay stubs to court.', 'A second-degree assault allegation may be disputed.'],
+      ['Section 8888 applies.', 'A third-degree assault allegation.', 'A fine of 500 applies.', 'Up to a year in jail.', 'File within 5 days.']],
+    ['es', ['La vivienda de la Sección 8 puede verse afectada.', 'Para ayuda con multas llame al 211.', 'Para menores de 18 años existe el tribunal juvenil.', 'Una agresión en segundo grado.'],
+      ['Agresión en tercer grado.', 'Hasta un año de prisión.', 'La audiencia es en 3 días.', 'Una multa de 500 dólares.']],
+    ['zh', ['第8节住房补贴可能受到影响。', '有关罚款，可以一起咨询。', '罚款问题请致电211。', '二级袭击指控。'],
+      ['三级袭击指控。', '半年监禁。', '罚金为500美元。', '必须在48小时内提审。']],
+  ] as const)('keeps supported %s guidance while excluding unverified legal claims', (language, keep, remove) => {
+    const out = scopeGuidanceToSelectedCharges({warnings:[...keep,...remove]},
+      {...BASE_CASE, jurisdiction:'NY', charges:['ny-assault-in-the-second-degree'], language} as any);
+    expect(out.warnings).toEqual(keep);
+  });
+});

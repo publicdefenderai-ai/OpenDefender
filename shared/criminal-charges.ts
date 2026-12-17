@@ -1,5 +1,5 @@
 import { hasSentencingClaim, hasProceduralClock } from './guidance-claims';
-import { canOfferCharge } from "./guidance-fact-policy";
+import { canOfferCharge } from "./guidance-degree";
 import { arizonaAssault, arizonaAssaultPenalty, retiredArizonaAssault } from './arizona-assault';
 import { TEXAS_BASELINE_HOLD_IDS } from "./texas-baseline-hold";
 import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from './new-york-placeholder-hold';
@@ -94476,7 +94476,17 @@ export function publicCharge(charge: CriminalCharge): CriminalCharge {
     descriptionEs: description(charge.descriptionEs),
     descriptionZh: description(charge.descriptionZh),
     specificRights: charge.specificRights.filter(safeText),
-    urgentActions: charge.urgentActions.filter(safeText),
+    urgentActions: [...new Set(charge.urgentActions.flatMap(action => {
+      if (safeText(action)) return [action];
+      if (!hasProceduralClock(action)) return [];
+      const agency = action.match(/\b(?:DMV|MVD|MVA|DPS|BMV|ALS|DOL)\b/i)?.[0];
+      if (/hearing/i.test(action)) {
+        const kind = agency ?? (/license|administrative/i.test(action) ? 'administrative' : '');
+        return ['The deadline to request a ' + (kind ? kind + ' ' : '') +
+          'hearing can be short. The notice or issuing agency may give the deadline.'];
+      }
+      return ['A procedural deadline may be short. The relevant notice or court papers may give the date.'];
+    }))],
     commonDefenses: charge.commonDefenses.filter(safeText),
     evidenceToGather: charge.evidenceToGather.filter(safeText),
     ...(!reviewed && (charge.maxPenalty === arizonaAssaultPenalty.en

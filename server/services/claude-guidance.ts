@@ -1,4 +1,4 @@
-import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
+import { withoutHousingProgram, hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
 import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
 import { citationReminder } from './guidance-citation-reminder';
 import { arizonaCustody, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
@@ -236,6 +236,19 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh])
     .filter((label): label is string => !!label)
     .map(label => new RegExp(escapeRegExp(label), 'gi'));
+  // Only allow reordered or translated degrees paired with the same allegation.
+  // A degree that belongs to a different selected offense is not interchangeable.
+  for (const charge of selected) {
+    const noun = charge.name.match(/\b(assault|murder|theft|robbery|burglary)\b/i)?.[1].toLowerCase();
+    const number = charge.name.match(/\b(first|second|third|fourth|fifth)[ -]degree\b/i)?.[1].toLowerCase();
+    if (!noun || !number || !new RegExp('^(' + noun + ' (?:in the )?' + number + ' degree|' + number + '[ -]degree ' + noun + ')$', 'i').test(charge.name)) continue;
+    titles.push(new RegExp('\\b' + number + '[ -]degree ' + noun + '\\b|\\b' + noun + ' (?:in the )?' + number + ' degree\\b', 'gi'));
+    if (noun === 'assault') {
+      const index = ['first','second','third','fourth','fifth'].indexOf(number);
+      titles.push(new RegExp('(?:agresión|asalto) (?:en |de )?' + ['primer','segundo','tercer','cuarto','quinto'][index] + ' grado\\b', 'gi'),
+        new RegExp('一二三四五'[index] + '级(?:袭击|攻击|伤害)', 'g'));
+    }
+  }
   const unknownGrade = (text: string) => {
     const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
     return hasUnsupportedDegree('', remainder) ||
@@ -245,7 +258,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   // Match complete numeric references. A prefix such as § 123 is not § 123.4.
   const references = new Set(citations.flatMap(citation => citation.match(/[0-9][\w.-]*(?:\(\w+\))*/g) ?? []));
   const unsupportedSection = (text: string) => Array.from(
-    text.matchAll(/(?:§+|\bsection|\bsección)\s*([0-9][\w.-]*(?:\(\w+\))*)/gi)
+    withoutHousingProgram(text).matchAll(/(?:§+|\bsection|\bsección)\s*([0-9][\w.-]*(?:\(\w+\))*)/gi)
   ).some(match => !references.has(match[1].replace(/\.$/, '')));
 
   const allowsDistribution = ids.some(id => /distribution/.test(id));

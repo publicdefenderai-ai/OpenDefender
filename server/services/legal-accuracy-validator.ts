@@ -27,7 +27,7 @@ import { arizonaCustody } from './arizona-guidance';
 import { storage } from '../storage';
 import { classifyChargesForGuidance, getChargeById } from '@shared/criminal-charges';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
-import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
+import { withoutHousingProgram, hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
 import { openLawsClient } from './openlaws-client';
 import { caseLawValidator, type PrecedentCase, type CaseLawValidationResult } from './case-law-validator';
 import { devLog, opsLog } from '../utils/dev-logger';
@@ -108,26 +108,21 @@ export interface CaseContext {
   custodyStatus?: string;
 }
 
-const CITATION_PATTERNS = [
-  /(?:§|section)\s*(\d+[\w.-]*)/gi,
-  /(\d+)\s+(?:U\.?S\.?C\.?|USC)\s*§?\s*(\d+)/gi,
-  /(?:Cal\.?\s*)?(?:Penal|Pen\.?)\s*(?:Code)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:N\.?Y\.?\s*)?(?:Penal|Pen\.?)\s*(?:Law)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:Tex\.?\s*)?(?:Penal|Pen\.?)\s*(?:Code)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:Fla\.?\s*)?(?:Stat\.?|Statutes?)\s*§?\s*(\d+[\w.-]*)/gi,
-];
-
+// Prefer one qualified citation to overlapping fragments (e.g. USC and §).
+const legalReference = /(?:\b\d+\s+U\.?S\.?C\.?\s*§?|\b(?:(?:Cal|N\.?Y|Tex|Fla)\.?\s*)?(?:(?:Penal|Pen\.?)\s*(?:Code|Law)|Stat\.?|Statutes?)\s*§?|§+|\bsection\b)\s*\d[\w-]*(?:\.[\w-]+)*(?:\(\w+\))*/gi;
 function extractCitations(text: string): string[] {
-  const citations: string[] = [];
-  
-  for (const pattern of CITATION_PATTERNS) {
-    const matches = Array.from(text.matchAll(new RegExp(pattern.source, pattern.flags)));
-    for (const match of matches) {
-      citations.push(match[0].trim());
-    }
-  }
-  
-  return Array.from(new Set(citations));
+  return [...new Set(withoutHousingProgram(text).match(legalReference) ?? [])];
+}
+
+function sameCitation(reference: string, stored: string, allowShort: boolean) {
+  const key = (value: string) => value.toLowerCase().replace(/\s+/g, '').replace(/\.$/, '');
+  if (key(reference) === key(stored)) return true;
+  if (!allowShort || !/^(?:§|section\b)/i.test(reference)) return false;
+  // A state shorthand never verifies a federal title, a prefix or a sibling.
+  const section = reference.replace(/^(?:§+|section)\s*/i, '');
+  return extractCitations(stored).some(full =>
+    !/u\.?s\.?c/i.test(full) &&
+    full.match(/\d[\w-]*(?:\.[\w-]+)*(?:\(\w+\))*$/)?.[0] === section);
 }
 
 async function validateCitations(
@@ -168,7 +163,7 @@ async function validateCitations(
     ? await storage.getStatutes('federal') 
     : [];
   
-  const allStatutes = [...statutes, ...federalStatutes];
+
   let openLawsStatus: 'available' | 'unavailable' | 'not_run' = includeLiveStatuteLookup ? 'unavailable' : 'not_run';
   let lookupFailed = false;
   const sourceController = includeLiveStatuteLookup ? new AbortController() : undefined;
@@ -178,9 +173,8 @@ async function validateCitations(
   
   try {
     for (const citation of citations) {
-      const found = allStatutes.some(statute =>
-        statute.citation.trim().toLowerCase() === citation.trim().toLowerCase()
-      );
+      const found = statutes.some(statute => sameCitation(citation, statute.citation, normalizedJurisdiction !== 'federal')) ||
+        federalStatutes.some(statute => sameCitation(citation, statute.citation, false));
 
       if (found) {
         verified++;
@@ -247,7 +241,7 @@ function checkCatalog(guidance: GuidanceToValidate, context: CaseContext) {
   for (const actual of classifications) {
     const row = actual.id && expected.get(actual.id);
     if (!row || seen.has(row.id) || actual.title !== row.title || actual.name !== row.name ||
-        actual.classification !== row.classification || actual.code !== row.code ||
+        actual.classification !== row.classification || (actual.code ?? '') !== (row.code ?? '') ||
         JSON.stringify(actual.categories) !== JSON.stringify(row.categories) ||
         actual.verifiedCitation !== row.verifiedCitation || actual.maxPenalty !== row.maxPenalty) {
       issues.push({ type: 'penalty_mismatch', severity: 'error', field: 'chargeClassifications',
