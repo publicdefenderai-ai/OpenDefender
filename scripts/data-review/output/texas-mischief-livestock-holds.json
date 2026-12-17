@@ -1,0 +1,163 @@
+{
+  "ledger": "TX-H08",
+  "applications": [
+    {
+      "subdivision": "28.03(a)(1)",
+      "grading": "28.03(i)",
+      "path": "BSE",
+      "status": "hold",
+      "dependencies": [
+        "tx:PE:28.03",
+        "tx:AG:161.001",
+        "tx:AG:1.003"
+      ],
+      "requirements": [
+        "livestock_cross_reference",
+        "subsection_k_exclusions"
+      ]
+    },
+    {
+      "subdivision": "28.03(a)(1)",
+      "grading": "28.03(i)",
+      "path": "commission_listed",
+      "status": "hold",
+      "dependencies": [
+        "tx:PE:28.03",
+        "tx:AG:161.001",
+        "tx:AG:1.003",
+        "tx:AG:161.041",
+        "tx:act:SB00705F"
+      ],
+      "requirements": [
+        "livestock_cross_reference",
+        "commission_rule_version",
+        "subsection_k_exclusions"
+      ]
+    },
+    {
+      "subdivision": "28.03(a)(2)",
+      "grading": "28.03(i)",
+      "path": "BSE",
+      "status": "hold",
+      "dependencies": [
+        "tx:PE:28.03",
+        "tx:AG:161.001",
+        "tx:AG:1.003"
+      ],
+      "requirements": [
+        "livestock_cross_reference",
+        "subsection_k_exclusions"
+      ]
+    },
+    {
+      "subdivision": "28.03(a)(2)",
+      "grading": "28.03(i)",
+      "path": "commission_listed",
+      "status": "hold",
+      "dependencies": [
+        "tx:PE:28.03",
+        "tx:AG:161.001",
+        "tx:AG:1.003",
+        "tx:AG:161.041",
+        "tx:act:SB00705F"
+      ],
+      "requirements": [
+        "livestock_cross_reference",
+        "commission_rule_version",
+        "subsection_k_exclusions"
+      ]
+    },
+    {
+      "subdivision": "28.03(a)(3)",
+      "grading": "28.03(i)",
+      "path": "BSE",
+      "status": "hold",
+      "dependencies": [
+        "tx:PE:28.03",
+        "tx:AG:161.001",
+        "tx:AG:1.003"
+      ],
+      "requirements": [
+        "livestock_cross_reference"
+      ]
+    },
+    {
+      "subdivision": "28.03(a)(3)",
+      "grading": "28.03(i)",
+      "path": "commission_listed",
+      "status": "hold",
+      "dependencies": [
+        "tx:PE:28.03",
+        "tx:AG:161.001",
+        "tx:AG:1.003",
+        "tx:AG:161.041",
+        "tx:act:SB00705F"
+      ],
+      "requirements": [
+        "livestock_cross_reference",
+        "commission_rule_version"
+      ]
+    }
+  ],
+  "captures": {
+    "tx:AG:1.003": {
+      "code": "AG",
+      "section": "1.003",
+      "title": "DEFINITIONS.",
+      "text": "Sec. 1.003. DEFINITIONS. In this code: (1) \"Commissioner\" means the commissioner of agriculture. (2) \"Department\" means the Department of Agriculture. (3) \"Livestock\" means cattle, horses, mules, asses, sheep, goats, llamas, alpacas, exotic livestock, including elk and elk hybrids, and hogs, unless otherwise defined. Acts 1981, 67th Leg., p. 1015, ch. 388, Sec. 1, eff. Sept. 1, 1981. Amended by Acts 2003, 78th Leg., ch. 604, Sec. 1, eff. Sept. 1, 2003. Amended by: Acts 2007, 80th Leg., R.S., Ch. 1094 (H.B. 3300), Sec. 1, eff. June 15, 2007. Acts 2009, 81st Leg., R.S., Ch. 165 (H.B. 375), Sec. 1, eff. May 27, 2009.",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/AG/htm/AG.1.htm#1.003",
+      "retrievedAt": "2026-12-17T05:57:53.925Z",
+      "effectiveDateStart": "May 27, 2009",
+      "chapterSha256": "f0ff3d7d59b32c9f9eb0d68445de20aef7fffc5fc672c40fc950d303a672e5ba",
+      "textSha256": "1ebab67ca81081fa149036dc3bc5e741cdf189cee3dd888cfa1f9dbb62a97bb4",
+      "snapshotHash": "5ae6854cccbcafeae2684989cd801707b3ad92f58a56f4625709c758445fcdb0"
+    },
+    "tx:AG:161.001": {
+      "code": "AG",
+      "section": "161.001",
+      "title": "DEFINITIONS.",
+      "text": "Sec. 161.001. DEFINITIONS. (a) In this chapter: (1) \"Animal\" includes livestock, exotic livestock, domestic fowl, and exotic fowl. (2) \"Commission\" means the Texas Animal Health Commission. (3) Repealed by Acts 2003, 78th Leg., ch. 604, Sec. 5. (4) \"Exotic livestock\" means grass-eating or plant-eating, single-hooved or cloven-hooved mammals that are not indigenous to this state and are known as ungulates, including animals from the swine, horse, tapir, rhinoceros, elephant, deer, and antelope families. (5) \"Exotic fowl\" means any avian species that is not indigenous to this state. The term includes ratites. (b) References in Subchapter A, C, D, E, or H of this chapter to \"livestock,\" \"domestic animals,\" \"domestic fowl,\" or other specifically named animals shall be construed to include all or part of the carcasses of those animals. Acts 1981, 67th Leg., p. 1393, ch. 388, Sec. 1, eff. Sept. 1, 1981. Amended by Acts 1987, 70th Leg., ch. 637, Sec. 6, eff. Aug. 31, 1987; Acts 1989, 71st Leg., ch. 836, Sec. 2, eff. Sept. 1, 1989; Acts 1989, 71st Leg., 1st C.S., ch. 35, Sec. 1, eff. Sept. 1, 1989; Acts 1993, 73rd Leg., ch. 203, Sec. 3, eff. Sept. 1, 1993; Acts 1995, 74th Leg., ch. 554, Sec. 2, eff. Sept. 1, 1995; Acts 2003, 78th Leg., ch. 604, Sec. 5, eff. Sept. 1, 2003.",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/AG/htm/AG.161.htm#161.001",
+      "retrievedAt": "2026-12-17T05:57:53.591Z",
+      "effectiveDateStart": "September 1, 2003",
+      "chapterSha256": "ffc81ec4c986d89df59d44d7c869414e594c994f1e838b83cbd5b6566462852b",
+      "textSha256": "e5a36f938f5f8766de2799c5d782764a7ee5a314890287ac4a5a0b4a11f8d6b5",
+      "snapshotHash": "bf8b7cf6156e034b5411cf98fbf8de1205fddb743d157bb0ef1f5b04cc07146e"
+    },
+    "tx:AG:161.041": {
+      "code": "AG",
+      "section": "161.041",
+      "title": "DISEASE CONTROL.",
+      "text": "Sec. 161.041. DISEASE CONTROL. (a) The commission shall protect all livestock, exotic livestock, domestic fowl, and exotic fowl from diseases the commission determines require control or eradication. The commission shall adopt and periodically update rules listing the diseases that require control or eradication by the commission. Section 2001.0045, Government Code, does not apply to rules adopted under this subsection. (b) The commission may act to eradicate or control any disease or agent of transmission for any disease that affects livestock, exotic livestock, domestic fowl, or exotic fowl, regardless of whether the disease is communicable, even if the agent of transmission is an animal species that is not subject to the jurisdiction of the commission. The commission may adopt any rules necessary to carry out the purposes of this subsection, including rules concerning testing, movement, inspection, and treatment. (c) A person commits an offense if the person knowingly fails to handle, in accordance with rules adopted by the commission, livestock, exotic livestock, domestic fowl, or exotic fowl: (1) infected with a disease listed by the commission by rule under Subsection (a); (2) exposed, as defined by commission rule, to a disease listed by the commission by rule under Subsection (a) if the commission has notified the person that the animal was exposed to the disease; or (3) subject to a testing requirement due to a risk of exposure, as defined by commission rule, to a specific disease if the commission has notified the person of the testing requirement. (d) A person commits an offense if the person knowingly fails to identify or refuses to permit an agent of the commission to identify, in accordance with rules adopted by the commission, livestock, exotic livestock, domestic fowl, or exotic fowl infected with a disease listed by the commission by rule under Subsection (a). (e) An offense under Subsection (c) or (d) of this section is a Class C misdemeanor unless it is shown on the trial of the offense that the defendant has been previously convicted under this section, in which event the offense is a Class B misdemeanor. (f) In complying with this section, the commission may not infringe on or supersede the authority of any other agency of this state, including the authority of the Parks and Wildlife Department relating to wildlife. If a conflict of authority occurs, the commission shall assume responsibility for disease control efforts, but work collaboratively with the other agency to enable each agency to effectively carry out its responsibilities. (g) The commission's authority to control or eradicate an agent of transmission that is an animal species that is not subject to the jurisdiction of the commission is limited to instances when a disease that threatens livestock, exotic livestock, domestic fowl, or exotic fowl has been confirmed or is suspected to exist in that species and the commission determines that a serious threat to livestock, exotic livestock, domestic fowl, or exotic fowl exists. Acts 1981, 67th Leg., p. 1395, ch. 388, Sec. 1, eff. Sept. 1, 1981. Amended by Acts 1989, 71st Leg., ch. 836, Sec. 13, eff. Sept. 1, 1989; Acts 1989, 71st Leg., 1st C.S., ch. 35, Sec. 2, eff. Sept. 1, 1989; Acts 1993, 73rd Leg., ch. 548, Sec. 2, eff. Sept. 1, 1993. Amended by: Acts 2007, 80th Leg., R.S., Ch. 1242 (H.B. 2543), Sec. 11, eff. September 1, 2007. Acts 2015, 84th Leg., R.S., Ch. 77 (S.B. 970), Sec. 1, eff. September 1, 2015. Acts 2021, 87th Leg., R.S., Ch. 849 (S.B. 705), Sec. 8, eff. September 1, 2021.",
+      "sourceUrl": "https://tcss.legis.texas.gov/resources/AG/htm/AG.161.htm#161.041",
+      "retrievedAt": "2026-12-17T05:57:53.591Z",
+      "effectiveDateStart": "September 1, 2021",
+      "chapterSha256": "ffc81ec4c986d89df59d44d7c869414e594c994f1e838b83cbd5b6566462852b",
+      "textSha256": "3d67eb97e2c297eb73c8fe6b6cf6de7bf2e6337883175845b3f0864005afec96",
+      "snapshotHash": "5d554ce62a4953d1fd5f13b24da2a8244f66802d6284b9d5a56b1840584b7c53"
+    }
+  },
+  "act": {
+    "id": "SB00705F",
+    "sourceUrl": "https://capitol.texas.gov/tlodocs/87R/billtext/html/SB00705F.htm",
+    "acquiredAt": "2026-12-16T22:28:52.166073+00:00",
+    "htmlSha256": "c0cc46691eb780ff9e2f2c983dc7929866f294581313aaab0b29f127a4597195",
+    "normalizedSha256": "b17ab5b66d3cb34d9f7ac93e5ab962372f3b3b992199a7a9b69c4322cb0278d3",
+    "sections": [
+      {
+        "section": "36",
+        "start": 28326,
+        "endExclusive": 28862,
+        "sha256": "86c8a073818008415bbaba2f8e4ad98ee5a657758ff36d575e1eaef177ab42ef"
+      },
+      {
+        "section": "38",
+        "start": 28986,
+        "endExclusive": 29630,
+        "sha256": "0ee2f12ed27c4026b4a9bfebc37a86ab6f50474eccf8421987961038953fbc03"
+      }
+    ],
+    "text": "SECTION 36. Section 28.03(i), Penal Code, is amended to read as follows: (i) Notwithstanding Subsection (b), an offense under this section is a felony of the first degree if the property is livestock and the damage is caused by introducing bovine spongiform encephalopathy, commonly known as mad cow disease, or a disease listed in rules adopted [ described ] by the Texas Animal Health Commission under Section 161.041(a), Agriculture Code. In this subsection, \"livestock\" has the meaning assigned by Section 161.001, Agriculture Code.\nSECTION 38. The changes in law made by this Act to Sections 161.041(c) and (d), 164.083(a), and 164.085(a), Agriculture Code, and Section 28.03(i), Penal Code, apply only to an offense or violation committed on or after the effective date of this Act. An offense or violation committed before the effective date of this Act is governed by the law in effect on the date the offense or violation was committed, and the former law is continued in effect for that purpose. For purposes of this section, an offense or violation was committed before the effective date of this Act if any element of the offense or violation occurred before that date.",
+    "textSha256": "0b9bf31ab945dd66b978d1e5ababfdc9479571d9ed31940d5e761ddd9a22e1a6"
+  }
+}

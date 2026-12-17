@@ -5,6 +5,7 @@ import realtyTheft from "./texas-realty-theft.json";
 import mischiefSpecial from "./texas-mischief-special.json";
 import mischiefServices from "./texas-mischief-services.json";
 import mischiefResidual from "./texas-mischief-residual.json";
+import mischiefWeapons from "./texas-mischief-weapons.json";
 import familyPlacement from "./texas-family-placement.json";
 import familyRelationships from "./texas-family-relationships.json";
 import familyDuty from "./texas-family-duty.json";
@@ -100,6 +101,7 @@ export const texasReviewedRecords = [
   ...mischiefSpecial,
   ...mischiefServices,
   ...mischiefResidual,
+  ...mischiefWeapons,
   ...familyPlacement,
   ...familyRelationships,
   ...familyDuty,

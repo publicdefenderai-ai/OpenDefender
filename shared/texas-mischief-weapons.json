@@ -1,0 +1,812 @@
+[
+  {
+    "id": "tx-pc-28-03-habitation-firearm-damage",
+    "name": "Criminal mischief: habitation damaged or destroyed by a firearm, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(b)(4)(B); §28.03(g)(2)",
+    "conduct": "This grade requires damage to or destruction of a habitation caused by a firearm, with financial loss under $2,500. Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. A habitation includes a structure or vehicle adapted for overnight accommodation, each separately secured or occupied part and each connected or appurtenant structure. A firearm includes a device designed, made or adapted to fire a projectile through a barrel using energy from an explosion or burning substance, or readily convertible to that use. Section 46.01(3) excludes qualifying pre-1899 antique or curio firearms and their qualifying replicas that do not use rimfire or centerfire ammunition. Section 28.03(b)(6)(B) takes precedence if the loss is at least $1,000 but under $300,000 and it is shown at trial that the offense occurred during criminal trespass under §30.05. Section 30.05 requires entering or remaining on or in another’s property without effective consent with notice that entry was forbidden, or notice to depart followed by failure to leave. Statutory limits and defenses apply. Under §6.04(a), the result must depend on the conduct, acting alone or with another cause. Responsibility does not follow if the other cause was clearly sufficient and the conduct clearly insufficient. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. That range alone does not show whether the $1,000 threshold is met. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined. This choice does not apply when §28.03(f), (h), (i), (j) or (l) governs. It does not resolve a competing grade. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. For damage or destruction, an interest in the property is no defense if someone else has an interest the person had no right to infringe.",
+    "penalty": "State jail felony. A firearm is a deadly weapon under §1.07(a)(17). Section 12.35(c) requires third-degree punishment (two to ten years in prison and a possible fine up to $10,000) if trial proof shows use or exhibition of a deadly weapon during the offense or immediate flight, and the person used or exhibited it or was a party who knew it would be used or exhibited. A qualifying prior final conviction can also trigger §12.35(c). The ordinary range under §12.35(a) and (b) is 180 days to two years in state jail and a possible fine up to $10,000. For a current §12.35(a) offense, §12.425(a) requires third-degree punishment if two prior final convictions for §12.35(a) state jail felonies are proved. Section 12.425(b) requires second-degree punishment for that current offense if two prior final felony convictions other than §12.35(a) state jail felonies are proved and the second prior offense occurred after the first prior conviction became final. For a current §12.35(c) offense, §12.425(c) requires second-degree punishment upon proof of one prior final felony conviction other than a §12.35(a) state jail felony. Section 12.42(a) addresses a third-degree offense, distinct from this state jail offense punished at that level. Second-degree punishment is two to twenty years with a possible fine up to $10,000. When §12.35(c) applies, §12.42(d) can require 25 to 99 years or life if two qualifying prior final felony convictions are proved and the second prior offense occurred after the first prior conviction became final. Section 12.42(d) excludes both current and prior state jail felonies punishable under §12.35(a). This summary does not establish whether a §12.44 reduction is available with enhanced punishment. Where §12.44(a) applies, a court may impose Class A confinement of up to one year only if, after considering the offense and the person’s history, character and rehabilitative needs, it finds that confinement would best serve the ends of justice. Where §12.44(b) applies, Class A prosecution requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47(a). A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. H.B. 1396 set the $2,500 threshold from September 1, 2015. S.B. 1333 added the trespass exception from September 1, 2025. For each change, earlier law applies if any element occurred before its effective date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(4)(B), (b)(6)(B)(i)-(ii), (g)(2), (e), (f), (h), (i), (j), (l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3), (3)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(1),(3),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(17),(19),(35),(39),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(a)(1)-(2), (b)(1)-(2), (c), (e)-(g), (i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a), (d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-habitation-firearm-tamper",
+    "name": "Criminal mischief: habitation damaged or destroyed by a firearm, tampering",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(2)",
+    "citation": "Tex. Penal Code §28.03(a)(2); §28.03(b)(4)(B); §28.03(g)(2)",
+    "conduct": "This grade requires damage to or destruction of a habitation caused by a firearm, with financial loss under $2,500. Tampering alone does not establish that damage or destruction. Without the owner’s effective consent, the person allegedly intentionally or knowingly tampered with tangible property of the owner and caused financial loss or substantial inconvenience to the owner or a third person. A habitation includes a structure or vehicle adapted for overnight accommodation, each separately secured or occupied part and each connected or appurtenant structure. A firearm includes a device designed, made or adapted to fire a projectile through a barrel using energy from an explosion or burning substance, or readily convertible to that use. Section 46.01(3) excludes qualifying pre-1899 antique or curio firearms and their qualifying replicas that do not use rimfire or centerfire ammunition. Section 28.03(b)(6)(B) takes precedence if the loss is at least $1,000 but under $300,000 and it is shown at trial that the offense occurred during criminal trespass under §30.05. Section 30.05 requires entering or remaining on or in another’s property without effective consent with notice that entry was forbidden, or notice to depart followed by failure to leave. Statutory limits and defenses apply. Under §6.04(a), the result must depend on the conduct, acting alone or with another cause. Responsibility does not follow if the other cause was clearly sufficient and the conduct clearly insufficient. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. That range alone does not show whether the $1,000 threshold is met. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined. This choice does not apply when §28.03(f), (h), (i), (j) or (l) governs. It does not resolve a competing grade. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. For damage or destruction, an interest in the property is no defense if someone else has an interest the person had no right to infringe.",
+    "penalty": "State jail felony. A firearm is a deadly weapon under §1.07(a)(17). Section 12.35(c) requires third-degree punishment (two to ten years in prison and a possible fine up to $10,000) if trial proof shows use or exhibition of a deadly weapon during the offense or immediate flight, and the person used or exhibited it or was a party who knew it would be used or exhibited. A qualifying prior final conviction can also trigger §12.35(c). The ordinary range under §12.35(a) and (b) is 180 days to two years in state jail and a possible fine up to $10,000. For a current §12.35(a) offense, §12.425(a) requires third-degree punishment if two prior final convictions for §12.35(a) state jail felonies are proved. Section 12.425(b) requires second-degree punishment for that current offense if two prior final felony convictions other than §12.35(a) state jail felonies are proved and the second prior offense occurred after the first prior conviction became final. For a current §12.35(c) offense, §12.425(c) requires second-degree punishment upon proof of one prior final felony conviction other than a §12.35(a) state jail felony. Section 12.42(a) addresses a third-degree offense, distinct from this state jail offense punished at that level. Second-degree punishment is two to twenty years with a possible fine up to $10,000. When §12.35(c) applies, §12.42(d) can require 25 to 99 years or life if two qualifying prior final felony convictions are proved and the second prior offense occurred after the first prior conviction became final. Section 12.42(d) excludes both current and prior state jail felonies punishable under §12.35(a). This summary does not establish whether a §12.44 reduction is available with enhanced punishment. Where §12.44(a) applies, a court may impose Class A confinement of up to one year only if, after considering the offense and the person’s history, character and rehabilitative needs, it finds that confinement would best serve the ends of justice. Where §12.44(b) applies, Class A prosecution requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47(a). A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. H.B. 1396 set the $2,500 threshold from September 1, 2015. S.B. 1333 added the trespass exception from September 1, 2025. For each change, earlier law applies if any element occurred before its effective date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(4)(B), (b)(6)(B)(i)-(ii), (g)(2), (e), (f), (h), (i), (j), (l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3), (3)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(1),(3),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(17),(19),(35),(39),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(a)(1)-(2), (b)(1)-(2), (c), (e)-(g), (i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a), (d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-habitation-firearm-mark",
+    "name": "Criminal mischief: habitation damaged or destroyed by a firearm, markings",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(3)",
+    "citation": "Tex. Penal Code §28.03(a)(3); §28.03(b)(4)(B); §28.03(g)(2)",
+    "conduct": "This grade requires damage to or destruction of a habitation caused by a firearm, with financial loss under $2,500. Markings alone do not establish that damage or destruction. Without the owner’s effective consent, the person allegedly intentionally or knowingly made markings on tangible property of the owner. A habitation includes a structure or vehicle adapted for overnight accommodation, each separately secured or occupied part and each connected or appurtenant structure. A firearm includes a device designed, made or adapted to fire a projectile through a barrel using energy from an explosion or burning substance, or readily convertible to that use. Section 46.01(3) excludes qualifying pre-1899 antique or curio firearms and their qualifying replicas that do not use rimfire or centerfire ammunition. Section 28.03(b)(6)(B) takes precedence if the loss is at least $1,000 but under $300,000 and it is shown at trial that the offense occurred during criminal trespass under §30.05. Section 30.05 requires entering or remaining on or in another’s property without effective consent with notice that entry was forbidden, or notice to depart followed by failure to leave. Statutory limits and defenses apply. Under §6.04(a), the result must depend on the conduct, acting alone or with another cause. Responsibility does not follow if the other cause was clearly sufficient and the conduct clearly insufficient. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. That range alone does not show whether the $1,000 threshold is met. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined. This choice does not apply when §28.03(f), (h), (i), (j) or (l) governs. It does not resolve a competing grade. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. For damage or destruction, an interest in the property is no defense if someone else has an interest the person had no right to infringe.",
+    "penalty": "State jail felony. A firearm is a deadly weapon under §1.07(a)(17). Section 12.35(c) requires third-degree punishment (two to ten years in prison and a possible fine up to $10,000) if trial proof shows use or exhibition of a deadly weapon during the offense or immediate flight, and the person used or exhibited it or was a party who knew it would be used or exhibited. A qualifying prior final conviction can also trigger §12.35(c). The ordinary range under §12.35(a) and (b) is 180 days to two years in state jail and a possible fine up to $10,000. For a current §12.35(a) offense, §12.425(a) requires third-degree punishment if two prior final convictions for §12.35(a) state jail felonies are proved. Section 12.425(b) requires second-degree punishment for that current offense if two prior final felony convictions other than §12.35(a) state jail felonies are proved and the second prior offense occurred after the first prior conviction became final. For a current §12.35(c) offense, §12.425(c) requires second-degree punishment upon proof of one prior final felony conviction other than a §12.35(a) state jail felony. Section 12.42(a) addresses a third-degree offense, distinct from this state jail offense punished at that level. Second-degree punishment is two to twenty years with a possible fine up to $10,000. When §12.35(c) applies, §12.42(d) can require 25 to 99 years or life if two qualifying prior final felony convictions are proved and the second prior offense occurred after the first prior conviction became final. Section 12.42(d) excludes both current and prior state jail felonies punishable under §12.35(a). This summary does not establish whether a §12.44 reduction is available with enhanced punishment. Where §12.44(a) applies, a court may impose Class A confinement of up to one year only if, after considering the offense and the person’s history, character and rehabilitative needs, it finds that confinement would best serve the ends of justice. Where §12.44(b) applies, Class A prosecution requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47(a). A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. H.B. 1396 set the $2,500 threshold from September 1, 2015. S.B. 1333 added the trespass exception from September 1, 2025. For each change, earlier law applies if any element occurred before its effective date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(4)(B), (b)(6)(B)(i)-(ii), (g)(2), (e), (f), (h), (i), (j), (l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3), (3)(A)-(B)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(1),(3),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(17),(19),(35),(39),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(a)(1)-(2), (b)(1)-(2), (c), (e)-(g), (i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a), (d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-habitation-explosive-damage",
+    "name": "Criminal mischief: habitation damaged or destroyed by an explosive weapon, damage or destruction",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(1)",
+    "citation": "Tex. Penal Code §28.03(a)(1); §28.03(b)(4)(B); §28.03(g)(1)",
+    "conduct": "This grade requires damage to or destruction of a habitation caused by an explosive weapon, with financial loss under $2,500. Without the owner’s effective consent, the person allegedly intentionally or knowingly damaged or destroyed tangible property of the owner. A habitation includes a structure or vehicle adapted for overnight accommodation, each separately secured or occupied part and each connected or appurtenant structure. Under §28.03(g)(1), the explosive or incendiary device must be designed, made or adapted to cause serious bodily injury, death or substantial property damage, or primarily to make a report loud enough to cause undue public alarm or terror. Examples include explosive or incendiary bombs, grenades, rockets and mines, devices for delivering or shooting an explosive weapon and delayed fire-starting devices. Section 28.03(b)(6)(B) takes precedence if the loss is at least $1,000 but under $300,000 and it is shown at trial that the offense occurred during criminal trespass under §30.05. Section 30.05 requires entering or remaining on or in another’s property without effective consent with notice that entry was forbidden, or notice to depart followed by failure to leave. Statutory limits and defenses apply. Under §6.04(a), the result must depend on the conduct, acting alone or with another cause. Responsibility does not follow if the other cause was clearly sufficient and the conduct clearly insufficient. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. That range alone does not show whether the $1,000 threshold is met. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined. This choice does not apply when §28.03(f), (h), (i), (j) or (l) governs. It does not resolve a competing grade. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. For damage or destruction, an interest in the property is no defense if someone else has an interest the person had no right to infringe.",
+    "penalty": "State jail felony. An explosive weapon must separately meet §1.07(a)(17) for this punishment rule. That definition covers a firearm, an item manifestly designed, made or adapted for the purpose of causing death or serious bodily injury, or an item capable of causing either in the manner used or intended. Section 12.35(c) requires third-degree punishment (two to ten years in prison and a possible fine up to $10,000) if trial proof shows use or exhibition of a deadly weapon during the offense or immediate flight, and the person used or exhibited it or was a party who knew it would be used or exhibited. A qualifying prior final conviction can also trigger §12.35(c). The ordinary range under §12.35(a) and (b) is 180 days to two years in state jail and a possible fine up to $10,000. For a current §12.35(a) offense, §12.425(a) requires third-degree punishment if two prior final convictions for §12.35(a) state jail felonies are proved. Section 12.425(b) requires second-degree punishment for that current offense if two prior final felony convictions other than §12.35(a) state jail felonies are proved and the second prior offense occurred after the first prior conviction became final. For a current §12.35(c) offense, §12.425(c) requires second-degree punishment upon proof of one prior final felony conviction other than a §12.35(a) state jail felony. Section 12.42(a) addresses a third-degree offense, distinct from this state jail offense punished at that level. Second-degree punishment is two to twenty years with a possible fine up to $10,000. When §12.35(c) applies, §12.42(d) can require 25 to 99 years or life if two qualifying prior final felony convictions are proved and the second prior offense occurred after the first prior conviction became final. Section 12.42(d) excludes both current and prior state jail felonies punishable under §12.35(a). This summary does not establish whether a §12.44 reduction is available with enhanced punishment. Where §12.44(a) applies, a court may impose Class A confinement of up to one year only if, after considering the offense and the person’s history, character and rehabilitative needs, it finds that confinement would best serve the ends of justice. Where §12.44(b) applies, Class A prosecution requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47(a). A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. H.B. 1396 set the $2,500 threshold from September 1, 2015. S.B. 1333 added the trespass exception from September 1, 2025. For each change, earlier law applies if any element occurred before its effective date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(1)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(4)(B), (b)(6)(B)(i)-(ii), (g)(1), (e), (f), (h), (i), (j), (l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(1),(3),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(17),(19),(35),(39),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(a)(1)-(2), (b)(1)-(2), (c), (e)-(g), (i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a), (d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-habitation-explosive-tamper",
+    "name": "Criminal mischief: habitation damaged or destroyed by an explosive weapon, tampering",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(2)",
+    "citation": "Tex. Penal Code §28.03(a)(2); §28.03(b)(4)(B); §28.03(g)(1)",
+    "conduct": "This grade requires damage to or destruction of a habitation caused by an explosive weapon, with financial loss under $2,500. Tampering alone does not establish that damage or destruction. Without the owner’s effective consent, the person allegedly intentionally or knowingly tampered with tangible property of the owner and caused financial loss or substantial inconvenience to the owner or a third person. A habitation includes a structure or vehicle adapted for overnight accommodation, each separately secured or occupied part and each connected or appurtenant structure. Under §28.03(g)(1), the explosive or incendiary device must be designed, made or adapted to cause serious bodily injury, death or substantial property damage, or primarily to make a report loud enough to cause undue public alarm or terror. Examples include explosive or incendiary bombs, grenades, rockets and mines, devices for delivering or shooting an explosive weapon and delayed fire-starting devices. Section 28.03(b)(6)(B) takes precedence if the loss is at least $1,000 but under $300,000 and it is shown at trial that the offense occurred during criminal trespass under §30.05. Section 30.05 requires entering or remaining on or in another’s property without effective consent with notice that entry was forbidden, or notice to depart followed by failure to leave. Statutory limits and defenses apply. Under §6.04(a), the result must depend on the conduct, acting alone or with another cause. Responsibility does not follow if the other cause was clearly sufficient and the conduct clearly insufficient. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. That range alone does not show whether the $1,000 threshold is met. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined. This choice does not apply when §28.03(f), (h), (i), (j) or (l) governs. It does not resolve a competing grade. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. For damage or destruction, an interest in the property is no defense if someone else has an interest the person had no right to infringe.",
+    "penalty": "State jail felony. An explosive weapon must separately meet §1.07(a)(17) for this punishment rule. That definition covers a firearm, an item manifestly designed, made or adapted for the purpose of causing death or serious bodily injury, or an item capable of causing either in the manner used or intended. Section 12.35(c) requires third-degree punishment (two to ten years in prison and a possible fine up to $10,000) if trial proof shows use or exhibition of a deadly weapon during the offense or immediate flight, and the person used or exhibited it or was a party who knew it would be used or exhibited. A qualifying prior final conviction can also trigger §12.35(c). The ordinary range under §12.35(a) and (b) is 180 days to two years in state jail and a possible fine up to $10,000. For a current §12.35(a) offense, §12.425(a) requires third-degree punishment if two prior final convictions for §12.35(a) state jail felonies are proved. Section 12.425(b) requires second-degree punishment for that current offense if two prior final felony convictions other than §12.35(a) state jail felonies are proved and the second prior offense occurred after the first prior conviction became final. For a current §12.35(c) offense, §12.425(c) requires second-degree punishment upon proof of one prior final felony conviction other than a §12.35(a) state jail felony. Section 12.42(a) addresses a third-degree offense, distinct from this state jail offense punished at that level. Second-degree punishment is two to twenty years with a possible fine up to $10,000. When §12.35(c) applies, §12.42(d) can require 25 to 99 years or life if two qualifying prior final felony convictions are proved and the second prior offense occurred after the first prior conviction became final. Section 12.42(d) excludes both current and prior state jail felonies punishable under §12.35(a). This summary does not establish whether a §12.44 reduction is available with enhanced punishment. Where §12.44(a) applies, a court may impose Class A confinement of up to one year only if, after considering the offense and the person’s history, character and rehabilitative needs, it finds that confinement would best serve the ends of justice. Where §12.44(b) applies, Class A prosecution requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47(a). A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. H.B. 1396 set the $2,500 threshold from September 1, 2015. S.B. 1333 added the trespass exception from September 1, 2025. For each change, earlier law applies if any element occurred before its effective date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(4)(B), (b)(6)(B)(i)-(ii), (g)(1), (e), (f), (h), (i), (j), (l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(1),(3),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(17),(19),(35),(39),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(a)(1)-(2), (b)(1)-(2), (c), (e)-(g), (i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a), (d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-28-03-habitation-explosive-mark",
+    "name": "Criminal mischief: habitation damaged or destroyed by an explosive weapon, markings",
+    "category": "felony",
+    "officialTitle": "CRIMINAL MISCHIEF.",
+    "code": "28.03(a)(3)",
+    "citation": "Tex. Penal Code §28.03(a)(3); §28.03(b)(4)(B); §28.03(g)(1)",
+    "conduct": "This grade requires damage to or destruction of a habitation caused by an explosive weapon, with financial loss under $2,500. Markings alone do not establish that damage or destruction. Without the owner’s effective consent, the person allegedly intentionally or knowingly made markings on tangible property of the owner. A habitation includes a structure or vehicle adapted for overnight accommodation, each separately secured or occupied part and each connected or appurtenant structure. Under §28.03(g)(1), the explosive or incendiary device must be designed, made or adapted to cause serious bodily injury, death or substantial property damage, or primarily to make a report loud enough to cause undue public alarm or terror. Examples include explosive or incendiary bombs, grenades, rockets and mines, devices for delivering or shooting an explosive weapon and delayed fire-starting devices. Section 28.03(b)(6)(B) takes precedence if the loss is at least $1,000 but under $300,000 and it is shown at trial that the offense occurred during criminal trespass under §30.05. Section 30.05 requires entering or remaining on or in another’s property without effective consent with notice that entry was forbidden, or notice to depart followed by failure to leave. Statutory limits and defenses apply. Under §6.04(a), the result must depend on the conduct, acting alone or with another cause. Responsibility does not follow if the other cause was clearly sufficient and the conduct clearly insufficient. For damage, loss generally uses repair or restoration cost within a reasonable time. For destruction, it generally uses fair market value then and there, or timely replacement cost if that value cannot be determined. Documents and proven interests have special rules. If §28.06(a) through (c) cannot establish loss, §28.06(d) places it above $750 and below $2,500. That range alone does not show whether the $1,000 threshold is met. Losses on multiple items damaged, destroyed or tampered with under one scheme or continuing course of conduct may be combined. This choice does not apply when §28.03(f), (h), (i), (j) or (l) governs. It does not resolve a competing grade. An owner can have title, possession (lawful or not) or a greater right to possession than the accused. An authorized person can give consent. Consent induced by force, threat or fraud is ineffective. For damage or destruction, an interest in the property is no defense if someone else has an interest the person had no right to infringe.",
+    "penalty": "State jail felony. An explosive weapon must separately meet §1.07(a)(17) for this punishment rule. That definition covers a firearm, an item manifestly designed, made or adapted for the purpose of causing death or serious bodily injury, or an item capable of causing either in the manner used or intended. Section 12.35(c) requires third-degree punishment (two to ten years in prison and a possible fine up to $10,000) if trial proof shows use or exhibition of a deadly weapon during the offense or immediate flight, and the person used or exhibited it or was a party who knew it would be used or exhibited. A qualifying prior final conviction can also trigger §12.35(c). The ordinary range under §12.35(a) and (b) is 180 days to two years in state jail and a possible fine up to $10,000. For a current §12.35(a) offense, §12.425(a) requires third-degree punishment if two prior final convictions for §12.35(a) state jail felonies are proved. Section 12.425(b) requires second-degree punishment for that current offense if two prior final felony convictions other than §12.35(a) state jail felonies are proved and the second prior offense occurred after the first prior conviction became final. For a current §12.35(c) offense, §12.425(c) requires second-degree punishment upon proof of one prior final felony conviction other than a §12.35(a) state jail felony. Section 12.42(a) addresses a third-degree offense, distinct from this state jail offense punished at that level. Second-degree punishment is two to twenty years with a possible fine up to $10,000. When §12.35(c) applies, §12.42(d) can require 25 to 99 years or life if two qualifying prior final felony convictions are proved and the second prior offense occurred after the first prior conviction became final. Section 12.42(d) excludes both current and prior state jail felonies punishable under §12.35(a). This summary does not establish whether a §12.44 reduction is available with enhanced punishment. Where §12.44(a) applies, a court may impose Class A confinement of up to one year only if, after considering the offense and the person’s history, character and rehabilitative needs, it finds that confinement would best serve the ends of justice. Where §12.44(b) applies, Class A prosecution requires a prosecutor’s request and court approval. A qualifying bias finding under art. 42.014 increases punishment to the next category under §12.47(a). A qualifying deadly-weapon finding can restrict judge-ordered community supervision and delay parole eligibility. H.B. 1396 set the $2,500 threshold from September 1, 2015. S.B. 1333 added the trespass exception from September 1, 2025. For each change, earlier law applies if any element occurred before its effective date.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(a)(3)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "28.03",
+        "subdivision": "(b)(4)(B), (b)(6)(B)(i)-(ii), (g)(1), (e), (f), (h), (i), (j), (l)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.01",
+        "subdivision": "(1),(3),(4)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.05",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(17),(19),(35),(39),(46)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.04",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "28.06",
+        "subdivision": "(a)-(e)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(a)(1)-(2), (b)(1)-(2), (c), (e)-(g), (i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.35",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.42",
+        "subdivision": "(a), (d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.425",
+        "subdivision": "(a)-(c)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.44",
+        "subdivision": "(a)-(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.34",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.33",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.47",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "CR",
+        "section": "42.014",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "CR",
+        "section": "42A.054",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "508.145",
+        "subdivision": "(d)(1)(B),(2)",
+        "supportRole": "grading"
+      }
+    ]
+  }
+]
