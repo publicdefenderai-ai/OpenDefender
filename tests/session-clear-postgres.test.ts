@@ -1,4 +1,4 @@
-import { SessionClear } from '../server/utils/session-clear';
+import { SessionClear, RegistrationCleared } from '../server/utils/session-clear';
 import { CALIFORNIA_CANONICAL_RECORDS } from '../shared/california-authority';
 import { fork, type ChildProcess } from 'node:child_process';
 import { request } from 'node:http';
@@ -63,8 +63,10 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect((await call(b, 'session/clear', unused, 'POST')).status).toBe(404);
       slow.end(JSON.stringify({ jurisdiction: 'CA', charges: [], caseStage: 'arraignment' }));
       const [lateResponse] = await finished;
-      lateResponse.resume();
-      expect(lateResponse.statusCode).toBe(503);
+      let responseBody = '';
+      for await (const chunk of lateResponse) responseBody += chunk;
+      expect(lateResponse.statusCode).toBe(409);
+      expect(JSON.parse(responseBody)).toEqual({ success:false, code:'SESSION_EXPIRED' });
       const noCookie = await call(a,'session/clear','','POST');
       expect(noCookie.status).toBe(404);
       expect((await noCookie.json()).code).toBe('NO_ACTIVE_RECORDS');
@@ -156,7 +158,7 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       // A registration which was already pending at clear must not survive.
       const waiting = local.register('racing','waiting',async () => {});
       const clearing = local.clear('racing');
-      expect(await waiting).toBeNull();
+      await expect(waiting).rejects.toBeInstanceOf(RegistrationCleared);
       expect(await clearing).toBe('empty');
       const lock = await pool.connect();
       try {
@@ -203,7 +205,7 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       try {
         const started = performance.now();
         expect(await replacement.clear('remoteRace')).toBe('empty');
-        expect(await local.register('remoteRace','late',async () => {},false,started)).toBeNull();
+        await expect(local.register('remoteRace','late',async () => {},false,started)).rejects.toBeInstanceOf(RegistrationCleared);
         const next = await local.register('remoteRace','new',async () => {});
         expect(await local.active(next!)).toBe(true);
         const workerId = local['worker'];

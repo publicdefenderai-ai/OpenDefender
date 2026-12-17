@@ -129,28 +129,50 @@ describe('multi-server public deletion safeguards', () => {
     expect(SessionClear.required()).toBe(true);
   });
 
-  it('purges offline even with heartbeat blocked and refuses a stale renewal', async () => {
-    vi.useFakeTimers({ toFake: ['performance','setInterval','clearInterval','Date'] });
+  it('retires local tickets ten seconds before DB expiry despite a stalled heartbeat', async () => {
+    vi.useFakeTimers({ toFake: ['performance','setInterval','clearInterval','setTimeout','clearTimeout','Date'] });
     let release!: (value: { rowCount: number }) => void;
     const stalled = new Promise(resolve => { release = resolve; });
-    const query = vi.fn(() => stalled);
+    const query = vi.fn(() => stalled).mockResolvedValueOnce({ rowCount: 1 });
     const service = new SessionClear({ query } as unknown as Pool, 'test');
     const purge = vi.fn(async () => {});
-    service['worker'] = 'paused';
-    service['deadline'] = performance.now() + 90_000;
-    service['local'].set('old', { worker: 'paused', expires: Date.now() + 180_000, purge });
+    const start = performance.now();
+    const worker = await service['lease']();
+    expect(service['deadline']).toBe(start + 80_000);
+    expect(query).toHaveBeenCalledWith(expect.objectContaining({values:[worker,90_000],query_timeout:4000}));
+    service['local'].set('old', { worker, expires: Date.now() + 180_000, purge });
     await vi.advanceTimersByTimeAsync(30_000);
-    expect(query).toHaveBeenCalledTimes(1);
     expect(service.usable('old')).toBe(true);
     expect(purge).not.toHaveBeenCalled();
-    const renewal = service['heartbeat']!;
-    await vi.advanceTimersByTimeAsync(60_001);
+    await vi.advanceTimersByTimeAsync(50_001);
     expect(purge).toHaveBeenCalledWith('unavailable');
     expect(service.usable('old')).toBe(false);
     expect(service['local'].size).toBe(0);
-    release({ rowCount: 1 });
-    await expect(renewal).rejects.toThrow('Worker lease unavailable');
     expect(service['worker']).toBeUndefined();
+    expect(service['heartbeat']).toBeUndefined();
+    query.mockResolvedValueOnce({rowCount:1});
+    const successor = await service['lease']();
+    expect(successor).not.toBe(worker);
+    release({ rowCount: 1 });
+    await vi.advanceTimersByTimeAsync(1);
+    expect(service['worker']).toBe(successor);
+    await service.close();
+  });
+
+  it('bounds even the first heartbeat and ignores its late reply', async () => {
+    vi.useFakeTimers();
+    let release!: (value: { rowCount: number }) => void;
+    const stalled = new Promise(resolve => { release = resolve; });
+    const query = vi.fn(async () => ({rowCount:1})).mockImplementationOnce(() => stalled as Promise<{rowCount:number}>);
+    const service = new SessionClear({ query } as unknown as Pool, 'test');
+    clearInterval(service['timer']);
+    const failed = expect(service['lease']()).rejects.toThrow('Worker heartbeat timeout');
+    await vi.advanceTimersByTimeAsync(4001);
+    await failed;
+    const replacement = await service['lease']();
+    release({rowCount:1});
+    await vi.advanceTimersByTimeAsync(1);
+    expect(service['worker']).toBe(replacement);
     await service.close();
   });
 
