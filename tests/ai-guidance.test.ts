@@ -690,3 +690,38 @@ describe('Arizona source boundaries', () => {
     expect(rules({}).deadlines).toEqual(expect.arrayContaining([expect.objectContaining({ timeframe: 'Generally within 20 days of the initial appearance' })]));
   });
 });
+
+import { EQUITY_TEST_SCENARIOS } from '../server/services/equity-test-scenarios';
+import { getChargeById } from '../shared/criminal-charges';
+
+describe('Selected locations, stages and audit charges', () => {
+  const az = { ...BASE_CASE, jurisdiction:'AZ', charges:['az-aggravated-assault'] };
+  it.each(['Phoenix, AZ','Maricopa County','Phoenix','Tucson','', 'Maricopa, AZ'])('scopes the local contact to %s', arrestLocation => {
+    const contact = { type:'defender', description:'Maricopa County Public Defender', contact:'Phoenix' };
+    const plan = scopeGuidanceToSelectedCharges({resources:[contact],overview:'第一句。第二句。'}, {...az,arrestLocation});
+    expect(plan.resources).toEqual(['Phoenix, AZ','Maricopa County','Phoenix'].includes(arrestLocation) ? [contact] : []);
+    expect(plan.overview).toBe('第一句。第二句。');
+  });
+  it.each(['trial','sentencing','appeal'])('avoids earlier steps at %s in both paths',async caseStage=>{
+    const answers = {...az,caseStage};
+    mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
+      deadlines:[{event:'Disclosure',timeframe:'before trial',description:'Discovery',priority:'normal'}]}));
+    for(const result of [generateEnhancedGuidance(answers),await generateClaudeGuidance(answers,'later-'+caseStage)]){
+      expect(result.timeline?.map(item=>item.stage.toLowerCase())).toEqual([caseStage]);
+      expect(result.deadlines).toEqual([]);
+      expect(result.uncertainties?.some(item=>item.area==='Statute Citations')).toBe(true);
+    }
+  });
+  it.each(EQUITY_TEST_SCENARIOS)('resolves both prompts for $id', async pair=>{
+    const id=pair.scenarioA.caseDetails.charges[0];
+    const charge=getChargeById(id)!;
+    expect(charge?.jurisdiction).toBe(pair.scenarioA.caseDetails.jurisdiction);
+    for(const scenario of [pair.scenarioA,pair.scenarioB]){
+      expect(scenario.caseDetails.charges).toEqual([id]);
+      mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse(VALID_CLAUDE_JSON));
+      await generateClaudeGuidance(scenario.caseDetails as any, pair.id+scenario.label);
+      const prompt=mockMessagesCreate.mock.calls.at(-1)![0].messages[0].content;
+      expect(prompt).toContain('- Charges: '+charge.name);
+    }
+  });
+});

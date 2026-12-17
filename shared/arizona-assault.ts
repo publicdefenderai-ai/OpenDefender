@@ -14,6 +14,13 @@ export function needsArizonaReselection(plan: Pick<GuidanceViewModel, 'caseData'
     plan.chargeClassifications.some(c => stale(c.id ?? '') || stale(c.name));
 }
 
+export class ArizonaChargeConfirmationError extends Error {
+  constructor(language: string) {
+    super(arizonaReselectionNotice(language));
+    this.name = 'ArizonaChargeConfirmationError';
+  }
+}
+
 export function arizonaReselectionNotice(language: string) {
   if (language.startsWith('es')) return 'Este plan usaba un grado de agresión que Arizona no utiliza. Para obtener un nuevo plan, compare el cargo con sus documentos o indique que aún no lo sabe.';
   if (language.startsWith('zh')) return '旧版指南中的袭击罪分级不适用于亚利桑那州。请根据起诉文件重新选择罪名，或选择尚不清楚，以生成新指南。';

@@ -102,6 +102,7 @@ interface CaseContext {
   jurisdiction: string;
   charges: string | string[];
   caseStage?: string;
+  custodyStatus?: string;
 }
 
 const CITATION_PATTERNS = [
@@ -411,7 +412,8 @@ async function validateCharges(
 
 function validateTimelines(
   guidance: GuidanceToValidate,
-  jurisdiction: string
+  jurisdiction: string,
+  custodyStatus?: string
 ): { issues: ValidationIssue[] } {
   const issues: ValidationIssue[] = [];
   const normalizedJurisdiction = normalizeJurisdiction(jurisdiction);
@@ -424,10 +426,16 @@ function validateTimelines(
     const timeframeLower = deadline.timeframe.toLowerCase();
     
     if (eventLower.includes('arraignment')) {
-      const expectedHours = parseInt(rules.arraignment);
+      const az = normalizedJurisdiction === 'AZ';
+      const released = ['released','ownRecognizance','recognizance','bail','out_on_bail','on_bail','released_on_bail','or_release'].includes(custodyStatus ?? '');
+      const expected = az && rules.releasedArraignmentHours
+        ? custodyStatus === 'detained' ? [rules.arraignmentHours] : released ? [rules.releasedArraignmentHours]
+          : [rules.arraignmentHours, rules.releasedArraignmentHours]
+        : [rules.arraignmentHours];
       const mentionedHours = extractHoursFromTimeframe(timeframeLower);
       
-      if (mentionedHours && Math.abs(mentionedHours - expectedHours) > 24) {
+      const wrongTrigger = az && /\b(?:arrest|booking)\b/.test(timeframeLower);
+      if (wrongTrigger || (mentionedHours !== null && expected.every(hours => Math.abs(mentionedHours - hours) > (az ? 0 : 24)))) {
         issues.push({
           type: 'timeline_issue',
           severity: 'warning',
@@ -435,7 +443,7 @@ function validateTimelines(
           message: `Arraignment deadline may not match ${normalizedJurisdiction} rules`,
           aiValue: deadline.timeframe,
           expectedValue: rules.arraignment,
-          suggestion: `In ${normalizedJurisdiction}, arraignment typically occurs within ${rules.arraignment}`,
+          suggestion: az ? rules.arraignment : `In ${normalizedJurisdiction}, arraignment typically occurs within ${rules.arraignment}`,
         });
       }
     }
@@ -589,7 +597,7 @@ async function validateLegalGuidanceInternal(
   tier1ChecksPerformed++;
   if (chargeResult.verified >= chargeResult.total * 0.5) tier1ChecksPassed++;
   
-  const timelineResult = validateTimelines(guidance, context.jurisdiction);
+  const timelineResult = validateTimelines(guidance, context.jurisdiction, context.custodyStatus);
   tier1Issues.push(...timelineResult.issues);
   
   const jurisdictionMatch = chargeResult.issues.filter(i => i.type === 'jurisdiction_mismatch').length === 0;
