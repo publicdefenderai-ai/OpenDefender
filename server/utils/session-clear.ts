@@ -193,7 +193,7 @@ export class SessionClear {
     }
   }
 
-  async register(owner: string, caseId: string | undefined, purge: Cleanup, associated = false, started = performance.now()) {
+  async register(owner: string, caseId: string | undefined, purge: Cleanup, associated = false, started = performance.now(), pendingCase = false) {
     if (!owner) throw new Error('Browser identity required');
     const ticket = randomUUID();
     this.expireLocal();
@@ -208,7 +208,7 @@ export class SessionClear {
       if (attempt.cleared) throw new RegistrationCleared();
       if (attempt.cancelled) return null;
       const values = [ticket, worker, tag,
-        caseId ? this.tag('case', caseId) : null, new Date(expires), !!caseId && !associated];
+        caseId ? this.tag('case', caseId) : null, new Date(expires), !!caseId && !associated && !pendingCase];
       this.local.set(ticket, { worker, purge, expires });
       const inserted = await this.scoped(tag, async client => {
         if (attempt.cancelled) return false;
@@ -246,6 +246,19 @@ export class SessionClear {
     } finally {
       this.registering.delete(attempt);
     }
+  }
+
+  // Registration allows clearing an in-flight request. Only a successful
+  // save can make it a parent for feedback, consent and flag writes.
+  async confirmSaved(ticket: string, owner: string, caseId: string) {
+    if (!this.usable(ticket) || !owner || !caseId) return false;
+    const result = await this.pool.query(
+      `UPDATE public.session_clear_tickets AS t SET parent_case=true
+       FROM public.session_clear_workers AS w
+       WHERE t.ticket=$1 AND t.owner_tag=$2 AND t.case_tag=$3 AND t.worker=w.worker
+         AND NOT t.revoked AND t.expires_at > clock_timestamp() AND w.lease_until > clock_timestamp()`,
+      [ticket, this.tag('browser',owner), this.tag('case',caseId)]);
+    return result.rowCount === 1 && this.usable(ticket);
   }
 
   // Feedback may reside on a different worker. Only a live parent case
@@ -356,13 +369,6 @@ export class SessionClear {
 
   private async clearSnapshot(tag: string, limit: number, expires: number, caseId?: string) {
     const tickets = await this.scoped(tag, async client => {
-      if (caseId) {
-        const foreign = await client.query(
-          `SELECT 1 FROM public.session_clear_tickets
-           WHERE case_tag=$1 AND owner_tag<>$2 AND parent_case AND expires_at > clock_timestamp()`,
-          [this.tag('case', caseId), tag]);
-        if (foreign.rowCount) return 'foreign' as const;
-      }
       // Never start a late snapshot after waiting for a connection or lock.
       if (Date.now() >= limit) return null;
       if (!caseId) {
@@ -379,8 +385,7 @@ export class SessionClear {
       return result.rows.map(row => row.ticket);
     });
     if (!tickets) return false;
-    if (tickets === 'foreign') return tickets;
-    if (!tickets.length) return caseId ? true : 'empty' as const;
+    if (!tickets.length) return 'empty' as const;
     await Promise.all(tickets.map(ticket => this.purge(ticket)));
     do {
       const confirmed = await this.pool.query(

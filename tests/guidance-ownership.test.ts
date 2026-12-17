@@ -1,22 +1,4 @@
-/**
- * Guidance Session Ownership — HTTP enforcement tests (Task #174)
- *
- * Goal: Verify that GET /api/legal-guidance/:sessionId enforces session
- * ownership so a caller who only knows the UUID cannot read another user's
- * legal guidance, for as long as the owning session is still live.
- *
- * Enforcement is in-memory only (guidanceSessionOwners Map, populated at
- * creation time), by design — this project intentionally does not persist
- * session bindings or legal case data beyond the running process (see
- * MemStorage in server/storage.ts). A restart clears the Map, and any case
- * created before it falls back to UUID-as-token security (128-bit entropy +
- * rate limiting). That's an accepted tradeoff: users are warned before
- * navigating away from unsaved guidance and offered an export, so nothing
- * depends on the binding surviving a restart.
- *
- * Tests use a real express-session middleware to produce genuine req.sessionID
- * values, and a stateful storage mock backing GET/POST /api/legal-guidance.
- */
+/** Guidance reads and associated writes require a saved case owned by this browser. */
 
 import { describe, it, expect, vi, beforeAll, afterEach } from 'vitest';
 
@@ -273,7 +255,7 @@ describe('GET /api/legal-guidance/:sessionId — ownership enforcement', () => {
     expect(getRes.body.success).toBe(true);
   });
 
-  it('returns 403 (not 404) when a different session tries to retrieve guidance', async () => {
+  it('returns identical responses for foreign and missing cases on reads, deletes and associated writes', async () => {
     // Agent A creates the case
     const agentA = request.agent(testApp);
     const postRes = await agentA
@@ -286,18 +268,17 @@ describe('GET /api/legal-guidance/:sessionId — ownership enforcement', () => {
     // Agent B (different session, fresh request) tries to retrieve
     const agentB = request.agent(testApp);
     const getRes = await agentB.get(`/api/legal-guidance/${sessionId}`);
-    // Must be 403, not 404 — 404 would reveal whether the case exists
-    expect(getRes.status).toBe(403);
-    expect(getRes.body.success).toBe(false);
-    expect(getRes.body.code).toBe('SESSION_EXPIRED');
+    expect(getRes.status).toBe(404);
+    expect(getRes.body).toEqual((await agentB.get('/api/legal-guidance/'+randomUUID()).expect(404)).body);
+    for (const id of [sessionId,randomUUID()]) {
+      await agentB.delete('/api/session/'+id).expect(404,{success:false,code:'NO_ACTIVE_RECORDS'});
+      await agentB.post('/api/privacy-consent').send({sessionId:id,consentType:'ai',consentVersion:'1',granted:true}).expect(404);
+      await agentB.post('/api/guidance/flag').send({sessionIdHash:id,flagReason:'unclear'}).expect(404);
+    }
+    await agentA.get('/api/legal-guidance/'+sessionId).expect(200);
   });
 
-  it('falls back to UUID-as-token access when no in-memory binding is recorded (e.g. after a restart)', async () => {
-    // No session persistence, by design: a case with no entry in
-    // guidanceSessionOwners — because the process restarted since it was
-    // created, or the record was seeded directly like this fixture — is
-    // accessible to anyone who has the UUID. This is the accepted fallback,
-    // not a bug; see the file-level docstring above.
+  it('requires a browser binding even if a case ID is known', async () => {
     const caseSessionId = randomUUID();
 
     caseStore[caseSessionId] = {
@@ -316,10 +297,7 @@ describe('GET /api/legal-guidance/:sessionId — ownership enforcement', () => {
       selectedConcerns: null,
     };
 
-    // Any request with knowledge of the UUID should succeed (UUID-as-token fallback)
-    const res = await request.agent(testApp).get(`/api/legal-guidance/${caseSessionId}`);
-    expect(res.status).toBe(200);
-    expect(res.body.success).toBe(true);
+    await request.agent(testApp).get('/api/legal-guidance/'+caseSessionId).expect(404);
   });
 });
 
@@ -416,8 +394,8 @@ describe('Server-issued case identities', () => {
       expect(caseStore[originalId]).toEqual(before);
 
       await first.get('/api/legal-guidance/' + originalId).expect(200);
-      await second.get('/api/legal-guidance/' + originalId).expect(403);
-      await first.get('/api/legal-guidance/' + issuedId).expect(403);
+      await second.get('/api/legal-guidance/' + originalId).expect(404);
+      await first.get('/api/legal-guidance/' + issuedId).expect(404);
       await second.get('/api/legal-guidance/' + issuedId).expect(200);
       await second.post('/api/session/clear').send({}).expect(200);
       expect(caseStore[issuedId]).toBeUndefined();
