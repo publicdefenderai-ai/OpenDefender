@@ -1,0 +1,312 @@
+[
+  {
+    "key": "PE:30.06",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm#30.06",
+    "comparedAt": "2026-12-17T06:38:28.278Z",
+    "currentChapterSha256": "c2f80fd50a95a10cd28c9974a369df675aaa2f4e347c24ba72cb881ef61fdb23",
+    "currentTextSha256": "15aac360fb11360df1e3c2cabb12e2f74e43f5edb4661783d9f6fb5504df6195",
+    "retainedRetrievedAt": "2026-12-17T06:38:28.278Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PE:30.07",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm#30.07",
+    "comparedAt": "2026-12-17T06:38:28.278Z",
+    "currentChapterSha256": "c2f80fd50a95a10cd28c9974a369df675aaa2f4e347c24ba72cb881ef61fdb23",
+    "currentTextSha256": "5f346311010d829b5eca653429c6a4646e83dcfd7a6e2f8f8113d3f6425a0b02",
+    "retainedRetrievedAt": "2026-12-17T06:38:28.278Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PE:30.05",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm#30.05",
+    "comparedAt": "2026-12-17T06:38:28.278Z",
+    "currentChapterSha256": "c2f80fd50a95a10cd28c9974a369df675aaa2f4e347c24ba72cb881ef61fdb23",
+    "currentTextSha256": "e578d98beca65babf90ae787fdffa830109b4302f4a991ec7c42375d1a71fdea",
+    "retainedRetrievedAt": "2026-11-17T07:10:04.042Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:46.03",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.46.htm#46.03",
+    "comparedAt": "2026-12-17T06:38:28.927Z",
+    "currentChapterSha256": "f1942ec9af6b0f90041d32c0653b18432d8290564e5a77b0ea6546bdae1adbd3",
+    "currentTextSha256": "a06eade58fa507404f5935f5880ddc0c98037ef07e50d0c6d318bb876b12972f",
+    "retainedRetrievedAt": "2026-12-17T06:38:28.927Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PE:46.01",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.46.htm#46.01",
+    "comparedAt": "2026-12-17T06:38:28.927Z",
+    "currentChapterSha256": "f1942ec9af6b0f90041d32c0653b18432d8290564e5a77b0ea6546bdae1adbd3",
+    "currentTextSha256": "2323822d30b2ccf8f957688fab780dbcd46127b22a8aa49ae6205f11e6e8e6f5",
+    "retainedRetrievedAt": "2026-11-16T22:45:21.886Z",
+    "reusedFrom": "texas-carry-branches-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:46.15",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.46.htm#46.15",
+    "comparedAt": "2026-12-17T06:38:28.927Z",
+    "currentChapterSha256": "f1942ec9af6b0f90041d32c0653b18432d8290564e5a77b0ea6546bdae1adbd3",
+    "currentTextSha256": "3f50c770cc0c17f6f4d38b6f1ebe639ba94e35269b1715a5b0bdab1fb8a1c954",
+    "retainedRetrievedAt": "2026-11-16T22:45:21.886Z",
+    "reusedFrom": "texas-carry-branches-evidence.json",
+    "match": true
+  },
+  {
+    "key": "GV:411.171",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.171",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "9df5daf1f51a3191a4c8e71f4618d650f8b6d1b3687aa8ebf6f5e305c5c514a4",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "GV:411.1711",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.1711",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "84de4cc7f5319267086a1adfa4be6784013e2a57ceb2348d415d2692a9f4c4c5",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "GV:411.172",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.172",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "18674432f3a1a076fe4091f1198ffe7fe96779935e0763c68f3261ae7ab9335b",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "GV:411.177",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.177",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "f692595341486fb49bda2def4ff8e98fcad8aa1e6f44e8130066a37dc0469571",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "GV:411.187",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.187",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "4bd7f8e8d3710756f392a527de1715087cb832eaa3d1ea209a08d05456aea454",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "GV:411.186",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.186",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "4d88861051041c57da4dd723b94716aa532681681ac04a21c90936dd26f9ba2b",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "GV:411.180",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.180",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "e618694f1895afcc13cd76173fda98056be1dd054171a3cc40a737c5e7742b98",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "GV:411.1883",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.1883",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "9c1397c8b03042d2c444323ac786a9a23f498e95e0133b54e423597965d64c22",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "GV:411.1884",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.411.htm#411.1884",
+    "comparedAt": "2026-12-17T06:38:29.850Z",
+    "currentChapterSha256": "16a58c1fdfe9d7c87859e87c37be782fc081cd245e1ca8dc53e648b43348fd14",
+    "currentTextSha256": "84daeae1ccfedc3af4de40f9f7ad0a6110a0bf979ca002e04b9aa6ab5a0c6b7b",
+    "retainedRetrievedAt": "2026-12-17T06:38:29.850Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "LG:179.002",
+    "url": "https://tcss.legis.texas.gov/resources/LG/htm/LG.179.htm#179.002",
+    "comparedAt": "2026-12-17T06:38:30.226Z",
+    "currentChapterSha256": "a9c39a1cda1dcb5708b3fd31bf1073903115f57b786684093e9483a180ba25eb",
+    "currentTextSha256": "ad456bfb1e37716dc6b2b334bdfff00167b522d89b0d316ffcd27c25a4cb6e56",
+    "retainedRetrievedAt": "2026-12-17T06:38:30.226Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PR:81.002",
+    "url": "https://tcss.legis.texas.gov/resources/PR/htm/PR.81.htm#81.002",
+    "comparedAt": "2026-12-17T06:38:30.985Z",
+    "currentChapterSha256": "503814dce15e6f917d813e4c5b5bb56974d6903c7a818651abfa4fd33401ef2c",
+    "currentTextSha256": "cc54db157d3c9f8a3da246c48342bc97cff55778c17ad16878a6516ca29d2f44",
+    "retainedRetrievedAt": "2026-12-17T06:38:30.985Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PR:82.002",
+    "url": "https://tcss.legis.texas.gov/resources/PR/htm/PR.82.htm#82.002",
+    "comparedAt": "2026-12-17T06:38:31.527Z",
+    "currentChapterSha256": "f35f2259a667bf2e05120868ab66a56e9f6c5797f7aea7eb98964a438751ebe8",
+    "currentTextSha256": "4f70f5ba00ea590eb8a83357d4896e7c6660624c499d3e03f45bcdd2dab751f0",
+    "retainedRetrievedAt": "2026-12-17T06:38:31.527Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PR:92.002",
+    "url": "https://tcss.legis.texas.gov/resources/PR/htm/PR.92.htm#92.002",
+    "comparedAt": "2026-12-17T06:38:32.083Z",
+    "currentChapterSha256": "e4269dac3944639774c143e0d47b65b5bc12f5f3cb02a134f9abe67e05732df7",
+    "currentTextSha256": "36ddb4eff67fb6a61526d8c0d4680d52f7a0defeaec7f09081dd9497e23f3ca2",
+    "retainedRetrievedAt": "2026-12-17T06:38:32.083Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PR:94.002",
+    "url": "https://tcss.legis.texas.gov/resources/PR/htm/PR.94.htm#94.002",
+    "comparedAt": "2026-12-17T06:38:32.574Z",
+    "currentChapterSha256": "fc59528ec2673238ef9dd9793de243577ed0fbcacf3982763014eead668cbf4a",
+    "currentTextSha256": "2a54cf03723e1dadc9c0c72add925c90878e4facb89d770b8d74fa9061d5427c",
+    "retainedRetrievedAt": "2026-12-17T06:38:32.574Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "OC:2155.101",
+    "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.2155.htm#2155.101",
+    "comparedAt": "2026-12-17T06:38:30.618Z",
+    "currentChapterSha256": "d4f1999cd19df286c6a0c5c2d7e6486ca9f7a7604a149c81951728302259b2f6",
+    "currentTextSha256": "402a7cc59afd2afa8282dcd2788993d7baee465cbc96fb598a7dcb5c6c6c862c",
+    "retainedRetrievedAt": "2026-12-17T06:38:30.618Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "PE:1.07",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+    "comparedAt": "2026-12-17T06:38:32.950Z",
+    "currentChapterSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+    "currentTextSha256": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+    "retainedRetrievedAt": "2026-11-19T06:29:05.205Z",
+    "reusedFrom": "texas-animal-cruelty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:6.02",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.02",
+    "comparedAt": "2026-12-17T06:38:33.607Z",
+    "currentChapterSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+    "currentTextSha256": "65302a220069483afab507c657fbc7faca8442b318ca765423ba542458a4e3a2",
+    "retainedRetrievedAt": "2026-11-17T19:42:08.468Z",
+    "reusedFrom": "texas-card-identity-fraud-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:6.03",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.03",
+    "comparedAt": "2026-12-17T06:38:33.607Z",
+    "currentChapterSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+    "currentTextSha256": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+    "retainedRetrievedAt": "2026-11-19T06:29:05.837Z",
+    "reusedFrom": "texas-animal-cruelty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:2.02",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.2.htm#2.02",
+    "comparedAt": "2026-12-17T06:38:33.287Z",
+    "currentChapterSha256": "433e47cf57d777a65318997d4780da50460edf5f46f93ce0994df26cb2671d86",
+    "currentTextSha256": "51715e0802248a55d05a3073f1115867067268b822c52601dcca88f24038f486",
+    "retainedRetrievedAt": "2026-11-30T23:16:29.521Z",
+    "reusedFrom": "texas-arson-damage-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:2.03",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.2.htm#2.03",
+    "comparedAt": "2026-12-17T06:38:33.287Z",
+    "currentChapterSha256": "433e47cf57d777a65318997d4780da50460edf5f46f93ce0994df26cb2671d86",
+    "currentTextSha256": "c8633984302b88358b1bd77bfc2a02997e075169bd7c0034c555c3205cf6210d",
+    "retainedRetrievedAt": "2026-11-19T16:54:35.147Z",
+    "reusedFrom": "texas-arson-damage-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.21",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.21",
+    "comparedAt": "2026-12-17T06:38:34.021Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "a2a447bb561d104e7c1179aace670dbdc9dd149d1fea04dfb1df6410532f73b7",
+    "retainedRetrievedAt": "2026-11-19T06:29:06.547Z",
+    "reusedFrom": "texas-animal-cruelty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.43",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.43",
+    "comparedAt": "2026-12-17T06:38:34.021Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "9faf826a170105537716fb2d87ec0555995df7311895f94107ad60d4ef69f2c0",
+    "retainedRetrievedAt": "2026-11-19T06:29:06.547Z",
+    "reusedFrom": "texas-animal-cruelty-evidence.json",
+    "match": true
+  },
+  {
+    "key": "HS:773.003",
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.773.htm#773.003",
+    "comparedAt": "2026-12-17T06:39:49.846Z",
+    "currentChapterSha256": "27971bc79f23bc530fe545b6b8f88c61a5445b7c1a1897770b62478ff806fad4",
+    "currentTextSha256": "a9b6d62f49f56189455330cbc1c59c63a4e691de3c6605acc6f055ecb60ed081",
+    "retainedRetrievedAt": "2026-11-19T18:30:07.938Z",
+    "reusedFrom": "texas-intoxication-harm-evidence.json",
+    "match": true
+  },
+  {
+    "key": "GV:419.021",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.419.htm#419.021",
+    "comparedAt": "2026-12-17T06:39:50.925Z",
+    "currentChapterSha256": "c32836e921cb93f440ff07d5ecb14fcf96725585ecd806cda44b16cd0c449416",
+    "currentTextSha256": "731ae7d473a0e104197e203b808120b23f66c774afe13a44cca25bbe8e2ed8f4",
+    "retainedRetrievedAt": "2026-12-17T06:39:50.925Z",
+    "reusedFrom": null,
+    "match": true
+  },
+  {
+    "key": "OC:1701.001",
+    "url": "https://tcss.legis.texas.gov/resources/OC/htm/OC.1701.htm#1701.001",
+    "comparedAt": "2026-12-17T06:39:50.397Z",
+    "currentChapterSha256": "ec9baf0d0ea0604eea3bef8b019d6b1807dc16025cedc31240b8450bd73639e9",
+    "currentTextSha256": "8484a7b16e6f4afe63cd41db78db1feed27ba3a8e76244f714c076eef8b943b0",
+    "retainedRetrievedAt": "2026-12-09T06:48:29.315Z",
+    "reusedFrom": "texas-public-identity-evidence.json",
+    "match": true
+  }
+]
