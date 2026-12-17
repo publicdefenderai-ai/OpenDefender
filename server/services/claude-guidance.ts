@@ -223,22 +223,27 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   ].join('\n');
 }
 
-function degreeAliases(selected: ReturnType<typeof selectedCharges>) {
-  const titles: RegExp[] = [];
-  // Only allow reordered or translated degrees paired with the same allegation.
-  // A degree that belongs to a different selected offense is not interchangeable.
-  for (const charge of selected) {
-    const noun = charge.name.match(/\b(assault|murder|theft|robbery|burglary)\b/i)?.[1].toLowerCase();
-    const number = charge.name.match(/\b(first|second|third|fourth|fifth)[ -]degree\b/i)?.[1].toLowerCase();
-    if (!noun || !number || !new RegExp('^(' + noun + ' (?:in the )?' + number + ' degree|' + number + '[ -]degree ' + noun + ')$', 'i').test(charge.name)) continue;
-    titles.push(new RegExp('\\b' + number + '[ -]degree ' + noun + '\\b|\\b' + noun + ' (?:in the )?' + number + ' degree\\b', 'gi'));
-    if (noun === 'assault') {
-      const index = ['first','second','third','fourth','fifth'].indexOf(number);
-      titles.push(new RegExp('(?:agresión|asalto) (?:en |de )?' + ['primer','segundo','tercer','cuarto','quinto'][index] + ' grado\\b', 'gi'),
-        new RegExp('一二三四五'[index] + '级(?:袭击|攻击|伤害)', 'g'));
+// Only reorder a simple, selected offense title. A degree belonging to
+// another offense (including an aggravated variant) is not interchangeable.
+function degreeAliases(title: string): string[] {
+  const normalized = title.toLowerCase().replace(/-/g, ' ');
+  const match = normalized.match(/^(assault|murder|theft|robbery|burglary) (?:in the )?(\w+) degree$/);
+  const reversed = normalized.match(/^(\w+) degree (assault|murder|theft|robbery|burglary)$/);
+  const noun = match?.[1] ?? reversed?.[2];
+  const number = match?.[2] ?? reversed?.[1];
+  if (!noun || !number) return [];
+  const index = ['first','second','third','fourth','fifth'].indexOf(number);
+  if (index < 0) return [];
+  const aliases = [number + '-degree ' + noun, number + ' degree ' + noun,
+    noun + ' in the ' + number + ' degree', noun + ' ' + number + ' degree'];
+  if (noun === 'assault') {
+    const ordinal = ['primer','segundo','tercer','cuarto','quinto'][index];
+    for (const term of ['agresión', 'asalto']) {
+      for (const link of [' en ', ' de ', ' ']) aliases.push(term + link + ordinal + ' grado');
     }
+    for (const term of ['袭击', '攻击', '伤害']) aliases.push('一二三四五'[index] + '级' + term);
   }
-  return titles;
+  return aliases;
 }
 
 /**
@@ -252,12 +257,11 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const selected = selectedCharges(caseDetails);
   // The structured card already carries the confirmed title. Strip unselected
   // degree and class assertions, including in states with a reviewed catalog.
-  const aliases = degreeAliases(selected);
-  const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh])
+  const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh, ...degreeAliases(c.name)])
     .filter((label): label is string => !!label)
     .map(label => new RegExp(escapeRegExp(label), 'gi'));
   const unknownGrade = (text: string) => {
-    const remainder = [...titles, ...aliases].reduce((value, title) => value.replace(title, ''), text);
+    const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
     return hasUnsupportedDegree('', remainder) ||
       /\bclass [a-z0-9](?:-[iv]+)? (?:felony|misdemeanor)\b|delito (?:grave|menor) de clase [a-z0-9]|[一二三四五六七八九0-9A-Z]级(?:重罪|轻罪)/i.test(remainder);
   };
