@@ -1,4 +1,4 @@
-// Published prose captured at 51914041. Coverage templates preserve wording without freezing live counts.
+// Published prose captured at 51914041 with the revised AI identification disclosure. Coverage templates preserve wording without freezing live counts.
 export default {
   "en": {
     "text": [
@@ -265,7 +265,7 @@ export default {
       "Anthropic Claude Sonnet 4 (claude-sonnet-4-6) API · OpenDefender Privacy Policy",
       "Anthropic commercial API terms and privacy documentation; product-specific retention and redaction disclosures apply",
       "Provider disclosure",
-      "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before processing, OpenDefender attempts to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers, but redaction may miss details. API prompts are not used to train models; Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged.",
+      "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before AI processing, OpenDefender tries to remove common identifiers such as phone numbers, email addresses and Social Security numbers. Names, case numbers and other identifying details may remain. API prompts are not used to train models; Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged.",
       "What this page does not claim",
       "The inventory is intentionally not a promise of complete or current coverage everywhere.",
       "•Every local court rule, municipal ordinance, or county-level practice.",
@@ -611,7 +611,7 @@ export default {
       "Anthropic Claude Sonnet 4 (claude-sonnet-4-6) API · OpenDefender Privacy Policy",
       "Anthropic commercial API terms and privacy documentation; product-specific retention and redaction disclosures apply",
       "Divulgación del proveedor",
-      "Proveedor: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) por API. Antes de procesar, OpenDefender intenta ocultar identificadores comunes como nombres, teléfonos, direcciones y números de Seguro Social, pero puede omitir datos. Los prompts de la API no se usan para entrenar modelos; Anthropic generalmente elimina los datos de la API en un plazo de 30 días, con excepciones por seguridad o requisitos legales. OpenDefender conserva temporalmente casos y comentarios en la memoria del servidor, normalmente hasta 6 horas o un reinicio. No existe privilegio abogado-cliente.",
+      "Proveedor: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) por API. Antes del procesamiento con IA, OpenDefender intenta eliminar identificadores comunes como números de teléfono, direcciones de correo electrónico y números de Seguro Social. Pueden quedar nombres, números de caso y otros datos identificativos. Los prompts de la API no se usan para entrenar modelos; Anthropic generalmente elimina los datos de la API en un plazo de 30 días, con excepciones por seguridad o requisitos legales. OpenDefender conserva temporalmente casos y comentarios en la memoria del servidor, normalmente hasta 6 horas o un reinicio. No existe privilegio abogado-cliente.",
       "Lo que esta página no afirma",
       "El inventario no promete cobertura completa o actual en todos los lugares.",
       "•Cada regla de un tribunal local, ordenanza municipal o práctica del condado.",
@@ -952,7 +952,7 @@ export default {
       "Anthropic Claude Sonnet 4 (claude-sonnet-4-6) API · OpenDefender Privacy Policy",
       "Anthropic commercial API terms and privacy documentation; product-specific retention and redaction disclosures apply",
       "服务商披露",
-      "服务商：Anthropic Claude Sonnet 4 (claude-sonnet-4-6) API。处理前，OpenDefender 会尝试隐藏姓名、电话、地址和社会安全号码等常见标识符，但可能遗漏细节。API 提示不会用于训练模型；Anthropic 通常会在 30 天内删除 API 数据，但出于安全或法律要求可能会保留更久。OpenDefender 将案件和反馈记录暂时保存在服务器内存中，通常在 6 小时内或重启时过期。此服务不受律师-客户保密特权保护。",
+      "服务商：Anthropic Claude Sonnet 4 (claude-sonnet-4-6) API。AI 处理前，OpenDefender 会尝试遮盖电话号码、电子邮箱地址和社会安全号码等常见身份信息。姓名、案号和其他可识别个人身份的细节仍可能保留。API 提示不会用于训练模型；Anthropic 通常会在 30 天内删除 API 数据，但出于安全或法律要求可能会保留更久。OpenDefender 将案件和反馈记录暂时保存在服务器内存中，通常在 6 小时内或重启时过期。此服务不受律师-客户保密特权保护。",
       "本页面不作出的声明",
       "本清单有意不承诺所有地区的完整或实时覆盖。",
       "•每一条地方​​法院规则、市政条例或县级做法。",

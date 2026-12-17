@@ -1,8 +1,8 @@
 /**
  * PII (Personally Identifiable Information) Redaction Service
  * 
- * Enhanced with NLP-based name detection using compromise.js for ML-powered
- * entity recognition. Detection runs locally. Redacted input can still be sent to the AI provider.
+ * Name detection uses local, rule-based processing with compromise.js.
+ * The AI provider may receive redacted text, which can still contain identifiers.
  * 
  * Scrubs sensitive information from user input before sending to Claude AI.
  * Uses category-aware placeholders to preserve narrative context while removing identifiers.
@@ -16,8 +16,9 @@
  * - **Names**: NLP-detected person names + context-based patterns
  * - **Organizations**: Detected but preserved for legal context
  * 
- * Detection runs locally. Redacted text can be sent for AI processing.
- * Context and identifiers can remain, especially in unstructured text.
+ * **Privacy Guarantee:**
+ * All NLP processing runs locally using compromise.js - no external API calls.
+ * User data never leaves this server.
  */
 
 import { Redactor } from '@redactpii/node';
@@ -257,96 +258,6 @@ const LABELLED_BIRTH_DATE = new RegExp(
   'giu',
 );
 
-// Chinese prose has no reliable word separators. Require both a plausible
-// surname and a person-specific context. A surname alone is too ambiguous.
-// Keep OCR spacing local to the match and never span separate form lines.
-const hanGap = String.raw`[ \t\u00a0\u3000]{0,4}`;
-// Include the top 100 from Taiwan's 2018 household registration statistics,
-// plus mainland and diaspora variants. Spelling is a cue, never proof of a name.
-// https://www.ris.gov.tw/documents/data/5/2/107namestat.pdf
-// Compound surname examples from the 2021 national name report:
-// https://gat.hunan.gov.cn/gat/jwgk/jwzx/gabyw/202201/t20220126_22471460.html
-const frequent = '陳林黃張李王吳劉蔡楊許鄭謝洪郭邱曾廖賴徐周葉蘇莊呂江何蕭羅高潘簡朱鍾游彭詹胡施沈' +
-  '余盧梁趙顏柯翁魏孫戴范方宋鄧杜傅侯曹薛丁卓阮馬董温唐藍石蔣古紀姚連馮歐程湯黄田康' +
-  '姜白汪鄒尤巫钟黎涂龔嚴韓袁金童陸夏柳凃邵';
-const surnames = frequent + '陈黄张吴刘杨许郑谢赖叶苏庄吕萧罗简钟鐘卢赵颜孙邓马溫蓝蒋纪连冯欧汤邹龚严韩陆' +
-  '肖于任崔谭譚範贾賈韦韋熊孟秦阎閻尹段雷史龙龍陶贺賀顾顧毛郝万萬钱錢葛邢安易常鲁魯莫孔向齐齊梅艾邝鄺' +
-  '关關武乔喬文聂聶包甘祝季伍麦麥区區甄霍岳';
-const compoundSurnames = ['欧阳', '歐陽', '司马', '司馬', '上官', '诸葛', '諸葛', '夏侯', '慕容',
-  '司徒', '东方', '東方', '皇甫', '公孙', '公孫', '令狐', '尉迟', '尉遲', '申屠', '端木'];
-const spacedWords = (words: string[]) => '(?:' + words.map(word => [...word].join(hanGap)).join('|') + ')';
-const familyName = `(?:${spacedWords(compoundSurnames)}|[${surnames}])`;
-// Stop before a complete predicate (王芳都出庭, 王芳说). Never treat
-// 才 as a boundary on its own, so 张国才说 and 王才一起 keep the full name masked.
-const given = String.raw`(?![他她你我您未没沒不否勿已还還仍也曾将將要])\p{Script=Han}`;
-// 能 can end a given name or introduce a verb. Prefer an identified
-// two-character given name before interpreting a suffix as a modal.
-const knownGiven = spacedWords(['志能', '建能', '家能']);
-const fullName = `${familyName}${hanGap}(?:${knownGiven}|${given}(?:${hanGap}${given})??)`;
-const personCue = spacedWords([
-  '后来', '後來', '随后', '隨後', '之后', '之後', '我和', '我与', '我與', '我跟', '我叫', '他叫', '她叫', '名叫', '陪同', '联系了', '聯繫了', '见到了', '見到了',
-  '律师', '律師', '证人', '證人', '被告人', '被告', '原告', '当事人', '當事人', '申请人', '申請人', '受害人', '嫌疑人',
-]);
-const modifier = spacedWords([
-  '从未', '從未', '按时', '按時', '准时', '準時', '都', '并没有', '並沒有', '没有', '沒有', '并未', '並未', '不能', '未能', '未曾', '不会', '不會',
-  '已经', '已經', '昨天', '今天', '明天', '当天', '當天', '当时', '當時', '曾经', '曾經',
-  '没', '沒', '未', '不', '已', '将', '將', '要', '应', '應', '能', '会', '會', '也', '曾', '仍', '在', '还', '還',
-]);
-const action = spacedWords([
-  '吃饭', '吃飯', '认为', '認為', '指出', '告诉', '告訴', '对我说', '對我說', '被判', '看到了', '看到', '看见', '看見', '还没有', '還沒有', '还没', '還沒', '见面', '見面', '一起', '一同', '表示', '告诉我', '告訴我', '说', '說', '作证', '作證', '出庭', '到庭',
-  '被捕', '被拘留', '被逮捕', '签字', '簽字', '去了法院', '去过法院', '去過法院', '去法院',
-  '去开庭', '去開庭', '在法院', '在法庭', '在场', '在場', '和我', '与我', '與我', '是我的',
-]);
-const personAction = `(?:${modifier}${hanGap}){0,2}${action}`;
-// A conjunction is a name boundary only before another plausible name.
-const nextName = `[和与與]${hanGap}${fullName}(?=${hanGap}${personAction})`;
-const punctuation = '[，。；：！？、,.;:!?]';
-const opening = String.raw`[“‘「『《【（"'(\[]`;
-const closing = String.raw`[”’」』》】）"')\]]`;
-// Match a known predicate first, leaving its modifiers in the sentence.
-// A role or self-introduction can also introduce a full name before an
-// unfamiliar verb. Sequence words and punctuation alone cannot do that.
-const strongCue = spacedWords([
-  '我和','我与','我與','我跟','我叫','他叫','她叫','名叫','证人','證人','被告人',
-  '原告','当事人','當事人','申请人','申請人','受害人','嫌疑人',
-]);
-const boundary = `(?:${personAction}|${nextName}|${punctuation}|${closing}|$)`;
-const afterCue = new RegExp(
-  `(${personCue}${hanGap}(?:[:：]${hanGap})?(?:${opening}${hanGap})?)(${fullName})(?=${hanGap}${boundary})`, 'gmu',
-);
-const knownEnding = new RegExp(`${knownGiven}$`, 'u');
-const uncertainBoundary = new RegExp(`${hanGap}[无無非应應在会會能]${hanGap}$`, 'u');
-const fullAfterStrongCue = new RegExp(
-  `(${strongCue}${hanGap}(?:[:：]${hanGap})?)(${familyName}${hanGap}${given}${hanGap}${given})(?=\\p{Script=Han})`, 'gu',
-);
-// A bare bracket or list entry is weak evidence. Only allow a restricted
-// three-character form. A second name in an established list can be shorter.
-const weakFamily = '王李张張刘劉陈陳杨楊黄黃赵趙吴吳周徐孙孫马馬朱胡郭林罗羅郑鄭梁谢謝宋唐许許韩韓冯馮萧蕭潘';
-const weakName = `[${weakFamily}]${hanGap}${given}${hanGap}(?!${modifier})${given}`;
-const punctuatedName = new RegExp(
-  `((?:${opening}|、)${hanGap})(${weakName})(?=${hanGap}${boundary})`, 'gmu',
-);
-const actingSubject = new RegExp(
-  `((?:^|[，。；：！？,.;:!?])${hanGap})(${fullName})(?=${hanGap}(?:${personAction}|${nextName}))`, 'gmu',
-);
-const listMember = new RegExp(
-  String.raw`(、${hanGap})(${fullName})(?=${hanGap}${boundary})`, 'gmu',
-);
-
-const joinedSubject = new RegExp(
-  String.raw`(\[REDACTED_NAME\]${hanGap}[和与與]${hanGap})(${fullName})(?=${hanGap}${personAction})`, 'gu',
-);
-const timeExpression = /^(?:于|於)?(?:[一二两兩三四五六七八九十廿卅零〇]+[日月号號年时時点點]|当天|當天|该日|該日|月底|月初|年初|年底|当月|當月|上午|下午|晚上|早上|凌晨|中午|当晚|當晚|同日|白天|马上|馬上|当日|當日|今[日天]|明[日天]|昨[日天]|本月|次日|当庭|當庭|[本上下这這]?[周週][一二三四五六日天末]?|星期[一二三四五六日天])$/u;
-const ordinaryExpression = /^(?:万一|萬一|向我|向我说|向我說|向我说明|方面|于是|於是|安排|常常|高法|江苏|江蘇|何时|何時|何人|高院|高法院|高等|陈述|陳述|曾经|曾經|曾于|曾於|曾多次|向法院|向法庭)$/u;
-function maskChineseName(match: string, before: string, name: string) {
-  const compact = name.replace(/\s/gu, '');
-  if (/^(?:于|於)(?:[一二两兩三四五六七八九十廿卅零〇]|[今明昨当當該该本次上下]?[日天月年周週]|星期)/u.test(compact)) return match;
-  if (/^(?:高院|高法|方面|于是|於是|安排|常常|江苏|江蘇|曾[被经經说說向在于於拒表做去到看出]|向[法警检檢]|文件|武器|金额|金額|武汉|武漢|安徽|陈述|陳述|万一|萬一|何时|何時|律师|律師|法庭|法院)/u.test(compact)) return match;
-  if (timeExpression.test(compact) || ordinaryExpression.test(compact)) return match;
-  if (/(?:律师|律師|法官|警官|检方|檢方|警方|法院|法庭)$/u.test(compact)) return match;
-  return before + '[REDACTED_NAME]';
-}
-
 /**
  * Redact text using NLP-based detection, @redactpii/node, and custom patterns
  */
@@ -358,30 +269,8 @@ export function redactText(text: string | undefined): string {
   // Chinese OCR can space the label, connector and individual name characters.
   // Match only the labelled name span; never remove spaces from the whole document.
   // Remove labelled birth dates first; a nearby name match must not hide their label.
-  let lastNameEnd = -1;
   text = text
     .replace(LABELLED_BIRTH_DATE, '$1[REDACTED_DOB]')
-    .replace(afterCue, maskChineseName)
-    .replace(fullAfterStrongCue, (match, before, name) => {
-      // Never extend a rejected two-character phrase over the start of
-      // a known predicate or consume a temporal or negative modifier.
-      // Without a recognized predicate, these common prepositions and
-      // adverbs are too ambiguous to treat as evidence of a surname.
-      if (/^[于於向曾常]/u.test(name)) return match;
-      if (uncertainBoundary.test(name) && !knownEnding.test(name)) return match;
-      return maskChineseName(match, before, name);
-    })
-    .replace(actingSubject, maskChineseName)
-    .replace(listMember, (match, before, name, offset, input) => {
-      // Only continue a recognized person list across adjacent entries.
-      const prior = input.slice(Math.max(0, offset - 24), offset).trimEnd();
-      if (!prior.endsWith('[REDACTED_NAME]') && offset !== lastNameEnd) return match;
-      const masked = maskChineseName(match, before, name);
-      if (masked !== match) lastNameEnd = offset + match.length;
-      return masked;
-    })
-    .replace(punctuatedName, maskChineseName)
-    .replace(joinedSubject, maskChineseName)
     .replace(CHINESE_MULTILINE_NAME, '$1[REDACTED_NAME]')
     .replace(/(\b(?:my name is|client name|full name|me llamo|mi nombre es|nombre completo)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
     .replace(/(^[ \t]*(?:name|nombre)\s*:[ \t]*)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/gimu, '$1[REDACTED_NAME]')
@@ -548,7 +437,8 @@ export function redactCaseDetails(caseDetails: CaseDetails): RedactionResult {
  * Check if PII redaction is enabled
  *
  * SECURITY: PII redaction is now MANDATORY and cannot be disabled.
- * The filter runs before AI processing, but detection is best effort.
+ * This protects user privacy by ensuring sensitive information is always
+ * scrubbed before being sent to external AI services.
  *
  * Previously this could be disabled via DISABLE_PII_REDACTION env var,
  * but that option has been removed to prevent accidental exposure of

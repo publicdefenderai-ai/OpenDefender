@@ -60,7 +60,10 @@ for (const [lang, locale] of Object.entries({ en, es, zh })) {
     expect(logs).toContain('IP');
     expect(logs).toMatch(/session identifiers|identificadores de sesión|会话标识符/);
     expect(logs).not.toMatch(/not used to identify|no se utilizan para identificar|不会用于识别/i);
-    for (const text of [privacyPolicy.caseData.piiRedaction.description, disclaimers.aiDisclosure.p6_pre]) {
+    const sourceNotice = locale.translation.home.dataSources.transparency.items.ai.evidence;
+    for (const text of [privacyPolicy.caseData.piiRedaction.description, disclaimers.aiDisclosure.p6_pre, sourceNotice]) {
+      expect(text).toMatch(/names|nombres|姓名/i);
+      if (lang === 'zh') expect(text).toMatch(/AI 处理前.*遮盖/);
       expect(text).toMatch(/case numbers|números de caso|案号/);
       expect(text).toMatch(/may remain|pueden quedar|可能保留/i);
     }
