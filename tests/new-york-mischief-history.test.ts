@@ -36,7 +36,7 @@ it('checks signing, changes in meaning, markup and commencement beyond file inte
   d.bill.signatureRowHtml=d.bill.signatureRowHtml.replace('05/07','05/08');
   d.bill.signatureRowSha256=sha(d.bill.signatureRowHtml);
   expect(()=>compareMischief(d,source)).toThrow('action');
-  for(const [a,b,reason] of [['sixtieth','seventieth','effective clause'],['>participates<','>participating<','markup'],['ownership','partnership','differs']]){
+  for(const [a,b,reason] of [['(a) is','(x) is','subdivision start'],['sixtieth','seventieth','effective clause'],['>participates<','>participating<','markup'],['ownership','partnership','differs']]){
     const c=structuredClone(data);
     const bill=c.bill;
     bill.selectedBlockHtml=bill.selectedBlockHtml.replace(a,b);

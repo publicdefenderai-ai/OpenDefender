@@ -33,9 +33,21 @@ it('rejects changed pages, missing excerpts, PDF substitutions and swapped ident
       expect(()=>compare({downloadUrl:'https://www.nycourts.gov/'})).toThrow(/identity/);
       expect(()=>compare({},bytes.subarray(1))).toThrow(/PDF changed/);
       expect(()=>compare({matches:[]})).toThrow(/count/);
-      const pages=[...court.pages];
-      pages[court.matches[0].page-1]=pages[court.matches[0].page-1].replace(/\w/g,'X');
-      expect(()=>compare({pages})).toThrow(/mismatch/);
+      for(const [i,match] of court.matches.entries()){
+        // Preserve the section header and every other match, even on shared pages.
+        const pages=court.pages.map((page:string)=>page.replace(/\s+/gu,' ').trim());
+        const item=row.excerpts?.[i]??row;
+        const page=match.page-1;
+        const start=pages[page].indexOf(item.text.slice(0,30));
+        expect(start,match.id).toBeGreaterThanOrEqual(0);
+        pages[page]=pages[page].slice(0,start)+'#'+pages[page].slice(start+1);
+        expect(()=>compare({pages})).toThrow('Court excerpt mismatch for '+court.section+' '+match.id);
+        if(row.excerpts) for(const field of ['id','page']){
+          const missing=structuredClone(row);
+          delete missing.excerpts[i][field];
+          expect(()=>compareOriginal(key,court,missing,bytes)).toThrow(/Missing court excerpt/);
+        }
+      }
     }
   }
 });

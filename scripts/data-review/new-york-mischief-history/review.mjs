@@ -54,7 +54,15 @@ export function compareMischief({bill,checked,rows},source) {
       throw Error('Mischief amendment markup mismatch');
     return added ? 'new_emergency_branch' : 'existing_branch_amended_section';
   });
-  const branchLines = [7,8,11,15,18];
+  // Bind the markup classification to the actual provision starts.
+  const branchLines = [/^1\. Intentionally /, /^2\. Intentionally /, /^3\. Recklessly /, /\(a\) is\b/, /\(b\) is\b/]
+    .map(marker => {
+      const indices = first.flatMap((line,index)=>marker.test(line)?[index]:[]);
+      if (indices.length!==1) throw Error('Mischief subdivision start missing or duplicated');
+      return indices[0];
+    });
+  if (branchLines.some((line,i)=>i>0 && line<=branchLines[i-1]))
+    throw Error('Mischief subdivision starts out of order');
   if (!bill.selectedBlockHtml.includes('[<B><S>particpates</S></B>] <B><U>participates</U></B>') ||
       !bill.selectedBlockHtml.includes('[<B><S>.</S></B>]<B><U>; or</U></B>') ||
       compact(billHtmlText(bill.selectedBlockHtml)) !== compact(bill.text))
@@ -77,7 +85,7 @@ export function compareMischief({bill,checked,rows},source) {
     status:'amendment_replay_only', evidenceSha256:pin, chapter:'L. 2008 ch. 69', bill:'A614',
     signedDate:'2008-05-07', effectiveDate:effective.toISOString().slice(0,10),
     lead:span(0,offsets[0]), grade:span(grade,source.text.length),
-    records:rows.map((r,i)=>({...r, amendment:changes[branchLines[i]-1],
+    records:rows.map((r,i)=>({...r, amendment:changes[branchLines[i]],
       provision:span(offsets[i],i===2?common:offsets[i+1]),
       ...(i>=3?{sharedEmergencyElements:span(common,offsets[3]),ownership:span(offsets[5],grade)}:{}),
       clearsHold:false,publicationReady:false})),

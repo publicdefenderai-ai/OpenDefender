@@ -34,11 +34,14 @@ export function compareOriginal(key, court, row, pdf) {
       court.rawDocumentRetained!==true || !Array.isArray(court.pages) ||
       !compact(court.pages[0] ?? '').includes('Penal Law § '+section)) throw Error('Court subdivision identity mismatch');
   if (hash(pdf)!==court.pageSha256) throw Error('Court PDF changed for '+section);
+  const school = groups['new-york-school-camp-instructions'].includes(key) && !row.excerpts;
   const excerpts = row.excerpts ?? [row];
   if (!excerpts.length || court.matches?.length!==excerpts.length) throw Error('Court excerpt count changed');
   return excerpts.map((item,i)=>{
-    const id = item.id ?? 'school';
-    const page = item.page ?? 3;
+    const id = school ? item.id ?? 'school' : item.id;
+    const page = school ? item.page ?? 3 : item.page;
+    if (typeof id !== 'string' || !id.trim() || !Number.isInteger(page) || page < 1)
+      throw Error('Missing court excerpt id or page for '+section);
     if (court.matches[i].id!==id || court.matches[i].page!==page || !court.pages[page-1] ||
         !item.text || hash(item.text)!==item.excerptSha256) throw Error('Court excerpt identity or page changed');
     // Only these superscript footnote calls interrupt retained sentences.
