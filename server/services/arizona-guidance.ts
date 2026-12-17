@@ -2,6 +2,39 @@ import { getChargeById } from '@shared/criminal-charges';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import type { GuidanceDeadline, GuidanceTimelineItem } from '@shared/guidance-view-model';
 
+export function arizonaText(language?: string) {
+  return (en: string, es: string, zh: string) =>
+    language?.startsWith('es') ? es : language?.startsWith('zh') ? zh : en;
+}
+
+// Questionnaire and chat use different answers to the same custody question.
+// Missing, unknown and never arrested are not proof of release after arrest.
+export function arizonaCustody(value?: string | null) {
+  switch (value) {
+    case 'detained': case 'yes': return 'detained';
+    case 'released': case 'no': case 'ownRecognizance': case 'recognizance':
+    case 'bail': case 'out_on_bail': case 'on_bail': case 'released_on_bail': case 'or_release':
+      return 'released';
+    default: return 'unknown';
+  }
+}
+
+// The intake has no county field. Provide a directory without inferring a county
+// from a person's narrative or presenting a particular office as assigned.
+export function arizonaDefenseDirectory(language?: string) {
+  const i = language?.startsWith('zh') ? 2 : language?.startsWith('es') ? 1 : 0;
+  return {
+    type: ['Arizona public defender directory', 'Directorio de defensores públicos de Arizona', '亚利桑那州公设辩护人名录'][i],
+    description: [
+      '211 Arizona lists public defender offices. The court handling the case can explain eligibility and how to request appointed counsel.',
+      '211 Arizona incluye oficinas de defensores públicos. El tribunal que lleva el caso puede explicar los requisitos y cómo solicitar un abogado de oficio.',
+      '211 Arizona 列有公设辩护人办公室的联系方式。审理案件的法院可说明申请指定律师的资格和流程。'
+    ][i],
+    contact: '211 Arizona',
+    website: 'https://search.211arizona.org/search?query=FJ-6700.6500&query_label=Public+Defender&query_type=taxonomy',
+  };
+}
+
 interface Answers {
   jurisdiction: string;
   charges: string | string[];
@@ -16,16 +49,18 @@ interface Answers {
 // https://www.azcourts.gov/Portals/0/27/TimeStandards/Criminal%20Felony_9.4.2025.pdf
 // Use the rule itself for the release branch (the chart repeats "in custody").
 // https://govt.westlaw.com/azrules/Document/N21B05680C30911ED96AD96B995216319
+// Rule 14.2(a)(1)-(2), subject to (b)-(d), formerly Rule 14.1.
 // https://govt.westlaw.com/azrules/Document/N5828FB505C0911E5B20B93FD2464DF90
 export function arizonaSchedule(answers: Answers) {
   if (normalizeJurisdictionCode(answers.jurisdiction) !== 'az' || answers.caseStageWasBlank ||
       answers.caseStage !== 'arrest') return;
   const { custodyStatus, language } = answers;
-  const text = (en: string, es: string, zh: string) => language === 'es' ? es : language === 'zh' ? zh : en;
+  const text = arizonaText(language);
   const timeline: GuidanceTimelineItem[] = [];
   const deadlines: GuidanceDeadline[] = [];
-  const detained = custodyStatus === 'detained';
-  const released = ['released', 'ownRecognizance', 'recognizance', 'bail', 'out_on_bail', 'on_bail', 'released_on_bail', 'or_release'].includes(custodyStatus);
+  const custody = arizonaCustody(custodyStatus);
+  const detained = custody === 'detained';
+  const released = custody === 'released';
   const charges = answers.chargesUnknown ? [] : [answers.charges].flat().map(getChargeById);
   const felony = charges.some(c => c?.jurisdiction === 'AZ' && (c.category === 'felony' || c.categories?.includes('felony')));
   const initial = text('Initial appearance', 'Comparecencia inicial', '首次出庭');
