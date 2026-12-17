@@ -33,7 +33,7 @@ it('keeps the entire 1183-record base and independent catalog, seed and hold cou
  expect(expanded.catalogRecords.slice(1183,1189).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
  const seed=buildTexasSourceDatabaseSeed(manifest);
  expect(manifest.catalogRecords).toHaveLength(1583);expect(seed.selectableChargeIds).toHaveLength(1493);
- expect(seed.sources).toHaveLength(593);expect(seed.links).toHaveLength(20854);expect(seed.snapshots).toHaveLength(20854);
+ expect(seed.sources).toHaveLength(593);expect(seed.links).toHaveLength(20860);expect(seed.snapshots).toHaveLength(20860);
  expect(manifest.catalogRecords.length-seed.selectableChargeIds.length).toBe(90);
 });
 it('preserves exact conduct bindings and saved identities, with honest language fallback',()=>{

@@ -6,7 +6,7 @@ Eight local catalog choices use the current version of [Penal Code §§30.06 and
 | --- | --- | --- | --- |
 | §30.06(a) concealed or §30.07(a) open | (b), (d) oral | oral | Class C, maximum $200 |
 | Same | (b), (c)(3)(A), (d) exact card or document | document | Class C, maximum $200 |
-| Same | (b), (c)(3)(A) and (B), (d) posted sign | sign | Class C, maximum $200 |
+| Same | (b), (c)(3)(B), (d) posted sign | sign | Class C, maximum $200 |
 | Same | (b), (d) personal oral notice after entry followed by failure to depart | remain | Class A, up to one year in jail, up to $4,000 or both |
 
 The first three rows exclude the fourth. Each path has a separate ID for each carry method. Signs require both languages, size, contrast and visibility. Section 30.07 adds placement at each entrance. Each choice identifies the prompt departure defense at §30.06(g) or §30.07(h). Open carry also addresses §30.07(f). Each row binds the governmental-property exception in (e), §46.03, the housing and hotel defenses in (e-1) through (e-4), and the emergency and medical defenses. Sections 2.02 and 2.03 distinguish exceptions and defenses. The Class A choices separately reference §§12.21 and 12.43(a) and the Government Code license consequences, including the distinction between suspension on a charge and revocation for later ineligibility.
@@ -31,7 +31,7 @@ The files under `scripts/data-review/output/texas-licensed-trespass-*.json` reco
 
 ## Offline checks
 
-The compact manifest preserves the first 1,575 expanded records and adds eight with 200 bindings. Local totals are 1,583 records, 1,493 selectable, 90 held, 593 sources and 20,854 links. These counts describe a local seed only.
+The compact manifest preserves the first 1,575 expanded records and adds eight with 200 bindings. Local totals are 1,583 records, 1,493 selectable, 90 held, 593 sources and 20,860 links. These counts describe a local seed only.
 
 ```sh
 node --import tsx scripts/data-review/texas-verification/replay-assault-intoxication.ts licensed-trespass

@@ -1,5 +1,5 @@
 import { sql } from "drizzle-orm";
-import { pgTable, text, varchar, timestamp, jsonb, boolean, unique, uniqueIndex, real, integer, index, primaryKey, check } from "drizzle-orm/pg-core";
+import { pgTable, uuid, text, varchar, timestamp, jsonb, boolean, unique, uniqueIndex, real, integer, index, primaryKey, check } from "drizzle-orm/pg-core";
 import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
 
@@ -8,6 +8,35 @@ export const users = pgTable("users", {
   username: text("username").notNull().unique(),
   password: text("password").notNull(),
 });
+
+// Ephemeral deletion coordination only. Never add private payloads or raw identifiers.
+export const sessionClearBarriers = pgTable("session_clear_barriers", {
+  ownerTag: text("owner_tag").primaryKey(),
+  clearedAt: timestamp("cleared_at", { withTimezone: true }).notNull(),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+}, table => ({
+  expiry: index("session_clear_barrier_expiry").on(table.expiresAt),
+}));
+
+export const sessionClearWorkers = pgTable("session_clear_workers", {
+  worker: uuid("worker").primaryKey(),
+  leaseUntil: timestamp("lease_until", { withTimezone: true }).notNull(),
+});
+
+export const sessionClearTickets = pgTable("session_clear_tickets", {
+  ticket: uuid("ticket").primaryKey(),
+  worker: uuid("worker").notNull(),
+  ownerTag: text("owner_tag").notNull(),
+  caseTag: text("case_tag"),
+  parentCase: boolean("parent_case").notNull(),
+  acknowledged: boolean("acknowledged").notNull().default(false),
+  revoked: boolean("revoked").notNull().default(false),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+}, (table) => ({
+  owner: index("session_clear_owner").on(table.ownerTag),
+  worker: index("session_clear_worker").on(table.worker).where(sql`revoked AND NOT acknowledged`),
+  expiry: index("session_clear_expiry").on(table.expiresAt),
+}));
 
 export const legalCases = pgTable("legal_cases", {
   id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),

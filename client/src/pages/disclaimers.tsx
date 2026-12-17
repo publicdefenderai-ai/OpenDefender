@@ -112,6 +112,9 @@ export default function Disclaimers() {
             {t('disclaimers.screeningTools.p3')}
           </p>
           <p>
+            {t('disclaimers.screeningTools.browserRequests')}
+          </p>
+          <p>
             {t('disclaimers.screeningTools.p4')}
           </p>
           <p>

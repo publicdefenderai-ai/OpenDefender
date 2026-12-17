@@ -1,0 +1,764 @@
+{
+  "records": [
+    {
+      "publicationReady": false,
+      "clearsHold": false,
+      "status": "court_comparison_only",
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "scope": "155.25 with 155.05(1) and (2)(a) through (g)",
+      "bindings": [
+        {
+          "sourceKey": "ny:PEN:155.25",
+          "contentSha256": "d1900f1162edd2c680409130fd5249b070a272d454978297c6a4de260f275f90",
+          "start": 0,
+          "end": 126,
+          "text": "§ 155.25 Petit larceny.\n\nA person is guilty of petit larceny when he steals property.\n\nPetit larceny is a class A misdemeanor."
+        },
+        {
+          "sourceKey": "ny:PEN:155.05",
+          "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+          "start": 28,
+          "end": 264,
+          "text": "1. A person steals property and commits larceny when, with intent to\ndeprive another of property or to appropriate the same to himself or to\na third person, he wrongfully takes, obtains or withholds such property\nfrom an owner thereof.\n"
+        },
+        {
+          "sourceKey": "ny:PEN:155.05",
+          "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+          "start": 265,
+          "end": 455,
+          "text": "2. Larceny includes a wrongful taking, obtaining or withholding of\nanother's property, with the intent prescribed in subdivision one of\nthis section, committed in any of the following ways:\n"
+        },
+        {
+          "sourceKey": "ny:PEN:155.00",
+          "contentSha256": "3aff351e379bef7701baa689a53cc45471cf3a32ce9447ac8f0327b045c21cd3",
+          "start": 421,
+          "end": 601,
+          "text": "2. \"Obtain\" includes, but is not limited to, the bringing about of a\ntransfer or purported transfer of property or of a legal interest\ntherein, whether to the obtainer or another.\n"
+        },
+        {
+          "sourceKey": "ny:PEN:155.05",
+          "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+          "start": 2068,
+          "end": 2332,
+          "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+        },
+        {
+          "sourceKey": "ny:PEN:155.05",
+          "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+          "start": 4431,
+          "end": 4496,
+          "text": "(g) By deed theft. A person commits deed theft when such person:\n"
+        }
+      ],
+      "model": [
+        {
+          "document": "petit",
+          "page": 1,
+          "pageSha256": "ffd8135d1368a11f218ee700000b3afbf7f725f3558fb8456b95cbf6f312c88f",
+          "pdfSha256": "f8b21fdec895f16e21a55defa2e152bd19af1aae6c5fb9ed7a8819d4b39e667c"
+        },
+        {
+          "document": "petit",
+          "page": 2,
+          "pageSha256": "5a0ab417a2114764ce92e48825ec4f33e0962c8540141f4ed9c37b9b7995e06b",
+          "pdfSha256": "f8b21fdec895f16e21a55defa2e152bd19af1aae6c5fb9ed7a8819d4b39e667c"
+        },
+        {
+          "document": "petit",
+          "page": 4,
+          "pageSha256": "258a36f24687c42c113eade6718315b93d9c0f8a25f2520aaac303e65bcfd5ae",
+          "pdfSha256": "f8b21fdec895f16e21a55defa2e152bd19af1aae6c5fb9ed7a8819d4b39e667c"
+        },
+        {
+          "document": "obtain",
+          "page": 1,
+          "pageSha256": "e6aec7b9e00bb37eee479e3cd718b449a1090a184c572d9731746564c87fefea",
+          "pdfSha256": "7198f1909cbbc8a841c65c846f14eebbfba79ea9a66da243b619d3235707952d"
+        }
+      ],
+      "routes": [
+        {
+          "subdivision": "155.05(2)(a)",
+          "role": "trespassory_taking",
+          "source": {
+            "document": "petit",
+            "page": 3,
+            "pageSha256": "003c27c5935fb6cda6275c887f70581e2106df88d5bfcb8b178c04ab5cf8b4b5",
+            "pdfSha256": "f8b21fdec895f16e21a55defa2e152bd19af1aae6c5fb9ed7a8819d4b39e667c"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 456,
+            "end": 629,
+            "text": "(a) By conduct heretofore defined or known as common law larceny by\ntrespassory taking, common law larceny by trick, embezzlement, or\nobtaining property by false pretenses;\n"
+          },
+          "claimOfRight": {
+            "section": "155.15(1)",
+            "binding": {
+              "sourceKey": "ny:PEN:155.15",
+              "contentSha256": "18ff822295f0ec13eecea9dc2c8ecf52de1d46f426c7b6413d0aa716a4356722",
+              "start": 29,
+              "end": 219,
+              "text": "1. In any prosecution for larceny committed by trespassory taking or\nembezzlement, it is an affirmative defense that the property was\nappropriated under a claim of right made in good faith.\n"
+            },
+            "pages": [
+              {
+                "document": "claim",
+                "page": 1,
+                "pageSha256": "05984f0ff5175acab10cdfe9abf214226494d9041041ddbb96475ef0081f9816",
+                "pdfSha256": "efb74d436567c0b3871a409e8f52eb8cf520b8481f5c1738ec3329aa9ae74365"
+              },
+              {
+                "document": "claim",
+                "page": 2,
+                "pageSha256": "1e0573f404a382d63e183241f86e6628ef496fa491b1698c92e12bb4a7854573",
+                "pdfSha256": "efb74d436567c0b3871a409e8f52eb8cf520b8481f5c1738ec3329aa9ae74365"
+              }
+            ],
+            "judicialQualification": "new-york-informational-copy/claim-of-right-judicial-excerpts.json"
+          }
+        },
+        {
+          "subdivision": "155.05(2)(a)",
+          "role": "embezzlement",
+          "source": {
+            "document": "theories",
+            "page": 3,
+            "pageSha256": "62236a7997f0a1dbe53a010b63c9e729694e8de97b2f12cb7c83459c8163e4e2",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 456,
+            "end": 629,
+            "text": "(a) By conduct heretofore defined or known as common law larceny by\ntrespassory taking, common law larceny by trick, embezzlement, or\nobtaining property by false pretenses;\n"
+          },
+          "claimOfRight": {
+            "section": "155.15(1)",
+            "binding": {
+              "sourceKey": "ny:PEN:155.15",
+              "contentSha256": "18ff822295f0ec13eecea9dc2c8ecf52de1d46f426c7b6413d0aa716a4356722",
+              "start": 29,
+              "end": 219,
+              "text": "1. In any prosecution for larceny committed by trespassory taking or\nembezzlement, it is an affirmative defense that the property was\nappropriated under a claim of right made in good faith.\n"
+            },
+            "pages": [
+              {
+                "document": "claim",
+                "page": 1,
+                "pageSha256": "05984f0ff5175acab10cdfe9abf214226494d9041041ddbb96475ef0081f9816",
+                "pdfSha256": "efb74d436567c0b3871a409e8f52eb8cf520b8481f5c1738ec3329aa9ae74365"
+              },
+              {
+                "document": "claim",
+                "page": 2,
+                "pageSha256": "1e0573f404a382d63e183241f86e6628ef496fa491b1698c92e12bb4a7854573",
+                "pdfSha256": "efb74d436567c0b3871a409e8f52eb8cf520b8481f5c1738ec3329aa9ae74365"
+              }
+            ],
+            "judicialQualification": "new-york-informational-copy/claim-of-right-judicial-excerpts.json"
+          }
+        },
+        {
+          "subdivision": "155.05(2)(a)",
+          "role": "trick",
+          "source": {
+            "document": "theories",
+            "page": 4,
+            "pageSha256": "de64e454de10ee5383211d8650847005aa59472ed34d68c97fef7600893b79a5",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 456,
+            "end": 629,
+            "text": "(a) By conduct heretofore defined or known as common law larceny by\ntrespassory taking, common law larceny by trick, embezzlement, or\nobtaining property by false pretenses;\n"
+          }
+        },
+        {
+          "subdivision": "155.05(2)(a)",
+          "role": "false_pretense",
+          "source": {
+            "document": "theories",
+            "page": 3,
+            "pageSha256": "62236a7997f0a1dbe53a010b63c9e729694e8de97b2f12cb7c83459c8163e4e2",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 456,
+            "end": 629,
+            "text": "(a) By conduct heretofore defined or known as common law larceny by\ntrespassory taking, common law larceny by trick, embezzlement, or\nobtaining property by false pretenses;\n"
+          }
+        },
+        {
+          "subdivision": "155.05(2)(b)",
+          "role": "lost_property",
+          "source": {
+            "document": "theories",
+            "page": 1,
+            "pageSha256": "db9f878c5538dae4028c6e1af00b5c765fe0b806abfe6692c46d8fa2dc8f8cdc",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 630,
+            "end": 983,
+            "text": "(b) By acquiring lost property.\n\nA person acquires lost property when he exercises control over\nproperty of another which he knows to have been lost or mislaid, or to\nhave been delivered under a mistake as to the identity of the recipient\nor the nature or amount of the property, without taking reasonable\nmeasures to return such property to the owner;\n"
+          }
+        },
+        {
+          "subdivision": "155.05(2)(c)",
+          "role": "bad_check",
+          "source": {
+            "document": "theories",
+            "page": 1,
+            "pageSha256": "db9f878c5538dae4028c6e1af00b5c765fe0b806abfe6692c46d8fa2dc8f8cdc",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 984,
+            "end": 1066,
+            "text": "(c) By committing the crime of issuing a bad check, as defined in\nsection 190.05;\n"
+          },
+          "pending": "190.05 elements and application"
+        },
+        {
+          "subdivision": "155.05(2)(d)",
+          "role": "false_promise",
+          "source": {
+            "document": "theories",
+            "page": 3,
+            "pageSha256": "62236a7997f0a1dbe53a010b63c9e729694e8de97b2f12cb7c83459c8163e4e2",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 1067,
+            "end": 2067,
+            "text": "(d) By false promise.\n\nA person obtains property by false promise when, pursuant to a scheme\nto defraud, he obtains property of another by means of a representation,\nexpress or implied, that he or a third person will in the future engage\nin particular conduct, and when he does not intend to engage in such\nconduct or, as the case may be, does not believe that the third person\nintends to engage in such conduct.\n\nIn any prosecution for larceny based upon a false promise, the\ndefendant's intention or belief that the promise would not be performed\nmay not be established by or inferred from the fact alone that such\npromise was not performed. Such a finding may be based only upon\nevidence establishing that the facts and circumstances of the case are\nwholly consistent with guilty intent or belief and wholly inconsistent\nwith innocent intent or belief, and excluding to a moral certainty every\nhypothesis except that of the defendant's intention or belief that the\npromise would not be performed;\n"
+          }
+        },
+        {
+          "subdivision": "155.05(2)(e)(i)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2333,
+            "end": 2392,
+            "text": "(i) Cause physical injury to some person in the future; or\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(e)(ii)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2393,
+            "end": 2427,
+            "text": "(ii) Cause damage to property; or\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(e)(iii)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2428,
+            "end": 2483,
+            "text": "(iii) Engage in other conduct constituting a crime; or\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(e)(iv)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2484,
+            "end": 2608,
+            "text": "(iv) Accuse some person of a crime or cause criminal charges or\nremoval proceedings to be instituted against him or her; or\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(e)(v)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2609,
+            "end": 2750,
+            "text": "(v) Expose a secret or publicize an asserted fact, whether true or\nfalse, tending to subject some person to hatred, contempt or ridicule;\nor\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(e)(vi)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2751,
+            "end": 3031,
+            "text": "(vi) Cause a strike, boycott or other collective labor group action\ninjurious to some person's business; except that such a threat shall not\nbe deemed extortion when the property is demanded or received for the\nbenefit of the group in whose interest the actor purports to act; or\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(e)(vii)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 3032,
+            "end": 3159,
+            "text": "(vii) Testify or provide information or withhold testimony or\ninformation with respect to another's legal claim or defense; or\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(e)(viii)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 3160,
+            "end": 3387,
+            "text": "(viii) Use or abuse his position as a public servant by performing\nsome act within or related to his official duties, or by failing or\nrefusing to perform an official duty, in such manner as to affect some\nperson adversely; or\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(e)(ix)",
+          "role": "extortion",
+          "source": null,
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 2068,
+            "end": 2332,
+            "text": "(e) By extortion.\n\nA person obtains property by extortion when he compels or induces\nanother person to deliver such property to himself or to a third person\nby means of instilling in him a fear that, if the property is not so\ndelivered, the actor or another will:\n"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 3388,
+            "end": 3668,
+            "text": "(ix) Perform any other act which would not in itself materially\nbenefit the actor but which is calculated to harm another person\nmaterially with respect to such other person's health, safety, business,\ncalling, career, financial condition, reputation or personal\nrelationships;or\n"
+          },
+          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+        },
+        {
+          "subdivision": "155.05(2)(f)",
+          "role": "wage_theft",
+          "source": {
+            "document": "theories",
+            "page": 4,
+            "pageSha256": "de64e454de10ee5383211d8650847005aa59472ed34d68c97fef7600893b79a5",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 3669,
+            "end": 4430,
+            "text": "(f) By wage theft.\n\nA person obtains property by wage theft when such person hires a\nperson to perform services and the person performs such services and the\nperson does not pay wages, at the minimum wage rate and overtime, or\npromised wage, if greater than the minimum wage rate and overtime, to\nsaid person for work performed. In a prosecution for wage theft, for the\npurposes of venue, it is permissible to aggregate all nonpayments or\nunderpayments to one person from one person, into one larceny count,\neven if the nonpayments or underpayments occurred in multiple counties.\nIt is also permissible to aggregate nonpayments or underpayments from a\nworkforce into one larceny count even if such nonpayments or\nunderpayments occurred in multiple counties; or\n"
+          },
+          "pending": "Aggregation, venue and applicable grade"
+        },
+        {
+          "subdivision": "155.05(2)(g)(i)",
+          "role": "instrument",
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 4431,
+            "end": 4496,
+            "text": "(g) By deed theft. A person commits deed theft when such person:\n"
+          },
+          "source": {
+            "document": "theories",
+            "page": 2,
+            "pageSha256": "caf62b9a420e6e8bbac7e03a0e9593a9cbb0b38bd322683c07d566a7a1ebc379",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 4497,
+            "end": 4849,
+            "text": "(i) Intentionally alters, falsifies, forges, or misrepresents any\nwritten instrument involved in the conveyance or financing of real\nproperty, such as a residential or commercial deed or title, with the\nintent to deceive, defraud, or unlawfully transfer or encumber the\nownership rights or a portion thereof of a residential or commercial\nproperty; or\n"
+          },
+          "pending": "Separate degree and definition review. Footnotes 4 to 6 are not incorporated as statutory definitions."
+        },
+        {
+          "subdivision": "155.05(2)(g)(ii)",
+          "role": "impersonation",
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 4431,
+            "end": 4496,
+            "text": "(g) By deed theft. A person commits deed theft when such person:\n"
+          },
+          "source": {
+            "document": "theories",
+            "page": 2,
+            "pageSha256": "caf62b9a420e6e8bbac7e03a0e9593a9cbb0b38bd322683c07d566a7a1ebc379",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 4850,
+            "end": 5109,
+            "text": "(ii) with intent to defraud, misrepresents themselves as the owner or\nauthorized representative of residential or commercial real property to\ninduce others to rely on such false information in order to obtain\nownership or possession of such real property; or\n"
+          },
+          "pending": "Separate degree and definition review. Footnotes 4 to 6 are not incorporated as statutory definitions."
+        },
+        {
+          "subdivision": "155.05(2)(g)(iii)",
+          "role": "title_transfer",
+          "leadIn": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 4431,
+            "end": 4496,
+            "text": "(g) By deed theft. A person commits deed theft when such person:\n"
+          },
+          "source": {
+            "document": "theories",
+            "page": 2,
+            "pageSha256": "caf62b9a420e6e8bbac7e03a0e9593a9cbb0b38bd322683c07d566a7a1ebc379",
+            "pdfSha256": "eb4a546b5cfa7e4979143925e70ef8429ce2b138e90c899e8878c6e319df6864"
+          },
+          "binding": {
+            "sourceKey": "ny:PEN:155.05",
+            "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
+            "start": 5110,
+            "end": 5330,
+            "text": "(iii) with intent to defraud, takes, obtains, or transfers title or\nownership of real property by fraud, misrepresentation, forgery,\nlarceny, false pretenses, false promise, or any other fraudulent or\ndeceptive practice."
+          },
+          "pending": "Separate degree and definition review. Footnotes 4 to 6 are not incorporated as statutory definitions."
+        }
+      ]
+    },
+    {
+      "publicationReady": false,
+      "clearsHold": false,
+      "status": "court_comparison_only",
+      "id": "ny-criminal-possession-of-stolen-property",
+      "section": "165.40",
+      "scope": "165.40 with 165.55(1) through (4)",
+      "bindings": [
+        {
+          "sourceKey": "ny:PEN:165.40",
+          "contentSha256": "100aea87ae2b144fdb4b3599c73dcfcb372bacbcba887a0bb9a14e1e077dba10",
+          "start": 0,
+          "end": 399,
+          "text": "§ 165.40 Criminal possession of stolen property in the fifth degree.\n\nA person is guilty of criminal possession of stolen property in the\nfifth degree when he knowingly possesses stolen property, with intent to\nbenefit himself or a person other than an owner thereof or to impede the\nrecovery by an owner thereof.\n\nCriminal possession of stolen property in the fifth degree is a class\nA misdemeanor."
+        }
+      ],
+      "model": [
+        {
+          "document": "possession",
+          "page": 1,
+          "pageSha256": "b19b44d46a16b65c37b24b60491a0341957c20b85fb570cb86c65ac870b179e1",
+          "pdfSha256": "bece910ac56bc06c2a8a3acfa7399dc85fbd3b392063864bd3f0a139ed258bb2"
+        },
+        {
+          "document": "possession",
+          "page": 2,
+          "pageSha256": "a0ffa598dc1276bd3a2e87ef9f8a3f7f9222fd40657d4b8502c20baf12919b03",
+          "pdfSha256": "bece910ac56bc06c2a8a3acfa7399dc85fbd3b392063864bd3f0a139ed258bb2"
+        },
+        {
+          "document": "possession",
+          "page": 3,
+          "pageSha256": "30e0a8643c61241ad7f06e18f9614c948ba1e2b90dd13c05ba0c1ccd60c7f2ba",
+          "pdfSha256": "bece910ac56bc06c2a8a3acfa7399dc85fbd3b392063864bd3f0a139ed258bb2"
+        }
+      ],
+      "applications": [
+        {
+          "subdivision": "165.55(1)",
+          "inference": "intent",
+          "permissive": true,
+          "source": {
+            "document": "possession",
+            "page": 2,
+            "pageSha256": "a0ffa598dc1276bd3a2e87ef9f8a3f7f9222fd40657d4b8502c20baf12919b03",
+            "pdfSha256": "bece910ac56bc06c2a8a3acfa7399dc85fbd3b392063864bd3f0a139ed258bb2"
+          },
+          "condition": "Knowing possession of stolen property must already be proved. The possible inference is intent to benefit the possessor or another nonowner, or to impede recovery by an owner.",
+          "requiresPredicateProofBeyondReasonableDoubt": true,
+          "binding": {
+            "sourceKey": "ny:PEN:165.55",
+            "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+            "start": 64,
+            "end": 260,
+            "text": "1. A person who knowingly possesses stolen property is presumed to\npossess it with intent to benefit himself or a person other than an\nowner thereof or to impede the recovery by an owner thereof.\n"
+          }
+        },
+        {
+          "subdivision": "165.55(2)",
+          "inference": "knowledge_property_was_stolen",
+          "permissive": true,
+          "source": {
+            "document": "inferences",
+            "page": 2,
+            "pageSha256": "c3fb8617fbb23ef3fb658021d2e2b0d18682993e6f8612af1054b2e50d510615",
+            "pdfSha256": "92a249b69741d94ae6762cbc5bb3e118822f1013107e6bec2c1e6499c4c0b7cd"
+          },
+          "condition": "A collateral loan broker or person in the business of buying, selling or otherwise dealing in property possesses stolen property obtained without determining through reasonable inquiry that the supplier had a legal right to possess it.",
+          "requiresPredicateProofBeyondReasonableDoubt": true,
+          "binding": {
+            "sourceKey": "ny:PEN:165.55",
+            "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+            "start": 261,
+            "end": 590,
+            "text": "2. A collateral loan broker or a person in the business of buying,\nselling or otherwise dealing in property who possesses stolen property\nis presumed to know that such property was stolen if he obtained it\nwithout having ascertained by reasonable inquiry that the person from\nwhom he obtained it had a legal right to possess it.\n"
+          }
+        },
+        {
+          "subdivision": "165.55(3)",
+          "inference": "knowledge_property_was_stolen",
+          "permissive": true,
+          "source": {
+            "document": "inferences",
+            "page": 1,
+            "pageSha256": "f9e7a52a59e305769171d0413262f0cea27e72e510346b6fab8b56f10f1a411f",
+            "pdfSha256": "92a249b69741d94ae6762cbc5bb3e118822f1013107e6bec2c1e6499c4c0b7cd"
+          },
+          "condition": "The person possesses two or more stolen credit, debit or public benefit cards. The property must be stolen.",
+          "requiresPredicateProofBeyondReasonableDoubt": true,
+          "binding": {
+            "sourceKey": "ny:PEN:165.55",
+            "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+            "start": 591,
+            "end": 779,
+            "text": "3. A person who possesses two or more stolen credit cards, debit cards\nor public benefit cards is presumed to know that such credit cards,\ndebit cards or public benefit cards were stolen.\n"
+          }
+        },
+        {
+          "subdivision": "165.55(4)",
+          "inference": "knowledge_property_was_stolen",
+          "permissive": true,
+          "source": {
+            "document": "inferences",
+            "page": 1,
+            "pageSha256": "f9e7a52a59e305769171d0413262f0cea27e72e510346b6fab8b56f10f1a411f",
+            "pdfSha256": "92a249b69741d94ae6762cbc5bb3e118822f1013107e6bec2c1e6499c4c0b7cd"
+          },
+          "condition": "The person possesses at least three air transportation tickets or equivalent instruments stolen by acquiring them from the issuer or its agent using at least one stolen or forged credit card.",
+          "requiresPredicateProofBeyondReasonableDoubt": true,
+          "binding": {
+            "sourceKey": "ny:PEN:165.55",
+            "contentSha256": "8f080892521fcc3d587bc5f24313bba6693d7a9763dfd6aa8c216fc2c54560f0",
+            "start": 780,
+            "end": 1115,
+            "text": "4. A person who possesses three or more tickets or equivalent\ninstrument for air transportation service, which tickets or instruments\nwere stolen by reason of having been obtained from the issuer or agent\nthereof by the use of one or more stolen or forged credit cards, is\npresumed to know that such tickets or instruments were stolen."
+          }
+        }
+      ],
+      "pending": "Separate applicability of 165.60(1) through (3), possession, ownership and higher degrees"
+    }
+  ],
+  "holds": [
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(c)",
+      "scope": "155.05(2)(c)",
+      "status": "theory_application_hold",
+      "reason": "190.05 elements and application"
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(i)",
+      "scope": "155.05(2)(e)(i)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(ii)",
+      "scope": "155.05(2)(e)(ii)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(iii)",
+      "scope": "155.05(2)(e)(iii)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(iv)",
+      "scope": "155.05(2)(e)(iv)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(v)",
+      "scope": "155.05(2)(e)(v)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(vi)",
+      "scope": "155.05(2)(e)(vi)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(vii)",
+      "scope": "155.05(2)(e)(vii)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(viii)",
+      "scope": "155.05(2)(e)(viii)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(e)(ix)",
+      "scope": "155.05(2)(e)(ix)",
+      "status": "theory_application_hold",
+      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(f)",
+      "scope": "155.05(2)(f)",
+      "status": "theory_application_hold",
+      "reason": "Aggregation, venue and applicable grade"
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(g)(i)",
+      "scope": "155.05(2)(g)(i)",
+      "status": "theory_application_hold",
+      "reason": "Separate degree and definition review. Footnotes 4 to 6 are not incorporated as statutory definitions."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(g)(ii)",
+      "scope": "155.05(2)(g)(ii)",
+      "status": "theory_application_hold",
+      "reason": "Separate degree and definition review. Footnotes 4 to 6 are not incorporated as statutory definitions."
+    },
+    {
+      "id": "ny-petit-larceny",
+      "section": "155.25",
+      "subdivision": "155.05(2)(g)(iii)",
+      "scope": "155.05(2)(g)(iii)",
+      "status": "theory_application_hold",
+      "reason": "Separate degree and definition review. Footnotes 4 to 6 are not incorporated as statutory definitions."
+    }
+  ],
+  "remainingRequirements": [
+    "Independent legal, date, authority, translation and product checks. No automatic selection from a theory."
+  ]
+}

@@ -20,8 +20,13 @@ describe('NY-P09 local reviewer worksheets',()=>{
     expect(apps).toHaveLength(6);
     expect(apps.filter((r:any)=>r.holds.length)).toHaveLength(4);
     expect(rows.filter((r:any)=>r.citation==='140.10(g)').every((r:any)=>r.holds.includes('140.10(g)'))).toBe(true);
+    const trespass=['140.10(g)','overnight-camp-posted','day-camp-posted'];
+    const theft=['155.05(2)(c)',...['i','ii','iii','iv','v','vi','vii','viii','ix'].map(i=>'155.05(2)(e)('+i+')'),
+      '155.05(2)(f)',...['i','ii','iii'].map(i=>'155.05(2)(g)('+i+')')];
+    expect(sheet.holds).toEqual([...theft,...trespass]);
     for(const field of ['title','conduct','ordinary penalty']){
-      expect(rows.find((r:any)=>r.citation==='140.10' && r.label===field)?.holds).toEqual(sheet.holds);
+      expect(rows.find((r:any)=>r.citation==='140.10' && r.label===field)?.holds).toEqual(trespass);
+      expect(rows.find((r:any)=>r.citation==='155.25' && r.label===field)?.holds).toEqual(theft);
     }
     const dom=new JSDOM(render(sheet));
     const doc=dom.window.document;
@@ -32,7 +37,7 @@ describe('NY-P09 local reviewer worksheets',()=>{
     const done=structuredClone(form);
     for(const item of done.items)item.status='matches';
     expect(summary(done,sheet)).toMatchObject({counts:{matches:71},publicationReady:false,
-      independentReviewVerified:false,clearsHold:false,outstandingHolds:['140.10(g)','overnight-camp-posted','day-camp-posted']});
+      independentReviewVerified:false,clearsHold:false,outstandingHolds:[...theft,...trespass]});
     dom.window.close();
   });
   it('reports flagged fields without altering the input or clearing holds',()=>{

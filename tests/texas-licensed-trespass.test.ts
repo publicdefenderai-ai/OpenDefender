@@ -45,14 +45,14 @@ it('replays all 200 bindings and refuses changed, omitted, reordered or substitu
 
 it('preserves all 1575 prior manifest records, ninety holds and exact seed totals',()=>{
   const m=expandTexasManifest(read('tx-source-manifest.json'));
-  expect(sha(JSON.stringify(m.catalogRecords.slice(0,1575)))).toBe('1a6ddfe72010771fd6c3286b3704aec8f31d71cd3f79d0215e35af3ff9c137c0');
+  expect(sha(JSON.stringify(m.catalogRecords.slice(0,1575)))).toBe('b167f05ddf56f8f5d41330b5ccd34e3683958cfdf04c56ac7d32f180b8263eb4');
   expect(m.catalogRecords.slice(1575,1583).map(r=>r.chargeId)).toEqual(rows.map(r=>r.id));
   const seed=buildTexasSourceDatabaseSeed(manifest);
   expect(manifest.catalogRecords).toHaveLength(1583);
   expect(seed.selectableChargeIds).toHaveLength(1493);
   expect(seed.sources).toHaveLength(593);
-  expect(seed.snapshots).toHaveLength(20854);
-  expect(seed.links).toHaveLength(20854);
+  expect(seed.snapshots).toHaveLength(20860);
+  expect(seed.links).toHaveLength(20860);
   for(const row of rows)expect(seed.selectableChargeIds).toContain(row.id);
 });
 
@@ -137,7 +137,7 @@ it('keeps the two entry elements together and separates notice routes, defenses 
       expect(conduct).toContain('unexpired training certificate');
       expect(penalty).toContain('September 1, 2025');
       expect(penalty).toContain('any element occurred before then');
-      expect(ref('PE:46.03')?.subdivision).toContain('(c)(3)');
+      expect(ref('PE:46.03')?.subdivision).toContain('(c)(3), (c)(4)');
       expect(ref('LG:179.002')?.subdivision).toBe('(1)-(2)');
       expect(ref('GV:411.1884')?.subdivision).toBe('(a)-(d)');
       expect(ref('PE:2.02')).toBeDefined();

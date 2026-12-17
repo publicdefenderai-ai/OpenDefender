@@ -188,5 +188,15 @@
     "retainedRetrievedAt": "2026-12-08T16:02:21.330Z",
     "reusedFrom": "texas-mischief-residual-evidence.json",
     "match": true
+  },
+  {
+    "key": "PE:12.42",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.42",
+    "comparedAt": "2026-12-16T22:47:00.096Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "040a93249219426d5056676aa8f0825ddb22966b4c86f6cc88acbbd2033f8d63",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-cargo-petroleum-evidence.json",
+    "match": true
   }
 ]
