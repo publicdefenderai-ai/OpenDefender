@@ -1,3 +1,4 @@
+import { needsDegreeReselection } from './guidance-fact-policy';
 import { needsArizonaReselection } from './arizona-assault';
 import { requiresNewYorkReselection } from "./new-york-placeholder-hold";
 import { answeredBoolean } from "./guidance-answers";
@@ -68,6 +69,7 @@ export interface GuidanceUncertainty { area: string; note: string; }
 
 export interface GuidanceViewModel {
   arizonaReselectionRequired?: true;
+  degreeReselectionRequired?: true;
   newYorkReselectionRequired?: true;
   sessionId: string;
   generatedAt?: string;
@@ -213,13 +215,15 @@ export function normalizeGuidance(raw: unknown, caseDataOverride?: Partial<Guida
     .filter(t => t.completed || !deadlines.some(d =>
       sameText(t.stage, d.event) && sameText(t.description ?? '', d.description ?? '') &&
       sameText(t.timeframe ?? '', d.timeframe ?? '') && !!t.isEstimate === !!d.isEstimate));
-  const savedArizona = needsArizonaReselection({
+  const savedSelection = {
+    degreeReselectionRequired: value.degreeReselectionRequired,
     arizonaReselectionRequired: value.arizonaReselectionRequired,
     caseData: { ...sourceCase, jurisdiction: String(sourceCase.jurisdiction || caseDataOverride?.jurisdiction || ''), charges: [sourceCase.charges, caseDataOverride?.charges].filter(Boolean).join(', ') },
     chargeClassifications: items<GuidanceViewModel['chargeClassifications'][number]>(value.chargeClassifications).filter(Boolean),
-  });
+  };
   return {
-    ...(savedArizona ? { arizonaReselectionRequired: true as const } : {}),
+    ...(needsDegreeReselection(savedSelection) ? { degreeReselectionRequired: true as const } : {}),
+    ...(needsArizonaReselection(savedSelection) ? { arizonaReselectionRequired: true as const } : {}),
     ...(requiresNewYorkReselection(value, caseDataOverride) ? { newYorkReselectionRequired: true as const } : {}),
     sessionId: typeof value.sessionId === 'string' ? value.sessionId : '',
     generatedAt: typeof value.generatedAt === 'string' ? value.generatedAt : undefined,

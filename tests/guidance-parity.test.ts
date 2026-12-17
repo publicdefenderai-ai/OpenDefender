@@ -50,7 +50,7 @@ vi.mock('jspdf-autotable', () => ({
   }),
 }));
 
-vi.mock('@shared/charge-explanations', () => ({ getChargeExplanation: mockGetChargeExplanation }));
+vi.mock('@shared/charge-explanations', () => ({ getGuidanceChargeExplanation: mockGetChargeExplanation }));
 vi.mock('@shared/legal-documents', () => ({
   getDocumentsForPhase: vi.fn(() => []),
   knownCasePhase: vi.fn(() => 'arrest'),

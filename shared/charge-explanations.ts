@@ -1,3 +1,5 @@
+import { canOfferCharge } from './guidance-fact-policy';
+import { hasSentencingClaim } from './guidance-claims';
 import { arizonaAssault, arizonaAssaultPenalty } from './arizona-assault';
 import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
 import { texasStashHouseCaseSources } from "./texas-stash-house-sources";
@@ -4002,3 +4004,28 @@ export function getChargeExplanation(
   return null;
 }
 
+
+/** Never join an allegation to a different section by an English name pattern.
+ * Preserve reviewed ID-bound explanations and neutral, scoped definitions. */
+export function getGuidanceChargeExplanation(
+  name: string, jurisdiction?: string, language?: string, id?: string,
+): ChargeExplanationWithJurisdiction | null {
+  if (!id) return null;
+  const charge = getChargeById(id);
+  if (!charge || !canOfferCharge(charge) ||
+      normalizeJurisdictionCode(charge.jurisdiction) !== normalizeJurisdictionCode(jurisdiction ?? '')) return null;
+  const result = getChargeExplanation(name, jurisdiction, language, id);
+  if (!result || result.canonicalChargeId === charge.id) return result;
+  const scoped = getScopedCaseGuidance(result.slug, language);
+  const citation = getVerifiedCitation(charge);
+  const detail = result.jurisdictionDetail;
+  const matches = citation && detail && citation === detail.citation && !hasSentencingClaim(detail.keyRule);
+  if (!scoped && !matches) return null;
+  return {
+    ...result,
+    ...(scoped ?? { plainSummary: detail!.keyRule, keyTerms: [], degreeContext: '' }),
+    sources: result.sources?.filter(source => source.citation === citation),
+    jurisdictionDetail: matches ? { ...detail, penaltyClass: '' } : undefined,
+    jurisdictionDetailMissing: !matches,
+  };
+}

@@ -1,3 +1,4 @@
+import { canOfferCharge } from './guidance-fact-policy';
 import { retiredArizonaAssault } from './arizona-assault';
 import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
 import { isHeldNewYorkPlaceholder } from './new-york-placeholder-hold';
@@ -33,6 +34,10 @@ export function resolveGuidanceCharge(
   const state = normalizeJurisdictionCode(jurisdiction ?? "");
   const isNewYork = state === "ny";
   // A conflicting state and ID must not enter another state's fallback.
+  if (classification.id && state) {
+    const record = getChargeById(classification.id);
+    if (record && (!canOfferCharge(record) || normalizeJurisdictionCode(record.jurisdiction) !== state)) return undefined;
+  }
   if (classification.id && jurisdiction && isNewYork !== classification.id.startsWith("ny-")) return undefined;
   const isCalifornia = state === "ca" || classification.id?.startsWith("ca-");
 
@@ -66,7 +71,7 @@ export function resolveGuidanceCharge(
   const matches = criminalCharges.filter(charge =>
     charge.code === classification.code && (!state || charge.jurisdiction.toLowerCase() === state)
   );
-  if (matches.length !== 1 || matches[0].jurisdiction === "OH") return undefined;
+  if (matches.length !== 1 || !canOfferCharge(matches[0]) || matches[0].jurisdiction === "OH") return undefined;
   // Without a saved state, even a single catalog match may be one of
   // several Texas grading branches. Apply the same section guard.
   if (!state && matches[0].jurisdiction === "TX") return resolveGuidanceCharge(classification, "TX");

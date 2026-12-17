@@ -581,14 +581,14 @@ test('Texas unrelated saved charge keeps its roadmap',async({page})=>{
 });
 
 for (const locale of ['en','es','zh'] as const) {
-  for (const [state, id] of [['N.Y.', 'ny-minor-in-possession'], ['AZ', 'az-assault-in-the-first-degree']]) {
+  for (const [state, id] of [['N.Y.', 'ny-minor-in-possession'], ['AZ', 'az-assault-in-the-first-degree'], ['WA', 'wa-grand-theft-in-the-first-degree']]) {
   test(`${state} held case-only selection survives an enrichment refresh in ${locale}`, async ({page})=>{
     await setup(page,locale);
     let calls=0;
     await page.route('**/api/legal-guidance/design-results', route=>{
       const first=++calls===1;
       return route.fulfill({json:{success:true,
-        ...(first ? {case:{jurisdiction:state, charges:state === 'AZ' ? [id] : ['ny-petit-larceny',id]}} : {}),
+        ...(first ? {case:{jurisdiction:state, charges:state === 'N.Y.' ? ['ny-petit-larceny',id] : [id]}} : {}),
         guidance:{...guidance,overview:'HISTORICAL_UNSAFE',chargeClassifications:[],
           caseData:{...guidance.caseData,jurisdiction:'',charges:''},
           validation:{sourceEnrichment:{status:first?'pending':'complete'}}},
@@ -616,6 +616,7 @@ test('release and supervision details survive narrow web, browser print and down
   const date = 'Generally within 20 days of the initial appearance';
   const plan = {
     ...guidance,
+    validation: {confidenceScore: 1, checksPassed: 1, checksPerformed: 1, issues: [], isValid: true},
     caseData: { ...guidance.caseData, jurisdiction: 'AZ', charges: 'az-aggravated-assault',
       custodyStatus: 'ownRecognizance', caseStage: 'arrest', selectedConcerns: ['housing'] },
     chargeClassifications: [{ id: 'az-aggravated-assault', name: 'Aggravated Assault', classification: 'felony', code: 'A.R.S. § 13-1204', verifiedCitation: 'A.R.S. § 13-1204' }],
@@ -634,6 +635,8 @@ test('release and supervision details survive narrow web, browser print and down
   const dashboard = page.getByTestId('guidance-dashboard');
   await expect(dashboard).toBeVisible();
   await settlePage(page);
+  await expect(page.getByTestId('text-validation-reassurance')).toContainText('Automated checks');
+  await expect(page.getByTestId('btn-show-verification-details')).toHaveCount(0);
   const check = (source: string) => {
     const text = source.replace(/\s+/g, ' ');
     expect(text.split(detail)).toHaveLength(2);

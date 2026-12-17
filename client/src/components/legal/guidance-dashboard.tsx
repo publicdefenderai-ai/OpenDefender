@@ -1,3 +1,4 @@
+import { authorityJurisdictions, needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { guidancePdfLabels } from '../../locales/guidance-pdf';
 import { topicLabel } from '../../locales/guidance-topics';
 import { needsArizonaReselection, arizonaReselectionNotice } from '@shared/arizona-assault';
@@ -82,7 +83,7 @@ import {
   resolveGuidanceCharge,
   type GuidanceChargeClassification,
 } from "@shared/guidance-charge-resolution";
-import { getChargeExplanation } from "@shared/charge-explanations";
+import { getGuidanceChargeExplanation } from "@shared/charge-explanations";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";
 import { MockQAList } from "@/components/legal/mock-qa-section";
 import { GuidancePrintPlan } from "@/components/legal/guidance-print-plan";
@@ -634,7 +635,7 @@ function YourChargesSection({
       Boolean(isCalifornia || isNewYork || (!classification.id && classification.code)));
     const explanation = needsReselection
       ? undefined
-      : getChargeExplanation(
+      : getGuidanceChargeExplanation(
           dbCharge?.name ?? classification.name,
           jurisdiction,
           i18n.language,
@@ -973,15 +974,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
   const normalizedJurisdiction = needsOhioConfirmation ? "OH" :
     normalizeJurisdictionCode(guidance.caseData.jurisdiction).toUpperCase();
-  const isAuthorityBacked = normalizedJurisdiction === "NY" ||
-    normalizedJurisdiction === "TX" ||
-    normalizedJurisdiction === "FL" ||
-    normalizedJurisdiction === "PA" ||
-    normalizedJurisdiction === "SC" ||
-    normalizedJurisdiction === "IL" ||
-    normalizedJurisdiction === "OH" ||
-    normalizedJurisdiction === "GA" ||
-    normalizedJurisdiction === "CA";
+  const isAuthorityBacked = authorityJurisdictions.has(normalizedJurisdiction);
   const authority = useQuery<{ charges?: Array<{ id: string }> }>({
     queryKey: ["/api/criminal-charges", "guidance-authority", normalizedJurisdiction, needsOhioConfirmation ? guidance.sessionId : null],
     queryFn: ({ signal }) => fetchChargeCatalog({ jurisdiction: normalizedJurisdiction ?? "" }, signal),
@@ -1132,12 +1125,12 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
     </>;
   }
 
-  if (needsArizonaReselection(guidance) || hasHeldNewYorkPlaceholder(guidance)) {
+  if (needsArizonaReselection(guidance) || needsDegreeReselection(guidance) || hasHeldNewYorkPlaceholder(guidance)) {
     return <>
       <GuidancePrintPlan guidance={guidance} language={i18n.language} />
       <section className="guidance-results space-y-4 print:hidden" data-testid="guidance-dashboard">
-        <h1 className="guidance-result-title">{t('design.guidanceRoadmapTitle', { jurisdiction: needsArizonaReselection(guidance) ? 'AZ' : 'New York' })}</h1>
-        <p role="status">{needsArizonaReselection(guidance) ? arizonaReselectionNotice(i18n.language) : newYorkPlaceholderNotice(i18n.language)}</p>
+        <h1 className="guidance-result-title">{t('design.guidanceRoadmapTitle', { jurisdiction: needsArizonaReselection(guidance) ? 'AZ' : hasHeldNewYorkPlaceholder(guidance) ? 'New York' : guidance.caseData.jurisdiction })}</h1>
+        <p role="status">{needsArizonaReselection(guidance) ? arizonaReselectionNotice(i18n.language) : hasHeldNewYorkPlaceholder(guidance) ? newYorkPlaceholderNotice(i18n.language) : degreeNotice(i18n.language)}</p>
         <div className="flex flex-wrap gap-2">
           {onNewSession && <Button onClick={onNewSession} data-testid="button-new-session">{t('legalGuidance.dashboard.newSession')}</Button>}
           <Button variant="outline" onClick={handlePrint} data-testid="button-print-guidance">{t('legalGuidance.dashboard.print')}</Button>
@@ -1827,15 +1820,17 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
         </Card>
       )}
 
-      {/* Simple Reassurance Message with Hidden Technical Details */}
+      {/* Limits of automated checks */}
       {guidance.validation && (
         <div className="flex items-start gap-3 p-4 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
-          <CheckCircle className="h-5 w-5 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+          <HelpCircle className="h-5 w-5 text-muted-foreground flex-shrink-0 mt-0.5" />
           <div className="flex-1">
             <p className="text-sm text-slate-700 dark:text-slate-300" data-testid="text-validation-reassurance">
-              {t('guidance.validation.reassurance',
-                `This guidance is based on ${(guidance.caseData?.jurisdiction ?? '').toUpperCase()} criminal statutes and publicly available legal information. For your specific situation, we recommend speaking with a public defender or legal aid attorney.`
-              )}
+              {i18n.language.startsWith('es')
+                ? 'Las comprobaciones automáticas no pueden confirmar qué pena o plazo se aplica a su caso. Un abogado puede revisar la acusación y los avisos del tribunal con usted.'
+                : i18n.language.startsWith('zh')
+                  ? '自动核查无法确认您的案件适用哪种处罚或期限。律师可以与您一起核对指控和法院通知。'
+                  : 'Automated checks cannot confirm which penalty or deadline applies to your case. A lawyer can review the charge and court notices with you.'}
             </p>
             {guidance.validation.sourceEnrichment?.status === 'unavailable' && (
               <p
@@ -1854,17 +1849,19 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
             {/* Collapsible technical details for advanced users */}
             <Collapsible className="mt-3">
               <div className="flex items-center gap-3 flex-wrap">
-                <CollapsibleTrigger asChild>
-                  <Button
-                    variant="ghost"
-                    size="sm"
-                    className="p-0 h-auto text-xs text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-transparent group"
-                    data-testid="btn-show-verification-details"
-                  >
-                    <ChevronRight className="h-3 w-3 mr-1 transition-transform group-data-[state=open]:rotate-90" />
-                    {t('guidance.validation.showDetails', 'How this guidance was sourced')}
-                  </Button>
-                </CollapsibleTrigger>
+                {(guidance.localOrdinance || !!guidance.validation.precedents?.length || !!guidance.validation.issues?.length) && (
+                  <CollapsibleTrigger asChild>
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      className="p-0 h-auto text-xs text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-transparent group"
+                      data-testid="btn-show-verification-details"
+                    >
+                      <ChevronRight className="h-3 w-3 mr-1 transition-transform group-data-[state=open]:rotate-90" />
+                      {t('guidance.validation.showDetails', 'How this guidance was sourced')}
+                    </Button>
+                  </CollapsibleTrigger>
+                )}
                 <a
                   href="/tech-docs#ai-validation"
                   className="text-xs text-slate-400 dark:text-slate-500 hover:text-slate-600 dark:hover:text-slate-300 underline underline-offset-2"
@@ -1876,14 +1873,6 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                 <div className="space-y-3 text-xs text-slate-600 dark:text-slate-400">
                   {/* What we checked */}
                   <div className="space-y-1.5">
-                    <div className="flex items-center gap-2">
-                      <CheckCircle className="h-3.5 w-3.5 text-green-500" />
-                      <span>{t('guidance.validation.checkedStatutes', 'Cross-referenced with state criminal statutes')}</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <CheckCircle className="h-3.5 w-3.5 text-green-500" />
-                      <span>{t('guidance.validation.checkedPenalties', 'Cross-referenced with published sentencing guidelines')}</span>
-                    </div>
                     {guidance.localOrdinance && (
                       <div className="flex items-center gap-2">
                         <MapPin className="h-3.5 w-3.5 text-blue-500" />
@@ -1906,37 +1895,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                         <CheckCircle className="h-3.5 w-3.5 text-green-500" />
                         <span>{t('guidance.validation.foundCases', `Found ${guidance.validation.precedents.length} similar court case${guidance.validation.precedents.length !== 1 ? 's' : ''}`)}</span>
                       </div>
-                    ) : (
-                      <div className="flex items-center gap-2">
-                        <HelpCircle className="h-3.5 w-3.5 text-slate-400" />
-                        <span>{t('guidance.validation.noCasesFound', 'We searched for similar court cases but none matched closely enough to include')}</span>
-                      </div>
-                    )}
-                  </div>
-
-                  {/* Technical metrics - hidden by default, only for advanced users */}
-                  <div className="pt-2 border-t border-slate-200 dark:border-slate-600">
-                    <p className="text-slate-500 dark:text-slate-500 mb-2">
-                      {t('guidance.validation.technicalDetails', 'Technical details:')}
-                    </p>
-                    <div className="flex flex-wrap gap-2">
-                      <Badge variant="outline" className="font-normal text-xs" data-testid="badge-confidence-score">
-                        {Math.round(guidance.validation.confidenceScore * 100)}% confidence
-                      </Badge>
-                      <Badge variant="outline" className="font-normal text-xs">
-                        {guidance.validation.checksPassed}/{guidance.validation.checksPerformed} checks passed
-                      </Badge>
-                      {guidance.validation.tiers?.tier1 && (
-                        <Badge variant="outline" className="font-normal text-xs">
-                          Statutes: {Math.round(guidance.validation.tiers.tier1.score * 100)}%
-                        </Badge>
-                      )}
-                      {guidance.validation.tiers?.tier2 && (
-                        <Badge variant="outline" className="font-normal text-xs">
-                          Case law: {Math.round(guidance.validation.tiers.tier2.score * 100)}%
-                        </Badge>
-                      )}
-                    </div>
+                    ) : null}
                   </div>
 
                   {/* Issues - only show if there are any */}

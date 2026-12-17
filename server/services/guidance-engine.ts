@@ -4,7 +4,8 @@ import { isUnknownStage } from "../../shared/guidance-answers";
 // Enhanced Legal Guidance Generation Engine
 // Implements charge-specific, jurisdiction-specific, and case-stage guidance
 
-import { criminalCharges, getChargeById, normalizeChargeId, getVerifiedCitation } from '../../shared/criminal-charges';
+import { canOfferCharge } from '@shared/guidance-fact-policy';
+import { publicCharge, getChargeById, normalizeChargeId, getVerifiedCitation } from '../../shared/criminal-charges';
 import { JURISDICTION_PROCEDURE_RULES, PRELIMINARY_HEARING_ESTIMATE_JURISDICTIONS, DISCOVERY_DEADLINE_ESTIMATE_JURISDICTIONS } from '../../shared/jurisdiction-procedure-rules';
 
 interface CaseData {
@@ -88,87 +89,8 @@ interface EnhancedGuidance {
   uncertainties?: UncertaintyItem[];
 }
 
-// ── Jurisdiction rule types ────────────────────────────────────────────────────
-
-interface JurisdictionSources {
-  arraignmentDeadline?: string;
-  preliminaryHearing?: string;
-  speedyTrialRight?: string;
-  discoveryDeadline?: string;
-  bailSystem?: string;
-}
-
-interface JurisdictionRule {
-  arraignmentDeadline: string;
-  preliminaryHearing: string;
-  speedyTrialRight: string;
-  /** Approximate eligibility threshold — varies by county and changes annually with FPL. */
-  publicDefenderIncome: string;
-  bailSystem: string;
-  discoveryDeadline: string;
-  /** YYYY-MM this entry was last verified against primary statutory sources. */
-  lastVerified: string;
-  /** Primary statutory or regulatory citation for each field. Review annually. */
-  sources: JurisdictionSources;
-}
-
-// Known accuracy gaps (2026-07 verification pass):
-//   GA discoveryDeadline – pre-HB 776 rule may no longer apply; attorney review needed.
-//   CA speedyTrialRight  – misdemeanor custody distinction not captured.
-//   All publicDefenderIncome figures – FPL-linked, vary annually.
-
-/**
- * Jurisdiction deadline rules built entirely from the shared procedure-rules module.
- * All fields — including publicDefenderIncome and bailSystem — are now authoritative
- * in shared/jurisdiction-procedure-rules.ts.
- *
- * ⚠️  **Do not edit these values without following the update procedure.**
- *
- * ## Update procedure (see `docs/evals-coverage.md` § "Procedure when updating")
- *
- * 1. **Change the rule** — edit the value in
- *    `shared/jurisdiction-procedure-rules.ts`.
- * 2. **Run evals** — `npx vitest run tests/evals-harness.test.ts`.
- *    Changing *any* value here **will** cause the corresponding P1 deadline
- *    scenario(s) to fail immediately.  That is by design — the failure surfaces
- *    the change before it reaches users.
- * 3. **Update scenarios** — for each failing P1 scenario, update its
- *    `deadlineTimeframeKeywords` (and any matching canary `canonicalKeyword`) to
- *    the new string, then re-run to confirm all scenarios pass.
- * 4. **Attorney review required** — obtain review of the updated rule text from
- *    a licensed attorney before merging.  Passing eval scenarios confirm only
- *    internal consistency, not legal accuracy.
- *
- * Full procedure: `docs/evals-coverage.md`
- */
-// ── Build jurisdictionRules from shared/jurisdiction-procedure-rules.ts ────────
-// All fields are now read directly from the shared module; no supplemental
-// table is needed.
-const jurisdictionRules: Record<string, JurisdictionRule> = Object.fromEntries(
-  Object.entries(JURISDICTION_PROCEDURE_RULES).map(([code, rule]) => {
-    const entry: JurisdictionRule = {
-      arraignmentDeadline: rule.arraignment,
-      preliminaryHearing: rule.preliminaryHearing,
-      speedyTrialRight: rule.speedy_trial,
-      publicDefenderIncome: rule.publicDefenderIncome,
-      bailSystem: rule.bailSystem,
-      discoveryDeadline: rule.discoveryDeadline,
-      lastVerified: rule.lastVerified,
-      sources: {
-        arraignmentDeadline: rule.arraignmentSource,
-        speedyTrialRight: rule.speedyTrialSource,
-      },
-    };
-    return [code, entry];
-  })
-);
-
-// Preserve 'FEDERAL' (upper-case) as an alias for 'federal' so existing
-// callers that pass jurisdiction='FEDERAL' continue to resolve correctly.
-(jurisdictionRules as Record<string, JurisdictionRule>)['FEDERAL'] =
-  jurisdictionRules['federal'];
-
-
+// Timing constants are retained in the research table and checked separately
+// by the eval harness. Only an event-specific schedule may supply a clock.
 // Charge-specific guidance database
 const chargeGuidance = {
   'dui': {
@@ -464,8 +386,8 @@ const stageGuidance = {
       'Write down your booking number and where you are'
     ],
     immediateDeadlines: [
-      'Arraignment within 24-72 hours',
-      'Contact attorney within 24 hours',
+      'Court appearance according to the notice',
+      'Access to legal help',
       'Notify emergency contacts'
     ],
     rights: [
@@ -552,11 +474,15 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
   // Get jurisdiction-specific rules
   const az = normalizeJurisdictionCode(jurisdiction) === 'az';
   const schedule = arizonaSchedule(caseData);
-  const jurisdictionData = jurisdictionRules[az ? 'AZ' : jurisdiction as keyof typeof jurisdictionRules] || jurisdictionRules['federal'];
   
   // Handle multiple charges - get specific charge data
   const chargeIds = (Array.isArray(charges) ? charges : [charges]).map(normalizeChargeId);
-  const specificCharges = chargeIds.map(id => getChargeById(id)).filter(Boolean);
+  const specificCharges = chargeIds.flatMap(id => {
+    const row = getChargeById(id);
+    return row && canOfferCharge(row) &&
+      normalizeJurisdictionCode(row.jurisdiction) === normalizeJurisdictionCode(jurisdiction)
+      ? [publicCharge(row)] : [];
+  });
   
   // Identify a charge type for EACH individual charge so that multi-charge inputs
   // don't silently lose consequences for the second or third charge.
@@ -581,21 +507,21 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
   
   // Build comprehensive guidance with charge-specific information
   const guidance: EnhancedGuidance = {
-    overview: buildOverview(caseData, specificCharges, jurisdictionData),
-    criticalAlerts: buildCriticalAlertsForCharges(caseData, jurisdictionData, specificCharges),
+    overview: buildOverview(caseData, specificCharges),
+    criticalAlerts: buildCriticalAlertsForCharges(caseData, specificCharges),
     immediateActions: buildImmediateActionsForCharges(caseData, stageData, specificCharges, fallbackChargeData),
     nextSteps: buildNextSteps(caseData, stageData),
-    deadlines: schedule?.deadlines ?? (isUnknownStage(caseStage) ? [] : buildDeadlines(caseData, jurisdictionData, stageData)),
+    deadlines: schedule?.deadlines ?? (isUnknownStage(caseStage) ? [] : buildDeadlines(caseData)),
     rights: buildRightsForCharges(specificCharges, caseStage),
     resources: buildResources(jurisdiction, hasAttorney),
     warnings: buildWarningsForCharges(caseData, specificCharges, fallbackChargeData),
     evidenceToGather: buildEvidenceForCharges(specificCharges, fallbackChargeData),
     courtPreparation: (stageData as any)?.courtPreparation || [],
     avoidActions: buildAvoidActionsForCharges(specificCharges, stageData),
-    timeline: schedule?.timeline ?? (isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, jurisdictionData, az ? 'AZ' : jurisdiction)),
+    timeline: schedule?.timeline ?? (isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, az ? 'AZ' : jurisdiction)),
     mockQA: buildMockQA(caseData, specificCharges),
     collateralConsequences: buildCollateralConsequences(caseData, chargeTypeList),
-    uncertainties: buildUncertainties(caseData, jurisdictionData, chargeTypeList),
+    uncertainties: buildUncertainties(caseData, chargeTypeList),
   };
   
   // A released person should not receive the arrest template about booking,
@@ -798,7 +724,7 @@ function isNewYorkDrugChargeId(chargeId: string): boolean {
 }
 
 // New charge-specific guidance functions
-function buildCriticalAlertsForCharges(caseData: CaseData, jurisdictionData: any, specificCharges: any[]): string[] {
+function buildCriticalAlertsForCharges(caseData: CaseData, specificCharges: any[]): string[] {
   const alerts: string[] = [];
   const jurisdiction = (caseData.jurisdiction ?? '').toUpperCase();
   
@@ -806,14 +732,15 @@ function buildCriticalAlertsForCharges(caseData: CaseData, jurisdictionData: any
   if (caseData.caseStage === 'arrest') {
     alerts.push('**Right to Silence**: Answering questions before consulting an attorney is something legal professionals consistently advise against; anything said can be used in the case.');
     if (caseData.custodyStatus === 'detained' && normalizeJurisdictionCode(jurisdiction) !== 'az') {
-      alerts.push(`Arraignment is required ${jurisdictionData.arraignmentDeadline}`);
+      alerts.push('Arraignment and initial appearance can be different events. The court or a lawyer can confirm the next hearing and any time limits while you are detained.');
     }
   }
 
   // SC: preliminary hearing is demand-based — must be actively requested
   if (jurisdiction === 'SC' && (caseData.caseStage === 'arrest' || caseData.caseStage === 'arraignment')) {
     alerts.push(
-      '**SC Preliminary Hearing — Action Required**: In South Carolina, a preliminary hearing will NOT be scheduled automatically. You must actively request it in writing within 10 days of receiving notice. Failing to request within that window forfeits this right entirely (SC Rule 2 SCRCP).'
+      // https://www.sccourts.org/resources/judicial-community/court-rules/criminal/rule-2/
+      '**South Carolina preliminary hearing**: For charges outside a magistrate’s trial jurisdiction, South Carolina Rule of Criminal Procedure 2 gives 10 days after notice to request a preliminary hearing. The hearing is not automatic. The notice includes a request form to sign and return to the magistrate. Indictment or waiver of indictment before the hearing can change whether it takes place.'
     );
   }
 
@@ -1044,7 +971,7 @@ function buildNextSteps(caseData: CaseData, stageData: any): string[] {
   return steps;
 }
 
-// Jurisdictions with specific deadline data in jurisdictionRules.
+// Jurisdictions with a procedure record.
 // Derived from JURISDICTION_PROCEDURE_RULES so this list never drifts out of sync
 // when a new state is added to shared/jurisdiction-procedure-rules.ts.
 // Keys in the shared file are lowercase 'federal' and uppercase state codes;
@@ -1094,7 +1021,7 @@ export function stampEstimateDeadlines(
   });
 }
 
-function buildDeadlines(caseData: CaseData, jurisdictionData: any, stageData: any): GuidanceDeadline[] {
+function buildDeadlines(caseData: CaseData): GuidanceDeadline[] {
   const deadlines: GuidanceDeadline[] = [];
 
   // Determine if this jurisdiction is one of the specifically mapped ones or a federal fallback
@@ -1114,10 +1041,9 @@ function buildDeadlines(caseData: CaseData, jurisdictionData: any, stageData: an
   if (caseData.caseStage === 'arrest') {
     deadlines.push({
       event: 'Arraignment Hearing',
-      timeframe: jurisdictionData.arraignmentDeadline,
-      description: 'First court appearance where charges are formally read',
+      timeframe: 'See the court notice for the hearing date and time',
+      description: 'The notice identifies the hearing. An initial appearance may be separate from arraignment.',
       priority: 'critical',
-      daysFromNow: 2,
       ...(isEstimate && { isEstimate: true }),
     });
   }
@@ -1126,12 +1052,11 @@ function buildDeadlines(caseData: CaseData, jurisdictionData: any, stageData: an
     const isIndiana = jurisdiction === 'IN';
     deadlines.push({
       event: isIndiana ? 'Initial Hearing' : 'Preliminary Hearing',
-      timeframe: jurisdictionData.preliminaryHearing || 'Within 10-14 days',
+      timeframe: 'The court or counsel can confirm whether a hearing is available and when a request is due',
       description: isIndiana
         ? 'Court reviews probable cause and advises rights (Indiana uses "initial hearing" rather than a separate preliminary hearing — IC § 35-33-7-1)'
         : 'Court determines probable cause for charges',
       priority: 'important',
-      daysFromNow: 10,
       ...(isPreliminaryHearingEstimate && { isEstimate: true }),
     });
   }
@@ -1139,10 +1064,9 @@ function buildDeadlines(caseData: CaseData, jurisdictionData: any, stageData: an
   if (normalizeJurisdictionCode(jurisdiction) === 'az') return [{ event: 'Disclosure', timeframe: 'See court order and Rule 15.1', description: 'Timing depends on the court and the materials involved.', priority: 'normal' }];
   deadlines.push({
     event: 'Discovery Deadline',
-    timeframe: jurisdictionData.discoveryDeadline,
+    timeframe: 'Check the court order and applicable disclosure rules with counsel',
     description: 'Exchange of evidence between prosecution and defense',
     priority: 'normal',
-    daysFromNow: 30,
     ...(isDiscoveryDeadlineEstimate && { isEstimate: true }),
   });
   
@@ -1192,7 +1116,7 @@ function buildResources(jurisdiction: string, hasAttorney: boolean | null | unde
   return resources;
 }
 
-function buildOverview(caseData: CaseData, specificCharges: any[], jurisdictionData: any): string {
+function buildOverview(caseData: CaseData, specificCharges: any[]): string {
   const { caseStage, custodyStatus, hasAttorney } = caseData;
   
   // Part 1: Current situation
@@ -1227,10 +1151,7 @@ function buildOverview(caseData: CaseData, specificCharges: any[], jurisdictionD
   } else if (caseStage === 'arrest') {
     actions = 'Attorneys consistently advise against making statements without counsel present. Attending the arraignment hearing on time is the other immediate priority.';
   } else if (caseStage === 'arraignment') {
-    const arraignmentTimeframe = KNOWN_JURISDICTIONS.includes((caseData.jurisdiction || '').toUpperCase())
-      ? jurisdictionData.arraignmentDeadline
-      : `${jurisdictionData.arraignmentDeadline} (estimate — verify with your court)`;
-    actions = `Work with your lawyer to understand the charges and prepare for your plea. Make sure you meet the deadline for your arraignment: ${arraignmentTimeframe}.`;
+    actions = 'Your lawyer can explain the charge, plea options and any deadlines in the court notice.';
   } else if (caseStage === 'pre-trial') {
     actions = 'Work closely with your lawyer to gather evidence and prepare your defense. Follow all court orders and bail conditions.';
   } else {
@@ -1253,24 +1174,22 @@ function buildOverview(caseData: CaseData, specificCharges: any[], jurisdictionD
   return `${situation} ${actions} ${keyIssue}`;
 }
 
-function buildCaseTimeline(caseStage: string, jurisdictionData: any, jurisdiction?: string): Array<{stage: string; description: string; timeframe: string; completed: boolean; isEstimate?: boolean}> {
+function buildCaseTimeline(caseStage: string, jurisdiction?: string): Array<{stage: string; description: string; timeframe: string; completed: boolean; isEstimate?: boolean}> {
   const isIndiana = (jurisdiction || '').toUpperCase() === 'IN';
-  // Flag timeframes that come from the federal fallback as estimates so the UI
-  // and PDF can surface a caveat (~ prefix / amber indicator) rather than
-  // presenting generic federal values as if they were state-specific rules.
+  // Retain coverage notices without importing another jurisdiction’s clock.
   const isUnknownJurisdiction = !KNOWN_JURISDICTIONS.includes((jurisdiction || '').toUpperCase());
   const timeline = [
     {
       stage: 'Arrest',
-      description: 'Taken into custody and booked',
-      timeframe: 'Completed',
-      completed: true
+      description: 'An arrest or citation may lead to a court appearance.',
+      timeframe: 'Depends on the circumstances',
+      completed: false
     },
     {
       stage: 'Arraignment',
-      description: 'Charges read, plea entered, bail set',
-      timeframe: jurisdictionData.arraignmentDeadline,
-      completed: caseStage !== 'arrest',
+      description: 'The court addresses the charge and may ask for a plea.',
+      timeframe: 'See the court notice for the hearing date and time',
+      completed: false,
       ...(isUnknownJurisdiction && { isEstimate: true }),
     },
     {
@@ -1278,7 +1197,7 @@ function buildCaseTimeline(caseStage: string, jurisdictionData: any, jurisdictio
       description: isIndiana
         ? 'Court reviews probable cause and advises rights (Indiana uses "initial hearing" — IC § 35-33-7-1)'
         : 'Court determines probable cause',
-      timeframe: jurisdictionData.preliminaryHearing || 'Within 2 weeks',
+      timeframe: 'If available, timing may depend on a request or filing',
       completed: false,
       ...(isUnknownJurisdiction && { isEstimate: true }),
     },
@@ -1291,7 +1210,7 @@ function buildCaseTimeline(caseStage: string, jurisdictionData: any, jurisdictio
     {
       stage: 'Trial',
       description: 'Presentation of evidence and verdict',
-      timeframe: jurisdictionData.speedyTrialRight,
+      timeframe: 'The trial date and applicable time limits can differ',
       completed: false,
       ...(isUnknownJurisdiction && { isEstimate: true }),
     }
@@ -1462,15 +1381,15 @@ function buildCollateralConsequences(caseData: CaseData, chargeType: string | st
 }
 
 // Build uncertainty notices when key background information is missing or jurisdiction is generic
-function buildUncertainties(caseData: CaseData, jurisdictionData: any, fallbackChargeType?: string | string[]): UncertaintyItem[] {
+function buildUncertainties(caseData: CaseData, fallbackChargeType?: string | string[]): UncertaintyItem[] {
   const items: UncertaintyItem[] = [];
   const jurisdiction = caseData.jurisdiction?.toUpperCase() || '';
 
-  // Jurisdiction not specifically mapped — using federal defaults
+  // No local procedure record is available.
   if (!KNOWN_JURISDICTIONS.includes(jurisdiction)) {
     items.push({
       area: 'Jurisdiction-Specific Deadlines',
-      note: `Specific court deadlines and procedures for ${jurisdiction || 'your state'} were not available in our rules database. The timeframes shown are general estimates. Verify all deadlines with a local attorney or your court clerk.`,
+      note: `Specific court deadlines and procedures for ${jurisdiction || 'your state'} were not available in our rules database. Verify all deadlines with a local attorney or your court clerk.`,
     });
   }
 

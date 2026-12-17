@@ -1,3 +1,4 @@
+import { canOfferCharge } from "@shared/guidance-fact-policy";
 import { BatchAccess } from './utils/batch-access';
 import { protectPrivateResponses } from './utils/private-responses';
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
@@ -23,7 +24,7 @@ import { randomUUID, timingSafeEqual } from "crypto";
 import { generateEnhancedGuidance, stampEstimateDeadlines } from "./services/guidance-engine.js";
 import { generateClaudeGuidance, streamClaudeGuidance, testClaudeConnection, clearSessionCache, startOptionalSourceEnrichment } from "./services/claude-guidance.js";
 import { redactCaseDetails } from "./services/pii-redactor.js";
-import { getChargeById, getChargesByJurisdiction, getSelectableCharges, chargeCategories, normalizeChargeIds, getInstructionRef, getInstructionUrl, getVerifiedCitation, classifyChargesForGuidance, type CriminalCharge } from "../shared/criminal-charges.js";
+import { publicCharge, getChargeById, getChargesByJurisdiction, getSelectableCharges, chargeCategories, normalizeChargeIds, getInstructionRef, getInstructionUrl, getVerifiedCitation, classifyChargesForGuidance, type CriminalCharge } from "../shared/criminal-charges.js";
 import { translateChargeName, translateDescription } from "../shared/charge-translations.js";
 import { validateLegalGuidance } from "./services/legal-accuracy-validator";
 import { statuteSeeder } from "./services/statute-seeder";
@@ -421,7 +422,7 @@ export async function registerRoutes(
       const currentAuthoritySelectableIds = await getCurrentAuthoritySelectableChargeIds(
         [...new Set(charges.map(charge => charge.jurisdiction))],
       );
-      charges = filterAuthorityBackedCharges(charges, currentAuthoritySelectableIds);
+      charges = filterAuthorityBackedCharges(charges, currentAuthoritySelectableIds).filter(canOfferCharge).map(publicCharge);
       const totalAvailable = charges.length;
       
         // Search canonical and available localized text regardless of display locale.
@@ -434,6 +435,7 @@ export async function registerRoutes(
           if (charge.name.toLowerCase().includes(searchLower) ||
               charge.description.toLowerCase().includes(searchLower) ||
               charge.searchAliases?.some(alias => alias.toLowerCase().includes(searchLower)) ||
+              getVerifiedCitation(charge)?.toLowerCase().includes(searchLower) ||
               charge.code.toLowerCase().includes(searchLower)) {
             return true;
           }
@@ -490,7 +492,7 @@ export async function registerRoutes(
           // Only include `code` when the citation has been verified against a primary source.
           // Synthesized codes must not appear in the API response — callers should rely on
           // `citation` (the human-readable verified form) instead.
-          ...(verifiedCitation ? { code: charge.code } : {}),
+          ...(verifiedCitation && charge.code ? { code: charge.code } : {}),
           /** Verified statute citation (e.g. "Cal. Penal Code § 212.5(a)"), or null when
            *  no high-confidence citation has been confirmed for this entry. */
           citation: verifiedCitation ?? null,
@@ -3933,7 +3935,7 @@ async function resolveChargeInput(charges: string[] | string | undefined, jurisd
   const currentAuthoritySelectableIds = await getCurrentAuthoritySelectableChargeIds();
   const isRuntimeSelectable = (id: string) => {
     const charge = getChargeById(id);
-    return !!charge && normalizeJurisdictionCode(charge.jurisdiction) === normalizeJurisdictionCode(jurisdiction) &&
+    return !!charge && canOfferCharge(charge) && normalizeJurisdictionCode(charge.jurisdiction) === normalizeJurisdictionCode(jurisdiction) &&
       currentAuthoritySelectableIds.has(id);
   };
   const recognizedIds = ids.filter((id) => Boolean(id) && isRuntimeSelectable(id));

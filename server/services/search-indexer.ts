@@ -1,9 +1,11 @@
+import { canOfferCharge } from "@shared/guidance-fact-policy";
 import type { SearchDocument, SearchContentType, SearchQuery, SearchResult, SearchResponse } from "@shared/search-types";
 import { LEGAL_SYNONYMS } from "@shared/search-types";
 import { legalGlossaryTerms } from "../../shared/legal-glossary-data";
 import { diversionPrograms } from "../../shared/diversion-programs-data";
 import { expungementRules } from "../../shared/expungement-data";
 import {
+  publicCharge,
   getSelectableCharges,
   getInstructionRef,
   getInstructionUrl,
@@ -1511,13 +1513,14 @@ function createChargeSearchDocument(charge: CriminalCharge): SearchDocument {
   const instructionUrl = getInstructionUrl(charge);
   const citation = getVerifiedCitation(charge) ?? null;
   const aliases = getChargeSearchAliases(charge);
+  if (citation && !aliases.includes(citation)) aliases.push(citation);
   return {
     id: `charge-${charge.id}`,
     type: 'charge',
     title: charge.name,
     titleEs: charge.nameEs,
     titleZh: charge.nameZh,
-    content: `${charge.description}. Common defenses: ${charge.commonDefenses.join(', ')}. Maximum penalty: ${charge.maxPenalty}. Code: ${charge.code}`,
+    content: `${charge.description}. Common defenses: ${charge.commonDefenses.join(', ')}. ${charge.maxPenalty} ${charge.code}`,
     contentEs: charge.descriptionEs
       ? `${charge.descriptionEs}. ${charge.maxPenaltyEs ?? charge.maxPenalty}. ${charge.code}`
       : undefined,
@@ -1539,7 +1542,7 @@ function getChargeSearchAliases(charge: CriminalCharge): string[] {
   for (const alias of charge.searchAliases ?? []) aliases.add(alias);
   // Codes and localized names remain aliases so users can find a charge even
   // when the current UI locale differs from the language they typed.
-  aliases.add(charge.code);
+  if (charge.code) aliases.add(charge.code);
   if (charge.nameEs) aliases.add(charge.nameEs);
   if (charge.nameZh) aliases.add(charge.nameZh);
   const baseAlias = extractChargeBaseAlias(charge.name);
@@ -1557,7 +1560,7 @@ function getChargeSearchAliases(charge: CriminalCharge): string[] {
 }
 
 function createChargeSearchDocuments(charges: CriminalCharge[]): SearchDocument[] {
-  return charges.map(createChargeSearchDocument);
+  return charges.filter(canOfferCharge).map(publicCharge).map(createChargeSearchDocument);
 }
 
 /**

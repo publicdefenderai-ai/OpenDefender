@@ -819,7 +819,7 @@ const p1NewStateDeadlineScenarios: EvalScenario[] = [
       noDeadlineIsEstimate: true,
       absentUncertaintyAreas: ['Jurisdiction-Specific Deadlines'],
       // SC preliminary hearing is demand-based; warn at arrest stage too
-      requiredAlertKeywords: ['must actively request', '10 days', 'SC Rule 2 SCRCP'],
+      requiredAlertKeywords: ['request form', '10 days after notice', 'South Carolina Rule of Criminal Procedure 2', 'not automatic'],
     },
   },
   {
@@ -830,8 +830,8 @@ const p1NewStateDeadlineScenarios: EvalScenario[] = [
       deadlineTimeframeKeywords: ['10 days'],
       noDeadlineIsEstimate: true,
       absentUncertaintyAreas: ['Jurisdiction-Specific Deadlines'],
-      // SC Rule 2 SCRCP: hearing is NOT automatic — defendant must request in writing within 10 days
-      requiredAlertKeywords: ['must actively request', '10 days', 'SC Rule 2 SCRCP'],
+      // South Carolina Rule of Criminal Procedure 2: hearing is NOT automatic — defendant must request in writing within 10 days
+      requiredAlertKeywords: ['request form', '10 days after notice', 'South Carolina Rule of Criminal Procedure 2', 'not automatic'],
     },
   },
   {

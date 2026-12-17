@@ -1,12 +1,14 @@
+import { hasSentencingClaim, hasProceduralClock } from './guidance-claims';
+import { canOfferCharge } from "./guidance-fact-policy";
 import { arizonaAssault, arizonaAssaultPenalty, retiredArizonaAssault } from './arizona-assault';
 import { TEXAS_BASELINE_HOLD_IDS } from "./texas-baseline-hold";
 import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from './new-york-placeholder-hold';
 export { NY_CHARGE_IDS_REQUIRING_RESELECTION };
 import { texasHeldHinderingId, texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedRecords } from "./texas-reviewed";
 import { texasDwiRecords } from "./texas-dwi";
-import { floridaRemainingChargeText, floridaRemainingDisplayName } from "./florida-legacy-remaining";
-import { floridaSexualChargeText, floridaSexualDisplayName } from "./florida-legacy-sexual";
-import { floridaLegacyPropertyText } from "./florida-legacy-property";
+import { FLORIDA_LEGACY_REMAINING, floridaRemainingChargeText, floridaRemainingDisplayName } from "./florida-legacy-remaining";
+import { FLORIDA_LEGACY_SEXUAL, floridaSexualChargeText, floridaSexualDisplayName } from "./florida-legacy-sexual";
+import { FLORIDA_LEGACY_PROPERTY, floridaLegacyPropertyText } from "./florida-legacy-property";
 import { isReviewedOhioChargeId } from "./ohio-reviewed-identity";
 import { FLORIDA_PERSONS_BATCH } from "./florida-persons-batch";
 import { FLORIDA_ROBBERY_BATCH } from "./florida-robbery-batch";
@@ -94435,7 +94437,54 @@ criminalCharges.push(...phase5JuvenileCharges);
 // older degree-labelled Ohio homicide rows.
 criminalCharges.push(...OHIO_CHAPTER_2903_PILOT_CHARGES);
 // Additive source-first Florida identities never replace or alias legacy rows.
-criminalCharges.push(...FLORIDA_REVIEWED_BATCH.charges, ...FLORIDA_PERSONS_BATCH.charges, ...FLORIDA_ROBBERY_BATCH.charges, ...FLORIDA_FALSE_REPORTS_BATCH.charges, ...FLORIDA_OBSCENITY_BATCH.charges, ...FLORIDA_COMPUTER_FINANCIAL_BATCH.charges, ...FLORIDA_FIRE_RIOT_BATCH.charges, ...FLORIDA_REGULATORY_BATCH.charges, ...FLORIDA_CHILD_RESTRAINT_BATCH.charges, ...FLORIDA_CHILD_VICTIMS_BATCH.charges, ...FLORIDA_VEHICLE_IDENTIFIERS_BATCH.charges, ...FLORIDA_PAYMENT_FRAUD_BATCH.charges, ...FLORIDA_PRESCRIPTION_FRAUD_BATCH.charges, ...FLORIDA_THEFT_THRESHOLDS_BATCH.charges, ...FLORIDA_BOATING_BATCH.charges, ...FLORIDA_PROTECTED_PERSONS_BATCH.charges, ...FLORIDA_LICENSE_DOCUMENTS_BATCH.charges, ...FLORIDA_PROPERTY_DAMAGE_BATCH.charges, ...FLORIDA_EXPLOITATION_BATCH.charges, ...FLORIDA_FORGED_INSTRUMENTS_BATCH.charges, ...FLORIDA_CORRUPTION_BATCH.charges, ...FLORIDA_ROAD_RACING_BATCH.charges, ...FLORIDA_COURT_OFFICIALS_BATCH.charges, ...FLORIDA_JUSTICE_BATCH.charges, ...FLORIDA_CREDIT_CARD_BATCH.charges, ...FLORIDA_RESTRAINT_BATCH.charges, ...FLORIDA_CRASH_FLIGHT_BATCH.charges);
+const floridaSourceCharges = [...FLORIDA_REVIEWED_BATCH.charges, ...FLORIDA_PERSONS_BATCH.charges, ...FLORIDA_ROBBERY_BATCH.charges, ...FLORIDA_FALSE_REPORTS_BATCH.charges, ...FLORIDA_OBSCENITY_BATCH.charges, ...FLORIDA_COMPUTER_FINANCIAL_BATCH.charges, ...FLORIDA_FIRE_RIOT_BATCH.charges, ...FLORIDA_REGULATORY_BATCH.charges, ...FLORIDA_CHILD_RESTRAINT_BATCH.charges, ...FLORIDA_CHILD_VICTIMS_BATCH.charges, ...FLORIDA_VEHICLE_IDENTIFIERS_BATCH.charges, ...FLORIDA_PAYMENT_FRAUD_BATCH.charges, ...FLORIDA_PRESCRIPTION_FRAUD_BATCH.charges, ...FLORIDA_THEFT_THRESHOLDS_BATCH.charges, ...FLORIDA_BOATING_BATCH.charges, ...FLORIDA_PROTECTED_PERSONS_BATCH.charges, ...FLORIDA_LICENSE_DOCUMENTS_BATCH.charges, ...FLORIDA_PROPERTY_DAMAGE_BATCH.charges, ...FLORIDA_EXPLOITATION_BATCH.charges, ...FLORIDA_FORGED_INSTRUMENTS_BATCH.charges, ...FLORIDA_CORRUPTION_BATCH.charges, ...FLORIDA_ROAD_RACING_BATCH.charges, ...FLORIDA_COURT_OFFICIALS_BATCH.charges, ...FLORIDA_JUSTICE_BATCH.charges, ...FLORIDA_CREDIT_CARD_BATCH.charges, ...FLORIDA_RESTRAINT_BATCH.charges, ...FLORIDA_CRASH_FLIGHT_BATCH.charges];
+criminalCharges.push(...floridaSourceCharges);
+const reviewedPenaltyIds = new Set([
+  ...floridaSourceCharges.map(row => row.id),
+  ...FLORIDA_LEGACY_REMAINING.charges.map(row => row.id),
+  ...FLORIDA_LEGACY_PROPERTY.charges.map(row => row.id),
+  ...FLORIDA_LEGACY_SEXUAL.charges.map(row => row.id),
+  ...texasReviewedRecords.map(row => row.id),
+  ...texasDwiRecords.map(row => row.id),
+]);
+
+/** Field-specific evidence. A verified citation alone says nothing about sentencing. */
+export function hasReviewedPenalty(charge: CriminalCharge): boolean {
+  return !!getVerifiedCitation(charge) && (
+    (charge.jurisdiction === 'CA' && !!getCaliforniaCanonicalRecord(charge.id)) ||
+    isReviewedOhioChargeId(charge.id) || reviewedPenaltyIds.has(charge.id)
+  );
+}
+
+/** Public projection only. Leave the source catalog and import hashes unchanged. */
+export function publicCharge(charge: CriminalCharge): CriminalCharge {
+  const citation = getVerifiedCitation(charge);
+  const reviewed = hasReviewedPenalty(charge);
+  const safeText = (text: string) => !hasProceduralClock(text) && (reviewed || !hasSentencingClaim(text));
+  const description = (value?: string) => value && !safeText(value) ? '' : value;
+  const title = (charge.jurisdiction === 'NY' && NEW_YORK_CANONICAL_TITLES[charge.id]) ||
+    (charge.jurisdiction === 'TX' && TEXAS_CANONICAL_TITLES[charge.id]) || charge.name;
+  return {
+    ...charge, name: title,
+    // The raw number can disagree with the verified overlay. Never send
+    // both as if they were independent citations for the same selection.
+    code: citation && citation.split(/[\s,;§]+/).some(part =>
+      part === charge.code || part.startsWith(charge.code + '(')
+    ) ? charge.code : '',
+    ...(!citation && { statuteCitations: undefined, sourceUrls: undefined }),
+    description: description(charge.description) ?? '',
+    descriptionEs: description(charge.descriptionEs),
+    descriptionZh: description(charge.descriptionZh),
+    specificRights: charge.specificRights.filter(safeText),
+    urgentActions: charge.urgentActions.filter(safeText),
+    commonDefenses: charge.commonDefenses.filter(safeText),
+    evidenceToGather: charge.evidenceToGather.filter(safeText),
+    ...(!reviewed && (charge.maxPenalty === arizonaAssaultPenalty.en
+      ? { maxPenaltyEs: arizonaAssaultPenalty.es, maxPenaltyZh: arizonaAssaultPenalty.zh }
+      : { maxPenalty: '', maxPenaltyEs: undefined, maxPenaltyZh: undefined })),
+  };
+}
+
 // Source-first California additions preserve the separate legacy inventory.
 criminalCharges.push(...getCaliforniaAdditionCharges());
 
@@ -95001,7 +95050,7 @@ export function classifyChargesForGuidance(
   return chargeIds
     .map((id) => {
       const charge = getChargeById(id);
-      if (!charge || (charge.jurisdiction === "OH" && !isReviewedOhioChargeId(id))) return null;
+      if (!charge || !canOfferCharge(charge) || (charge.jurisdiction === "OH" && !isReviewedOhioChargeId(id))) return null;
 
       const verifiedCitation = getVerifiedCitation(charge);
       return {
@@ -95012,7 +95061,7 @@ export function classifyChargesForGuidance(
         ...(verifiedCitation ? { code: verifiedCitation } : {}),
         verifiedCitation,
         title: charge.name,
-        maxPenalty: charge.maxPenalty,
+        maxPenalty: hasReviewedPenalty(charge) ? charge.maxPenalty : '',
       };
     })
     .filter((classification): classification is GuidanceChargeClassification => classification !== null);

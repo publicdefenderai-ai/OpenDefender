@@ -447,7 +447,7 @@ export function ChargeSelector({ jurisdiction, onSelect }: ChargeSelectorProps) 
                             </p>
                           )}
                           <p className="text-xs text-muted-foreground mt-0.5 break-words">{charge.description}</p>
-                          <p className="text-xs text-muted-foreground mt-1 break-words">
+                          {charge.maxPenalty && (<p className="text-xs text-muted-foreground mt-1 break-words">
                             <span className="font-medium">
                               {i18n.language?.startsWith("es")
                                 ? "Clasificación y penas:"
@@ -456,7 +456,7 @@ export function ChargeSelector({ jurisdiction, onSelect }: ChargeSelectorProps) 
                                   : "Classification and penalties:"}
                             </span>{" "}
                             {charge.maxPenalty}
-                          </p>
+                          </p>)}
                           <ChargeTranslationSupplement text={localizedExplanation?.untranslatedSupplement?.text} language={explanationLanguage} />
                           {localizedExplanation?.pendingAttorneyReview && (
                             <p className="text-xs text-amber-700 dark:text-amber-300 mt-1 break-words">

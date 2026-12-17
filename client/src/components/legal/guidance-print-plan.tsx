@@ -1,3 +1,4 @@
+import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { guidancePdfLabels } from '../../locales/guidance-pdf';
 import { priorityLabel, topicLabel } from '../../locales/guidance-topics';
 import { needsArizonaReselection, arizonaReselectionNotice } from '@shared/arizona-assault';
@@ -232,8 +233,8 @@ export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetail
   if (hasHeldTexasBaseline(guidance)) {
     return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{texasBaselineNotice(language)}</p></article>;
   }
-  if (needsArizonaReselection(guidance) || hasHeldNewYorkPlaceholder(guidance)) {
-    return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{needsArizonaReselection(guidance) ? arizonaReselectionNotice(language) : newYorkPlaceholderNotice(language)}</p></article>;
+  if (needsArizonaReselection(guidance) || needsDegreeReselection(guidance) || hasHeldNewYorkPlaceholder(guidance)) {
+    return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{needsArizonaReselection(guidance) ? arizonaReselectionNotice(language) : hasHeldNewYorkPlaceholder(guidance) ? newYorkPlaceholderNotice(language) : degreeNotice(language)}</p></article>;
   }
   if (requiresOhioChargeConfirmation(guidance) && !ohioVerified) {
     const printHint = language.startsWith("es") ? "Use el botón Imprimir de la hoja de ruta para comprobar el cargo."
