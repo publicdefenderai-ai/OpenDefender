@@ -5,6 +5,7 @@ import realtyTheftRows from "../../../shared/texas-realty-theft.json";
 import mischiefSpecialRows from "../../../shared/texas-mischief-special.json";
 import mischiefServicesRows from "../../../shared/texas-mischief-services.json";
 import mischiefResidualRows from "../../../shared/texas-mischief-residual.json";
+import mischiefWeaponsRows from "../../../shared/texas-mischief-weapons.json";
 import specialTheftEvidence from "../output/texas-special-theft-evidence.json";
 import cargoPetroleumEvidence from "../output/texas-cargo-petroleum-evidence.json";
 import convertersMetalsEvidence from "../output/texas-converters-metals-evidence.json";
@@ -12,6 +13,7 @@ import realtyTheftEvidence from "../output/texas-realty-theft-evidence.json";
 import mischiefSpecialEvidence from "../output/texas-mischief-special-evidence.json";
 import mischiefServicesEvidence from "../output/texas-mischief-services-evidence.json";
 import mischiefResidualEvidence from "../output/texas-mischief-residual-evidence.json";
+import mischiefWeaponsEvidence from "../output/texas-mischief-weapons-evidence.json";
 import familyPlacementRows from "../../../shared/texas-family-placement.json";
 import familyPlacementEvidence from "../output/texas-family-placement-evidence.json";
 import familyRelationshipsRows from "../../../shared/texas-family-relationships.json";
@@ -162,6 +164,7 @@ const batches = new Map([
   ["mischief-special", {rows:mischiefSpecialRows,evidence:Object.entries(mischiefSpecialEvidence)}],
   ["mischief-services", {rows:mischiefServicesRows,evidence:Object.entries(mischiefServicesEvidence)}],
   ["mischief-residual", {rows:mischiefResidualRows,evidence:Object.entries(mischiefResidualEvidence)}],
+  ["mischief-weapons", {rows:mischiefWeaponsRows,evidence:Object.entries(mischiefWeaponsEvidence)}],
   ["family-placement", {rows:familyPlacementRows,evidence:Object.entries(familyPlacementEvidence)}],
   ["family-relationships", {rows:familyRelationshipsRows,evidence:Object.entries(familyRelationshipsEvidence)}],
   ["family-duty", {rows:familyDutyRows,evidence:Object.entries(familyDutyEvidence)}],

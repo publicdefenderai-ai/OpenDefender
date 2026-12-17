@@ -1,0 +1,192 @@
+[
+  {
+    "key": "PE:28.03",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.28.htm#28.03",
+    "comparedAt": "2026-12-17T05:57:48.355Z",
+    "currentChapterSha256": "3d434817839b47dd3abdde510dbd1b165de55188947d419a1aa522b081ac6579",
+    "currentTextSha256": "24dd120c8aa5cb0acdfa8e44c8128782fabbe8bf4f5ab2bbce907322df5f9f1b",
+    "retainedRetrievedAt": "2026-11-17T06:17:02.871Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:46.01",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.46.htm#46.01",
+    "comparedAt": "2026-12-17T05:57:50.052Z",
+    "currentChapterSha256": "f1942ec9af6b0f90041d32c0653b18432d8290564e5a77b0ea6546bdae1adbd3",
+    "currentTextSha256": "2323822d30b2ccf8f957688fab780dbcd46127b22a8aa49ae6205f11e6e8e6f5",
+    "retainedRetrievedAt": "2026-11-19T16:53:03.646Z",
+    "reusedFrom": "texas-converters-metals-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:28.01",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.28.htm#28.01",
+    "comparedAt": "2026-12-17T05:57:48.355Z",
+    "currentChapterSha256": "3d434817839b47dd3abdde510dbd1b165de55188947d419a1aa522b081ac6579",
+    "currentTextSha256": "4367cc0e91f14023c6ecbd5dfb19fb1fb95420e5d0f8735c105b389826f171ce",
+    "retainedRetrievedAt": "2026-11-30T23:16:29.435Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:28.05",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.28.htm#28.05",
+    "comparedAt": "2026-12-17T05:57:48.355Z",
+    "currentChapterSha256": "3d434817839b47dd3abdde510dbd1b165de55188947d419a1aa522b081ac6579",
+    "currentTextSha256": "cbd5d2c475cf6df1b90347016c88785fdd6fa3fc6556d3434bb688eda4884bbb",
+    "retainedRetrievedAt": "2026-11-30T23:16:29.435Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:1.07",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.1.htm#1.07",
+    "comparedAt": "2026-12-17T05:57:48.754Z",
+    "currentChapterSha256": "2e34c7b8b9a48bbd8d6557b06592b6bb0cf58ee87d50723c74a1d871cc6d1997",
+    "currentTextSha256": "647b6a1cc11b707d82041cf3b541bf1e3adf99fba3e37cb4b899627bf3ea1c51",
+    "retainedRetrievedAt": "2026-11-19T16:53:05.440Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:6.03",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.03",
+    "comparedAt": "2026-12-17T05:57:49.076Z",
+    "currentChapterSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+    "currentTextSha256": "ed227eb6007606ad3c6cb5a362ce9addfe793fab73e269f69772cffdb5202424",
+    "retainedRetrievedAt": "2026-11-19T16:53:06.102Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:6.04",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.6.htm#6.04",
+    "comparedAt": "2026-12-17T05:57:49.076Z",
+    "currentChapterSha256": "f5d411543428eb2d3521df6dc4627fc5c77198e12af1923fcbfd2df2db240cda",
+    "currentTextSha256": "ce8d9c77eea5df5d8d8f744e9f0c07120039e609e052fe683b3896f6baf3e782",
+    "retainedRetrievedAt": "2026-11-19T16:53:06.102Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:28.06",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.28.htm#28.06",
+    "comparedAt": "2026-12-17T05:57:48.355Z",
+    "currentChapterSha256": "3d434817839b47dd3abdde510dbd1b165de55188947d419a1aa522b081ac6579",
+    "currentTextSha256": "34f97003b35db42bee27bdab48dc7582c868448b1e335a862ad71dc9b41adedb",
+    "retainedRetrievedAt": "2026-11-17T06:17:02.871Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:30.05",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.30.htm#30.05",
+    "comparedAt": "2026-12-17T05:57:50.603Z",
+    "currentChapterSha256": "c2f80fd50a95a10cd28c9974a369df675aaa2f4e347c24ba72cb881ef61fdb23",
+    "currentTextSha256": "e578d98beca65babf90ae787fdffa830109b4302f4a991ec7c42375d1a71fdea",
+    "retainedRetrievedAt": "2026-11-17T07:10:04.042Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.35",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.35",
+    "comparedAt": "2026-12-17T05:57:49.525Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "ca59c8b1bc9f8863a24dff9c1451e64e0ad17bed58279f13e707ee0b26abac01",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.425",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.425",
+    "comparedAt": "2026-12-17T05:57:49.525Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "777e08023f9233f64eacce51e67d68497a5ea8e72a69b8ea0ea3a141b7c9fb13",
+    "retainedRetrievedAt": "2026-11-19T06:29:06.547Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.44",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.44",
+    "comparedAt": "2026-12-17T05:57:49.525Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "66a904232f36b8ca8b11b89a6454375ee1d53b187571f3d719bf8782dc35fd08",
+    "retainedRetrievedAt": "2026-12-07T20:47:47.137Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.21",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.21",
+    "comparedAt": "2026-12-17T05:57:49.525Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "a2a447bb561d104e7c1179aace670dbdc9dd149d1fea04dfb1df6410532f73b7",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.34",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.34",
+    "comparedAt": "2026-12-17T05:57:49.525Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "89b416ee03ce94492a136fad127b94a3a9df33b69958383ffe40e87f707f9dee",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.33",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.33",
+    "comparedAt": "2026-12-17T05:57:49.525Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "90f9a341c0ce34fc3ffdcf97b4b8b8d42173b742b366a41e43a463a0ef43d826",
+    "retainedRetrievedAt": "2026-11-19T16:53:07.129Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "PE:12.47",
+    "url": "https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.47",
+    "comparedAt": "2026-12-17T05:57:49.525Z",
+    "currentChapterSha256": "988764c4e83b07934dc3d21179f7435bbee286b097f6430cef00995b8ae83e5b",
+    "currentTextSha256": "6410f0fa75b29c312ad631697dad084309928094fee992d1d9eed6a85b6aad52",
+    "retainedRetrievedAt": "2026-12-10T22:34:17.799Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:42.014",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42.htm#42.014",
+    "comparedAt": "2026-12-17T05:57:51.449Z",
+    "currentChapterSha256": "d8e6a07328658e88f8c8b04db2d42f95bcab64629ac4a4a916d5d9850a61a2fb",
+    "currentTextSha256": "40a3471e13ada9f7bbfc0f629a748a7444568626184fb67675dc5099ace2e65b",
+    "retainedRetrievedAt": "2026-11-29T18:57:10.837Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "CR:42A.054",
+    "url": "https://tcss.legis.texas.gov/resources/CR/htm/CR.42A.htm#42A.054",
+    "comparedAt": "2026-12-17T05:57:51.997Z",
+    "currentChapterSha256": "632fb84fd6e2ed1547aa7b2c8689d6650022412e7c587c72d699ffeb7bc347d7",
+    "currentTextSha256": "eaf30a36057797a52781159c9c62f3b412372b49c5b7c2c2b0068c02c67e1a67",
+    "retainedRetrievedAt": "2026-11-18T16:45:33.123Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  },
+  {
+    "key": "GV:508.145",
+    "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.508.htm#508.145",
+    "comparedAt": "2026-12-17T05:57:52.516Z",
+    "currentChapterSha256": "93811a30eb6af47263d2ff0804cd0531db4dd043ad2964bdf524896fbd3e414c",
+    "currentTextSha256": "9eaff80e5cfcb6bc74804268eaa02da1855fe417c7a5254cd23a92d06cb7646c",
+    "retainedRetrievedAt": "2026-12-08T16:02:21.330Z",
+    "reusedFrom": "texas-mischief-residual-evidence.json",
+    "match": true
+  }
+]
