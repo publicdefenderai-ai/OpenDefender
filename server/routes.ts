@@ -1,4 +1,3 @@
-import { canOfferCharge } from "@shared/guidance-fact-policy";
 import { BatchAccess } from './utils/batch-access';
 import { protectPrivateResponses } from './utils/private-responses';
 import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
@@ -6,6 +5,7 @@ import { ExpiringMap } from "./utils/expiring-map";
 import { answeredBoolean } from "../shared/guidance-answers";
 import { letterRequestSchema, buildLetter } from '../shared/neutral-letter-templates';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
+import { canOfferCharge } from "@shared/guidance-fact-policy";
 import { attorneyUploadOptions, publicUploadSchema, summaryMode } from '../shared/document-input-policy';
 import { parseChargePagination, paginateCharges } from "./charge-pagination";
 import type { Express, Request, Response, NextFunction } from "express";
