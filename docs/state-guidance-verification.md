@@ -31,7 +31,7 @@ Only claim coverage for observed outputs. Keep missing provider access pending. 
 
 ## Backfill queue
 
-Initial inventory at `f729701a`. Counts below are offline candidate identities exercised through classification, JSON restoration, resolution and the default print component. The Georgia check covers exclusion. Ohio excludes six historical seed IDs that cannot classify. Counts do not establish that an application is legally correct or deployed. Keep each state row as an index to its handoff evidence when complete.
+Offline inventory (baseline `f729701a`, checked against the candidate in the same change). Counts below are offline candidate identities exercised through classification, JSON restoration, resolution and the default print component. The Georgia check covers exclusion. Ohio counts exclude six historical seed IDs, separately tested as withheld on restore and print, and 19 pilot IDs exercised separately when the offline test receipt permits them. The component test exercises the default list and its scalar category. The dashboard supplies its own charge details. Its rendered alternatives require separate browser comparison. Counts do not establish that an application is legally correct or deployed. Keep each state row as an index to its handoff evidence when complete.
 
 | State | Offline identities | Output review | Starting evidence and next comparison |
 | --- | ---: | --- | --- |

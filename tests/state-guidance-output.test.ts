@@ -8,6 +8,7 @@ import { AUTHORITY_BACKED_JURISDICTIONS, filterAuthorityBackedCharges } from "..
 import { classifyChargesForGuidance, getChargesByJurisdiction, getVerifiedCitation } from "../shared/criminal-charges";
 import { resolveGuidanceCharge } from "../shared/guidance-charge-resolution";
 import { normalizeGuidance } from "../shared/guidance-view-model";
+import { ohioChargesAreCurrent, ohioReselectionNotice } from "../shared/ohio-guidance-output";
 import { isReviewedOhioChargeId } from "../shared/ohio-reviewed-identity";
 import { CURRENT_PUBLIC_SOURCE_JURISDICTIONS } from "../shared/public-source-coverage";
 
@@ -15,6 +16,7 @@ import { CURRENT_PUBLIC_SOURCE_JURISDICTIONS } from "../shared/public-source-cov
 // inventory. A successful round trip is not independent evidence of the law.
 vi.mock("../server/services/authority-source-database", () => ({}));
 vi.mock("../server/services/california-source-database", () => ({}));
+import { OHIO_CHAPTER_2903_PILOT_SOURCE_RECORDS } from "../server/data/ohio-chapter-2903-source";
 const inputs = buildPublicSourceCoverageInputs();
 
 it("keeps all public-source and authority-backed states in the review queue", () => {
@@ -40,8 +42,13 @@ it.each(CURRENT_PUBLIC_SOURCE_JURISDICTIONS)("%s preserves candidate identities 
   // test scope. Never pass a positive state by iterating over zero IDs.
   if (jurisdiction === "GA") {
     expect(candidates).toEqual([]);
+    expect(readFileSync(new URL("../docs/state-guidance-verification.md", import.meta.url), "utf8")).toContain("| GA | 0 |");
     return;
   }
+  // Vitest may include an offline pilot receipt. Exercise those IDs separately
+  // without making the baseline depend on wall time or implying live eligibility.
+  const pilot = new Set<string>(OHIO_CHAPTER_2903_PILOT_SOURCE_RECORDS.map(r => r.chargeId));
+  let pilotCount = 0;
   let restored = 0;
   const problems: string[] = [];
   for (const row of candidates) {
@@ -50,6 +57,17 @@ it.each(CURRENT_PUBLIC_SOURCE_JURISDICTIONS)("%s preserves candidate identities 
     // provide a current guidance identity (see ohio-common-authority-boundary).
     if (jurisdiction === "OH" && !isReviewedOhioChargeId(row.id)) {
       if (classified.length) problems.push(row.id + " should be withheld");
+      const saved = JSON.parse(JSON.stringify({
+        caseData: { jurisdiction, charges: row.id }, overview: "Historical case details",
+        chargeClassifications: [{ id: row.id, name: row.name, classification: row.category }],
+      }));
+      const plan = normalizeGuidance(saved);
+      expect(ohioChargesAreCurrent(plan, allowed)).toBe(false);
+      for (const language of ["en", "es", "zh"]) {
+        const html = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan, language }));
+        expect(html).toContain(ohioReselectionNotice(language));
+        expect(html).not.toContain("Historical case details");
+      }
       continue;
     }
     const caseData = { jurisdiction, charges: row.id, caseStage: "arrest", custodyStatus: "released" };
@@ -70,19 +88,30 @@ it.each(CURRENT_PUBLIC_SOURCE_JURISDICTIONS)("%s preserves candidate identities 
       problems.push(row.id + " resolved to a different or missing charge");
       continue;
     }
-    restored++;
+    if (jurisdiction === "OH" && pilot.has(row.id)) pilotCount++;
+    else restored++;
+    const ohioVerified = jurisdiction === "OH" && ohioChargesAreCurrent(plan, allowed);
+    if (jurisdiction === "OH") {
+      if (!ohioVerified || ohioChargesAreCurrent(plan, new Set())) problems.push(row.id + " wrong Ohio gate");
+      const pending = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan }));
+      if (!pending.includes(ohioReselectionNotice("en"))) problems.push(row.id + " missing Ohio print hold");
+    }
     // Exercise the default print component with synthetic eligibility.
     // Browser layout, translated details and the downloaded PDF need their own run.
     for (const language of ["en", "es", "zh"]) {
       const html = renderToStaticMarkup(React.createElement(GuidancePrintPlan, {
-        guidance: plan, language, ohioVerified: jurisdiction === "OH",
+        guidance: plan, language, ohioVerified,
       }));
-      if (!html.includes(renderToStaticMarkup(row.name)) ||
+      if (!html.includes(renderToStaticMarkup(row.name)) || !html.includes("</strong> " + row.category) ||
           (citation && !html.includes(renderToStaticMarkup(citation)))) {
         problems.push(row.id + " missing title or citation in " + language + " print");
       }
     }
   }
+  if (jurisdiction === "OH") expect([0, 19]).toContain(pilotCount);
   expect(problems).toEqual([]);
+  const checklist = readFileSync(new URL("../docs/state-guidance-verification.md", import.meta.url), "utf8");
+  const row = checklist.split("\n").find(line => line.startsWith("| " + jurisdiction + " |"));
+  expect(row?.split("|")[2].trim().replaceAll(",", "")).toBe(String(restored));
   expect(restored).toBeGreaterThan(0);
 });
