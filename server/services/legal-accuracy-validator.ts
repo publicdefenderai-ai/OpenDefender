@@ -27,10 +27,11 @@ import { arizonaCustody } from './arizona-guidance';
 import { storage } from '../storage';
 import { classifyChargesForGuidance, getChargeById } from '@shared/criminal-charges';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
-import { withoutHousingProgram, hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
+import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
 import { openLawsClient } from './openlaws-client';
 import { caseLawValidator, type PrecedentCase, type CaseLawValidationResult } from './case-law-validator';
 import { devLog, opsLog } from '../utils/dev-logger';
+import { withoutHousingProgram } from '@shared/guidance-references';
 import { recordProviderMetric } from './operations-metrics';
 
 const LIVE_SOURCE_TIMEOUT_MS = 12_000;

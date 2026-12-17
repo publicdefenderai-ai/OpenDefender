@@ -1,7 +1,8 @@
-import { withoutHousingProgram, hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
+import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
 import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
 import { citationReminder } from './guidance-citation-reminder';
 import { arizonaCustody, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
+import { withoutHousingProgram } from '@shared/guidance-references';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Claude AI-Powered Legal Guidance Service
@@ -222,20 +223,8 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   ].join('\n');
 }
 
-/**
- * Last-mile guard for AI output. The prompt is the primary scope control, but
- * generated text is also filtered before it reaches dashboard, print, or PDF
- * normalization.
- */
-export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetails): any {
-  const ids = caseDetails.chargesUnknown ? [] : selectedChargeIds(caseDetails);
-  const az = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az';
-  const selected = selectedCharges(caseDetails);
-  // The structured card already carries the confirmed title. Strip unselected
-  // degree and class assertions, including in states with a reviewed catalog.
-  const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh])
-    .filter((label): label is string => !!label)
-    .map(label => new RegExp(escapeRegExp(label), 'gi'));
+function degreeAliases(selected: ReturnType<typeof selectedCharges>) {
+  const titles: RegExp[] = [];
   // Only allow reordered or translated degrees paired with the same allegation.
   // A degree that belongs to a different selected offense is not interchangeable.
   for (const charge of selected) {
@@ -249,8 +238,26 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
         new RegExp('一二三四五'[index] + '级(?:袭击|攻击|伤害)', 'g'));
     }
   }
+  return titles;
+}
+
+/**
+ * Last-mile guard for AI output. The prompt is the primary scope control, but
+ * generated text is also filtered before it reaches dashboard, print, or PDF
+ * normalization.
+ */
+export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetails): any {
+  const ids = caseDetails.chargesUnknown ? [] : selectedChargeIds(caseDetails);
+  const az = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az';
+  const selected = selectedCharges(caseDetails);
+  // The structured card already carries the confirmed title. Strip unselected
+  // degree and class assertions, including in states with a reviewed catalog.
+  const aliases = degreeAliases(selected);
+  const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh])
+    .filter((label): label is string => !!label)
+    .map(label => new RegExp(escapeRegExp(label), 'gi'));
   const unknownGrade = (text: string) => {
-    const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
+    const remainder = [...titles, ...aliases].reduce((value, title) => value.replace(title, ''), text);
     return hasUnsupportedDegree('', remainder) ||
       /\bclass [a-z0-9](?:-[iv]+)? (?:felony|misdemeanor)\b|delito (?:grave|menor) de clase [a-z0-9]|[一二三四五六七八九0-9A-Z]级(?:重罪|轻罪)/i.test(remainder);
   };

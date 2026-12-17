@@ -71,47 +71,6 @@ describe('public charge facts', () => {
   });
 });
 
-describe('local checks measure source matches', () => {
-  it('requires exact ID, state, title, classification, citation and approved text', async () => {
-    expect(correct.maxPenalty).toBeTruthy();
-    const exact = await validateLegalGuidance({ chargeClassifications: [correct] }, ca, options);
-    expect(exact.validatedData.penaltiesVerified).toBe(1);
-    for (const change of [{ id: undefined }, { title: 'Other' }, { name: 'Other' }, { code: 'Other' },
-      { classification: 'other' }, { verifiedCitation: 'Other' }, { maxPenalty: '' },
-      { maxPenalty: correct.maxPenalty.slice(0, 10) }, { maxPenalty: 'Up to 999 years in prison.' }]) {
-      const result = await validateLegalGuidance({ chargeClassifications: [{ ...correct, ...change }] }, ca, options);
-      expect(result.validatedData.penaltiesVerified).toBe(0);
-      expect(result.isValid).toBe(false);
-      expect(result.confidenceScore).toBe(0);
-    }
-    for (const context of [{ ...ca, jurisdiction: 'TX' }, { ...ca, charges: ['ca-hsc-11377'] }]) {
-      const result = await validateLegalGuidance({ chargeClassifications: [correct] }, context, options);
-      expect(result.validatedData.chargesVerified).toBe(0);
-      expect(result.validatedData.penaltiesVerified).toBe(0);
-    }
-  });
-
-  it('cannot count an omitted penalty, empty input or unrelated narrative as a pass', async () => {
-    const empty = await validateLegalGuidance({}, { jurisdiction: 'AZ', charges: [] }, options);
-    expect(empty.confidenceScore).toBe(0);
-    const partial = await validateLegalGuidance({ chargeClassifications: [correct] },
-      { ...ca, charges: [...ca.charges, 'ca-pen-490-4-a-1'] }, options);
-    expect(partial.validatedData.penaltiesTotal).toBe(2);
-    expect(partial.confidenceScore).toBeLessThan(1);
-    const bad = await validateLegalGuidance({ chargeClassifications: [correct], warnings: ['Up to 999 years in prison.'] }, ca, options);
-    expect(bad.isValid).toBe(false);
-    expect(bad.confidenceScore).toBe(0);
-  });
-});
-
-it('does not use a default arrest clock for a released person, or borrow federal timing', () => {
-  for (const jurisdiction of ['New York', 'NY', 'WA', 'federal', 'unknown']) {
-    const result = generateEnhancedGuidance({ jurisdiction, charges: [], caseStage: 'arrest', custodyStatus: 'released' });
-    expect(result.deadlines.length).toBeGreaterThan(0);
-    expect(JSON.stringify(result)).not.toMatch(/daysFromNow|within \d+ (hours|days)|taken into custody and booked/i);
-  }
-});
-
 describe('confirmed facts survive normalization and validation', () => {
   it('treats missing and normalized empty codes alike without accepting an invented code', async () => {
     const charges = ['al-vehicular-homicide'];
@@ -168,4 +127,45 @@ describe('confirmed facts survive normalization and validation', () => {
     expect(explanation).toMatchObject({ untranslated: true, translationDraft: false });
     expect(explanation?.plainSummary).toBe(explanation?.jurisdictionDetail?.keyRule);
   });
+});
+
+describe('local checks measure source matches', () => {
+  it('requires exact ID, state, title, classification, citation and approved text', async () => {
+    expect(correct.maxPenalty).toBeTruthy();
+    const exact = await validateLegalGuidance({ chargeClassifications: [correct] }, ca, options);
+    expect(exact.validatedData.penaltiesVerified).toBe(1);
+    for (const change of [{ id: undefined }, { title: 'Other' }, { name: 'Other' }, { code: 'Other' },
+      { classification: 'other' }, { verifiedCitation: 'Other' }, { maxPenalty: '' },
+      { maxPenalty: correct.maxPenalty.slice(0, 10) }, { maxPenalty: 'Up to 999 years in prison.' }]) {
+      const result = await validateLegalGuidance({ chargeClassifications: [{ ...correct, ...change }] }, ca, options);
+      expect(result.validatedData.penaltiesVerified).toBe(0);
+      expect(result.isValid).toBe(false);
+      expect(result.confidenceScore).toBe(0);
+    }
+    for (const context of [{ ...ca, jurisdiction: 'TX' }, { ...ca, charges: ['ca-hsc-11377'] }]) {
+      const result = await validateLegalGuidance({ chargeClassifications: [correct] }, context, options);
+      expect(result.validatedData.chargesVerified).toBe(0);
+      expect(result.validatedData.penaltiesVerified).toBe(0);
+    }
+  });
+
+  it('cannot count an omitted penalty, empty input or unrelated narrative as a pass', async () => {
+    const empty = await validateLegalGuidance({}, { jurisdiction: 'AZ', charges: [] }, options);
+    expect(empty.confidenceScore).toBe(0);
+    const partial = await validateLegalGuidance({ chargeClassifications: [correct] },
+      { ...ca, charges: [...ca.charges, 'ca-pen-490-4-a-1'] }, options);
+    expect(partial.validatedData.penaltiesTotal).toBe(2);
+    expect(partial.confidenceScore).toBeLessThan(1);
+    const bad = await validateLegalGuidance({ chargeClassifications: [correct], warnings: ['Up to 999 years in prison.'] }, ca, options);
+    expect(bad.isValid).toBe(false);
+    expect(bad.confidenceScore).toBe(0);
+  });
+});
+
+it('does not use a default arrest clock for a released person, or borrow federal timing', () => {
+  for (const jurisdiction of ['New York', 'NY', 'WA', 'federal', 'unknown']) {
+    const result = generateEnhancedGuidance({ jurisdiction, charges: [], caseStage: 'arrest', custodyStatus: 'released' });
+    expect(result.deadlines.length).toBeGreaterThan(0);
+    expect(JSON.stringify(result)).not.toMatch(/daysFromNow|within \d+ (hours|days)|taken into custody and booked/i);
+  }
 });
