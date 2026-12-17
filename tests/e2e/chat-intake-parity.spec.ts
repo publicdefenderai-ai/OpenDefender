@@ -86,9 +86,10 @@ for (const mode of ['ai', 'rules']) for (const known of [true, false]) {
     }
     expect(wrongEndpoint).toBe(0);
     expect(payloads).toHaveLength(2);
+    if (!known) expect(payloads[0]).toMatchObject({ priorConvictions: null });
     expect(payloads[1]).toEqual(payloads[0]);
     expect(payloads[1]).toMatchObject({ guidanceMode: mode, consentGiven: true, jurisdiction: known ? 'NY' : 'PR', chargesUnknown: !known, charges: known ? [chargeId] : [], hasAttorney: false,
-      ...(known ? { schoolZoneStatus: 'yes', supervisionStatus: 'probation', priorConvictions: true, citizenshipStatus: 'non_citizen', hasMinorChildren: true, hasProfessionalLicense: true, hasHousingAssistance: true, selectedConcerns: ['housing', 'immigration'], civilUrgency: { housing: 'active', immigration: 'emergency' } } : { priorConvictions: null, selectedConcerns: [], civilUrgency: {}, schoolZoneStatus: '' }),
+      ...(known ? { schoolZoneStatus: 'yes', supervisionStatus: 'probation', priorConvictions: true, citizenshipStatus: 'non_citizen', hasMinorChildren: true, hasProfessionalLicense: true, hasHousingAssistance: true, selectedConcerns: ['housing', 'immigration'], civilUrgency: { housing: 'active', immigration: 'emergency' } } : { selectedConcerns: [], civilUrgency: {}, schoolZoneStatus: '' }),
     });
   });
 }
