@@ -1,4 +1,6 @@
-import { createPrivateSessionStore } from '../server/utils/private-session-store';
+import type { Pool } from 'pg';
+import { SessionClear } from '../server/utils/session-clear';
+import { browserSession, createPrivateSessionStore } from '../server/utils/private-session-store';
 import express from 'express';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -82,3 +84,129 @@ describe('private data lifecycle', () => {
   expect(write).toHaveBeenCalledTimes(1);
   expect(write.mock.calls[0][0]).toMatch(/^POST \/api\/mitigation\/:sessionId 200 in \d+ms$/);
  });
+
+describe('multi-server public deletion safeguards', () => {
+  afterEach(() => { vi.useRealTimers(); vi.unstubAllEnvs(); });
+
+  it('restores only the verified identity on a new instance, without extending its lifetime', async () => {
+    vi.useFakeTimers({ toFake: ['Date'] });
+    function worker(secret: string) {
+      const app = express();
+      app.use(browserSession(secret, false));
+      app.get('/', (req, res) => {
+        const values = req.session as typeof req.session & { marker?: string };
+        const prior = values.marker;
+        values.marker = 'local';
+        res.json({ id: req.sessionID, prior, ...(req.query.age ? { age: req.session.cookie.originalMaxAge } : {}) });
+      });
+      return app;
+    }
+    const a = worker('shared');
+    const b = worker('shared');
+    const first = await request(a).get('/');
+    const cookie = first.headers['set-cookie'][0].split(';')[0];
+    const id = first.body.id;
+    expect(id).toMatch(/^od1-/);
+    expect((await request(worker('different')).get('/').set('Cookie', cookie)).body.id).not.toBe(id);
+    const issued = Date.now();
+    vi.setSystemTime(issued - 1000);
+    expect((await request(worker('shared')).get('/?age=1').set('Cookie', cookie)).body)
+      .toEqual({ id, age: PRIVATE_RECORD_TTL_MS });
+    vi.setSystemTime(issued - 60_001);
+    expect((await request(worker('shared')).get('/').set('Cookie', cookie)).body.id).not.toBe(id);
+    vi.setSystemTime(issued + PRIVATE_RECORD_TTL_MS - 1000);
+    expect((await request(b).get('/').set('Cookie', cookie)).body).toEqual({ id });
+    vi.setSystemTime(Date.now() + 1001);
+    for (const app of [a,b,worker('shared')]) {
+      expect((await request(app).get('/').set('Cookie', cookie)).body.id).not.toBe(id);
+    }
+  });
+
+  it('does not silently switch off coordination for production without a database', () => {
+    vi.stubEnv('NODE_ENV', 'production');
+    vi.stubEnv('DATABASE_URL', '');
+    vi.stubEnv('RELEASE_CHECK', 'true');
+    expect(SessionClear.required()).toBe(true);
+  });
+
+  it('retires local tickets ten seconds before DB expiry despite a stalled heartbeat', async () => {
+    vi.useFakeTimers({ toFake: ['performance','setInterval','clearInterval','setTimeout','clearTimeout','Date'] });
+    let release!: (value: { rowCount: number }) => void;
+    const stalled = new Promise(resolve => { release = resolve; });
+    const query = vi.fn(() => stalled).mockResolvedValueOnce({ rowCount: 1 });
+    const service = new SessionClear({ query } as unknown as Pool, 'test');
+    const purge = vi.fn(async () => {});
+    const start = performance.now();
+    const worker = await service['lease']();
+    expect(service['deadline']).toBe(start + 80_000);
+    expect(query).toHaveBeenCalledWith(expect.objectContaining({values:[worker,90_000],query_timeout:4000}));
+    service['local'].set('old', { worker, expires: Date.now() + 180_000, purge });
+    await vi.advanceTimersByTimeAsync(30_000);
+    expect(service.usable('old')).toBe(true);
+    expect(purge).not.toHaveBeenCalled();
+    await vi.advanceTimersByTimeAsync(50_001);
+    expect(purge).toHaveBeenCalledWith('unavailable');
+    expect(service.usable('old')).toBe(false);
+    expect(service['local'].size).toBe(0);
+    expect(service['worker']).toBeUndefined();
+    expect(service['heartbeat']).toBeUndefined();
+    query.mockResolvedValueOnce({rowCount:1});
+    const successor = await service['lease']();
+    expect(successor).not.toBe(worker);
+    release({ rowCount: 1 });
+    await vi.advanceTimersByTimeAsync(1);
+    expect(service['worker']).toBe(successor);
+    await service.close();
+  });
+
+  it('bounds even the first heartbeat and ignores its late reply', async () => {
+    vi.useFakeTimers();
+    let release!: (value: { rowCount: number }) => void;
+    const stalled = new Promise(resolve => { release = resolve; });
+    const query = vi.fn(async () => ({rowCount:1})).mockImplementationOnce(() => stalled as Promise<{rowCount:number}>);
+    const service = new SessionClear({ query } as unknown as Pool, 'test');
+    clearInterval(service['timer']);
+    const failed = expect(service['lease']()).rejects.toThrow('Worker heartbeat timeout');
+    await vi.advanceTimersByTimeAsync(4001);
+    await failed;
+    const replacement = await service['lease']();
+    release({rowCount:1});
+    await vi.advanceTimersByTimeAsync(1);
+    expect(service['worker']).toBe(replacement);
+    await service.close();
+  });
+
+  it('rejects a positive reply when a stalled worker resumes past the local deadline before polling', async () => {
+    let release!: (value: unknown) => void;
+    const pending = new Promise(resolve => { release = resolve; });
+    const service = new SessionClear({ query: () => pending } as unknown as Pool, 'test');
+    clearInterval(service['timer']);
+    const purge = vi.fn(async () => {});
+    service['worker'] = 'stalled';
+    service['deadline'] = performance.now() + 90_000;
+    service['local'].set('old', { worker: 'stalled', expires: Date.now() + 180_000, purge });
+    const check = service.active('old');
+    service['deadline'] = performance.now() - 1;
+    release({ rowCount: 1, rows: [{ revoked: false }] });
+    expect(await check).toBe(false);
+    expect(purge).toHaveBeenCalledWith('unavailable');
+    await service.close();
+  });
+
+  it('times out a stalled connection without starting a late deletion', async () => {
+    vi.useFakeTimers();
+    let connect!: (client: unknown) => void;
+    const waiting = new Promise(resolve => { connect = resolve; });
+    const service = new SessionClear({ connect: () => waiting } as unknown as Pool, 'test');
+    service.close();
+    const clearing = service.clear('owner');
+    await vi.advanceTimersByTimeAsync(3501);
+    expect(await clearing).toBe(false);
+    const queries: string[] = [];
+    const release = vi.fn();
+    connect({ query: async (sql: string) => { queries.push(sql); }, release });
+    await vi.advanceTimersByTimeAsync(1);
+    expect(release).toHaveBeenCalled();
+    expect(queries.join(' ')).not.toContain('UPDATE');
+  });
+});

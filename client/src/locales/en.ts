@@ -653,7 +653,7 @@ export default {
           "juryInstructions": { "title": "Jury-instruction references", "summary": "Selected instruction-series names, numbers, and public document paths associated with charge records.", "freshness": "Coverage is maintained selectively and should be checked against the issuing court.", "limitation": "Some series are paywalled and not all charges or jurisdictions have an instruction reference.", "evidence": "The overlay contains selected instruction references; a citation number is not proof that the current instruction has that wording." },
           "validation": { "title": "External validation services", "summary": "Optional provider lookups support citation, case-law, statute, and municipal-ordinance checks.", "freshness": "Provider availability and responses can change at request time.", "limitation": "Conditional validation is not guaranteed legal accuracy. Provider coverage, authentication, rate limits, and query quality affect results.", "evidence": "The documented services include CourtListener, OpenLaws, and LOCUS-v1. LOCUS is supplementary for local ordinances only." },
           "statistics": { "title": "Statistics cited in content", "summary": "Public statistical references used in educational and support content, separate from the legal-rule datasets.", "freshness": "Statistics can age even when the publication remains available; the cited edition matters.", "limitation": "BJS analytics and live crime-statistics APIs are not active product data sources. Historical statistics do not predict an individual case.", "evidence": "Named references include the U.S. Sentencing Commission FY 2024 Sourcebook and BJS studies on felony defendants and pretrial detention; check the cited publication for scope and date." },
-          "ai": { "title": "AI guidance provider", "summary": "Disclosure of the external provider used for case guidance, summaries, and document assistance.", "freshness": "Provider and model details can change; review the current product disclosure.", "limitation": "AI output may be incomplete, estimated, mistranslated, or wrong. It is not a lawyer, legal advice, or a substitute for the cited source.", "evidence": "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before processing, OpenDefender attempts to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers, but redaction may miss details. API prompts are not used to train models; Anthropic may retain API data for up to 30 days under standard terms. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged." }
+          "ai": { "title": "AI guidance provider", "summary": "Disclosure of the external provider used for case guidance, summaries, and document assistance.", "freshness": "Provider and model details can change; review the current product disclosure.", "limitation": "AI output may be incomplete, estimated, mistranslated, or wrong. It is not a lawyer, legal advice, or a substitute for the cited source.", "evidence": "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before AI processing, OpenDefender tries to remove common identifiers such as phone numbers, email addresses and Social Security numbers. Names, case numbers and other identifying details may remain. API prompts are not used to train models; Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged." }
         }
       }
     },
@@ -2567,7 +2567,7 @@ export default {
         "cardARecommended": "Recommended",
         "cardABody": "Analyzes your specific charges, state, and case stage to build a tailored roadmap.",
         "cardATime": "Takes about 30–60 seconds.",
-        "cardADisclosure": "Your inputs are processed by Anthropic's AI service and may be retained up to 30 days for safety and operational purposes. No attorney-client relationship is formed.",
+        "cardADisclosure": "Your inputs are processed by Anthropic's AI service and are generally deleted within 30 days, with safety and legal exceptions. No attorney-client relationship is formed.",
         "cardAButton": "Continue with AI Guidance →",
         "cardBTitle": "Immediate Guidance",
         "cardBBody": "Curated guidance for your state and charge type — drawn from our legal research database. No AI.",
@@ -2814,7 +2814,7 @@ export default {
         "criminalWarning": "Nothing you type here is private or confidential. There is no attorney-client protection.",
         "notPrivate": "This tool does not need to know what happened to help you. We can explain your rights, what comes next, who to call, and what to expect — without any details about your case.",
         "recommendation": "The safer choice for most people: skip this box. The guidance you get will still be specific to your charges, case stage, and state.",
-        "governmentWarning": "If you do share details: your messages are processed by Anthropic's AI and may be stored for up to 30 days. If a court or government agency requests them, they can be disclosed.",
+        "governmentWarning": "If you do share details: your messages are processed by Anthropic's AI and are generally deleted within 30 days, with safety and legal exceptions. If a court or government agency requests them, they can be disclosed.",
         "continueAnyway": "I understand — add details anyway",
         "skipAndGetGuidance": "Get guidance without sharing details",
         "findLawyer": "Help Me Find a Lawyer"
@@ -2822,7 +2822,7 @@ export default {
       "clearSession": {
         "button": "Clear My Session",
         "confirm": "Clear case data?",
-        "description": "This will immediately delete any completed case guidance record from our servers. This cannot be undone.",
+        "description": "This requests deletion of case guidance for this browser session. Wait for confirmation.",
         "cancel": "Cancel",
         "cleared": "Session cleared successfully"
       }
@@ -3101,14 +3101,16 @@ export default {
     },
     "clearSession": {
       "title": "Clear Session Data",
-      "message": "This clears all case guidance for this browser session from OpenDefender memory. It resets chat and saved answers in open tabs, stops pending guidance and requests cancellation of document batches. Provider and operational retention described in the Privacy Policy is unchanged.",
+      "message": "This requests deletion of case guidance for this browser session. It resets chat and saved answers in open tabs, stops pending guidance and requests cancellation of document batches. Provider and operational retention follow the Privacy Policy.",
       "confirm": "Clear Session",
       "clearing": "Clearing…",
       "cancel": "Cancel",
+      "localTitle": "Local answers cleared",
+      "localMessage": "No active server records were found for this browser session.",
       "successTitle": "Session Cleared",
       "successMessage": "Case guidance for this browser session has been cleared.",
       "errorTitle": "Error",
-      "errorMessage": "This tab cleared its recovery answers. Server deletion could not be confirmed. Please try again when connected."
+      "errorMessage": "Saved answers were cleared from this tab. Server deletion could not be confirmed. Please try again."
     },
     "sessionExpired": {
       "answersCleared": "This session ended. Saved answers were cleared from this tab.",
@@ -5264,7 +5266,6 @@ export default {
       "title": "Development Roadmap",
       "subtitle": "Our Vision for the Future",
       "description": "Track our progress as we build the most comprehensive free legal assistance platform. This roadmap is transparent, data-driven, and focused on expanding access to justice.",
-      "openSourceNote": "This project is open-source (MIT License for code, CC0 for documentation) and built in public. We're committed to transparency in development and decision-making.",
       "progressTitle": "Development Progress"
     },
     "mission": {
@@ -5479,7 +5480,7 @@ export default {
     "hero": {
       "title": "Mission Statement",
       "subtitle1": "Public defense in America is underfunded and overstretched. Public defenders and their allies are asked to do the impossible with almost nothing. The gap between what people need and what the system provides is structural, and has gone unaddressed for too long. If you can afford a private attorney or advisors, you already know how the system works differently for you. If, like most people, you can't, you've been left to figure it out on your own. OpenDefender was built to change that.",
-      "subtitle2": "OpenDefender is a public good dedicated to providing timely, useful, and accessible assistance to individuals facing the US criminal justice or immigration enforcement systems on their own. The site is fully open source, ensuring it remains free and accessible for all who need it."
+      "subtitle2": "OpenDefender is a public good dedicated to providing timely, useful, and accessible assistance to individuals facing the US criminal justice or immigration enforcement systems on their own. The site is free to use. Our code is open source under the MIT License."
     },
     "publicGood": {
       "text": "Free to use · No account required · No paywall · No data sold, ever"
@@ -5534,12 +5535,12 @@ export default {
         "description": "Public guidance does not require a name, email address, or phone number. We use an essential six-hour session cookie for security and record ownership. Case records are held in temporary server memory and expire after about six hours, or sooner on service restart."
       },
       "anonymizedData": {
-        "title": "Anonymized Data Only",
-        "description": "We may collect anonymized, aggregated data for the following purposes:",
+        "title": "Aggregate usage information",
+        "description": "You can use public guidance without creating an account. We may use aggregate usage information to improve the service in the following ways.",
         "usage": {
           "metrics": "Understanding how our platform is used to improve user experience",
           "improvements": "Identifying features and resources that are most helpful",
-          "integrations": "Providing anonymized insights to third parties who wish to integrate our services into their platforms"
+          "integrations": "Sharing aggregate usage information with organizations that want to integrate our services"
         }
       },
       "noSharing": {
@@ -5556,11 +5557,11 @@ export default {
       },
       "piiRedaction": {
         "title": "Additional safeguard: automated redaction before AI processing",
-        "description": "Before AI processing, we attempt to redact common identifiers such as phone numbers, email addresses, and Social Security numbers. Automated redaction may miss sensitive details, so it is a safeguard, not a guarantee. AI inputs are processed by Anthropic."
+        "description": "Before sending information to Anthropic for AI processing, we try to remove common identifiers such as phone numbers, email addresses and Social Security numbers. Names, case numbers and other identifying details may remain."
       },
       "autoDelete": {
         "title": "Short-lived case records",
-        "description": "Case, feedback and associated consent records expire from OpenDefender server memory after about six hours. A service restart can clear them sooner. Infrastructure logs and AI-provider records have separate retention practices."
+        "description": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules."
       },
       "serverRestart": {
         "title": "Forms and tools that work in your browser",
@@ -5644,11 +5645,11 @@ export default {
       "title": "Technical Details",
       "sessions": {
         "title": "Session Data and Cookies",
-        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels."
+        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels. If Case Guidance is interrupted, this tab may temporarily save your answers for recovery. They expire after six hours. In a suspended tab, saved answers may remain beyond six hours until the tab resumes."
       },
       "logs": {
         "title": "Server Logs",
-        "description": "Our web servers may temporarily collect standard technical information such as IP addresses, browser type, and access times for security and troubleshooting purposes. These logs are retained for a limited time and are not used to identify individual users."
+        "description": "OpenDefender and its hosting provider may process IP addresses, session identifiers, browser type and access times for security and troubleshooting. Technical logs have separate retention periods from case records."
       },
       "external": {
         "title": "External Data Sources",
@@ -6002,8 +6003,8 @@ export default {
     "custodyQuestion": "Are you currently in custody or have you been released?",
     "attorneyQuestion": "Do you have an attorney or public defender?",
     "descriptionPrompt": "Thanks for that information. Now, briefly describe what happened - this helps me give you more relevant guidance.\n\n(Your information is analyzed by AI. We attempt to redact common identifiers, but redaction may miss details. Avoid unnecessary sensitive information. Temporary records and Anthropic retention are described in the Privacy Policy.)",
-    "descriptionPromptWithWarning": "Thanks for that. Let me put together some information for you based on your situation.\n\n**Important:** This is general legal information, not legal advice. No attorney-client relationship is formed. Messages in this chat are processed by Anthropic and may be retained for up to 30 days. This chat is not protected by attorney-client privilege.",
-    "privilegeWarning": "Thanks for that. Let me put together some information for you based on your situation.\n\n**Important:** This is general legal information, not legal advice. No attorney-client relationship is formed. Messages in this chat are processed by Anthropic and may be retained for up to 30 days. This chat is not protected by attorney-client privilege.",
+    "descriptionPromptWithWarning": "Thanks for that. Let me put together some information for you based on your situation.\n\n**Important:** This is general legal information, not legal advice. No attorney-client relationship is formed. Messages in this chat are processed by Anthropic and are generally deleted within 30 days, with safety and legal exceptions. This chat is not protected by attorney-client privilege.",
+    "privilegeWarning": "Thanks for that. Let me put together some information for you based on your situation.\n\n**Important:** This is general legal information, not legal advice. No attorney-client relationship is formed. Messages in this chat are processed by Anthropic and are generally deleted within 30 days, with safety and legal exceptions. This chat is not protected by attorney-client privilege.",
     "privilegeAcknowledged": "Understood. Go ahead — take your time.",
     "concernsQuestion": "What are you most worried about? Select all that apply:",
     "generating": "Thank you. I'm now reviewing your situation and preparing your personalized guidance. This may take a moment...",
@@ -8694,23 +8695,24 @@ export default {
       "p1": "Features identified as AI-assisted use Anthropic's Claude Sonnet 4.6. They include Case Roadmap and chat guidance, mitigation narrative polishing, document summaries, and attorney document generation and summarization.",
       "p2": "The Case Roadmap includes a rules-based mode and can use that mode if AI is unavailable. In rules-based mode, no Roadmap input is sent to Anthropic. Most other AI-assisted features return an error if Anthropic is unavailable rather than silently substituting non-AI output.",
       "p3": "Static rights, support, screening, and resource pages do not generate their text with AI at request time. Their content draws from public legal sources and curated or sometimes synthesized datasets, and may still be incomplete, estimated, outdated, mistranslated, or wrong.",
-      "p4": "Case and feedback records are held in server memory rather than a permanent case database and generally expire within 6 hours or on service restart. Some consent, audit, security, and operational metadata may remain in memory until restart or in provider logs under provider retention practices.",
+      "p4": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules.",
       "p5": "AI-generated text is not a substitute for advice from a licensed attorney and is not tailored to every fact. AI can omit information, make mistakes, or produce outdated citations. Verify important details, deadlines, and citations with an attorney and current official sources.",
-      "p6_pre": "Before AI processing, we attempt to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers. Automated redaction may miss sensitive details, so avoid submitting unnecessary personal information. See our",
+      "p6_pre": "We try to remove common identifiers before AI processing. Names, case numbers and other identifying details may remain. Avoid sharing unnecessary personal information. See our",
       "p6_post": "for the full details on data handling."
     },
     "screeningTools": {
       "title": "Screening and Eligibility Tools",
-      "p1": "The Record Clearance Eligibility Screener is a decision tree — it uses no AI and makes no server calls. It runs entirely in your browser. No data is transmitted or stored.",
-      "p2": "The Collateral Consequences Screener is a yes/no questionnaire that flags life-area risks (housing, employment, immigration, custody, and more) based on your answers. It uses no AI and makes no server calls. Everything runs in your browser — no data leaves your device.",
-      "p3": "The Public Defender Intake Checklist is an electronic intake form for attorneys and advocates. It runs entirely in your browser, makes no server calls, and generates a downloadable .docx file locally on your device. No data is transmitted or stored on our servers.",
-      "p4": "The Mitigation Memo Builder's core form and local .docx export run in your browser. Its optional AI Polish feature sends populated fields through our server to Anthropic's Claude. OpenDefender does not write that request to a persistent memo database, but standard operational processing applies and Anthropic may retain API data for up to 30 days under its standard terms.",
+      "p1": "The Record Clearance Eligibility Screener uses a decision tree to process your answers in your browser without AI.",
+      "p2": "The Collateral Consequences Screener also processes your answers in your browser without AI. It flags possible effects on housing, employment, immigration, custody and other areas of life.",
+      "p3": "The Public Defender Intake Checklist lets attorneys and advocates enter answers and create a .docx file in their browser. Downloads remain on the device.",
+      "browserRequests": "These three tools do not send your answers to our servers. Your browser still makes ordinary requests to load the pages.",
+      "p4": "The Mitigation Memo Builder's core form and local .docx export run in your browser. Its optional AI Polish feature sends populated fields through our server to Anthropic's Claude. OpenDefender does not write that request to a persistent memo database, but standard operational processing applies and Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions.",
       "p5": "The Rap Sheet Error Identification Guide and FCRA rights information are informational only. They describe general processes and rights. Verify all dispute procedures and deadlines directly with the relevant agency — the FBI, your state criminal repository, or the background check company."
     },
     "publicApi": {
       "title": "Public API",
       "intro": "OpenDefender offers a free, read-only public API at /api/v1/ that lets third-party developers and legal aid organizations embed our legal reference data — charges, statutes, diversion programs, and glossary terms — into their own tools and websites.",
-      "item1": "All API endpoints are read-only — no user data is submitted or collected through the API",
+      "item1": "The public API provides read-only access to reference data. Requests can include search terms and technical information such as IP addresses.",
       "item2": "AI-powered guidance is not available through the public API — it requires direct use of the site",
       "item3": "Data returned through the API is general legal reference information — it is not legal advice and does not establish an attorney-client relationship",
       "item4": "Third parties who embed our data or widgets are responsible for including appropriate disclaimers in their own applications",
@@ -8726,8 +8728,8 @@ export default {
     },
     "aboutProject": {
       "title": "About This Project",
-      "p1": "OpenDefender is a free, open source resource for people navigating the U.S. criminal justice and immigration systems, and for the practical life disruptions those systems create. It provides general rights information, early advocacy guidance, and practical support resources covering housing, employment, finances, family, mental health, immigration, and record clearing. It is not a legal service and does not provide legal advice.",
-      "p2": "You're welcome to use it, share it, change it, or build on it however you'd like."
+      "p1": "OpenDefender is a free resource for people navigating the U.S. criminal justice and immigration systems, and for the practical life disruptions those systems create. It provides general rights information, early advocacy guidance, and practical support resources covering housing, employment, finances, family, mental health, immigration, and record clearing. It is not a legal service and does not provide legal advice.",
+      "p2": "You can share, adapt and build on these resources under the terms described in the licensing section below."
     },
     "noGuarantees": {
       "title": "No Guarantees",
@@ -8771,7 +8773,8 @@ export default {
       "openlaws": "Live statute text across 50 states, D.C., Puerto Rico, and Federal law.",
       "govinfo": "Federal criminal statutes (Title 18 U.S.C.) from the U.S. Government Publishing Office.",
       "courtlistener": "Federal and state case law and court documents from the Free Law Project.",
-      "locusDesc": "Municipal and county ordinance text used for local-ordinance charges (loitering, trespass, disorderly conduct, and similar offenses commonly prosecuted under city or county code). Citation: Peskoff, Barrow, Vu & Davenport et al. (2026),",
+      "locusDesc": "Municipal and county ordinance text used for local-ordinance charges (loitering, trespass, disorderly conduct, and similar offenses commonly prosecuted under city or county code). Citation:",
+      "locusDataset": "Dataset",
       "locusLicensed": "Licensed under",
       "bjs": "National crime statistics used for outcome data.",
       "legiscan": "Bill tracking for monitoring statute changes.",
@@ -8787,16 +8790,17 @@ export default {
       "title": "Open Source Licensing",
       "intro": "OpenDefender uses a dual-license structure to maximize both code reuse and access to justice:",
       "codeLicenseLabel": "Code (MIT License):",
-      "codeLicenseBody": "All source code is open source under the MIT License, allowing free use, modification, and distribution with attribution.",
+      "codeLicenseBody": "You can use, change and share OpenDefender’s own code. Include the copyright and permission notices in all copies or substantial portions of the software.",
       "contentLicenseLabel": "Content (CC0 Public Domain):",
-      "contentLicenseBody": "All non-code content — informational resources, practical guides, and templates — is released to the public domain under CC0, meaning anyone can use it without restrictions or attribution requirements.",
+      "contentLicenseBody": "Under CC0, we dedicate to the public domain all rights in non-code content that we have the authority to release. Third-party rights and license terms still apply, including to material we quote, translate or adapt. LOCUS-v1 ordinance data is licensed under CC BY-NC 4.0 for noncommercial use with attribution. See the credits in",
+      "creditEnd": ".",
       "githubPre": "The public repository is available",
       "githubLink": "on GitHub",
       "githubPost": "."
     },
     "trademark": {
       "title": "Trademark Notice",
-      "body": "The CC0 public domain dedication does not apply to the \"OpenDefender\" name or logo. Those are trademarks and are not included. You are free to use, adapt, and share the content and code, but please don't use the OpenDefender name or logo in a way that suggests your project is officially part of or affiliated with this one."
+      "body": "CC0 excludes the OpenDefender name and logo. Please avoid using these marks in a way that suggests official affiliation or endorsement."
     },
     "noEndorsement": {
       "title": "No Endorsement",

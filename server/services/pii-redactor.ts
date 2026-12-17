@@ -1,8 +1,8 @@
 /**
  * PII (Personally Identifiable Information) Redaction Service
  * 
- * Enhanced with NLP-based name detection using compromise.js for ML-powered
- * entity recognition. All processing happens locally - no data sent externally.
+ * Name detection uses local, rule-based processing with compromise.js.
+ * The AI provider may receive redacted text, which can still contain identifiers.
  * 
  * Scrubs sensitive information from user input before sending to Claude AI.
  * Uses category-aware placeholders to preserve narrative context while removing identifiers.

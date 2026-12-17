@@ -1,3 +1,4 @@
+import {replayOriginals} from '../new-york-readiness/property-court.mjs';
 import {checkRailroadCourt} from './railroad-court.mjs';
 import {railroadChronology} from './railroad.mjs';
 /** Bounded research-only instruction candidates; no runtime/authority writes. */
@@ -24,6 +25,7 @@ const specs=[
  '§140.10(g)涉及铁路或快速轨道交通的路权用地或车场，须被指定并显著标示为禁止进入的铁路区域，同时存在明知而非法进入或逗留。仅仅靠近轨道不能证明符合该地点及标示要求。候选文本保留没有许可或授权的法定要求。']
 ];
 export function build(){
+ replayOriginals('new-york-property-remaining-instructions');
  const sources=JSON.parse(fs.readFileSync(new URL('../new-york-first-pass/candidate-sources.json',here),'utf8'));const docs=instructions();
  const get=key=>{const s=sources.find(x=>x.sourceKey===key);if(!s||hash(s.text)!==s.contentSha256)throw Error('Source mismatch');return s;};
  const records=specs.map(([id,section,subdivision,start,end,deps,en,es,zh])=>{

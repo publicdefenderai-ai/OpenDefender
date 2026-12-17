@@ -1,3 +1,4 @@
+import {replayOriginals} from '../new-york-readiness/property-court.mjs';
 /** Offline instruction qualification candidate; no runtime or authority writes. */
 import {checkEnclosureCourt} from './enclosure-court.mjs';
 import fs from 'node:fs';
@@ -28,6 +29,7 @@ const specs=[
  '§140.10(a)要求行为人知道自己未经许可或授权而进入或逗留，且建筑物或土地须设有旨在排除侵入者的围栏或围闭设施。一般性警告不能代替这一条件。陪审团指示还说明：受保护令约束、并知道该令要求其远离某建筑物的人，即使获邀进入，仍属非法进入；这并不意味着任何保护令都禁止进入。§140.10其他分支有各自的条件。']
 ];
 export function build(){
+ replayOriginals('new-york-mischief-trespass-instructions');
  const originals=JSON.parse(fs.readFileSync(new URL('../new-york-first-pass/candidate-sources.json',here),'utf8'));
  const mental=JSON.parse(fs.readFileSync(new URL('../new-york-trespass-order/candidate-sources.json',here),'utf8')).find(s=>s.sourceKey==='ny:PEN:15.05');
  if(hash(mental.text)!==mental.contentSha256)throw Error('Mental-state source mismatch');

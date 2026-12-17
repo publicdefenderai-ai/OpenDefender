@@ -1263,7 +1263,7 @@ function PolishPanel({ form }: { form: FormState }) {
       {/* Info banner */}
       <div className="px-4 py-2.5 bg-[var(--editorial-signal-soft)] border-b border-[var(--editorial-signal)]/20">
         <p className="text-[11px] text-foreground leading-relaxed">
-          <span className="font-semibold">Field-locked:</span> Claude will only use information you entered; empty fields are skipped and nothing is inferred. Output is unlabeled prose; your structured summary above remains unchanged. Anthropic may retain API data for up to 30 days under its standard terms.
+          <span className="font-semibold">Field-locked:</span> Claude will only use information you entered; empty fields are skipped and nothing is inferred. Output is unlabeled prose; your structured summary above remains unchanged. Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions.
           <span className="block mt-1">AI drafts used today on this browser: {polishDailyCount} of {POLISH_DAILY_LIMIT}.</span>
         </p>
       </div>

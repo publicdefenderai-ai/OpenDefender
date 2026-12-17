@@ -36,7 +36,7 @@ it('checks signing, changes in meaning, markup and commencement beyond file inte
   d.bill.signatureRowHtml=d.bill.signatureRowHtml.replace('05/07','05/08');
   d.bill.signatureRowSha256=sha(d.bill.signatureRowHtml);
   expect(()=>compareMischief(d,source)).toThrow('action');
-  for(const [a,b,reason] of [['sixtieth','seventieth','effective clause'],['>participates<','>participating<','markup'],['ownership','partnership','differs']]){
+  for(const [a,b,reason] of [['(a) is','(x) is','subdivision start'],['sixtieth','seventieth','effective clause'],['>participates<','>participating<','markup'],['ownership','partnership','differs']]){
     const c=structuredClone(data);
     const bill=c.bill;
     bill.selectedBlockHtml=bill.selectedBlockHtml.replace(a,b);
@@ -68,3 +68,14 @@ it('keeps the five applications in both inventories and records a complete, moni
   expect(bill.billBaselines).toMatchObject([{complete:true,version:'A614',signature:'05/07/2008 signed chap.69'}]);
   expect(bill.dependents.map((d:any)=>d.scope).sort()).toEqual(scopes);
 },30000);
+
+it('rejects new markup on existing conduct with unchanged visible text and recomputed hash',()=>{
+  for(const word of ['damages','abandoned','Recklessly']){
+    const c=structuredClone(data);
+    const html=c.bill.selectedBlockHtml;
+    c.bill.selectedBlockHtml=html.replace(word,'<B><U>'+word+'</U></B>');
+    expect(c.bill.selectedBlockHtml).not.toBe(html);
+    c.bill.selectedBlockSha256=sha(c.bill.selectedBlockHtml);
+    expect(()=>compareMischief(c,source)).toThrow(/markup/);
+  }
+});

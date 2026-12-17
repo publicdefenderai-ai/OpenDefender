@@ -1166,6 +1166,86 @@ describe('public document and letter privacy HTTP boundaries', () => {
   });
 });
 
+describe('coordinated registration races', () => {
+  async function fixture(register: () => Promise<string>) {
+    const { registerRoutes } = await import('../server/routes');
+    const session = (await import('express-session')).default;
+    const app = express();
+    app.use(session({ secret: 'synthetic-race-session', resave: false, saveUninitialized: true }));
+    app.use(express.json());
+    const operations = {
+      register, discard: vi.fn(async (_ticket: string) => {}),
+      usable: vi.fn(() => true), active: vi.fn(async () => true), clear: vi.fn(async () => true), close: async () => {},
+    };
+    const server = await registerRoutes(app, {
+      sessionClear: operations as unknown as import('../server/utils/session-clear').SessionClear,
+    });
+    await new Promise<void>(resolve => server.listen(0, '127.0.0.1', resolve));
+    return { server, operations };
+  }
+
+  it('reports a retryable failure if the lease lapses after a positive DB check', async () => {
+    const { server, operations } = await fixture(async () => 'lease-test');
+    try {
+      operations.active.mockImplementationOnce(async () => {
+        operations.usable.mockReturnValue(false);
+        return true;
+      });
+      const response = await request(server).post('/api/legal-guidance/rules').send(VALID_BODY);
+      expect(operations.active).toHaveBeenCalledWith('lease-test');
+      expect(response.status).toBe(503);
+      expect(response.body).toEqual({ success: false, code: 'SESSION_UNAVAILABLE' });
+      expect(operations.discard).toHaveBeenCalledWith('lease-test');
+    } finally {
+      server.close();
+    }
+  });
+
+  it('discards a local intake even if its registration resolves after a confirmed clear', async () => {
+    let release!: (value: string) => void;
+    const gate = new Promise<string>(resolve => { release = resolve; });
+    const register = vi.fn(() => gate);
+    const { server, operations } = await fixture(register);
+    try {
+      const browser = request.agent(server);
+      await browser.get('/api/privacy-consent');
+      const pending = browser.post('/api/legal-guidance/rules').send(VALID_BODY).then(res => res);
+      await vi.waitFor(() => expect(register).toHaveBeenCalledOnce());
+      await browser.post('/api/session/clear').send({}).expect(200);
+      release('delayed-registration');
+      expect((await pending).status).toBe(409);
+      expect(operations.discard).toHaveBeenCalledWith('delayed-registration');
+      expect(operations.active).not.toHaveBeenCalled();
+    } finally {
+      release('delayed-registration');
+      server.close();
+    }
+  });
+
+  it('retires the ticket when a multipart upload disconnects mid-file', async () => {
+    const { request: httpRequest } = await import('node:http');
+    const register = vi.fn(async () => 'aborted-upload');
+    const { server, operations } = await fixture(register);
+    const { port } = server.address() as import('node:net').AddressInfo;
+    const upload = httpRequest({
+      host: '127.0.0.1', port, path: '/api/document-summary/batch', method: 'POST',
+      headers: { 'Content-Type': 'multipart/form-data; boundary=fixture' },
+    });
+    upload.on('error', () => {});
+    try {
+      upload.write('--fixture\r\nContent-Disposition: form-data; name="documents"; filename="sample.txt"\r\n\r\npartial');
+      await vi.waitFor(() => expect(register).toHaveBeenCalledOnce());
+      expect(operations.discard).not.toHaveBeenCalled();
+      upload.destroy();
+      await vi.waitFor(() => expect(operations.discard).toHaveBeenCalledWith('aborted-upload'));
+      expect(operations.active).not.toHaveBeenCalled();
+    } finally {
+      upload.destroy();
+      server.close();
+    }
+  });
+});
+
 // Use fresh route limiters so the in-flight and multi-browser exercises
 // have their own submission budget, independent of other HTTP fixtures.
 describe('clear-session ownership and guidance races', () => {
@@ -1180,7 +1260,7 @@ describe('clear-session ownership and guidance races', () => {
     await new Promise<void>(resolve => privacyServer.listen(0, '127.0.0.1', resolve));
   });
   afterAll(async () => { if (privacyServer?.listening) await new Promise<void>(resolve => privacyServer.close(() => resolve())); });
-  it('revokes only the caller’s batches when clearing a foreign case returns 403', async () => {
+  it('rejects foreign single-case deletion and limits a browser-wide clear to the caller', async () => {
     const service = await import('../server/services/document-summarizer');
     const owner = request.agent(privacyServer);
     const caller = request.agent(privacyServer);
@@ -1195,7 +1275,7 @@ describe('clear-session ownership and guidance races', () => {
     }
     await caller.delete('/api/session/' + sessionId).expect(403);
     expect(cancel).not.toHaveBeenCalled();
-    await caller.post('/api/session/clear').send({ sessionId }).expect(403);
+    await caller.post('/api/session/clear').send({ sessionId }).expect(200);
     expect(cancel.mock.calls).toEqual([['caller-job']]);
     await caller.get('/api/document-summary/batch/caller-job').expect(404);
     vi.mocked(service.getSummaryBatchStatus).mockResolvedValueOnce({ batchId: 'owner-job' } as any);

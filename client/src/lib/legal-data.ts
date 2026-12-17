@@ -1,5 +1,11 @@
 import { apiRequest } from "./queryClient";
 
+async function confirmedDeletion(response: Response) {
+  const result = await response.json();
+  if (result?.success !== true) throw new Error("Server deletion unconfirmed");
+  return result;
+}
+
 export interface LegalResource {
   id: string;
   title: string;
@@ -223,11 +229,11 @@ export const legalDataApi = {
 
   async deleteLegalGuidance(sessionId: string): Promise<{ success: boolean; message: string }> {
     const response = await apiRequest('DELETE', `/api/session/${encodeURIComponent(sessionId)}`);
-    return response.json();
+    return confirmedDeletion(response);
   },
 
   async clearSession(sessionId?: string): Promise<{ success: boolean; message: string }> {
     const response = await apiRequest('POST', '/api/session/clear', sessionId ? { sessionId } : undefined);
-    return response.json();
+    return confirmedDeletion(response);
   },
 };

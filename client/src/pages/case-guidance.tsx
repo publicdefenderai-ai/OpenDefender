@@ -809,7 +809,15 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     clearLocalAnswers();
     try {
       if (guidanceResult?.sessionId) {
-        await deleteGuidance.mutateAsync(guidanceResult.sessionId);
+        try {
+          await deleteGuidance.mutateAsync(guidanceResult.sessionId);
+        } catch (error) {
+          if ((error as { code?: string })?.code !== 'NO_ACTIVE_RECORDS') throw error;
+          toast({
+            title: t('case.clearSession.localTitle'),
+            description: t('case.clearSession.localMessage'),
+          });
+        }
       }
       setGuidanceResult(null);
       setRetryCaptchaAttempt((attempt) => attempt + 1);
@@ -849,7 +857,15 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       notifyOtherTabsOfClear();
       // Explicit clear covers every case owned by the browser, even if this
       // tab was looking at an old link that no longer belongs to it.
-      await legalDataApi.clearSession();
+      // A browser session can have local answers without ever
+      // submitting an intake. Only an explicit empty result can end it locally.
+      let localOnly = false;
+      try {
+        await legalDataApi.clearSession();
+      } catch (error) {
+        if ((error as { code?: string })?.code !== 'NO_ACTIVE_RECORDS') throw error;
+        localOnly = true;
+      }
       setGuidanceResult(null);
       setShowQAFlow(false);
       setHasExported(false);
@@ -857,8 +873,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       onExit?.();
       // Resetting chat closes this dialog. Leave it open for retry if offline.
       window.dispatchEvent(new Event(publicSessionCleared));
-      // Show success toast
-      toast({
+      toast(localOnly ? {
+        title: t('case.clearSession.localTitle'),
+        description: t('case.clearSession.localMessage'),
+      } : {
         title: t('case.clearSession.successTitle'),
         description: t('case.clearSession.successMessage'),
       });

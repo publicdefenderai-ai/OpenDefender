@@ -781,10 +781,16 @@
         }
       ],
       "instruction": {
+        "courtComparison": {
+          "pageSha256": "209c3e492e90fb26ce4785d628c1fb7c3e670f6061e13eae1cbf93bef9b4f9d8",
+          "pageCount": 3,
+          "elementsPage": 1,
+          "comparison": "full_text_except_whitespace"
+        },
         "sourceKey": "ny:instruction:cji11",
         "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/121/121.11.pdf",
         "contentSha256": "b8051841da8cf1609ec30cb1719afc31229d6c7df2c722843d494098ff65d34c",
-        "rawDocumentRetained": false,
+        "rawDocumentRetained": true,
         "selectedText": "Under our law, a person is guilty of Criminal Obstruction of\nBreathing or Blood Circulation when, with intent to impede the\nnormal breathing or circulation of the blood of another person, he\nor she\nSelect appropriate alternative(s)1:\napplies pressure on the throat or neck of such person [or]\nblocks the nose or mouth of such person.\n"
       },
       "chronology": {
@@ -833,7 +839,7 @@
         "zh": "untranslated_English_research_fallback"
       },
       "remainingRequirements": [
-        "Official API comparison and raw-document acquisition remain outstanding",
+        "Official API comparison and outstanding non-CJI source acquisition remain pending",
         "Applicable later-law and judicial currentness review, special sentencing and consequences",
         "Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification"
       ]
@@ -922,10 +928,16 @@
         }
       ],
       "instruction": {
+        "courtComparison": {
+          "pageSha256": "209c3e492e90fb26ce4785d628c1fb7c3e670f6061e13eae1cbf93bef9b4f9d8",
+          "pageCount": 3,
+          "elementsPage": 1,
+          "comparison": "full_text_except_whitespace"
+        },
         "sourceKey": "ny:instruction:cji11",
         "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/121/121.11.pdf",
         "contentSha256": "b8051841da8cf1609ec30cb1719afc31229d6c7df2c722843d494098ff65d34c",
-        "rawDocumentRetained": false,
+        "rawDocumentRetained": true,
         "selectedText": "Under our law, a person is guilty of Criminal Obstruction of\nBreathing or Blood Circulation when, with intent to impede the\nnormal breathing or circulation of the blood of another person, he\nor she\nSelect appropriate alternative(s)1:\napplies pressure on the throat or neck of such person [or]\nblocks the nose or mouth of such person.\n"
       },
       "chronology": {
@@ -974,7 +986,7 @@
         "zh": "untranslated_English_research_fallback"
       },
       "remainingRequirements": [
-        "Official API comparison and raw-document acquisition remain outstanding",
+        "Official API comparison and outstanding non-CJI source acquisition remain pending",
         "Applicable later-law and judicial currentness review, special sentencing and consequences",
         "Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification"
       ]
@@ -1071,10 +1083,16 @@
         }
       ],
       "instruction": {
+        "courtComparison": {
+          "pageSha256": "ffb766f7a7682721c3de2265ef4b7676b776fc80c04f2a39f5f1abb280a92b5c",
+          "pageCount": 4,
+          "elementsPage": 1,
+          "comparison": "full_text_except_whitespace"
+        },
         "sourceKey": "ny:instruction:cji12",
         "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/121/121.12.pdf",
         "contentSha256": "ac5e7cd110777480b56134f3ae60c639328f386aa03f118e53e4b51ea6d962ae",
-        "rawDocumentRetained": false,
+        "rawDocumentRetained": true,
         "selectedText": "Under our law, a person is guilty of Strangulation in the\nSecond Degree when1\n, with intent to impede the normal breathing\nor circulation of the blood of another person, he or she\nSelect appropriate alternative:\napplies pressure on the throat or neck of such person\nblocks the nose or mouth of such person\nand thereby causes stupor, loss of consciousness for any period\nof time, or any other physical injury or impairment.\n"
       },
       "chronology": {
@@ -1140,7 +1158,7 @@
         "zh": "untranslated_English_research_fallback"
       },
       "remainingRequirements": [
-        "Official API comparison and raw-document acquisition remain outstanding",
+        "Official API comparison and outstanding non-CJI source acquisition remain pending",
         "Applicable later-law and judicial currentness review, special sentencing and consequences",
         "Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification"
       ]
@@ -1237,10 +1255,16 @@
         }
       ],
       "instruction": {
+        "courtComparison": {
+          "pageSha256": "ffb766f7a7682721c3de2265ef4b7676b776fc80c04f2a39f5f1abb280a92b5c",
+          "pageCount": 4,
+          "elementsPage": 1,
+          "comparison": "full_text_except_whitespace"
+        },
         "sourceKey": "ny:instruction:cji12",
         "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/121/121.12.pdf",
         "contentSha256": "ac5e7cd110777480b56134f3ae60c639328f386aa03f118e53e4b51ea6d962ae",
-        "rawDocumentRetained": false,
+        "rawDocumentRetained": true,
         "selectedText": "Under our law, a person is guilty of Strangulation in the\nSecond Degree when1\n, with intent to impede the normal breathing\nor circulation of the blood of another person, he or she\nSelect appropriate alternative:\napplies pressure on the throat or neck of such person\nblocks the nose or mouth of such person\nand thereby causes stupor, loss of consciousness for any period\nof time, or any other physical injury or impairment.\n"
       },
       "chronology": {
@@ -1306,7 +1330,7 @@
         "zh": "untranslated_English_research_fallback"
       },
       "remainingRequirements": [
-        "Official API comparison and raw-document acquisition remain outstanding",
+        "Official API comparison and outstanding non-CJI source acquisition remain pending",
         "Applicable later-law and judicial currentness review, special sentencing and consequences",
         "Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification"
       ]
@@ -1411,10 +1435,16 @@
         }
       ],
       "instruction": {
+        "courtComparison": {
+          "pageSha256": "67d87bb0d472a666566b0b576afe0104007da889b47ec2fedf0ac7bce00acfb4",
+          "pageCount": 4,
+          "elementsPage": 1,
+          "comparison": "full_text_except_whitespace"
+        },
         "sourceKey": "ny:instruction:cji13",
         "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/121/121.13.pdf",
         "contentSha256": "dddf5cd5e3c2f623dd48d0fb850f54adcca06ce95c71adb41798b9a6a8b09624",
-        "rawDocumentRetained": false,
+        "rawDocumentRetained": true,
         "selectedText": "Under our law, a person is guilty of Strangulation in the First\nDegree when1\n, with intent to impede the normal breathing or\ncirculation of the blood of another person, he or she\nSelect appropriate alternative:\napplies pressure on the throat or neck of such person\nblocks the nose or mouth of such person\nand thereby causes serious physical injury to such other person.\n"
       },
       "chronology": {
@@ -1456,14 +1486,14 @@
       },
       "judicial": [],
       "judicialScope": null,
-      "sourceDiscrepancy": "The reader-rendered CJI says \"loss of impairment\" in its serious-injury definition. The candidate uses exact PEN10.00(10) statutory text, \"loss or impairment\"; raw PDF/visual reconciliation of that reader wording remains outstanding.",
+      "sourceDiscrepancy": "Page 2 of the court PDF and its reader text both say \"loss of impairment\". The candidate uses the PEN 10.00(10) statutory wording \"loss or impairment\".",
       "translationDisposition": {
         "en": "research_only",
         "es": "untranslated_English_research_fallback",
         "zh": "untranslated_English_research_fallback"
       },
       "remainingRequirements": [
-        "Official API comparison and raw-document acquisition remain outstanding",
+        "Official API comparison and outstanding non-CJI source acquisition remain pending",
         "Applicable later-law and judicial currentness review, special sentencing and consequences",
         "Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification"
       ]
@@ -1568,10 +1598,16 @@
         }
       ],
       "instruction": {
+        "courtComparison": {
+          "pageSha256": "67d87bb0d472a666566b0b576afe0104007da889b47ec2fedf0ac7bce00acfb4",
+          "pageCount": 4,
+          "elementsPage": 1,
+          "comparison": "full_text_except_whitespace"
+        },
         "sourceKey": "ny:instruction:cji13",
         "sourceUrl": "https://www.nycourts.gov/judges/cji/2-PenalLaw/121/121.13.pdf",
         "contentSha256": "dddf5cd5e3c2f623dd48d0fb850f54adcca06ce95c71adb41798b9a6a8b09624",
-        "rawDocumentRetained": false,
+        "rawDocumentRetained": true,
         "selectedText": "Under our law, a person is guilty of Strangulation in the First\nDegree when1\n, with intent to impede the normal breathing or\ncirculation of the blood of another person, he or she\nSelect appropriate alternative:\napplies pressure on the throat or neck of such person\nblocks the nose or mouth of such person\nand thereby causes serious physical injury to such other person.\n"
       },
       "chronology": {
@@ -1613,14 +1649,14 @@
       },
       "judicial": [],
       "judicialScope": null,
-      "sourceDiscrepancy": "The reader-rendered CJI says \"loss of impairment\" in its serious-injury definition. The candidate uses exact PEN10.00(10) statutory text, \"loss or impairment\"; raw PDF/visual reconciliation of that reader wording remains outstanding.",
+      "sourceDiscrepancy": "Page 2 of the court PDF and its reader text both say \"loss of impairment\". The candidate uses the PEN 10.00(10) statutory wording \"loss or impairment\".",
       "translationDisposition": {
         "en": "research_only",
         "es": "untranslated_English_research_fallback",
         "zh": "untranslated_English_research_fallback"
       },
       "remainingRequirements": [
-        "Official API comparison and raw-document acquisition remain outstanding",
+        "Official API comparison and outstanding non-CJI source acquisition remain pending",
         "Applicable later-law and judicial currentness review, special sentencing and consequences",
         "Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification"
       ]
@@ -1764,7 +1800,7 @@
   ],
   "scope": "Sections121.11,121.12 and121.13 alternatives with121.14 defense; not complete Article121 or publication approval.",
   "remainingRequirements": [
-    "Official API comparison and raw-document acquisition remain outstanding",
+    "Official API comparison and outstanding non-CJI source acquisition remain pending",
     "Applicable later-law and judicial currentness review, special sentencing and consequences",
     "Exact legacy identities/citations, informational copy, language review and runtime selector/saved/print/PDF verification"
   ]

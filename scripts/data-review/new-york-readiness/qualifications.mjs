@@ -1,4 +1,6 @@
 /** Replayed research qualifications attached to the full inventory; never clearance. */
+import {evidenceFiles} from '../new-york-theft-court/review.mjs';
+import {originalFiles} from './property-court.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL,fileURLToPath} from 'node:url';
@@ -6,10 +8,14 @@ import {createHash} from 'node:crypto';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const hash=x=>createHash('sha256').update(x).digest('hex');
 export const qualificationSpecs=[
+ ['new-york-theft-court','candidate-profile.json','records','theft_court_models',evidenceFiles],
  ['new-york-stolen-property-inferences','candidate-profile.json','records','stolen_property_conditional_inferences',['candidate-sources.json','comparison.json','instruction-checks.json']],
  ['new-york-predicate-procedures','candidate-profile.json','records','predicate_procedure_and_conditional_sentence',['candidate-sources.json','reused-sources.json','judicial-excerpts.json','enactment.json','parents.json','pins.json']],
  ['new-york-sanitarian-qualifications','candidate-profile.json','records','sanitarian_title_qualification',['evidence.json','pins.json','evidence/nyc-title-31215.pdf','evidence/nyc-exam-5142.pdf','evidence/state-title-4412200.pdf','part-11-browser.json','title-10-notice.json','committee-26-16.json','evidence/committee-26-16.pdf','check-committee-pages.py']],
- ['new-york-strangulation','candidate-review.json','qualifications','strangulation_instruction_and_chronology',['authorities.json','pins.json','candidate-sources.json']],
+ ['new-york-strangulation','candidate-review.json','qualifications','strangulation_instruction_and_chronology',[
+  'authorities.json','pins.json','candidate-sources.json','check-court.py',
+  ...['121.11','121.12','121.13'].flatMap(section=>['court-'+section+'.json','court-originals/'+section+'.pdf'])
+ ]],
  ['new-york-religious-property','candidate-profile.json','records','religious_property_incorporation_and_application',['enactment.json','pins.json','candidate-sources.json']],
  ['new-york-informational-copy','candidate-copy.json','rows','informational_copy',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
  ['new-york-misdemeanor-chronology','candidate-chronology.json','records','2019_misdemeanor_imprisonment_chronology',['enactments.json']],
@@ -24,12 +30,15 @@ export async function loadQualifications(){
   const directory=path.join(root,name),raw=fs.readFileSync(path.join(directory,file),'utf8'),packet=JSON.parse(raw);
   const module=await import(pathToFileURL(path.join(directory,'review.mjs')).href);
   if(JSON.stringify(module.build())!==JSON.stringify(packet))throw Error('Qualification research replay mismatch');
-  const artifacts=[file,'review.mjs',...extra].map(f=>({path:`scripts/data-review/${name}/${f}`,sha256:hash(fs.readFileSync(path.join(directory,f)))}));
+  const artifacts=[file,'review.mjs',...extra,...originalFiles(name)].map(f=>({path:`scripts/data-review/${name}/${f}`,sha256:hash(fs.readFileSync(path.join(directory,f)))}));
+  if(originalFiles(name).length)for(const shared of ['property-court.mjs','check-property-court.py']){
+   artifacts.push({path:'scripts/data-review/new-york-readiness/'+shared,sha256:hash(fs.readFileSync(path.join(root,'new-york-readiness',shared)))});
+  }
   profiles.push({name,kind,rowsField,packetHash:hash(raw),artifacts,packet});
  }
  return profiles;
 }
-function checkBindings(value,sources){
+export function checkBindings(value,sources){
  if(!value||typeof value!=='object')return;
  if(typeof value.sourceKey==='string'&&/^ny:(PEN|CPL|FCT|PBH|RPA|COR|JUD|VAT|GBS|RCO|RPT|EDN|MHY|SOS|PBG|CVP|GMU|PBS|EXC):/.test(value.sourceKey)){
   const source=sources.find(s=>s.sourceKey===value.sourceKey);
