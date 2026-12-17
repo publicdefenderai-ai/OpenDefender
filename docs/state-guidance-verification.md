@@ -36,7 +36,7 @@ Offline inventory (baseline `f729701a`, checked against the candidate in the sam
 | State | Offline identities | Output review | Starting evidence and next comparison |
 | --- | ---: | --- | --- |
 | NY | 91 | Open | Use the [NY ledger](state-completion/new-york.md) and saved-output tests. Separate prior releases from research-only replacements and test historical holds. |
-| TX | 1,485 | Open | Use the [TX ledger](state-completion/texas.md), baseline holds and release specs. Compare subdivisions and grades after reselection. |
+| TX | 1,493 | Open | Use the [TX ledger](state-completion/texas.md), baseline holds and release specs. Compare subdivisions and grades after reselection. |
 | CA | 703 | Open | Reconcile California family release specs and legacy reselection with current guidance, including alternate charging theories. |
 | FL | 392 | Open | Reconcile reviewed and legacy families with publication specs. Distinguish ordinary grades from conditional enhancements. |
 | OH | 515 | Open | Reconcile source-first replacements with historical holds and current evidence checks. Exercise unavailable evidence and saved-plan exports. |
