@@ -619,6 +619,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
+    const requestData = { ...data, language: i18n.resolvedLanguage || i18n.language };
     const mode: 'ai' | 'rules' = data.guidanceMode === 'rules' ? 'rules' : 'ai';
     const { captchaToken: _submittedCaptchaToken, ...caseData } = data;
     setPendingGuidanceData(caseData);
@@ -661,7 +662,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           fetch('/api/legal-guidance/rules', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(data),
+            body: JSON.stringify(requestData),
             signal: controller.signal,
           }),
           new Promise(resolve => setTimeout(resolve, 600)),
@@ -669,7 +670,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         result = await response.json();
       } else {
         // AI path: streaming flow with abort signal
-        result = await legalDataApi.streamLegalGuidance(data, (_chars, progress) => {
+        result = await legalDataApi.streamLegalGuidance(requestData, (_chars, progress) => {
           if (isGuidanceRequestActive(requestIdRef.current, requestId)) {
             setStreamProgress(progress);
           }

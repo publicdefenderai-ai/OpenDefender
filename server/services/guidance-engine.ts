@@ -1,5 +1,5 @@
 import { citationReminder } from './guidance-citation-reminder';
-import { arizonaSchedule, laterArizonaStage } from './arizona-guidance';
+import { arizonaText, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Enhanced Legal Guidance Generation Engine
@@ -515,12 +515,12 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
     nextSteps: buildNextSteps(caseData, stageData),
     deadlines: later ? [] : schedule?.deadlines ?? (isUnknownStage(caseStage) ? [] : buildDeadlines(caseData)),
     rights: buildRightsForCharges(specificCharges, caseStage),
-    resources: buildResources(jurisdiction, hasAttorney),
+    resources: az ? [arizonaDefenseDirectory(caseData.language)] : buildResources(jurisdiction, hasAttorney),
     warnings: buildWarningsForCharges(caseData, specificCharges, fallbackChargeData),
     evidenceToGather: buildEvidenceForCharges(specificCharges, fallbackChargeData),
     courtPreparation: (stageData as any)?.courtPreparation || [],
     avoidActions: buildAvoidActionsForCharges(specificCharges, stageData),
-    timeline: later ? [later] : schedule?.timeline ?? (isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, az ? 'AZ' : jurisdiction)),
+    timeline: later ? [later] : schedule?.timeline ?? (isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, az ? 'AZ' : jurisdiction, caseData.language)),
     mockQA: buildMockQA(caseData, specificCharges),
     collateralConsequences: buildCollateralConsequences(caseData, chargeTypeList),
     uncertainties: buildUncertainties(caseData, chargeTypeList),
@@ -531,35 +531,56 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
   if (schedule?.released && chargeIds.length &&
       chargeIds.every(id => id === 'az-aggravated-assault' || id === 'az-assault-misdemeanor')) {
     const supervised = ['probation', 'parole', 'both'].includes(caseData.supervisionStatus ?? '');
-    const release = custodyStatus === 'ownRecognizance' ? 'Release on your own recognizance' : 'Release';
-    guidance.overview = supervised
-      ? release + ' and existing supervision can involve separate conditions. A reporting requirement in one order may have a different deadline from your next court appearance.'
-      : release + ' may come with conditions that apply before the next hearing. The charging papers can clarify which form of assault is alleged and how the case may proceed.';
+    const text = arizonaText(caseData.language);
+    const release = ['ownRecognizance', 'recognizance'].includes(custodyStatus)
+      ? text('Release on your own recognizance', 'La libertad bajo palabra', '具结释放')
+      : text('Release', 'La puesta en libertad', '获释');
+    guidance.overview = release + (supervised
+      ? text(' and existing supervision can involve separate conditions. A reporting requirement in one order may have a different deadline from your next court appearance.',
+        ' y la supervisión vigente pueden tener condiciones distintas. La fecha para presentarse ante un supervisor puede diferir de la próxima comparecencia judicial.',
+        '和现有监管可能各有条件。向监管人员报到的日期可能与下次出庭日期不同。')
+      : text(' may come with conditions that apply before the next hearing. The charging papers can clarify which form of assault is alleged and how the case may proceed.',
+        ' puede tener condiciones antes de la próxima audiencia. Los documentos de acusación pueden aclarar qué tipo de agresión se alega y cómo puede seguir el caso.',
+        '后到下次听证前可能须遵守一些条件。指控文件有助于了解被指控的袭击类型和后续程序。'));
     guidance.mockQA = [{
-      question: 'Do you have a copy of the release conditions?',
-      suggestedResponse: 'Could the court explain how to get a copy or clarify a condition?',
-      explanation: 'A hearing can be an opportunity to clarify what applies while the case is pending.',
+      question: text('Do you have a copy of the release conditions?', '¿Tiene una copia de las condiciones de libertad?', '您有释放条件的副本吗？'),
+      suggestedResponse: text('Could the court explain how to get a copy or clarify a condition?',
+        '¿Podría el tribunal explicar cómo obtener una copia o aclarar una condición?', '法院能否说明如何获取副本或解释某项条件？'),
+      explanation: text('A hearing can be an opportunity to clarify what applies while the case is pending.',
+        'La audiencia puede servir para aclarar qué condiciones se aplican mientras el caso está pendiente.', '听证时可以了解案件审理期间适用的条件。'),
       category: 'procedural',
     }];
     guidance.criticalAlerts = [];
     guidance.immediateActions = [{
-      action: supervised ? 'Which reporting dates appear in the supervision terms and which appear in the release papers?'
-        : 'Do the release papers list limits on travel, contact or where you can go?',
+      action: supervised ? text('Which reporting dates appear in the supervision terms and which appear in the release papers?',
+        '¿Qué fechas de presentación figuran en las condiciones de supervisión y cuáles en los documentos de libertad?', '监管条件和释放文件分别列出了哪些报到日期？')
+        : text('Do the release papers list limits on travel, contact or where you can go?',
+          '¿Los documentos de libertad limitan los viajes, el contacto con otras personas o los lugares adonde puede ir?', '释放文件是否限制出行、与他人联系或前往某些地点？'),
       urgency: 'high', treatment: 'legal-information',
     }];
     guidance.nextSteps = [];
     guidance.warnings = [];
     guidance.avoidActions = [
-      'If a contact restriction applies, what does it cover, including messages through another person or social media?',
-      'If a location is off limits, how might that affect work, housing or family arrangements?',
-      'What would signing a statement or waiver mean for this case?',
+      text('If a contact restriction applies, what does it cover, including messages through another person or social media?',
+        'Si hay restricciones de contacto, ¿incluyen mensajes por medio de otra persona o por redes sociales?', '如有联系限制，是否包括请人转达信息或通过社交媒体联系？'),
+      text('If a location is off limits, how might that affect work, housing or family arrangements?',
+        'Si hay lugares prohibidos, ¿cómo afecta eso al trabajo, la vivienda o la familia?', '如果不能去某些地点，工作、住房或家庭安排可能会受到什么影响？'),
+      text('What would signing a statement or waiver mean for this case?',
+        '¿Qué implicaría firmar una declaración o una renuncia de derechos en este caso?', '签署陈述书或放弃权利的文件对本案意味着什么？'),
     ];
-    guidance.evidenceToGather = ['If medical records, video or witness accounts exist, how can a lawyer address preservation and access?'];
+    guidance.evidenceToGather = [text('If medical records, video or witness accounts exist, how can a lawyer address preservation and access?',
+      'Si existen expedientes médicos, videos o testimonios, ¿cómo puede un abogado ayudar a conservarlos y obtener acceso?', '如有病历、视频或证人陈述，律师能如何协助保存和查阅？')];
     guidance.courtPreparation = [
-      'The court notice identifies the hearing, location and time. The clerk can explain check-in and interpreter arrangements.',
-      'Release papers' + (supervised ? ' and supervision terms' : '') + ' can help a lawyer identify any conflicting requirements before the hearing.',
-      hasAttorney === true ? 'Your lawyer can explain what the court may ask at this appearance.'
-        : 'The court or defender office can explain what documents are needed for an appointed lawyer application.',
+      text('The court notice identifies the hearing, location and time. The clerk can explain check-in and interpreter arrangements.',
+        'El aviso judicial indica la audiencia, el lugar y la hora. La secretaría puede explicar el registro de llegada y los servicios de interpretación.',
+        '法院通知列明听证事项、地点和时间。法院书记员可以说明签到和口译安排。'),
+      text('Release papers' + (supervised ? ' and supervision terms' : '') + ' can help a lawyer identify any conflicting requirements before the hearing.',
+        'Los documentos de libertad' + (supervised ? ' y las condiciones de supervisión' : '') + ' pueden ayudar al abogado a detectar requisitos contradictorios antes de la audiencia.',
+        '释放文件' + (supervised ? '和监管条件' : '') + '有助于律师在听证前发现相互冲突的要求。'),
+      hasAttorney === true ? text('Your lawyer can explain what the court may ask at this appearance.',
+        'Su abogado puede explicar qué le podría preguntar el tribunal en esta comparecencia.', '您的律师可以说明法院这次可能会问哪些问题。')
+        : text('The court or defender office can explain what documents are needed for an appointed lawyer application.',
+          'El tribunal o la defensoría pública puede explicar qué documentos se necesitan para solicitar un abogado de oficio.', '法院或公设辩护人办公室可以说明申请指定律师所需的文件。'),
     ];
   }
   return guidance;
@@ -1063,7 +1084,17 @@ function buildDeadlines(caseData: CaseData): GuidanceDeadline[] {
     });
   }
 
-  if (normalizeJurisdictionCode(jurisdiction) === 'az') return !['arraignment','pretrial','pre-trial'].includes(caseData.caseStage) ? [] : [{ event: 'Disclosure', timeframe: 'See court order and Rule 15.1', description: 'Timing depends on the court and the materials involved.', priority: 'normal' }];
+  if (normalizeJurisdictionCode(jurisdiction) === 'az') {
+    if (!['arraignment','pretrial','pre-trial'].includes(caseData.caseStage)) return [];
+    const text = arizonaText(caseData.language);
+    return [{
+      event: text('Disclosure', 'Divulgación de pruebas', '证据披露'),
+      timeframe: text('See court order and Rule 15.1', 'Según la orden judicial y la regla 15.1', '参见法院命令和规则15.1'),
+      description: text('Timing depends on the court and the materials involved.',
+        'Los plazos dependen del tribunal y de los materiales.', '时间取决于法院和涉及的材料。'),
+      priority: 'normal',
+    }];
+  }
   deadlines.push({
     event: 'Discovery Deadline',
     timeframe: 'Check the court order and applicable disclosure rules with counsel',
@@ -1176,7 +1207,7 @@ function buildOverview(caseData: CaseData, specificCharges: any[]): string {
   return `${situation} ${actions} ${keyIssue}`;
 }
 
-function buildCaseTimeline(caseStage: string, jurisdiction?: string): Array<{stage: string; description: string; timeframe: string; completed: boolean; isEstimate?: boolean}> {
+function buildCaseTimeline(caseStage: string, jurisdiction?: string, language?: string): Array<{stage: string; description: string; timeframe: string; completed: boolean; isEstimate?: boolean}> {
   const isIndiana = (jurisdiction || '').toUpperCase() === 'IN';
   // Retain coverage notices without importing another jurisdiction’s clock.
   const isUnknownJurisdiction = !KNOWN_JURISDICTIONS.includes((jurisdiction || '').toUpperCase());
@@ -1222,10 +1253,19 @@ function buildCaseTimeline(caseStage: string, jurisdiction?: string): Array<{sta
   // treating booking, a plea, or a preliminary hearing as completed facts.
   if (jurisdiction === 'AZ') {
     if (!['arraignment','pretrial','pre-trial'].includes(caseStage)) return [];
+    const text = arizonaText(language);
     return [
-      ...(caseStage === 'arraignment' ? [{ stage: 'Arraignment', description: 'The court addresses the charges and plea.', timeframe: 'See court notice', completed: false }] : []),
-      { stage: 'Disclosure', description: 'Exchange of evidence and information', timeframe: 'See court order', completed: false },
-      { stage: 'Possible trial', description: 'The case may be resolved before trial.', timeframe: 'Depends on the court schedule', completed: false },
+      ...(caseStage === 'arraignment' ? [{
+        stage: text('Arraignment', 'Lectura de cargos', '提审'),
+        description: text('The court addresses the charges and plea.', 'El tribunal trata los cargos y la declaración.', '法院处理指控和答辩。'),
+        timeframe: text('See court notice', 'Según el aviso judicial', '以法院通知为准'), completed: false,
+      }] : []),
+      { stage: text('Disclosure', 'Divulgación de pruebas', '证据披露'),
+        description: text('Exchange of evidence and information', 'Intercambio de pruebas e información', '交换证据和信息'),
+        timeframe: text('See court order', 'Según la orden judicial', '以法院命令为准'), completed: false },
+      { stage: text('Possible trial', 'Posible juicio', '可能的审判'),
+        description: text('The case may be resolved before trial.', 'El caso puede resolverse antes del juicio.', '案件可能在审判前解决。'),
+        timeframe: text('Depends on the court schedule', 'Depende del calendario judicial', '取决于法院安排'), completed: false },
     ];
   }
   return timeline;

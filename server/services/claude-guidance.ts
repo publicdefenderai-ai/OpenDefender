@@ -1,7 +1,7 @@
 import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
 import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
 import { citationReminder } from './guidance-citation-reminder';
-import { arizonaSchedule, laterArizonaStage } from './arizona-guidance';
+import { arizonaCustody, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Claude AI-Powered Legal Guidance Service
@@ -267,10 +267,9 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const schoolZonePattern = /\bschool[-\s]?(?:zone|grounds?)\b|\bnear\s+(?:a\s+)?school\b|\bproximity\s+to\s+(?:a\s+)?school\b/i;
   const blocked: RegExp[] = [];
   if (az) {
-    // Use the supplied location only. The generated narrative is not a location signal.
-    const local = [caseDetails.arrestLocation, caseDetails.county, caseDetails.city].some(value =>
-      typeof value === 'string' && /^(?:(?:maricopa county|county of maricopa|phoenix)(?:(?:,\s*|\s+)(?:az|arizona))?|(?:马里科帕|馬里科帕)[县縣]|菲尼克斯|凤凰城|鳳凰城)$/i.test(value.trim()));
-    if (!local) blocked.push(/\bMaricopa\b|马里科帕|馬里科帕/i);
+    // No validated county is collected. Suppress local referrals and add a
+    // statewide directory after filtering on both SDK paths.
+    blocked.push(/\bMaricopa\b|马里科帕|馬里科帕/i);
     if (ids.some(id => /^az-(?:aggravated-assault|assault-)/.test(id))) {
       blocked.push(/(?:first|second|third|[123](?:st|nd|rd))[ -]degree (?:aggravated )?assault|assault (?:in the )?(?:first|second|third) degree|(?:agresión|asalto) (?:en |de )?(?:primer|segundo|tercer) grado|[一二三]级(?:袭击|攻击|伤害)/i,
         /\bclass [1-6] felony|delito grave de clase [1-6]|[一二三四五六1-6]级重罪/i);
@@ -350,6 +349,13 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   };
 
   const scoped = visit(data);
+  // Reject the whole referral when a field identifies an unsupported county.
+  // Otherwise its phone number or URL can survive removal of the office name.
+  if (az && Array.isArray(data?.resources)) {
+    scoped.resources = data.resources
+      .filter((item: unknown) => !/maricopa|马里科帕|馬里科帕/i.test(JSON.stringify(item)))
+      .map(visit);
+  }
   if (scoped) {
     // The questionnaire supplies no date from which a relative countdown
     // could be computed. Preserve the event and the question to confirm.
@@ -386,15 +392,32 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   return scoped;
 }
 
+function isEarlierArizonaDeadline(deadline: ClaudeGuidance['deadlines'][number]) {
+  const text = [deadline.event, deadline.timeframe, deadline.description].join(' ')
+    .replace(/[-\u2010-\u2015]/g, ' ');
+  if (/arraign|initial appearance|preliminary hearing|disclosure|discovery|pre\s*trial|grand jury|indictment|\bpleas?\b|before trial|lectura de cargos|comparecencia inicial|audiencia preliminar|divulgación|intercambio de pruebas|antes del juicio|previ[ao] al juicio|gran jurado|acusación formal|declaración de culpabilidad|提审|首次出庭|预审|证据披露|审前|大陪审团|起诉书|认罪/i.test(text)) return true;
+  const motion = /\bmotions?\b|moci[oó]n(?:es)?|动议/i;
+  const laterMotion = /post\s*trial|new trial|sentenc|appeal|reconsider|nuevo juicio|apelación|重新审判|重审|量刑|上诉/i;
+  return motion.test(text) && !laterMotion.test(text);
+}
+
 // Apply the same source boundary before local validation on both SDK paths.
 function applySourceFacts(data: ClaudeGuidance, answers: CaseDetails) {
   data.chargeClassifications = classifyChargesForGuidance(selectedCharges(answers).map(c => c.id));
   const reminder = citationReminder(answers.language);
-  data.uncertainties = [...(Array.isArray(data.uncertainties) ? data.uncertainties.filter(u => u?.note !== reminder.note) : []), reminder];
+  const citationAreas = ['en','es','zh'].map(lang => citationReminder(lang).area.toLowerCase());
+  data.uncertainties = [...(Array.isArray(data.uncertainties) ? data.uncertainties : []).filter(u =>
+    typeof u?.area === 'string' && !citationAreas.includes(u.area.trim().toLowerCase()) && u.note !== reminder.note), reminder];
+  if (normalizeJurisdictionCode(answers.jurisdiction) === 'az') {
+    const directory = arizonaDefenseDirectory(answers.language);
+    data.resources = [directory, ...data.resources.filter(r => r.website !== directory.website)];
+  }
   const later = laterArizonaStage(answers);
   if (later) {
     data.timeline = [later];
-    data.deadlines = data.deadlines.filter(d => !/arraign|initial appearance|preliminary hearing|disclosure|discovery|pretrial|lectura de cargos|comparecencia inicial|audiencia preliminar|divulgación|intercambio de pruebas|提审|首次出庭|预审|证据披露|审前/i.test(d.event));
+    // Do not treat a generated pretrial milestone as upcoming after trial
+    // has begun. Retain independent obligations and post-trial motions.
+    data.deadlines = data.deadlines.filter(d => !isEarlierArizonaDeadline(d));
     return;
   }
   const schedule = arizonaSchedule(answers);
@@ -431,7 +454,7 @@ function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: Valid
 
 function startOptionalSourceEnrichment(
   guidance: ClaudeGuidance,
-  context: { jurisdiction: string; charges: string | string[]; caseStage?: string },
+  context: import('./legal-accuracy-validator').CaseContext,
   phaseStart: number,
   onUpdated?: () => Promise<void> | void,
   sessionId?: string,
@@ -712,13 +735,15 @@ function buildUserPrompt(caseDetails: CaseDetails, locusContext?: string | null)
     ? 'Not specified'
     : sanitizeInput(caseDetails.caseStage, 100);
 
+  const custody = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az' && ['yes', 'no'].includes(caseDetails.custodyStatus)
+    ? arizonaCustody(caseDetails.custodyStatus) : caseDetails.custodyStatus;
   let prompt = `Provide general legal information for someone in this situation. Do not treat this as a case analysis — treat it as orientation for a person at this charge type, jurisdiction, and case stage:
 ${jurisdictionBlock ? `\n${jurisdictionBlock}\n` : ''}${collateralBlock ? `\n${collateralBlock}\n` : ''}${locusContext ? `\n${locusContext}\n` : ''}
 BASIC CASE INFORMATION:
 - Jurisdiction: ${sanitizeInput(caseDetails.jurisdiction, 100)}
 - Charges: ${chargesText}
 - Case Stage: ${caseStageDisplay}
-- Custody or release status: ${sanitizeInput(caseDetails.custodyStatus, 100) || 'Not specified'}
+- Custody or release status: ${sanitizeInput(custody, 100) || 'Not specified'}
 - Has Attorney: ${caseDetails.hasAttorney === true ? 'Yes' : caseDetails.hasAttorney === false ? 'No' : 'Not specified'}
 Treat unanswered fields as unknown; do not infer representation, stage, or urgency from another selection.${stageUnknown ? `
 
@@ -731,6 +756,9 @@ The user exported guidance before selecting a case stage. Despite the system pro
 
   prompt += `\n\nSELECTED CHARGE SCOPE (HARD LIMIT):\n${selectedChargeScope}`;
 
+  if (laterArizonaStage(caseDetails)) {
+    prompt += '\nThe app supplies the current stage. Do not list pretrial steps or deadlines as upcoming. Keep separate, applicable obligations.';
+  }
   if (arizonaSchedule(caseDetails)) {
     prompt += '\nThe app supplies the Arizona court sequence and timing. Return timeline as [] and reserve deadlines for distinct matters such as supervision or administrative deadlines. Do not restate court clocks in prose.';
   }
