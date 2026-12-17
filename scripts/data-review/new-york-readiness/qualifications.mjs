@@ -1,4 +1,5 @@
 /** Replayed research qualifications attached to the full inventory; never clearance. */
+import {evidenceFiles} from '../new-york-theft-court/review.mjs';
 import {originalFiles} from './property-court.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -7,6 +8,7 @@ import {createHash} from 'node:crypto';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const hash=x=>createHash('sha256').update(x).digest('hex');
 export const qualificationSpecs=[
+ ['new-york-theft-court','candidate-profile.json','records','theft_court_models',evidenceFiles],
  ['new-york-stolen-property-inferences','candidate-profile.json','records','stolen_property_conditional_inferences',['candidate-sources.json','comparison.json','instruction-checks.json']],
  ['new-york-predicate-procedures','candidate-profile.json','records','predicate_procedure_and_conditional_sentence',['candidate-sources.json','reused-sources.json','judicial-excerpts.json','enactment.json','parents.json','pins.json']],
  ['new-york-sanitarian-qualifications','candidate-profile.json','records','sanitarian_title_qualification',['evidence.json','pins.json','evidence/nyc-title-31215.pdf','evidence/nyc-exam-5142.pdf','evidence/state-title-4412200.pdf','part-11-browser.json','title-10-notice.json','committee-26-16.json','evidence/committee-26-16.pdf','check-committee-pages.py']],

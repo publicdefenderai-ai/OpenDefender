@@ -1,4 +1,5 @@
 /** Bounded view of the existing collector. This is not a publication decision. */
+import {evidenceFiles} from '../new-york-theft-court/review.mjs';
 import {originalFiles} from './property-court.mjs';
 import {checkBindings} from './qualifications.mjs';
 import fs from 'node:fs';
@@ -9,6 +10,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../../..')
 const digest=s=>createHash('sha256').update(s).digest('hex');
 export const firstIds=['ny-petit-larceny','ny-criminal-possession-of-stolen-property','ny-vandalism','ny-trespass-after-warning'];
 const artifactSpecs=[
+ ['new-york-theft-court','candidate-profile.json',evidenceFiles],
  ['new-york-stolen-property-inferences','candidate-profile.json',['candidate-sources.json','comparison.json','instruction-checks.json']],
  ['new-york-first-pass','candidate-review.json',['candidate-sources.json','overlay-baseline.json','baseline.json']],
  ['new-york-informational-copy','candidate-copy.json',['claim-of-right-judicial-excerpts.json','stolen-property-instruction-excerpts.json']],
@@ -47,6 +49,7 @@ export async function firstPublication(research){
  if(sources.length!==needed.size)throw Error('Missing bounded comparison dependency');
  for(const s of sources){if(s.sourceKey!==`ny:${s.lawId}:${s.section}`||!s.versions.length)throw Error('Invalid bounded identity');for(const v of s.versions)if(digest(v.text)!==v.contentSha256)throw Error('Bounded source hash mismatch');}
  checkBindings(packets['new-york-mischief-history'],sources);
+ checkBindings(packets['new-york-theft-court'],sources);
  const instructionRecords=packets['new-york-mischief-trespass-instructions'].records;
  for(const r of instructionRecords){const b=r.mentalStateEvidence,s=sources.find(s=>s.sourceKey===b.sourceKey);if(!s?.versions.some(v=>v.contentSha256===b.contentSha256))throw Error('Instruction dependency missing from retained versions');}
  const ownership=research.inventory.dependencyProfiles?.find(p=>p.name==='new-york-property-ownership');
@@ -54,7 +57,7 @@ export async function firstPublication(research){
  for(const r of [...first,...inferences])for(const b of r.bindings){const s=sources.find(s=>s.sourceKey===b.sourceKey);if(!s.versions.some(v=>v.contentSha256===b.contentSha256))throw Error('Parent binding missing from retained versions');}
  const byId=new Map(research.inventory.records.filter(r=>r.packet==='new-york-first-pass').map(r=>[r.id,r]));
  const scopes={
-  'ny-petit-larceny':{proposedScope:'155.25 with applicable155.05 theories and judicially qualified155.15; no value ceiling invented',unresolved:['Theory-specific instruction/application review beyond the claim-of-right qualification; higher-degree selection boundaries']},
+  'ny-petit-larceny':{proposedScope:'155.25 with applicable155.05 theories and judicially qualified155.15; no value ceiling invented',unresolved:['Court models and claim-of-right research supplied. Extortion, incorporated provisions, chronology and application remain open; higher-degree selection boundaries']},
   'ny-criminal-possession-of-stolen-property':{proposedScope:'165.40 knowing possession and either statutory intent with separate 165.55(1) intent and (2)–(4) knowledge research',unresolved:['Additional knowledge inferences excluded from product copy pending review. Offense and dependency chronology and higher-degree boundaries remain open.']},
   'ny-vandalism':{proposedScope:'145.00(1)–(4) research applications with separate subdivision qualifications; no product scope approved',unresolved:['2008 chapter 69 and 145.00(2) abandoned-building research supplied; certification/application, chronology, translation review and product integration remain pending; parent candidate cannot be installed wholesale']},
   'ny-trespass-after-warning':{proposedScope:'140.10(a)–(g) research applications with school/camp/housing/railroad distinctions; no product scope approved',unresolved:['School and housing instruction research supplied; camp instruction/regulatory applicability and railroad-purpose gloss remain held; chronology and product integration remain pending; parent candidate cannot be installed wholesale','Exact citation correction140.05→140.10 remains candidate-only; generic warning does not establish subsection(a)']}
@@ -64,6 +67,7 @@ export async function firstPublication(research){
   return {...r,...scopes[id],evidenceStatus:'research_supplied_not_publication_clearance',publicationReady:false,remainingRequirements:['API_source_comparison','offense_date_and_amendment_application','judicial_and_CJI_limits','exact_legacy_identity_and_citation_reconciliation','informational_content_and_translations','selector_saved_guidance_print_export_tests','explicit_bounded_product_scope_and_owner_review','existing_holds_preserved_no_automatic_ID_substitution']};
  });
  const incorporated=[
+  {packet:'new-york-theft-court',scope:'155.25 theory routes and 165.40 with 165.55(1) through (4)',path:'scripts/data-review/new-york-theft-court/candidate-profile.json'},
   {pr:442,scope:'145.00(1)–(3) and (4)(a)–(b), chapter 69',path:'scripts/data-review/new-york-mischief-history/candidate-profile.json'},
   {pr:332,scope:'145.00(2);140.10(e)–(g)',path:'scripts/data-review/new-york-property-remaining-instructions/candidate-instructions.json'},
   {pr:334,scope:'140.10(b)–(d) school/camp applications',path:'scripts/data-review/new-york-school-camp-instructions/candidate-instructions.json'}
