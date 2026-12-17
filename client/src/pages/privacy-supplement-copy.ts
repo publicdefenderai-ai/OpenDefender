@@ -6,7 +6,7 @@ export const privacySupplementCopy = {
     },
     government: {
       title: "Government and Legal Requests",
-      body: "Because temporary records and provider logs can exist, we cannot promise that information could never be disclosed. We may preserve or disclose information when legally required by a valid subpoena, court order, or other binding process, and may challenge requests where appropriate. Data already cleared from our systems cannot be recovered by us.",
+      body: "Because temporary records and provider logs can exist, we cannot promise that information could never be disclosed. We may preserve or disclose information when legally required by a valid subpoena, court order, or other binding process, and may challenge requests where appropriate.",
     },
     privilege: {
       title: "No Attorney-Client Privilege",
@@ -48,7 +48,7 @@ export const privacySupplementCopy = {
     },
     government: {
       title: "Solicitudes Gubernamentales y Legales",
-      body: "Como pueden existir registros temporales y registros de proveedores, no podemos prometer que la información nunca pueda divulgarse. Podemos conservar o divulgar información cuando lo exija una citación, orden judicial u otro proceso vinculante válido, y podemos impugnar solicitudes cuando corresponda. No podemos recuperar datos ya eliminados de nuestros sistemas.",
+      body: "Como pueden existir registros temporales y registros de proveedores, no podemos prometer que la información nunca pueda divulgarse. Podemos conservar o divulgar información cuando lo exija una citación, orden judicial u otro proceso vinculante válido, y podemos impugnar solicitudes cuando corresponda.",
     },
     privilege: {
       title: "Sin Privilegio Abogado-Cliente",
@@ -90,7 +90,7 @@ export const privacySupplementCopy = {
     },
     government: {
       title: "政府与法律请求",
-      body: "由于可能存在临时记录和提供商日志，我们无法承诺信息绝不会被披露。收到有效传票、法院命令或其他具有约束力的法律程序时，我们可能依法保存或披露信息，并在适当情况下提出异议。已经从我们系统清除的数据无法由我们恢复。",
+      body: "由于可能存在临时记录和提供商日志，我们无法承诺信息绝不会被披露。收到有效传票、法院命令或其他具有约束力的法律程序时，我们可能依法保存或披露信息，并在适当情况下提出异议。",
     },
     privilege: {
       title: "不享有律师-委托人保密特权",

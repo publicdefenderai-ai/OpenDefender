@@ -653,7 +653,7 @@ export default {
           "juryInstructions": { "title": "Jury-instruction references", "summary": "Selected instruction-series names, numbers, and public document paths associated with charge records.", "freshness": "Coverage is maintained selectively and should be checked against the issuing court.", "limitation": "Some series are paywalled and not all charges or jurisdictions have an instruction reference.", "evidence": "The overlay contains selected instruction references; a citation number is not proof that the current instruction has that wording." },
           "validation": { "title": "External validation services", "summary": "Optional provider lookups support citation, case-law, statute, and municipal-ordinance checks.", "freshness": "Provider availability and responses can change at request time.", "limitation": "Conditional validation is not guaranteed legal accuracy. Provider coverage, authentication, rate limits, and query quality affect results.", "evidence": "The documented services include CourtListener, OpenLaws, and LOCUS-v1. LOCUS is supplementary for local ordinances only." },
           "statistics": { "title": "Statistics cited in content", "summary": "Public statistical references used in educational and support content, separate from the legal-rule datasets.", "freshness": "Statistics can age even when the publication remains available; the cited edition matters.", "limitation": "BJS analytics and live crime-statistics APIs are not active product data sources. Historical statistics do not predict an individual case.", "evidence": "Named references include the U.S. Sentencing Commission FY 2024 Sourcebook and BJS studies on felony defendants and pretrial detention; check the cited publication for scope and date." },
-          "ai": { "title": "AI guidance provider", "summary": "Disclosure of the external provider used for case guidance, summaries, and document assistance.", "freshness": "Provider and model details can change; review the current product disclosure.", "limitation": "AI output may be incomplete, estimated, mistranslated, or wrong. It is not a lawyer, legal advice, or a substitute for the cited source.", "evidence": "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before processing, OpenDefender attempts to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers, but redaction may miss details. API prompts are not used to train models; Anthropic may retain API data for up to 30 days under standard terms. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged." }
+          "ai": { "title": "AI guidance provider", "summary": "Disclosure of the external provider used for case guidance, summaries, and document assistance.", "freshness": "Provider and model details can change; review the current product disclosure.", "limitation": "AI output may be incomplete, estimated, mistranslated, or wrong. It is not a lawyer, legal advice, or a substitute for the cited source.", "evidence": "Provider: Anthropic Claude Sonnet 4 (claude-sonnet-4-6) via API. Before processing, OpenDefender attempts to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers, but redaction may miss details. API prompts are not used to train models; Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions. OpenDefender keeps case and feedback records temporarily in server memory, generally expiring within 6 hours or on restart. This is not attorney-client privileged." }
         }
       }
     },
@@ -2567,7 +2567,7 @@ export default {
         "cardARecommended": "Recommended",
         "cardABody": "Analyzes your specific charges, state, and case stage to build a tailored roadmap.",
         "cardATime": "Takes about 30–60 seconds.",
-        "cardADisclosure": "Your inputs are processed by Anthropic's AI service and may be retained up to 30 days for safety and operational purposes. No attorney-client relationship is formed.",
+        "cardADisclosure": "Your inputs are processed by Anthropic's AI service and are generally deleted within 30 days, with safety and legal exceptions. No attorney-client relationship is formed.",
         "cardAButton": "Continue with AI Guidance →",
         "cardBTitle": "Immediate Guidance",
         "cardBBody": "Curated guidance for your state and charge type — drawn from our legal research database. No AI.",
@@ -2814,7 +2814,7 @@ export default {
         "criminalWarning": "Nothing you type here is private or confidential. There is no attorney-client protection.",
         "notPrivate": "This tool does not need to know what happened to help you. We can explain your rights, what comes next, who to call, and what to expect — without any details about your case.",
         "recommendation": "The safer choice for most people: skip this box. The guidance you get will still be specific to your charges, case stage, and state.",
-        "governmentWarning": "If you do share details: your messages are processed by Anthropic's AI and may be stored for up to 30 days. If a court or government agency requests them, they can be disclosed.",
+        "governmentWarning": "If you do share details: your messages are processed by Anthropic's AI and are generally deleted within 30 days, with safety and legal exceptions. If a court or government agency requests them, they can be disclosed.",
         "continueAnyway": "I understand — add details anyway",
         "skipAndGetGuidance": "Get guidance without sharing details",
         "findLawyer": "Help Me Find a Lawyer"
@@ -2822,7 +2822,7 @@ export default {
       "clearSession": {
         "button": "Clear My Session",
         "confirm": "Clear case data?",
-        "description": "This will immediately delete any completed case guidance record from our servers. This cannot be undone.",
+        "description": "This requests deletion of case guidance for this browser session. Wait for confirmation.",
         "cancel": "Cancel",
         "cleared": "Session cleared successfully"
       }
@@ -3101,14 +3101,16 @@ export default {
     },
     "clearSession": {
       "title": "Clear Session Data",
-      "message": "This clears all case guidance for this browser session from OpenDefender memory. It resets chat and saved answers in open tabs, stops pending guidance and requests cancellation of document batches. Provider and operational retention described in the Privacy Policy is unchanged.",
+      "message": "This requests deletion of case guidance for this browser session. It resets chat and saved answers in open tabs, stops pending guidance and requests cancellation of document batches. Provider and operational retention follow the Privacy Policy.",
       "confirm": "Clear Session",
       "clearing": "Clearing…",
       "cancel": "Cancel",
+      "localTitle": "Local answers cleared",
+      "localMessage": "No active server records were found for this browser session.",
       "successTitle": "Session Cleared",
       "successMessage": "Case guidance for this browser session has been cleared.",
       "errorTitle": "Error",
-      "errorMessage": "This tab cleared its recovery answers. Server deletion could not be confirmed. Please try again when connected."
+      "errorMessage": "Saved answers were cleared from this tab. Server deletion could not be confirmed. Please try again."
     },
     "sessionExpired": {
       "answersCleared": "This session ended. Saved answers were cleared from this tab.",
@@ -5559,7 +5561,7 @@ export default {
       },
       "autoDelete": {
         "title": "Short-lived case records",
-        "description": "Case, feedback and associated consent records expire from OpenDefender server memory after about six hours. A service restart can clear them sooner. Infrastructure logs and AI-provider records have separate retention practices."
+        "description": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules."
       },
       "serverRestart": {
         "title": "Forms and tools that work in your browser",
@@ -5643,7 +5645,7 @@ export default {
       "title": "Technical Details",
       "sessions": {
         "title": "Session Data and Cookies",
-        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels."
+        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels. If Case Guidance is interrupted, this tab may temporarily save your answers for recovery. They expire after six hours. In a suspended tab, saved answers may remain beyond six hours until the tab resumes."
       },
       "logs": {
         "title": "Server Logs",
@@ -6001,8 +6003,8 @@ export default {
     "custodyQuestion": "Are you currently in custody or have you been released?",
     "attorneyQuestion": "Do you have an attorney or public defender?",
     "descriptionPrompt": "Thanks for that information. Now, briefly describe what happened - this helps me give you more relevant guidance.\n\n(Your information is analyzed by AI. We attempt to redact common identifiers, but redaction may miss details. Avoid unnecessary sensitive information. Temporary records and Anthropic retention are described in the Privacy Policy.)",
-    "descriptionPromptWithWarning": "Thanks for that. Let me put together some information for you based on your situation.\n\n**Important:** This is general legal information, not legal advice. No attorney-client relationship is formed. Messages in this chat are processed by Anthropic and may be retained for up to 30 days. This chat is not protected by attorney-client privilege.",
-    "privilegeWarning": "Thanks for that. Let me put together some information for you based on your situation.\n\n**Important:** This is general legal information, not legal advice. No attorney-client relationship is formed. Messages in this chat are processed by Anthropic and may be retained for up to 30 days. This chat is not protected by attorney-client privilege.",
+    "descriptionPromptWithWarning": "Thanks for that. Let me put together some information for you based on your situation.\n\n**Important:** This is general legal information, not legal advice. No attorney-client relationship is formed. Messages in this chat are processed by Anthropic and are generally deleted within 30 days, with safety and legal exceptions. This chat is not protected by attorney-client privilege.",
+    "privilegeWarning": "Thanks for that. Let me put together some information for you based on your situation.\n\n**Important:** This is general legal information, not legal advice. No attorney-client relationship is formed. Messages in this chat are processed by Anthropic and are generally deleted within 30 days, with safety and legal exceptions. This chat is not protected by attorney-client privilege.",
     "privilegeAcknowledged": "Understood. Go ahead — take your time.",
     "concernsQuestion": "What are you most worried about? Select all that apply:",
     "generating": "Thank you. I'm now reviewing your situation and preparing your personalized guidance. This may take a moment...",
@@ -8693,7 +8695,7 @@ export default {
       "p1": "Features identified as AI-assisted use Anthropic's Claude Sonnet 4.6. They include Case Roadmap and chat guidance, mitigation narrative polishing, document summaries, and attorney document generation and summarization.",
       "p2": "The Case Roadmap includes a rules-based mode and can use that mode if AI is unavailable. In rules-based mode, no Roadmap input is sent to Anthropic. Most other AI-assisted features return an error if Anthropic is unavailable rather than silently substituting non-AI output.",
       "p3": "Static rights, support, screening, and resource pages do not generate their text with AI at request time. Their content draws from public legal sources and curated or sometimes synthesized datasets, and may still be incomplete, estimated, outdated, mistranslated, or wrong.",
-      "p4": "Case and feedback records are held in server memory rather than a permanent case database and generally expire within 6 hours or on service restart. Some consent, audit, security, and operational metadata may remain in memory until restart or in provider logs under provider retention practices.",
+      "p4": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules.",
       "p5": "AI-generated text is not a substitute for advice from a licensed attorney and is not tailored to every fact. AI can omit information, make mistakes, or produce outdated citations. Verify important details, deadlines, and citations with an attorney and current official sources.",
       "p6_pre": "Before AI processing, we attempt to redact common identifiers such as names, phone numbers, addresses, and Social Security numbers. Automated redaction may miss sensitive details, so avoid submitting unnecessary personal information. See our",
       "p6_post": "for the full details on data handling."
@@ -8703,7 +8705,7 @@ export default {
       "p1": "The Record Clearance Eligibility Screener is a decision tree — it uses no AI and makes no server calls. It runs entirely in your browser. No data is transmitted or stored.",
       "p2": "The Collateral Consequences Screener is a yes/no questionnaire that flags life-area risks (housing, employment, immigration, custody, and more) based on your answers. It uses no AI and makes no server calls. Everything runs in your browser — no data leaves your device.",
       "p3": "The Public Defender Intake Checklist is an electronic intake form for attorneys and advocates. It runs entirely in your browser, makes no server calls, and generates a downloadable .docx file locally on your device. No data is transmitted or stored on our servers.",
-      "p4": "The Mitigation Memo Builder's core form and local .docx export run in your browser. Its optional AI Polish feature sends populated fields through our server to Anthropic's Claude. OpenDefender does not write that request to a persistent memo database, but standard operational processing applies and Anthropic may retain API data for up to 30 days under its standard terms.",
+      "p4": "The Mitigation Memo Builder's core form and local .docx export run in your browser. Its optional AI Polish feature sends populated fields through our server to Anthropic's Claude. OpenDefender does not write that request to a persistent memo database, but standard operational processing applies and Anthropic generally deletes API inputs and outputs within 30 days, with safety and legal exceptions.",
       "p5": "The Rap Sheet Error Identification Guide and FCRA rights information are informational only. They describe general processes and rights. Verify all dispute procedures and deadlines directly with the relevant agency — the FBI, your state criminal repository, or the background check company."
     },
     "publicApi": {

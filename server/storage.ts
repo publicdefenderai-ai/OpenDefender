@@ -165,7 +165,7 @@ export class MemStorage implements IStorage {
       if (flag.sessionIdHash === hash) this.guidanceFlags.delete(id);
     }
     this.feedbackBySession.delete(sessionId);
-    devLog('privacy', `Session data deleted for session: ${sessionId.substring(0, 8)}...`);
+    devLog('privacy', 'Session data deleted');
   }
 
   stopCleanup() {
@@ -289,7 +289,8 @@ export class MemStorage implements IStorage {
   async createLegalCase(insertCase: InsertLegalCase): Promise<LegalCase> {
     const id = randomUUID();
     const now = new Date();
-    const expiresAt = new Date(now.getTime() + PRIVATE_RECORD_TTL_MS); // Six hours
+    const expiresAt = new Date(Math.min(now.getTime() + PRIVATE_RECORD_TTL_MS,
+      insertCase.expiresAt?.getTime() ?? Infinity));
     
     const legalCase: LegalCase = {
       ...insertCase,

@@ -14,15 +14,13 @@ This document records the security posture of sensitive API endpoints, deferred 
 |---|---|
 | Rate limiting | `searchRateLimiter` (60 req/15 min/IP) — prevents UUID enumeration |
 | UUID entropy | 128-bit random UUIDs (`crypto.randomUUID()`) — 2^128 search space |
-| TTL | Cases expire after six hours. Expired cases return 404 |
-| Session ownership binding | In-memory Map (`guidanceSessionOwners`) binds each case to the creating express session ID when session middleware is active. GET returns 403 on mismatch (not 404 — avoids confirming session existence). Telemetry logged via `opsLog('security', ...)` on any mismatch. |
-| Fail-safe behavior | If `req.sessionID` is undefined (session middleware absent), the ownership check is skipped entirely and UUID-as-token security applies. No valid request is denied due to missing infrastructure. |
+| TTL | The earlier of the signed browser deadline and six hours from creation limits case lifetime. |
+| Session ownership binding | Production reads require the creating browser's signed identity, an in-memory case binding and a live, unrevoked PostgreSQL ticket. |
+| Missing state | Without a valid ticket, production refuses to serve the case. A UUID alone grants no production access. |
 
-### Accepted tradeoff — no session persistence
+### Temporary coordination records
 
-The in-memory Map is cleared on server restart (as is all legal case data — `legal_cases` is backed by `MemStorage`, an in-process store, not a persisted Postgres table). Cases created before a restart fall back to UUID-as-token (128-bit entropy + rate limiting as compensating controls).
-
-This was evaluated and intentionally **not** closed with a DB-backed ownership column (an earlier version of this control added an `express_session_id` column and a second enforcement tier reading it — since removed). Reasoning: adding session persistence to survive restarts runs against the project's minimal-data-retention posture, and the case data itself already doesn't survive a restart, so persisting only the ownership binding wouldn't have made a case retrievable after a restart anyway — just changed who could retrieve it (nobody, correctly, since the case is gone) versus (anyone with the UUID, the current fallback). The UI warns users before they navigate away from unsaved guidance and offers an export, which is the accepted mitigation for losing access on a restart.
+A restart removes the worker's in-memory cases. The shared database holds temporary worker leases, operation tickets and browser clear cutoffs using opaque identifiers. These records support deletion across instances. They contain no case text. See the [private data lifecycle](security/private-data-lifecycle.md) for expiry and recovery details.
 
 ---
 
