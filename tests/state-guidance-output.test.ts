@@ -1,3 +1,4 @@
+import { selectionIsCurrent, selectionNotice } from "../shared/guidance-availability";
 import { readFileSync } from "node:fs";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -44,6 +45,18 @@ it.each(CURRENT_PUBLIC_SOURCE_JURISDICTIONS)("%s preserves candidate identities 
   // Even a catalog row with a valid name must disappear without eligibility.
   expect(filterAuthorityBackedCharges(rows, new Set())).toEqual([]);
   const allowed = new Set(seed.selectableChargeIds);
+  for (const row of rows.filter(row => !allowed.has(row.id))) {
+    const plan = normalizeGuidance({
+      caseData: { jurisdiction, charges: row.id }, overview: 'Retired narrative',
+      chargeClassifications: [{ id: row.id, name: row.name, classification: row.category }],
+    });
+    expect(selectionIsCurrent(plan, allowed), row.id).toBe(false);
+    for (const language of ['en', 'es', 'zh']) {
+      const html = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan, language, currentIds: allowed }));
+      if (jurisdiction === 'FL') expect(html).toContain(selectionNotice(language));
+      expect(html).not.toContain('Retired narrative');
+    }
+  }
   const candidates = filterAuthorityBackedCharges(rows, allowed);
   expect(candidates.map(row => row.id).sort()).toEqual([...allowed].sort());
   // A newly empty (or newly available) state needs an explicit change of
@@ -108,7 +121,7 @@ it.each(CURRENT_PUBLIC_SOURCE_JURISDICTIONS)("%s preserves candidate identities 
     // Browser layout, translated details and the downloaded PDF need their own run.
     for (const language of ["en", "es", "zh"]) {
       const html = renderToStaticMarkup(React.createElement(GuidancePrintPlan, {
-        guidance: plan, language, ohioVerified,
+        guidance: plan, language, ohioVerified, currentIds: allowed,
       }));
       const grades = row.categories?.length ? row.categories : [row.category];
       const expected = grades.map(grade => gradeLabels[language][grade] ?? grade).join(" / ");

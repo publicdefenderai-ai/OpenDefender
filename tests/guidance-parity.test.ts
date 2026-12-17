@@ -35,6 +35,11 @@ const { rendered, mockDoc, mockGetChargeExplanation } = vi.hoisted(() => {
   return { rendered, mockDoc, mockGetChargeExplanation: vi.fn(() => null) };
 });
 
+const { catalog } = vi.hoisted(() => ({ catalog: ['ca-dui-23152-f', 'ca-credit-card-fraud', 'ca-petty-theft', 'ca-dui-23152-a', 'ca-grand-theft-firearm-487-d2'] }));
+vi.mock('../client/src/lib/charge-catalog', () => ({
+  fetchChargeCatalog: async () => ({ charges: catalog.map(id => ({ id })) }),
+}));
+
 vi.mock('jspdf', () => {
   function MockJsPDF(this: any) {
     Object.assign(this, mockDoc);
@@ -139,7 +144,7 @@ describe('normalized guidance surface parity', () => {
   });
 
   it('chat includes every safety-critical value in canonical order', () => {
-    const summary = buildGuidanceChatSummary(completeGuidance());
+    const summary = buildGuidanceChatSummary(completeGuidance(), 'en', new Set(catalog));
     const safetyValues = ['PARITY_ALERT', 'PARITY_ACTION', 'PARITY_DEADLINE', 'PARITY_WARNING', 'PARITY_AVOID'];
     safetyValues.forEach(value => expect(summary).toContain(value));
     [
@@ -170,13 +175,13 @@ describe('normalized guidance surface parity', () => {
       ],
     });
 
-    const chat = buildGuidanceChatSummary(guidance);
+    const chat = buildGuidanceChatSummary(guidance, 'en', new Set(catalog));
     expect(chat).toContain('Practical steps you can take');
     expect(chat).toContain('Case information to review');
     expect(chat).toContain('PRACTICAL_ACTION');
     expect(chat).toContain('LEGAL_INFORMATION_ACTION');
 
-    const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance }));
+    const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { currentIds: new Set(catalog), guidance }));
     expect(print).toContain('Practical steps you can take');
     expect(print).toContain('Case information to review');
     expect(print).toContain('not personal instructions');
@@ -187,12 +192,12 @@ describe('normalized guidance surface parity', () => {
     expect(guidance.practicalStarterSteps).toEqual(['organize', 'calendar', 'everydaySupport']);
     expect(guidance.practicalSupportLinks.map(link => link.href)).toEqual(['/resources', '/court-locator', '/support']);
 
-    const chat = buildGuidanceChatSummary(guidance);
+    const chat = buildGuidanceChatSummary(guidance, 'en', new Set(catalog));
     expect(chat).toContain('Put your court papers');
     expect(chat).toContain('Find legal help');
     expect(chat).toContain('Get life and family support');
 
-    const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance }));
+    const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { currentIds: new Set(catalog), guidance }));
     expect(print).toContain('Put your court papers');
     expect(print).toContain('href="/resources"');
     expect(print).toContain('href="/support"');
@@ -228,7 +233,7 @@ describe('normalized guidance surface parity', () => {
   });
 
   it('renders a complete print-only plan independent of accordion state', () => {
-    const markup = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: completeGuidance() }));
+    const markup = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { currentIds: new Set(catalog), guidance: completeGuidance() }));
     let previous = -1;
     for (const section of GUIDANCE_SECTION_ORDER) {
       const position = markup.indexOf(`data-guidance-section="${section}"`);
@@ -256,11 +261,11 @@ describe('normalized guidance surface parity', () => {
       }],
       caseData: {
         ...completeGuidance().caseData,
-        jurisdiction: 'CA',
+        jurisdiction: 'CA', charges: charge.id,
       },
     });
 
-    const markup = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance }));
+    const markup = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { currentIds: new Set(catalog), guidance }));
     expect(markup).toContain('Driving Under the Influence of a Drug');
     expect(markup).toContain('Cal. Vehicle Code § 23152(f)');
     expect(markup).not.toContain('DUI First Offense');
@@ -269,6 +274,7 @@ describe('normalized guidance surface parity', () => {
   it('never prints an internal charge code unless it has a verified citation', () => {
     const guidance = normalizeGuidance({
       ...completeGuidance(),
+      caseData: { ...completeGuidance().caseData, jurisdiction: 'OR', charges: 'Unverified charge' },
       chargeClassifications: [{
         name: 'Unverified charge',
         classification: 'misdemeanor',
@@ -276,7 +282,7 @@ describe('normalized guidance surface parity', () => {
         verifiedCitation: null,
       }],
     });
-    const markup = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance }));
+    const markup = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { currentIds: new Set(catalog), guidance }));
     expect(markup).toContain('Unverified charge');
     expect(markup).not.toContain('UNVERIFIED_INTERNAL_CODE');
   });
@@ -284,6 +290,7 @@ describe('normalized guidance surface parity', () => {
   it('normalizes Claude title-based charges for chat and PDF without exposing internal codes', async () => {
     const guidance = normalizeGuidance({
       ...completeGuidance(),
+      caseData: { ...completeGuidance().caseData, jurisdiction: 'OR', charges: 'Claude Title Charge' },
       chargeClassifications: [{
         title: 'Claude Title Charge',
         classification: 'felony',
@@ -295,7 +302,7 @@ describe('normalized guidance surface parity', () => {
     expect(guidance.chargeClassifications).toHaveLength(1);
     expect(guidance.chargeClassifications[0].name).toBe('Claude Title Charge');
 
-    const chat = buildGuidanceChatSummary(guidance);
+    const chat = buildGuidanceChatSummary(guidance, 'en', new Set(catalog));
     expect(chat).toContain('Claude Title Charge');
     expect(chat).not.toContain('Claude Title Charge: felony');
     expect(chat).not.toContain('CLAUDE_INTERNAL_CODE');
@@ -315,8 +322,8 @@ describe('normalized guidance surface parity', () => {
     const plan = completeGuidance();
     plan.caseData.charges = id;
     plan.chargeClassifications = [{ id, name: 'STALE_TITLE', classification: 'infraction', categories: ['infraction'], code: 'old' }];
-    const chat = buildGuidanceChatSummary(plan);
-    const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan }));
+    const chat = buildGuidanceChatSummary(plan, 'en', new Set(catalog));
+    const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { currentIds: new Set(catalog), guidance: plan }));
     for (const text of [chat, print]) {
       expect(text).toContain(expected);
       expect(text).not.toContain('STALE_TITLE');
@@ -379,7 +386,7 @@ describe('normalized guidance surface parity', () => {
       evidenceToGather: ['Preserve [case records](/support/evidence) for your attorney.'],
     });
 
-    const markup = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance }));
+    const markup = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { currentIds: new Set(catalog), guidance }));
     expect(markup).toContain('<strong class="font-semibold">this warning</strong>');
     expect(markup).toContain('href="/resources"');
     expect(markup).not.toContain('**');
@@ -474,9 +481,21 @@ describe('case-plan consolidation', () => {
       const id = 'az-assault-in-the-' + degree + '-degree';
       expect(getChargeById(id)).toBeUndefined();
       const plan = normalizeGuidance({ overview: 'Obsolete narrative', caseData: { jurisdiction: 'AZ', charges: id } });
-      expect(buildGuidanceChatSummary(plan)).toContain('match the charge');
-      expect(renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan }))).not.toContain('Obsolete narrative');
+      expect(buildGuidanceChatSummary(plan, 'en', new Set(catalog))).toContain('match the charge');
+      expect(renderToStaticMarkup(React.createElement(GuidancePrintPlan, { currentIds: new Set(catalog), guidance: plan }))).not.toContain('Obsolete narrative');
       await expect(generateGuidancePDF(plan)).rejects.toThrow('match the charge');
     }
   });
+});
+
+it.each(['en', 'es', 'zh'])('refuses direct PDF export with a retired or partly matched selection (%s)', async language => {
+  const plan = completeGuidance();
+  plan.caseData.charges = 'ca-credit-card-fraud, ca-retired';
+  const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan, language, currentIds: new Set(catalog) }));
+  expect(print).not.toContain(plan.overview);
+  expect(buildGuidanceChatSummary(plan, language, new Set(catalog))).not.toContain(plan.overview);
+  const { ChargeConfirmationError } = await import('../shared/guidance-availability');
+  await expect(generateGuidancePDF(plan, language)).rejects.toBeInstanceOf(ChargeConfirmationError);
+  plan.chargeClassifications.push({ ...plan.chargeClassifications[0], id: 'ca-retired' });
+  await expect(generateGuidancePDF(plan, language)).rejects.toBeInstanceOf(ChargeConfirmationError);
 });

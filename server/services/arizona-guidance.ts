@@ -8,11 +8,12 @@ export function arizonaText(language?: string) {
 }
 
 // Questionnaire and chat use different answers to the same custody question.
-// Missing, unknown and never arrested are not proof of release after arrest.
+// Present noncustody tells us which conditional timing to show, not whether a release occurred.
 export function arizonaCustody(value?: string | null) {
   switch (value) {
     case 'detained': case 'yes': return 'detained';
-    case 'released': case 'no': case 'ownRecognizance': case 'recognizance':
+    case 'no': case 'notArrested': case 'notInCustody': return 'notInCustody';
+    case 'released': case 'ownRecognizance': case 'recognizance':
     case 'bail': case 'out_on_bail': case 'on_bail': case 'released_on_bail': case 'or_release':
       return 'released';
     default: return 'unknown';
@@ -64,14 +65,14 @@ export function arizonaSchedule(answers: Answers) {
   const charges = answers.chargesUnknown ? [] : [answers.charges].flat().map(getChargeById);
   const felony = charges.some(c => c?.jurisdiction === 'AZ' && (c.category === 'felony' || c.categories?.includes('felony')));
   const initial = text('Initial appearance', 'Comparecencia inicial', '首次出庭');
-  if (!released) {
+  if (!released && custody !== 'notInCustody') {
     deadlines.push({
       event: initial, priority: detained ? 'critical' : 'important',
       timeframe: text('If held, within 24 hours of arrest', 'Si sigue bajo custodia, dentro de las 24 horas del arresto', '如仍被羁押，逮捕后24小时内'),
       description: text('The judge addresses rights and release at this hearing (Rule 4.1).',
         'El juez trata los derechos y la libertad en esta audiencia (regla 4.1).', '法官在此次听证中说明权利并处理释放事宜（规则4.1）。'),
     });
-  } else {
+  } else if (released) {
     timeline.push({ stage: text('Release', 'Puesta en libertad', '获释'), completed: true,
       timeframe: text('After arrest', 'Después del arresto', '逮捕后'),
       description: text('The release papers may list conditions and the next hearing. Release alone does not establish which hearings have occurred.',
@@ -86,7 +87,7 @@ export function arizonaSchedule(answers: Answers) {
         '重罪案件如以控告书启动，法官可审查是否有合理根据。大陪审团起诉可能无需此次听证。'),
       timeframe: text('If applicable', 'Si corresponde', '如适用'), completed: false,
     });
-    if (released || detained) {
+    if (custody !== 'unknown') {
       const days = detained ? 10 : 20;
       deadlines.push({
         event: text('Preliminary hearing', 'Audiencia preliminar', '预审'), priority: 'important',
@@ -103,7 +104,7 @@ export function arizonaSchedule(answers: Answers) {
       'El tribunal trata los cargos y la declaración. Algunos tribunales combinan audiencias o usan otro procedimiento.',
       '法院处理指控和答辩。有些法院会合并听证或采用其他程序。'),
     timeframe: text('See court notice', 'Según el aviso judicial', '以法院通知为准') });
-  if (felony && (detained || released)) {
+  if (felony && custody !== 'unknown') {
     const days = detained ? 10 : 30;
     deadlines.push({
       event: arraignment, priority: 'important',

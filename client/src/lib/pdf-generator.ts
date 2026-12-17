@@ -1,8 +1,10 @@
+import { catalogState, selectionIsCurrent, ChargeConfirmationError } from '@shared/guidance-availability';
+import { fetchChargeCatalog } from './charge-catalog';
 import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { priorityLabel, topicLabel } from '../locales/guidance-topics';
 import { needsArizonaReselection, ArizonaChargeConfirmationError } from '@shared/arizona-assault';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
-import { guidancePdfLabels, chinesePdfCaseValue } from "../locales/guidance-pdf";
+import { guidancePdfLabels, guidanceCaseLabel } from "../locales/guidance-pdf";
 import zh from "../locales/zh";
 import { hasHeldTexasBaseline, TexasBaselineConfirmationError } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, NewYorkPlaceholderConfirmationError } from "@shared/new-york-placeholder-hold";
@@ -234,6 +236,13 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   if (needsArizonaReselection(guidance)) throw new ArizonaChargeConfirmationError(language);
   if (hasHeldNewYorkPlaceholder(guidance)) throw new NewYorkPlaceholderConfirmationError();
   if (needsDegreeReselection(guidance)) throw new Error(degreeNotice(language));
+  const catalogJurisdiction = catalogState(guidance);
+  if (catalogJurisdiction && catalogJurisdiction !== 'OH') {
+    const catalog = await fetchChargeCatalog({ jurisdiction: catalogJurisdiction }).catch(() => null);
+    if (!catalog || !selectionIsCurrent(guidance, new Set(catalog.charges.map(c => c.id)))) {
+      throw new ChargeConfirmationError();
+    }
+  }
   const doc = new jsPDF();
   const pageWidth = doc.internal.pageSize.getWidth();
   const margin = 15;
@@ -380,16 +389,10 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   doc.setFontSize(10);
   doc.setFont(FONT_NAME, 'normal');
   
-  const stageLabels: Record<string, [string, string]> = {
-    arrest: ['Arrest', 'Arresto'], investigation: ['Investigation', 'Investigación'],
-    arraignment: ['Arraignment', 'Lectura de cargos'], pretrial: ['Pretrial', 'Antes del juicio'],
-    trial: ['Trial', 'Juicio'], sentencing: ['Sentencing', 'Sentencia'], appeal: ['Appeal', 'Apelación'],
-    unknown: ['Unknown', 'Se desconoce'], unsure: ['Unsure', 'No está seguro'],
-  };
   const summaryData = [
     [labels.yourState, caseData.jurisdiction ? caseData.jurisdiction.toUpperCase() : (isChinese ? '未知' : 'Unknown')],
-    [labels.processStage, isChinese ? chinesePdfCaseValue(caseData.caseStage, 'stage') : stageLabels[caseData.caseStage]?.[isSpanish ? 1 : 0] || caseData.caseStage || (isSpanish ? 'Sin especificar' : 'Not specified')],
-    [labels.inJail, isChinese ? chinesePdfCaseValue(caseData.custodyStatus, 'custody') : caseData.custodyStatus === 'ownRecognizance' ? (isSpanish ? 'En libertad bajo palabra' : 'Released on own recognizance') : caseData.custodyStatus || 'Not specified'],
+    [labels.processStage, guidanceCaseLabel(caseData.caseStage, 'stage', language)],
+    [labels.inJail, guidanceCaseLabel(caseData.custodyStatus, 'custody', language)],
     [labels.hasLawyer, caseData.hasAttorney == null ? (isChinese ? "未提供" : isSpanish ? "Sin especificar" : "Not specified") : caseData.hasAttorney ? labels.yes : labels.no],
   ];
 

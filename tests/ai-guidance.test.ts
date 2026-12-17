@@ -763,6 +763,7 @@ describe('Selected locations, stages and audit charges', () => {
       resources:[{type:'Legal assistance', description:'Court contact', contact:'Maricopa County', website:'https://wrong.invalid'}],
     }));
     for (const result of [generateEnhancedGuidance(answers), await generateClaudeGuidance(answers, 'chat-'+custodyStatus)]) {
+      if (custodyStatus === 'no') expect(result.timeline.some(item => item.completed)).toBe(false);
       expect(result.deadlines.at(-2)?.timeframe).toContain(preliminary);
       expect(result.deadlines.at(-1)?.timeframe).toContain(filing);
       expect(result.uncertainties?.filter(item => item.area === area)).toHaveLength(1);
@@ -784,7 +785,7 @@ describe('Selected locations, stages and audit charges', () => {
   });
   it.each([['es', 'La puesta en libertad', 'Divulgación de pruebas'], ['zh', '获释', '证据披露']])(
     'localizes release facts and subsequent disclosure for %s', (language, release, disclosure) => {
-      const answers = {...az, language, custodyStatus:'no'};
+      const answers = {...az, language, custodyStatus:'released'};
       const early = generateEnhancedGuidance({...answers,caseStage:'arrest'});
       expect(early.overview).toContain(release);
       expect(early.mockQA[0].question).toMatch(/condiciones de libertad|释放条件/);

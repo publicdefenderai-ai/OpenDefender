@@ -542,7 +542,7 @@ for (const jurisdiction of ['NY', 'New York']) {
 
 test('New York unrelated saved charge keeps its roadmap',async({page})=>{
   await setup(page);await page.route('**/api/legal-guidance/design-results',route=>route.fulfill({json:{success:true,guidance:{...guidance,caseData:{...guidance.caseData,jurisdiction:'NY',charges:'ny-petit-larceny'},chargeClassifications:[{id:'ny-petit-larceny',name:'Petit larceny',code:'155.25',classification:'misdemeanor'}]}}}));
-  await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'ny-petit-larceny'}],count:1,totalAvailable:1}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
+  await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'ny-petit-larceny'}],count:1,totalAvailable:1,pagination:{offset:0,limit:500,totalMatches:1,snapshot:'a'.repeat(64),nextOffset:null}}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
 });
 
 for (const language of ['en','es','zh']) for (const representation of ['id','code-only']) {
@@ -577,7 +577,7 @@ test('Texas charge-free roadmap remains usable and exportable with catalog offli
 
 test('Texas unrelated saved charge keeps its roadmap',async({page})=>{
   await setup(page);await page.route('**/api/legal-guidance/design-results',route=>route.fulfill({json:{success:true,guidance:{...guidance,caseData:{...guidance.caseData,jurisdiction:'Texas',charges:'tx-dui-first-offense'},chargeClassifications:[{id:'tx-dui-first-offense',name:'Driving While Intoxicated',code:'49.04(b)',classification:'misdemeanor'}]}}}));
-  await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'tx-dui-first-offense'}],count:1,totalAvailable:1}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
+  await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'tx-dui-first-offense'}],count:1,totalAvailable:1,pagination:{offset:0,limit:500,totalMatches:1,snapshot:'a'.repeat(64),nextOffset:null}}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
 });
 
 for (const locale of ['en','es','zh'] as const) {
@@ -686,4 +686,41 @@ test('Arizona assault choices offer the corresponding legislative text without t
     await expect(page.locator('.case-intake')).not.toContainText('RAJI Criminal §13-1203');
     await expect(page.getByTestId('checkbox-charge-az-assault-in-the-first-degree')).toHaveCount(0);
   }
+});
+
+for (const language of ['en', 'es', 'zh']) {
+  test('a stale mixed selection never exposes the saved narrative or export controls in ' + language, async ({ page }) => {
+    await setup(page, language);
+    const ids = ['fl-fs-784-011-assault', 'fl-retired'];
+    const plan = { ...guidance, caseData: { ...guidance.caseData, jurisdiction: 'Florida', charges: ids.join(', ') },
+      chargeClassifications: ids.map(id => ({ id, name: id, classification: 'misdemeanor' })) };
+    await page.route('**/api/legal-guidance/design-results', route => route.fulfill({ json: { success: true, guidance: plan } }));
+    await page.route('**/api/criminal-charges?**', route => route.fulfill({ json: {
+      success: true, charges: [{ id: ids[0] }], count: 1, totalAvailable: 1,
+      pagination: { offset: 0, limit: 500, totalMatches: 1, snapshot: 'a'.repeat(64), nextOffset: null },
+    } }));
+    await page.goto('/case-guidance?session=design-results');
+    const message = language === 'es' ? 'No se pudieron confirmar' : language === 'zh' ? '无法在当前列表' : 'Charge selection needs';
+    await expect(page.getByTestId('charge-reselection-warning-0')).toContainText(message);
+    await expect(page.getByTestId('button-export-pdf')).toHaveCount(0);
+    await expect(page.getByText(guidance.overview)).toHaveCount(0);
+    await page.emulateMedia({ media: 'print' });
+    await expect(page.getByText(guidance.overview)).toHaveCount(0);
+    await expect(page.getByTestId('print-guidance-plan')).toHaveCount(0);
+  });
+}
+
+test('the verified Florida citation is visible without opening the statute reader', async ({ page }) => {
+  await setup(page);
+  const charge = { id: 'fl-fs-784-011-assault', name: 'Assault', classification: 'misdemeanor' };
+  await page.route('**/api/criminal-charges?**', route => route.fulfill({ json: {
+    success: true, charges: [charge], count: 1, totalAvailable: 1,
+    pagination: { offset: 0, limit: 500, totalMatches: 1, snapshot: 'a'.repeat(64), nextOffset: null },
+  } }));
+  await page.route('**/api/legal-guidance/design-results', route => route.fulfill({ json: { success: true, guidance: {
+    ...guidance, caseData: { ...guidance.caseData, jurisdiction: 'FL', charges: charge.id }, chargeClassifications: [charge],
+  } } }));
+  await page.goto('/case-guidance?session=design-results');
+  await expect(page.getByTestId('charge-citation-0')).toBeVisible();
+  await expect(page.getByTestId('charge-citation-0')).toContainText('784.011');
 });

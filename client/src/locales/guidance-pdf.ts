@@ -210,8 +210,36 @@ export function chinesePdfCaseValue(value: string | undefined, kind: 'stage' | '
   if (!value || value === 'Not specified') return '未提供';
   const values: Record<string, Record<string, string>> = {
     stage: { arrest: '逮捕／调查阶段', just_arrested: '刚被逮捕', investigation: '调查阶段', arraignment: '提审阶段', pretrial: '审前程序', 'pre-trial': '审前程序', trial: '审判阶段', sentencing: '量刑阶段', appeal: '上诉程序', appeals: '上诉程序', post_conviction: '定罪后', unsure: '不确定', unknown: '未知' },
-    custody: { yes: '正在被拘留', in_custody: '正在被拘留', detained: '正在被拘留', bail: '缴纳保释金后获释', out_on_bail: '缴纳保释金后获释', on_bail: '缴纳保释金后获释', released_on_bail: '缴纳保释金后获释', recognizance: '具结释放（无需缴纳保释金）', ownrecognizance: '具结释放（无需缴纳保释金）', or_release: '具结释放（无需缴纳保释金）', notarrested: '未被逮捕', no: '未被拘留', released: '已获释', unsure: '不确定', unknown: '未知' },
+    custody: { yes: '正在被拘留', in_custody: '正在被拘留', detained: '正在被拘留', bail: '缴纳保释金后获释', out_on_bail: '缴纳保释金后获释', on_bail: '缴纳保释金后获释', released_on_bail: '缴纳保释金后获释', recognizance: '具结释放（无需缴纳保释金）', ownrecognizance: '具结释放（无需缴纳保释金）', or_release: '具结释放（无需缴纳保释金）', notarrested: '目前未被拘留', notincustody: '目前未被拘留', no: '未被拘留', released: '已获释', unsure: '不确定', unknown: '未知' },
     classification: { felony: '重罪', misdemeanor: '轻罪', infraction: '违规', violation: '违法行为', unknown: '未知' },
   };
   return values[kind][value.toLowerCase()] ?? value;
+}
+
+const caseLabels: Record<'stage' | 'custody', Record<string, [string, string]>> = {
+  stage: {
+    arrest: ['Arrest', 'Arresto'], investigation: ['Investigation', 'Investigación'],
+    arraignment: ['Arraignment', 'Lectura de cargos'], pretrial: ['Pretrial', 'Antes del juicio'],
+    trial: ['Trial', 'Juicio'], sentencing: ['Sentencing', 'Sentencia'], appeal: ['Appeal', 'Apelación'],
+    unknown: ['Unknown', 'Se desconoce'], unsure: ['Unsure', 'No está seguro'],
+  },
+  custody: {
+    detained: ['In custody', 'Bajo custodia'], released: ['Released', 'En libertad'],
+    bail: ['Released on bail', 'En libertad bajo fianza'],
+    ownrecognizance: ['Released on own recognizance', 'En libertad bajo palabra'],
+    notincustody: ['Not currently in custody', 'Actualmente en libertad'],
+    unknown: ['Unknown', 'Se desconoce'], unsure: ['Unsure', 'No está seguro'],
+  },
+};
+
+export function guidanceCaseLabel(value: string | undefined, kind: 'stage' | 'custody', language: string) {
+  if (language.startsWith('zh')) return chinesePdfCaseValue(value, kind);
+  const key = (value ?? '').toLowerCase().replace(/[-_ ]/g, '');
+  const aliases: Record<string, string> = {
+    yes: 'detained', incustody: 'detained', no: 'notincustody', notarrested: 'notincustody',
+    outonbail: 'bail', onbail: 'bail', releasedonbail: 'bail',
+    recognizance: 'ownrecognizance', orrelease: 'ownrecognizance',
+  };
+  const label = caseLabels[kind][kind === 'custody' ? aliases[key] ?? key : key];
+  return language.startsWith('es') ? label?.[1] ?? 'Sin especificar' : label?.[0] ?? 'Not specified';
 }

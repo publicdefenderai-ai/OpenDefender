@@ -1,3 +1,4 @@
+import { selectedTopics, unsupportedTopic, chargeTopic } from './guidance-topics';
 import { hasProceduralClock, hasSentencingClaim, hasUnsupportedGrade, soleGuidanceGrade } from '@shared/guidance-claims';
 import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
 import { citationReminder } from './guidance-citation-reminder';
@@ -162,10 +163,7 @@ function selectedChargeIds(caseDetails: CaseDetails): string[] {
     .map(normalizeChargeId)));
 }
 
-const NY_DRUG_CHARGES = getChargesByJurisdiction('NY').filter(charge =>
-  /drug|controlled-substance|paraphernalia|marijuana|cannabis|narcotic|cocaine|heroin|fentanyl|meth|traffick|nuisance/i
-    .test(`${charge.id} ${charge.name} ${charge.description}`)
-);
+const NY_DRUG_CHARGES = getChargesByJurisdiction('NY').filter(charge => chargeTopic(charge) === 'drug');
 
 function escapeRegExp(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -235,6 +233,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh])
     .filter((label): label is string => !!label)
     .map(label => new RegExp(escapeRegExp(label), 'gi'));
+  const topics = selectedTopics(ids, caseDetails.jurisdiction);
   const confirmedGrade = soleGuidanceGrade(selected);
   const unknownGrade = (text: string) => {
     const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
@@ -332,6 +331,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
 
   const scopeText = (value: string): string => value
     .split(/(?<=[.!?])\s+|(?<=[。！？])/)
+    .filter(sentence => !unsupportedTopic(sentence, topics, caseDetails.custodyStatus))
     .filter(sentence => !hasSentencingClaim(sentence.replace(/[*_]/g, '')))
     .filter(sentence => !hasProceduralClock(sentence.replace(/[*_]/g, '')) &&
       !unknownGrade(sentence) && !unsupportedSection(sentence))
@@ -353,7 +353,13 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
     return value;
   };
 
-  const scoped = visit(data);
+  // Do not leave detached timing or advice behind a discarded allegation.
+  const clean = { ...data };
+  for (const key of ['immediateActions', 'collateralConsequences', 'timeline', 'deadlines', 'resources', 'uncertainties']) {
+    if (Array.isArray(clean[key])) clean[key] = clean[key].filter((item: unknown) =>
+      !item || typeof item !== 'object' || !unsupportedTopic(JSON.stringify(item), topics, caseDetails.custodyStatus));
+  }
+  const scoped = visit(clean);
   // Discard a whole unsupported recording alert, including any detached
   // deadline or instructions left after the first sentence is removed.
   if (Array.isArray(data?.criticalAlerts)) {
@@ -361,17 +367,17 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
       .filter((item: unknown) => typeof item === 'string' && !recording.test(item))
       .map(visit).filter(Boolean);
   }
-  if (az && Array.isArray(data?.collateralConsequences)) {
+  if (az && Array.isArray(clean.collateralConsequences)) {
     // Drop the associated timing and advice too, even if only the category
     // names the issue. Keep the other case-specific consequences.
-    scoped.collateralConsequences = data.collateralConsequences
+    scoped.collateralConsequences = clean.collateralConsequences
       .filter((item: unknown) => !/vot(?:e|ing|er|o|ar|ación)|firearm|gun rights|armas de fuego|投票|选举|枪支|持枪/iu.test(JSON.stringify(item)))
       .map(visit);
   }
   // Reject the whole referral when a field identifies an unsupported county.
   // Otherwise its phone number or URL can survive removal of the office name.
   if (az && Array.isArray(data?.resources)) {
-    scoped.resources = data.resources
+    scoped.resources = clean.resources
       .filter((item: unknown) => !/maricopa|马里科帕|馬里科帕/i.test(JSON.stringify(item)))
       .map(visit);
   }
@@ -743,7 +749,9 @@ function buildUserPrompt(caseDetails: CaseDetails, locusContext?: string | null)
     ? 'Not specified'
     : sanitizeInput(caseDetails.caseStage, 100);
 
-  const custody = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az' && ['yes', 'no'].includes(caseDetails.custodyStatus)
+  const custody = ['notArrested', 'notInCustody', 'no'].includes(caseDetails.custodyStatus)
+    ? 'Not currently in custody. Arrest history is unknown.'
+    : normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az' && ['yes', 'no'].includes(caseDetails.custodyStatus)
     ? arizonaCustody(caseDetails.custodyStatus) : caseDetails.custodyStatus;
   let prompt = `Provide general legal information for someone in this situation. Do not treat this as a case analysis — treat it as orientation for a person at this charge type, jurisdiction, and case stage:
 ${jurisdictionBlock ? `\n${jurisdictionBlock}\n` : ''}${collateralBlock ? `\n${collateralBlock}\n` : ''}${locusContext ? `\n${locusContext}\n` : ''}
@@ -753,6 +761,7 @@ BASIC CASE INFORMATION:
 - Case Stage: ${caseStageDisplay}
 - Custody or release status: ${sanitizeInput(custody, 100) || 'Not specified'}
 - Has Attorney: ${caseDetails.hasAttorney === true ? 'Yes' : caseDetails.hasAttorney === false ? 'No' : 'Not specified'}
+Possession alone does not identify a drug offense. A title excluding weapons does not allege a weapon. Only discuss drugs or weapons as alleged facts if affirmatively established by the exact selected charge. Do not infer an arrest history from current custody.
 Treat unanswered fields as unknown; do not infer representation, stage, or urgency from another selection.${stageUnknown ? `
 
 CASE STAGE UNKNOWN — DEADLINES OVERRIDE:

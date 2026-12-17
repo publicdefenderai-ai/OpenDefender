@@ -1,3 +1,4 @@
+import { selectedTopics, unsupportedTopic } from './guidance-topics';
 import { JURISDICTION_DEADLINE_RULES } from '@shared/jurisdiction-procedure-rules';
 /**
  * Legal Accuracy Validation Service
@@ -36,7 +37,7 @@ import { recordProviderMetric } from './operations-metrics';
 const LIVE_SOURCE_TIMEOUT_MS = 12_000;
 
 export interface ValidationIssue {
-  type: 'grade_mismatch' | 'citation_not_found' | 'penalty_mismatch' | 'jurisdiction_mismatch' | 'timeline_issue' | 'charge_not_found' | 'no_precedents' | 'weak_precedents' | 'contrary_precedent';
+  type: 'topic_mismatch' | 'grade_mismatch' | 'citation_not_found' | 'penalty_mismatch' | 'jurisdiction_mismatch' | 'timeline_issue' | 'charge_not_found' | 'no_precedents' | 'weak_precedents' | 'contrary_precedent';
   severity: 'error' | 'warning' | 'info';
   field: string;
   message: string;
@@ -309,11 +310,16 @@ function invalidArizonaArraignment(text: string, status: string | undefined, hel
   return false;
 }
 
-function checkNarrative(guidance: GuidanceToValidate, grade?: string): ValidationIssue[] {
+function checkNarrative(guidance: GuidanceToValidate, context: CaseContext, grade?: string): ValidationIssue[] {
+  const topics = selectedTopics(Array.isArray(context.charges) ? context.charges : [context.charges], context.jurisdiction);
   const issues: ValidationIssue[] = [];
 
   function visit(value: unknown, field: string) {
     if (typeof value === 'string') {
+      if (unsupportedTopic(value, topics, context.custodyStatus) && !issues.some(i => i.type === 'topic_mismatch')) {
+        issues.push({ type: 'topic_mismatch', severity: 'error', field,
+          message: 'The narrative asserts an unsupported allegation, consequence or custody fact.' });
+      }
       if (hasUnsupportedGrade(value, grade) && !issues.some(i => i.type === 'grade_mismatch')) {
         issues.push({ type: 'grade_mismatch', severity: 'error', field,
           message: 'A narrative grade is not established by the selected charge.' });
@@ -415,7 +421,7 @@ async function validateLegalGuidanceInternal(
   }
 
   const { issues, grade, charges: chargeResult, penalties: penaltyResult } = checkCatalog(guidance, context);
-  const narrative = [...checkNarrative(guidance, grade), ...checkArizonaFiling(guidance, context)];
+  const narrative = [...checkNarrative(guidance, context, grade), ...checkArizonaFiling(guidance, context)];
   tier1Issues.push(...issues, ...narrative);
   tier1ChecksPerformed += chargeResult.total + penaltyResult.total + narrative.length;
   tier1ChecksPassed += chargeResult.verified + penaltyResult.verified;
