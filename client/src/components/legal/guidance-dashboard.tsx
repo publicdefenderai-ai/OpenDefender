@@ -1361,7 +1361,9 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                   : link.kind === 'court'
                     ? 'findCourt'
                     : 'lifeSupport';
-                const action = () => guardedNavigate(link.href);
+                const action = link.kind === 'legalHelp' && onShowPublicDefender
+                  ? onShowPublicDefender
+                  : () => guardedNavigate(link.href);
                 return (
                   <Button
                     key={link.kind}

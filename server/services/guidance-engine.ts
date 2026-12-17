@@ -1,4 +1,5 @@
-import { arizonaSchedule } from './arizona-guidance';
+import { citationReminder } from './guidance-citation-reminder';
+import { arizonaSchedule, laterArizonaStage } from './arizona-guidance';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Enhanced Legal Guidance Generation Engine
@@ -474,6 +475,7 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
   // Get jurisdiction-specific rules
   const az = normalizeJurisdictionCode(jurisdiction) === 'az';
   const schedule = arizonaSchedule(caseData);
+  const later = laterArizonaStage(caseData);
   
   // Handle multiple charges - get specific charge data
   const chargeIds = (Array.isArray(charges) ? charges : [charges]).map(normalizeChargeId);
@@ -511,14 +513,14 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
     criticalAlerts: buildCriticalAlertsForCharges(caseData, specificCharges),
     immediateActions: buildImmediateActionsForCharges(caseData, stageData, specificCharges, fallbackChargeData),
     nextSteps: buildNextSteps(caseData, stageData),
-    deadlines: schedule?.deadlines ?? (isUnknownStage(caseStage) ? [] : buildDeadlines(caseData)),
+    deadlines: later ? [] : schedule?.deadlines ?? (isUnknownStage(caseStage) ? [] : buildDeadlines(caseData)),
     rights: buildRightsForCharges(specificCharges, caseStage),
     resources: buildResources(jurisdiction, hasAttorney),
     warnings: buildWarningsForCharges(caseData, specificCharges, fallbackChargeData),
     evidenceToGather: buildEvidenceForCharges(specificCharges, fallbackChargeData),
     courtPreparation: (stageData as any)?.courtPreparation || [],
     avoidActions: buildAvoidActionsForCharges(specificCharges, stageData),
-    timeline: schedule?.timeline ?? (isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, az ? 'AZ' : jurisdiction)),
+    timeline: later ? [later] : schedule?.timeline ?? (isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, az ? 'AZ' : jurisdiction)),
     mockQA: buildMockQA(caseData, specificCharges),
     collateralConsequences: buildCollateralConsequences(caseData, chargeTypeList),
     uncertainties: buildUncertainties(caseData, chargeTypeList),
@@ -1061,7 +1063,7 @@ function buildDeadlines(caseData: CaseData): GuidanceDeadline[] {
     });
   }
 
-  if (normalizeJurisdictionCode(jurisdiction) === 'az') return [{ event: 'Disclosure', timeframe: 'See court order and Rule 15.1', description: 'Timing depends on the court and the materials involved.', priority: 'normal' }];
+  if (normalizeJurisdictionCode(jurisdiction) === 'az') return !['arraignment','pretrial','pre-trial'].includes(caseData.caseStage) ? [] : [{ event: 'Disclosure', timeframe: 'See court order and Rule 15.1', description: 'Timing depends on the court and the materials involved.', priority: 'normal' }];
   deadlines.push({
     event: 'Discovery Deadline',
     timeframe: 'Check the court order and applicable disclosure rules with counsel',
@@ -1219,6 +1221,7 @@ function buildCaseTimeline(caseStage: string, jurisdiction?: string): Array<{sta
   // The Arizona arrest schedule is built separately. For later stages avoid
   // treating booking, a plea, or a preliminary hearing as completed facts.
   if (jurisdiction === 'AZ') {
+    if (!['arraignment','pretrial','pre-trial'].includes(caseStage)) return [];
     return [
       ...(caseStage === 'arraignment' ? [{ stage: 'Arraignment', description: 'The court addresses the charges and plea.', timeframe: 'See court notice', completed: false }] : []),
       { stage: 'Disclosure', description: 'Exchange of evidence and information', timeframe: 'See court order', completed: false },
@@ -1382,7 +1385,7 @@ function buildCollateralConsequences(caseData: CaseData, chargeType: string | st
 
 // Build uncertainty notices when key background information is missing or jurisdiction is generic
 function buildUncertainties(caseData: CaseData, fallbackChargeType?: string | string[]): UncertaintyItem[] {
-  const items: UncertaintyItem[] = [];
+  const items: UncertaintyItem[] = [citationReminder(caseData.language)];
   const jurisdiction = caseData.jurisdiction?.toUpperCase() || '';
 
   // No local procedure record is available.

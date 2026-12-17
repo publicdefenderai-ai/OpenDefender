@@ -1,6 +1,7 @@
 import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
 import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
-import { arizonaSchedule } from './arizona-guidance';
+import { citationReminder } from './guidance-citation-reminder';
+import { arizonaSchedule, laterArizonaStage } from './arizona-guidance';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Claude AI-Powered Legal Guidance Service
@@ -266,7 +267,10 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const schoolZonePattern = /\bschool[-\s]?(?:zone|grounds?)\b|\bnear\s+(?:a\s+)?school\b|\bproximity\s+to\s+(?:a\s+)?school\b/i;
   const blocked: RegExp[] = [];
   if (az) {
-    blocked.push(/\bMaricopa\b|马里科帕|馬里科帕/i);
+    // Use the supplied location only. The generated narrative is not a location signal.
+    const local = [caseDetails.arrestLocation, caseDetails.county, caseDetails.city].some(value =>
+      typeof value === 'string' && /^(?:(?:maricopa county|county of maricopa|phoenix)(?:(?:,\s*|\s+)(?:az|arizona))?|(?:马里科帕|馬里科帕)[县縣]|菲尼克斯|凤凰城|鳳凰城)$/i.test(value.trim()));
+    if (!local) blocked.push(/\bMaricopa\b|马里科帕|馬里科帕/i);
     if (ids.some(id => /^az-(?:aggravated-assault|assault-)/.test(id))) {
       blocked.push(/(?:first|second|third|[123](?:st|nd|rd))[ -]degree (?:aggravated )?assault|assault (?:in the )?(?:first|second|third) degree|(?:agresión|asalto) (?:en |de )?(?:primer|segundo|tercer) grado|[一二三]级(?:袭击|攻击|伤害)/i,
         /\bclass [1-6] felony|delito grave de clase [1-6]|[一二三四五六1-6]级重罪/i);
@@ -333,6 +337,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
         : pattern.test(sentence)
     ))
     .join(' ')
+    .replace(/([。！？]) +/gu, '$1')
     .trim();
 
   const visit = (value: any): any => {
@@ -384,6 +389,14 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
 // Apply the same source boundary before local validation on both SDK paths.
 function applySourceFacts(data: ClaudeGuidance, answers: CaseDetails) {
   data.chargeClassifications = classifyChargesForGuidance(selectedCharges(answers).map(c => c.id));
+  const reminder = citationReminder(answers.language);
+  data.uncertainties = [...(Array.isArray(data.uncertainties) ? data.uncertainties.filter(u => u?.note !== reminder.note) : []), reminder];
+  const later = laterArizonaStage(answers);
+  if (later) {
+    data.timeline = [later];
+    data.deadlines = data.deadlines.filter(d => !/arraign|initial appearance|preliminary hearing|disclosure|discovery|pretrial|lectura de cargos|comparecencia inicial|audiencia preliminar|divulgación|intercambio de pruebas|提审|首次出庭|预审|证据披露|审前/i.test(d.event));
+    return;
+  }
   const schedule = arizonaSchedule(answers);
   if (!schedule) return;
   const courtEvent = /arraign|initial appearance|preliminary hearing|indictment|grand jury|lectura de cargos|comparecencia inicial|audiencia preliminar|gran jurado|提审|首次出庭|预审|大陪审团/i;
@@ -1296,6 +1309,7 @@ export async function generateClaudeGuidance(
         jurisdiction: processedDetails.jurisdiction,
         charges: processedDetails.charges,
         caseStage: processedDetails.caseStage,
+        custodyStatus: processedDetails.custodyStatus,
       }, { includeExternalSources: false });
       setGuidanceValidation(guidance, validationResult);
       opsLog('guidance', `Core validation completed in ${Date.now() - validationStart}ms`);
@@ -1517,6 +1531,7 @@ export async function streamClaudeGuidance(
         jurisdiction: processedDetails.jurisdiction,
         charges: processedDetails.charges,
         caseStage: processedDetails.caseStage,
+        custodyStatus: processedDetails.custodyStatus,
       }, { includeExternalSources: false });
       setGuidanceValidation(guidance, validationResult);
       opsLog('guidance', `Stream core validation completed in ${Date.now() - validationStart}ms`);

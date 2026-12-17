@@ -1,6 +1,6 @@
 import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { priorityLabel, topicLabel } from '../locales/guidance-topics';
-import { needsArizonaReselection, arizonaReselectionNotice } from '@shared/arizona-assault';
+import { needsArizonaReselection, ArizonaChargeConfirmationError } from '@shared/arizona-assault';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { guidancePdfLabels, chinesePdfCaseValue } from "../locales/guidance-pdf";
 import zh from "../locales/zh";
@@ -231,7 +231,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     throw new OhioChargeConfirmationError();
   }
   if (hasHeldTexasBaseline(guidance)) throw new TexasBaselineConfirmationError();
-  if (needsArizonaReselection(guidance)) throw new Error(arizonaReselectionNotice(language));
+  if (needsArizonaReselection(guidance)) throw new ArizonaChargeConfirmationError(language);
   if (hasHeldNewYorkPlaceholder(guidance)) throw new NewYorkPlaceholderConfirmationError();
   if (needsDegreeReselection(guidance)) throw new Error(degreeNotice(language));
   const doc = new jsPDF();
@@ -1190,7 +1190,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(180, 140, 0);
-    doc.text(isChinese ? '尚不确定的事项' : isSpanish ? 'Áreas de Incertidumbre' : 'Areas of Uncertainty', margin, yPosition);
+    doc.text(isChinese ? '尚不确定的事项' : isSpanish ? 'Puntos por confirmar' : 'What to confirm with a lawyer', margin, yPosition);
     yPosition += 8;
 
     doc.setFontSize(10);

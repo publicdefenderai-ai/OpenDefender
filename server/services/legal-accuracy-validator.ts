@@ -1,3 +1,4 @@
+import { JURISDICTION_DEADLINE_RULES } from '@shared/jurisdiction-procedure-rules';
 /**
  * Legal Accuracy Validation Service
  *
@@ -103,6 +104,7 @@ interface CaseContext {
   jurisdiction: string;
   charges: string | string[];
   caseStage?: string;
+  custodyStatus?: string;
 }
 
 const CITATION_PATTERNS = [
@@ -259,6 +261,50 @@ function checkCatalog(guidance: GuidanceToValidate, context: CaseContext) {
     penalties: { total: Math.max(ids.length, classifications.length), verified } };
 }
 
+// Even a matching interval remains subject to the general narrative clock check.
+function checkArizonaFiling(guidance: GuidanceToValidate, context: CaseContext): ValidationIssue[] {
+  if (normalizeJurisdictionCode(context.jurisdiction) !== 'az') return [];
+  const { custodyStatus } = context;
+  const rules = JURISDICTION_DEADLINE_RULES.AZ;
+  const issues: ValidationIssue[] = [];
+  for (const deadline of guidance.deadlines ?? []) {
+    if (/arraignment/i.test(deadline.event) && typeof deadline.timeframe === 'string') {
+      const timeframeLower = deadline.timeframe.toLowerCase();
+      const released = ['released','ownRecognizance','recognizance','bail','out_on_bail','on_bail','released_on_bail','or_release'].includes(custodyStatus ?? '');
+      const expected = rules.releasedArraignmentHours
+        ? custodyStatus === 'detained' ? [rules.arraignmentHours] : released ? [rules.releasedArraignmentHours]
+          : [rules.arraignmentHours, rules.releasedArraignmentHours]
+        : [rules.arraignmentHours];
+      const mentionedHours = extractHoursFromTimeframe(timeframeLower);
+
+      const wrongTrigger = /\b(?:arrest|booking)\b/.test(timeframeLower);
+      if (wrongTrigger || (mentionedHours !== null && expected.every(hours => Math.abs(mentionedHours - hours) > 0))) {
+        issues.push({
+          type: 'timeline_issue',
+          severity: 'warning',
+          field: 'deadlines',
+          message: `Arraignment deadline may not match AZ rules`,
+          aiValue: deadline.timeframe,
+          expectedValue: rules.arraignment,
+          suggestion: rules.arraignment,
+        });
+      }
+    }
+
+  }
+  return issues;
+}
+
+function extractHoursFromTimeframe(timeframe: string): number | null {
+  const hoursMatch = timeframe.match(/(\d+)\s*hours?/i);
+  if (hoursMatch) return parseInt(hoursMatch[1]);
+
+  const daysMatch = timeframe.match(/(\d+)\s*days?/i);
+  if (daysMatch) return parseInt(daysMatch[1]) * 24;
+
+  return null;
+}
+
 function checkNarrative(guidance: GuidanceToValidate): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
 
@@ -361,7 +407,7 @@ async function validateLegalGuidanceInternal(
   }
 
   const { issues, charges: chargeResult, penalties: penaltyResult } = checkCatalog(guidance, context);
-  const narrative = checkNarrative(guidance);
+  const narrative = [...checkNarrative(guidance), ...checkArizonaFiling(guidance, context)];
   tier1Issues.push(...issues, ...narrative);
   tier1ChecksPerformed += chargeResult.total + penaltyResult.total + narrative.length;
   tier1ChecksPassed += chargeResult.verified + penaltyResult.verified;

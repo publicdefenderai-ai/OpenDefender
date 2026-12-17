@@ -63,6 +63,7 @@ export interface JurisdictionProcedureRule {
 
   // ── Structured data for AI prompt injection ───────────────────────────────
   arraignmentHours: number;
+  releasedArraignmentHours?: number;
   arraignmentSource: string;  // Specific statute or rule citation
 
   bailHearingHours: number;
@@ -597,6 +598,7 @@ export const JURISDICTION_PROCEDURE_RULES: Record<string, JurisdictionProcedureR
     speedy_trial: '150 days (felony, in custody) / 180 days (felony, not in custody) / 90 days (misdemeanor)',
     bail_hearing: '24 hours',
     arraignmentHours: 240, // In-custody filing interval only. Never an arrest-based clock.
+    releasedArraignmentHours: 720,
     arraignmentSource: 'Ariz. R. Crim. P. 14.2',
     bailHearingHours: 24,
     bailHearingSource: 'Ariz. R. Crim. P. 4.1; bail set at initial appearance',
@@ -1989,6 +1991,8 @@ export const DISCOVERY_DEADLINE_ESTIMATE_JURISDICTIONS: string[] = [
 // Format: { arraignment: string, speedy_trial: string, bail_hearing: string }
 // ─────────────────────────────────────────────────────────────────────────────
 export const JURISDICTION_DEADLINE_RULES: Record<string, {
+  arraignmentHours: number;
+  releasedArraignmentHours?: number;
   arraignment: string;
   speedy_trial: string;
   bail_hearing: string;
@@ -1997,6 +2001,8 @@ export const JURISDICTION_DEADLINE_RULES: Record<string, {
     state,
     {
       arraignment: rule.arraignment,
+      arraignmentHours: rule.arraignmentHours,
+      releasedArraignmentHours: rule.releasedArraignmentHours,
       speedy_trial: rule.speedy_trial,
       bail_hearing: rule.bail_hearing,
     },

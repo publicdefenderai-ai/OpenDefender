@@ -84,3 +84,21 @@ export function arizonaSchedule(answers: Answers) {
     timeframe: text('Depends on the court schedule', 'Según el calendario del tribunal', '取决于法院安排') });
   return { timeline, deadlines, released };
 }
+
+// The stage is reported by the user. Do not infer a verdict, a future trial or a filing date.
+export function laterArizonaStage(answers: Pick<Answers,'jurisdiction'|'caseStage'|'language'>) {
+  if (normalizeJurisdictionCode(answers.jurisdiction) !== 'az') return;
+  const i = answers.language?.startsWith('zh') ? 2 : answers.language?.startsWith('es') ? 1 : 0;
+  const stages: Record<string,string[]> = {
+    trial: ['Trial', 'Juicio', '审判'],
+    sentencing: ['Sentencing', 'Determinación de la pena', '量刑'],
+    appeal: ['Appeal', 'Apelación', '上诉'],
+  };
+  const stage = Object.hasOwn(stages, answers.caseStage) && stages[answers.caseStage][i];
+  if (!stage) return;
+  return { stage, completed:false,
+    timeframe:['See court notice','Según el aviso judicial','以法院通知为准'][i],
+    description:['The latest court order or notice identifies any scheduled proceedings.',
+      'La orden o el aviso judicial más reciente indica las actuaciones programadas.',
+      '已安排的程序以最新的法院命令或通知为准。'][i] };
+}
