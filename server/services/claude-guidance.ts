@@ -1,4 +1,4 @@
-import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
+import { hasProceduralClock, hasSentencingClaim, hasUnsupportedGrade, soleGuidanceGrade } from '@shared/guidance-claims';
 import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
 import { citationReminder } from './guidance-citation-reminder';
 import { arizonaCustody, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
@@ -191,7 +191,6 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
       title: charge.name,
       citation,
       categories: charge.categories?.length ? charge.categories : [charge.category],
-      displayTier: charge.category,
       description: citation && !hasSentencingClaim(charge.description) && !hasProceduralClock(charge.description) ? charge.description : null,
       // Citation confidence alone does not verify a sentencing range.
       maxPenalty: hasReviewedPenalty(charge) ? charge.maxPenalty : null,
@@ -208,9 +207,9 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
     'CATALOG CHARGE DETAILS: ' + JSON.stringify(reviewedDetails),
     ...(reviewedDetails.some(detail => detail.citation === null)
       ? ['A null citation is withheld. Do not infer or supply a statutory reference for that charge.'] : []),
-    'The categories array lists alternatives. displayTier is for catalog display/counting only, not the filed classification or a sentence prediction.',
+    'The categories array lists possible grades, not the filed classification or a sentence prediction. The application displays these separately. Do not assign a grade in generated text or infer a filed charge.',
     'A selection is a possible allegation, not proof of the facts in its description. Never infer an element, victim, injury, weapon or location. A null penalty means no range was supplied. Never supply missing facts from memory. Do not assume a felony alternative, qualifying prior conviction, registration requirement or enhancement applies without supporting facts. A generic prior-convictions answer does not establish a qualifying prior.',
-    'When the filing classification or triggering facts are unknown, explain the alternatives conditionally and ask the user to confirm the charged subdivision and classification with counsel.',
+    'When the filing classification or triggering facts are unknown, explain what the charging document could clarify without naming a grade.',
 
     `School-zone or location-based drug allegation status: ${schoolStatus}.`,
     'Discuss only the selected charges and facts that are independently relevant to them.',
@@ -236,9 +235,10 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh])
     .filter((label): label is string => !!label)
     .map(label => new RegExp(escapeRegExp(label), 'gi'));
+  const confirmedGrade = soleGuidanceGrade(selected);
   const unknownGrade = (text: string) => {
     const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
-    return hasUnsupportedDegree('', remainder) ||
+    return hasUnsupportedGrade(text, confirmedGrade) || hasUnsupportedDegree('', remainder) ||
       /\bclass [a-z0-9](?:-[iv]+)? (?:felony|misdemeanor)\b|delito (?:grave|menor) de clase [a-z0-9]|[一二三四五六七八九0-9A-Z]级(?:重罪|轻罪)/i.test(remainder);
   };
   const citations = selected.map(getVerifiedCitation).filter((value): value is string => !!value);
@@ -265,8 +265,13 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
       new RegExp(`(?:§|section)?\\s*${escapeRegExp(charge.code)}\\b`, 'i'),
     ]);
   const schoolZonePattern = /\bschool[-\s]?(?:zone|grounds?)\b|\bnear\s+(?:a\s+)?school\b|\bproximity\s+to\s+(?:a\s+)?school\b/i;
-  const blocked: RegExp[] = [];
+  // Neither intake path establishes that a recording or police encounter exists.
+  const recording = /\bbody[ -]?(?:worn[ -]?)?(?:cam(?:era)?s?|footage)\b|cámaras? (?:corporales?|de uniforme|corporal)|执法记录仪|随身摄像/i;
+  const blocked: RegExp[] = [recording];
   if (az) {
+    // No conviction history, restoration order or firearm restriction can
+    // be established from the intake. Withhold stand-alone provider claims.
+    blocked.push(/\bvot(?:e|es|ing|er)\b|\b(?:gun|firearm)s? (?:ban|rights?|prohibition)|\bvot(?:ar|o|ación)\b|derecho (?:a|de) (?:portar|poseer) armas|投票权|选举权|持枪权/iu);
     // No validated county is collected. Suppress local referrals and add a
     // statewide directory after filtering on both SDK paths.
     blocked.push(/\bMaricopa\b|马里科帕|馬里科帕/i);
@@ -349,6 +354,20 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   };
 
   const scoped = visit(data);
+  // Discard a whole unsupported recording alert, including any detached
+  // deadline or instructions left after the first sentence is removed.
+  if (Array.isArray(data?.criticalAlerts)) {
+    scoped.criticalAlerts = data.criticalAlerts
+      .filter((item: unknown) => typeof item === 'string' && !recording.test(item))
+      .map(visit).filter(Boolean);
+  }
+  if (az && Array.isArray(data?.collateralConsequences)) {
+    // Drop the associated timing and advice too, even if only the category
+    // names the issue. Keep the other case-specific consequences.
+    scoped.collateralConsequences = data.collateralConsequences
+      .filter((item: unknown) => !/vot(?:e|ing|er|o|ar|ación)|firearm|gun rights|armas de fuego|投票|选举|枪支|持枪/iu.test(JSON.stringify(item)))
+      .map(visit);
+  }
   // Reject the whole referral when a field identifies an unsupported county.
   // Otherwise its phone number or URL can survive removal of the office name.
   if (az && Array.isArray(data?.resources)) {
@@ -616,24 +635,9 @@ How to respond when a user raises one of these claims:
 - Then return immediately to accurate, actionable guidance.
 - Be respectful: people who raise these claims are often desperate and have received bad information. Correct directly, without condescension, and redirect to what actually helps.
 
-EVIDENCE URGENCY — ATTORNEY-ACTION NOTICE (distinct from the hard stops above):
-For early-stage cases only (arrest within the last ~72 hours, pre-arraignment, or first court appearance not yet occurred), scan the case description for facts that suggest specific types of time-sensitive evidence may exist. If found, add ONE item to criticalAlerts using the structure below. This is an attorney-action notice, not a user-action instruction — the user takes no direct action.
-
-Use this exact structure, filling in the specific evidence type based on the facts:
-"[Specific evidence type] may be relevant to your case. This type of evidence is often deleted within 24–72 hours. An attorney can send a formal letter to preserve it on your behalf — you should not contact businesses, witnesses, or others directly. This is one reason why reaching a lawyer today, not next week, matters."
-
-Evidence types and the case facts that trigger them:
-- "Surveillance footage from [specific location, e.g. the bar, the store, the parking lot]": any named business, bar, restaurant, store, parking lot, building lobby, or street intersection appears in the case description
-- "Dashcam or traffic camera footage": incident occurred on a road, involved a vehicle, or was a traffic stop
-- "Police body camera footage": police were present at the scene during or immediately after the incident
-- "Digital communications (texts, messages, or social media posts)": case involves communications between parties, especially in domestic violence, harassment, or threat charges
-- "Witness accounts": specific witnesses or bystanders are mentioned in the case description
-
-Rules:
-- Only add this alert if the case stage is early and the case description clearly supports it. Do not invent evidence types not suggested by the facts.
-- Do NOT say what the evidence will prove or what it is likely to show.
-- Do NOT tell the user to act themselves. The only user action is to reach a lawyer today.
-- This alert counts toward the criticalAlerts maximum.
+EVIDENCE QUESTIONS
+The questionnaire does not establish the incident setting, the presence of police or witnesses, recordings, or a retention deadline. Do not generate a recording or preservation alert from the charge, custody answer or stage. Frame evidence topics as questions for counsel. If represented, address questions to the existing lawyer.
+Use the overview for context, the timeline for events and the lawyer questions for unresolved facts. Give each issue one full explanation. Do not repeat a release condition, probation concern or charging uncertainty in every section.
 
 CASE COMPLEXITY ESCALATION:
 Certain case characteristics make the stakes significantly higher and reduce the ability of general orientation to be helpful. When any of the following are present, you MUST include a prominent escalation alert in criticalAlerts using the exact format below:
@@ -727,7 +731,11 @@ function buildUserPrompt(caseDetails: CaseDetails, locusContext?: string | null)
   // Legacy timing tables do not establish the triggering event or custody branch.
   const jurisdictionBlock = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az'
     ? buildJurisdictionContextBlock('AZ') : null;
-  const collateralBlock = buildCollateralConsequenceContextBlock(normalizeJurisdictionCode(caseDetails.jurisdiction), isDrugCase);
+  // The generic voting block assumes a conviction. The screener does not
+  // establish one, its jurisdiction, or the disposition of any prior case.
+  const collateralBlock = charges.length ? buildCollateralConsequenceContextBlock(
+    normalizeJurisdictionCode(caseDetails.jurisdiction), false, false,
+  ) : null;
   const selectedChargeScope = buildSelectedChargeScope(caseDetails);
 
   const stageUnknown = caseDetails.caseStageWasBlank === true || isUnknownStage(caseDetails.caseStage);

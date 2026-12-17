@@ -149,7 +149,7 @@ describe('normalized guidance surface parity', () => {
 
     const orderedValues = [
       'PARITY_OVERVIEW', 'PARITY_ALERT', 'PARITY_ACTION', 'PARITY_NEXT', 'PARITY_STAGE', 'PARITY_DEADLINE',
-      'PARITY_AVOID', 'PARITY_EVIDENCE', 'PARITY_WARNING', 'PARITYCOURTPREP', 'parity-charge', 'PARITY_RIGHT',
+      'PARITY_AVOID', 'PARITY_EVIDENCE', 'PARITY_WARNING', 'PARITYCOURTPREP', 'Fraudulent Use of an Access Card', 'PARITY_RIGHT',
       'PARITY_COLLATERAL', 'PARITY_QUESTION',
       'PARITY_UNCERTAINTY', 'PARITY_RESOURCE',
     ];
@@ -296,7 +296,8 @@ describe('normalized guidance surface parity', () => {
     expect(guidance.chargeClassifications[0].name).toBe('Claude Title Charge');
 
     const chat = buildGuidanceChatSummary(guidance);
-    expect(chat).toContain('Claude Title Charge: felony');
+    expect(chat).toContain('Claude Title Charge');
+    expect(chat).not.toContain('Claude Title Charge: felony');
     expect(chat).not.toContain('CLAUDE_INTERNAL_CODE');
 
     rendered.length = 0;
@@ -306,11 +307,31 @@ describe('normalized guidance surface parity', () => {
     expect(pdf).not.toContain('CLAUDE_INTERNAL_CODE');
   });
 
+  it.each([
+    ['ca-petty-theft', 'Misdemeanor / Infraction / Felony'],
+    ['ca-dui-23152-a', 'Misdemeanor / Felony'],
+    ['ca-grand-theft-firearm-487-d2', 'Felony'],
+  ])('rebuilds %s from its identity despite a stale saved title and grade', async (id, expected) => {
+    const plan = completeGuidance();
+    plan.caseData.charges = id;
+    plan.chargeClassifications = [{ id, name: 'STALE_TITLE', classification: 'infraction', categories: ['infraction'], code: 'old' }];
+    const chat = buildGuidanceChatSummary(plan);
+    const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan }));
+    for (const text of [chat, print]) {
+      expect(text).toContain(expected);
+      expect(text).not.toContain('STALE_TITLE');
+    }
+    await generateGuidancePDF(plan, 'en');
+    const output = rendered.join(' ');
+    expect(output).not.toContain('STALE_TITLE');
+    expect(output.split(expected.toUpperCase()).length).toBeGreaterThanOrEqual(3);
+  });
+
   it('exports every normalized case-plan field through the PDF download path', async () => {
     await generateGuidancePDF(completeGuidance(), 'en');
     const output = rendered.join('\n');
     [
-      'PARITY_ALERT', 'PARITY_OVERVIEW', 'Parity Charge', 'PARITY_ACTION',
+      'PARITY_ALERT', 'PARITY_OVERVIEW', 'Fraudulent Use of an Access Card', 'PARITY_ACTION',
       'PARITY_STAGE', 'PARITY_DEADLINE', 'PARITY_RIGHT', 'PARITY_NEXT',
       'PARITY_EVIDENCE', 'PARITY_WARNING', 'PARITYCOURTPREP',
       'PARITY_COLLATERAL', 'PARITY_COLLATERAL_ACTION',

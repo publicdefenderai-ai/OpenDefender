@@ -17,3 +17,24 @@ export function hasProceduralClock(text: string, timingField = false) {
   const clock = duration.test(text) || /\b(?:tomorrow|mañana)\b|明天|\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}\/\d{1,2}\/\d{2,4}\b/i.test(text);
   return clock && (timingField || procedural.test(text));
 }
+
+// A heading sourced from the catalog is separate from provider prose.
+// Never use a maximum/counting tier to disambiguate alternatives or to
+// assign a grade to one of several selected charges.
+type GradedCharge = { category: string; categories?: readonly string[] };
+export function soleGuidanceGrade(charges: readonly GradedCharge[]) {
+  if (charges.length !== 1) return undefined;
+  const { categories, category } = charges[0];
+  return categories?.length ? (categories.length === 1 ? categories[0] : undefined) : category;
+}
+
+const gradeNames = [
+  ['felony', /\bfelon(?:y|ies)\b|\bdelitos? (?:graves?|mayores?)\b|\bdelito mayor\b|重罪/iu],
+  ['misdemeanor', /\bmisdemeanou?rs?\b|\bdelitos? (?:menor(?:es)?|leves?)\b|轻罪|輕罪/iu],
+  ['infraction', /\binfractions?\b|\binfracci[oó]n(?:es)?\b|违章|违规|違規/iu],
+] as const;
+
+export function hasUnsupportedGrade(text: string, confirmed?: string) {
+  const clean = text.normalize('NFKC').replace(/[*_`\u200b-\u200d]/gu, '').replace(/\s+/gu, ' ');
+  return gradeNames.some(([grade, pattern]) => grade !== confirmed && pattern.test(clean));
+}

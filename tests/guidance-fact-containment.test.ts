@@ -110,3 +110,28 @@ it('does not use a default arrest clock for a released person, or borrow federal
     expect(JSON.stringify(result)).not.toMatch(/daysFromNow|within \d+ (hours|days)|taken into custody and booked/i);
   }
 });
+
+describe('classification and custody are separate from the catalog counting tier', () => {
+  it.each(['You have been charged with a **felony**.', 'Es un delito grave.', '属于重罪。'])(
+    'flags a grade in prose even when the structured record is exact (%s)', async overview => {
+      const result = await validateLegalGuidance({ overview, chargeClassifications: [correct] }, ca, options);
+      expect(result.isValid).toBe(false);
+      expect(result.issues.some(issue => issue.type === 'grade_mismatch')).toBe(true);
+      expect(result.confidenceScore).toBe(0);
+    },
+  );
+
+  it('distinguishes the petty theft exclusion from an actual firearm selection', () => {
+    const run = (id: string, custodyStatus: string) => generateEnhancedGuidance({
+      jurisdiction: 'CA', charges: [id], caseStage: 'arrest', custodyStatus,
+    });
+    for (const status of ['released', 'bail', 'notArrested']) {
+      const plan = run('ca-petty-theft', status);
+      expect(JSON.stringify(plan)).not.toMatch(/carrying weapons|weapons charge is pending|booking number|cellmates/i);
+      expect(plan.avoidActions.join(' ')).not.toContain('§ 484');
+    }
+    const detained = run('ca-grand-theft-firearm-487-d2', 'detained');
+    expect(JSON.stringify(detained.immediateActions)).toContain('carrying weapons');
+    expect(JSON.stringify(detained.immediateActions)).toContain('booking number');
+  });
+});

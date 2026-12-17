@@ -16,7 +16,7 @@ import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@share
 import { normalizeGuidance, type GuidanceViewModel } from "@shared/guidance-view-model";
 import { isTexasAmbiguousThreat, isTexasAmbiguousOfficerAssault, isTexasAmbiguousFraud, isTexasAmbiguousCollision, isTexasAmbiguousDelivery, isTexasAmbiguousVehicleBurglary, isTexasHeldCarrySelection, needsTexasChargeReselection } from "@shared/texas-reviewed";
 import { getVerifiedCitation } from "@shared/criminal-charges";
-import { resolveGuidanceCharge } from "@shared/guidance-charge-resolution";
+import { guidanceGradeText, guidanceChargeLabel, resolveGuidanceCharge } from "@shared/guidance-charge-resolution";
 
 // jsPDF's built-in fonts (helvetica, times, courier) only cover Latin/WinAnsi glyphs. Chinese
 // text renders as garbage without an embedded CJK font. This lazily fetches a GB2312-subset
@@ -380,9 +380,15 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   doc.setFontSize(10);
   doc.setFont(FONT_NAME, 'normal');
   
+  const stageLabels: Record<string, [string, string]> = {
+    arrest: ['Arrest', 'Arresto'], investigation: ['Investigation', 'Investigación'],
+    arraignment: ['Arraignment', 'Lectura de cargos'], pretrial: ['Pretrial', 'Antes del juicio'],
+    trial: ['Trial', 'Juicio'], sentencing: ['Sentencing', 'Sentencia'], appeal: ['Appeal', 'Apelación'],
+    unknown: ['Unknown', 'Se desconoce'], unsure: ['Unsure', 'No está seguro'],
+  };
   const summaryData = [
     [labels.yourState, caseData.jurisdiction ? caseData.jurisdiction.toUpperCase() : (isChinese ? '未知' : 'Unknown')],
-    [labels.processStage, isChinese ? chinesePdfCaseValue(caseData.caseStage, 'stage') : caseData.caseStage || 'Not specified'],
+    [labels.processStage, isChinese ? chinesePdfCaseValue(caseData.caseStage, 'stage') : stageLabels[caseData.caseStage]?.[isSpanish ? 1 : 0] || caseData.caseStage || (isSpanish ? 'Sin especificar' : 'Not specified')],
     [labels.inJail, isChinese ? chinesePdfCaseValue(caseData.custodyStatus, 'custody') : caseData.custodyStatus === 'ownRecognizance' ? (isSpanish ? 'En libertad bajo palabra' : 'Released on own recognizance') : caseData.custodyStatus || 'Not specified'],
     [labels.hasLawyer, caseData.hasAttorney == null ? (isChinese ? "未提供" : isSpanish ? "Sin especificar" : "Not specified") : caseData.hasAttorney ? labels.yes : labels.no],
   ];
@@ -401,16 +407,19 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     const citation = isNewYork || charge.id
       ? resolvedCharge ? getVerifiedCitation(resolvedCharge) : null
       : unresolvedCode && !savedFullCitation ? null : charge.verifiedCitation;
-    return { isNewYork, resolvedCharge, citation, unresolvedCode };
+    const label = guidanceChargeLabel(charge, resolvedCharge);
+    const name = formatChargeName(label.name);
+    const grades = guidanceGradeText(label.grades, language);
+    const suffix = grades ? ' - ' + (isChinese || isSpanish ? grades : grades.toUpperCase()) : '';
+    return { isNewYork, resolvedCharge, citation, unresolvedCode, name, suffix };
   }) ?? [];
   if (guidance.chargeClassifications && guidance.chargeClassifications.length > 0) {
     guidance.chargeClassifications.forEach((charge, idx) => {
-      const { citation } = chargeLookups[idx];
+      const { citation, name, suffix } = chargeLookups[idx];
       summaryData.push([
         idx === 0 ? labels.charges : '',
-        needsTexasChargeReselection(charge, caseData.jurisdiction) ? formatChargeName(charge.name) : citation
-          ? `${formatChargeName(charge.name)} (${citation}) - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`
-          : `${formatChargeName(charge.name)} - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`
+        needsTexasChargeReselection(charge, caseData.jurisdiction) ? name
+          : name + (citation ? ' (' + citation + ')' : '') + suffix,
       ]);
     });
   } else {
@@ -479,7 +488,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     guidance.practicalSupportLinks.length > 0 ||
     safe.immediateActions.length > 0
   ) {
-    checkPageBreak(30);
+    // Reserve the heading, introduction, priority marker and first action.
+    checkPageBreak(78);
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(0, 100, 200);
@@ -495,7 +505,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
 
     const writeActions = (items: Array<{ action: string; urgency?: string }>, title: string, intro?: string) => {
       if (!items.length) return;
-      checkPageBreak(25);
+      checkPageBreak(60);
       doc.setFontSize(11);
       doc.setFont(FONT_NAME, 'bold');
       doc.setTextColor(0, 0, 0);
@@ -826,9 +836,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
         yPosition = addText(notice[isChinese ? "zh" : isSpanish ? "es" : "en"], margin, yPosition + 6) + 6;
         return;
       }
-      const chargeHeader = `${formatChargeName(charge.name)} - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`;
-      doc.text(chargeHeader, margin, yPosition);
-      yPosition += 8;
+      const { name, suffix } = chargeLookups[chargeIdx];
+      yPosition = addText(name + suffix, margin, yPosition) + 1;
 
       const { resolvedCharge, isNewYork, unresolvedCode } = chargeLookups[chargeIdx];
       const isCalifornia = stateCode === 'ca';

@@ -25,10 +25,11 @@ const baseCase = {
 };
 
 describe('immediate action treatment', () => {
-  it('preserves an explicitly practical booking-information action when stage guidance repeats it', () => {
+  it('limits practical booking information to detention', () => {
     const result = generateEnhancedGuidance({
       ...baseCase,
       caseStage: 'arrest',
+      custodyStatus: 'detained',
     });
     const bookingAction = result.immediateActions.find(
       item => item.action === 'Write down your booking number and where you are',

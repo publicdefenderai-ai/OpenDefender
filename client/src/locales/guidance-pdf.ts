@@ -215,4 +215,3 @@ export function chinesePdfCaseValue(value: string | undefined, kind: 'stage' | '
   };
   return values[kind][value.toLowerCase()] ?? value;
 }
-

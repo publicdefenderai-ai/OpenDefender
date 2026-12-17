@@ -6,13 +6,13 @@ import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from "../shared/new-york-placehol
  * Tests (all target lines 444–451 of client/src/lib/pdf-generator.ts):
  *
  *  A. verifiedCitation populated →
- *     row reads "Murder (Ala. Code § 13A-6-2) - FELONY"
+ *     row reads "Murder (Ala. Code § 13A-6-2)"
  *
  *  B. verifiedCitation is null →
- *     row reads "Murder - FELONY" (no parenthetical)
+ *     row reads "Murder" (no parenthetical)
  *
  *  C. verifiedCitation is absent (field omitted entirely) →
- *     row reads "Murder - FELONY" (no parenthetical)
+ *     row reads "Murder" (no parenthetical)
  *
  *  D. Multiple charges — first charge carries the "Charges" label;
  *     subsequent charges carry an empty label.
@@ -278,6 +278,8 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     expect(JSON.stringify(mockDoc.text.mock.calls)).toContain("Select the specific Texas vehicle burglary charge");
   });
 
+  // The following legacy entries have only text codes and no unique identity.
+  // Preserve their citation behavior without promoting the saved grade.
   it('A: shows the citation parenthetical when verifiedCitation is populated', () => {
     generateGuidancePDF(
       makeGuidance([
@@ -294,7 +296,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     const rows = chargeRows();
     expect(rows).toHaveLength(1);
     expect(rows[0]).toBe(
-      'Murder (Ala. Code § 13A-6-2) - FELONY',
+      'Murder (Ala. Code § 13A-6-2)',
     );
   });
 
@@ -315,7 +317,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
 
     const rows = chargeRows();
     expect(rows).toHaveLength(1);
-    expect(rows[0]).toBe('Murder - FELONY');
+    expect(rows[0]).toBe('Murder');
     expect(rows[0]).not.toContain('(');
   });
 
@@ -336,7 +338,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
 
     const rows = chargeRows();
     expect(rows).toHaveLength(1);
-    expect(rows[0]).toBe('Murder - FELONY');
+    expect(rows[0]).toBe('Murder');
     expect(rows[0]).not.toContain('(');
   });
 
@@ -397,10 +399,10 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     expect(rows).toHaveLength(2);
     // First charge — verified
     expect(rows[0]).toBe(
-      'Murder (Ala. Code § 13A-6-2) - FELONY',
+      'Murder (Ala. Code § 13A-6-2)',
     );
     // Second charge — unverified
-    expect(rows[1]).toBe('Assault - MISDEMEANOR');
+    expect(rows[1]).toBe('Assault');
     expect(rows[1]).not.toContain('(');
   });
 

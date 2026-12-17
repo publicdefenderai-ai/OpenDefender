@@ -27,7 +27,7 @@ import { arizonaCustody } from './arizona-guidance';
 import { storage } from '../storage';
 import { classifyChargesForGuidance, getChargeById } from '@shared/criminal-charges';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
-import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
+import { hasProceduralClock, hasSentencingClaim, hasUnsupportedGrade, soleGuidanceGrade } from '@shared/guidance-claims';
 import { openLawsClient } from './openlaws-client';
 import { caseLawValidator, type PrecedentCase, type CaseLawValidationResult } from './case-law-validator';
 import { devLog, opsLog } from '../utils/dev-logger';
@@ -36,7 +36,7 @@ import { recordProviderMetric } from './operations-metrics';
 const LIVE_SOURCE_TIMEOUT_MS = 12_000;
 
 export interface ValidationIssue {
-  type: 'citation_not_found' | 'penalty_mismatch' | 'jurisdiction_mismatch' | 'timeline_issue' | 'charge_not_found' | 'no_precedents' | 'weak_precedents' | 'contrary_precedent';
+  type: 'grade_mismatch' | 'citation_not_found' | 'penalty_mismatch' | 'jurisdiction_mismatch' | 'timeline_issue' | 'charge_not_found' | 'no_precedents' | 'weak_precedents' | 'contrary_precedent';
   severity: 'error' | 'warning' | 'info';
   field: string;
   message: string;
@@ -259,6 +259,7 @@ function checkCatalog(guidance: GuidanceToValidate, context: CaseContext) {
   }
   // Count an omitted or withheld penalty as unverified, never as a pass.
   return { issues, charges: { total: ids.length, verified: expected.size },
+    grade: soleGuidanceGrade(Array.from(expected.values(), row => ({ category: row.classification, categories: row.categories }))),
     penalties: { total: Math.max(ids.length, classifications.length), verified } };
 }
 
@@ -308,11 +309,15 @@ function invalidArizonaArraignment(text: string, status: string | undefined, hel
   return false;
 }
 
-function checkNarrative(guidance: GuidanceToValidate): ValidationIssue[] {
+function checkNarrative(guidance: GuidanceToValidate, grade?: string): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
 
   function visit(value: unknown, field: string) {
     if (typeof value === 'string') {
+      if (hasUnsupportedGrade(value, grade) && !issues.some(i => i.type === 'grade_mismatch')) {
+        issues.push({ type: 'grade_mismatch', severity: 'error', field,
+          message: 'A narrative grade is not established by the selected charge.' });
+      }
       if (hasProceduralClock(value, field === 'timeframe') && !issues.some(i => i.type === 'timeline_issue')) {
         issues.push({ type: 'timeline_issue', severity: 'warning', field,
           message: 'The timing depends on the triggering event and applicable court rules.' });
@@ -409,8 +414,8 @@ async function validateLegalGuidanceInternal(
     tier1ChecksPassed += citationResult.verified;
   }
 
-  const { issues, charges: chargeResult, penalties: penaltyResult } = checkCatalog(guidance, context);
-  const narrative = [...checkNarrative(guidance), ...checkArizonaFiling(guidance, context)];
+  const { issues, grade, charges: chargeResult, penalties: penaltyResult } = checkCatalog(guidance, context);
+  const narrative = [...checkNarrative(guidance, grade), ...checkArizonaFiling(guidance, context)];
   tier1Issues.push(...issues, ...narrative);
   tier1ChecksPerformed += chargeResult.total + penaltyResult.total + narrative.length;
   tier1ChecksPassed += chargeResult.verified + penaltyResult.verified;

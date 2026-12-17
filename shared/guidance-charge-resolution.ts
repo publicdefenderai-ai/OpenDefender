@@ -77,3 +77,22 @@ export function resolveGuidanceCharge(
   if (!state && matches[0].jurisdiction === "TX") return resolveGuidanceCharge(classification, "TX");
   return getChargeById(matches[0].id);
 }
+
+/** Rebuild the reader label from the same resolved identity as the citation.
+ * Saved names and maximum counting tiers cannot override current alternatives. */
+export function guidanceChargeLabel(saved: GuidanceChargeClassification, row?: CriminalCharge) {
+  return {
+    name: row?.name ?? saved.name,
+    grades: row ? (row.categories?.length ? row.categories : [row.category])
+      : [],
+  };
+}
+
+export function guidanceGradeText(grades: string[], language: string) {
+  const labels: Record<string, string> = language.startsWith('zh')
+    ? { felony: '重罪', misdemeanor: '轻罪', infraction: '违章', violation: '违法行为' }
+    : language.startsWith('es')
+      ? { felony: 'Delito Grave', misdemeanor: 'Delito Menor', infraction: 'Infracción', violation: 'Infracción' }
+      : { felony: 'Felony', misdemeanor: 'Misdemeanor', infraction: 'Infraction', violation: 'Violation' };
+  return grades.map(grade => labels[grade] ?? grade).join(' / ');
+}

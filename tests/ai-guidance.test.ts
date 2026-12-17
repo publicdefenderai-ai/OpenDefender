@@ -595,7 +595,8 @@ describe('reviewed classification alternatives in the actual AI request', () => 
     const line = prompt.split('\n').find(l => l.startsWith('CATALOG CHARGE DETAILS: '))!;
     const details = JSON.parse(line.slice('CATALOG CHARGE DETAILS: '.length));
     expect(details).toHaveLength(2);
-    expect(details[0]).toMatchObject({ id: 'ca-hsc-11377-a', categories: ['misdemeanor','felony'], displayTier: 'felony' });
+    expect(details[0]).toMatchObject({ id: 'ca-hsc-11377-a', categories: ['misdemeanor','felony'] });
+    expect(details[0]).not.toHaveProperty('displayTier');
     expect(details[0].maxPenalty).toContain('Ordinarily up to 364 days');
     expect(details[0].maxPenalty).toContain('qualifying prior');
     expect(details[0].citation).toContain('11377(a)');
@@ -809,5 +810,47 @@ describe('Selected locations, stages and audit charges', () => {
       const prompt=mockMessagesCreate.mock.calls.at(-1)![0].messages[0].content;
       expect(prompt).toContain('- Charges: '+charge.name);
     }
+  });
+});
+
+describe('the model cannot choose a California filing grade', () => {
+  it('exercises every selectable California record against synthetic provider grades', async () => {
+    const { CALIFORNIA_CANONICAL_RECORDS } = await import('../shared/california-authority');
+    const { resolveGuidanceCharge, guidanceChargeLabel } = await import('../shared/guidance-charge-resolution');
+    const rows = CALIFORNIA_CANONICAL_RECORDS.filter(row => row.selectable);
+    expect(rows.length).toBeGreaterThanOrEqual(703);
+    for (const row of rows) {
+      const id = row.canonicalId;
+      const saved = { id, name: 'STALE', classification: 'felony', code: 'old' };
+      const label = guidanceChargeLabel(saved, resolveGuidanceCharge(saved, 'CA'));
+      expect(label.name, id).toBe(row.officialTitle);
+      expect(label.grades, id).toEqual(row.categories);
+      for (const grade of ['felony', 'misdemeanor', 'infraction']) {
+        if (row.categories?.length === 1 && row.categories[0] === grade) continue;
+        const scoped = scopeGuidanceToSelectedCharges({
+          overview: 'Your case is a ' + grade + '. Which subdivision appears on the notice?',
+        }, { ...BASE_CASE, jurisdiction: 'CA', charges: [id] } as any);
+        expect(scoped.overview, id).toBe('Which subdivision appears on the notice?');
+      }
+    }
+  }, 30000);
+
+  it.each(['It is a felony.', 'Se trata de un delito grave.', '这是重罪。'])(
+    'removes unsupported grades from nested text and retains useful questions (%s)', warning => {
+      const result = scopeGuidanceToSelectedCharges({
+        criticalAlerts: ['Police body camera footage may exist. Reach a lawyer today.'],
+        warnings: [warning, 'Police body camera footage is available.', 'Which release conditions apply?'],
+      }, { ...BASE_CASE, jurisdiction: 'CA', charges: ['ca-petty-theft'] } as any);
+      expect(result.warnings).toEqual(['Which release conditions apply?']);
+      expect(result.criticalAlerts).toEqual([]);
+    },
+  );
+
+  it('does not carry over voting and firearm consequences to an unknown Arizona charge', () => {
+    const result = scopeGuidanceToSelectedCharges({
+      collateralConsequences: ['Voting', 'Firearms', 'Housing'].map(category =>
+        ({ category, consequence: 'Possible impact', timing: 'Later', actionNote: 'What may apply?' })),
+    }, { ...BASE_CASE, jurisdiction: 'AZ', charges: [], chargesUnknown: true } as any);
+    expect(result.collateralConsequences.map((item: any) => item.category)).toEqual(['Housing']);
   });
 });

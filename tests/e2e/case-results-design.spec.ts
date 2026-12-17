@@ -127,7 +127,7 @@ test('Chinese PDF translates document and collateral labels without rewriting su
   await page.route('**/api/legal-guidance/design-results', route => route.fulfill({ json: { success: true, guidance: {
     ...guidance,
     caseData: { ...guidance.caseData, caseStage: 'arrest', custodyStatus: 'bail', hasAttorney: null },
-    chargeClassifications: [{ name: 'Example charge', classification: 'misdemeanor', code: '' }],
+    chargeClassifications: [{ id: 'or-driving-while-suspended-misdemeanor', name: 'Driving While Suspended or Revoked', classification: 'misdemeanor', code: '811.182' }],
     collateralConsequences: [{ category: 'housing', consequence: 'Saved housing qualification', timing: 'Only if the stated condition applies', actionNote: 'Saved discussion topic' }],
     mockQA: [{ question: 'Saved practice question', suggestedResponse: 'Saved response', explanation: 'Saved qualification' }],
   } } }));
@@ -142,7 +142,7 @@ test('Chinese PDF translates document and collateral labels without rewriting su
   const parser = new PDFParse({ data: new Uint8Array(await readFile(path)) });
   try {
     const text = (await parser.getText()).text.replace(/\s+/g, ' ');
-    for (const fragment of ['缴纳保释金后获释', '未提供', '轻罪', '您可能收到的文件', '文件', '用途', '刑罚之外：其他可能受到影响的事项', '住房', '领域', '后果', '何时', '可采取的行动', '案件练习问题', '参考回答', '传票/罚单', '逮捕令', '财物收据', '入监文件', '米兰达权利告知书', '提审通知', 'Saved housing qualification', 'Only if the stated condition applies', 'Saved discussion topic', 'Saved practice question', 'Saved response', 'Saved qualification', 'Example charge']) expect(text).toContain(fragment);
+    for (const fragment of ['缴纳保释金后获释', '未提供', '轻罪', '您可能收到的文件', '文件', '用途', '刑罚之外：其他可能受到影响的事项', '住房', '领域', '后果', '何时', '可采取的行动', '案件练习问题', '参考回答', '传票/罚单', '逮捕令', '财物收据', '入监文件', '米兰达权利告知书', '提审通知', 'Saved housing qualification', 'Only if the stated condition applies', 'Saved discussion topic', 'Saved practice question', 'Saved response', 'Saved qualification', 'Driving While Suspended or Revoked']) expect(text).toContain(fragment);
     for (const stale of ['Beyond the Sentence', 'Documents you may receive', 'Suggested Response', 'MISDEMEANOR', 'Not specified']) expect(text).not.toContain(stale);
   } finally {
     await parser.destroy();
@@ -666,5 +666,24 @@ test('release and supervision details survive narrow web, browser print and down
   for (const bytes of [printed, await readFile(path)]) {
     const parser = new PDFParse({data: new Uint8Array(bytes)});
     try { check((await parser.getText()).text); } finally { await parser.destroy(); }
+  }
+});
+
+test('Arizona assault choices offer the corresponding legislative text without the retired instruction', async ({ page }) => {
+  await setup(page);
+  await page.goto('/case-guidance');
+  await page.getByTestId('button-start-guidance').click();
+  await page.getByTestId('button-choose-rules').click();
+  await page.getByTestId('select-jurisdiction').click();
+  await page.getByRole('option', { name: 'Arizona', exact: true }).click();
+  await page.getByTestId('button-next-jurisdiction').click();
+  for (const [id, section] of [['az-aggravated-assault', '01204'], ['az-assault-misdemeanor', '01203']]) {
+    await page.locator('#charge-search').fill('assault');
+    await page.getByTestId('checkbox-charge-' + id).locator('..').click();
+    const link = page.getByTestId('link-statute-' + id);
+    await expect(link).toBeVisible();
+    await expect(link).toHaveAttribute('href', 'https://www.azleg.gov/ars/13/' + section + '.htm');
+    await expect(page.locator('.case-intake')).not.toContainText('RAJI Criminal §13-1203');
+    await expect(page.getByTestId('checkbox-charge-az-assault-in-the-first-degree')).toHaveCount(0);
   }
 });

@@ -1,3 +1,4 @@
+import { guidanceChargeLabel, guidanceGradeText, resolveGuidanceCharge } from './guidance-charge-resolution';
 import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { retiredArizonaAssault, needsArizonaReselection, arizonaReselectionNotice } from './arizona-assault';
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice, requiresNewYorkReselection } from './new-york-placeholder-hold';
@@ -113,7 +114,10 @@ export function buildGuidanceChatSummary(raw: unknown, language = 'en', ohioIds?
     criticalAlerts: guidance.criticalAlerts.length ? `**Urgent Takeaways**\n${bullet(guidance.criticalAlerts)}` : '',
     overview: guidance.overview ? `**Overview**\n${guidance.overview}` : '',
     charges: guidance.chargeClassifications.length
-      ? `**Your Charges**\n${bullet(guidance.chargeClassifications.map(item => `${item.name}: ${item.classification}`))}`
+      ? `**Your Charges**\n${bullet(guidance.chargeClassifications.map(item => {
+        const label = guidanceChargeLabel(item, resolveGuidanceCharge(item, guidance.caseData.jurisdiction));
+        return [label.name, guidanceGradeText(label.grades, language)].filter(Boolean).join(' · ');
+      }))}`
       : '',
     immediateActions: practicalPlan.length || legalInformationActions.length ? [
       practicalPlan.length

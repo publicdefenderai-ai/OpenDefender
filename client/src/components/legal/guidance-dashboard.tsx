@@ -80,6 +80,7 @@ import {
 } from "@shared/criminal-charges";
 import { needsTexasChargeReselection } from "@shared/texas-reviewed";
 import {
+  guidanceChargeLabel,
   resolveGuidanceCharge,
   type GuidanceChargeClassification,
 } from "@shared/guidance-charge-resolution";
@@ -628,6 +629,7 @@ function YourChargesSection({
     const dbCharge = authorityUnavailable
       ? undefined
       : resolveGuidanceCharge(classification, jurisdiction);
+    const label = guidanceChargeLabel(classification, dbCharge);
     const verifiedCitation = dbCharge ? getVerifiedCitation(dbCharge) : null;
     const isCalifornia = normalizedJurisdiction === 'CA';
     const isNewYork = normalizedJurisdiction === 'NY' || classification.id?.startsWith('ny-');
@@ -642,11 +644,11 @@ function YourChargesSection({
           dbCharge?.id,
         );
     return {
-      name: formatChargeName(classification.name),
+      name: formatChargeName(label.name),
       id: classification.id,
       code: classification.code,
       classification: classification.classification,
-      categories: classification.categories ?? dbCharge?.categories,
+      categories: label.grades,
       explanation,
       verifiedCitation,
       instructionRef: dbCharge ? getInstructionRef(dbCharge) : undefined,
@@ -684,12 +686,12 @@ function YourChargesSection({
               <div className="min-w-0">
                 <h4 className="break-words font-semibold text-foreground text-lg">{charge.name}</h4>
               </div>
-              {!(needsTexasChargeReselection(charge, jurisdiction) || (normalizedJurisdiction === "OH" && charge.needsReselection)) && (
+              {charge.categories.length > 0 && !charge.needsReselection && (
                 <Badge
                   variant="outline"
-                  className="shrink-0"
+                  className="max-w-full whitespace-normal break-words"
                 >
-                  {(charge.categories ?? [charge.classification])
+                  {charge.categories
                     .map(category => t(`chat.chargeSelector.categories.${category}`, category))
                     .join(" / ")}
                 </Badge>
@@ -1525,7 +1527,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
             <div className="mt-4 space-y-3" data-guidance-section="deadlines" data-testid="section-deadlines">
               <h3 className="flex items-center gap-2 font-semibold">
                 <Clock className="h-5 w-5 text-muted-foreground" />
-                {t('legalGuidance.dashboard.importantDates.title', 'Important Dates')}
+                {guidancePdfLabels[i18n.language.startsWith('zh') ? 'zh' : i18n.language.startsWith('es') ? 'es' : 'en'].importantDates}
               </h3>
               {guidance.deadlines.map((deadline, index) => (
                 <div key={`${deadline.event}-${index}`} className="rounded-lg border border-border p-3" data-testid={`deadline-${index}`}>

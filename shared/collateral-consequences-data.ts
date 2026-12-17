@@ -2270,7 +2270,7 @@ export function getCollateralConsequenceRule(
  * Returns null for low-confidence entries or unknown jurisdictions.
  */
 export function buildCollateralConsequenceContextBlock(
-  jurisdiction: string, includeDrugFelonyRules = true
+  jurisdiction: string, includeDrugFelonyRules = true, includeVoting = true
 ): string | null {
   const rule = getCollateralConsequenceRule(jurisdiction);
   if (!rule) return null;
@@ -2283,18 +2283,20 @@ export function buildCollateralConsequenceContextBlock(
 
   // Voting
   const vr = rule.voting;
-  if (vr.canVoteWhileIncarcerated) {
-    lines.push(`- Voting: ${rule.stateName} does NOT disenfranchise for felony convictions. People can vote even while incarcerated.`);
-  } else if (vr.restorationPoint === 'on_release') {
-    lines.push(`- Voting: Rights restored automatically upon release from incarceration. Parolees and probationers can vote.`);
-  } else if (vr.restorationPoint === 'supervision_complete') {
-    lines.push(`- Voting: Rights restored after completing all supervision (prison, parole, and probation).`);
-  } else if (vr.restorationPoint === 'waiting_period') {
-    lines.push(`- Voting: ${vr.waitingPeriodYears}-year waiting period after completing supervision. ${vr.automaticRestoration ? 'Automatic.' : 'Application required.'}`);
-  } else if (vr.restorationPoint === 'application_required') {
-    lines.push(`- Voting: Rights are NOT automatically restored. Application or petition required. ${vr.notes ?? ''}`);
-  } else if (vr.restorationPoint === 'permanent_bar') {
-    lines.push(`- Voting: Permanent disenfranchisement for some offenses. ${vr.notes ?? ''}`);
+  if (includeVoting) {
+    if (vr.canVoteWhileIncarcerated) {
+      lines.push(`- Voting: ${rule.stateName} does NOT disenfranchise for felony convictions. People can vote even while incarcerated.`);
+    } else if (vr.restorationPoint === 'on_release') {
+      lines.push(`- Voting: Rights restored automatically upon release from incarceration. Parolees and probationers can vote.`);
+    } else if (vr.restorationPoint === 'supervision_complete') {
+      lines.push(`- Voting: Rights restored after completing all supervision (prison, parole, and probation).`);
+    } else if (vr.restorationPoint === 'waiting_period') {
+      lines.push(`- Voting: ${vr.waitingPeriodYears}-year waiting period after completing supervision. ${vr.automaticRestoration ? 'Automatic.' : 'Application required.'}`);
+    } else if (vr.restorationPoint === 'application_required') {
+      lines.push(`- Voting: Rights are NOT automatically restored. Application or petition required. ${vr.notes ?? ''}`);
+    } else if (vr.restorationPoint === 'permanent_bar') {
+      lines.push(`- Voting: Permanent disenfranchisement for some offenses. ${vr.notes ?? ''}`);
+    }
   }
 
   // Employment
@@ -2323,7 +2325,7 @@ export function buildCollateralConsequenceContextBlock(
     }
   }
 
-  if (vr.notes) {
+  if (includeVoting && vr.notes) {
     lines.push(`- Note: ${vr.notes}`);
   }
 

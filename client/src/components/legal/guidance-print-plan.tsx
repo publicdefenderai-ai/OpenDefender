@@ -1,3 +1,5 @@
+import { getVerifiedCitation } from '@shared/criminal-charges';
+import { guidanceGradeText, guidanceChargeLabel, resolveGuidanceCharge } from '@shared/guidance-charge-resolution';
 import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { guidancePdfLabels } from '../../locales/guidance-pdf';
 import { priorityLabel, topicLabel } from '../../locales/guidance-topics';
@@ -131,12 +133,18 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
     case "charges":
       return guidance.chargeClassifications.length ? (
         <ul>
-          {guidance.chargeClassifications.map((charge, index) => (
-            <li key={index}>
-              <strong>{renderGuidanceRichText(charge.name)}:</strong> {renderGuidanceRichText(charge.classification)}
-              {charge.verifiedCitation && <>, {renderGuidanceRichText(charge.verifiedCitation)}</>}
-            </li>
-          ))}
+          {guidance.chargeClassifications.map((charge, index) => {
+            const current = resolveGuidanceCharge(charge, guidance.caseData.jurisdiction);
+            const label = guidanceChargeLabel(charge, current);
+            const citation = current && getVerifiedCitation(current);
+            return (
+              <li key={index}>
+                <strong>{renderGuidanceRichText(label.name)}</strong>
+                {label.grades.length > 0 && ' · ' + guidanceGradeText(label.grades, language)}
+                {citation && <>, {renderGuidanceRichText(citation)}</>}
+              </li>
+            );
+          })}
         </ul>
       ) : null;
     case "immediateActions":

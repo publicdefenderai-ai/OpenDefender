@@ -6,7 +6,7 @@ import { isUnknownStage } from "../../shared/guidance-answers";
 // Implements charge-specific, jurisdiction-specific, and case-stage guidance
 
 import { canOfferCharge } from '@shared/guidance-fact-policy';
-import { publicCharge, getChargeById, normalizeChargeId, getVerifiedCitation } from '../../shared/criminal-charges';
+import { publicCharge, getChargeById, normalizeChargeId } from '../../shared/criminal-charges';
 import { JURISDICTION_PROCEDURE_RULES, PRELIMINARY_HEARING_ESTIMATE_JURISDICTIONS, DISCOVERY_DEADLINE_ESTIMATE_JURISDICTIONS } from '../../shared/jurisdiction-procedure-rules';
 
 interface CaseData {
@@ -321,7 +321,7 @@ const chargeGuidance = {
   'weapons': {
     name: 'Weapons Offense',
     immediateActions: [
-      'Possessing weapons while a weapons charge is pending can result in additional charges and typically affects bail conditions — attorneys flag this as a priority concern.',
+      'Do the court papers list any limits on possessing or carrying weapons?',
       'Document any legal ownership or permits',
       'Identify witnesses to the circumstances',
       'Review storage and transport laws'
@@ -340,7 +340,7 @@ const chargeGuidance = {
       'Question identification of weapon type'
     ],
     collateralConsequences: [
-      'Permanent firearm ownership prohibition',
+      'Possible restrictions on firearm possession',
       'Enhanced penalties for other offenses',
       'Professional license impacts',
       'Immigration consequences'
@@ -384,7 +384,6 @@ const stageGuidance = {
       '**Right to Silence**: Answering questions before consulting an attorney is something legal professionals consistently advise against; anything said can be used in the case.',
       '**Legal Representation**: Requesting an attorney before responding to questions is a constitutional right and a standard first step at this stage.',
       '**Compliance and Counsel**: Complying with lawful officer instructions and requesting an attorney are not in conflict; attorneys advise doing both.',
-      'Write down your booking number and where you are'
     ],
     immediateDeadlines: [
       'Court appearance according to the notice',
@@ -400,7 +399,6 @@ const stageGuidance = {
       'You have the right to know what you\'re being charged with'
     ],
     avoidActions: [
-      'Don\'t talk about your case with other people in jail',
       'Signing documents or waivers without attorney review can limit legal options — attorneys advise reviewing any paperwork with counsel before signing.',
       'Waiving rights before consulting an attorney — including the right to silence — can significantly affect how a case proceeds.',
       'Don\'t fight back or resist when being arrested'
@@ -492,10 +490,11 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
   // before being passed to consequence / uncertainty builders.
   const chargeTypeList: string[] = Array.from(
     new Set(chargeIds.map(id => {
+      // Descriptions contain exceptions and comparisons, including the
+      // firearm exclusion in California petty theft. Use identity only.
       const charge = getChargeById(id);
-      return identifyChargeType(
-        `${id} ${charge?.name ?? ''} ${charge?.description ?? ''}`.toLowerCase(),
-      );
+      if (charge && !specificCharges.some(row => row.id === charge.id)) return 'default';
+      return identifyChargeType(`${id} ${charge?.name ?? ''}`.toLowerCase());
     }))
   );
   // Keep a single "fallback" type for legacy helpers that still expect one value.
@@ -519,7 +518,7 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
     warnings: buildWarningsForCharges(caseData, specificCharges, fallbackChargeData),
     evidenceToGather: buildEvidenceForCharges(specificCharges, fallbackChargeData),
     courtPreparation: (stageData as any)?.courtPreparation || [],
-    avoidActions: buildAvoidActionsForCharges(specificCharges, stageData),
+    avoidActions: buildAvoidActionsForCharges(specificCharges, stageData, caseData),
     timeline: later ? [later] : schedule?.timeline ?? (isUnknownStage(caseStage) ? [] : buildCaseTimeline(caseStage, az ? 'AZ' : jurisdiction, caseData.language)),
     mockQA: buildMockQA(caseData, specificCharges),
     collateralConsequences: buildCollateralConsequences(caseData, chargeTypeList),
@@ -800,8 +799,10 @@ function buildImmediateActionsForCharges(caseData: CaseData, stageData: any, spe
       { action: '**Right to Silence**: Answering questions before consulting an attorney is something legal professionals consistently advise against; anything said can be used in the case.', urgency: 'urgent', treatment: 'legal-information' },
       { action: '**Legal Representation**: Requesting an attorney before responding to questions is a constitutional right and a standard first step at this stage.', urgency: 'urgent', treatment: 'legal-information' },
       { action: '**Compliance and Counsel**: Complying with lawful officer instructions and requesting an attorney are not in conflict; attorneys advise doing both.', urgency: 'urgent', treatment: 'legal-information' },
-      { action: 'Write down your booking number and where you are', urgency: 'high', treatment: 'practical' }
     );
+    if (caseData.custodyStatus === 'detained') {
+      actions.push({ action: 'Write down your booking number and where you are', urgency: 'high', treatment: 'practical' });
+    }
   }
   
   // Add stage-specific critical actions with URGENT priority
@@ -900,7 +901,7 @@ function buildWarningsForCharges(caseData: CaseData, specificCharges: any[], fal
   
   // Add charge-specific warnings based on charge category
   specificCharges.forEach(charge => {
-    if (charge.category === 'felony') {
+    if (charge.category === 'felony' && !(charge.categories?.length > 1)) {
       warnings.push(`${charge.name}: Potential consequences include restitution requirements`);
     }
     if (charge.jurisdiction === 'Federal') {
@@ -929,7 +930,7 @@ function buildEvidenceForCharges(specificCharges: any[], fallbackChargeData: any
   return Array.from(new Set(evidence)); // Remove duplicates
 }
 
-function buildAvoidActionsForCharges(specificCharges: any[], stageData: any): string[] {
+function buildAvoidActionsForCharges(specificCharges: any[], stageData: any, caseData: CaseData): string[] {
   const avoidActions: string[] = [];
   
   // Add stage-specific avoid actions
@@ -939,20 +940,13 @@ function buildAvoidActionsForCharges(specificCharges: any[], stageData: any): st
   
   // Add general avoid actions for arrest/detention
   avoidActions.push(
-    'Do not discuss case with cellmates',
+    ...(caseData.custodyStatus === 'detained' ? ['Do not discuss case with cellmates'] : []),
     'Documents and waivers signed without attorney review can limit legal options — attorneys advise reviewing any paperwork with counsel first.',
     'Waiving rights before consulting an attorney can significantly affect how a case proceeds.'
   );
   
   // Add charge-specific avoid actions
   specificCharges.forEach(charge => {
-    if (charge.category === 'felony') {
-      const citationLabel = getVerifiedCitation(charge);
-      avoidActions.push(
-        `Contact with the alleged victim while charges are pending can result in additional charges or bail violations` +
-        (citationLabel ? ` (${citationLabel})` : '') + '.',
-      );
-    }
     if (charge.name.toLowerCase().includes('domestic')) {
       avoidActions.push('Do not violate any restraining orders');
     }
@@ -1342,9 +1336,9 @@ export const CHARGE_CONSEQUENCE_MAP: Record<string, CollateralConsequenceItem[]>
   weapons: [
     {
       category: 'firearms',
-      consequence: 'A felony conviction results in a permanent federal prohibition on owning or possessing any firearm or ammunition for life.',
-      timing: 'Upon felony conviction',
-      actionNote: 'Any prior firearms must be transferred to a third party or surrendered. Failure to comply is a separate federal felony.',
+      consequence: 'Restrictions on firearms or ammunition can depend on the exact charge, the outcome and any court orders.',
+      timing: 'Depends on the order or case outcome',
+      actionNote: 'Which restrictions, if any, apply now and which could change with the outcome?',
     },
   ],
 };
