@@ -5264,7 +5264,6 @@ export default {
       "title": "Development Roadmap",
       "subtitle": "Our Vision for the Future",
       "description": "Track our progress as we build the most comprehensive free legal assistance platform. This roadmap is transparent, data-driven, and focused on expanding access to justice.",
-      "openSourceNote": "This project is open-source (MIT License for code, CC0 for documentation) and built in public. We're committed to transparency in development and decision-making.",
       "progressTitle": "Development Progress"
     },
     "mission": {
@@ -5479,7 +5478,7 @@ export default {
     "hero": {
       "title": "Mission Statement",
       "subtitle1": "Public defense in America is underfunded and overstretched. Public defenders and their allies are asked to do the impossible with almost nothing. The gap between what people need and what the system provides is structural, and has gone unaddressed for too long. If you can afford a private attorney or advisors, you already know how the system works differently for you. If, like most people, you can't, you've been left to figure it out on your own. OpenDefender was built to change that.",
-      "subtitle2": "OpenDefender is a public good dedicated to providing timely, useful, and accessible assistance to individuals facing the US criminal justice or immigration enforcement systems on their own. The site is fully open source, ensuring it remains free and accessible for all who need it."
+      "subtitle2": "OpenDefender is a public good dedicated to providing timely, useful, and accessible assistance to individuals facing the US criminal justice or immigration enforcement systems on their own. The site is free to use. Our code is open source under the MIT License."
     },
     "publicGood": {
       "text": "Free to use · No account required · No paywall · No data sold, ever"
@@ -8726,8 +8725,8 @@ export default {
     },
     "aboutProject": {
       "title": "About This Project",
-      "p1": "OpenDefender is a free, open source resource for people navigating the U.S. criminal justice and immigration systems, and for the practical life disruptions those systems create. It provides general rights information, early advocacy guidance, and practical support resources covering housing, employment, finances, family, mental health, immigration, and record clearing. It is not a legal service and does not provide legal advice.",
-      "p2": "You're welcome to use it, share it, change it, or build on it however you'd like."
+      "p1": "OpenDefender is a free resource for people navigating the U.S. criminal justice and immigration systems, and for the practical life disruptions those systems create. It provides general rights information, early advocacy guidance, and practical support resources covering housing, employment, finances, family, mental health, immigration, and record clearing. It is not a legal service and does not provide legal advice.",
+      "p2": "You can share, adapt and build on these resources under the terms described in the licensing section below."
     },
     "noGuarantees": {
       "title": "No Guarantees",
@@ -8771,7 +8770,8 @@ export default {
       "openlaws": "Live statute text across 50 states, D.C., Puerto Rico, and Federal law.",
       "govinfo": "Federal criminal statutes (Title 18 U.S.C.) from the U.S. Government Publishing Office.",
       "courtlistener": "Federal and state case law and court documents from the Free Law Project.",
-      "locusDesc": "Municipal and county ordinance text used for local-ordinance charges (loitering, trespass, disorderly conduct, and similar offenses commonly prosecuted under city or county code). Citation: Peskoff, Barrow, Vu & Davenport et al. (2026),",
+      "locusDesc": "Municipal and county ordinance text used for local-ordinance charges (loitering, trespass, disorderly conduct, and similar offenses commonly prosecuted under city or county code). Citation:",
+      "locusDataset": "Dataset",
       "locusLicensed": "Licensed under",
       "bjs": "National crime statistics used for outcome data.",
       "legiscan": "Bill tracking for monitoring statute changes.",
@@ -8787,16 +8787,17 @@ export default {
       "title": "Open Source Licensing",
       "intro": "OpenDefender uses a dual-license structure to maximize both code reuse and access to justice:",
       "codeLicenseLabel": "Code (MIT License):",
-      "codeLicenseBody": "All source code is open source under the MIT License, allowing free use, modification, and distribution with attribution.",
+      "codeLicenseBody": "You can use, change and share OpenDefender’s own code. Include the copyright and permission notices in all copies or substantial portions of the software.",
       "contentLicenseLabel": "Content (CC0 Public Domain):",
-      "contentLicenseBody": "All non-code content — informational resources, practical guides, and templates — is released to the public domain under CC0, meaning anyone can use it without restrictions or attribution requirements.",
+      "contentLicenseBody": "Under CC0, we dedicate to the public domain all rights in non-code content that we have the authority to release. Third-party rights and license terms still apply, including to material we quote, translate or adapt. LOCUS-v1 ordinance data is licensed under CC BY-NC 4.0 for noncommercial use with attribution. See the credits in",
+      "creditEnd": ".",
       "githubPre": "The public repository is available",
       "githubLink": "on GitHub",
       "githubPost": "."
     },
     "trademark": {
       "title": "Trademark Notice",
-      "body": "The CC0 public domain dedication does not apply to the \"OpenDefender\" name or logo. Those are trademarks and are not included. You are free to use, adapt, and share the content and code, but please don't use the OpenDefender name or logo in a way that suggests your project is officially part of or affiliated with this one."
+      "body": "CC0 excludes the OpenDefender name and logo. Please avoid using these marks in a way that suggests official affiliation or endorsement."
     },
     "noEndorsement": {
       "title": "No Endorsement",
