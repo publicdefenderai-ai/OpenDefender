@@ -157,6 +157,23 @@ test('chat clear-session uses the shared confirmation and clears recovery data',
   expect(await page.evaluate(() => sessionStorage.getItem('open-defender:case-guidance-recovery'))).toBeNull();
 });
 
+test('New Session recovers after the server identity expires', async ({ page }) => {
+  await setup(page);
+  await page.route('**/api/legal-guidance/rules', route => route.fulfill({ json: result }));
+  await page.route('**/api/session/chat-parity-result', route => route.fulfill({
+    status: 404, json: { success: false, code: 'NO_ACTIVE_RECORDS' },
+  }));
+  await page.goto('/case-guidance');
+  await page.getByTestId('button-start-guidance').click();
+  await intake(page, 'rules', false);
+  await page.getByTestId('button-generate-guidance').click();
+  await page.getByTestId('button-new-session').first().click();
+  await expect(page.getByText('Local answers cleared', { exact: true }).first()).toBeVisible();
+  await expect(page.getByTestId('guidance-dashboard')).toHaveCount(0);
+  await page.getByTestId('button-choose-rules').click();
+  await expect(page.getByTestId('select-jurisdiction')).toBeVisible();
+});
+
 test('an empty session reports local cleanup without claiming server deletion', async ({ page }) => {
   await setup(page);
   await page.route('**/api/session/clear', route => route.fulfill({

@@ -28,12 +28,14 @@ export function browserSession(secret: string, secure: boolean) {
     if (!match) return callback(null, undefined);
     const privacyExpiresAt = Number(match[1]);
     const remaining = privacyExpiresAt - Date.now();
-    if (!(remaining > 0 && remaining <= PRIVATE_RECORD_TTL_MS)) return callback(null, undefined);
+    // Tolerate a slightly faster issuer, never an already-expired identity.
+    if (remaining <= 0 || remaining > PRIVATE_RECORD_TTL_MS + 60_000) return callback(null, undefined);
+    const maxAge = Math.min(remaining, PRIVATE_RECORD_TTL_MS);
     get(id, (error, value) => {
       if (error || value) return callback(error, value);
       const restored = {
         privacyExpiresAt,
-        cookie: Object.assign(new session.Cookie(), options, { maxAge: remaining, originalMaxAge: remaining }),
+        cookie: Object.assign(new session.Cookie(), options, { maxAge, originalMaxAge: maxAge }),
       };
       callback(null, restored);
     });

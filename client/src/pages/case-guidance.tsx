@@ -804,7 +804,15 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     clearLocalAnswers();
     try {
       if (guidanceResult?.sessionId) {
-        await deleteGuidance.mutateAsync(guidanceResult.sessionId);
+        try {
+          await deleteGuidance.mutateAsync(guidanceResult.sessionId);
+        } catch (error) {
+          if ((error as { code?: string })?.code !== 'NO_ACTIVE_RECORDS') throw error;
+          toast({
+            title: t('case.clearSession.localTitle'),
+            description: t('case.clearSession.localMessage'),
+          });
+        }
       }
       setGuidanceResult(null);
       setRetryCaptchaAttempt((attempt) => attempt + 1);

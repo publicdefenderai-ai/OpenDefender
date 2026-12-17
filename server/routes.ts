@@ -2503,9 +2503,13 @@ export async function registerRoutes(
   }
 
   async function confirmedClear(req: Request, res: Response, caseId?: string) {
-    if (!coordinator || !req.sessionID || res.locals.newBrowserSession) return unconfirmed(res);
+    if (!coordinator) return unconfirmed(res);
+    if (!req.sessionID || res.locals.newBrowserSession) {
+      return res.status(404).json({ success: false, code: 'NO_ACTIVE_RECORDS' });
+    }
     try {
-      const confirmed = await coordinator.clear(req.sessionID, caseId, caseId ? undefined : req.body?.sessionId);
+      const confirmed = await coordinator.clear(req.sessionID, caseId);
+      if (confirmed === 'foreign') return res.status(403).json({ success: false, code: 'SESSION_EXPIRED' });
       if (confirmed === 'empty') {
         return res.status(404).json({ success: false, code: 'NO_ACTIVE_RECORDS' });
       }
@@ -2524,6 +2528,7 @@ export async function registerRoutes(
         return res.status(400).json({ success: false, error: "Valid session ID required" });
       }
 
+      if (coordinator && res.locals.newBrowserSession) return confirmedClear(req, res, sessionId);
       // Reject local mismatches early. The shared check also binds each
       // ticket to its original browser, including after a worker restart.
       const recordedOwner = guidanceSessionOwners.get(sessionId);
@@ -2561,22 +2566,10 @@ export async function registerRoutes(
 
       // The caller can relinquish its own access even when the given case
       // is stale or foreign. Never revoke using the requested case's owner.
-      if (!coordinator) revokeBrowserWork(req.sessionID);
-      const recordedOwner = requestedSessionId
-        ? guidanceSessionOwners.get(requestedSessionId)
-        : undefined;
-      if (recordedOwner && req.sessionID && req.sessionID !== recordedOwner) {
-        return res.status(403).json({
-          success: false,
-          code: 'SESSION_EXPIRED',
-          error: 'Your session has expired.',
-        });
-      }
-
+      revokeBrowserWork(req.sessionID);
       if (coordinator) return confirmedClear(req, res);
-      // A supplied ID is an ownership check, not a limit on an explicit clear.
+      // Only the signed browser identity determines the scope of a clear.
       const sessionIds = new Set<string>();
-      if (requestedSessionId) sessionIds.add(requestedSessionId);
       if (req.sessionID) {
         for (const [id, owner] of guidanceSessionOwners) {
           if (owner === req.sessionID) sessionIds.add(id);
@@ -3553,10 +3546,15 @@ export async function registerRoutes(
         if (state.binding) batchTickets.delete(state.binding);
       });
       if (!ticket) return unconfirmed(res);
+      const retire = () => {
+        if (res.writableFinished && state.binding) return;
+        publicBatches.revoke(key);
+        if (state.binding) batchTickets.delete(state.binding);
+        void coordinator.discard(ticket).catch(() => errLog('Batch registration cleanup failed'));
+      };
+      if (res.destroyed) return retire();
       res.locals.batch = { ticket, key, state };
-      res.once('finish', () => {
-        if (!state.binding) void coordinator.discard(ticket).catch(() => errLog('Batch registration cleanup failed'));
-      });
+      res.once('close', retire);
       next();
     } catch {
       return unconfirmed(res);
@@ -3565,8 +3563,8 @@ export async function registerRoutes(
   app.post("/api/document-summary/batch",
     requireServiceBudget('document-summarizer'),
     batchSubmitRateLimiter,
-    trackBatch,
     requireCaptcha,
+    trackBatch,
     (req, res, next) => {
       batchDocumentUpload.array('documents')(req, res, (err) => {
         if (err instanceof multer.MulterError && err.code === 'LIMIT_FILE_SIZE') {
@@ -3615,11 +3613,13 @@ export async function registerRoutes(
         const owner = req.sessionID;
         const { ticket, key, state } = res.locals.batch ?? { key: owner };
         if (coordinator && (!ticket || !await coordinator.active(ticket))) return unconfirmed(res);
+        if (res.destroyed) return;
         const result = await publicBatches.submit(
           key, () => createSummaryBatch(documents),
         );
         (req as any).files = null;
 
+        if (res.destroyed) return;
         if (!result) return res.status(403).json({ success: false, error: 'Session unavailable.' });
         if (ticket) {
           state.binding = owner + '/' + result.batchId;
@@ -3997,7 +3997,9 @@ export async function registerRoutes(
   );
 
   const httpServer = createServer(app);
-  httpServer.once('close', () => coordinator?.close());
+  httpServer.once('close', () => {
+    void coordinator?.close().catch(() => errLog('Session cleanup unavailable on shutdown'));
+  });
   return httpServer;
 }
 

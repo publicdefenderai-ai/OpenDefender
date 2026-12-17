@@ -50,6 +50,9 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       const empty = await call(b,'session/clear',unused,'POST');
       expect(empty.status).toBe(404);
       expect(await empty.json()).toEqual({ success:false, code:'NO_ACTIVE_RECORDS' });
+      const noCookie = await call(a,'session/clear','','POST');
+      expect(noCookie.status).toBe(404);
+      expect((await noCookie.json()).code).toBe('NO_ACTIVE_RECORDS');
       const notice = await supported.json();
       expect(notice.privacyNotice.anthropicRetention).toMatch(/generally.*30 days.*exceptions.*safety.*legal/);
       const first = await create(a);
@@ -59,8 +62,11 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect(second.cookie).toBeUndefined();
       const foreign = await create(b);
       const path = 'legal-guidance/' + first.id;
-      expect((await call(b,'session/clear',foreign.cookie,'POST',{ sessionId: first.id })).status).toBe(503);
-      expect((await call(a,'session/' + first.id,cookie.slice(0,-2)+'!!','DELETE')).status).toBe(403);
+      const other = await create(a);
+      expect((await call(a,'session/clear',other.cookie,'POST',{ sessionId: first.id })).status).toBe(200);
+      expect(await inspect({ read: other.id })).toBe(false);
+      expect(await inspect({ read: first.id })).toBe(true);
+      expect((await call(a,'session/' + first.id,cookie.slice(0,-2)+'!!','DELETE')).status).toBe(404);
       expect((await call(b,'case-feedback',cookie,'POST',{ sessionId:first.id, caseId:'example',
         caseName:'Sample', jurisdiction:'CA', isHelpful:true })).status).toBe(200);
       expect((await call(b,'privacy-consent',cookie,'POST',{ sessionId:first.id,
@@ -68,7 +74,7 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect((await call(b,'guidance/flag',cookie,'POST',{ sessionIdHash:first.id, flagReason:'unclear' })).status).toBe(200);
       expect(await inspect({ related: first.id },1)).toEqual([1,1,1]);
       expect((await call(a,path,cookie)).status).toBe(200);
-      expect((await call(b,'session/' + first.id,foreign.cookie,'DELETE')).ok).toBe(false);
+      expect((await call(b,'session/' + first.id,foreign.cookie,'DELETE')).status).toBe(403);
       expect((await call(a,path,cookie)).status).toBe(200);
       expect((await call(b,'session/' + first.id,cookie,'DELETE')).status).toBe(200);
       expect(await inspect({ read: first.id })).toBe(false);
@@ -78,8 +84,10 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect((await call(b,'guidance/flag',cookie,'POST',{ sessionIdHash:first.id, flagReason:'unclear' })).status).toBe(503);
       expect((await call(a,path,cookie)).status).toBe(404);
       expect((await call(b,'legal-guidance/' + second.id,cookie)).status).toBe(200);
+      await pool.query('DELETE FROM public.session_clear_tickets WHERE acknowledged');
+      expect((await call(a,'session/' + first.id,cookie,'DELETE')).status).toBe(200);
       const third = await create(a,cookie);
-      expect((await call(b,'session/clear',cookie,'POST')).status).toBe(200);
+      expect((await call(b,'session/clear',cookie,'POST',{sessionId:first.id})).status).toBe(200);
       expect(await inspect({ read: third.id })).toBe(false);
       expect((await call(b,'legal-guidance/' + second.id,cookie)).status).toBe(404);
       expect((await call(b,'legal-guidance/' + foreign.id,foreign.cookie)).status).toBe(200);
@@ -95,9 +103,38 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect((await call(b,'session/clear',cookie,'POST')).status).toBe(200);
       const records = JSON.stringify((await pool.query('SELECT * FROM public.session_clear_tickets')).rows);
       for (const privateValue of [cookie,last.id,foreign.id,'arraignment']) expect(records).not.toContain(privateValue);
+      // Kill a real owner process. Advance only its lease, leaving six-hour
+      // tickets intact, then retry through a new server with the same cookie.
+      const stopped = await create(a);
+      const exit = once(workers[0], 'exit');
+      workers[0].kill('SIGKILL');
+      await exit;
+      const successor = await worker();
+      const workerTag = new SessionClear(pool, 'synthetic-worker-test-secret');
+      const stoppedTag = workerTag['tag']('case', stopped.id);
+      await workerTag.close();
+      const advanced = await pool.query(
+        'UPDATE public.session_clear_workers SET lease_until=clock_timestamp() WHERE worker IN (SELECT worker FROM public.session_clear_tickets WHERE case_tag=$1)', [stoppedTag]);
+      expect(advanced.rowCount).toBe(1);
+      expect((await call(successor,'session/clear',stopped.cookie,'POST')).status).toBe(200);
+
       // Block the first purge, then register a case after the snapshot.
       const local = new SessionClear(pool, 'synthetic-test-secret');
-      local.close();
+      clearInterval(local['timer']);
+      // A registration which was already pending at clear must not survive.
+      const waiting = local.register('racing','waiting',async () => {});
+      const clearing = local.clear('racing');
+      expect(await waiting).toBeNull();
+      expect(await clearing).toBe('empty');
+      const lock = await pool.connect();
+      try {
+        await lock.query('BEGIN');
+        await lock.query('SELECT pg_advisory_xact_lock(hashtextextended($1,0))', [local['tag']('browser','locked')]);
+        await expect(local.register('locked','late',async () => {})).rejects.toThrow('Clear in progress');
+      } finally {
+        await lock.query('ROLLBACK');
+        lock.release();
+      }
       let signal!: () => void;
       let release!: () => void;
       const entered = new Promise<void>(resolve => { signal = resolve; });
@@ -114,8 +151,49 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       await expect(local.clear('owner','retry')).rejects.toThrow('cleanup failed');
       fail = false;
       expect(await local.clear('owner','retry')).toBe(true);
+
+      let failing = true;
+      const bad = await local.register('fail','expired',async () => { if (failing) throw Error('expired'); });
+      local['local'].get(bad!)!.expires = Date.now() - 1;
+      const alsoBad = await local.register('fail','revoked',async () => { if (failing) throw Error('revoked'); });
+      let purged = false;
+      const good = await local.register('other','good',async () => { purged = true; });
+      await pool.query('UPDATE public.session_clear_tickets SET revoked=true WHERE ticket=ANY($1::uuid[])',[[alsoBad,good]]);
+      await local.drain();
+      expect(purged).toBe(true);
+      expect((await pool.query('SELECT count(*) FROM public.session_clear_tickets WHERE ticket=ANY($1::uuid[]) AND acknowledged',[[bad,alsoBad]])).rows[0].count).toBe('0');
+      failing = false;
+      await local.drain();
+      expect(await local.clear('fail')).toBe(true);
+
+      const replacement = new SessionClear(pool, 'synthetic-test-secret');
+      try {
+        const workerId = local['worker'];
+        await local.close();
+        expect((await pool.query('SELECT 1 FROM public.session_clear_workers WHERE worker=$1',[workerId])).rowCount).toBe(0);
+        expect(await replacement.clear('owner')).toBe(true);
+        expect(await replacement.clear('owner','missing')).toBe(true);
+        // Simulate a crash by expiring a paused worker's lease on the database clock.
+        const old = new SessionClear(pool, 'synthetic-test-secret');
+        clearInterval(old['timer']);
+        let removed = false;
+        const before = await old.register('crash','before',async () => { removed = true; });
+        await pool.query("UPDATE public.session_clear_workers SET lease_until=clock_timestamp()-interval '1 second' WHERE worker=$1",[old['worker']]);
+        expect(await old.active(before!)).toBe(false);
+        expect(await replacement.register('crash','before',async () => {},true)).toBeNull();
+        expect(await replacement.clear('crash')).toBe(true);
+        old['nextBeat'] = 0;
+        await old.drain();
+        expect(removed).toBe(true);
+        expect(await old.active(before!)).toBe(false);
+        const after = await old.register('crash','after',async () => {});
+        expect(await old.active(after!)).toBe(true);
+        await old.close();
+      } finally {
+        await replacement.close();
+      }
     } finally {
-      for (const child of workers) child.kill();
+      for (const child of workers) if (child.exitCode === null && !child.signalCode) child.kill();
       await pool.end();
       await admin.query('DROP DATABASE IF EXISTS ' + database + ' WITH (FORCE)');
       await admin.end();

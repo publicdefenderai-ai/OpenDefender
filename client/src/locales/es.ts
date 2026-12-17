@@ -5564,7 +5564,7 @@ export default {
       },
       "autoDelete": {
         "title": "Registros de casos de corta duración",
-        "description": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Los registros operativos y de proveedores tienen plazos de conservación distintos."
+        "description": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Algunos metadatos de consentimiento, auditoría y seguridad pueden permanecer en la memoria hasta que se reinicie el servicio. Los registros operativos y de proveedores tienen plazos de conservación distintos."
       },
       "serverRestart": {
         "title": "Formularios y herramientas que funcionan en su navegador",
@@ -5648,7 +5648,7 @@ export default {
       "title": "Detalles Técnicos",
       "sessions": {
         "title": "Datos de Sesión y Cookies",
-        "description": "OpenDefender usa una cookie de sesión esencial, od.sid, normalmente válida durante seis horas, para la seguridad y la titularidad de los registros. El almacenamiento del navegador también recuerda ajustes como idioma y tema, y algunos límites de uso de herramientas. No usamos cookies publicitarias ni píxeles de seguimiento entre sitios. Si se interrumpe la orientación de su caso, esta pestaña puede guardar temporalmente sus respuestas para recuperarlas. Caducan a las seis horas. Si la pestaña está suspendida, puede borrarlas al reanudarse."
+        "description": "OpenDefender usa una cookie de sesión esencial, od.sid, normalmente válida durante seis horas, para la seguridad y la titularidad de los registros. El almacenamiento del navegador también recuerda ajustes como idioma y tema, y algunos límites de uso de herramientas. No usamos cookies publicitarias ni píxeles de seguimiento entre sitios. Si se interrumpe la orientación de su caso, esta pestaña puede guardar temporalmente sus respuestas para recuperarlas. Caducan a las seis horas. En una pestaña suspendida, las respuestas guardadas pueden permanecer más de seis horas hasta que se reanude la pestaña."
       },
       "logs": {
         "title": "Registros del Servidor",
@@ -8702,7 +8702,7 @@ export default {
       "p1": "Las funciones identificadas como asistidas por IA usan Claude Sonnet 4.6 de Anthropic. Incluyen la Hoja de Ruta y chat, pulido de narrativas de mitigación, resúmenes de documentos, y generación y resumen de documentos para abogados.",
       "p2": "La Hoja de Ruta incluye un modo basado en reglas y puede usarlo si la IA no está disponible. En ese modo no se envían datos de la Hoja de Ruta a Anthropic. La mayoría de las demás funciones asistidas por IA muestran un error si Anthropic no está disponible.",
       "p3": "Las páginas estáticas de derechos, apoyo, evaluación y recursos no generan texto con IA en el momento de la solicitud. Su contenido se basa en fuentes legales públicas y datos seleccionados o a veces sintetizados, y puede estar incompleto, estimado, desactualizado, mal traducido o ser incorrecto.",
-      "p4": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Los registros operativos y de proveedores tienen plazos de conservación distintos.",
+      "p4": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Algunos metadatos de consentimiento, auditoría y seguridad pueden permanecer en la memoria hasta que se reinicie el servicio. Los registros operativos y de proveedores tienen plazos de conservación distintos.",
       "p5": "El texto generado por IA no sustituye el asesoramiento de un abogado y no se adapta a todos los hechos. La IA puede omitir información, equivocarse o producir citas desactualizadas. Verifique detalles, plazos y citas importantes con un abogado y fuentes oficiales vigentes.",
       "p6_pre": "Intentamos eliminar identificadores comunes antes del procesamiento con IA. Pueden quedar nombres, números de caso y otros datos identificativos. Evite compartir información personal innecesaria. Consulte nuestra",
       "p6_post": "para obtener detalles completos sobre el manejo de datos."
