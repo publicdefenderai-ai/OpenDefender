@@ -790,15 +790,16 @@ describe('Selected locations, stages and audit charges', () => {
       deadlines:['Disclosure', 'Pre-Trial Motions Deadline', 'Grand jury', 'Indictment', 'Plea offer', 'Motion deadline',
         'Conferencia previa al juicio', 'Gran jurado', '认罪协商', '审前动议', 'Court date']
         .map(event => ({event, timeframe:'See notice', description:event === 'Court date' ? 'Pre-trial deadline' : 'See order', priority:'normal'}))}));
-    for(const result of [generateEnhancedGuidance(answers),await generateClaudeGuidance(answers,'later-'+caseStage)]){
+    const rulesPlan=generateEnhancedGuidance(answers);
+    for(const result of [rulesPlan,await generateClaudeGuidance(answers,'later-'+caseStage)]){
       expect(result.timeline?.map(item=>item.stage.toLowerCase())).toEqual([caseStage]);
-      expect(result.deadlines).toEqual([]);
+      expect(result.deadlines.map(d=>d.event)).toEqual(result === rulesPlan ? [] : ['Court date']);
       expect(result.uncertainties?.some(item=>item.area==='Statute Citations')).toBe(true);
     }
   });
   it.each([['es', 'La puesta en libertad', 'Divulgación de pruebas'], ['zh', '获释', '证据披露']])(
     'localizes release facts and subsequent disclosure for %s', (language, release, disclosure) => {
-      const answers = {...az, language, custodyStatus:'no'};
+      const answers = {...az, language, custodyStatus:'released'};
       const early = generateEnhancedGuidance({...answers,caseStage:'arrest'});
       expect(early.overview).toContain(release);
       expect(early.mockQA[0].question).toMatch(/condiciones de libertad|释放条件/);
@@ -806,6 +807,25 @@ describe('Selected locations, stages and audit charges', () => {
       expect(pretrial.timeline[0].stage).toBe(disclosure);
       expect(pretrial.deadlines[0].event).toBe(disclosure);
     });
+  it('separates current custody from release history and preserves other resources',()=>{
+    const detained=generateEnhancedGuidance({...az,caseStage:'arrest',custodyStatus:'yes'});
+    expect(detained.overview).toContain('currently in custody');
+    expect(detained.warnings.join(' ')).toContain('while in custody');
+    const cited=generateEnhancedGuidance({...az,caseStage:'arrest',custodyStatus:'no',hasAttorney:true});
+    expect(cited.timeline.some(t=>t.completed)).toBe(false);
+    expect(cited.overview).not.toMatch(/arrested|released/i);
+    expect(cited.resources.map(r=>r.type)).toEqual(['Legal Aid Society','Court Self-Help Center']);
+    expect(detained.resources).toHaveLength(3);
+  });
+  it('keeps ongoing events and unlabelled uncertainties despite earlier-stage references',async()=>{
+    const events=['Restitution','Probation','Pretrial Services check-in'];
+    mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
+      uncertainties:[{note:'Open question'}],deadlines:events.map((event,i)=>({event,timeframe:'See order',description:['your plea agreement','motion to revoke','pretrial'][i],priority:'normal'}))}));
+    const result=await generateClaudeGuidance({...az,caseStage:'sentencing',hasAttorney:true},'ongoing');
+    expect(result.deadlines.map(d=>d.event)).toEqual(events);
+    expect(result.uncertainties).toContainEqual({area:'Other',note:'Open question'});
+    expect(result.resources.some(r=>r.website?.includes('211arizona'))).toBe(false);
+  });
   it('keeps independent and post-trial deadlines at a later stage', async () => {
     const events = ['Probation reporting', 'Motion for new trial', 'Notice of appeal'];
     mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
