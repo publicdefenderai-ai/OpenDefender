@@ -86,6 +86,9 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect((await call(a,'session/' + first.id,cookie.slice(0,-2)+'!!','DELETE')).status).toBe(404);
       expect((await call(b,'case-feedback',cookie,'POST',{ sessionId:first.id, caseId:'example',
         caseName:'Sample', jurisdiction:'CA', isHelpful:true })).status).toBe(200);
+      const feedbackPath = 'case-feedback/session/' + first.id;
+      expect((await call(b,feedbackPath,cookie)).status).toBe(200);
+      expect((await call(b,feedbackPath,foreign.cookie)).status).toBe(404);
       expect((await call(b,'privacy-consent',cookie,'POST',{ sessionId:first.id,
         consentType:'ai', consentVersion:'1', granted:true })).status).toBe(200);
       expect((await call(b,'guidance/flag',cookie,'POST',{ sessionIdHash:first.id, flagReason:'unclear' })).status).toBe(200);
@@ -94,6 +97,7 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect((await call(b,'session/' + first.id,foreign.cookie,'DELETE')).status).toBe(403);
       expect((await call(a,path,cookie)).status).toBe(200);
       expect((await call(b,'session/' + first.id,cookie,'DELETE')).status).toBe(200);
+      expect((await call(b,feedbackPath,cookie)).status).toBe(404);
       expect(await inspect({ read: first.id })).toBe(false);
       expect(await inspect({ related: first.id },1)).toEqual([0,0,0]);
       // Retry on the original worker, as can happen after a lost response.
