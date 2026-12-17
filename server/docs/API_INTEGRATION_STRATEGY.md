@@ -215,7 +215,7 @@ Uses breadth-first search to navigate state statute hierarchies:
 
 **Last Updated**: July 15, 2026
 **Maintained By**: Public Defender AI Development Team
-**License**: [MIT](../../LICENSE) for our code and [CC0](../../LICENSE-CONTENT) for documentation rights we can release. Third-party terms still apply.
+**License**: [MIT](../../LICENSE) for our code and [CC0](../../LICENSE-CONTENT) for rights in non-code content that we have the authority to release. Third-party terms still apply.
 
 **Major Update (Jan 15, 2026)**: Documentation updated to reflect current implementation. OpenLaws API is now fully integrated with working citation lookup. Seed data at 1,385+ statutes covering all 51 jurisdictions. Hybrid search strategy (seed data + API) is fully operational.
 

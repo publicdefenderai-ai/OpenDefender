@@ -5266,7 +5266,6 @@ export default {
       "title": "Hoja de Ruta de Desarrollo",
       "subtitle": "Nuestra Visión para el Futuro",
       "description": "Siga nuestro progreso mientras construimos la plataforma de asistencia legal gratuita más completa. Esta hoja de ruta es transparente, basada en datos y enfocada en expandir el acceso a la justicia.",
-      "openSourceNote": "OpenDefender se desarrolla de forma pública. Nuestro código usa la licencia MIT. Dedicamos al dominio público nuestros derechos sobre la documentación mediante CC0. Siguen vigentes las condiciones de terceros.",
       "progressTitle": "Progreso de Desarrollo"
     },
     "mission": {
@@ -5481,7 +5480,7 @@ export default {
     "hero": {
       "title": "Declaración de Misión",
       "subtitle1": "La defensa pública en Estados Unidos está subfinanciada y sobrecargada. Los defensores públicos y sus aliados son llamados a hacer lo imposible con casi nada. La brecha entre lo que las personas necesitan y lo que el sistema ofrece es estructural, y ha quedado sin resolver por demasiado tiempo. Si puede pagar a un abogado privado o asesores, ya sabe cómo el sistema funciona diferente para usted. Si, como la mayoría de las personas, no puede, se ha visto obligado a resolverlo solo. OpenDefender fue creado para cambiar eso.",
-      "subtitle2": "OpenDefender es un bien público dedicado a brindar asistencia oportuna, útil y accesible a personas que se enfrentan solas al sistema de justicia penal o de aplicación de inmigración de EE.UU. El sitio es completamente de código abierto, asegurando que permanezca gratuito y accesible para todos los que lo necesiten."
+      "subtitle2": "OpenDefender es un bien público dedicado a brindar asistencia oportuna, útil y accesible a personas que se enfrentan solas al sistema de justicia penal o de aplicación de inmigración de EE.UU. El sitio es gratuito. El código de OpenDefender es abierto y se publica bajo la licencia MIT."
     },
     "publicGood": {
       "text": "Gratis · Sin cuenta requerida · Sin suscripción · Sin venta de datos, nunca"
@@ -8777,7 +8776,8 @@ export default {
       "openlaws": "Texto de estatutos en vivo en los 50 estados, D.C., Puerto Rico y ley federal.",
       "govinfo": "Estatutos penales federales (Título 18 del U.S.C.) de la Oficina de Publicaciones del Gobierno de EE.UU.",
       "courtlistener": "Jurisprudencia federal y estatal y documentos judiciales del Proyecto de Derecho Libre.",
-      "locusDesc": "Texto de ordenanzas municipales y de condado utilizado para cargos de ordenanzas locales (merodeo, allanamiento, conducta desordenada y delitos similares comúnmente procesados bajo el código municipal o del condado). Cita: Peskoff, Barrow, Vu & Davenport et al. (2026),",
+      "locusDesc": "Texto de ordenanzas municipales y de condado utilizado para cargos de ordenanzas locales (merodeo, allanamiento, conducta desordenada y delitos similares comúnmente procesados bajo el código municipal o del condado). Cita:",
+      "locusDataset": "Conjunto de datos",
       "locusLicensed": "Licenciado bajo",
       "bjs": "Estadísticas nacionales de delincuencia utilizadas para datos de resultados.",
       "legiscan": "Seguimiento de proyectos de ley para monitorear cambios en estatutos.",
@@ -8795,7 +8795,7 @@ export default {
       "codeLicenseLabel": "Código (Licencia MIT):",
       "codeLicenseBody": "Puede usar, modificar y distribuir el código propio de OpenDefender. Incluya los avisos de derechos de autor y de permiso en todas las copias o partes sustanciales del software.",
       "contentLicenseLabel": "Contenido (Dominio Público CC0):",
-      "contentLicenseBody": "Mediante CC0, dedicamos al dominio público todos los derechos que podemos ceder sobre el contenido que no es código. Se mantienen los derechos y las condiciones de licencia de terceros, incluso en los materiales que citamos, traducimos o adaptamos.",
+      "contentLicenseBody": "Mediante CC0, dedicamos al dominio público todos los derechos sobre el contenido que no es código a los que podemos renunciar. Se mantienen los derechos y las condiciones de licencia de terceros, incluso en los materiales que citamos, traducimos o adaptamos. La licencia CC BY-NC 4.0 permite el uso no comercial de los datos de ordenanzas de LOCUS-v1 con atribución. Los créditos figuran en",
       "githubPre": "El repositorio público está disponible",
       "githubLink": "en GitHub",
       "githubPost": "."

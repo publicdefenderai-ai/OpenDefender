@@ -5264,7 +5264,6 @@ export default {
       "title": "Development Roadmap",
       "subtitle": "Our Vision for the Future",
       "description": "Track our progress as we build the most comprehensive free legal assistance platform. This roadmap is transparent, data-driven, and focused on expanding access to justice.",
-      "openSourceNote": "OpenDefender is developed in public. Our code uses the MIT License. We dedicate our rights in documentation to the public domain under CC0. Third-party terms still apply.",
       "progressTitle": "Development Progress"
     },
     "mission": {
@@ -5479,7 +5478,7 @@ export default {
     "hero": {
       "title": "Mission Statement",
       "subtitle1": "Public defense in America is underfunded and overstretched. Public defenders and their allies are asked to do the impossible with almost nothing. The gap between what people need and what the system provides is structural, and has gone unaddressed for too long. If you can afford a private attorney or advisors, you already know how the system works differently for you. If, like most people, you can't, you've been left to figure it out on your own. OpenDefender was built to change that.",
-      "subtitle2": "OpenDefender is a public good dedicated to providing timely, useful, and accessible assistance to individuals facing the US criminal justice or immigration enforcement systems on their own. The site is fully open source, ensuring it remains free and accessible for all who need it."
+      "subtitle2": "OpenDefender is a public good dedicated to providing timely, useful, and accessible assistance to individuals facing the US criminal justice or immigration enforcement systems on their own. The site is free to use. Our code is open source under the MIT License."
     },
     "publicGood": {
       "text": "Free to use · No account required · No paywall · No data sold, ever"
@@ -8771,7 +8770,8 @@ export default {
       "openlaws": "Live statute text across 50 states, D.C., Puerto Rico, and Federal law.",
       "govinfo": "Federal criminal statutes (Title 18 U.S.C.) from the U.S. Government Publishing Office.",
       "courtlistener": "Federal and state case law and court documents from the Free Law Project.",
-      "locusDesc": "Municipal and county ordinance text used for local-ordinance charges (loitering, trespass, disorderly conduct, and similar offenses commonly prosecuted under city or county code). Citation: Peskoff, Barrow, Vu & Davenport et al. (2026),",
+      "locusDesc": "Municipal and county ordinance text used for local-ordinance charges (loitering, trespass, disorderly conduct, and similar offenses commonly prosecuted under city or county code). Citation:",
+      "locusDataset": "Dataset",
       "locusLicensed": "Licensed under",
       "bjs": "National crime statistics used for outcome data.",
       "legiscan": "Bill tracking for monitoring statute changes.",
@@ -8789,7 +8789,7 @@ export default {
       "codeLicenseLabel": "Code (MIT License):",
       "codeLicenseBody": "You can use, change and share OpenDefender’s own code. Include the copyright and permission notices in all copies or substantial portions of the software.",
       "contentLicenseLabel": "Content (CC0 Public Domain):",
-      "contentLicenseBody": "Under CC0, we dedicate to the public domain all rights in non-code content that we have the authority to release. Third-party rights and license terms still apply, including to material we quote, translate or adapt.",
+      "contentLicenseBody": "Under CC0, we dedicate to the public domain all rights in non-code content that we have the authority to release. Third-party rights and license terms still apply, including to material we quote, translate or adapt. LOCUS-v1 ordinance data is licensed under CC BY-NC 4.0 for noncommercial use with attribution. See the credits in",
       "githubPre": "The public repository is available",
       "githubLink": "on GitHub",
       "githubPost": "."
