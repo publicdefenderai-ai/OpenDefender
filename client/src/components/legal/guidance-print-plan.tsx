@@ -9,6 +9,7 @@ import {
   type GuidanceSectionId,
   type GuidanceViewModel,
 } from "@shared/guidance-view-model";
+import { paperworkNote } from "@shared/paperwork-reference";
 import { renderGuidanceRichText } from "./guidance-rich-text";
 
 const SECTION_LABELS: Record<GuidanceSectionId, string> = {
@@ -128,8 +129,13 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
   switch (section) {
     case "criticalAlerts":
       return guidance.criticalAlerts.length ? list(guidance.criticalAlerts) : null;
-    case "overview":
-      return guidance.overview ? <p>{renderGuidanceRichText(guidance.overview)}</p> : null;
+    case "overview": {
+      const note = paperworkNote(guidance.caseData, language);
+      return note || guidance.overview ? <>
+        {note?.map(line => <p key={line}>{line}</p>)}
+        {guidance.overview && <p>{renderGuidanceRichText(guidance.overview)}</p>}
+      </> : null;
+    }
     case "charges":
       return guidance.chargeClassifications.length ? (
         <ul>

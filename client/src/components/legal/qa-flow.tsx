@@ -1,3 +1,5 @@
+import { PaperworkPicker, pickerCopy, pilotState, usePaperworkSearch } from "./paperwork-picker";
+import { canReference, referenceTitle, type PaperworkReference } from "@shared/paperwork-reference";
 import { ChargeTranslationSupplement } from "./charge-translation-supplement";
 import { getChargeExplanation } from "@shared/charge-explanations";
 import { TypingIndicator } from "@/components/chat/message-bubble";
@@ -41,6 +43,7 @@ export interface QAFormData {
   jurisdiction: string;
   charges: string[];
   chargesUnknown: boolean;
+  paperworkReference?: PaperworkReference;
   caseStage: string;
   custodyStatus: string;
   hasAttorney: boolean | null;
@@ -67,7 +70,7 @@ export function QAFlow({
   reviewAnswers = false,
   onFormDataChange,
 }: QAFlowProps) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const reducedMotion = useReducedMotion();
   const progressRef = useRef<HTMLParagraphElement>(null);
   const [currentStep, setCurrentStep] = useState(0);
@@ -171,7 +174,12 @@ export function QAFlow({
 
   const updateFormData = (field: string, value: any) => {
     formDataRef.current = { ...formDataRef.current, [field]: value };
-    setFormData(prev => ({ ...prev, [field]: value }));
+    setFormData(prev => {
+      if (field === 'jurisdiction' && value !== prev.jurisdiction && prev.paperworkReference) {
+        return { ...prev, jurisdiction: value, chargesUnknown: false, paperworkReference: undefined };
+      }
+      return { ...prev, [field]: value };
+    });
   };
 
   const CurrentStepComponent = steps[currentStep].component;
@@ -217,7 +225,12 @@ export function QAFlow({
           <div className="intake-transcript" role="log" aria-label={t('design.chatAnswers')}>
             {answerHistory.map(entry => <div key={entry.step} className="intake-exchange">
               <p className="intake-prompt">{steps[entry.step].title}</p>
-              <div className="intake-answer"><ul>{summarizeIntakeStep(entry.step, entry.data, t).map((answer, index) => <li key={index}>{answer}</li>)}</ul></div>
+              <div className="intake-answer"><ul>
+                {entry.step === 2 && entry.data.paperworkReference && (
+                  <li>{referenceTitle(entry.data.paperworkReference, i18n.language)}</li>
+                )}
+                {summarizeIntakeStep(entry.step, entry.data, t).map((answer, index) => <li key={index}>{answer}</li>)}
+              </ul></div>
             </div>)}
           </div>
           {replying ? <div role="status" aria-label={t('design.chatReplying')}><TypingIndicator /></div> :
@@ -534,7 +547,7 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
     .map(category => t(`chat.chargeSelector.categories.${category}`, category))
     .join(" / ");
   const [selectedCategory, setSelectedCategory] = useState("");
-  const [showAllCharges, setShowAllCharges] = useState(true);
+  const [showAllCharges, setShowAllCharges] = useState(formData.jurisdiction !== 'TX');
   const [chargeSearchQuery, setChargeSearchQuery] = useState("");
   const [runtimeAuthorityCharges, setRuntimeAuthorityCharges] = useState<any[] | null>(null);
   const [catalogLoadFailed, setCatalogLoadFailed] = useState(false);
@@ -587,18 +600,18 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
       )
     : availableCharges;
 
-  const filteredCharges = chargeSearchQuery.trim()
-    ? categoryFiltered.filter(charge => {
-        const q = chargeSearchQuery.toLowerCase();
-        const name = typeof charge.name === "string" ? charge.name : "";
-        const code = typeof charge.code === "string" ? charge.code : "";
-        const description = typeof charge.description === "string" ? charge.description : "";
-        return name.toLowerCase().includes(q) ||
-          code.toLowerCase().includes(q) ||
-          charge.searchAliases?.some((alias: string) => alias.toLowerCase().includes(q)) ||
-          description.toLowerCase().includes(q);
-      })
-    : categoryFiltered;
+  const pilot = pilotState(formData.jurisdiction);
+  const copy = pickerCopy(i18n.language);
+  const search = usePaperworkSearch(formData.jurisdiction, chargeSearchQuery, availableCharges);
+  const reference = formData.paperworkReference;
+  const staleReference = reference && !canReference(reference, formData.jurisdiction, search.eligible);
+  const filteredCharges = (search.initial ? availableCharges : categoryFiltered).filter(charge => {
+    const q = chargeSearchQuery.trim().toLowerCase();
+    const matches = !q || [charge.name, charge.code, charge.description, ...(charge.searchAliases ?? []),
+      ...(pilot ? [charge.canonicalName, charge.citation] : [])]
+      .some(value => typeof value === 'string' && value.toLowerCase().includes(q));
+    return search.include(charge.id, matches);
+  });
 
   const unresolvedChargeIds = formData.charges.filter(
     (id: string) =>
@@ -679,8 +692,9 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
   );
   
   // Apply "show all" logic to each section
-  const displayedFederalCharges = showAllCharges ? federalCharges : federalCharges.slice(0, 4);
-  const displayedStateCharges = showAllCharges ? stateCharges : stateCharges.slice(0, 4);
+  const showMatches = showAllCharges || Boolean(chargeSearchQuery.trim());
+  const displayedFederalCharges = showMatches ? federalCharges : federalCharges.slice(0, 4);
+  const displayedStateCharges = showMatches ? stateCharges : stateCharges.slice(0, 4);
   
   const totalDisplayedCharges = displayedFederalCharges.length + displayedStateCharges.length;
   const totalFilteredCharges = federalCharges.length + stateCharges.length;
@@ -702,7 +716,15 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
     return getCatalogChargeById(id);
   };
 
+  const chooseReference = (ref?: PaperworkReference) => {
+    updateFormData("paperworkReference", ref);
+    updateFormData("chargesUnknown", Boolean(ref));
+    updateFormData("charges", []);
+    requestAnimationFrame(() => document.getElementById(ref ? "reference-selection" : "charge-search")?.focus());
+  };
+
   const handleChargesUnknownToggle = () => {
+    updateFormData("paperworkReference", undefined);
     const newValue = !formData.chargesUnknown;
     updateFormData("chargesUnknown", newValue);
     if (newValue) {
@@ -912,22 +934,33 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
           {!formData.chargesUnknown && (<>
           {/* Charge Search */}
           <div>
-            <Label htmlFor="charge-search">{t('legalGuidance.qaFlow.caseDetails.searchLabel', 'Search charges')}</Label>
+            <Label htmlFor="charge-search">{pilot ? copy.prompt : t('legalGuidance.qaFlow.caseDetails.searchLabel', 'Search charges')}</Label>
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
               <Input
                 id="charge-search"
-                placeholder={t('legalGuidance.qaFlow.caseDetails.searchPlaceholder', 'Type to search (e.g. fare evasion, DUI, theft...)')}
+                autoComplete="off" maxLength={pilot ? 100 : undefined}
+                aria-describedby={pilot ? 'paperwork-privacy' : undefined}
+                placeholder={pilot ? (formData.jurisdiction === 'NY' ? '120.10' : '28.03(a)(1)') : t('legalGuidance.qaFlow.caseDetails.searchPlaceholder', 'Type to search (e.g. fare evasion, DUI, theft...)')}
                 value={chargeSearchQuery}
-                onChange={(e) => setChargeSearchQuery(e.target.value)}
+                onChange={(e) => {
+                  if (pilot && selectedCategory) setSelectedCategory("all");
+                  setChargeSearchQuery(e.target.value);
+                }}
                 className="pl-9"
-                aria-label="Search charges by name, code, or description"
+                aria-label={pilot ? undefined : "Search charges by name, code, or description"}
               />
             </div>
           </div>
 
-          {/* Category Filter */}
-          <div>
+          {pilot && <div>
+            <p id="paperwork-privacy" className="text-sm text-muted-foreground">{copy.privacy}</p>
+            <PaperworkPicker key={chargeSearchQuery} language={i18n.language} search={search}
+              hasCharges={formData.charges.length > 0} onChoose={chooseReference}
+              onBrowse={value => { setSelectedCategory("all"); setChargeSearchQuery(value); }} />
+          </div>}
+          {(!search.initial || search.expanded || totalFilteredCharges > 0) && <>
+          {!search.initial && <div>
             <Label htmlFor="category">{t('legalGuidance.qaFlow.caseDetails.filterLabel')}</Label>
             <Select
               value={selectedCategory}
@@ -952,8 +985,8 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
                 }
               </SelectContent>
             </Select>
-          </div>
-          
+          </div>}
+
           {/* Charge Selection */}
           <div>
             <Label className="text-sm font-medium mb-2 block">
@@ -992,7 +1025,7 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
                   </h4>
                   <div className="space-y-2">
                     {displayedStateCharges.map(charge => {
-                      const statuteCitation = getVerifiedCitation(charge);
+                      const statuteCitation = pilot ? charge.citation : getVerifiedCitation(charge);
                       const listInstructionRef = getInstructionRef(charge);
                       const listInstructionUrl = getInstructionUrl(charge);
                       const primaryStatuteIndex = getPrimaryStatuteIndex(charge);
@@ -1018,11 +1051,12 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
                         >
                           <Checkbox
                             checked={formData.charges.includes(charge.id)}
+                            aria-label={[charge.name, statuteCitation, getAvailableCategoryLabel(charge)].filter(Boolean).join(', ')}
                             className="pointer-events-none"
                             data-testid={`checkbox-charge-${charge.id}`}
                           />
                           <div className="flex-1 min-w-0">
-                            <div className="flex items-center gap-2 mb-1">
+                            <div className="flex flex-wrap items-center gap-2 mb-1">
                               <span className="font-medium text-sm">{charge.name}</span>
                               <Badge
                                 variant={charge.category === 'felony' ? 'destructive' : 'secondary'}
@@ -1040,9 +1074,10 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
                                 {statuteUrl && (
                                   <a
                                     href={statuteUrl}
+                                    aria-label={statuteCitation + ' · ' + t('chat.chargeSelector.provenance.opensNewTab')}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="text-blue-600 dark:text-blue-400 hover:underline"
+                                    className="inline-flex min-h-8 min-w-8 shrink-0 items-center justify-center text-blue-600 dark:text-blue-400 hover:underline"
                                     onClick={(e) => e.stopPropagation()}
                                   >
                                     <ExternalLink className="h-3 w-3" />
@@ -1110,11 +1145,12 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
                         >
                           <Checkbox
                             checked={formData.charges.includes(charge.id)}
+                            aria-label={[charge.name, statuteCitation, getAvailableCategoryLabel(charge)].filter(Boolean).join(', ')}
                             className="pointer-events-none"
                             data-testid={`checkbox-charge-${charge.id}`}
                           />
                           <div className="flex-1 min-w-0">
-                            <div className="flex items-center gap-2 mb-1">
+                            <div className="flex flex-wrap items-center gap-2 mb-1">
                               <span className="font-medium text-sm">{charge.name}</span>
                               <Badge
                                 variant={charge.category === 'felony' ? 'destructive' : 'secondary'}
@@ -1132,9 +1168,10 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
                                 {statuteUrl && (
                                   <a
                                     href={statuteUrl}
+                                    aria-label={statuteCitation + ' · ' + t('chat.chargeSelector.provenance.opensNewTab')}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="text-blue-600 dark:text-blue-400 hover:underline"
+                                    className="inline-flex min-h-8 min-w-8 shrink-0 items-center justify-center text-blue-600 dark:text-blue-400 hover:underline"
                                     onClick={(e) => e.stopPropagation()}
                                   >
                                     <ExternalLink className="h-3 w-3" />
@@ -1169,7 +1206,7 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
               )}
 
               {/* Show More Button */}
-              {!showAllCharges && totalFilteredCharges > totalDisplayedCharges && (
+              {!showMatches && totalFilteredCharges > totalDisplayedCharges && (
                 <Button
                   variant="ghost"
                   size="sm"
@@ -1181,51 +1218,22 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
               )}
             </div>
           </div>
+          </>}
           </>)}
-
-          {formData.chargesUnknown && (
-            <div className="p-4 bg-amber-50 dark:bg-amber-950/20 rounded-lg border border-amber-200 dark:border-amber-800">
-              <p className="text-sm text-amber-800 dark:text-amber-200 leading-relaxed">
-                <strong>You'll still get a useful roadmap.</strong> We'll base it on your state, where you are in the process, and anything else you share in the next steps. If you later receive paperwork or learn the charges, describe them in the "Additional Details" section for more specific guidance.
-              </p>
-            </div>
-          )}
-
+          {reference && <div id="reference-selection" tabIndex={-1} className="rounded-lg border p-4 space-y-2">
+            <p className="font-semibold">{referenceTitle(reference, i18n.language)}</p>
+            <p role="status">{staleReference ? t('legalGuidance.qaFlow.caseDetails.catalogUnavailable') : copy.ready}</p>
+            <button type="button" className="min-h-11 underline" onClick={() => chooseReference()}>{copy.change}</button>
+          </div>}
         </div>
       </div>
-
-      {/* "I don't know" option */}
-      <div
-        className={`p-4 rounded-lg border-2 cursor-pointer transition-colors ${
-          formData.chargesUnknown
-            ? "border-amber-400 bg-amber-50 dark:bg-amber-950/20 dark:border-amber-600"
-            : "border-gray-200 dark:border-gray-700 hover:border-amber-300 dark:hover:border-amber-700"
-        }`}
-        onClick={handleChargesUnknownToggle}
-        role="checkbox"
-        aria-checked={formData.chargesUnknown}
-        tabIndex={0}
-        onKeyDown={(e) => e.key === " " && handleChargesUnknownToggle()}
-      >
-        <div className="flex items-start gap-3">
-          <Checkbox
-            checked={formData.chargesUnknown}
-            onCheckedChange={handleChargesUnknownToggle}
-            onClick={(e) => e.stopPropagation()}
-            className="mt-0.5"
-            id="charges-unknown"
-            aria-label="I don't know what charges I'm facing"
-          />
-          <div>
-            <label htmlFor="charges-unknown" className="font-medium text-sm cursor-pointer">
-              I don't know what charges I'm facing
-            </label>
-            <p className="text-xs text-muted-foreground mt-1">
-              Select this if you haven't received paperwork or aren't sure of the official charges. You'll receive general rights and process guidance instead.
-            </p>
-          </div>
-        </div>
-      </div>
+      {!reference && <label className="flex items-start gap-3 cursor-pointer rounded-lg border p-4">
+        <input type="checkbox" className="mt-1 h-5 w-5 shrink-0" id="charges-unknown"
+          checked={formData.chargesUnknown} onChange={handleChargesUnknownToggle} />
+        <span><span className="block font-medium">{copy.unknown}</span>
+          <span className="text-sm text-muted-foreground">{copy.skipped}</span>
+        </span>
+      </label>}
 
       <div className="flex flex-col-reverse sm:flex-row gap-3">
         <Button
@@ -1240,7 +1248,7 @@ function CaseDetailsStep({ formData, updateFormData, onNext, onPrev }: any) {
           onClick={handleContinue}
             disabled={
               (formData.charges.length === 0 && !formData.chargesUnknown) ||
-              (isAuthorityBacked && runtimeAuthorityCharges === null)
+              (isAuthorityBacked && runtimeAuthorityCharges === null) || Boolean(staleReference)
             }
           className="flex-1 case-continue"
           data-testid="button-next-case-details"

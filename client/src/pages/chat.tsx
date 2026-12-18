@@ -1,3 +1,4 @@
+import { referenceTitle, type PaperworkReference } from "@shared/paperwork-reference";
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
 import { requiresOhioChargeConfirmation } from "@/lib/ohio-guidance-output";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
@@ -799,14 +800,14 @@ function ChatConversation() {
     actions.setCurrentStep('concerns_early');
   }, [actions, addBotMessageWithKey]);
 
-  const handleChargesSelect = useCallback((charges: ChargeSelection[]) => {
+  const handleChargesSelect = useCallback((charges: ChargeSelection[], paperworkReference?: PaperworkReference) => {
     actions.saveHistoryPoint(); // Save history before this selection
     const chargeNames = charges.map(c => c.name);
     const displayChargeNames = charges.map(c => c.displayName);
     const chargeIds = charges.map(c => c.id);
     
-    actions.addMessage({ role: 'user', content: displayChargeNames.join(', ') });
-    actions.updateCaseInfo({ charges: chargeIds, chargeNames });
+    actions.addMessage({ role: 'user', content: paperworkReference ? referenceTitle(paperworkReference, i18n.language) : displayChargeNames.join(', ') || t('design.chatChargesUnknown') });
+    actions.updateCaseInfo({ charges: chargeIds, chargeNames, paperworkReference });
     setShowChargeSelector(false);
 
     addBotMessageWithKey('chat.messages.stageQuestion', [
@@ -818,7 +819,7 @@ function ChatConversation() {
       { id: 'stage-unsure', labelKey: 'chat.replies.stageUnsure', value: 'unsure' },
     ]);
     actions.setCurrentStep('court_stage');
-  }, [actions, addBotMessageWithKey]);
+  }, [actions, addBotMessageWithKey, i18n.language, t]);
 
   const handleConcernToggle = useCallback((concernId: string) => {
     setSelectedConcerns(prev =>
@@ -863,6 +864,7 @@ function ChatConversation() {
       const response = await apiRequest('POST', '/api/legal-guidance', {
         jurisdiction: state.caseInfo.state,
         charges: state.caseInfo.charges,
+        ...(state.caseInfo.charges?.length === 0 ? { chargesUnknown: true, paperworkReference: state.caseInfo.paperworkReference } : {}),
         caseStage: state.caseInfo.courtStage,
         custodyStatus: state.caseInfo.custodyStatus,
         hasAttorney: state.caseInfo.hasAttorney,
@@ -922,6 +924,7 @@ function ChatConversation() {
         const response = await apiRequest('POST', '/api/legal-guidance', {
           jurisdiction: state.caseInfo.state,
           charges: state.caseInfo.charges,
+          ...(state.caseInfo.charges?.length === 0 ? { chargesUnknown: true, paperworkReference: state.caseInfo.paperworkReference } : {}),
           caseStage: state.caseInfo.courtStage,
           custodyStatus: state.caseInfo.custodyStatus,
           hasAttorney: state.caseInfo.hasAttorney,
@@ -1034,7 +1037,7 @@ function ChatConversation() {
   }, [state.currentStep, state.caseInfo, state.completedFlows, actions, addBotMessage, addBotMessageWithKey, t, i18n.language, captchaBlocked, captchaToken, handleCaptchaFailure, handleExpiredGuidance]);
 
   const chatPlan = useMemo(() => normalizeChatPlan(state.guidanceData, {
-      jurisdiction: state.caseInfo.stateName || state.caseInfo.state || undefined,
+      jurisdiction: state.caseInfo.paperworkReference ? state.caseInfo.state : state.caseInfo.stateName || state.caseInfo.state || undefined,
       charges: state.caseInfo.chargeNames?.join(', ') || state.caseInfo.charges?.join(', ') || undefined,
       caseStage: state.caseInfo.courtStage || undefined,
       custodyStatus: state.caseInfo.custodyStatus || undefined,
@@ -1187,6 +1190,7 @@ function ChatConversation() {
       const response = await apiRequest('POST', '/api/legal-guidance', {
         jurisdiction: state.caseInfo.state,
         charges: state.caseInfo.charges,
+        ...(state.caseInfo.charges?.length === 0 ? { chargesUnknown: true, paperworkReference: state.caseInfo.paperworkReference } : {}),
         caseStage: state.caseInfo.courtStage,
         custodyStatus: state.caseInfo.custodyStatus,
         hasAttorney: state.caseInfo.hasAttorney,

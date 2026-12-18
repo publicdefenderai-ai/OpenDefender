@@ -6,6 +6,7 @@ import {
   normalizeGuidance,
   type GuidanceViewModel,
 } from './guidance-view-model';
+import { paperworkNote } from "./paperwork-reference";
 
 const bullet = (items: string[]) => items.map(item => `• ${item}`).join('\n');
 
@@ -105,7 +106,10 @@ export function buildGuidanceChatSummary(raw: unknown, language = 'en', ohioIds?
   ];
   const sections: Record<(typeof GUIDANCE_SECTION_ORDER)[number], string> = {
     criticalAlerts: guidance.criticalAlerts.length ? `**Urgent Takeaways**\n${bullet(guidance.criticalAlerts)}` : '',
-    overview: guidance.overview ? `**Overview**\n${guidance.overview}` : '',
+    overview: [
+      paperworkNote(guidance.caseData, language)?.join('\n'),
+      guidance.overview ? `**Overview**\n${guidance.overview}` : '',
+    ].filter(Boolean).join('\n\n'),
     charges: guidance.chargeClassifications.length
       ? `**Your Charges**\n${bullet(guidance.chargeClassifications.map(item => `${item.name}: ${item.classification}`))}`
       : '',

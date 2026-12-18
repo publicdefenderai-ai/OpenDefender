@@ -244,14 +244,17 @@ vi.mock('../shared/playbooks/index', () => ({
 // ── Build the test Express app once using the real registerRoutes ─────────────
 let testApp: express.Express;
 
-beforeAll(async () => {
+async function createTestApp() {
   const { registerRoutes } = await import('../server/routes');
-  testApp = express();
+  const testApp = express();
   testApp.use(express.json());
   const session = (await import('express-session')).default;
   testApp.use(session({ secret:'synthetic-parity-test-session', resave:false, saveUninitialized:true }));
   await registerRoutes(testApp);
-}, 30_000);
+  return testApp;
+}
+
+beforeAll(async () => { testApp = await createTestApp(); }, 30_000);
 
 afterEach(() => {
   for (const key of Object.keys(caseStore)) {
@@ -1036,6 +1039,66 @@ describe('questionnaire answers in the returned plan', () => {
 });
 
 // Reuse the existing offline route harness; no provider or database connections.
+describe('Paperwork-only references', () => {
+  // Separate Express instance keeps earlier tests from exhausting this suite’s rate limits.
+  let pilotApp: express.Express;
+  beforeAll(async () => { pilotApp = await createTestApp(); });
+  for (const [jurisdiction, paperworkReference, id] of [
+    ['NY', 'NY-120.10', 'ny-assault-in-the-first-degree'],
+    ['TX', 'TX-28.03(a)(1)', 'tx-pc-28-03-worship-damage'],
+  ] as const) {
+    it('keeps an unconfirmed ' + jurisdiction + ' reference deterministic on every route and on reopen', async () => {
+      authoritySelectableIds.add(id);
+      vi.stubEnv('ANTHROPIC_API_KEY', 'synthetic-mocked-service');
+      const { generateClaudeGuidance, streamClaudeGuidance } = await import('../server/services/claude-guidance');
+      const { buildGuidanceChatSummary } = await import('../shared/guidance-chat-summary');
+      const given = { ...VALID_BODY, jurisdiction, chargesUnknown: true, paperworkReference, selectedConcerns: ['housing'] };
+      try {
+        for (const path of ['/rules', '', '/stream']) {
+          vi.mocked(generateClaudeGuidance).mockClear();
+          vi.mocked(streamClaudeGuidance).mockClear();
+          const session = request.agent(pilotApp);
+          const result = await session.post('/api/legal-guidance' + path).send(given).expect(200);
+          const response = path === '/stream'
+            ? parseSseEvents(result.text).find(event => event.type === 'complete')!
+            : result.body;
+          expect(generateClaudeGuidance).not.toHaveBeenCalled();
+          expect(streamClaudeGuidance).not.toHaveBeenCalled();
+          const saved = await session.get('/api/legal-guidance/' + response.sessionId).expect(200);
+          for (const plan of [response.guidance, saved.body.guidance]) {
+            expect(plan.caseData.paperworkReference).toBe(paperworkReference);
+            expect(plan.chargeClassifications).toEqual([]);
+            expect(plan.generatedBy).toBe('rule-based');
+            const chat = buildGuidanceChatSummary(plan);
+            expect(chat).toContain(paperworkReference.slice(3));
+            expect(chat).toContain('still unconfirmed');
+            expect(chat).not.toMatch(/AI § 999|20 years imprisonment|place of worship/i);
+          }
+        }
+      } finally {
+        vi.unstubAllEnvs();
+        vi.mocked(generateClaudeGuidance).mockClear();
+        vi.mocked(streamClaudeGuidance).mockClear();
+      }
+    });
+  }
+
+  it('rejects stale, invented, mismatched or mixed references before generation', async () => {
+    const body = { ...VALID_BODY, jurisdiction: 'TX', chargesUnknown: true, paperworkReference: 'TX-28.03(a)(1)' };
+    await request(pilotApp).post('/api/legal-guidance/rules').send(body).expect(400);
+    authoritySelectableIds.add('tx-pc-28-03-worship-damage');
+    for (const change of [
+      { jurisdiction: 'NY' }, { paperworkReference: 'TX-28.03(a)(10)' }, { chargesUnknown: false },
+      { charges: ['tx-pc-28-03-worship-damage'] }, { paperworkReference: ['TX-28.03'] },
+    ]) {
+      await request(pilotApp).post('/api/legal-guidance/rules').send({ ...body, ...change }).expect(400);
+    }
+    const invalid = await request(pilotApp).post('/api/legal-guidance/stream').send({ ...body, jurisdiction: 'NY' });
+    expect(parseSseEvents(invalid.text)).toContainEqual(expect.objectContaining({ type: 'error', requiresReselection: true }));
+    expect(Object.keys(caseStore)).toHaveLength(0);
+  });
+});
+
 describe('public document and letter privacy HTTP boundaries', () => {
   let privacyServer: import('node:http').Server;
   beforeAll(async () => {

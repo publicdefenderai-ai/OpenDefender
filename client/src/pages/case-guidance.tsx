@@ -610,7 +610,8 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     };
   }, [isStreaming, pendingGuidanceData, guidanceTimedOut, reviewingTimedOutAnswers, expireRecovery]);
 
-  const handleQAComplete = async (data: any) => {
+  const handleQAComplete = async (submitted: any) => {
+    const data = submitted.paperworkReference ? { ...submitted, guidanceMode: 'rules' } : submitted;
     if (guidanceAttemptInFlightRef.current || expireRecovery()) return;
     guidanceAttemptInFlightRef.current = true;
 
@@ -693,6 +694,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           { ...guidance, sessionId: result.sessionId },
           {
             ...data,
+            paperworkReference: guidance.caseData?.paperworkReference,
             charges: Array.isArray(data.charges) ? data.charges.join(', ') : data.charges,
           },
         );

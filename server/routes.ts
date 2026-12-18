@@ -1,3 +1,4 @@
+import { canReference, type PaperworkReference } from "../shared/paperwork-reference";
 import { browserDeadline } from './utils/private-session-store';
 import { SessionClear, RegistrationCleared } from './utils/session-clear';
 import { BatchAccess } from './utils/batch-access';
@@ -81,8 +82,9 @@ import { getMitigationPolishMaxBodyBytes } from "./config/mitigation-polish";
 import { normalizeGuidance } from "../shared/guidance-view-model";
 import { getProviderMetrics } from "./services/operations-metrics";
 
-function guidanceCaseData(caseData: any) {
+function guidanceCaseData(caseData: any, paperworkReference?: PaperworkReference) {
   return {
+    paperworkReference,
     jurisdiction: String(caseData.jurisdiction ?? ''),
     charges: Array.isArray(caseData.charges) ? caseData.charges.join(', ') : String(caseData.charges ?? ''),
     caseStage: String(caseData.caseStage ?? ''),
@@ -1980,6 +1982,17 @@ export async function registerRoutes(
     });
   }
 
+  // A reference must be explicit, eligible in the same snapshot and separate
+  // from charge IDs. Never send the reference or search text to the provider.
+  function checkReference(body: Request['body'], data: { jurisdiction: string; charges: string[] }, eligible: ReadonlySet<string>) {
+    const value = body.paperworkReference;
+    if (value === undefined) return undefined;
+    if (body.chargesUnknown === true && data.charges.length === 0 &&
+        canReference(value, data.jurisdiction, eligible)) return value;
+    return null;
+  }
+  const referenceError = { success: false, requiresReselection: true, error: 'Check the paperwork reference or continue without a charge.' };
+
   // Personalized Legal Guidance API (rate limited - expensive AI operations)
   app.post("/api/legal-guidance",
     // 10 KB matches the shared Claude prompt-smuggling boundary.
@@ -1992,6 +2005,8 @@ export async function registerRoutes(
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
       if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
+      const reference = checkReference(req.body, validatedData, resolvedChargeInput.eligible);
+      if (reference === null) return res.status(400).json(referenceError);
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
           success: false,
@@ -2013,12 +2028,12 @@ export async function registerRoutes(
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
       };
-      const rawGuidance = await generateLegalGuidance(guidanceInput, providerRequests.get(res)?.signal);
+      const rawGuidance = await generateLegalGuidance(guidanceInput, providerRequests.get(res)?.signal, reference === undefined);
       const guidance = normalizeGuidance({
         ...rawGuidance,
         sessionId,
         generatedAt: new Date().toISOString(),
-      }, guidanceCaseData(guidanceInput));
+      }, guidanceCaseData(guidanceInput, reference));
       
       // C-1: Strip incidentDescription before storing — raw user narrative may
       // contain PII (names, addresses, witnesses) that must not persist even in
@@ -2057,7 +2072,7 @@ export async function registerRoutes(
       );
 
       // Add generation timestamp to guidance for transparency
-      const guidanceWithTimestamp = normalizeGuidance(legalCase.guidance, guidanceCaseData(guidanceInput));
+      const guidanceWithTimestamp = normalizeGuidance(legalCase.guidance, guidanceCaseData(guidanceInput, reference));
 
       res.json({ 
         success: true, 
@@ -2096,6 +2111,11 @@ export async function registerRoutes(
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
       if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
+      const reference = checkReference(req.body, validatedData, resolvedChargeInput.eligible);
+      if (reference === null) {
+        sendEvent({ type: 'error', ...referenceError });
+        return res.end();
+      }
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         sendEvent({
           type: 'error',
@@ -2126,7 +2146,8 @@ export async function registerRoutes(
         return res.end();
       }
 
-      const useAI = !!process.env.ANTHROPIC_API_KEY;
+      // A paperwork reference is not a verified charge ID. Keep its plan deterministic.
+      const useAI = reference === undefined && !!process.env.ANTHROPIC_API_KEY;
       let guidance: any;
 
       if (useAI) {
@@ -2172,7 +2193,7 @@ export async function registerRoutes(
         ...guidance,
         sessionId,
         generatedAt: new Date().toISOString(),
-      }, guidanceCaseData(caseDataWithFlags));
+      }, guidanceCaseData(caseDataWithFlags, reference));
 
       // C-1: Strip incidentDescription before storing (same fix as non-stream route)
       const { incidentDescription: _droppedStream, ...storableStreamData } = validatedData;
@@ -2209,7 +2230,7 @@ export async function registerRoutes(
         sessionId,
       );
 
-      const guidanceWithTimestamp = normalizeGuidance(legalCase.guidance, guidanceCaseData(caseDataWithFlags));
+      const guidanceWithTimestamp = normalizeGuidance(legalCase.guidance, guidanceCaseData(caseDataWithFlags, reference));
 
       sendEvent({ type: 'complete', success: true, sessionId, guidance: guidanceWithTimestamp });
       res.end();
@@ -2234,6 +2255,8 @@ export async function registerRoutes(
       const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
       if (discardLateGuidance(req, res)) return;
       if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
+      const reference = checkReference(req.body, validatedData, resolvedChargeInput.eligible);
+      if (reference === null) return res.status(400).json(referenceError);
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
         return res.status(400).json({
           success: false,
@@ -2287,7 +2310,7 @@ export async function registerRoutes(
         generatedBy: 'rule-based' as const,
         sessionId,
         generatedAt: new Date().toISOString(),
-      }, guidanceCaseData(caseDataWithFlags));
+      }, guidanceCaseData(caseDataWithFlags, reference));
 
       const { incidentDescription: _droppedRules, ...storableRulesData } = validatedData;
       if (coordinator && !await coordinator.active(res.locals.clearTicket).catch(() => false)) return retryGuidance(res);
@@ -4057,6 +4080,7 @@ export async function registerRoutes(
 async function resolveChargeInput(charges: string[] | string | undefined): Promise<{
   ids: string[];
   hasUnresolved: boolean;
+  eligible: ReadonlySet<string>;
 }> {
   const normalized = Array.isArray(charges)
     ? normalizeChargeIds(charges)
@@ -4071,12 +4095,13 @@ async function resolveChargeInput(charges: string[] | string | undefined): Promi
   };
   const recognizedIds = ids.filter((id) => Boolean(id) && isRuntimeSelectable(id));
   return {
+    eligible: currentAuthoritySelectableIds,
     ids: recognizedIds,
     hasUnresolved: ids.some((id) => Boolean(id) && !isRuntimeSelectable(id)),
   };
 }
 
-async function generateLegalGuidance(caseData: any, signal?: AbortSignal) {
+async function generateLegalGuidance(caseData: any, signal?: AbortSignal, allowAI = true) {
   // Extract charge classifications first
   const chargeIds = (Array.isArray(caseData.charges) ? caseData.charges : [caseData.charges])
     .filter((id: unknown): id is string => typeof id === 'string');
@@ -4094,7 +4119,7 @@ async function generateLegalGuidance(caseData: any, signal?: AbortSignal) {
   }
 
   // Try Claude AI first if API key is available
-  const useAI = !!process.env.ANTHROPIC_API_KEY;
+  const useAI = allowAI && !!process.env.ANTHROPIC_API_KEY;
 
   if (useAI && (caseData.incidentDescription || (caseData.selectedConcerns && caseData.selectedConcerns.length > 0))) {
     try {

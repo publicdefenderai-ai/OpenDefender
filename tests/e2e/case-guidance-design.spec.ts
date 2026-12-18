@@ -58,7 +58,7 @@ for (const language of ['en', 'es', 'zh']) {
         await page.getByTestId('button-prev-background').click();
         await page.getByTestId('button-prev-status').click();
         await checkStep(page, 3);
-        await expect(page.locator('#charges-unknown')).toHaveAttribute('data-state', 'checked');
+        await expect(page.locator('#charges-unknown')).toBeChecked();
         await page.getByTestId('button-prev-case-details').click();
         await expect(page.getByTestId('select-jurisdiction')).not.toHaveText('');
         await page.getByTestId('button-prev-jurisdiction').click();
