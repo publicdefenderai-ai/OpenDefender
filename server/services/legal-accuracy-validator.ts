@@ -1,4 +1,3 @@
-import { selectedTopics, unsupportedTopic } from './guidance-topics';
 import { JURISDICTION_DEADLINE_RULES } from '@shared/jurisdiction-procedure-rules';
 /**
  * Legal Accuracy Validation Service
@@ -32,12 +31,13 @@ import { hasProceduralClock, hasSentencingClaim, hasUnsupportedGrade, soleGuidan
 import { openLawsClient } from './openlaws-client';
 import { caseLawValidator, type PrecedentCase, type CaseLawValidationResult } from './case-law-validator';
 import { devLog, opsLog } from '../utils/dev-logger';
+import { referenceMatch, withoutHousingProgram } from '@shared/guidance-references';
 import { recordProviderMetric } from './operations-metrics';
 
 const LIVE_SOURCE_TIMEOUT_MS = 12_000;
 
 export interface ValidationIssue {
-  type: 'topic_mismatch' | 'grade_mismatch' | 'citation_not_found' | 'penalty_mismatch' | 'jurisdiction_mismatch' | 'timeline_issue' | 'charge_not_found' | 'no_precedents' | 'weak_precedents' | 'contrary_precedent';
+  type: 'grade_mismatch' | 'citation_not_found' | 'penalty_mismatch' | 'jurisdiction_mismatch' | 'timeline_issue' | 'charge_not_found' | 'no_precedents' | 'weak_precedents' | 'contrary_precedent';
   severity: 'error' | 'warning' | 'info';
   field: string;
   message: string;
@@ -86,6 +86,9 @@ export interface ValidationResult {
 }
 
 export interface LegalValidationOptions {
+  // Set only by server call sites. A missing option checks the input as
+  // untrusted prose. null means assembled rules or already screened output.
+  providerNarrative?: GuidanceToValidate | null;
   /** Skip network providers during the fast, user-facing validation phase. */
   includeExternalSources?: boolean;
 }
@@ -109,26 +112,17 @@ export interface CaseContext {
   custodyStatus?: string;
 }
 
-const CITATION_PATTERNS = [
-  /(?:§|section)\s*(\d+[\w.-]*)/gi,
-  /(\d+)\s+(?:U\.?S\.?C\.?|USC)\s*§?\s*(\d+)/gi,
-  /(?:Cal\.?\s*)?(?:Penal|Pen\.?)\s*(?:Code)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:N\.?Y\.?\s*)?(?:Penal|Pen\.?)\s*(?:Law)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:Tex\.?\s*)?(?:Penal|Pen\.?)\s*(?:Code)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:Fla\.?\s*)?(?:Stat\.?|Statutes?)\s*§?\s*(\d+[\w.-]*)/gi,
-];
-
+// Prefer one qualified citation to overlapping fragments (e.g. USC and §).
+const legalReference = /(?:\b\d+\s+U\.?S\.?C\.?\s*§?|\b(?:(?:Cal(?:ifornia)?|New York|N\.?Y|Tex(?:as)?|Fla|Florida)\.?\s*)?(?:(?:Penal|Pen\.?)\s*(?:Code|Law)|Stat\.?|Statutes?)\s*§?|§+|\bsection\b)\s*\d[\w-]*(?:\.[\w-]+)*(?:\(\w+\))*/gi;
 function extractCitations(text: string): string[] {
-  const citations: string[] = [];
-  
-  for (const pattern of CITATION_PATTERNS) {
-    const matches = Array.from(text.matchAll(new RegExp(pattern.source, pattern.flags)));
-    for (const match of matches) {
-      citations.push(match[0].trim());
-    }
-  }
-  
-  return Array.from(new Set(citations));
+  return [...new Set(withoutHousingProgram(text).match(legalReference) ?? [])];
+}
+
+function sameCitation(reference: string, stored: string, allowShort: boolean) {
+  return [stored, ...extractCitations(stored)].some(full => {
+    const match = referenceMatch(reference, full, allowShort);
+    return match === 'exact' || match === 'parent';
+  });
 }
 
 async function validateCitations(
@@ -169,7 +163,7 @@ async function validateCitations(
     ? await storage.getStatutes('federal') 
     : [];
   
-  const allStatutes = [...statutes, ...federalStatutes];
+
   let openLawsStatus: 'available' | 'unavailable' | 'not_run' = includeLiveStatuteLookup ? 'unavailable' : 'not_run';
   let lookupFailed = false;
   const sourceController = includeLiveStatuteLookup ? new AbortController() : undefined;
@@ -179,11 +173,18 @@ async function validateCitations(
   
   try {
     for (const citation of citations) {
-      const found = allStatutes.some(statute =>
-        statute.citation.trim().toLowerCase() === citation.trim().toLowerCase()
-      );
+      const found = statutes.some(statute => sameCitation(citation, statute.citation, normalizedJurisdiction !== 'federal')) ||
+        federalStatutes.some(statute => sameCitation(citation, statute.citation, false));
 
-      if (found) {
+      // Finding a parent section establishes a navigation target only.
+      // Do not award subsection credit or penalize a user for an incomplete index.
+      const parentOnly = !found && [...statutes,...federalStatutes].some(row =>
+        referenceMatch(citation,row.citation,normalizedJurisdiction !== 'federal') === 'child');
+      if (parentOnly) {
+        total--;
+        issues.push({type:'citation_not_found',field:'citations',severity:'info',
+          message:'The section is available. The exact subdivision has not been confirmed.'});
+      } else if (found) {
         verified++;
       } else {
         // Tier 3: OpenLaws live lookup as authoritative fallback before flagging.
@@ -248,7 +249,7 @@ function checkCatalog(guidance: GuidanceToValidate, context: CaseContext) {
   for (const actual of classifications) {
     const row = actual.id && expected.get(actual.id);
     if (!row || seen.has(row.id) || actual.title !== row.title || actual.name !== row.name ||
-        actual.classification !== row.classification || actual.code !== row.code ||
+        actual.classification !== row.classification || (actual.code ?? '') !== (row.code ?? '') ||
         JSON.stringify(actual.categories) !== JSON.stringify(row.categories) ||
         actual.verifiedCitation !== row.verifiedCitation || actual.maxPenalty !== row.maxPenalty) {
       issues.push({ type: 'penalty_mismatch', severity: 'error', field: 'chargeClassifications',
@@ -264,44 +265,44 @@ function checkCatalog(guidance: GuidanceToValidate, context: CaseContext) {
     penalties: { total: Math.max(ids.length, classifications.length), verified } };
 }
 
-// Even a matching interval remains subject to the general narrative clock check.
-function checkArizonaFiling(guidance: GuidanceToValidate, context: CaseContext): ValidationIssue[] {
-  if (normalizeJurisdictionCode(context.jurisdiction) !== 'az') return [];
-  const { custodyStatus } = context;
-  const rules = JURISDICTION_DEADLINE_RULES.AZ;
-  const issues: ValidationIssue[] = [];
-  for (const deadline of guidance.deadlines ?? []) {
-    if (/arraignment|lectura de cargos|提审/iu.test(deadline.event) && typeof deadline.timeframe === 'string') {
-      if (rules.releasedArraignmentHours && invalidArizonaArraignment(deadline.timeframe.toLowerCase(), custodyStatus, rules.arraignmentHours, rules.releasedArraignmentHours)) {
-        issues.push({
-          type: 'timeline_issue',
-          severity: 'warning',
-          field: 'deadlines',
-          message: `Arraignment deadline may not match AZ rules`,
-          aiValue: deadline.timeframe,
-          expectedValue: rules.arraignment,
-          suggestion: rules.arraignment,
-        });
-      }
-    }
+export function wrongArizonaTrigger(text: string) {
+  const trigger = text.toLowerCase().replace(/\b(?:not|never)\s+(?:(?:measured|counted)\s+)?(?:from|after|of)\s+(?:(?:the|your|you were|being)\s+)?(?:arrest(?:ed)?|booking)\b|no (?:desde|después de|del) (?:el )?arresto|(?:并非|不是)(?:从)?(?:逮捕|被捕)后?/gu, '');
+  if (/\b(?:from|after|of|following|upon|since)\s+(?:(?:the|your|you were|being)\s+)?(?:arrest(?:ed)?|booking)\b|\b(?:arrest(?:ed)?|booking)\s+(?:starts|triggers)|(?:desde|después de|del) (?:el )?arresto|(?:逮捕|被捕)后|从逮捕/u.test(trigger)) return true;
+  return false;
+}
 
-  }
-  return issues;
+export function arizonaTriggerWarning(): ValidationIssue {
+  return {type:'timeline_issue', severity:'warning', field:'deadlines',
+    message:'The Arizona arraignment period generally runs from filing, not arrest or booking. The court notice and Rule 14.2 may identify an exception.'};
 }
 
 // Rule 14.2(a): the filing starts the clock. A correct statement may show
 // both alternatives. Check each explicitly labelled interval against its
 // own condition, and an unqualified interval against the supplied answer.
-function invalidArizonaArraignment(text: string, status: string | undefined, held: number, out: number) {
-  const trigger = text.replace(/\b(?:not|never)\s+(?:(?:measured|counted)\s+)?(?:from|after|of)\s+(?:the\s+)?(?:arrest|booking)\b|no (?:desde|después de) (?:el )?arresto|并非从逮捕|不是从逮捕/gu, '');
-  if (/\b(?:from|after|of|following|upon|since)\s+(?:(?:the|your)\s+)?(?:arrest|booking)\b|\b(?:arrest|booking)\s+(?:starts|triggers)|(?:desde|después de) (?:el )?arresto|逮捕后|从逮捕/u.test(trigger)) return true;
+export function invalidArizonaArraignment(text: string, status: string | undefined, held: number, out: number) {
+  if (wrongArizonaTrigger(text)) return true;
   const custody = arizonaCustody(status);
-  const clauses = text.split(/\b(?:or|and|o|y)\b|[;,，；或]/u);
+  // Only separate comma-delimited phrases that each have an interval.
+  // A prefix such as "if held," belongs with the duration that follows.
+  const clauses = text.toLowerCase().split(/\b(?:or|and|o|y)\b|[;；或]/u).flatMap(part => {
+    // Keep a prefix with its duration. Split after the duration only when
+    // another labelled or unlabelled duration follows it.
+    const clauses:string[] = [];
+    let pending='';
+    for (const piece of part.split(/[,，]/)) {
+      if (/\d/.test(pending) && (/\d/.test(piece) || /^\s*(?:if |si |如)/u.test(piece))) {
+        clauses.push(pending);
+        pending='';
+      }
+      pending+=' '+piece;
+    }
+    return [...clauses,pending];
+  });
   for (const clause of clauses) {
-    const released = /\b(?:released|out of custody|not in custody|on bail|en libertad)\b|获释|未被羁押/u.test(clause);
+    const released = /\b(?:released|out of custody|not in custody|not held|not detained|no está bajo custodia|no se encuentra bajo custodia|on bail|en libertad)\b|获释|未被羁押/u.test(clause);
     const detained = !released && /\b(?:detained|held|in custody|bajo custodia)\b|被羁押/u.test(clause);
     const expected = released ? out : detained ? held :
-      custody === 'released' ? out : custody === 'detained' ? held : undefined;
+      custody === 'released' || custody === 'not in custody' ? out : custody === 'detained' ? held : undefined;
     for (const [, amount, unit] of clause.matchAll(/(\d+)\s*(days?|días?|天|hours?|horas?|小时)/gu)) {
       const hours = Number(amount) * (/^(?:day|día|天)/u.test(unit) ? 24 : 1);
       if (expected === undefined ? hours !== held && hours !== out : hours !== expected) return true;
@@ -310,16 +311,11 @@ function invalidArizonaArraignment(text: string, status: string | undefined, hel
   return false;
 }
 
-function checkNarrative(guidance: GuidanceToValidate, context: CaseContext, grade?: string): ValidationIssue[] {
-  const topics = selectedTopics(Array.isArray(context.charges) ? context.charges : [context.charges], context.jurisdiction);
+function checkNarrative(guidance: GuidanceToValidate, grade?: string): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
 
   function visit(value: unknown, field: string) {
     if (typeof value === 'string') {
-      if (unsupportedTopic(value, topics, context.custodyStatus) && !issues.some(i => i.type === 'topic_mismatch')) {
-        issues.push({ type: 'topic_mismatch', severity: 'error', field,
-          message: 'The narrative asserts an unsupported allegation, consequence or custody fact.' });
-      }
       if (hasUnsupportedGrade(value, grade) && !issues.some(i => i.type === 'grade_mismatch')) {
         issues.push({ type: 'grade_mismatch', severity: 'error', field,
           message: 'A narrative grade is not established by the selected charge.' });
@@ -413,7 +409,8 @@ async function validateLegalGuidanceInternal(
   let tier1ChecksPerformed = 0;
   let tier1ChecksPassed = 0;
   
-  const citationResult = await validateCitations(guidance, context.jurisdiction, includeExternalSources);
+  const provider = options.providerNarrative === undefined ? guidance : options.providerNarrative;
+  const citationResult = await validateCitations(provider ?? {}, context.jurisdiction, includeExternalSources);
   tier1Issues.push(...citationResult.issues);
   if (citationResult.total > 0) {
     tier1ChecksPerformed += citationResult.total;
@@ -421,9 +418,23 @@ async function validateLegalGuidanceInternal(
   }
 
   const { issues, grade, charges: chargeResult, penalties: penaltyResult } = checkCatalog(guidance, context);
-  const narrative = [...checkNarrative(guidance, context, grade), ...checkArizonaFiling(guidance, context)];
-  tier1Issues.push(...issues, ...narrative);
-  tier1ChecksPerformed += chargeResult.total + penaltyResult.total + narrative.length;
+  const prose = provider;
+  if (prose && normalizeJurisdictionCode(context.jurisdiction)==='az') {
+    const rules=JURISDICTION_DEADLINE_RULES.AZ;
+    for(const d of prose.deadlines ?? []) {
+      if (!/arraignment|lectura de cargos|提审/i.test(d.event) || typeof d.timeframe!=='string') continue;
+      if (wrongArizonaTrigger(d.timeframe)) tier1Issues.push(arizonaTriggerWarning());
+      else if (rules.releasedArraignmentHours && invalidArizonaArraignment(d.timeframe,context.custodyStatus,rules.arraignmentHours,rules.releasedArraignmentHours))
+        devLog('validator','Arizona arraignment timing needs context');
+    }
+  }
+  // Text patterns are diagnostic only. Record fixed categories without copying
+  // narrative, answers or field values into logs. Keep structured checks strict.
+  if (prose) for (const hint of checkNarrative(prose, grade)) {
+    devLog('validator', 'Provider text check: ' + hint.type);
+  }
+  tier1Issues.push(...issues);
+  tier1ChecksPerformed += chargeResult.total + penaltyResult.total;
   tier1ChecksPassed += chargeResult.verified + penaltyResult.verified;
   const jurisdictionMatch = !issues.some(i => i.type === 'jurisdiction_mismatch');
   const tier1Score = tier1ChecksPerformed ? tier1ChecksPassed / tier1ChecksPerformed : 0;

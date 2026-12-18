@@ -1,6 +1,6 @@
 import { chargeTopic, selectedTopics } from './guidance-topics';
 import { citationReminder } from './guidance-citation-reminder';
-import { arizonaText, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
+import { arizonaCustody, arizonaText, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Enhanced Legal Guidance Generation Engine
@@ -463,6 +463,12 @@ const stageGuidance = {
 
 export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
   if (caseData.custodyStatus === 'yes') caseData = { ...caseData, custodyStatus: 'detained' };
+  if (normalizeJurisdictionCode(caseData.jurisdiction) === 'az') {
+    const custody = arizonaCustody(caseData.custodyStatus);
+    if (caseData.custodyStatus === 'recognizance') caseData = {...caseData, custodyStatus:'ownRecognizance'};
+    if (custody !== 'unknown' && caseData.custodyStatus !== 'ownRecognizance')
+      caseData = {...caseData, custodyStatus: custody === 'not in custody' ? 'no' : custody};
+  }
   const { jurisdiction, charges, caseStage, custodyStatus, hasAttorney } = caseData;
   
   // Get jurisdiction-specific rules
@@ -500,7 +506,10 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
     nextSteps: buildNextSteps(caseData, stageData),
     deadlines: later ? [] : schedule?.deadlines ?? (isUnknownStage(caseStage) ? [] : buildDeadlines(caseData)),
     rights: buildRightsForCharges(specificCharges, caseStage),
-    resources: az ? [arizonaDefenseDirectory(caseData.language)] : buildResources(jurisdiction, hasAttorney),
+    resources: az ? [
+      ...(hasAttorney === true ? [] : [arizonaDefenseDirectory(caseData.language)]),
+      ...buildResources(jurisdiction, true),
+    ] : buildResources(jurisdiction, hasAttorney),
     warnings: buildWarningsForCharges(caseData, specificCharges, fallbackChargeData),
     evidenceToGather: buildEvidenceForCharges(specificCharges, fallbackChargeData),
     courtPreparation: (stageData as any)?.courtPreparation || [],
@@ -1241,9 +1250,9 @@ export const CHARGE_CONSEQUENCE_MAP: Record<string, CollateralConsequenceItem[]>
   domestic: [
     {
       category: 'firearms',
-      consequence: 'A domestic violence misdemeanor conviction triggers a federal lifetime ban on firearm possession under the Lautenberg Amendment (18 U.S.C. § 922(g)(9)), even if no prison time is imposed.',
+      consequence: 'A qualifying misdemeanor conviction for domestic violence can restrict firearm possession under 18 U.S.C. § 922(g)(9). The offense and relationship matter.',
       timing: 'Upon conviction',
-      actionNote: 'This applies even to misdemeanor pleas. Discuss with your attorney before entering any plea.',
+      actionNote: 'Does the particular offense and relationship meet the federal definition?',
     },
   ],
   fraud: [

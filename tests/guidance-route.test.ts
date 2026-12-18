@@ -113,6 +113,7 @@ vi.mock('../server/storage', () => ({
     getLegalResources: vi.fn().mockResolvedValue([]),
     createCourtData: vi.fn().mockResolvedValue({}),
     getCourtData: vi.fn().mockResolvedValue([]),
+    getCaseFeedbackBySession: vi.fn().mockResolvedValue([]),
     createCaseFeedback: vi.fn().mockResolvedValue({}),
     createGuidanceFlag: vi.fn().mockResolvedValue({}),
     getGlossaryTerms: vi.fn().mockResolvedValue([]),
@@ -1174,6 +1175,7 @@ describe('coordinated registration races', () => {
     app.use(session({ secret: 'synthetic-race-session', resave: false, saveUninitialized: true }));
     app.use(express.json());
     const operations = {
+      ownsLiveCase: vi.fn(async () => false),
       register, discard: vi.fn(async (_ticket: string) => {}),
       usable: vi.fn(() => true), active: vi.fn(async () => true), clear: vi.fn(async () => true), close: async () => {},
     };
@@ -1183,6 +1185,20 @@ describe('coordinated registration races', () => {
     await new Promise<void>(resolve => server.listen(0, '127.0.0.1', resolve));
     return { server, operations };
   }
+
+  it('withholds feedback when access expires during the read or the coordinator fails', async () => {
+    const { server, operations } = await fixture(async () => 'synthetic');
+    try {
+      const path = '/api/case-feedback/session/synthetic-case';
+      operations.ownsLiveCase.mockResolvedValueOnce(true).mockResolvedValueOnce(false);
+      const late = await request(server).get(path).expect(404);
+      expect(late.body).not.toHaveProperty('feedback');
+      operations.ownsLiveCase.mockRejectedValueOnce(new Error('offline'));
+      const offline = await request(server).get(path);
+      expect(offline.status).toBeGreaterThanOrEqual(500);
+      expect(offline.body).not.toHaveProperty('feedback');
+    } finally { server.close(); }
+  });
 
   it('reports a retryable failure if the lease lapses after a positive DB check', async () => {
     const { server, operations } = await fixture(async () => 'lease-test');
@@ -1260,6 +1276,23 @@ describe('clear-session ownership and guidance races', () => {
     await new Promise<void>(resolve => privacyServer.listen(0, '127.0.0.1', resolve));
   });
   afterAll(async () => { if (privacyServer?.listening) await new Promise<void>(resolve => privacyServer.close(() => resolve())); });
+  it('allows only the current owner to retrieve session feedback', async () => {
+    const { storage } = await import('../server/storage');
+    const lookup = vi.mocked(storage.getCaseFeedbackBySession).mockClear();
+    const owner = request.agent(privacyServer);
+    const created = await owner.post('/api/legal-guidance/rules').send(VALID_BODY).expect(200);
+    const id = created.body.sessionId;
+    const path = '/api/case-feedback/session/' + id;
+    await request(privacyServer).get(path).expect(404);
+    await owner.get(path + '-missing').expect(404);
+    expect(lookup).not.toHaveBeenCalled();
+    await owner.get(path).expect(200);
+    expect(lookup).toHaveBeenCalledWith(id);
+    await owner.delete('/api/session/' + id).expect(200);
+    await owner.get(path).expect(404);
+    expect(lookup).toHaveBeenCalledTimes(1);
+  });
+
   it('rejects foreign single-case deletion and limits a browser-wide clear to the caller', async () => {
     const service = await import('../server/services/document-summarizer');
     const owner = request.agent(privacyServer);

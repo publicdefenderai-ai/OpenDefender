@@ -6,7 +6,7 @@ import { LEGAL_DOCUMENTS } from '../shared/legal-documents';
 describe('downloaded guidance PDF translations', () => {
   it('translates questionnaire custody values without treating every release as bail', () => {
     expect(chinesePdfCaseValue('detained', 'custody')).toBe('正在被拘留');
-    expect(chinesePdfCaseValue('released', 'custody')).toBe('已获释');
+    expect(chinesePdfCaseValue('released', 'custody')).toBe('保释获释');
     expect(chinesePdfCaseValue('ownRecognizance', 'custody')).toBe('具结释放（无需缴纳保释金）');
     expect(chinesePdfCaseValue('notArrested', 'custody')).toBe('目前未被拘留');
     expect(chinesePdfCaseValue('notInCustody', 'custody')).toBe('目前未被拘留');

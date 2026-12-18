@@ -17,8 +17,7 @@ import { getGuidanceChargeExplanation } from "@shared/charge-explanations";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";
 import { normalizeGuidance, type GuidanceViewModel } from "@shared/guidance-view-model";
 import { isTexasAmbiguousThreat, isTexasAmbiguousOfficerAssault, isTexasAmbiguousFraud, isTexasAmbiguousCollision, isTexasAmbiguousDelivery, isTexasAmbiguousVehicleBurglary, isTexasHeldCarrySelection, needsTexasChargeReselection } from "@shared/texas-reviewed";
-import { getVerifiedCitation } from "@shared/criminal-charges";
-import { guidanceGradeText, guidanceChargeLabel, resolveGuidanceCharge } from "@shared/guidance-charge-resolution";
+import { guidanceExportCitation, guidanceGradeText, guidanceChargeLabel, resolveGuidanceCharge } from "@shared/guidance-charge-resolution";
 
 // jsPDF's built-in fonts (helvetica, times, courier) only cover Latin/WinAnsi glyphs. Chinese
 // text renders as garbage without an embedded CJK font. This lazily fetches a GB2312-subset
@@ -404,12 +403,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     const isNewYork = isNewYorkPlan || Boolean(charge.id?.startsWith('ny-'));
     const resolvedCharge = isNewYork && !charge.id ? undefined : resolveGuidanceCharge(charge, caseData.jurisdiction);
     const unresolvedCode = Boolean(!charge.id && charge.code && !resolvedCharge);
-    // Some legacy exports store a full verified citation in both fields.
-    // Keep that existing summary outside NY, without using it to pick a charge.
-    const savedFullCitation = charge.verifiedCitation === charge.code && charge.code?.includes('§');
-    const citation = isNewYork || charge.id
-      ? resolvedCharge ? getVerifiedCitation(resolvedCharge) : null
-      : unresolvedCode && !savedFullCitation ? null : charge.verifiedCitation;
+    const citation = guidanceExportCitation(charge, resolvedCharge, isNewYork);
     const label = guidanceChargeLabel(charge, resolvedCharge);
     const name = formatChargeName(label.name);
     const grades = guidanceGradeText(label.grades, language);

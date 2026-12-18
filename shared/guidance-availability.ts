@@ -11,7 +11,7 @@ type Plan = Pick<GuidanceViewModel, 'caseData' | 'chargeClassifications'>;
 export function catalogState(plan: Plan) {
   if (requiresOhioChargeConfirmation(plan)) return 'OH';
   const state = normalizeJurisdictionCode(plan.caseData.jurisdiction).toUpperCase();
-  if (plan.chargeClassifications.some(c => c.id) || /(?:^|,\s*)[a-z]{2}-[a-z0-9]/i.test(plan.caseData.charges)) return state || 'UNKNOWN';
+  if (plan.chargeClassifications.some(c => c.id) || /(?:^|,\s*)[a-z]{2}-[a-z0-9]+(?:-[a-z0-9]+)*(?=,|$)/i.test(plan.caseData.charges)) return state || 'UNKNOWN';
   if (authorityJurisdictions.has(state) && (plan.chargeClassifications.length || plan.caseData.charges.trim())) return state;
 }
 

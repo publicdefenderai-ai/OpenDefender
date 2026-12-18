@@ -20,6 +20,7 @@ const test = base.extend<{ citationIsolation: void }>({
 
 // The guidance stream below is synthetic; it must not depend on a real AI key.
 test.beforeEach(async ({page}) => {
+  await mockFloridaAuthorityWithSharedCitation(page);
   await page.route("**/api/ai/status", route => route.fulfill({json:{available:true}}));
   await page.route("**/api/captcha/config", route => route.fulfill({json:{required:false,siteKey:null}}));
 });
@@ -105,8 +106,9 @@ async function mockGuidanceStream(
   });
 }
 
+const LONG_ID = "fl-fs-790-23-felons-and-delinquents-possession-of-firearms-ammunition-or-electric-weapons-or-devices-unlawful";
 const LONG_CHARGE_NAME =
-  "Aggravated first degree murder with extended sentencing allegations";
+  "Felons and delinquents; possession of firearms, ammunition, or electric weapons or devices unlawful";
 const LONG_WARNING =
   "Do not discuss the facts of this case with investigators, witnesses, or anyone else before speaking with a licensed criminal defense attorney because even a well-intended explanation can be misunderstood, repeated out of context, or used to make decisions about your case.";
 
@@ -137,8 +139,8 @@ for (const [viewportName, viewport] of ENGLISH_GUIDANCE_VIEWPORTS) {
     ],
     chargeClassifications: [
       {
-        id: "fl-murder-in-the-first-degree",
-        code: "782.04(1)",
+        id: LONG_ID,
+        code: "790.23(1)",
         name: LONG_CHARGE_NAME,
         classification: "felony",
       },
@@ -155,7 +157,7 @@ for (const [viewportName, viewport] of ENGLISH_GUIDANCE_VIEWPORTS) {
 
   await openQAFlow(page);
   await selectJurisdiction(page);
-  await selectCharge(page);
+  await selectCharge(page, "felons and delinquents", [LONG_ID]);
   await completeStatus(page);
 
   await expect(page.getByTestId("button-close-dashboard")).toBeVisible({
@@ -283,10 +285,11 @@ async function mockFloridaAuthorityWithSharedCitation(page: Page) {
       contentType: "application/json",
       body: JSON.stringify({
         success: true,
-        count: 3,
-        totalAvailable: 3,
-        pagination: {offset:0,limit:500,totalMatches:3,nextOffset:null,snapshot:'a'.repeat(64)},
+        count: 4,
+        totalAvailable: 4,
+        pagination: {offset:0,limit:500,totalMatches:4,nextOffset:null,snapshot:'a'.repeat(64)},
         charges: [
+          {id:LONG_ID, name:LONG_CHARGE_NAME, code:"790.23(1)", category:"felony"},
           {
             id: "fl-murder-in-the-first-degree",
             code: "782.04(1)",
@@ -354,14 +357,15 @@ async function selectJurisdiction(page: Page) {
   await page.getByTestId("button-next-jurisdiction").click();
 }
 
-async function selectCharge(page: Page) {
-  await page.locator("#charge-search").fill("murder in the first degree");
-  const charge = page.getByTestId("checkbox-charge-fl-murder-in-the-first-degree");
-  await expect(charge).toBeVisible();
-  // The row center can hit its statute/jury links at narrow widths. Click the
-  // charge-name text, then prove the intended choice actually changed state.
-  await charge.locator("..").locator("span.font-medium").first().click();
-  await expect(charge).toBeChecked();
+async function selectCharge(page: Page, search = "murder in the first degree", ids = ["fl-murder-in-the-first-degree"]) {
+  await page.locator("#charge-search").fill(search);
+  for (const id of ids) {
+    const charge = page.getByTestId("checkbox-charge-" + id);
+    await expect(charge).toBeVisible();
+    // Avoid the statute link at narrow widths.
+    await charge.locator("..").locator("span.font-medium").first().click();
+    await expect(charge).toBeChecked();
+  }
   const next = page.getByTestId("button-next-case-details");
   await expect(next).toBeEnabled();
   await next.click();
@@ -571,12 +575,11 @@ test("matching charges reuse shared live statute text", async ({ page }) => {
       },
     ],
   });
-  await mockFloridaAuthorityWithSharedCitation(page);
   await mockSharedVerifiedCitation(page);
 
   await openQAFlow(page);
   await selectJurisdiction(page);
-  await selectCharge(page);
+  await selectCharge(page, "manslaughter", ["fl-voluntary-manslaughter","fl-involuntary-manslaughter"]);
   await completeStatus(page);
 
   await expect(page.getByTestId("button-close-dashboard")).toBeVisible({

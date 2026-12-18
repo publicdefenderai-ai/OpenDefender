@@ -38,6 +38,8 @@ export default {
     guidanceUrgencyLow: "Low priority",
     guidanceUrgencyGeneral: "Priority",
 
+    guidanceHelpTitle: "Check trusted help and sources",
+    guidanceHelpDescription: "Local legal help is available. Learn how OpenDefender builds and verifies this guidance.",
     guidanceRoadmapTitle: "Case Roadmap: {{jurisdiction}}",
     ...readerCopy.en,
     guidanceChargeTitle: "Guidance: {{name}} in {{jurisdiction}}",

@@ -122,6 +122,10 @@ function allRenderedText(): string {
   return capturedText.flat().join('\n');
 }
 
+vi.mock('../client/src/lib/charge-catalog', () => ({
+  fetchChargeCatalog: async () => ({charges:[{ id:'ca-credit-card-fraud' }]}),
+}));
+
 function makeGuidance(chargeName = 'loitering') {
   return {
     sessionId: 'test',
@@ -188,24 +192,24 @@ describe('B — generateGuidancePDF pending-attorney-review warning', () => {
   };
 
   // B1: low-confidence pending entry → English warning rendered
-  it('B1: low-confidence pending entry triggers English attorney-review warning in PDF', () => {
+  it('B1: low-confidence pending entry triggers English attorney-review warning in PDF', async () => {
     mockGetChargeExplanation.mockReturnValue(pendingExplanation);
-    generateGuidancePDF(makeGuidance('loitering'), 'en');
+    await generateGuidancePDF(makeGuidance('loitering'), 'en');
     expect(allRenderedText()).toContain(WARNING_FRAGMENT_EN);
   });
 
   // B2: high-confidence sourced but pending entry → English warning STILL rendered
   // Critical: dataConfidence: 'high' must NOT suppress the warning.
-  it('B2: high-confidence-but-pending entry (e.g. forgery) also triggers English warning in PDF', () => {
+  it('B2: high-confidence-but-pending entry (e.g. forgery) also triggers English warning in PDF', async () => {
     mockGetChargeExplanation.mockReturnValue(highConfidencePendingExplanation);
-    generateGuidancePDF(makeGuidance('forgery'), 'en');
+    await generateGuidancePDF(makeGuidance('forgery'), 'en');
     expect(allRenderedText()).toContain(WARNING_FRAGMENT_EN);
   });
 
   // B3: Spanish PDF — pending entry shows Spanish warning
-  it('B3: pending entry triggers Spanish attorney-review warning in Spanish PDF', () => {
+  it('B3: pending entry triggers Spanish attorney-review warning in Spanish PDF', async () => {
     mockGetChargeExplanation.mockReturnValue(pendingExplanation);
-    generateGuidancePDF(makeGuidance('loitering'), 'es');
+    await generateGuidancePDF(makeGuidance('loitering'), 'es');
     const text = allRenderedText();
     expect(text).toContain(WARNING_FRAGMENT_ES);
     // English text must NOT appear in a Spanish-language PDF
@@ -223,7 +227,7 @@ describe('B — generateGuidancePDF pending-attorney-review warning', () => {
   });
 
   // B5: non-pending entry with explicit false → no warning in any language
-  it('B5: entry with pendingAttorneyReview: false does NOT trigger warning in PDF', () => {
+  it('B5: entry with pendingAttorneyReview: false does NOT trigger warning in PDF', async () => {
     mockGetChargeExplanation.mockReturnValue({
       slug: 'robbery',
       chargePattern: /robbery/i,
@@ -232,14 +236,14 @@ describe('B — generateGuidancePDF pending-attorney-review warning', () => {
       plainSummary: 'Robbery plain summary.',
       keyTerms: [],
     });
-    generateGuidancePDF(makeGuidance('robbery'), 'en');
+    await generateGuidancePDF(makeGuidance('robbery'), 'en');
     const text = allRenderedText();
     expect(text).not.toContain(WARNING_FRAGMENT_EN);
     expect(text).not.toContain(WARNING_FRAGMENT_ES);
   });
 
   // B6: non-pending entry with no field → no warning
-  it('B6: entry without pendingAttorneyReview field does NOT trigger warning in PDF', () => {
+  it('B6: entry without pendingAttorneyReview field does NOT trigger warning in PDF', async () => {
     mockGetChargeExplanation.mockReturnValue({
       slug: 'robbery',
       chargePattern: /robbery/i,
@@ -248,19 +252,19 @@ describe('B — generateGuidancePDF pending-attorney-review warning', () => {
       plainSummary: 'Robbery plain summary.',
       keyTerms: [],
     });
-    generateGuidancePDF(makeGuidance('robbery'), 'en');
+    await generateGuidancePDF(makeGuidance('robbery'), 'en');
     expect(allRenderedText()).not.toContain(WARNING_FRAGMENT_EN);
   });
 
   // B7: null explanation → no warning, no crash
-  it('B7: null explanation does not render warning and does not throw', () => {
+  it('B7: null explanation does not render warning and does not throw', async () => {
     mockGetChargeExplanation.mockReturnValue(null);
-    expect(() => generateGuidancePDF(makeGuidance('unknown charge xyz'), 'en')).not.toThrow();
+    await generateGuidancePDF(makeGuidance('unknown charge xyz'), 'en');
     expect(allRenderedText()).not.toContain(WARNING_FRAGMENT_EN);
   });
 
   // B8: warning must precede plainSummary text in output order
-  it('B8: attorney-review warning appears before plainSummary in PDF output', () => {
+  it('B8: attorney-review warning appears before plainSummary in PDF output', async () => {
     mockGetChargeExplanation.mockReturnValue({
       slug: 'marijuana-possession',
       chargePattern: /marijuana/i,
@@ -270,7 +274,7 @@ describe('B — generateGuidancePDF pending-attorney-review warning', () => {
       keyTerms: [],
     });
 
-    generateGuidancePDF(makeGuidance('marijuana possession'), 'en');
+    await generateGuidancePDF(makeGuidance('marijuana possession'), 'en');
 
     const text = allRenderedText();
     const warningPos = text.indexOf(WARNING_FRAGMENT_EN);

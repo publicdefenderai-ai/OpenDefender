@@ -36,7 +36,7 @@ Offline inventory (baseline `f729701a`, checked against the candidate in the sam
 | State | Offline identities | Output review | Starting evidence and next comparison |
 | --- | ---: | --- | --- |
 | NY | 91 | Open | Use the [NY ledger](state-completion/new-york.md) and saved-output tests. Separate prior releases from research-only replacements and test historical holds. |
-| TX | 1,479 | Open | Use the [TX ledger](state-completion/texas.md), baseline holds and release specs. Compare subdivisions and grades after reselection. |
+| TX | 1,493 | Open | Use the [TX ledger](state-completion/texas.md), baseline holds and release specs. Compare subdivisions and grades after reselection. |
 | CA | 703 | Open | Reconcile California family release specs and legacy reselection with current guidance, including alternate charging theories. |
 | FL | 392 | Open | [Retrospective output checks](#florida-retrospective-output-checks). Compare live model responses with reviewed branches and conditional enhancements. |
 | OH | 515 | Open | Reconcile source-first replacements with historical holds and current evidence checks. Exercise unavailable evidence and saved-plan exports. |
@@ -75,3 +75,11 @@ Base `2b5d864d`. The synthetic catalog used for this comparison contained 392 ca
 Use the no-lawyer answer except where indicated. The student aid comparison follows the [Federal Student Aid Handbook, volume 1, chapter 1](https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol1/ch1-school-determined-requirements) discussion of a court-ordered denial of benefits.
 
 **Still open.** Compare the same cases using live model responses on the reviewed revision. Some canonical charge titles and pre-existing rules text remain in English. The selector and guidance descriptions differ in seven Florida records. Compare localized fallbacks for 320.07(3)(c) and 316.191(3)(d), and the omitted English selector descriptions for the three 655.50(10)(b) branches and both 787.03 branches. Preserve the existing exclusions on unverified penalty and timing text in prompts.
+
+### Offline topic comparison
+
+The catalog test compares the former keyword lookup with current ID routing. It checks the rules result, topic consequences and recognition of conditional statements in three languages. A lookup hold takes precedence over inclusion in the raw list. For example, the generic Texas trafficking ID remains withheld while the individual §481.112 selections resolve independently.
+
+The test-only exception list groups generic results by the topic the prior classifier supplied. Possession of an unrelated object, comparisons with another offense, exceptions, and references to optional circumstances are insufficient to establish that topic. Examples include animal-at-large descriptions mentioning domestic animals, alcohol possession matching drug possession, public intoxication matching impaired driving, trespass matching burglary, and weapon references in alternative robbery descriptions. New differences require a check against the specific identity and its conditions before changing that list.
+
+This comparison does not establish legal coverage, language approval or live provider performance. For streamed results, distinguish a rejected stop reason, JSON extraction failure, provider-text processing failure and schema rejection. A rules response does not count as a successful model response. Check localized content, release terms, PDF page endings and repeated obligations on the same revision as the provider run.

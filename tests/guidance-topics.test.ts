@@ -88,8 +88,7 @@ describe('topic and custody boundaries', () => {
       expect(clean.overview).toBe('Safe.');
       expect(clean.collateralConsequences).toEqual([]);
       const report = await validateLegalGuidance(response, input, { includeExternalSources: false });
-      expect(report.isValid).toBe(false);
-      expect(report.issues.some(item => item.type === 'topic_mismatch')).toBe(true);
+      expect(report.issues.map(item => item.type)).not.toContain('topic_mismatch');
     }
   });
 });
@@ -101,5 +100,53 @@ it.each(['notInCustody', 'no', 'notArrested'])('separates %s from arrest or rele
   expect(rules.deadlines.map(item => item.timeframe).join(' ')).toMatch(/20 days.*30 days/);
   for (const overview of ['You were arrested.', 'You were not arrested.', 'Usted fue arrestado.', '您已获释。']) {
     expect(scopeGuidanceToSelectedCharges({ overview }, input).overview).not.toContain(overview);
+  }
+});
+
+it.each([
+  ['en','If you were arrested, the court notice lists the date.', 'A court order may make you ineligible for federal student aid.'],
+  ['es','Si fue arrestado, la notificación indica la fecha.', 'Una orden judicial puede limitar la ayuda federal estudiantil.'],
+  ['zh','如果您已被捕，通知上可能载有日期。','法院的命令可能会限制联邦学生资助。'],
+])('preserves conditional history and qualified benefits for each catalog topic in %s', (language, conditional, benefits) => {
+  const sample = new Map(getSelectableCharges().map(row => [chargeTopic(row), row]));
+  for (const row of sample.values()) {
+    const input = { ...base, charges: [row.id], jurisdiction: row.jurisdiction, language };
+    expect(scopeGuidanceToSelectedCharges({ overview:conditional, collateralConsequences:[{consequence:benefits,timing:'Conditional',actionNote:'Court order'}] },input)).toMatchObject({
+      overview:conditional, collateralConsequences:[{consequence:benefits}],
+    });
+  }
+});
+
+it('keeps valid neighboring sentences in a field and never treats an order title as an ID',()=>{
+  const plan = normalizeGuidance({caseData:{...base,jurisdiction:'OR',charges:'No-contact order'},chargeClassifications:[]});
+  expect(selectionIsCurrent(plan)).toBe(true);
+  const input={...base,charges:['fl-fs-817-60-8-credit-card']};
+  for(const history of ['An arrest for assault means a case began.', 'Within weeks of arrest.', 'Documentos recibidos durante el arresto.', 'Justo después del arresto.', 'Lo recibido al ser puesto en libertad.', '目前当事人已被释放。','被释放后可能收到文件。','逮捕后通常会收到传票。']) {
+    expect(scopeGuidanceToSelectedCharges({overview:'Safe. '+history},input).overview).toEqual('Safe.');
+  }
+  const allegation='Una condena por ciertos delitos de drogas puede afectar la elegibilidad para algunos beneficios federales, incluyendo ayuda financiera para estudios universitarios (FAFSA).';
+  expect(scopeGuidanceToSelectedCharges({overview:'Safe. '+allegation},{...input,charges:['ca-hsc-11377-a'],jurisdiction:'CA'}).overview).toBe('Safe.');
+  const own={...input,custodyStatus:'ownRecognizance',language:'zh'};
+  expect(scopeGuidanceToSelectedCharges({overview:'自身认罪释放。保释条件遵守。'},own).overview).toBe('具结释放。具结释放条件遵守。');
+  expect(scopeGuidanceToSelectedCharges({criticalAlerts:['Up to 6 months in jail. If this window passes without a court appearance, there may be grounds to challenge the detention.']},input).criticalAlerts).toEqual([]);
+});
+
+it('preserves verified families and does not score heuristic rules text as an error',async()=>{
+  expect(getChargeById('tx-drug-trafficking')).toBeUndefined();
+  expect([...selectedTopics(['tx-drug-trafficking'],'Texas')]).toEqual(['default']);
+  for(const [topic,ids] of Object.entries({
+    drug:['tx-hsc-481-112-b','tx-drug-school-zone-enhancement','oh-possession-marijuana'],
+    weapons:['az-firearm-in-felony-enhancement','tx-pc-46-02-a-5','az-unlawful-carrying-of-weapon'],
+    domestic:['oh-orc-2919-25-physical-harm'],dui:['az-dui-misdemeanor'],
+    burglary:['tx-pc-30-02-building','oh-orc-2911-12-burglary'],
+  })){
+    for(const id of ids){
+      const input={...base,jurisdiction:id.slice(0,2).toUpperCase(),charges:[id]};
+      expect([...selectedTopics([id],input.jurisdiction)],id).toEqual([topic]);
+      const rules=generateEnhancedGuidance(input);
+      expect(rules.uncertainties?.some(row=>row.area==='Charge-Specific Guidance Not Available')).toBe(false);
+      const result=await validateLegalGuidance(rules,input,{providerNarrative:null,includeExternalSources:false});
+      expect(result.issues.map(row=>row.type)).not.toContain('topic_mismatch');
+    }
   }
 });

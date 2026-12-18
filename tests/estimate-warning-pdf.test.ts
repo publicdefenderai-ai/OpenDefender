@@ -135,6 +135,9 @@ function makeGuidance(overrides: Partial<Parameters<typeof generateGuidancePDF>[
 // real jurisdictions are added to JURISDICTION_PROCEDURE_RULES.  'XX' is not a
 // valid FIPS state code and will never appear in KNOWN_JURISDICTIONS.
 const UNMAPPED_STATE = 'XX';
+vi.mock('../client/src/lib/charge-catalog', () => ({
+  fetchChargeCatalog: async () => ({charges:[{id:'ca-petty-theft'}]}),
+}));
 const MAPPED_STATE = 'CA'; // California — always in KNOWN_JURISDICTIONS
 
 if (KNOWN_JURISDICTIONS.includes(UNMAPPED_STATE)) {
@@ -240,24 +243,26 @@ describe('generateGuidancePDF — estimate notice rendering', () => {
     },
   ];
 
-  it('renders the English estimate notice when all deadlines carry isEstimate: true', () => {
-    generateGuidancePDF(makeGuidance({ deadlines: stampedDeadlines }), 'en');
+  it('renders the English estimate notice when all deadlines carry isEstimate: true', async () => {
+    await generateGuidancePDF(makeGuidance({ deadlines: stampedDeadlines }), 'en');
     expect(allRenderedText()).toContain('Note on estimated timeframes');
   });
 
-  it('renders the Spanish estimate notice when language is "es" and deadlines are stamped', () => {
-    generateGuidancePDF(makeGuidance({ deadlines: stampedDeadlines }), 'es');
+  it('renders the Spanish estimate notice when language is "es" and deadlines are stamped', async () => {
+    await generateGuidancePDF(makeGuidance({ deadlines: stampedDeadlines }), 'es');
     expect(allRenderedText()).toContain('Nota sobre plazos estimados');
   });
 
-  it('does NOT render the estimate notice when no deadline has isEstimate: true', () => {
+  it('does NOT render the estimate notice when no deadline has isEstimate: true', async () => {
     const unstampedDeadlines = stampedDeadlines.map(({ isEstimate: _drop, ...rest }) => rest);
-    generateGuidancePDF(makeGuidance({ deadlines: unstampedDeadlines }), 'en');
+    await generateGuidancePDF(makeGuidance({ deadlines: unstampedDeadlines }), 'en');
+    expect(allRenderedText()).toContain('Your Case Roadmap');
     expect(allRenderedText()).not.toContain('Note on estimated timeframes');
   });
 
-  it('does NOT render the estimate notice when deadlines array is empty', () => {
-    generateGuidancePDF(makeGuidance({ deadlines: [] }), 'en');
+  it('does NOT render the estimate notice when deadlines array is empty', async () => {
+    await generateGuidancePDF(makeGuidance({ deadlines: [] }), 'en');
+    expect(allRenderedText()).toContain('Your Case Roadmap');
     expect(allRenderedText()).not.toContain('Note on estimated timeframes');
   });
 });
@@ -272,7 +277,7 @@ describe('end-to-end: stamp → PDF', () => {
     mockDoc.text.mockImplementation((t: string | string[]) => { capturedText.push(t); });
   });
 
-  it('stamping a Claude-generated response for an unmapped state causes the PDF estimate notice to appear', () => {
+  it('stamping a Claude-generated response for an unmapped state causes the PDF estimate notice to appear', async () => {
     // Simulate what routes.ts does: Claude returns deadlines without isEstimate,
     // then stampEstimateDeadlines is called before the response is stored.
     const claudeDeadlines = [
@@ -285,7 +290,7 @@ describe('end-to-end: stamp → PDF', () => {
     expect(stamped.every(d => d.isEstimate === true)).toBe(true);
 
     // Pass stamped deadlines into the PDF generator
-    generateGuidancePDF(
+    await generateGuidancePDF(
       makeGuidance({ deadlines: stamped, caseData: {
         jurisdiction: UNMAPPED_STATE,
         charges: 'theft',
@@ -299,7 +304,7 @@ describe('end-to-end: stamp → PDF', () => {
     expect(allRenderedText()).toContain('Note on estimated timeframes');
   });
 
-  it('a mapped state does NOT trigger the estimate notice even after passing through stampEstimateDeadlines', () => {
+  it('a mapped state does NOT trigger the estimate notice even after passing through stampEstimateDeadlines', async () => {
     const claudeDeadlines = [
       { event: 'Arraignment', timeframe: '48 hours', description: 'First court appearance', priority: 'critical' as const },
     ];
@@ -308,10 +313,12 @@ describe('end-to-end: stamp → PDF', () => {
     // Deadlines for a mapped state should be unchanged
     expect(notStamped.every(d => d.isEstimate !== true)).toBe(true);
 
-    generateGuidancePDF(
-      makeGuidance({ deadlines: notStamped, caseData: {
+    await generateGuidancePDF(
+      makeGuidance({ deadlines: notStamped,
+        chargeClassifications:[{id:'ca-petty-theft', name:'Petty Theft', classification:'misdemeanor', code:'484'}],
+        caseData: {
         jurisdiction: MAPPED_STATE,
-        charges: 'theft',
+        charges: 'ca-petty-theft',
         caseStage: 'arraignment',
         custodyStatus: 'released',
         hasAttorney: false,
@@ -319,6 +326,7 @@ describe('end-to-end: stamp → PDF', () => {
       'en',
     );
 
+    expect(allRenderedText()).toContain('Your Case Roadmap');
     expect(allRenderedText()).not.toContain('Note on estimated timeframes');
   });
 });

@@ -8,11 +8,11 @@ export function arizonaText(language?: string) {
 }
 
 // Questionnaire and chat use different answers to the same custody question.
-// Present noncustody tells us which conditional timing to show, not whether a release occurred.
+// Missing, unknown and never arrested are not proof of release after arrest.
 export function arizonaCustody(value?: string | null) {
   switch (value) {
     case 'detained': case 'yes': return 'detained';
-    case 'no': case 'notArrested': case 'notInCustody': return 'notInCustody';
+    case 'notArrested': case 'no': case 'notInCustody': return 'not in custody';
     case 'released': case 'ownRecognizance': case 'recognizance':
     case 'bail': case 'out_on_bail': case 'on_bail': case 'released_on_bail': case 'or_release':
       return 'released';
@@ -65,7 +65,8 @@ export function arizonaSchedule(answers: Answers) {
   const charges = answers.chargesUnknown ? [] : [answers.charges].flat().map(getChargeById);
   const felony = charges.some(c => c?.jurisdiction === 'AZ' && (c.category === 'felony' || c.categories?.includes('felony')));
   const initial = text('Initial appearance', 'Comparecencia inicial', '首次出庭');
-  if (!released && custody !== 'notInCustody') {
+  const outside = released || custody === 'not in custody';
+  if (!outside) {
     deadlines.push({
       event: initial, priority: detained ? 'critical' : 'important',
       timeframe: text('If held, within 24 hours of arrest', 'Si sigue bajo custodia, dentro de las 24 horas del arresto', '如仍被羁押，逮捕后24小时内'),
@@ -87,7 +88,7 @@ export function arizonaSchedule(answers: Answers) {
         '重罪案件如以控告书启动，法官可审查是否有合理根据。大陪审团起诉可能无需此次听证。'),
       timeframe: text('If applicable', 'Si corresponde', '如适用'), completed: false,
     });
-    if (custody !== 'unknown') {
+    if (outside || detained) {
       const days = detained ? 10 : 20;
       deadlines.push({
         event: text('Preliminary hearing', 'Audiencia preliminar', '预审'), priority: 'important',
@@ -104,7 +105,7 @@ export function arizonaSchedule(answers: Answers) {
       'El tribunal trata los cargos y la declaración. Algunos tribunales combinan audiencias o usan otro procedimiento.',
       '法院处理指控和答辩。有些法院会合并听证或采用其他程序。'),
     timeframe: text('See court notice', 'Según el aviso judicial', '以法院通知为准') });
-  if (felony && custody !== 'unknown') {
+  if (felony && (detained || outside)) {
     const days = detained ? 10 : 30;
     deadlines.push({
       event: arraignment, priority: 'important',

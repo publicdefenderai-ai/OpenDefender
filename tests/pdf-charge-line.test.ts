@@ -95,6 +95,21 @@ vi.stubGlobal('document', {
 vi.stubGlobal('setTimeout', vi.fn());
 
 // ── Import after mocks ────────────────────────────────────────────────────────
+import { ChargeConfirmationError } from '../shared/guidance-availability';
+// Only the fixture IDs can pass this mock. Ohio still exercises its own empty response.
+vi.mock('../client/src/lib/charge-catalog', async importOriginal => {
+  const real = await importOriginal<typeof import('../client/src/lib/charge-catalog')>();
+  const ids = [
+    'ca-gross-vehicular-manslaughter-191-5-a', 'ca-grand-theft-agricultural-487-b1a',
+    'ca-burglary-in-the-first-degree', 'ny-vandalism', 'tx-theft-under-2500',
+    'tx-unlawful-carrying-of-weapon', 'tx-possession-with-intent-to-distribute',
+    'tx-distribution-of-controlled-substance', 'tx-manufacturing-controlled-substance',
+    'tx-drug-trafficking', 'tx-terroristic-threat', 'tx-auto-burglary',
+  ];
+  return {...real, fetchChargeCatalog: ({jurisdiction}: {jurisdiction:string}) => jurisdiction === 'OH'
+    ? real.fetchChargeCatalog({jurisdiction})
+    : Promise.resolve({charges:ids.filter(id => id.startsWith(jurisdiction.toLowerCase()+'-')).map(id=>({id}))})};
+});
 import { generateGuidancePDF } from '../client/src/lib/pdf-generator';
 import { getChargeById, getVerifiedCitation } from '../shared/criminal-charges';
 
@@ -191,13 +206,14 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
   it.each(['NY','New York','N.Y.','NYS'])('does not reuse saved NY citations and prompts for unresolved %s charges', async jurisdiction => {
     const guidance = makeGuidance(['ny-aggravated-assault', undefined, 'ny-vandalism']
       .map(id => ({id, name:'Saved charge', classification:'felony', code:'120.10', verifiedCitation:'STALE_REFERENCE'})));
-    await generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction}}, 'en');
+    await expect(generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction}},'en')).rejects.toBeInstanceOf(ChargeConfirmationError);
+    expect(mockDoc.output).not.toHaveBeenCalled();
+    expect(allTableText()).not.toContain('STALE_REFERENCE');
+    const current = {...guidance, chargeClassifications:guidance.chargeClassifications!.slice(-1),
+      caseData:{...guidance.caseData,jurisdiction,charges:'ny-vandalism'}};
+    await generateGuidancePDF(current,'en');
     expect(allTableText()).not.toContain('STALE_REFERENCE');
     expect(allTableText()).toContain('N.Y. Penal Law § 145.00');
-    const warnings = mockDoc.text.mock.calls.filter(([text]) => String(text).includes('Charge selection needs to be confirmed'));
-    expect(warnings).toHaveLength(1);
-    expect(JSON.stringify(warnings)).toContain('New York');
-    expect(JSON.stringify(warnings)).not.toContain('California');
   });
 
   it('blocks direct export of saved Ohio guidance when the current selector is empty', async () => {
@@ -225,7 +241,12 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     const guidance = makeGuidance([{ id, name: name!, classification:"misdemeanor",
       code:code!, verifiedCitation:"Texas legacy citation" }]);
     mockDoc.text.mockClear();
-    await generateGuidancePDF({ ...guidance, caseData:{ ...guidance.caseData, jurisdiction:"TX" } }, "en");
+    if (!guidance.chargeClassifications![0].id) {
+      await expect(generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX"}},"en")).rejects.toBeInstanceOf(ChargeConfirmationError);
+      expect(mockDoc.output).not.toHaveBeenCalled();
+      return;
+    }
+    await generateGuidancePDF({ ...guidance, caseData:{ ...guidance.caseData, jurisdiction:"TX", charges:guidance.chargeClassifications![0].id ?? "" } }, "en");
     expect(chargeRows().join(" ")).not.toMatch(/MISDEMEANOR|Texas legacy citation/);
     expect(JSON.stringify(mockDoc.text.mock.calls)).toContain("Select the exact Texas theft charge");
   });
@@ -237,7 +258,12 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     const guidance = makeGuidance([{id, name: name!, classification:"misdemeanor",
       code:code!, verifiedCitation:"Stale Texas citation"}]);
     mockDoc.text.mockClear();
-    await generateGuidancePDF({...guidance, caseData:{...guidance.caseData, jurisdiction:"TX"}}, "en");
+    if (!guidance.chargeClassifications![0].id) {
+      await expect(generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX"}},"en")).rejects.toBeInstanceOf(ChargeConfirmationError);
+      expect(mockDoc.output).not.toHaveBeenCalled();
+      return;
+    }
+    await generateGuidancePDF({...guidance, caseData:{...guidance.caseData, jurisdiction:"TX", charges:guidance.chargeClassifications![0].id ?? ""}}, "en");
     expect(chargeRows().join(" ")).not.toMatch(/MISDEMEANOR|Stale Texas citation/);
     expect(JSON.stringify(mockDoc.text.mock.calls)).toContain("Select the specific Texas weapons charge");
   });
@@ -251,7 +277,12 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
   ])("withholds the historical Texas drug ceiling and citation (%s)", async (id,name,code) => {
     const guidance=makeGuidance([{id,name:name!,classification:"felony",code:code!,verifiedCitation:"Stale drug citation"}]);
     mockDoc.text.mockClear();
-    await generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX"}},"en");
+    if (!guidance.chargeClassifications![0].id) {
+      await expect(generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX"}},"en")).rejects.toBeInstanceOf(ChargeConfirmationError);
+      expect(mockDoc.output).not.toHaveBeenCalled();
+      return;
+    }
+    await generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX", charges:guidance.chargeClassifications![0].id ?? ""}},"en");
     expect(chargeRows().join(" ")).not.toMatch(/FELONY|Stale drug citation/);
     expect(JSON.stringify(mockDoc.text.mock.calls)).toContain("Select the exact Texas controlled-substance charge");
     expect(JSON.stringify(mockDoc.text.mock.calls)).not.toContain("Select the exact Texas theft charge");
@@ -263,7 +294,12 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
   ])("withholds the blanket Texas threat grade with the correct reselection notice (%s)", async (id,name,code) => {
     const guidance=makeGuidance([{id,name:name!,classification:"misdemeanor",code:code!,verifiedCitation:"Old Texas threat citation"}]);
     mockDoc.text.mockClear();
-    await generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX"}},"en");
+    if (!guidance.chargeClassifications![0].id) {
+      await expect(generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX"}},"en")).rejects.toBeInstanceOf(ChargeConfirmationError);
+      expect(mockDoc.output).not.toHaveBeenCalled();
+      return;
+    }
+    await generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX", charges:guidance.chargeClassifications![0].id ?? ""}},"en");
     expect(chargeRows().join(" ")).not.toMatch(/MISDEMEANOR|Old Texas threat citation/);
     expect(JSON.stringify(mockDoc.text.mock.calls)).toContain("Select the exact Texas threat charge");
     expect(JSON.stringify(mockDoc.text.mock.calls)).not.toContain("Select the exact Texas theft charge");
@@ -273,15 +309,20 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     const guidance = makeGuidance([{ id:"tx-auto-burglary", name:"Auto Burglary", classification:"felony",
       code:"30.04", verifiedCitation:"Old Texas citation" }]);
     mockDoc.text.mockClear();
-    await generateGuidancePDF({...guidance, caseData:{...guidance.caseData,jurisdiction:"TX"}}, "en");
+    if (!guidance.chargeClassifications![0].id) {
+      await expect(generateGuidancePDF({...guidance,caseData:{...guidance.caseData,jurisdiction:"TX"}},"en")).rejects.toBeInstanceOf(ChargeConfirmationError);
+      expect(mockDoc.output).not.toHaveBeenCalled();
+      return;
+    }
+    await generateGuidancePDF({...guidance, caseData:{...guidance.caseData,jurisdiction:"TX", charges:guidance.chargeClassifications![0].id ?? ""}}, "en");
     expect(chargeRows().join(" ")).not.toMatch(/FELONY|Old Texas citation/);
     expect(JSON.stringify(mockDoc.text.mock.calls)).toContain("Select the specific Texas vehicle burglary charge");
   });
 
   // The following legacy entries have only text codes and no unique identity.
   // Preserve their citation behavior without promoting the saved grade.
-  it('A: shows the citation parenthetical when verifiedCitation is populated', () => {
-    generateGuidancePDF(
+  it('A: shows the citation parenthetical when verifiedCitation is populated', async () => {
+    await generateGuidancePDF(
       makeGuidance([
         {
           name: 'murder',
@@ -302,8 +343,8 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
 
   // ── B. verifiedCitation is explicitly null ─────────────────────────────────
 
-  it('B: omits the citation parenthetical when verifiedCitation is null', () => {
-    generateGuidancePDF(
+  it('B: omits the citation parenthetical when verifiedCitation is null', async () => {
+    await generateGuidancePDF(
       makeGuidance([
         {
           name: 'murder',
@@ -323,8 +364,8 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
 
   // ── C. verifiedCitation field omitted entirely ─────────────────────────────
 
-  it('C: omits the citation parenthetical when verifiedCitation is absent', () => {
-    generateGuidancePDF(
+  it('C: omits the citation parenthetical when verifiedCitation is absent', async () => {
+    await generateGuidancePDF(
       makeGuidance([
         {
           name: 'murder',
@@ -344,8 +385,8 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
 
   // ── D. Multiple charges — label appears only on the first row ──────────────
 
-  it('D: first charge row carries the "Charges" label; subsequent rows carry an empty label', () => {
-    generateGuidancePDF(
+  it('D: first charge row carries the "Charges" label; subsequent rows carry an empty label', async () => {
+    await generateGuidancePDF(
       makeGuidance([
         {
           name: 'murder',
@@ -376,8 +417,8 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
 
   // ── E. Mixed verified / unverified charges in the same PDF ─────────────────
 
-  it('E: verified charge shows citation; unverified charge in same PDF does not', () => {
-    generateGuidancePDF(
+  it('E: verified charge shows citation; unverified charge in same PDF does not', async () => {
+    await generateGuidancePDF(
       makeGuidance([
         {
           name: 'murder',
@@ -406,7 +447,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     expect(rows[1]).not.toContain('(');
   });
 
-  it('preserves canonical California subdivision names and citations in PDF charge lines', () => {
+  it('preserves canonical California subdivision names and citations in PDF charge lines', async () => {
     const chargeIds = [
       'ca-gross-vehicular-manslaughter-191-5-a',
       'ca-grand-theft-agricultural-487-b1a',
@@ -416,7 +457,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
       const charge = getChargeById(id);
       expect(charge?.id).toBe(id);
       return {
-        name: charge!.name,
+        id, name: charge!.name,
         classification: charge!.category,
         code: getVerifiedCitation(charge!)!,
         verifiedCitation: getVerifiedCitation(charge!),
@@ -424,7 +465,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     });
 
     const guidance = makeGuidance(charges);
-    generateGuidancePDF({ ...guidance, caseData: { ...guidance.caseData, jurisdiction: 'CA', charges: chargeIds.join(', ') } }, 'en');
+    await generateGuidancePDF({ ...guidance, caseData: { ...guidance.caseData, jurisdiction: 'CA', charges: chargeIds.join(', ') } }, 'en');
 
     const rows = chargeRows();
     expect(rows).toHaveLength(3);

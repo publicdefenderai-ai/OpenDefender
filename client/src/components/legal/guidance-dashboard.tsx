@@ -992,12 +992,20 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
     refetchOnWindowFocus: true,
     refetchOnReconnect: true,
   });
+  // A refetch can retain data on failure. Trust it only after this plan
+  // has had its own successful fetch. A later successful removal still blocks.
+  const [verified, setVerified] = useState<{plan: typeof savedPlan, state: string}>();
+  const fresh = authority.isFetchedAfterMount && authority.isSuccess;
+  useEffect(() => {
+    if (fresh && requiresCatalog) setVerified({plan: savedPlan, state: normalizedJurisdiction});
+  }, [fresh, requiresCatalog, savedPlan, normalizedJurisdiction]);
+  const previouslyVerified = verified?.plan === savedPlan && verified?.state === normalizedJurisdiction;
   const currentAuthorityIds = new Set(
-    authority.isError ? [] : authority.data?.charges?.map((charge) => charge.id) ?? [],
+    authority.data?.charges?.map((charge) => charge.id) ?? [],
   );
 
   const blocked = requiresCatalog && (
-    !authority.isFetchedAfterMount || !authority.isSuccess || authority.fetchStatus !== "idle" ||
+    (!fresh && !previouslyVerified) ||
     !selectionIsCurrent(guidance, currentAuthorityIds)
   );
   useEffect(() => {
@@ -1154,7 +1162,8 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
   if (blocked) {
     return (
       <>
-        <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} />
+        <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan}
+          currentIds={verifiedPrintPlan === savedPlan ? new Set(guidance.chargeClassifications.flatMap(row => row.id ? [row.id] : [])) : currentAuthorityIds} />
         <section className="guidance-results space-y-4 print:hidden" data-testid="guidance-dashboard">
           <h1 className="guidance-result-title">{t('design.guidanceRoadmapTitle', { jurisdiction: 'Ohio' })}</h1>
           <p role="status">{authority.isFetching ? t('common.loading') : t('guidance.ohioSavedChargeNotice')}</p>
@@ -1190,7 +1199,11 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                 <Scale className="h-5 w-5 text-muted-foreground" />
                 <h1 className="guidance-result-title">
                   {guidance.chargeClassifications && guidance.chargeClassifications.length > 0
-                    ? t('design.guidanceChargeTitle', { name: formatChargeName(guidance.chargeClassifications[0].name), jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })
+                    ? t('design.guidanceChargeTitle', { name: guidance.chargeClassifications.map(row => {
+                      const current = row.id && currentAuthorityIds.has(row.id)
+                        ? resolveGuidanceCharge(row, guidance.caseData.jurisdiction) : undefined;
+                      return formatChargeName(guidanceChargeLabel(row, current).name);
+                    }).join(i18n.language.startsWith('zh') ? '、' : ', '), jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })
                     : t('design.guidanceRoadmapTitle', { jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })}
                 </h1>
                 <Badge

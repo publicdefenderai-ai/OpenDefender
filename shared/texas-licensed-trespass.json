@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "tx-pc-30-06-oral",
+    "name": "Handgun trespass by license holder: concealed carry, oral notice",
+    "category": "misdemeanor",
+    "officialTitle": "TRESPASS BY LICENSE HOLDER WITH A CONCEALED HANDGUN.",
+    "code": "30.06(a)",
+    "citation": "Tex. Penal Code §30.06(a)(1)-(2), (b), (d)",
+    "conduct": "The person allegedly carried a concealed handgun under a Chapter 411, Subchapter H license on another’s property without effective consent and received notice forbidding that kind of licensed entry. A handgun is a firearm designed, made or adapted for one-handed firing. Entry means intrusion of the entire body. The owner or someone with apparent authority to act for the owner must give notice. This choice concerns spoken notice. This choice excludes personal oral notice after entry followed by failure to leave. That can raise the grade to Class A. Prompt departure after personal oral notice is a defense under §30.06(g). Section 6.02 generally requires intent, knowledge or recklessness where the law is silent unless it plainly dispenses with a mental element. Government-owned or leased property is excepted unless §46.03 prohibits the license holder from carrying there. Section 46.15 can affect that prohibition. Under §2.02 the prosecution must negate the exception in the charge and prove it does not apply beyond a reasonable doubt. Housing defenses cover specified condominium owners, tenants and guests, residential tenants and their guests, and manufactured home lot tenants and their guests. They depend on the unit, direct route or the holder’s vehicle in qualifying parking. A hotel guest defense covers the room, the holder’s vehicle on hotel property and specified direct routes. The hotel must offer more than ten rooms to the public for temporary lodging for a fee. Other defenses cover qualifying volunteer emergency personnel and, during actual duties with the required unexpired training certificate, qualifying first responders or tactical medical professionals. The first responder must be employed or supervised by a covered municipality or county under Local Government Code §179.002. Under §2.03 a defense requires supporting evidence for jury submission. Reasonable doubt on a submitted defense requires acquittal.",
+    "penalty": "Class C misdemeanor. Fine up to $200 under §30.06(d). This choice uses the law from September 1, 2025. H.B. 4995 added the tactical medical professional defense from that date. Earlier law governs if any element occurred before then.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.06",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.06",
+        "subdivision": "(d), (b), (c)(1)-(2), (e), (e-1)-(e-4), (f), (f-1), (f-2), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3),(5),(18),(20)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.03",
+        "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.15",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.177",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "81.002",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "82.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "92.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "94.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "2155.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1883",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1884",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "179.002",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "419.021",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "773.003",
+        "subdivision": "(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-30-06-document",
+    "name": "Handgun trespass by license holder: concealed carry, card or document notice",
+    "category": "misdemeanor",
+    "officialTitle": "TRESPASS BY LICENSE HOLDER WITH A CONCEALED HANDGUN.",
+    "code": "30.06(a)",
+    "citation": "Tex. Penal Code §30.06(a)(1)-(2), (b), (c)(3)(A), (d)",
+    "conduct": "The person allegedly carried a concealed handgun under a Chapter 411, Subchapter H license on another’s property without effective consent and received notice forbidding that kind of licensed entry. A handgun is a firearm designed, made or adapted for one-handed firing. Entry means intrusion of the entire body. The owner or someone with apparent authority to act for the owner must give notice. The card or other document must use the exact concealed carry wording in §30.06(c)(3)(A). This choice excludes personal oral notice after entry followed by failure to leave. That can raise the grade to Class A. Prompt departure after personal oral notice is a defense under §30.06(g). Section 6.02 generally requires intent, knowledge or recklessness where the law is silent unless it plainly dispenses with a mental element. Government-owned or leased property is excepted unless §46.03 prohibits the license holder from carrying there. Section 46.15 can affect that prohibition. Under §2.02 the prosecution must negate the exception in the charge and prove it does not apply beyond a reasonable doubt. Housing defenses cover specified condominium owners, tenants and guests, residential tenants and their guests, and manufactured home lot tenants and their guests. They depend on the unit, direct route or the holder’s vehicle in qualifying parking. A hotel guest defense covers the room, the holder’s vehicle on hotel property and specified direct routes. The hotel must offer more than ten rooms to the public for temporary lodging for a fee. Other defenses cover qualifying volunteer emergency personnel and, during actual duties with the required unexpired training certificate, qualifying first responders or tactical medical professionals. The first responder must be employed or supervised by a covered municipality or county under Local Government Code §179.002. Under §2.03 a defense requires supporting evidence for jury submission. Reasonable doubt on a submitted defense requires acquittal.",
+    "penalty": "Class C misdemeanor. Fine up to $200 under §30.06(d). This choice uses the law from September 1, 2025. H.B. 4995 added the tactical medical professional defense from that date. Earlier law governs if any element occurred before then.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.06",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.06",
+        "subdivision": "(d), (b), (c)(1)-(2), (c)(3)(A), (e), (e-1)-(e-4), (f), (f-1), (f-2), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3),(5),(18),(20)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.03",
+        "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.15",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.177",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "81.002",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "82.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "92.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "94.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "2155.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1883",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1884",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "179.002",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "419.021",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "773.003",
+        "subdivision": "(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-30-06-sign",
+    "name": "Handgun trespass by license holder: concealed carry, posted sign",
+    "category": "misdemeanor",
+    "officialTitle": "TRESPASS BY LICENSE HOLDER WITH A CONCEALED HANDGUN.",
+    "code": "30.06(a)",
+    "citation": "Tex. Penal Code §30.06(a)(1)-(2), (b), (c)(3)(B), (d)",
+    "conduct": "The person allegedly carried a concealed handgun under a Chapter 411, Subchapter H license on another’s property without effective consent and received notice forbidding that kind of licensed entry. A handgun is a firearm designed, made or adapted for one-handed firing. Entry means intrusion of the entire body. The owner or someone with apparent authority to act for the owner must give notice. The posted sign must use the §30.06(c)(3)(A) wording in English and Spanish in contrasting colors and block letters at least one inch high. It must be conspicuous and clearly visible to the public. This choice excludes personal oral notice after entry followed by failure to leave. That can raise the grade to Class A. Prompt departure after personal oral notice is a defense under §30.06(g). Section 6.02 generally requires intent, knowledge or recklessness where the law is silent unless it plainly dispenses with a mental element. Government-owned or leased property is excepted unless §46.03 prohibits the license holder from carrying there. Section 46.15 can affect that prohibition. Under §2.02 the prosecution must negate the exception in the charge and prove it does not apply beyond a reasonable doubt. Housing defenses cover specified condominium owners, tenants and guests, residential tenants and their guests, and manufactured home lot tenants and their guests. They depend on the unit, direct route or the holder’s vehicle in qualifying parking. A hotel guest defense covers the room, the holder’s vehicle on hotel property and specified direct routes. The hotel must offer more than ten rooms to the public for temporary lodging for a fee. Other defenses cover qualifying volunteer emergency personnel and, during actual duties with the required unexpired training certificate, qualifying first responders or tactical medical professionals. The first responder must be employed or supervised by a covered municipality or county under Local Government Code §179.002. Under §2.03 a defense requires supporting evidence for jury submission. Reasonable doubt on a submitted defense requires acquittal.",
+    "penalty": "Class C misdemeanor. Fine up to $200 under §30.06(d). This choice uses the law from September 1, 2025. H.B. 4995 added the tactical medical professional defense from that date. Earlier law governs if any element occurred before then.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.06",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.06",
+        "subdivision": "(d), (b), (c)(1)-(2), (c)(3)(A)-(B), (e), (e-1)-(e-4), (f), (f-1), (f-2), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3),(5),(18),(20)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.03",
+        "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.15",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.177",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "81.002",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "82.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "92.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "94.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "2155.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1883",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1884",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "179.002",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "419.021",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "773.003",
+        "subdivision": "(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-30-06-remain",
+    "name": "Handgun trespass by license holder: concealed carry, personal oral notice after entry and failure to leave",
+    "category": "misdemeanor",
+    "officialTitle": "TRESPASS BY LICENSE HOLDER WITH A CONCEALED HANDGUN.",
+    "code": "30.06(a)",
+    "citation": "Tex. Penal Code §30.06(a)(1)-(2), (b), (d)",
+    "conduct": "The person allegedly carried a concealed handgun under a Chapter 411, Subchapter H license on another’s property without effective consent and received notice forbidding that kind of licensed entry. A handgun is a firearm designed, made or adapted for one-handed firing. Entry means intrusion of the entire body. The owner or someone with apparent authority to act for the owner must give notice. This grade requires proof at trial that the license holder personally received that spoken notice after entering the property and then failed to leave. Written notice alone does not establish this grade. Prompt departure after personal oral notice is a defense under §30.06(g). Section 6.02 generally requires intent, knowledge or recklessness where the law is silent unless it plainly dispenses with a mental element. Government-owned or leased property is excepted unless §46.03 prohibits the license holder from carrying there. Section 46.15 can affect that prohibition. Under §2.02 the prosecution must negate the exception in the charge and prove it does not apply beyond a reasonable doubt. Housing defenses cover specified condominium owners, tenants and guests, residential tenants and their guests, and manufactured home lot tenants and their guests. They depend on the unit, direct route or the holder’s vehicle in qualifying parking. A hotel guest defense covers the room, the holder’s vehicle on hotel property and specified direct routes. The hotel must offer more than ten rooms to the public for temporary lodging for a fee. Other defenses cover qualifying volunteer emergency personnel and, during actual duties with the required unexpired training certificate, qualifying first responders or tactical medical professionals. The first responder must be employed or supervised by a covered municipality or county under Local Government Code §179.002. Under §2.03 a defense requires supporting evidence for jury submission. Reasonable doubt on a submitted defense requires acquittal.",
+    "penalty": "Class A misdemeanor. Up to one year in jail, a fine up to $4,000 or both. Under §12.43(a), a prior Class A or felony conviction shown at trial raises the minimum jail term to 90 days if jail is imposed. A fine alone remains possible. Texas Government Code §411.187 requires license suspension for this charge and specifies suspension until dismissal. A qualifying conviction in the five years before application generally bars license eligibility and subsequent ineligibility requires revocation under §411.186(a)(3). The charge alone is excluded from that revocation ground. The licensing definition can include deferred adjudication, subject to §§411.171(4) and 411.1711. Written notice and hearing procedures apply under §411.180. This choice uses the law from September 1, 2025. H.B. 4995 added the tactical medical professional defense from that date. Earlier law governs if any element occurred before then.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.06",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.06",
+        "subdivision": "(d), (b), (c)(1)-(2), (e), (e-1)-(e-4), (f), (f-1), (f-2), (g)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3),(5),(18),(20)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.03",
+        "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.15",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.177",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "81.002",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "82.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "92.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "94.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "2155.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1883",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1884",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "179.002",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "419.021",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "773.003",
+        "subdivision": "(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.187",
+        "subdivision": "(a)(1),(b),(c)(3)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.186",
+        "subdivision": "(a)(3)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.172",
+        "subdivision": "(a)(4),(8),(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.171",
+        "subdivision": "(4)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.1711",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.180",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-30-07-oral",
+    "name": "Handgun trespass by license holder: open carry, oral notice",
+    "category": "misdemeanor",
+    "officialTitle": "TRESPASS BY LICENSE HOLDER WITH AN OPENLY CARRIED HANDGUN.",
+    "code": "30.07(a)",
+    "citation": "Tex. Penal Code §30.07(a)(1)-(2), (b), (d)",
+    "conduct": "The person allegedly openly carried a handgun under a Chapter 411, Subchapter H license on another’s property without effective consent and received notice forbidding that kind of licensed entry. A handgun is a firearm designed, made or adapted for one-handed firing. Entry means intrusion of the entire body. The owner or someone with apparent authority to act for the owner must give notice. This choice concerns spoken notice. This choice excludes personal oral notice after entry followed by failure to leave. That can raise the grade to Class A. Prompt departure after personal oral notice is a defense under §30.07(h). A holster alone is no defense under §30.07(f). Section 6.02 generally requires intent, knowledge or recklessness where the law is silent unless it plainly dispenses with a mental element. Government-owned or leased property is excepted unless §46.03 prohibits the license holder from carrying there. Section 46.15 can affect that prohibition. Under §2.02 the prosecution must negate the exception in the charge and prove it does not apply beyond a reasonable doubt. Housing defenses cover specified condominium owners, tenants and guests, residential tenants and their guests, and manufactured home lot tenants and their guests. They depend on the unit, direct route or the holder’s vehicle in qualifying parking. A hotel guest defense covers the room, the holder’s vehicle on hotel property and specified direct routes. The hotel must offer more than ten rooms to the public for temporary lodging for a fee. Other defenses cover qualifying volunteer emergency personnel and, during actual duties with the required unexpired training certificate, qualifying first responders or tactical medical professionals. The first responder must be employed or supervised by a covered municipality or county under Local Government Code §179.002. Under §2.03 a defense requires supporting evidence for jury submission. Reasonable doubt on a submitted defense requires acquittal.",
+    "penalty": "Class C misdemeanor. Fine up to $200 under §30.07(d). This choice uses the law from September 1, 2025. H.B. 4995 added the tactical medical professional defense from that date. Earlier law governs if any element occurred before then.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.07",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.07",
+        "subdivision": "(d), (b), (c)(1)-(2), (e), (e-1)-(e-4), (f), (g), (g-1), (g-2), (h)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3),(5),(18),(20)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.03",
+        "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.15",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.177",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "81.002",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "82.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "92.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "94.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "2155.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1883",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1884",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "179.002",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "419.021",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "773.003",
+        "subdivision": "(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-30-07-document",
+    "name": "Handgun trespass by license holder: open carry, card or document notice",
+    "category": "misdemeanor",
+    "officialTitle": "TRESPASS BY LICENSE HOLDER WITH AN OPENLY CARRIED HANDGUN.",
+    "code": "30.07(a)",
+    "citation": "Tex. Penal Code §30.07(a)(1)-(2), (b), (c)(3)(A), (d)",
+    "conduct": "The person allegedly openly carried a handgun under a Chapter 411, Subchapter H license on another’s property without effective consent and received notice forbidding that kind of licensed entry. A handgun is a firearm designed, made or adapted for one-handed firing. Entry means intrusion of the entire body. The owner or someone with apparent authority to act for the owner must give notice. The card or other document must use the exact open carry wording in §30.07(c)(3)(A). This choice excludes personal oral notice after entry followed by failure to leave. That can raise the grade to Class A. Prompt departure after personal oral notice is a defense under §30.07(h). A holster alone is no defense under §30.07(f). Section 6.02 generally requires intent, knowledge or recklessness where the law is silent unless it plainly dispenses with a mental element. Government-owned or leased property is excepted unless §46.03 prohibits the license holder from carrying there. Section 46.15 can affect that prohibition. Under §2.02 the prosecution must negate the exception in the charge and prove it does not apply beyond a reasonable doubt. Housing defenses cover specified condominium owners, tenants and guests, residential tenants and their guests, and manufactured home lot tenants and their guests. They depend on the unit, direct route or the holder’s vehicle in qualifying parking. A hotel guest defense covers the room, the holder’s vehicle on hotel property and specified direct routes. The hotel must offer more than ten rooms to the public for temporary lodging for a fee. Other defenses cover qualifying volunteer emergency personnel and, during actual duties with the required unexpired training certificate, qualifying first responders or tactical medical professionals. The first responder must be employed or supervised by a covered municipality or county under Local Government Code §179.002. Under §2.03 a defense requires supporting evidence for jury submission. Reasonable doubt on a submitted defense requires acquittal.",
+    "penalty": "Class C misdemeanor. Fine up to $200 under §30.07(d). This choice uses the law from September 1, 2025. H.B. 4995 added the tactical medical professional defense from that date. Earlier law governs if any element occurred before then.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.07",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.07",
+        "subdivision": "(d), (b), (c)(1)-(2), (c)(3)(A), (e), (e-1)-(e-4), (f), (g), (g-1), (g-2), (h)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3),(5),(18),(20)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.03",
+        "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.15",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.177",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "81.002",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "82.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "92.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "94.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "2155.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1883",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1884",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "179.002",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "419.021",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "773.003",
+        "subdivision": "(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-30-07-sign",
+    "name": "Handgun trespass by license holder: open carry, posted sign",
+    "category": "misdemeanor",
+    "officialTitle": "TRESPASS BY LICENSE HOLDER WITH AN OPENLY CARRIED HANDGUN.",
+    "code": "30.07(a)",
+    "citation": "Tex. Penal Code §30.07(a)(1)-(2), (b), (c)(3)(B), (d)",
+    "conduct": "The person allegedly openly carried a handgun under a Chapter 411, Subchapter H license on another’s property without effective consent and received notice forbidding that kind of licensed entry. A handgun is a firearm designed, made or adapted for one-handed firing. Entry means intrusion of the entire body. The owner or someone with apparent authority to act for the owner must give notice. The posted sign must use the §30.07(c)(3)(A) wording in English and Spanish in contrasting colors and block letters at least one inch high. It must be conspicuous and clearly visible to the public at each entrance to the property. This choice excludes personal oral notice after entry followed by failure to leave. That can raise the grade to Class A. Prompt departure after personal oral notice is a defense under §30.07(h). A holster alone is no defense under §30.07(f). Section 6.02 generally requires intent, knowledge or recklessness where the law is silent unless it plainly dispenses with a mental element. Government-owned or leased property is excepted unless §46.03 prohibits the license holder from carrying there. Section 46.15 can affect that prohibition. Under §2.02 the prosecution must negate the exception in the charge and prove it does not apply beyond a reasonable doubt. Housing defenses cover specified condominium owners, tenants and guests, residential tenants and their guests, and manufactured home lot tenants and their guests. They depend on the unit, direct route or the holder’s vehicle in qualifying parking. A hotel guest defense covers the room, the holder’s vehicle on hotel property and specified direct routes. The hotel must offer more than ten rooms to the public for temporary lodging for a fee. Other defenses cover qualifying volunteer emergency personnel and, during actual duties with the required unexpired training certificate, qualifying first responders or tactical medical professionals. The first responder must be employed or supervised by a covered municipality or county under Local Government Code §179.002. Under §2.03 a defense requires supporting evidence for jury submission. Reasonable doubt on a submitted defense requires acquittal.",
+    "penalty": "Class C misdemeanor. Fine up to $200 under §30.07(d). This choice uses the law from September 1, 2025. H.B. 4995 added the tactical medical professional defense from that date. Earlier law governs if any element occurred before then.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.07",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.07",
+        "subdivision": "(d), (b), (c)(1)-(2), (c)(3)(A)-(B), (e), (e-1)-(e-4), (f), (g), (g-1), (g-2), (h)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3),(5),(18),(20)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.03",
+        "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.15",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.177",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "81.002",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "82.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "92.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "94.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "2155.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1883",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1884",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "179.002",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "419.021",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "773.003",
+        "subdivision": "(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      }
+    ]
+  },
+  {
+    "id": "tx-pc-30-07-remain",
+    "name": "Handgun trespass by license holder: open carry, personal oral notice after entry and failure to leave",
+    "category": "misdemeanor",
+    "officialTitle": "TRESPASS BY LICENSE HOLDER WITH AN OPENLY CARRIED HANDGUN.",
+    "code": "30.07(a)",
+    "citation": "Tex. Penal Code §30.07(a)(1)-(2), (b), (d)",
+    "conduct": "The person allegedly openly carried a handgun under a Chapter 411, Subchapter H license on another’s property without effective consent and received notice forbidding that kind of licensed entry. A handgun is a firearm designed, made or adapted for one-handed firing. Entry means intrusion of the entire body. The owner or someone with apparent authority to act for the owner must give notice. This grade requires proof at trial that the license holder personally received that spoken notice after entering the property and then failed to leave. Written notice alone does not establish this grade. Prompt departure after personal oral notice is a defense under §30.07(h). A holster alone is no defense under §30.07(f). Section 6.02 generally requires intent, knowledge or recklessness where the law is silent unless it plainly dispenses with a mental element. Government-owned or leased property is excepted unless §46.03 prohibits the license holder from carrying there. Section 46.15 can affect that prohibition. Under §2.02 the prosecution must negate the exception in the charge and prove it does not apply beyond a reasonable doubt. Housing defenses cover specified condominium owners, tenants and guests, residential tenants and their guests, and manufactured home lot tenants and their guests. They depend on the unit, direct route or the holder’s vehicle in qualifying parking. A hotel guest defense covers the room, the holder’s vehicle on hotel property and specified direct routes. The hotel must offer more than ten rooms to the public for temporary lodging for a fee. Other defenses cover qualifying volunteer emergency personnel and, during actual duties with the required unexpired training certificate, qualifying first responders or tactical medical professionals. The first responder must be employed or supervised by a covered municipality or county under Local Government Code §179.002. Under §2.03 a defense requires supporting evidence for jury submission. Reasonable doubt on a submitted defense requires acquittal.",
+    "penalty": "Class A misdemeanor. Up to one year in jail, a fine up to $4,000 or both. Under §12.43(a), a prior Class A or felony conviction shown at trial raises the minimum jail term to 90 days if jail is imposed. A fine alone remains possible. Texas Government Code §411.187 requires license suspension for this charge and specifies suspension until dismissal. A qualifying conviction in the five years before application generally bars license eligibility and subsequent ineligibility requires revocation under §411.186(a)(3). The charge alone is excluded from that revocation ground. The licensing definition can include deferred adjudication, subject to §§411.171(4) and 411.1711. Written notice and hearing procedures apply under §411.180. This choice uses the law from September 1, 2025. H.B. 4995 added the tactical medical professional defense from that date. Earlier law governs if any element occurred before then.",
+    "references": [
+      {
+        "code": "PE",
+        "section": "30.07",
+        "subdivision": "(a)(1)-(2)",
+        "supportRole": "offense"
+      },
+      {
+        "code": "PE",
+        "section": "30.07",
+        "subdivision": "(d), (b), (c)(1)-(2), (e), (e-1)-(e-4), (f), (g), (g-1), (g-2), (h)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "30.05",
+        "subdivision": "(b)(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "1.07",
+        "subdivision": "(a)(11),(19),(35),(39)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.02",
+        "subdivision": "(b)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "6.03",
+        "subdivision": "(a)-(c)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.02",
+        "subdivision": "(a)-(b)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "2.03",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.01",
+        "subdivision": "(3),(5),(18),(20)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.03",
+        "subdivision": "(a)-(a-4), (b), (c)(1), (c)(2), (c)(3), (c)(3-a), (c)(4), (c)(4-a), (c)(5), (d)-(f), (h)-(i)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "46.15",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.177",
+        "subdivision": "(a)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "81.002",
+        "subdivision": "(1)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "82.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "92.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "PR",
+        "section": "94.002",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "2155.101",
+        "subdivision": null,
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1883",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "411.1884",
+        "subdivision": "(a)-(d)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "LG",
+        "section": "179.002",
+        "subdivision": "(1)-(2)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "GV",
+        "section": "419.021",
+        "subdivision": "(3)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "HS",
+        "section": "773.003",
+        "subdivision": "(10),(13)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "OC",
+        "section": "1701.001",
+        "subdivision": "(4),(6)",
+        "supportRole": "grading"
+      },
+      {
+        "code": "PE",
+        "section": "12.21",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "PE",
+        "section": "12.43",
+        "subdivision": "(a),(d)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.187",
+        "subdivision": "(a)(1),(b),(c)(3)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.186",
+        "subdivision": "(a)(3)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.172",
+        "subdivision": "(a)(4),(8),(b)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.171",
+        "subdivision": "(4)",
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.1711",
+        "subdivision": null,
+        "supportRole": "penalty"
+      },
+      {
+        "code": "GV",
+        "section": "411.180",
+        "subdivision": "(a)",
+        "supportRole": "penalty"
+      }
+    ]
+  }
+]
