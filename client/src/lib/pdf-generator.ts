@@ -1,4 +1,3 @@
-import { paperworkNote } from "@shared/paperwork-reference";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { guidancePdfLabels, chinesePdfCaseValue } from "../locales/guidance-pdf";
 import zh from "../locales/zh";
@@ -8,6 +7,7 @@ import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../locales/
 import { isOhioPlan, canOutputOhioPlan, OhioChargeConfirmationError } from "./ohio-guidance-output";
 import { translationUnavailableNotice, translationSupplementNotice } from "@shared/translation-unavailable-notice";
 import { jsPDF } from "jspdf";
+import { paperworkNote } from "@shared/paperwork-reference";
 import autoTable from "jspdf-autotable";
 import { getChargeExplanation } from "@shared/charge-explanations";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";

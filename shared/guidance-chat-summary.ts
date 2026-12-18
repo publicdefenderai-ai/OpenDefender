@@ -1,4 +1,3 @@
-import { paperworkNote } from "./paperwork-reference";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice, requiresNewYorkReselection } from './new-york-placeholder-hold';
 import { hasHeldTexasBaseline, texasBaselineNotice } from './texas-baseline-hold';
 import { ohioChargesAreCurrent, ohioReselectionNotice, requiresOhioChargeConfirmation } from './ohio-guidance-output';
@@ -7,6 +6,7 @@ import {
   normalizeGuidance,
   type GuidanceViewModel,
 } from './guidance-view-model';
+import { paperworkNote } from "./paperwork-reference";
 
 const bullet = (items: string[]) => items.map(item => `• ${item}`).join('\n');
 

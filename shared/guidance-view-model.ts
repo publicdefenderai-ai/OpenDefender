@@ -1,4 +1,3 @@
-import { validReference, type PaperworkReference } from "./paperwork-reference";
 import { requiresNewYorkReselection } from "./new-york-placeholder-hold";
 import { answeredBoolean } from "./guidance-answers";
 /**
@@ -7,6 +6,7 @@ import { answeredBoolean } from "./guidance-answers";
  * Keep generation-specific prompt details outside this file.
  */
 import type { CriminalCharge } from "./criminal-charges";
+import { validReference, type PaperworkReference } from "./paperwork-reference";
 
 export type GuidanceSectionId =
   | 'criticalAlerts' | 'overview' | 'charges' | 'immediateActions' | 'timeline'

@@ -1,4 +1,3 @@
-import { PaperworkSummary } from "./paperwork-picker";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
@@ -89,6 +88,7 @@ import { getStateCourtInfo, getCourtLocatorUrl } from "@shared/state-court-websi
 import { BrandShieldIcon } from "@/components/brand-logo";
 import { normalizeGuidance, type GuidanceViewModel } from "@shared/guidance-view-model";
 import { getLiveStatuteErrorKey } from "@/lib/live-statute-errors";
+import { PaperworkSummary } from "./paperwork-picker";
 
 interface PrecedentCase {
   id: string;

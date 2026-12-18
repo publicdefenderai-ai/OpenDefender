@@ -1,4 +1,3 @@
-import { paperworkNote } from "@shared/paperwork-reference";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../../locales/guidance-reader";
@@ -10,6 +9,7 @@ import {
   type GuidanceSectionId,
   type GuidanceViewModel,
 } from "@shared/guidance-view-model";
+import { paperworkNote } from "@shared/paperwork-reference";
 import { renderGuidanceRichText } from "./guidance-rich-text";
 
 const SECTION_LABELS: Record<GuidanceSectionId, string> = {

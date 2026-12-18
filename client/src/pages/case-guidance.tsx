@@ -610,12 +610,13 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     };
   }, [isStreaming, pendingGuidanceData, guidanceTimedOut, reviewingTimedOutAnswers, expireRecovery]);
 
-  const handleQAComplete = async (data: any) => {
+  const handleQAComplete = async (submitted: any) => {
+    const data = submitted.paperworkReference ? { ...submitted, guidanceMode: 'rules' } : submitted;
     if (guidanceAttemptInFlightRef.current || expireRecovery()) return;
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
-    const mode: 'ai' | 'rules' = data.paperworkReference || data.guidanceMode === 'rules' ? 'rules' : 'ai';
+    const mode: 'ai' | 'rules' = data.guidanceMode === 'rules' ? 'rules' : 'ai';
     const { captchaToken: _submittedCaptchaToken, ...caseData } = data;
     setPendingGuidanceData(caseData);
     setGuidanceTimedOut(false);

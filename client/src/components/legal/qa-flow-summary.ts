@@ -4,7 +4,6 @@ import type { QAFormData } from './qa-flow';
 import { getChargeById } from '@shared/criminal-charges';
 
 // Presentation only. Questions, allowed values, validation and payloads remain in QAFlow.
-// Existing English-only background labels match the canonical questionnaire.
 export function summarizeIntakeStep(step: number, data: QAFormData, t: TFunction, language = 'en'): string[] {
   const prefix = 'legalGuidance.qaFlow';
   const skipped = () => [t('design.chatOptionalSkipped')];
