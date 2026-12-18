@@ -31,7 +31,7 @@ it('keeps every statutory alternative separate and confines claim of right to tw
       expect(row.leadIn.text).toMatch(row.role==='extortion' ? /^\(e\) By extortion/ : /^\(g\) By deed theft/);
       expect(row.leadIn.end).toBeLessThanOrEqual(row.binding.start);
     }
-    expect(row.source).toBeDefined();
+    expect(row.source).toEqual(expect.objectContaining({page:expect.any(Number)}));
   }
   expect(possession.applications.map((r:any)=>[r.subdivision,r.inference,r.source.page,r.permissive])).toEqual([
     ['165.55(1)','intent',2,true],['165.55(2)','knowledge_property_was_stolen',2,true],
@@ -126,6 +126,10 @@ it('attaches the removal change and limited charge defense only to (iv), checkin
   const iv=rows.find((r:any)=>r.subdivision==='155.05(2)(e)(iv)');
   expect(rows.filter((r:any)=>r.amendment||r.defense)).toEqual([iv]);
   expect(iv.amendment).toMatchObject({chapter:447,signed:'2021-10-08',effective:'2021-11-07'});
+  expect(iv.amendment.additions).toEqual(['OR REMOVAL PROCEEDINGS','OR HER']);
+  const degrees=read('../new-york-property-degrees/candidate-review.json');
+  expect(build().degreeResearchSha256).toBe(hash(degrees));
+  expect(()=>compare(originals(),laws(),prior(),Buffer.concat([degrees,Buffer.from(' ') ]))).toThrow('Property degree research changed');
   expect(iv.defense.section).toBe('155.15(2)');
   expect(iv.defense.binding.text.replace(/\s+/g,' ')).toMatch(/reasonably believed.*sole purpose.*reasonable action/);
   const bill=json('removal-bill.json');

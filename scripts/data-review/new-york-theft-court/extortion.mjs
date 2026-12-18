@@ -8,12 +8,13 @@ export function removalChange(bill, current) {
   if (bill.sourceUrl!==url || !baseline?.complete || baseline.version!=='A3412A' ||
       baseline.signature!=='Oct 08, 2021 signed chap.447') throw Error('Removal amendment identity mismatch');
   const clause=compact(bill.text).match(/§ 2\. Subparagraph \(iv\) of paragraph \(e\) of subdivision 2 of section 155\.05 of the penal law is amended to read as follows: (.+?) § 3\. This act shall take effect on the thirtieth day after it shall have become a law\./u);
-  if (!clause || !clause[1].includes('OR REMOVAL PROCEEDINGS') ||
-      clause[1].toLowerCase()!==compact(current.text).toLowerCase()) throw Error('Removal amendment clause mismatch');
+  const additions=['OR REMOVAL PROCEEDINGS','OR HER'];
+  const expected=compact(current.text).replace('or removal proceedings',additions[0]).replace('or her;',additions[1]+';');
+  if (!clause || !additions.every(words=>clause[1].includes(words)) || clause[1]!==expected) throw Error('Removal amendment clause mismatch');
   const signed='2021-10-08';
   const effective=new Date(Date.parse(signed)+30*86400000).toISOString().slice(0,10);
   return {bill:'A3412A',chapter:447,sections:[2,3],signed,effective,contentSha256:bill.contentSha256,
-    scope:'Removal proceedings language only. No start date inferred here for the existing criminal accusation or charge language.'};
+    additions,scope:'Removal proceedings and the added pronoun. No start date inferred here for the existing criminal accusation or charge language.'};
 }
 
 export function extortionRoutes({cite,bind,bill,records}) {

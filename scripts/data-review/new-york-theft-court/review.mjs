@@ -66,7 +66,10 @@ export function originals(reader=read) {
   }));
 }
 
-export function compare(docs,sources,prior) {
+const degreesPath='../new-york-property-degrees/candidate-review.json';
+export function compare(docs,sources,prior,degreeBytes=read(degreesPath)) {
+  if (sha(degreeBytes)!=='d16e819aaf8b420fa6e33d94f9eb55cfc2d750131d1dbc159130a8e011e92468')
+    throw Error('Property degree research changed');
   const cite=(key,page,...anchors)=>{
     const doc=docs[key];
     const text=compact(doc.pages[page-1]);
@@ -103,7 +106,7 @@ export function compare(docs,sources,prior) {
     branch('b','lost_property',cite('theories',1,'without taking reasonable measures')),
     branch('c','bad_check',cite('theories',1,'issuing a bad check','190.05'),{pending:'190.05 elements and application'}),
     branch('d','false_promise',cite('theories',3,'LARCENY BY FALSE PROMISE','fact alone','moral certainty')),
-    ...extortionRoutes({cite,bind,bill:JSON.parse(bill),records:JSON.parse(read('../new-york-property-degrees/candidate-review.json')).records}),
+    ...extortionRoutes({cite,bind,bill:JSON.parse(bill),records:JSON.parse(degreeBytes).records}),
     branch('f','wage_theft',cite('theories',4,'LARCENY BY WAGE THEFT','155.05 (2)(f)','multiple counties'),{pending:'Aggregation, venue and applicable grade'}),
     ...['i','ii','iii'].map((part,i,list)=>({
       subdivision:'155.05(2)(g)('+part+')',role:['instrument','impersonation','title_transfer'][i],
@@ -152,7 +155,7 @@ export function build(){
     id:theft.id,section:theft.section,subdivision:route.subdivision,scope:route.subdivision,
     status:'theory_application_hold',reason:route.pending
   }));
-  return {records,holds,remainingRequirements:['Independent legal, date, authority, translation and product checks. No automatic selection from a theory.']};
+  return {records,holds,degreeResearchSha256:sha(read(degreesPath)),remainingRequirements:['Independent legal, date, authority, translation and product checks. No automatic selection from a theory.']};
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
   if(process.argv.length!==3 || !['--check','--write'].includes(process.argv[2]))

@@ -670,7 +670,11 @@
             "signed": "2021-10-08",
             "effective": "2021-11-07",
             "contentSha256": "2b641fef6ed7c579042ce94b4abd89d3a28a726db10f581088dac93e40000e4a",
-            "scope": "Removal proceedings language only. No start date inferred here for the existing criminal accusation or charge language."
+            "additions": [
+              "OR REMOVAL PROCEEDINGS",
+              "OR HER"
+            ],
+            "scope": "Removal proceedings and the added pronoun. No start date inferred here for the existing criminal accusation or charge language."
           },
           "defense": {
             "section": "155.15(2)",
@@ -1453,6 +1457,7 @@
       "reason": "Separate degree and definition review. Footnotes 4 to 6 are not incorporated as statutory definitions."
     }
   ],
+  "degreeResearchSha256": "d16e819aaf8b420fa6e33d94f9eb55cfc2d750131d1dbc159130a8e011e92468",
   "remainingRequirements": [
     "Independent legal, date, authority, translation and product checks. No automatic selection from a theory."
   ]
