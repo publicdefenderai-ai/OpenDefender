@@ -705,6 +705,7 @@ describe('Selected locations, stages and audit charges', () => {
   it.each([
     ['yes', 'es', '10 días', '10 días', 'Referencias legales'],
     ['no', 'zh', '20天', '30天', '法律引用'],
+    ['notArrested', 'en', '20 days', '30 days', 'Statute Citations'],
     ['bail', 'en', '20 days', '30 days', 'Statute Citations'],
     ['recognizance', 'en', '20 days', '30 days', 'Statute Citations'],
   ])('uses chat custody %s for both rules and model output', async (custodyStatus, language, preliminary, filing, area) => {
@@ -731,7 +732,7 @@ describe('Selected locations, stages and audit charges', () => {
     const rulesPlan=generateEnhancedGuidance(answers);
     for(const result of [rulesPlan,await generateClaudeGuidance(answers,'later-'+caseStage)]){
       expect(result.timeline?.map(item=>item.stage.toLowerCase())).toEqual([caseStage]);
-      expect(result.deadlines.map(d=>d.event)).toEqual(result === rulesPlan ? [] : ['Court date']);
+      expect(result.deadlines.map(d=>d.event)).toEqual([]);
       expect(result.uncertainties?.some(item=>item.area==='Statute Citations')).toBe(true);
     }
   });
@@ -763,6 +764,13 @@ describe('Selected locations, stages and audit charges', () => {
     expect(result.deadlines.map(d=>d.event)).toEqual(events);
     expect(result.uncertainties).toContainEqual({area:'Other',note:'Open question'});
     expect(result.resources.some(r=>r.website?.includes('211arizona'))).toBe(false);
+  });
+  it('checks earlier stages across fields and preserves localized reporting duties',async()=>{
+    const rows=[['Hearing','Before trial','General'],['Review','See papers','Initial appearance'],['Check-in','See order','Servicios Previos al Juicio'],['审前服务','见通知','审前']];
+    mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
+      deadlines:rows.map(([event,timeframe,description])=>({event,timeframe,description,priority:'normal'}))}));
+    const result=await generateClaudeGuidance({...az,caseStage:'sentencing'},'other-fields');
+    expect(result.deadlines.map(d=>d.event)).toEqual(['Check-in','审前服务']);
   });
   it('keeps independent and post-trial deadlines at a later stage', async () => {
     const events = ['Probation reporting', 'Motion for new trial', 'Notice of appeal'];

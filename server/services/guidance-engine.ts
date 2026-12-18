@@ -550,7 +550,8 @@ const stageGuidance = {
 export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
   if (normalizeJurisdictionCode(caseData.jurisdiction) === 'az') {
     const custody = arizonaCustody(caseData.custodyStatus);
-    if (custody !== 'unknown' && !['ownRecognizance','recognizance'].includes(caseData.custodyStatus))
+    if (caseData.custodyStatus === 'recognizance') caseData = {...caseData, custodyStatus:'ownRecognizance'};
+    if (custody !== 'unknown' && caseData.custodyStatus !== 'ownRecognizance')
       caseData = {...caseData, custodyStatus: custody === 'not in custody' ? 'no' : custody};
   }
   const { jurisdiction, charges, caseStage, custodyStatus, hasAttorney } = caseData;
@@ -1244,7 +1245,10 @@ function buildOverview(caseData: CaseData, specificCharges: any[], jurisdictionD
     } else if (custodyStatus === 'released' || custodyStatus === 'ownRecognizance') {
       situation = 'You have been arrested and released.';
     } else if (custodyStatus === 'no' && normalizeJurisdictionCode(caseData.jurisdiction) === 'az') {
-      situation = arizonaText(caseData.language)('You reported being out of custody.', 'Indicó que no está bajo custodia.', '您表示目前未被羁押。');
+      return arizonaText(caseData.language)(
+        'You reported being out of custody. The court notice can identify the charge, hearing and date.',
+        'Indicó que no está bajo custodia. El aviso del tribunal puede indicar el cargo, la audiencia y la fecha.',
+        '您表示目前未被羁押。法院通知可能会列出指控、听证类型和日期。');
     } else if (custodyStatus === 'notArrested') {
       situation = 'You have not been arrested; charges or a summons may have been issued.';
     } else {

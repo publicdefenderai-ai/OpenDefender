@@ -360,9 +360,9 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
 }
 
 function isEarlierArizonaDeadline(deadline: ClaudeGuidance['deadlines'][number]) {
-  const text = deadline.event
+  const text = [deadline.event, deadline.timeframe, deadline.description].join(" ")
     .replace(/[-\u2010-\u2015]/g, ' ');
-  if (/pre\s*trial services|probation|restitution|revocation|revoke|restitución|libertad condicional|缓刑|赔偿/i.test(text)) return false;
+  if (/pre\s*trial services|servicios previos al juicio|审前服务|probation|restitution|revocation|revoke|restitución|libertad condicional|缓刑|赔偿/i.test(text)) return false;
   if (/arraign|initial appearance|preliminary hearing|disclosure|discovery|pre\s*trial|grand jury|indictment|\bpleas?\b|before trial|lectura de cargos|comparecencia inicial|audiencia preliminar|divulgación|intercambio de pruebas|antes del juicio|previ[ao] al juicio|gran jurado|acusación formal|declaración de culpabilidad|提审|首次出庭|预审|证据披露|审前|大陪审团|起诉书|认罪/i.test(text)) return true;
   const motion = /\bmotions?\b|moci[oó]n(?:es)?|动议/i;
   const laterMotion = /post\s*trial|new trial|sentenc|appeal|reconsider|nuevo juicio|apelación|重新审判|重审|量刑|上诉/i;

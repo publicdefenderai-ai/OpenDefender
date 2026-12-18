@@ -7,6 +7,10 @@ import {guidancePdfLabels} from '../client/src/locales/guidance-pdf';
 
 import {invalidArizonaArraignment} from '../server/services/legal-accuracy-validator';
 it.each([
+  ['notArrested','10 days from filing',true], ['notArrested','30 days from filing',false],
+  ['no','30 días si no está bajo custodia',false],
+  ['yes','10 days from filing, not after you were arrested',false],
+  ['yes','If in custody, within 10 days, if released, within 30 days',false],
   ['detained','If in custody, within 10 days of filing; if released, within 30 days',false],
   ['yes','10 days if held, 30 days if not held',false],
   ['yes','10 days from filing, not from your arrest',false],
@@ -28,7 +32,8 @@ it.each([
   const result=await validateLegalGuidance({overview:'',deadlines:[{event:'Arraignment',timeframe,description:'',priority:'normal'}]} as any,
     {jurisdiction:'AZ',charges:[],custodyStatus},{includeExternalSources:false});
   expect(invalidArizonaArraignment(timeframe,custodyStatus,240,720)).toBe(warning);
-  expect(result.issues.some(i=>i.type==='timeline_issue')).toBe(false);
+  const trigger = ['10 days after you were arrested','10 días del arresto','被捕后10天内','30 days from arrest','30 days from booking','10 days after arrest'].includes(timeframe);
+  expect(result.issues.some(i=>i.type==='timeline_issue')).toBe(trigger);
 });
 
 it.each(['en','es','zh'] as const)('uses the AZ PDF hold notice and qualifies general estimates in %s',async lang=>{
