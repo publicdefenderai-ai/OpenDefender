@@ -225,7 +225,12 @@ export function QAFlow({
           <div className="intake-transcript" role="log" aria-label={t('design.chatAnswers')}>
             {answerHistory.map(entry => <div key={entry.step} className="intake-exchange">
               <p className="intake-prompt">{steps[entry.step].title}</p>
-              <div className="intake-answer"><ul>{summarizeIntakeStep(entry.step, entry.data, t, i18n.language).map((answer, index) => <li key={index}>{answer}</li>)}</ul></div>
+              <div className="intake-answer"><ul>
+                {entry.step === 2 && entry.data.paperworkReference && (
+                  <li>{referenceTitle(entry.data.paperworkReference, i18n.language)}</li>
+                )}
+                {summarizeIntakeStep(entry.step, entry.data, t).map((answer, index) => <li key={index}>{answer}</li>)}
+              </ul></div>
             </div>)}
           </div>
           {replying ? <div role="status" aria-label={t('design.chatReplying')}><TypingIndicator /></div> :

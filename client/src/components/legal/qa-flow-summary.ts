@@ -1,10 +1,10 @@
-import { referenceTitle } from "@shared/paperwork-reference";
 import type { TFunction } from 'i18next';
 import type { QAFormData } from './qa-flow';
 import { getChargeById } from '@shared/criminal-charges';
 
 // Presentation only. Questions, allowed values, validation and payloads remain in QAFlow.
-export function summarizeIntakeStep(step: number, data: QAFormData, t: TFunction, language = 'en'): string[] {
+// Existing English-only background labels match the canonical questionnaire.
+export function summarizeIntakeStep(step: number, data: QAFormData, t: TFunction): string[] {
   const prefix = 'legalGuidance.qaFlow';
   const skipped = () => [t('design.chatOptionalSkipped')];
   if (step === 0) return [t(`${prefix}.consent.${data.guidanceMode === 'rules' ? 'cardBTitle' : 'cardATitle'}`)];
@@ -12,10 +12,6 @@ export function summarizeIntakeStep(step: number, data: QAFormData, t: TFunction
     const territories: Record<string, string> = { PR: 'Puerto Rico', GU: 'Guam', VI: 'U.S. Virgin Islands', AS: 'American Samoa', MP: 'Northern Mariana Islands' };
     return [territories[data.jurisdiction] || t(`${prefix}.jurisdiction.states.${data.jurisdiction}`)];
   }
-  if (step === 2 && data.paperworkReference) return [
-    referenceTitle(data.paperworkReference, language),
-    t('design.chatChargesUnknown'),
-  ];
   if (step === 2) return data.chargesUnknown
     ? [t('design.chatChargesUnknown')]
     : data.charges.map(id => getChargeById(id)?.name || t('design.chatSelectedCharge'));
