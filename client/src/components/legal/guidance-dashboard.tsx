@@ -1,3 +1,4 @@
+import { PaperworkSummary } from "./paperwork-picker";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
@@ -1192,7 +1193,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                   className="text-[11px] px-2 py-0 text-muted-foreground border-muted-foreground/30"
                   data-testid="badge-guidance-mode"
                 >
-                  {guidanceMode === 'rules'
+                  {(guidance.generatedBy ? guidance.generatedBy === 'rule-based' : guidanceMode === 'rules')
                     ? t('legalGuidance.qaFlow.consent.badgeRules', 'Rules-based guidance')
                     : t('legalGuidance.qaFlow.consent.badgeAI', 'AI-powered guidance')}
                 </Badge>
@@ -1252,6 +1253,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
         </Alert>
       )}
 
+      <PaperworkSummary guidance={guidance} language={i18n.language} />
       {/* Overview Section */}
       {guidance.overview && (
         <Card id="guidance-overview" tabIndex={-1} className="guidance-section" data-guidance-section="overview">

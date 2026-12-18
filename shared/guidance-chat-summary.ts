@@ -1,3 +1,4 @@
+import { paperworkNote } from "./paperwork-reference";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice, requiresNewYorkReselection } from './new-york-placeholder-hold';
 import { hasHeldTexasBaseline, texasBaselineNotice } from './texas-baseline-hold';
 import { ohioChargesAreCurrent, ohioReselectionNotice, requiresOhioChargeConfirmation } from './ohio-guidance-output';
@@ -105,7 +106,10 @@ export function buildGuidanceChatSummary(raw: unknown, language = 'en', ohioIds?
   ];
   const sections: Record<(typeof GUIDANCE_SECTION_ORDER)[number], string> = {
     criticalAlerts: guidance.criticalAlerts.length ? `**Urgent Takeaways**\n${bullet(guidance.criticalAlerts)}` : '',
-    overview: guidance.overview ? `**Overview**\n${guidance.overview}` : '',
+    overview: [
+      paperworkNote(guidance.caseData, language)?.join('\n'),
+      guidance.overview ? `**Overview**\n${guidance.overview}` : '',
+    ].filter(Boolean).join('\n\n'),
     charges: guidance.chargeClassifications.length
       ? `**Your Charges**\n${bullet(guidance.chargeClassifications.map(item => `${item.name}: ${item.classification}`))}`
       : '',

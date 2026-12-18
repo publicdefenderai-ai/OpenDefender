@@ -1,3 +1,5 @@
+import { PaperworkPicker, pickerCopy, pilotState, usePaperworkSearch } from "../legal/paperwork-picker";
+import type { PaperworkReference } from "@shared/paperwork-reference";
 import { ChargeTranslationSupplement } from "../legal/charge-translation-supplement";
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
 import { translationUnavailableNotice } from "@shared/translation-unavailable-notice";
@@ -23,6 +25,7 @@ interface Charge {
   /** Present only when the entry has a verified high-confidence citation.
    *  Absent for unverified/synthesized codes — use `citation` instead. */
   code?: string | null;
+  searchAliases?: string[];
   /** Verified statute citation string, or null when unverified. */
   citation?: string | null;
   name: string;
@@ -62,7 +65,7 @@ interface ChargeProvenance {
 
 interface ChargeSelectorProps {
   jurisdiction: string;
-  onSelect: (charges: ChargeSelection[]) => void;
+  onSelect: (charges: ChargeSelection[], reference?: PaperworkReference) => void;
 }
 
 const CATEGORY_KEYS = ['All', 'felony', 'misdemeanor', 'infraction'] as const;
@@ -111,19 +114,27 @@ export function ChargeSelector({ jurisdiction, onSelect }: ChargeSelectorProps) 
     return () => clearTimeout(timer);
   }, [search]);
 
+  const pilot = pilotState(jurisdiction);
+  const copy = pickerCopy(i18n.language);
+  const remoteQuery = pilot ? '' : debouncedSearch;
   const { data, isLoading, isError } = useQuery<{ charges: Charge[]; count: number; totalAvailable: number }>({
-    queryKey: ['/api/criminal-charges', jurisdiction, debouncedSearch, selectedCategory, selectedGroup, i18n.language],
+    queryKey: ['/api/criminal-charges', jurisdiction, remoteQuery, selectedCategory, selectedGroup, i18n.language],
     queryFn: ({ signal }) => fetchChargeCatalog<Charge>({
       jurisdiction,
       language: i18n.language,
-      ...(debouncedSearch ? { search: debouncedSearch } : {}),
+      ...(remoteQuery ? { search: remoteQuery } : {}),
       ...(selectedCategory !== 'All' ? { category: selectedCategory } : {}),
       ...(selectedGroup !== 'All Groups' ? { group: selectedGroup } : {}),
     }, signal),
     staleTime: 5 * 60 * 1000,
   });
 
-  const charges = (isError ? [] : [...(data?.charges || [])]).sort((a, b) => a.name.localeCompare(b.name));
+  const candidates = isError ? [] : data?.charges ?? [];
+  const paperwork = usePaperworkSearch(jurisdiction, search, candidates);
+  const query = search.trim().toLowerCase();
+  const charges = candidates.filter(row => !pilot || paperwork.include(row.id, !query ||
+    [row.name, row.canonicalName, row.code, row.citation, row.description, ...(row.searchAliases ?? [])]
+      .some(text => text?.toLowerCase().includes(query)))).sort((a, b) => a.name.localeCompare(b.name));
   const totalAvailable = data?.totalAvailable || 0;
   const isAuthorityBacked = ["NY", "TX", "FL", "PA", "SC", "OH", "CA", "GA", "IL"].includes(jurisdiction.toUpperCase());
   const isOhio = jurisdiction.toUpperCase() === "OH";
@@ -163,7 +174,9 @@ export function ChargeSelector({ jurisdiction, onSelect }: ChargeSelectorProps) 
 
   useEffect(() => {
     if (isLoading) return;
-    if (charges.length === 0) {
+    if (paperwork.initial && !paperwork.expanded) {
+      setAnnouncement(copy.ready);
+    } else if (charges.length === 0) {
       setAnnouncement(
         debouncedSearch
           ? t('chat.chargeSelector.noResults', 'No charges found matching your search')
@@ -313,18 +326,35 @@ export function ChargeSelector({ jurisdiction, onSelect }: ChargeSelectorProps) 
           )}
 
           <div className="p-3 space-y-3 border-b border-border">
+            {pilot && <label htmlFor="chat-charge-search" className="block text-sm font-medium">{copy.prompt}</label>}
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
               <Input
+                id="chat-charge-search" autoComplete="off"
+                aria-describedby={pilot ? "chat-charge-privacy" : undefined}
+                maxLength={pilot ? 100 : undefined}
                 value={search}
-                onChange={(e) => setSearch(e.target.value)}
-                placeholder={t('chat.chargeSelector.searchPlaceholder', 'Search charges (e.g. fare evasion, DUI, theft...)')}
+                onChange={(e) => {
+                  if (pilot) {
+                    setSelectedCategory("All");
+                    setSelectedGroup("All Groups");
+                  }
+                  setSearch(e.target.value);
+                }}
+                placeholder={pilot ? (jurisdiction === 'NY' ? '120.10' : '28.03(a)(1)') : t('chat.chargeSelector.searchPlaceholder', 'Search charges (e.g. fare evasion, DUI, theft...)')}
                 className="pl-9"
                 data-testid="input-charge-search"
-                aria-label="Search charges by name, code, or description"
+                aria-label={pilot ? undefined : "Search charges by name, code, or description"}
               />
             </div>
             
+            {pilot && <>
+              <p id="chat-charge-privacy" className="text-sm">{copy.privacy}</p>
+              <PaperworkPicker key={search} search={paperwork} language={i18n.language}
+                hasCharges={selectedCharges.length > 0} onBrowse={setSearch} onChoose={ref => onSelect([], ref)} />
+              {!selectedCharges.length && <button type="button" className="min-h-11 text-sm underline" onClick={() => onSelect([])}>{copy.unknown}</button>}
+            </>}
+            {!paperwork.initial && <>
             <div className="flex flex-wrap gap-1.5" role="group" aria-label={t('chat.chargeSelector.filterByCategory', 'Filter by category')}>
               {CATEGORY_KEYS.map((key) => (
                 <button
@@ -359,9 +389,10 @@ export function ChargeSelector({ jurisdiction, onSelect }: ChargeSelectorProps) 
                 </SelectContent>
               </Select>
             </div>
+            </>}
           </div>
 
-          <ScrollArea className="h-56 overflow-x-hidden">
+          {(!paperwork.initial || paperwork.expanded || charges.length > 0) && <ScrollArea className="h-56 overflow-x-hidden">
             <div className="p-2 space-y-1 overflow-hidden">
               {isLoading ? (
                 <div className="flex items-center justify-center py-8">
@@ -625,7 +656,7 @@ export function ChargeSelector({ jurisdiction, onSelect }: ChargeSelectorProps) 
                 </p>
               )}
             </div>
-          </ScrollArea>
+          </ScrollArea>}
 
           <div className="p-3 border-t border-border bg-muted/30">
             <Button

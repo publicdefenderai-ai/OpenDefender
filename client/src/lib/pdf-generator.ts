@@ -1,3 +1,4 @@
+import { paperworkNote } from "@shared/paperwork-reference";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { guidancePdfLabels, chinesePdfCaseValue } from "../locales/guidance-pdf";
 import zh from "../locales/zh";
@@ -414,7 +415,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       ]);
     });
   } else {
-    summaryData.push([labels.charges, caseData.charges || (isChinese ? '未提供' : 'Not specified')]);
+    const unknown = isChinese ? '具体指控待确认' : isSpanish ? 'Cargo sin confirmar' : 'Charge unconfirmed';
+    summaryData.push([labels.charges, caseData.paperworkReference ? unknown : caseData.charges || (isChinese ? '未提供' : 'Not specified')]);
   }
 
   autoTable(doc, {
@@ -452,6 +454,19 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       yPosition += 3;
     });
     yPosition += 5;
+  }
+
+  const reference = paperworkNote(caseData, language);
+  if (reference) {
+    checkPageBreak(44);
+    doc.setTextColor(0, 0, 0);
+    doc.setFontSize(11);
+    for (const [index, line] of reference.entries()) {
+      doc.setFont(FONT_NAME, index === 0 ? 'bold' : 'normal');
+      yPosition = addText(line, margin + 5, yPosition);
+    }
+    doc.setFont(FONT_NAME, 'normal');
+    yPosition += 6;
   }
 
   // Overview - appears after Urgent Takeaways

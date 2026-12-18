@@ -615,7 +615,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
-    const mode: 'ai' | 'rules' = data.guidanceMode === 'rules' ? 'rules' : 'ai';
+    const mode: 'ai' | 'rules' = data.paperworkReference || data.guidanceMode === 'rules' ? 'rules' : 'ai';
     const { captchaToken: _submittedCaptchaToken, ...caseData } = data;
     setPendingGuidanceData(caseData);
     setGuidanceTimedOut(false);
@@ -693,6 +693,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           { ...guidance, sessionId: result.sessionId },
           {
             ...data,
+            paperworkReference: guidance.caseData?.paperworkReference,
             charges: Array.isArray(data.charges) ? data.charges.join(', ') : data.charges,
           },
         );

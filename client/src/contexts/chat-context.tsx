@@ -1,3 +1,4 @@
+import type { PaperworkReference } from "@shared/paperwork-reference";
 import { publicSessionCleared } from "@/lib/guidance-recovery-storage";
 import { createContext, useEffect, useContext, useState, useCallback, ReactNode, useMemo } from "react";
 
@@ -26,6 +27,7 @@ export interface CaseInfo {
   stateName?: string;
   charges?: string[];
   chargeNames?: string[];
+  paperworkReference?: PaperworkReference;
   courtStage?: string;
   custodyStatus?: string;
   hasAttorney?: boolean;

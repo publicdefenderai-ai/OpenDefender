@@ -1,3 +1,4 @@
+import { validReference, type PaperworkReference } from "./paperwork-reference";
 import { requiresNewYorkReselection } from "./new-york-placeholder-hold";
 import { answeredBoolean } from "./guidance-answers";
 /**
@@ -96,7 +97,7 @@ export interface GuidanceViewModel {
   mockQA: MockQAItem[];
   collateralConsequences: CollateralConsequence[];
   uncertainties: GuidanceUncertainty[];
-  caseData: { jurisdiction: string; charges: string; caseStage: string; custodyStatus: string; hasAttorney: boolean | null; selectedConcerns?: string[] };
+  caseData: { paperworkReference?: PaperworkReference; jurisdiction: string; charges: string; caseStage: string; custodyStatus: string; hasAttorney: boolean | null; selectedConcerns?: string[] };
   // Retain optional renderer metadata without allowing the core plan to drift.
   validation?: {
     confidenceScore: number;
@@ -171,6 +172,10 @@ function dedupeWarningsAndUncertainties(
 export function normalizeGuidance(raw: unknown, caseDataOverride?: Partial<GuidanceViewModel['caseData']>): GuidanceViewModel {
   const value = (raw && typeof raw === 'object' ? raw : {}) as Record<string, any>;
   const sourceCase = value.caseData && typeof value.caseData === 'object' ? value.caseData : {};
+  const jurisdiction = String(caseDataOverride?.jurisdiction ?? sourceCase.jurisdiction ?? '');
+  const charges = String(caseDataOverride?.charges ?? sourceCase.charges ?? '');
+  const reference = caseDataOverride && 'paperworkReference' in caseDataOverride
+    ? caseDataOverride.paperworkReference : sourceCase.paperworkReference;
   const rights = strings(value.rights ?? value.rightsReminders);
   const warningContent = dedupeWarningsAndUncertainties(
     strings(value.warnings),
@@ -215,8 +220,9 @@ export function normalizeGuidance(raw: unknown, caseDataOverride?: Partial<Guida
     collateralConsequences: items<CollateralConsequence>(value.collateralConsequences).filter(item => item && typeof item.consequence === 'string'),
     uncertainties: warningContent.uncertainties,
     caseData: {
-      jurisdiction: String(caseDataOverride?.jurisdiction ?? sourceCase.jurisdiction ?? ''),
-      charges: String(caseDataOverride?.charges ?? sourceCase.charges ?? ''),
+      jurisdiction, charges,
+      ...(!charges && !value.chargeClassifications?.length && validReference(reference, jurisdiction)
+        ? { paperworkReference: reference } : {}),
       caseStage: String(caseDataOverride?.caseStage ?? sourceCase.caseStage ?? ''),
       custodyStatus: String(caseDataOverride?.custodyStatus ?? sourceCase.custodyStatus ?? ''),
       hasAttorney: answeredBoolean(caseDataOverride && 'hasAttorney' in caseDataOverride ? caseDataOverride.hasAttorney : sourceCase.hasAttorney),

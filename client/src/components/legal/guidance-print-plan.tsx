@@ -1,3 +1,4 @@
+import { paperworkNote } from "@shared/paperwork-reference";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../../locales/guidance-reader";
@@ -128,8 +129,13 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
   switch (section) {
     case "criticalAlerts":
       return guidance.criticalAlerts.length ? list(guidance.criticalAlerts) : null;
-    case "overview":
-      return guidance.overview ? <p>{renderGuidanceRichText(guidance.overview)}</p> : null;
+    case "overview": {
+      const note = paperworkNote(guidance.caseData, language);
+      return note || guidance.overview ? <>
+        {note?.map(line => <p key={line}>{line}</p>)}
+        {guidance.overview && <p>{renderGuidanceRichText(guidance.overview)}</p>}
+      </> : null;
+    }
     case "charges":
       return guidance.chargeClassifications.length ? (
         <ul>
