@@ -311,6 +311,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       window.sessionStorage.setItem(
         GUIDANCE_RECOVERY_STORAGE_KEY,
         JSON.stringify({
+          answerVersion: 2,
           expiresAt: recoveryDeadline.current,
           pendingGuidanceData,
           guidanceTimedOut,
@@ -1427,7 +1428,12 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           <Button onClick={handleStartQA} disabled={!!aiUnavailable} data-testid="button-start-guidance">
             {t('case.hero.startButton')}
           </Button>
-          <p>{t('case.hero.alternativeStartPrefix')}{" "}<Link href="/first-24-hours">{t('case.hero.alternativeStartLabel')}</Link>.</p>
+          <div className="case-start-alternatives">
+            <span>{t('case.hero.alternativeStartPrefix')}</span>
+            <Link href="/first-24-hours">{t('case.hero.alternativeStartLabel')}</Link>
+            <span>{t('case.hero.alternativeOr')}</span>
+            <Link href="/rights-info" data-testid="button-learn-rights">{t('case.privacy.learnRightsButton')}</Link>
+          </div>
         </div>
         <section className="case-entry-section" aria-labelledby="case-how-heading">
           <h2 id="case-how-heading" data-testid="heading-how-it-works">{t('case.howItWorks.title')}</h2>
@@ -1439,10 +1445,6 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         <section className="case-entry-section" aria-labelledby="case-privacy-heading">
           <h2 id="case-privacy-heading" data-testid="heading-privacy">{t('case.privacy.title')}</h2>
           <PrivacyGrid />
-          <div className="case-entry-actions">
-            <Button onClick={handleStartQA} disabled={!!aiUnavailable} data-testid="button-start-guidance-bottom">{t('case.privacy.getStartedButton')}</Button>
-            <Link href="/rights-info" data-testid="button-learn-rights">{t('case.privacy.learnRightsButton')}</Link>
-          </div>
         </section>
       </div>
 

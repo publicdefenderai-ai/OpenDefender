@@ -27,6 +27,12 @@ for (const language of ['en', 'es', 'zh']) {
         await expect(page.locator('html')).toHaveClass(new RegExp(`\\b${theme}\\b`));
         if (surface === 'form') {
           await expect(page.getByTestId('heading-case-title')).not.toContainText('design.case');
+          await expect(page.locator('.case-entry button[data-testid^="button-start-guidance"]')).toHaveCount(1);
+          const alternatives = page.locator('.case-entry-actions a');
+          await expect(alternatives).toHaveCount(2);
+          await expect(alternatives.first()).toHaveAttribute('href', '/first-24-hours');
+          await expect(alternatives.last()).toHaveAttribute('href', '/rights-info');
+          expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
           await page.getByTestId('button-start-guidance').click();
         }
         await checkStep(page, 1);
@@ -48,13 +54,50 @@ for (const language of ['en', 'es', 'zh']) {
         }
         await page.getByTestId('button-continue-status').click();
         await checkStep(page, 5);
+        const fields = ['prior-convictions', 'minor-children', 'professional-license', 'housing-assistance'];
+        const answers: string[] = [];
+        await expect(page.getByTestId('qa-step-label')).toContainText({
+          en: 'Your Situation', es: 'Su situación', zh: '您的情况',
+        }[language]!);
+        for (const field of fields) {
+          const trigger = page.getByTestId('select-' + field);
+          await expect(trigger).toHaveAttribute('data-placeholder', '');
+          if (mode === 'rules') continue; // Leave every optional field untouched.
+          await trigger.click();
+          const neutral = page.getByRole('option').last();
+          const answer = await neutral.innerText();
+          answers.push(answer);
+          await neutral.click();
+          await expect(trigger).toHaveText(answer);
+          expect(await trigger.locator('span').first().evaluate(el => el.scrollHeight <= el.clientHeight + 1)).toBe(true);
+        }
         await page.getByTestId('button-continue-background').click();
         await checkStep(page, 6);
+        if (surface === 'conversation') {
+          const lines = page.locator('.intake-answer').last().locator('li');
+          if (mode === 'rules') {
+            await expect(lines).toHaveText([{
+              en: 'No optional information added', es: 'No se agregó información opcional', zh: '未添加可选信息',
+            }[language]!]);
+          } else {
+            await expect(lines).toHaveCount(4);
+            await expect(lines).toContainText(answers);
+          }
+        }
         await page.locator('.case-intake .case-continue').click();
         await checkStep(page, 7);
+        await expect(page.getByTestId('guidance-ready')).toHaveText({
+          en: 'You can generate your guidance now.', es: 'Ya puede generar su orientación.', zh: '现在可以生成您的指引了。',
+        }[language]!);
+        await expect(page.getByTestId('button-generate-guidance')).toBeEnabled();
         await page.getByTestId('button-prev-civil-emergencies').click();
         await checkStep(page, 6);
         await page.getByTestId('button-prev-additional-details').click();
+        for (const [i, field] of fields.entries()) {
+          const trigger = page.getByTestId('select-' + field);
+          if (mode === 'rules') await expect(trigger).toHaveAttribute('data-placeholder', '');
+          else await expect(trigger).toHaveText(answers[i]);
+        }
         await page.getByTestId('button-prev-background').click();
         await page.getByTestId('button-prev-status').click();
         await checkStep(page, 3);

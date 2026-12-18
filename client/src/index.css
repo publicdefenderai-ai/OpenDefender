@@ -2081,6 +2081,11 @@ summary:focus-visible,
 #urgent-context { grid-column: 1; grid-row: 2; }
 
 /* First 24 Hours: approved editorial layout, retaining the full guide. */
+@media screen and (min-width: 1024px) {
+  /* Keep the viewport as the scroll container for the section menu. */
+  body:has(.design-first24) { overflow-x: clip; }
+  .first24-reading > div > aside { position: sticky; top: 1rem; max-height: calc(100dvh - 2rem); overflow-y: auto; }
+}
 .first24-intro { max-width: 1120px; margin: auto; padding: 38px 24px 24px; }
 .first24-intro h1 { font-size: clamp(32px, 4vw, 48px); font-weight: 500; line-height: 1.12; letter-spacing: -.04em; }
 .first24-intro p { color: var(--muted-foreground); max-width: 720px; font-size: 16px; line-height: 1.7; }
@@ -2220,7 +2225,11 @@ summary:focus-visible,
 .case-entry-description { font-size: 18px; line-height: 1.7; color: var(--muted-foreground); margin-top: 22px; max-width: 650px; }
 .case-entry-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 28px; margin: 28px 0; }
 .case-entry-actions button { min-height: 48px; height: auto; white-space: normal; padding: 12px 24px; border-radius: 5px; box-shadow: none; }
-.case-entry-actions p { color: var(--muted-foreground); font-size: 14px; }
+.case-start-alternatives { display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; font-size: 15px; color: var(--muted-foreground); }
+.case-start-alternatives a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 700px) {
+  .case-start-alternatives { flex-direction: column; align-items: flex-start; }
+}
 .case-entry-actions a { color: var(--primary); font-weight: 600; padding: 12px 0; }
 .case-entry-actions a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .case-entry-section { border-top: 1px solid var(--border); padding: 28px 0 0; margin-top: 36px; }

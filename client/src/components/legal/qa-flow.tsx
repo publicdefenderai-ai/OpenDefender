@@ -49,11 +49,12 @@ export interface QAFormData {
   selectedConcerns: string[];
   civilUrgency: Record<string, 'none' | 'active' | 'emergency'>;
   supervisionStatus: string;
-  priorConvictions: boolean | null;
+  // Untouched is distinct from an explicit neutral answer (null).
+  priorConvictions?: boolean | null;
   citizenshipStatus: string;
-  hasMinorChildren: boolean | null;
-  hasProfessionalLicense: boolean | null;
-  hasHousingAssistance: boolean | null;
+  hasMinorChildren?: boolean | null;
+  hasProfessionalLicense?: boolean | null;
+  hasHousingAssistance?: boolean | null;
   schoolZoneStatus: string;
 }
 export function QAFlow({
@@ -97,7 +98,7 @@ export function QAFlow({
     { title: t('legalGuidance.qaFlow.steps.jurisdiction'),      component: JurisdictionStep },
     { title: t('legalGuidance.qaFlow.steps.caseDetails'),       component: CaseDetailsStep },
     { title: t('legalGuidance.qaFlow.steps.status'),            component: StatusStep },
-    { title: 'Your Situation',                                   component: BackgroundStep },
+    { title: t('legalGuidance.qaFlow.background.title'),          component: BackgroundStep },
     { title: t('legalGuidance.qaFlow.steps.additionalDetails'), component: AdditionalDetailsStep },
   ];
 
@@ -1352,37 +1353,66 @@ function BackgroundStep({ formData, updateFormData, onNext, onPrev }: any) {
     }
   }, [isNewYorkDrugCase, formData.schoolZoneStatus, updateFormData]);
 
+  const copy = (key: string) => t(`legalGuidance.qaFlow.background.${key}`);
+  const optionalQuestion = (
+    field: 'priorConvictions' | 'hasMinorChildren' | 'hasProfessionalLicense' | 'hasHousingAssistance',
+    id: string,
+    question: string,
+  ) => {
+    const answer = formData[field];
+    const neutral = field === 'priorConvictions' ? 'unsure' : 'prefer_not';
+    return (
+      <div>
+        <Label htmlFor={id} className="mb-1.5 block">
+          {copy(question)}
+          {field === 'hasProfessionalLicense' && (
+            <span className="text-xs text-muted-foreground font-normal"> {copy('licenseExamples')}</span>
+          )}
+        </Label>
+        <Select
+          value={answer === true ? 'yes' : answer === false ? 'no' : answer === null ? neutral : ''}
+          onValueChange={value => updateFormData(field, value === neutral ? null : value === 'yes')}
+        >
+          <SelectTrigger className="[&>span]:line-clamp-none" id={id} data-testid={`select-${id}`}>
+            <SelectValue placeholder={copy('selectOption')} />
+          </SelectTrigger>
+          <SelectContent className="max-w-[calc(100vw-1rem)]">
+            <SelectItem value="yes">{copy('priorYes')}</SelectItem>
+            <SelectItem value="no">{copy('priorNo')}</SelectItem>
+            <SelectItem value={neutral}>{copy(field === 'priorConvictions' ? 'priorUnsure' : 'preferNot')}</SelectItem>
+          </SelectContent>
+        </Select>
+      </div>
+    );
+  };
+
   return (
     <div className="space-y-6">
       <div>
-        <h3 className="text-lg font-semibold mb-1">Your Situation</h3>
-        <p className="text-sm text-muted-foreground mb-5">
-          These questions help flag hidden consequences many people don't know about — like effects on housing, benefits, or professional licenses. All answers are private and completely optional.
-        </p>
+        <h3 className="text-lg font-semibold mb-1">{copy('title')}</h3>
+        <p className="text-sm text-muted-foreground mb-5">{copy('description')}</p>
 
         <div className="space-y-4">
           <div>
-            <Label className="mb-1.5 block">Are you currently on probation or parole?</Label>
+            <Label htmlFor="supervision-status" className="mb-1.5 block">{copy('supervisionQuestion')}</Label>
             <Select
               value={formData.supervisionStatus || ""}
               onValueChange={(v) => updateFormData("supervisionStatus", v)}
             >
-              <SelectTrigger data-testid="select-supervision-status">
-                <SelectValue placeholder="Select an option" />
+              <SelectTrigger className="[&>span]:line-clamp-none" id="supervision-status" data-testid="select-supervision-status">
+                <SelectValue placeholder={copy('selectOption')} />
               </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="none">No</SelectItem>
-                <SelectItem value="probation">Yes, probation</SelectItem>
-                <SelectItem value="parole">Yes, parole</SelectItem>
-                <SelectItem value="both">Yes, both</SelectItem>
-                <SelectItem value="unsure">Not sure</SelectItem>
+              <SelectContent className="max-w-[calc(100vw-1rem)]">
+                {['none', 'probation', 'parole', 'both', 'unsure'].map(value => (
+                  <SelectItem key={value} value={value}>{copy(`supervisionOptions.${value}`)}</SelectItem>
+                ))}
               </SelectContent>
             </Select>
           </div>
 
           {isNewYorkDrugCase && (
             <div>
-              <Label className="mb-1.5 block">
+              <Label htmlFor="school-zone-status" className="mb-1.5 block">
                 {t('legalGuidance.qaFlow.background.schoolZoneQuestion')}
               </Label>
               <p className="text-xs text-muted-foreground mb-2">
@@ -1392,10 +1422,10 @@ function BackgroundStep({ formData, updateFormData, onNext, onPrev }: any) {
                 value={formData.schoolZoneStatus || ""}
                 onValueChange={(v) => updateFormData("schoolZoneStatus", v)}
               >
-                <SelectTrigger data-testid="select-school-zone-status">
+                <SelectTrigger className="[&>span]:line-clamp-none" id="school-zone-status" data-testid="select-school-zone-status">
                   <SelectValue placeholder={t('legalGuidance.qaFlow.background.selectOption')} />
                 </SelectTrigger>
-                <SelectContent>
+                <SelectContent className="max-w-[calc(100vw-1rem)]">
                   <SelectItem value="yes">{t('legalGuidance.qaFlow.background.schoolZoneOptions.yes')}</SelectItem>
                   <SelectItem value="no">{t('legalGuidance.qaFlow.background.schoolZoneOptions.no')}</SelectItem>
                   <SelectItem value="unsure">{t('legalGuidance.qaFlow.background.schoolZoneOptions.unsure')}</SelectItem>
@@ -1404,109 +1434,28 @@ function BackgroundStep({ formData, updateFormData, onNext, onPrev }: any) {
             </div>
           )}
 
-          <div>
-            <Label className="mb-1.5 block">Have you had prior convictions?</Label>
-            <Select
-              value={formData.priorConvictions === true ? "yes" : formData.priorConvictions === false ? "no" : ""}
-              onValueChange={(v) => {
-                if (v === "yes") updateFormData("priorConvictions", true);
-                else if (v === "no") updateFormData("priorConvictions", false);
-                else updateFormData("priorConvictions", null);
-              }}
-            >
-              <SelectTrigger data-testid="select-prior-convictions">
-                <SelectValue placeholder="Select an option" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="yes">Yes</SelectItem>
-                <SelectItem value="no">No</SelectItem>
-                <SelectItem value="unsure">Not sure / prefer not to say</SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
+          {optionalQuestion('priorConvictions', 'prior-convictions', 'priorQuestion')}
 
           <div>
-            <Label className="mb-1.5 block">What is your citizenship or immigration status?</Label>
+            <Label htmlFor="citizenship-status" className="mb-1.5 block">{copy('citizenshipQuestion')}</Label>
             <Select
               value={formData.citizenshipStatus || ""}
               onValueChange={(v) => updateFormData("citizenshipStatus", v)}
             >
-              <SelectTrigger data-testid="select-citizenship-status">
-                <SelectValue placeholder="Select an option" />
+              <SelectTrigger className="[&>span]:line-clamp-none" id="citizenship-status" data-testid="select-citizenship-status">
+                <SelectValue placeholder={copy('selectOption')} />
               </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="citizen">U.S. citizen</SelectItem>
-                <SelectItem value="non_citizen">Non-citizen (green card, visa, DACA, etc.)</SelectItem>
-                <SelectItem value="prefer_not">Prefer not to say</SelectItem>
+              <SelectContent className="max-w-[calc(100vw-1rem)]">
+                <SelectItem value="citizen">{copy('citizenshipOptions.citizen')}</SelectItem>
+                <SelectItem value="non_citizen">{copy('citizenshipOptions.non_citizen')}</SelectItem>
+                <SelectItem value="prefer_not">{copy('preferNot')}</SelectItem>
               </SelectContent>
             </Select>
           </div>
 
-          <div>
-            <Label className="mb-1.5 block">Do you have minor children in your care?</Label>
-            <Select
-              value={formData.hasMinorChildren === true ? "yes" : formData.hasMinorChildren === false ? "no" : ""}
-              onValueChange={(v) => {
-                if (v === "yes") updateFormData("hasMinorChildren", true);
-                else if (v === "no") updateFormData("hasMinorChildren", false);
-                else updateFormData("hasMinorChildren", null);
-              }}
-            >
-              <SelectTrigger data-testid="select-minor-children">
-                <SelectValue placeholder="Select an option" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="yes">Yes</SelectItem>
-                <SelectItem value="no">No</SelectItem>
-                <SelectItem value="prefer_not">Prefer not to say</SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
-
-          <div>
-            <Label className="mb-1.5 block">
-              Do you hold a professional license?{" "}
-              <span className="text-xs text-muted-foreground font-normal">(nursing, teaching, CDL, contractor, etc.)</span>
-            </Label>
-            <Select
-              value={formData.hasProfessionalLicense === true ? "yes" : formData.hasProfessionalLicense === false ? "no" : ""}
-              onValueChange={(v) => {
-                if (v === "yes") updateFormData("hasProfessionalLicense", true);
-                else if (v === "no") updateFormData("hasProfessionalLicense", false);
-                else updateFormData("hasProfessionalLicense", null);
-              }}
-            >
-              <SelectTrigger data-testid="select-professional-license">
-                <SelectValue placeholder="Select an option" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="yes">Yes</SelectItem>
-                <SelectItem value="no">No</SelectItem>
-                <SelectItem value="prefer_not">Prefer not to say</SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
-
-          <div>
-            <Label className="mb-1.5 block">Are you in public or subsidized housing?</Label>
-            <Select
-              value={formData.hasHousingAssistance === true ? "yes" : formData.hasHousingAssistance === false ? "no" : ""}
-              onValueChange={(v) => {
-                if (v === "yes") updateFormData("hasHousingAssistance", true);
-                else if (v === "no") updateFormData("hasHousingAssistance", false);
-                else updateFormData("hasHousingAssistance", null);
-              }}
-            >
-              <SelectTrigger data-testid="select-housing-assistance">
-                <SelectValue placeholder="Select an option" />
-              </SelectTrigger>
-              <SelectContent>
-                <SelectItem value="yes">Yes</SelectItem>
-                <SelectItem value="no">No</SelectItem>
-                <SelectItem value="prefer_not">Prefer not to say</SelectItem>
-              </SelectContent>
-            </Select>
-          </div>
+          {optionalQuestion('hasMinorChildren', 'minor-children', 'childrenQuestion')}
+          {optionalQuestion('hasProfessionalLicense', 'professional-license', 'licenseQuestion')}
+          {optionalQuestion('hasHousingAssistance', 'housing-assistance', 'housingQuestion')}
         </div>
       </div>
 
@@ -1516,14 +1465,14 @@ function BackgroundStep({ formData, updateFormData, onNext, onPrev }: any) {
           onClick={onPrev}
           data-testid="button-prev-background"
         >
-          <ArrowLeft className="mr-2 h-4 w-4" /> Back
+          <ArrowLeft className="mr-2 h-4 w-4" /> {t("legalGuidance.qaFlow.status.back")}
         </Button>
         <Button
           onClick={onNext}
           className="flex-1 case-continue"
           data-testid="button-continue-background"
         >
-          Continue <ArrowRight className="ml-2 h-4 w-4" />
+          {t("legalGuidance.qaFlow.status.continue")} <ArrowRight className="ml-2 h-4 w-4" />
         </Button>
       </div>
     </div>
@@ -1757,22 +1706,15 @@ function CivilEmergenciesStep({ formData, updateFormData, onNext, onPrev, isLast
 
   return (
     <div className="space-y-6">
-      <div>
-        <h3 className="text-lg font-semibold mb-1">
-          {t('legalGuidance.qaFlow.civilEmergencies.title')}
+      {activeQuestions.length === 0 ? (
+        <h3 className="text-lg font-semibold" data-testid="guidance-ready">
+          {t('legalGuidance.qaFlow.civilEmergencies.noConcerns')}
         </h3>
-        <p className="text-sm text-muted-foreground mb-5">
-          {t('legalGuidance.qaFlow.civilEmergencies.subtitle')}
-        </p>
-      </div>
-
-      {activeQuestions.length === 0 && (
-        <p className="rounded-lg border border-dashed border-border px-4 py-3 text-sm text-muted-foreground">
-          {t(
-            'legalGuidance.qaFlow.civilEmergencies.noConcerns',
-            'No urgent support concerns were selected. You can continue to generate your guidance.'
-          )}
-        </p>
+      ) : (
+        <div>
+          <h3 className="text-lg font-semibold mb-1">{t('legalGuidance.qaFlow.civilEmergencies.title')}</h3>
+          <p className="text-sm text-muted-foreground mb-5">{t('legalGuidance.qaFlow.civilEmergencies.subtitle')}</p>
+        </div>
       )}
 
       {activeQuestions.map(({ key, field }) => {
@@ -1839,10 +1781,6 @@ const EMPTY_FORM_DATA: QAFormData = {
   selectedConcerns: [],
   civilUrgency: {},
   supervisionStatus: "",
-  priorConvictions: null,
   citizenshipStatus: "",
-  hasMinorChildren: null,
-  hasProfessionalLicense: null,
-  hasHousingAssistance: null,
   schoolZoneStatus: "",
 };

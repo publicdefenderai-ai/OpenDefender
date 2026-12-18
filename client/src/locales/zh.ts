@@ -2699,6 +2699,36 @@ export default {
         "continue": "继续"
       },
       "background": {
+        "title": "您的情况",
+        "description": "以下问题均可跳过。您的回答有助于我们找出可能影响住房、福利或职业执照的事项。",
+        "priorUnsure": "不确定／不愿回答",
+        "preferNot": "不愿回答",
+        "supervisionQuestion": "您目前是否处于缓刑或假释期间？",
+        "supervisionOptions": {
+          "none": "否",
+          "probation": "是，缓刑",
+          "parole": "是，假释",
+          "both": "是，两者都有",
+          "unsure": "不确定"
+        },
+        "citizenshipQuestion": "您的公民身份或移民身份是什么？",
+        "citizenshipOptions": {
+          "citizen": "美国公民",
+          "non_citizen": "非美国公民（绿卡、签证、DACA 等）"
+        },
+        "childrenQuestion": "您是否在照顾未成年子女？",
+        "licenseQuestion": "您是否持有职业执照？",
+        "licenseExamples": "（如护士、教师、商用驾驶员或承包商执照）",
+        "housingQuestion": "您是否住在公共住房或补贴住房中？",
+        "priorLabel": "以往定罪记录",
+        "childrenLabel": "您照顾的未成年子女",
+        "licenseLabel": "职业执照",
+        "housingLabel": "公共住房或补贴住房",
+        "supervisionLabel": "缓刑或假释",
+        "citizenshipLabel": "公民身份或移民身份",
+        "priorQuestion": "您以前是否被判过罪？",
+        "priorYes": "是",
+        "priorNo": "否",
         "schoolZoneQuestion": "起诉文件是否提到学校、学校场地或其他与地点有关的毒品指控？",
         "schoolZoneDescription": "此问题为可选项。只有在起诉文件或律师指出这一问题时才选择“是”；不要仅凭指控名称猜测。",
         "selectOption": "选择一个选项",
@@ -2783,7 +2813,7 @@ export default {
       "civilEmergencies": {
         "title": "现在正在发生什么？",
         "subtitle": "对于您提到的每个方面，请告诉我们是否已经发生了什么情况。这样我们可以标出最需要及时处理的事项。",
-        "noConcerns": "您没有选择任何紧急支持事项。您可以继续生成指引。",
+        "noConcerns": "现在可以生成您的指引了。",
         "back": "返回",
         "generate": "获取我的法律指导",
         "housing": {
@@ -3022,8 +3052,9 @@ export default {
       "description": "告诉我们你所在的州、所面临的指控，以及目前所处的法律程序阶段。了解这一阶段通常会发生什么，内容以通俗易懂的语言呈现。",
       "startButton": "开始使用",
       "startHere": "从这里开始",
-      "alternativeStartPrefix": "或者从",
-      "alternativeStartLabel": "最初 24 小时指南开始",
+      "alternativeStartPrefix": "也可以先查看",
+      "alternativeOr": "或",
+      "alternativeStartLabel": "最初24小时指南",
       "privacyNote": "你的回答暂存在服务器内存中，通常在6小时内过期"
     },
     "howItWorks": {
@@ -3080,19 +3111,19 @@ export default {
       "rulesPhase": "正在准备基于规则的路线图"
     },
     "privacy": {
-      "title": "你的隐私受到保护",
+      "title": "我们如何处理您的信息",
       "subtitle": "我们重视你的隐私。以下是我们如何保护你的信息。",
       "noStorageTitle": "临时处理",
       "noStorageDesc": "案件输入会使用临时服务器内存，并可能发送至 Anthropic 生成 AI 指导",
-      "sessionOnlyTitle": "已披露的保留期限",
-      "sessionOnlyDesc": "案件记录通常在6小时内到期；提供商记录可能保留更久",
-      "autoDeleteTitle": "自动删除",
-      "autoDeleteDesc": "临时案件记录通常在6小时内或服务重启时清除",
+      "sessionOnlyTitle": "AI 服务提供商的数据保留期限",
+      "sessionOnlyDesc": "如果您使用 AI 指引，Anthropic 保存您输入的内容和 AI 回复的时间可能比 OpenDefender 更长。",
+      "autoDeleteTitle": "案件记录有效期",
+      "autoDeleteDesc": "您在 OpenDefender 的案件记录通常会在约6小时后到期。服务重启时，记录可能提前失效。",
       "anonymousTitle": "无需公众账户",
       "anonymousDesc": "无需公众账户；会使用必要的会话 Cookie 和运营元数据",
       "disclaimer": "本工具仅提供一般性法律信息和指导。它不能替代专业法律建议。请务必就你案件的具体情况咨询合格的律师。",
       "getStartedButton": "立即开始",
-      "learnRightsButton": "先了解你的权利",
+      "learnRightsButton": "了解您的权利",
       "footerBanner": "我们使用6小时会话 Cookie 和临时内存案件记录。详情请参阅隐私政策。"
     },
     "exitWarning": {

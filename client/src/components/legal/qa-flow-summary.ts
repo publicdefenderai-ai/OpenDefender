@@ -3,7 +3,6 @@ import type { QAFormData } from './qa-flow';
 import { getChargeById } from '@shared/criminal-charges';
 
 // Presentation only. Questions, allowed values, validation and payloads remain in QAFlow.
-// Existing English-only background labels match the canonical questionnaire.
 export function summarizeIntakeStep(step: number, data: QAFormData, t: TFunction): string[] {
   const prefix = 'legalGuidance.qaFlow';
   const skipped = () => [t('design.chatOptionalSkipped')];
@@ -25,14 +24,21 @@ export function summarizeIntakeStep(step: number, data: QAFormData, t: TFunction
   }
   if (step === 4) {
     const answers: string[] = [];
-    const supervision: Record<string, string> = { none: 'No', probation: 'Yes, probation', parole: 'Yes, parole', both: 'Yes, both', unsure: 'Not sure' };
-    const citizenship: Record<string, string> = { citizen: 'U.S. citizen', non_citizen: 'Non-citizen (green card, visa, DACA, etc.)', prefer_not: 'Prefer not to say' };
-    if (data.supervisionStatus) answers.push(`Probation or parole: ${supervision[data.supervisionStatus]}`);
-    if (data.schoolZoneStatus) answers.push(`${t(`${prefix}.background.schoolZoneQuestion`)}: ${t(`${prefix}.background.schoolZoneOptions.${data.schoolZoneStatus}`)}`);
-    for (const [key, label] of [['priorConvictions', 'Prior convictions'], ['hasMinorChildren', 'Minor children in your care'], ['hasProfessionalLicense', 'Professional license'], ['hasHousingAssistance', 'Public or subsidized housing']] as const) {
-      if (data[key] !== null) answers.push(`${label}: ${data[key] ? 'Yes' : 'No'}`);
+    const copy = (key: string) => t(`${prefix}.background.${key}`);
+    const add = (label: string, answer: string) => answers.push(`${copy(label)}: ${copy(answer)}`);
+    if (data.supervisionStatus) add('supervisionLabel', `supervisionOptions.${data.supervisionStatus}`);
+    if (data.schoolZoneStatus) add('schoolZoneQuestion', `schoolZoneOptions.${data.schoolZoneStatus}`);
+    const addOptional = (label: string, answer: boolean | null | undefined, neutral = 'preferNot') => {
+      if (typeof answer === 'boolean') add(label, answer ? 'priorYes' : 'priorNo');
+      else if (answer === null) add(label, neutral);
+    };
+    addOptional('priorLabel', data.priorConvictions, 'priorUnsure');
+    if (data.citizenshipStatus) {
+      add('citizenshipLabel', data.citizenshipStatus === 'prefer_not' ? 'preferNot' : `citizenshipOptions.${data.citizenshipStatus}`);
     }
-    if (data.citizenshipStatus) answers.push(`Citizenship or immigration status: ${citizenship[data.citizenshipStatus]}`);
+    addOptional('childrenLabel', data.hasMinorChildren);
+    addOptional('licenseLabel', data.hasProfessionalLicense);
+    addOptional('housingLabel', data.hasHousingAssistance);
     return answers.length ? answers : skipped();
   }
   if (step === 5) return data.selectedConcerns.length

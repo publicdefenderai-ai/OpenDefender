@@ -308,7 +308,7 @@ function PageSidebar({
 }) {
   return (
     <aside className="hidden lg:block w-56 flex-shrink-0" aria-label="Page navigation">
-      <div className="sticky top-6 space-y-1">
+      <div className="space-y-1">
 
         {/* State selector */}
         <div className="mb-4 rounded-lg border border-border bg-muted/30 p-3">
@@ -345,14 +345,9 @@ function PageSidebar({
           return (
             <button
               key={id}
-              onClick={() => {
-                const el = document.getElementById(id);
-                if (el) {
-                  const top = el.getBoundingClientRect().top + window.scrollY - 88;
-                  window.scrollTo({ top: Math.max(0, top) });
-                }
-                onOpenStep(n);
-              }}
+              aria-current={isActive ? "step" : undefined}
+              data-step-target={id}
+              onClick={() => onOpenStep(n)}
               className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-lg text-left transition-all duration-150 text-sm ${
                 isActive
                   ? "bg-primary/10 border border-primary/20 text-foreground font-medium"

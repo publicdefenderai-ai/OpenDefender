@@ -2697,6 +2697,36 @@ export default {
         "continue": "Continue"
       },
       "background": {
+        "title": "Your Situation",
+        "description": "These questions are optional. Your answers help us identify topics that may affect housing, benefits or professional licenses.",
+        "priorUnsure": "Not sure / prefer not to say",
+        "preferNot": "Prefer not to say",
+        "supervisionQuestion": "Are you currently on probation or parole?",
+        "supervisionOptions": {
+          "none": "No",
+          "probation": "Yes, probation",
+          "parole": "Yes, parole",
+          "both": "Yes, both",
+          "unsure": "Not sure"
+        },
+        "citizenshipQuestion": "What is your citizenship or immigration status?",
+        "citizenshipOptions": {
+          "citizen": "U.S. citizen",
+          "non_citizen": "Non-citizen (green card, visa, DACA, etc.)"
+        },
+        "childrenQuestion": "Do you have minor children in your care?",
+        "licenseQuestion": "Do you hold a professional license?",
+        "licenseExamples": "(nursing, teaching, CDL, contractor, etc.)",
+        "housingQuestion": "Are you in public or subsidized housing?",
+        "priorLabel": "Prior convictions",
+        "childrenLabel": "Minor children in your care",
+        "licenseLabel": "Professional license",
+        "housingLabel": "Public or subsidized housing",
+        "supervisionLabel": "Probation or parole",
+        "citizenshipLabel": "Citizenship or immigration status",
+        "priorQuestion": "Have you had prior convictions?",
+        "priorYes": "Yes",
+        "priorNo": "No",
         "schoolZoneQuestion": "Do the charging papers mention a school, school grounds, or another location-based drug allegation?",
         "schoolZoneDescription": "This is optional. Select yes only if the papers or your attorney identified this issue; do not guess from the charge name alone.",
         "selectOption": "Select an option",
@@ -2781,7 +2811,7 @@ export default {
       "civilEmergencies": {
         "title": "What's happening right now?",
         "subtitle": "For each area you mentioned, let us know if anything is already happening. This helps us flag what's most time-sensitive.",
-        "noConcerns": "No urgent support concerns were selected. You can continue to generate your guidance.",
+        "noConcerns": "You can generate your guidance now.",
         "back": "Back",
         "generate": "Get My Case Support",
         "housing": {
@@ -3020,8 +3050,9 @@ export default {
       "description": "Tell us your state, charges, and where you are in the process. Get a plain-language overview of what typically happens at your stage.",
       "startButton": "Get Started",
       "startHere": "Start here",
-      "alternativeStartPrefix": "Or start with the",
-      "alternativeStartLabel": "First 24 Hours guide",
+      "alternativeStartPrefix": "Start with",
+      "alternativeOr": "or",
+      "alternativeStartLabel": "First 24 Hours Guide",
       "privacyNote": "Your responses are held temporarily in server memory and generally expire within 6 hours"
     },
     "howItWorks": {
@@ -3078,19 +3109,19 @@ export default {
       "rulesPhase": "Preparing the rules-based roadmap"
     },
     "privacy": {
-      "title": "Your Privacy is Protected",
+      "title": "How we handle your information",
       "subtitle": "We take your privacy seriously. Here's how we protect your information.",
       "noStorageTitle": "Temporary Processing",
       "noStorageDesc": "Case inputs use temporary server memory and may be sent to Anthropic for AI guidance",
-      "sessionOnlyTitle": "Disclosed Retention",
-      "sessionOnlyDesc": "Case records generally expire within 6 hours; provider records may last longer",
-      "autoDeleteTitle": "Auto-Delete",
-      "autoDeleteDesc": "Temporary case records generally expire within 6 hours or on service restart",
+      "sessionOnlyTitle": "AI provider retention",
+      "sessionOnlyDesc": "If you use AI guidance, Anthropic may keep your inputs and its responses longer than OpenDefender does.",
+      "autoDeleteTitle": "Case expiration",
+      "autoDeleteDesc": "Your OpenDefender case record normally expires after about 6 hours. It may expire sooner if the service restarts.",
       "anonymousTitle": "No Public Account",
       "anonymousDesc": "No public account is required; an essential session cookie and operational metadata are used",
       "disclaimer": "This tool provides general legal information and guidance only. It is not a substitute for professional legal advice. Always consult with a qualified attorney for advice specific to your case.",
       "getStartedButton": "Get Started Now",
-      "learnRightsButton": "Learn About Your Rights First",
+      "learnRightsButton": "Learn Your Rights",
       "footerBanner": "We use a 6-hour session cookie and temporary in-memory case records. See the Privacy Policy."
     },
     "exitWarning": {
