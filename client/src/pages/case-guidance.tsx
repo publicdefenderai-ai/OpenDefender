@@ -1203,10 +1203,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
             aria-labelledby="trusted-resources-heading"
           >
             <h2 id="trusted-resources-heading" className="font-semibold text-foreground">
-              {t('guidance.trustedResources.title', 'Check trusted help and sources')}
+              {t('design.guidanceHelpTitle')}
             </h2>
             <p className="text-sm text-muted-foreground mt-1">
-              {t('guidance.trustedResources.description', 'Use local legal help for your situation, and review how OpenDefender builds and verifies this guidance.')}
+              {t('design.guidanceHelpDescription')}
             </p>
             <div className="flex flex-wrap gap-3 mt-3">
               <Link href="/legal-aid" className="text-sm font-semibold text-primary underline underline-offset-4">

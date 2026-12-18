@@ -1181,7 +1181,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                 <Scale className="h-5 w-5 text-muted-foreground" />
                 <h1 className="guidance-result-title">
                   {guidance.chargeClassifications && guidance.chargeClassifications.length > 0
-                    ? t('design.guidanceChargeTitle', { name: formatChargeName(guidance.chargeClassifications[0].name), jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })
+                    ? t('design.guidanceChargeTitle', { name: guidance.chargeClassifications.map(row => formatChargeName(row.name)).join(i18n.language.startsWith('zh') ? '、' : ', '), jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })
                     : t('design.guidanceRoadmapTitle', { jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })}
                 </h1>
                 <Badge

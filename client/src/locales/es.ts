@@ -38,6 +38,8 @@ export default {
     guidanceUrgencyLow: "Prioridad baja",
     guidanceUrgencyGeneral: "Prioridad",
 
+    guidanceHelpTitle: "Ayuda y fuentes confiables",
+    guidanceHelpDescription: "Aquí puede encontrar ayuda legal local y consultar cómo OpenDefender prepara y verifica esta orientación.",
     guidanceRoadmapTitle: "Hoja de ruta del caso: {{jurisdiction}}",
     ...readerCopy.es,
     guidanceChargeTitle: "Orientación: {{name}} en {{jurisdiction}}",

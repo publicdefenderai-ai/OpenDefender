@@ -1459,6 +1459,13 @@ summary:focus-visible,
   .guidance-print-plan footer {
     margin-bottom: 1rem;
   }
+  /* Prevent screen spacing after the last printed block from spilling onto a blank page. */
+  :is(body, #root, main, div):has(.guidance-print-plan) {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+    min-height: 0 !important;
+  }
+  .guidance-print-plan footer { margin-bottom: 0; }
   .guidance-print-plan h1 {
     font-size: 20pt;
     font-weight: 700;

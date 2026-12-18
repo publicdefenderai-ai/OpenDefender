@@ -94489,7 +94489,7 @@ export function publicCharge(charge: CriminalCharge): CriminalCharge {
       if (repeat && /^(Contact a criminal defense attorney|Retain a federal criminal defense attorney)/i.test(action))
         return 'A defense lawyer can check which prior convictions count and how they affect the possible sentence.';
       if (!/hearing/i.test(action) || !/\b\d{1,4}[ -]*(?:days?|hours?|weeks?)\b/i.test(action)) return action;
-      const agency = action.match(/\b(?:DMV|MVD|MVA|DPS|BMV|ALS|DOL)\b/i)?.[0];
+      const agency = action.match(/\b(?:DMV|MVD|MVA|DPS|BMV|ALS|DOL|DOT|ALR|ADLRO)\b/i)?.[0];
       const kind = agency ?? (/license|administrative/i.test(action) ? 'administrative' : '');
       return 'The deadline to request a ' + (kind ? kind + ' ' : '') +
         'hearing can be short. The notice or issuing agency may give the deadline.';

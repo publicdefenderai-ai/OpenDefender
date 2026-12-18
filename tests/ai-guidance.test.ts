@@ -772,6 +772,7 @@ describe('Selected locations, stages and audit charges', () => {
   it.each([
     ['yes', 'es', '10 días', '10 días', 'Referencias legales'],
     ['no', 'zh', '20天', '30天', '法律引用'],
+    ['notArrested', 'en', '20 days', '30 days', 'Statute Citations'],
     ['bail', 'en', '20 days', '30 days', 'Statute Citations'],
     ['recognizance', 'en', '20 days', '30 days', 'Statute Citations'],
   ])('uses chat custody %s for both rules and model output', async (custodyStatus, language, preliminary, filing, area) => {
@@ -798,7 +799,7 @@ describe('Selected locations, stages and audit charges', () => {
     const rulesPlan=generateEnhancedGuidance(answers);
     for(const result of [rulesPlan,await generateClaudeGuidance(answers,'later-'+caseStage)]){
       expect(result.timeline?.map(item=>item.stage.toLowerCase())).toEqual([caseStage]);
-      expect(result.deadlines.map(d=>d.event)).toEqual(result === rulesPlan ? [] : ['Court date']);
+      expect(result.deadlines.map(d=>d.event)).toEqual([]);
       expect(result.uncertainties?.some(item=>item.area==='Statute Citations')).toBe(true);
     }
   });
@@ -830,6 +831,13 @@ describe('Selected locations, stages and audit charges', () => {
     expect(result.deadlines.map(d=>d.event)).toEqual(events);
     expect(result.uncertainties).toContainEqual({area:'Other',note:'Open question'});
     expect(result.resources.some(r=>r.website?.includes('211arizona'))).toBe(false);
+  });
+  it('checks earlier stages across fields and preserves localized reporting duties',async()=>{
+    const rows=[['Hearing','Before trial','General'],['Review','See papers','Initial appearance'],['Check-in','See order','Servicios Previos al Juicio'],['审前服务','见通知','审前']];
+    mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
+      deadlines:rows.map(([event,timeframe,description])=>({event,timeframe,description,priority:'normal'}))}));
+    const result=await generateClaudeGuidance({...az,caseStage:'sentencing'},'other-fields');
+    expect(result.deadlines.map(d=>d.event)).toEqual(['Check-in','审前服务']);
   });
   it('keeps independent and post-trial deadlines at a later stage', async () => {
     const events = ['Probation reporting', 'Motion for new trial', 'Notice of appeal'];
@@ -897,12 +905,17 @@ describe('the model cannot choose a California filing grade', () => {
 describe('provider fact boundary corpus',()=>{
   const scoped=(text:string,id='ny-assault-in-the-second-degree',jurisdiction='NY')=>
     scopeGuidanceToSelectedCharges({warnings:[text]},{...BASE_CASE,jurisdiction,charges:[id]}).warnings;
-  it.each(['En un plazo de 10 días','dentro de los 10 días','10 days later','30-day appeal window',
+  it.each(['multa de quinientos dólares','cien dólares','un plazo de diez días para apelar','2 weeks out','En un plazo de 10 días','dentro de los 10 días','10 days later','30-day appeal window',
     'allow 10 days for an appeal','Mil quinientos dólares','medio año de cárcel',
     'First-degree assault','Agresión de primer grado','一级袭击罪'])('withholds %s',text=>{
     expect(scoped(text)).toEqual([]);
   });
-  it.each(['If you have 2 years of steady employment, court records may help.',
+  it('keeps the full compound title only for the matching degree',()=>{
+    expect(scoped('First-degree grand theft','fl-grand-theft-in-the-first-degree','FL')).toEqual(['First-degree grand theft']);
+    expect(scoped('Second-degree grand theft','fl-grand-theft-in-the-first-degree','FL')).toEqual([]);
+  });
+  it.each(['Beneficios de Sección 8 de vivienda','Section 8 vouchers','Section 504 plans','A protective order may last up to 3 years.','Children under 18 years old may be housed separately from an adult jail.',
+    'If you have 2 years of steady employment, court records may help.',
     'Si tiene 5 años de empleo, el tribunal puede pedir registros.', '两年前被捕过',
     'Section 8 benefits','2nd-degree assault','Agresión de segundo grado','二级袭击罪'])('preserves %s',text=>{
     expect(scoped(text)).toEqual([text]);

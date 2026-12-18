@@ -12,7 +12,7 @@ export function arizonaText(language?: string) {
 export function arizonaCustody(value?: string | null) {
   switch (value) {
     case 'detained': case 'yes': return 'detained';
-    case 'no': return 'not in custody';
+    case 'notArrested': case 'no': case 'notInCustody': return 'not in custody';
     case 'released': case 'ownRecognizance': case 'recognizance':
     case 'bail': case 'out_on_bail': case 'on_bail': case 'released_on_bail': case 'or_release':
       return 'released';
