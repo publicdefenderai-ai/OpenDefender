@@ -480,3 +480,27 @@ describe('case-plan consolidation', () => {
     }
   });
 });
+
+it('renders precisely the three alternatives for petty theft in each print language', () => {
+  const plan = completeGuidance();
+  plan.caseData.charges = 'ca-petty-theft';
+  plan.chargeClassifications = [{id:'ca-petty-theft', name:'Stale', code:'old', classification:'felony'}];
+  for (const [language, expected] of [
+    ['en','Misdemeanor / Infraction / Felony'],
+    ['es','Delito Menor / Infracción / Delito Grave'],
+    ['zh','轻罪 / 违章 / 重罪'],
+  ]) {
+    const html = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance:plan, language }));
+    expect(html.match(/<\/strong> · ([^,<]+)(?=, |<\/li>)/u)?.[1]).toBe(expected);
+  }
+});
+
+it('keeps a complete ID-less citation in print without inferring a grade or overriding NY holds', () => {
+  const plan = completeGuidance();
+  const citation = 'Cal. Penal Code § 242';
+  plan.chargeClassifications = [{name:'Saved selection', code:citation, verifiedCitation:citation, classification:'felony'}];
+  const render = () => renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance:plan }));
+  expect(render()).toContain(citation);
+  plan.caseData.jurisdiction = 'NY';
+  expect(render()).not.toContain(citation);
+});

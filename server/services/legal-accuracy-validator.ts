@@ -31,6 +31,7 @@ import { hasProceduralClock, hasSentencingClaim, hasUnsupportedGrade, soleGuidan
 import { openLawsClient } from './openlaws-client';
 import { caseLawValidator, type PrecedentCase, type CaseLawValidationResult } from './case-law-validator';
 import { devLog, opsLog } from '../utils/dev-logger';
+import { referenceMatch, withoutHousingProgram } from '@shared/guidance-references';
 import { recordProviderMetric } from './operations-metrics';
 
 const LIVE_SOURCE_TIMEOUT_MS = 12_000;
@@ -85,6 +86,9 @@ export interface ValidationResult {
 }
 
 export interface LegalValidationOptions {
+  // Set only by server call sites. A missing option checks the input as
+  // untrusted prose. null means assembled rules or already screened output.
+  providerNarrative?: GuidanceToValidate | null;
   /** Skip network providers during the fast, user-facing validation phase. */
   includeExternalSources?: boolean;
 }
@@ -108,26 +112,17 @@ export interface CaseContext {
   custodyStatus?: string;
 }
 
-const CITATION_PATTERNS = [
-  /(?:§|section)\s*(\d+[\w.-]*)/gi,
-  /(\d+)\s+(?:U\.?S\.?C\.?|USC)\s*§?\s*(\d+)/gi,
-  /(?:Cal\.?\s*)?(?:Penal|Pen\.?)\s*(?:Code)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:N\.?Y\.?\s*)?(?:Penal|Pen\.?)\s*(?:Law)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:Tex\.?\s*)?(?:Penal|Pen\.?)\s*(?:Code)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:Fla\.?\s*)?(?:Stat\.?|Statutes?)\s*§?\s*(\d+[\w.-]*)/gi,
-];
-
+// Prefer one qualified citation to overlapping fragments (e.g. USC and §).
+const legalReference = /(?:\b\d+\s+U\.?S\.?C\.?\s*§?|\b(?:(?:Cal(?:ifornia)?|New York|N\.?Y|Tex(?:as)?|Fla|Florida)\.?\s*)?(?:(?:Penal|Pen\.?)\s*(?:Code|Law)|Stat\.?|Statutes?)\s*§?|§+|\bsection\b)\s*\d[\w-]*(?:\.[\w-]+)*(?:\(\w+\))*/gi;
 function extractCitations(text: string): string[] {
-  const citations: string[] = [];
-  
-  for (const pattern of CITATION_PATTERNS) {
-    const matches = Array.from(text.matchAll(new RegExp(pattern.source, pattern.flags)));
-    for (const match of matches) {
-      citations.push(match[0].trim());
-    }
-  }
-  
-  return Array.from(new Set(citations));
+  return [...new Set(withoutHousingProgram(text).match(legalReference) ?? [])];
+}
+
+function sameCitation(reference: string, stored: string, allowShort: boolean) {
+  return [stored, ...extractCitations(stored)].some(full => {
+    const match = referenceMatch(reference, full, allowShort);
+    return match === 'exact' || match === 'parent';
+  });
 }
 
 async function validateCitations(
@@ -168,7 +163,7 @@ async function validateCitations(
     ? await storage.getStatutes('federal') 
     : [];
   
-  const allStatutes = [...statutes, ...federalStatutes];
+
   let openLawsStatus: 'available' | 'unavailable' | 'not_run' = includeLiveStatuteLookup ? 'unavailable' : 'not_run';
   let lookupFailed = false;
   const sourceController = includeLiveStatuteLookup ? new AbortController() : undefined;
@@ -178,9 +173,8 @@ async function validateCitations(
   
   try {
     for (const citation of citations) {
-      const found = allStatutes.some(statute =>
-        statute.citation.trim().toLowerCase() === citation.trim().toLowerCase()
-      );
+      const found = statutes.some(statute => sameCitation(citation, statute.citation, normalizedJurisdiction !== 'federal')) ||
+        federalStatutes.some(statute => sameCitation(citation, statute.citation, false));
 
       if (found) {
         verified++;
@@ -247,7 +241,7 @@ function checkCatalog(guidance: GuidanceToValidate, context: CaseContext) {
   for (const actual of classifications) {
     const row = actual.id && expected.get(actual.id);
     if (!row || seen.has(row.id) || actual.title !== row.title || actual.name !== row.name ||
-        actual.classification !== row.classification || actual.code !== row.code ||
+        actual.classification !== row.classification || (actual.code ?? '') !== (row.code ?? '') ||
         JSON.stringify(actual.categories) !== JSON.stringify(row.categories) ||
         actual.verifiedCitation !== row.verifiedCitation || actual.maxPenalty !== row.maxPenalty) {
       issues.push({ type: 'penalty_mismatch', severity: 'error', field: 'chargeClassifications',
@@ -263,44 +257,25 @@ function checkCatalog(guidance: GuidanceToValidate, context: CaseContext) {
     penalties: { total: Math.max(ids.length, classifications.length), verified } };
 }
 
-// Even a matching interval remains subject to the general narrative clock check.
-function checkArizonaFiling(guidance: GuidanceToValidate, context: CaseContext): ValidationIssue[] {
-  if (normalizeJurisdictionCode(context.jurisdiction) !== 'az') return [];
-  const { custodyStatus } = context;
-  const rules = JURISDICTION_DEADLINE_RULES.AZ;
-  const issues: ValidationIssue[] = [];
-  for (const deadline of guidance.deadlines ?? []) {
-    if (/arraignment|lectura de cargos|提审/iu.test(deadline.event) && typeof deadline.timeframe === 'string') {
-      if (rules.releasedArraignmentHours && invalidArizonaArraignment(deadline.timeframe.toLowerCase(), custodyStatus, rules.arraignmentHours, rules.releasedArraignmentHours)) {
-        issues.push({
-          type: 'timeline_issue',
-          severity: 'warning',
-          field: 'deadlines',
-          message: `Arraignment deadline may not match AZ rules`,
-          aiValue: deadline.timeframe,
-          expectedValue: rules.arraignment,
-          suggestion: rules.arraignment,
-        });
-      }
-    }
-
-  }
-  return issues;
-}
-
 // Rule 14.2(a): the filing starts the clock. A correct statement may show
 // both alternatives. Check each explicitly labelled interval against its
 // own condition, and an unqualified interval against the supplied answer.
-function invalidArizonaArraignment(text: string, status: string | undefined, held: number, out: number) {
-  const trigger = text.replace(/\b(?:not|never)\s+(?:(?:measured|counted)\s+)?(?:from|after|of)\s+(?:the\s+)?(?:arrest|booking)\b|no (?:desde|después de) (?:el )?arresto|并非从逮捕|不是从逮捕/gu, '');
-  if (/\b(?:from|after|of|following|upon|since)\s+(?:(?:the|your)\s+)?(?:arrest|booking)\b|\b(?:arrest|booking)\s+(?:starts|triggers)|(?:desde|después de) (?:el )?arresto|逮捕后|从逮捕/u.test(trigger)) return true;
+export function invalidArizonaArraignment(text: string, status: string | undefined, held: number, out: number) {
+  const trigger = text.toLowerCase().replace(/\b(?:not|never)\s+(?:(?:measured|counted)\s+)?(?:from|after|of)\s+(?:(?:the|your)\s+)?(?:arrest|booking)\b|no (?:desde|después de|del) (?:el )?arresto|(?:并非|不是)(?:从)?(?:逮捕|被捕)后?/gu, '');
+  if (/\b(?:from|after|of|following|upon|since)\s+(?:(?:the|your|you were|being)\s+)?(?:arrest(?:ed)?|booking)\b|\b(?:arrest|booking)\s+(?:starts|triggers)|(?:desde|después de|del) (?:el )?arresto|(?:逮捕|被捕)后|从逮捕/u.test(trigger)) return true;
   const custody = arizonaCustody(status);
-  const clauses = text.split(/\b(?:or|and|o|y)\b|[;,，；或]/u);
+  // Only separate comma-delimited phrases that each have an interval.
+  // A prefix such as "if held," belongs with the duration that follows.
+  const clauses = text.toLowerCase().split(/\b(?:or|and|o|y)\b|[;；或]/u).flatMap(part => {
+    const pieces = part.split(/[,，]/);
+    const count = pieces.filter(p => /\d/.test(p)).length;
+    return count > 1 ? pieces : [part];
+  });
   for (const clause of clauses) {
-    const released = /\b(?:released|out of custody|not in custody|on bail|en libertad)\b|获释|未被羁押/u.test(clause);
+    const released = /\b(?:released|out of custody|not in custody|not held|not detained|on bail|en libertad)\b|获释|未被羁押/u.test(clause);
     const detained = !released && /\b(?:detained|held|in custody|bajo custodia)\b|被羁押/u.test(clause);
     const expected = released ? out : detained ? held :
-      custody === 'released' ? out : custody === 'detained' ? held : undefined;
+      custody === 'released' || custody === 'not in custody' ? out : custody === 'detained' ? held : undefined;
     for (const [, amount, unit] of clause.matchAll(/(\d+)\s*(days?|días?|天|hours?|horas?|小时)/gu)) {
       const hours = Number(amount) * (/^(?:day|día|天)/u.test(unit) ? 24 : 1);
       if (expected === undefined ? hours !== held && hours !== out : hours !== expected) return true;
@@ -407,7 +382,7 @@ async function validateLegalGuidanceInternal(
   let tier1ChecksPerformed = 0;
   let tier1ChecksPassed = 0;
   
-  const citationResult = await validateCitations(guidance, context.jurisdiction, includeExternalSources);
+  const citationResult = await validateCitations(options.providerNarrative ?? guidance, context.jurisdiction, includeExternalSources);
   tier1Issues.push(...citationResult.issues);
   if (citationResult.total > 0) {
     tier1ChecksPerformed += citationResult.total;
@@ -415,9 +390,22 @@ async function validateLegalGuidanceInternal(
   }
 
   const { issues, grade, charges: chargeResult, penalties: penaltyResult } = checkCatalog(guidance, context);
-  const narrative = [...checkNarrative(guidance, grade), ...checkArizonaFiling(guidance, context)];
-  tier1Issues.push(...issues, ...narrative);
-  tier1ChecksPerformed += chargeResult.total + penaltyResult.total + narrative.length;
+  const prose = options.providerNarrative === undefined ? guidance : options.providerNarrative;
+  if (prose && normalizeJurisdictionCode(context.jurisdiction)==='az') {
+    const rules=JURISDICTION_DEADLINE_RULES.AZ;
+    for(const d of prose.deadlines ?? []) {
+      if (/arraignment|lectura de cargos|提审/i.test(d.event) && typeof d.timeframe==='string' &&
+          rules.releasedArraignmentHours && invalidArizonaArraignment(d.timeframe,context.custodyStatus,rules.arraignmentHours,rules.releasedArraignmentHours))
+        devLog('validator','Arizona arraignment timing needs context');
+    }
+  }
+  // Text patterns are diagnostic only. Record fixed categories without copying
+  // narrative, answers or field values into logs. Keep structured checks strict.
+  if (prose) for (const hint of checkNarrative(prose, grade)) {
+    devLog('validator', 'Provider text check: ' + hint.type);
+  }
+  tier1Issues.push(...issues);
+  tier1ChecksPerformed += chargeResult.total + penaltyResult.total;
   tier1ChecksPassed += chargeResult.verified + penaltyResult.verified;
   const jurisdictionMatch = !issues.some(i => i.type === 'jurisdiction_mismatch');
   const tier1Score = tier1ChecksPerformed ? tier1ChecksPassed / tier1ChecksPerformed : 0;

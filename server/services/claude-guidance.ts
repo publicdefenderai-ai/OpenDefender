@@ -2,6 +2,7 @@ import { hasProceduralClock, hasSentencingClaim, hasUnsupportedGrade, soleGuidan
 import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
 import { citationReminder } from './guidance-citation-reminder';
 import { arizonaCustody, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
+import { withoutHousingProgram } from '@shared/guidance-references';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Claude AI-Powered Legal Guidance Service
@@ -221,6 +222,34 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   ].join('\n');
 }
 
+// Only reorder a simple, selected offense title. A degree belonging to
+// another offense (including an aggravated variant) is not interchangeable.
+function degreeAliases(title: string): string[] {
+  const normalized = title.toLowerCase().replace(/[:-]/g, ' ').replace(/\s+/g,' ').trim();
+  const match = normalized.match(/^(assault|murder|theft|robbery|burglary) (?:in the )?(\w+) degree$/);
+  const reversed = normalized.match(/^(\w+) degree (assault|murder|theft|robbery|burglary)$/);
+  const noun = match?.[1] ?? reversed?.[2];
+  const number = match?.[2] ?? reversed?.[1];
+  if (!noun || !number) return [];
+  const index = ['first','second','third','fourth','fifth'].indexOf(number);
+  if (index < 0) return [];
+  const short = ['1st','2nd','3rd','4th','5th'][index];
+  const aliases = [number, short].flatMap(n=>[n + '-degree ' + noun, n + ' degree ' + noun,
+    noun + ' in the ' + n + ' degree', noun + ' ' + n + ' degree']);
+  const translations: Record<string,[string[],string[]]> = {
+    assault:[['agresión','asalto'],['袭击','攻击','伤害']],
+    murder:[['asesinato','homicidio'],['谋杀','杀人']],
+    robbery:[['robo'],['抢劫']],
+    burglary:[['allanamiento de morada','robo con allanamiento'],['入室盗窃','入室行窃']],
+    theft:[['hurto'],['盗窃']],
+  };
+  const [es,zh]=translations[noun];
+  for(const term of es) for(const link of [' en ', ' de ', ' '])
+    aliases.push(term+link+['primer','segundo','tercer','cuarto','quinto'][index]+' grado');
+  for(const term of zh) aliases.push('一二三四五'[index]+'级'+term);
+  return aliases;
+}
+
 /**
  * Last-mile guard for AI output. The prompt is the primary scope control, but
  * generated text is also filtered before it reaches dashboard, print, or PDF
@@ -232,20 +261,25 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const selected = selectedCharges(caseDetails);
   // The structured card already carries the confirmed title. Strip unselected
   // degree and class assertions, including in states with a reviewed catalog.
-  const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh])
+  const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh, ...degreeAliases(c.name)])
     .filter((label): label is string => !!label)
+    .sort((a,b)=>b.length-a.length)
     .map(label => new RegExp(escapeRegExp(label), 'gi'));
   const confirmedGrade = soleGuidanceGrade(selected);
   const unknownGrade = (text: string) => {
     const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
-    return hasUnsupportedGrade(text, confirmedGrade) || hasUnsupportedDegree('', remainder) ||
+    return hasUnsupportedGrade(remainder, confirmedGrade) || hasUnsupportedDegree('', remainder) ||
       /\bclass [a-z0-9](?:-[iv]+)? (?:felony|misdemeanor)\b|delito (?:grave|menor) de clase [a-z0-9]|[一二三四五六七八九0-9A-Z]级(?:重罪|轻罪)/i.test(remainder);
   };
   const citations = selected.map(getVerifiedCitation).filter((value): value is string => !!value);
   // Match complete numeric references. A prefix such as § 123 is not § 123.4.
-  const references = new Set(citations.flatMap(citation => citation.match(/[0-9][\w.-]*(?:\(\w+\))*/g) ?? []));
+  const references = new Set(citations.flatMap(citation =>
+    (citation.match(/[0-9][\w.-]*(?:\(\w+\))*/g) ?? []).flatMap(token => {
+      const parts = token.split('(');
+      return parts.map((_,i) => parts.slice(0,i+1).join('('));
+    })));
   const unsupportedSection = (text: string) => Array.from(
-    text.matchAll(/(?:§+|\bsection|\bsección)\s*([0-9][\w.-]*(?:\(\w+\))*)/gi)
+    withoutHousingProgram(text).matchAll(/(?:§+|\bsection|\bsección)\s*([0-9][\w.-]*(?:\(\w+\))*)/gi)
   ).some(match => !references.has(match[1].replace(/\.$/, '')));
 
   const allowsDistribution = ids.some(id => /distribution/.test(id));
@@ -267,11 +301,16 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const schoolZonePattern = /\bschool[-\s]?(?:zone|grounds?)\b|\bnear\s+(?:a\s+)?school\b|\bproximity\s+to\s+(?:a\s+)?school\b/i;
   // Neither intake path establishes that a recording or police encounter exists.
   const recording = /\bbody[ -]?(?:worn[ -]?)?(?:cam(?:era)?s?|footage)\b|cámaras? (?:corporales?|de uniforme|corporal)|执法记录仪|随身摄像/i;
-  const blocked: RegExp[] = [recording];
+  const recordingClaim = (sentence: string) => recording.test(sentence) && !/[?？]\s*$/u.test(sentence);
+  const blocked: RegExp[] = [];
+  const weapon = selected.some(row => /\b(?:firearms?|guns?|weapons?)\b/i.test(row.id+' '+row.name));
+  const voting = /\b(?:vote|votes|voting|voters?|votar|voto|votación)\b|投票权|选举权/iu;
+  const firearms = /\b(?:guns?|firearms?|armas de fuego)\b|枪支|持枪/iu;
   if (az) {
-    // No conviction history, restoration order or firearm restriction can
-    // be established from the intake. Withhold stand-alone provider claims.
-    blocked.push(/\bvot(?:e|es|ing|er)\b|\b(?:gun|firearm)s? (?:ban|rights?|prohibition)|\bvot(?:ar|o|ación)\b|derecho (?:a|de) (?:portar|poseer) armas|投票权|选举权|持枪权/iu);
+    // Intake cannot establish an automatic rights loss. Preserve conditional
+    // information and questions for an actual weapons selection.
+    blocked.push(/\b(?:cannot|can't|ineligible to|no longer (?:can|eligible to)) vote\b|\b(?:lose|lost) (?:your |the )?(?:right to vote|voting rights)\b|no (?:puede|podrá) votar|丧失投票权/iu);
+    blocked.push(/(?:permanent|automatic|lifetime|automatically|will lose).{0,48}(?:gun|firearm)|(?:gun|firearm).{0,48}(?:for life|permanently|automatically)|prohibición permanente de armas|终身禁止持枪/iu);
     // No validated county is collected. Suppress local referrals and add a
     // statewide directory after filtering on both SDK paths.
     blocked.push(/\bMaricopa\b|马里科帕|馬里科帕/i);
@@ -279,7 +318,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
       blocked.push(/(?:first|second|third|[123](?:st|nd|rd))[ -]degree (?:aggravated )?assault|assault (?:in the )?(?:first|second|third) degree|(?:agresión|asalto) (?:en |de )?(?:primer|segundo|tercer) grado|[一二三]级(?:袭击|攻击|伤害)/i,
         /\bclass [1-6] felony|delito grave de clase [1-6]|[一二三四五六1-6]级重罪/i);
     }
-    blocked.push(/(?:\b(?:\d+|twenty|veinte)[ -]*(?:years?|months?|años?|meses)\b|(?:\d+|二十)年).{0,50}(?:prison|incarcerat|imprison|jail|prisión|cárcel|监禁|徒刑)|(?:maxim(?:um|o)|máximo|faces?|carr(?:ies|y)|up to|prison|sentence|prisión|最高|面临).{0,60}(?:\d+|twenty|veinte|二十)[ -]*(?:years?|months?|años?|meses|年)/i,
+    blocked.push(/(?:\b(?:\d{1,12}|twenty|veinte)[ -]*(?:years?|months?|años?|meses)\b|(?:\d{1,12}|二十)年).{0,50}(?:prison|incarcerat|imprison|jail|prisión|cárcel|监禁|徒刑)|(?:maxim(?:um|o)|máximo|faces?|carr(?:ies|y)|up to|prison|sentence|prisión|最高|面临).{0,60}(?:\d+|twenty|veinte|二十)[ -]*(?:years?|months?|años?|meses|年)/i,
       /(?:SNAP|food stamps|cupones de alimentos|食品券).{0,140}(?:ban|ineligib|disqualif|restrict|prohibit|supervision|probation|parole|supervisión|缓刑|假释|资格)|(?:probation|supervision|parole|supervisión|缓刑|假释).{0,140}(?:SNAP|food stamps|食品券)/i,
       /(?:arraignment|lectura de cargos|提审).{0,60}24\s*(?:hours?|horas?|小时)|24\s*(?:hours?|horas?|小时).{0,60}(?:arraignment|lectura de cargos|提审)/i);
   }
@@ -332,6 +371,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
 
   const scopeText = (value: string): string => value
     .split(/(?<=[.!?])\s+|(?<=[。！？])/)
+    .filter(sentence => !recordingClaim(sentence))
     .filter(sentence => !hasSentencingClaim(sentence.replace(/[*_]/g, '')))
     .filter(sentence => !hasProceduralClock(sentence.replace(/[*_]/g, '')) &&
       !unknownGrade(sentence) && !unsupportedSection(sentence))
@@ -358,14 +398,16 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   // deadline or instructions left after the first sentence is removed.
   if (Array.isArray(data?.criticalAlerts)) {
     scoped.criticalAlerts = data.criticalAlerts
-      .filter((item: unknown) => typeof item === 'string' && !recording.test(item))
-      .map(visit).filter(Boolean);
+      .map(coerceToString)
+      .filter((value: string) => !value.split(/(?<=[.!?])\s+|(?<=[。！？])/).some(recordingClaim))
+      .map(scopeText).filter(Boolean);
   }
   if (az && Array.isArray(data?.collateralConsequences)) {
-    // Drop the associated timing and advice too, even if only the category
-    // names the issue. Keep the other case-specific consequences.
     scoped.collateralConsequences = data.collateralConsequences
-      .filter((item: unknown) => !/vot(?:e|ing|er|o|ar|ación)|firearm|gun rights|armas de fuego|投票|选举|枪支|持枪/iu.test(JSON.stringify(item)))
+      .filter((row: any) => {
+        const category = typeof row?.category === 'string' ? row.category : '';
+        return !voting.test(category) && (weapon || !firearms.test(category));
+      })
       .map(visit);
   }
   // Reject the whole referral when a field identifies an unsupported county.
@@ -396,7 +438,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
     // Remove fragments of a rejected assertion (e.g. county-specific contact
     // details left behind after removing an unsupported local provider).
     for (const [field, required] of Object.entries({
-      resources: ['type', 'description'], uncertainties: ['area', 'note'],
+      resources: ['type', 'description'], uncertainties: ['note'],
       immediateActions: ['action'], timeline: ['stage'], deadlines: ['event', 'timeframe'],
       mockQA: ['question', 'suggestedResponse', 'explanation'],
     })) {
@@ -412,12 +454,31 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
 }
 
 function isEarlierArizonaDeadline(deadline: ClaudeGuidance['deadlines'][number]) {
-  const text = [deadline.event, deadline.timeframe, deadline.description].join(' ')
+  const text = deadline.event
     .replace(/[-\u2010-\u2015]/g, ' ');
+  if (/pre\s*trial services|probation|restitution|revocation|revoke|restitución|libertad condicional|缓刑|赔偿/i.test(text)) return false;
   if (/arraign|initial appearance|preliminary hearing|disclosure|discovery|pre\s*trial|grand jury|indictment|\bpleas?\b|before trial|lectura de cargos|comparecencia inicial|audiencia preliminar|divulgación|intercambio de pruebas|antes del juicio|previ[ao] al juicio|gran jurado|acusación formal|declaración de culpabilidad|提审|首次出庭|预审|证据披露|审前|大陪审团|起诉书|认罪/i.test(text)) return true;
   const motion = /\bmotions?\b|moci[oó]n(?:es)?|动议/i;
   const laterMotion = /post\s*trial|new trial|sentenc|appeal|reconsider|nuevo juicio|apelación|重新审判|重审|量刑|上诉/i;
   return motion.test(text) && !laterMotion.test(text);
+}
+
+// Only grade provider rows that survive into the plan. Rows inserted by the
+// server have different identities, even when their event names are identical.
+function assemblePlan(data: ClaudeGuidance, answers: CaseDetails) {
+  const provider = {...data};
+  applySourceFacts(data, answers);
+  const kept = <T>(before: T[], after: T[]) => {
+    const live = new Set(after);
+    return before.filter(row => live.has(row));
+  };
+  return {
+    ...provider,
+    deadlines: kept(provider.deadlines, data.deadlines),
+    timeline: kept(provider.timeline, data.timeline),
+    resources: kept(provider.resources, data.resources),
+    uncertainties: provider.uncertainties?.filter(u=>data.uncertainties?.some(r=>r.note===u.note)),
+  };
 }
 
 // Apply the same source boundary before local validation on both SDK paths.
@@ -425,11 +486,15 @@ function applySourceFacts(data: ClaudeGuidance, answers: CaseDetails) {
   data.chargeClassifications = classifyChargesForGuidance(selectedCharges(answers).map(c => c.id));
   const reminder = citationReminder(answers.language);
   const citationAreas = ['en','es','zh'].map(lang => citationReminder(lang).area.toLowerCase());
-  data.uncertainties = [...(Array.isArray(data.uncertainties) ? data.uncertainties : []).filter(u =>
-    typeof u?.area === 'string' && !citationAreas.includes(u.area.trim().toLowerCase()) && u.note !== reminder.note), reminder];
+  const other = answers.language?.startsWith('zh') ? '其他' : answers.language?.startsWith('es') ? 'Otros' : 'Other';
+  const notes = (Array.isArray(data.uncertainties) ? data.uncertainties : [])
+    .filter(u => typeof u?.note === 'string' && u.note.trim() && u.note !== reminder.note)
+    .map(u => ({...u, area: typeof u.area === 'string' && u.area.trim() ? u.area : other}))
+    .filter(u => !citationAreas.includes(u.area.trim().toLowerCase()));
+  data.uncertainties = [...notes, reminder];
   if (normalizeJurisdictionCode(answers.jurisdiction) === 'az') {
     const directory = arizonaDefenseDirectory(answers.language);
-    data.resources = [directory, ...data.resources.filter(r => r.website !== directory.website)];
+    data.resources = [...(answers.hasAttorney === true ? [] : [directory]), ...data.resources.filter(r => r.website !== directory.website)];
   }
   const later = laterArizonaStage(answers);
   if (later) {
@@ -487,6 +552,7 @@ function startOptionalSourceEnrichment(
   // Synthetic release checks must not contact live enrichment providers.
   void validateLegalGuidance(guidance, context, {
     includeExternalSources: process.env.RELEASE_CHECK !== "true",
+    providerNarrative: null, // assembled plan, already checked at generation
   })
     .then(async (validationResult) => {
       if (!current()) return;
@@ -1002,7 +1068,7 @@ function extractJSON(responseText: string): string {
 // display keys, then fall back to JSON stringification so nothing crashes the
 // renderer. Mirrors the client-side guard in renderWithLinks (guidance-dashboard).
 const CLAUDE_STRING_FALLBACK_KEYS = [
-  'action', 'step', 'text', 'description', 'consequence', 'warning',
+  'action', 'step', 'text', 'description', 'consequence', 'warning', 'message', 'alert',
   'right', 'evidence', 'preparation', 'event', 'stage', 'timeframe',
 ];
 function coerceToString(raw: unknown): string {
@@ -1294,7 +1360,7 @@ export async function generateClaudeGuidance(
 
     // Validate response structure
     validateClaudeResponse(parsedData);
-    applySourceFacts(parsedData, processedDetails);
+    const providerNarrative = assemblePlan(parsedData, processedDetails);
 
     // Calculate costs (Sonnet 4.6 pricing: $3/MTok input, $15/MTok output)
     // With prompt caching: cache writes = $3.75/MTok (+25%), cache reads = $0.30/MTok (-90%)
@@ -1346,7 +1412,7 @@ export async function generateClaudeGuidance(
         charges: processedDetails.charges,
         caseStage: processedDetails.caseStage,
         custodyStatus: processedDetails.custodyStatus,
-      }, { includeExternalSources: false });
+      }, { includeExternalSources: false, providerNarrative });
       setGuidanceValidation(guidance, validationResult);
       opsLog('guidance', `Core validation completed in ${Date.now() - validationStart}ms`);
     } catch (validationError) {
@@ -1520,7 +1586,7 @@ export async function streamClaudeGuidance(
     parsedData = scopeGuidanceToSelectedCharges(parsedData, processedDetails);
 
     validateClaudeResponse(parsedData);
-    applySourceFacts(parsedData, processedDetails);
+    const providerNarrative = assemblePlan(parsedData, processedDetails);
 
     // Cost tracking
     const regularInputCost = (finalMessage.usage.input_tokens / 1_000_000) * 3.0;
@@ -1568,7 +1634,7 @@ export async function streamClaudeGuidance(
         charges: processedDetails.charges,
         caseStage: processedDetails.caseStage,
         custodyStatus: processedDetails.custodyStatus,
-      }, { includeExternalSources: false });
+      }, { includeExternalSources: false, providerNarrative });
       setGuidanceValidation(guidance, validationResult);
       opsLog('guidance', `Stream core validation completed in ${Date.now() - validationStart}ms`);
     } catch (validationError) {

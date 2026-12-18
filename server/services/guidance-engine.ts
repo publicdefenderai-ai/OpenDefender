@@ -1,5 +1,5 @@
 import { citationReminder } from './guidance-citation-reminder';
-import { arizonaText, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
+import { arizonaCustody, arizonaText, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Enhanced Legal Guidance Generation Engine
@@ -468,6 +468,11 @@ const stageGuidance = {
 };
 
 export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
+  if (normalizeJurisdictionCode(caseData.jurisdiction) === 'az') {
+    const custody = arizonaCustody(caseData.custodyStatus);
+    if (custody !== 'unknown' && !['ownRecognizance','recognizance'].includes(caseData.custodyStatus))
+      caseData = {...caseData, custodyStatus: custody === 'not in custody' ? 'no' : custody};
+  }
   const { jurisdiction, charges, caseStage, custodyStatus, hasAttorney } = caseData;
   
   // Get jurisdiction-specific rules
@@ -494,6 +499,8 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
       // firearm exclusion in California petty theft. Use identity only.
       const charge = getChargeById(id);
       if (charge && !specificCharges.some(row => row.id === charge.id)) return 'default';
+      // The canonical title does not use the legacy domestic-violence keyword.
+      if (charge?.id === 'ca-pen-273-5-a') return 'domestic';
       return identifyChargeType(`${id} ${charge?.name ?? ''}`.toLowerCase());
     }))
   );
@@ -514,7 +521,10 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
     nextSteps: buildNextSteps(caseData, stageData),
     deadlines: later ? [] : schedule?.deadlines ?? (isUnknownStage(caseStage) ? [] : buildDeadlines(caseData)),
     rights: buildRightsForCharges(specificCharges, caseStage),
-    resources: az ? [arizonaDefenseDirectory(caseData.language)] : buildResources(jurisdiction, hasAttorney),
+    resources: az ? [
+      ...(hasAttorney === true ? [] : [arizonaDefenseDirectory(caseData.language)]),
+      ...buildResources(jurisdiction, true),
+    ] : buildResources(jurisdiction, hasAttorney),
     warnings: buildWarningsForCharges(caseData, specificCharges, fallbackChargeData),
     evidenceToGather: buildEvidenceForCharges(specificCharges, fallbackChargeData),
     courtPreparation: (stageData as any)?.courtPreparation || [],
@@ -1153,6 +1163,8 @@ function buildOverview(caseData: CaseData, specificCharges: any[]): string {
       situation = 'You have been arrested and are currently in custody.';
     } else if (custodyStatus === 'released' || custodyStatus === 'ownRecognizance') {
       situation = 'You have been arrested and released.';
+    } else if (custodyStatus === 'no' && normalizeJurisdictionCode(caseData.jurisdiction) === 'az') {
+      situation = arizonaText(caseData.language)('You reported being out of custody.', 'Indicó que no está bajo custodia.', '您表示目前未被羁押。');
     } else if (custodyStatus === 'notArrested') {
       situation = 'You have not been arrested; charges or a summons may have been issued.';
     } else {
@@ -1304,9 +1316,9 @@ export const CHARGE_CONSEQUENCE_MAP: Record<string, CollateralConsequenceItem[]>
   domestic: [
     {
       category: 'firearms',
-      consequence: 'A domestic violence misdemeanor conviction triggers a federal lifetime ban on firearm possession under the Lautenberg Amendment (18 U.S.C. § 922(g)(9)), even if no prison time is imposed.',
+      consequence: 'A qualifying misdemeanor conviction for domestic violence can restrict firearm possession under 18 U.S.C. § 922(g)(9). The offense and relationship matter.',
       timing: 'Upon conviction',
-      actionNote: 'This applies even to misdemeanor pleas. Discuss with your attorney before entering any plea.',
+      actionNote: 'Does the particular offense and relationship meet the federal definition?',
     },
   ],
   fraud: [

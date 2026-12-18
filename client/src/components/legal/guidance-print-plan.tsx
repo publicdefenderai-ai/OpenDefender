@@ -1,5 +1,5 @@
-import { getVerifiedCitation } from '@shared/criminal-charges';
-import { guidanceGradeText, guidanceChargeLabel, resolveGuidanceCharge } from '@shared/guidance-charge-resolution';
+import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
+import { guidanceExportCitation, guidanceGradeText, guidanceChargeLabel, resolveGuidanceCharge } from '@shared/guidance-charge-resolution';
 import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { guidancePdfLabels } from '../../locales/guidance-pdf';
 import { priorityLabel, topicLabel } from '../../locales/guidance-topics';
@@ -134,9 +134,10 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
       return guidance.chargeClassifications.length ? (
         <ul>
           {guidance.chargeClassifications.map((charge, index) => {
-            const current = resolveGuidanceCharge(charge, guidance.caseData.jurisdiction);
+            const ny = normalizeJurisdictionCode(guidance.caseData.jurisdiction) === 'ny' || Boolean(charge.id?.startsWith('ny-'));
+            const current = ny && !charge.id ? undefined : resolveGuidanceCharge(charge, guidance.caseData.jurisdiction);
             const label = guidanceChargeLabel(charge, current);
-            const citation = current && getVerifiedCitation(current);
+            const citation = guidanceExportCitation(charge, current, ny);
             return (
               <li key={index}>
                 <strong>{renderGuidanceRichText(label.name)}</strong>

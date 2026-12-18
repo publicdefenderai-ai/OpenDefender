@@ -2176,7 +2176,7 @@ export async function registerRoutes(
             charges: caseDataWithFlags.charges,
             caseStage: caseDataWithFlags.caseStage,
             custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
-          }, { includeExternalSources: false });
+          }, { includeExternalSources: false, providerNarrative: null });
         } catch {
           opsLog('guidance', 'Stream core validation failed before response');
         }
@@ -2293,7 +2293,7 @@ export async function registerRoutes(
           caseStage: caseDataWithFlags.caseStage,
           custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
         },
-        { includeExternalSources: false },
+        { includeExternalSources: false, providerNarrative: null },
       );
 
       const guidance = normalizeGuidance({
@@ -4143,7 +4143,7 @@ async function generateLegalGuidance(caseData: any, signal?: AbortSignal) {
       charges: caseData.charges,
       caseStage: caseData.caseStage,
       custodyStatus: caseData.custodyStatus ?? undefined,
-    }, { includeExternalSources: false });
+    }, { includeExternalSources: false, providerNarrative: null });
     
     validation = {
       confidenceScore: validationResult.confidenceScore,

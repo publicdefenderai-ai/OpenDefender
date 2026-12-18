@@ -383,6 +383,21 @@ describe('AI path and fallback path share a consistent required field set', () =
   });
 });
 
+describe('guidance claim boundaries', () => {
+  it.each([
+    ['en', ['Section 8 housing may be affected.', 'For help with fines call 211.', 'Under 18 years old, juvenile court may apply.', 'Bring 3 months of pay stubs to court.', 'A second-degree assault allegation may be disputed.'],
+      ['Section 8888 applies.', 'A third-degree assault allegation.', 'A fine of 500 applies.', 'Up to a year in jail.', 'File within 5 days.']],
+    ['es', ['La vivienda de la Sección 8 puede verse afectada.', 'Para ayuda con multas llame al 211.', 'Para menores de 18 años existe el tribunal juvenil.', 'Una agresión en segundo grado.'],
+      ['Agresión en tercer grado.', 'Hasta un año de prisión.', 'La audiencia es en 3 días.', 'Una multa de 500 dólares.']],
+    ['zh', ['第8节住房补贴可能受到影响。', '有关罚款，可以一起咨询。', '罚款问题请致电211。', '二级袭击指控。'],
+      ['三级袭击指控。', '半年监禁。', '罚金为500美元。', '必须在48小时内提审。']],
+  ] as const)('keeps supported %s guidance while excluding unverified legal claims', (language, keep, remove) => {
+    const out = scopeGuidanceToSelectedCharges({warnings:[...keep,...remove]},
+      {...BASE_CASE, jurisdiction:'NY', charges:['ny-assault-in-the-second-degree'], language} as any);
+    expect(out.warnings).toEqual(keep);
+  });
+});
+
 describe('AI selected-charge scope guard', () => {
   const nyPossessionCase = {
     jurisdiction: 'NY',
@@ -665,6 +680,10 @@ describe('Arizona source boundaries', () => {
     expect(result.timeline.map(s => s.stage)).toEqual(['Release', 'Preliminary hearing or indictment', 'Arraignment', 'Pretrial and possible trial']);
     expect(result.deadlines.map(d => d.event)).toEqual(['Preliminary hearing', 'Arraignment', 'Probation reporting']);
     expect(result.deadlines[0].timeframe).toContain('20 days');
+    const {validateLegalGuidance}=await import('../server/services/legal-accuracy-validator');
+    const args=vi.mocked(validateLegalGuidance).mock.calls.at(-1)!;
+    expect(args[2]?.providerNarrative?.deadlines?.map(d=>d.event)).not.toContain('Arraignment');
+    expect(args[2]?.providerNarrative?.deadlines?.map(d=>d.event)).toContain('Probation reporting');
     expect(result.deadlines[1].timeframe).toContain('30 days');
     expect(JSON.stringify(result)).not.toMatch(/20 years|First-degree|24 hours|Wrong provider|SNAP|Incorrect claim/);
   });
@@ -776,15 +795,16 @@ describe('Selected locations, stages and audit charges', () => {
       deadlines:['Disclosure', 'Pre-Trial Motions Deadline', 'Grand jury', 'Indictment', 'Plea offer', 'Motion deadline',
         'Conferencia previa al juicio', 'Gran jurado', '认罪协商', '审前动议', 'Court date']
         .map(event => ({event, timeframe:'See notice', description:event === 'Court date' ? 'Pre-trial deadline' : 'See order', priority:'normal'}))}));
-    for(const result of [generateEnhancedGuidance(answers),await generateClaudeGuidance(answers,'later-'+caseStage)]){
+    const rulesPlan=generateEnhancedGuidance(answers);
+    for(const result of [rulesPlan,await generateClaudeGuidance(answers,'later-'+caseStage)]){
       expect(result.timeline?.map(item=>item.stage.toLowerCase())).toEqual([caseStage]);
-      expect(result.deadlines).toEqual([]);
+      expect(result.deadlines.map(d=>d.event)).toEqual(result === rulesPlan ? [] : ['Court date']);
       expect(result.uncertainties?.some(item=>item.area==='Statute Citations')).toBe(true);
     }
   });
   it.each([['es', 'La puesta en libertad', 'Divulgación de pruebas'], ['zh', '获释', '证据披露']])(
     'localizes release facts and subsequent disclosure for %s', (language, release, disclosure) => {
-      const answers = {...az, language, custodyStatus:'no'};
+      const answers = {...az, language, custodyStatus:'released'};
       const early = generateEnhancedGuidance({...answers,caseStage:'arrest'});
       expect(early.overview).toContain(release);
       expect(early.mockQA[0].question).toMatch(/condiciones de libertad|释放条件/);
@@ -792,6 +812,25 @@ describe('Selected locations, stages and audit charges', () => {
       expect(pretrial.timeline[0].stage).toBe(disclosure);
       expect(pretrial.deadlines[0].event).toBe(disclosure);
     });
+  it('separates current custody from release history and preserves other resources',()=>{
+    const detained=generateEnhancedGuidance({...az,caseStage:'arrest',custodyStatus:'yes'});
+    expect(detained.overview).toContain('currently in custody');
+    expect(detained.warnings.join(' ')).toContain('while in custody');
+    const cited=generateEnhancedGuidance({...az,caseStage:'arrest',custodyStatus:'no',hasAttorney:true});
+    expect(cited.timeline.some(t=>t.completed)).toBe(false);
+    expect(cited.overview).not.toMatch(/arrested|released/i);
+    expect(cited.resources.map(r=>r.type)).toEqual(['Legal Aid Society','Court Self-Help Center']);
+    expect(detained.resources).toHaveLength(3);
+  });
+  it('keeps ongoing events and unlabelled uncertainties despite earlier-stage references',async()=>{
+    const events=['Restitution','Probation','Pretrial Services check-in'];
+    mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
+      uncertainties:[{note:'Open question'}],deadlines:events.map((event,i)=>({event,timeframe:'See order',description:['your plea agreement','motion to revoke','pretrial'][i],priority:'normal'}))}));
+    const result=await generateClaudeGuidance({...az,caseStage:'sentencing',hasAttorney:true},'ongoing');
+    expect(result.deadlines.map(d=>d.event)).toEqual(events);
+    expect(result.uncertainties).toContainEqual({area:'Other',note:'Open question'});
+    expect(result.resources.some(r=>r.website?.includes('211arizona'))).toBe(false);
+  });
   it('keeps independent and post-trial deadlines at a later stage', async () => {
     const events = ['Probation reporting', 'Motion for new trial', 'Notice of appeal'];
     mockMessagesCreate.mockResolvedValueOnce(makeMockApiResponse({...VALID_CLAUDE_JSON,
@@ -852,5 +891,82 @@ describe('the model cannot choose a California filing grade', () => {
         ({ category, consequence: 'Possible impact', timing: 'Later', actionNote: 'What may apply?' })),
     }, { ...BASE_CASE, jurisdiction: 'AZ', charges: [], chargesUnknown: true } as any);
     expect(result.collateralConsequences.map((item: any) => item.category)).toEqual(['Housing']);
+  });
+});
+
+describe('provider fact boundary corpus',()=>{
+  const scoped=(text:string,id='ny-assault-in-the-second-degree',jurisdiction='NY')=>
+    scopeGuidanceToSelectedCharges({warnings:[text]},{...BASE_CASE,jurisdiction,charges:[id]}).warnings;
+  it.each(['En un plazo de 10 días','dentro de los 10 días','10 days later','30-day appeal window',
+    'allow 10 days for an appeal','Mil quinientos dólares','medio año de cárcel',
+    'First-degree assault','Agresión de primer grado','一级袭击罪'])('withholds %s',text=>{
+    expect(scoped(text)).toEqual([]);
+  });
+  it.each(['If you have 2 years of steady employment, court records may help.',
+    'Si tiene 5 años de empleo, el tribunal puede pedir registros.', '两年前被捕过',
+    'Section 8 benefits','2nd-degree assault','Agresión de segundo grado','二级袭击罪'])('preserves %s',text=>{
+    expect(scoped(text)).toEqual([text]);
+  });
+  it.each(['First-degree murder','1st-degree murder','Asesinato de primer grado','一级谋杀罪'])('keeps only the selected degree for %s',text=>{
+    expect(scoped(text,'ca-murder-in-the-first-degree','CA')).toEqual([text]);
+    expect(scoped(text,'ca-murder-in-the-second-degree','CA')).toEqual([]);
+  });
+  it('supports the selected parent without authorizing siblings',()=>{
+    expect(scoped('See § 782.04.','fl-murder-in-the-first-degree','FL')).toEqual(['See § 782.04.']);
+    expect(scoped('See § 782.04(2).','fl-murder-in-the-first-degree','FL')).toEqual([]);
+  });
+});
+
+describe('provider sentences that must survive alongside unsupported claims', () => {
+  const review = (data: object, id = 'ca-petty-theft', jurisdiction = 'CA') =>
+    scopeGuidanceToSelectedCharges(data, {...BASE_CASE, jurisdiction, charges:[id]} as any);
+
+  it.each([
+    'An attorney with specific experience in serious violent felonies is especially important to find as quickly as possible.',
+    'La experiencia en delitos graves puede ser importante para elegir defensa.',
+    '律师处理严重罪行的经验很重要。',
+  ])('keeps escalation text and normalizes alert objects before filtering (%s)', text => {
+    const alerts = [{message:text}, {warning:'You have been charged with a felony.'}];
+    expect(review({criticalAlerts:alerts}).criticalAlerts).toEqual([text]);
+    expect(review({criticalAlerts:[text]}).criticalAlerts).toEqual([text]);
+  });
+
+  it.each([
+    'Could a lawyer check whether any body camera footage exists?',
+    '¿Puede la defensa averiguar si hay grabaciones de cámaras corporales?',
+    '律师可以确认是否有执法记录仪录像吗？',
+    'Section 8 benefits may depend on household circumstances.',
+    'Los beneficios de la Sección 8 dependen del hogar.',
+    '第8条住房补助可能与家庭情况有关。',
+    'The court may consider whether the person was 17 years old.',
+    'El tribunal puede tomar en cuenta si tenía 17 años de edad.',
+    '少年法庭可能需要确认当时是否已满17岁。',
+    'What deadline does the DMV notice give for requesting a hearing?',
+    '¿Qué plazo indica el aviso del DMV para solicitar una audiencia?',
+    'DMV 通知列出的听证申请期限是什么时候？',
+    'Una infracción de las condiciones de libertad puede tener consecuencias.',
+    '律师可以说明哪些因素可能减轻罪责。',
+  ])('preserves useful context and questions (%s)', text => {
+    expect(review({warnings:[text]}).warnings).toEqual([text]);
+  });
+
+  it.each([
+    ['VT','vt-retail-theft-misdemeanor','Retail Theft - Misdemeanor'],
+    ['AZ','az-animal-cruelty-misdemeanor','Animal Cruelty (Misdemeanor)'],
+  ])('allows a selected title but no additional unsupported grade in %s', (jurisdiction,id,title) => {
+    const text = 'The paperwork lists '+title+'.';
+    const scoped = review({warnings:[text,title+' is a felony.']}, id, jurisdiction);
+    expect(scoped.warnings).toEqual([text]);
+  });
+
+  it('keeps relevant Arizona firearm information and does not match fragments inside words', () => {
+    const collateralConsequences = [
+      {category:'Firearms',consequence:'Firearm rights may depend on which court orders apply.'},
+      {category:'Housing',consequence:'Resources devoted to housing can help when pivoting to a new job.'},
+    ].map(row=>({...row,timing:'Depends on the outcome',actionNote:'Which conditions apply?'}));
+    expect(review({collateralConsequences},'az-unlawful-carrying-of-weapon','AZ').collateralConsequences)
+      .toEqual(collateralConsequences);
+    expect(review({collateralConsequences},'az-animal-cruelty-misdemeanor','AZ').collateralConsequences)
+      .toEqual(collateralConsequences.slice(1));
   });
 });

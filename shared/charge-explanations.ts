@@ -4023,7 +4023,8 @@ export function getGuidanceChargeExplanation(
   if (!scoped && !matches) return null;
   return {
     ...result,
-    ...(scoped ?? { plainSummary: detail!.keyRule, keyTerms: [], degreeContext: '' }),
+    ...(scoped ?? { plainSummary: detail!.keyRule, keyTerms: [], degreeContext: '',
+      untranslated: /^(?:es|zh)\b/i.test(language ?? ''), translationDraft: false }),
     sources: result.sources?.filter(source => source.citation === citation),
     jurisdictionDetail: matches ? { ...detail, penaltyClass: '' } : undefined,
     jurisdictionDetailMissing: !matches,

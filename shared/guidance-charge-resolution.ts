@@ -6,6 +6,7 @@ import { needsTexasChargeReselection } from "./texas-reviewed";
 import { isReviewedOhioChargeId } from "./ohio-reviewed-identity";
 import {
   criminalCharges,
+  getVerifiedCitation,
   getChargeById,
   type CriminalCharge,
 } from "./criminal-charges";
@@ -86,6 +87,16 @@ export function guidanceChargeLabel(saved: GuidanceChargeClassification, row?: C
     grades: row ? (row.categories?.length ? row.categories : [row.category])
       : [],
   };
+}
+
+// A full legacy citation can be displayed outside NY without using it to
+// infer a current charge identity or a filing grade.
+export function guidanceExportCitation(saved: GuidanceChargeClassification & {verifiedCitation?:string|null},
+    current: CriminalCharge | undefined, isNewYork: boolean) {
+  if (isNewYork || saved.id) return current ? getVerifiedCitation(current) : null;
+  const savedFullCitation = saved.verifiedCitation === saved.code && saved.code?.includes('§');
+  if (!current && saved.code && !savedFullCitation) return null;
+  return saved.verifiedCitation ?? (current ? getVerifiedCitation(current) : null);
 }
 
 export function guidanceGradeText(grades: string[], language: string) {

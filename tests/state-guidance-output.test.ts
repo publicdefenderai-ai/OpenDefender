@@ -112,7 +112,8 @@ it.each(CURRENT_PUBLIC_SOURCE_JURISDICTIONS)("%s preserves candidate identities 
       }));
       const grades = row.categories?.length ? row.categories : [row.category];
       const expected = grades.map(grade => gradeLabels[language][grade] ?? grade).join(" / ");
-      if (!html.includes("<strong>" + renderToStaticMarkup(row.name) + "</strong> · " + expected) ||
+      const end = citation ? ', ' : '</li>';
+      if (!html.includes("<strong>" + renderToStaticMarkup(row.name) + "</strong> · " + expected + end) ||
           (citation && !html.includes(renderToStaticMarkup(citation)))) {
         problems.push(row.id + " missing title or citation in " + language + " print");
       }
