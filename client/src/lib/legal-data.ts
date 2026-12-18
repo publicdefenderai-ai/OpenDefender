@@ -186,7 +186,7 @@ export const legalDataApi = {
         try { event = JSON.parse(jsonStr); } catch { continue; }
 
         if (event.type === 'chunk') {
-          totalChars += (event.text as string).length;
+          totalChars += event.characters ?? event.text?.length ?? 0;
           // Keep the generation phase visibly separate from completion. The
           // response is not ready until the complete event arrives, so a
           // progress bar that stops at 92% looks like a dead end.

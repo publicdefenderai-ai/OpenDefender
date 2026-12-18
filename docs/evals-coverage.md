@@ -102,7 +102,7 @@
 ## What each priority group tests
 
 ### Priority 1 — Deadline accuracy (P1-01 through P1-97)
-- **Mapped jurisdictions (CA, TX, NY, FL, IL, PA, WA, OH, GA, AZ, NJ, MI, NC, VA, CO, MN, MO, WI, MD, TN, IN, SC, KY, AL, LA, OR, OK, NV, CT):** Each arraignment deadline string matches the constant in `jurisdictionRules` exactly (substring match).  Weekend caveat in CA is specifically tested (`'72 hours'`).
+- **Mapped jurisdictions (CA, TX, NY, FL, IL, PA, WA, OH, GA, AZ, NJ, MI, NC, VA, CO, MN, MO, WI, MD, TN, IN, SC, KY, AL, LA, OR, OK, NV, CT):** Outside Arizona, each arraignment deadline string matches the constant in `jurisdictionRules` exactly (substring match).  Weekend caveat in CA is specifically tested (`'72 hours'`).
 - **Mapped jurisdictions:** Discovery and preliminary hearing deadlines are present at arraignment stage.
 - **Mapped jurisdictions:** No deadline has `isEstimate: true` — the engine should treat mapped rules as authoritative.
 - **Unmapped states (OR, NV, MT):** At least one deadline has `isEstimate: true`, and the `Jurisdiction-Specific Deadlines` uncertainty notice fires.
@@ -156,7 +156,7 @@ For example, if `jurisdictionRules.IL.arraignmentDeadline` is updated from `"Wit
 | WA arraignment keyword present | WA | `"72 hours"` | P1-29 |
 | OH arraignment keyword present | OH | `"48 hours"` | P1-32 |
 | GA arraignment keyword present | GA | `"48 hours"` | P1-35 |
-| AZ arraignment keyword present | AZ | `"24 hours"` | P1-38 |
+| AZ initial appearance, preliminary hearing and arraignment have distinct triggers | AZ | 24 hours from arrest if held, conditional felony complaint and filing intervals | P1-38 |
 | NJ arraignment keyword present | NJ | `"72 hours"` | P1-41 |
 | MI arraignment keyword present | MI | `"48 hours"` | P1-44 |
 | NC arraignment keyword present | NC | `"96 hours"` | P1-47 |
@@ -222,7 +222,7 @@ Six Priority 4 scenarios (`MC-01` through `MC-06` in `tests/fixtures/evals-scena
 
 | State | Date | Findings | Status |
 |---|---|---|---|
-| AZ | 2026-07 | Ariz. R. Crim. P. 5.1(a): 10-day preliminary hearing confirmed. Rule 15.1(b)(1): 10-day post-arraignment disclosure confirmed (one of few states with a firm statutory deadline). No changes to time values; source citations added. | Engineer-verified; **attorney review pending** |
+| AZ | 2026-12 | The [Arizona courts chart](https://www.azcourts.gov/Portals/0/27/TimeStandards/Criminal%20Felony_9.4.2025.pdf) distinguishes initial appearance from arraignment. [Rule 5.1](https://govt.westlaw.com/azrules/Document/N21B05680C30911ED96AD96B995216319) controls the conditional preliminary hearing interval. [Rule 14.2](https://govt.westlaw.com/azrules/Document/N5828FB505C0911E5B20B93FD2464DF90) counts from filing, subject to exceptions. The disclosure scenario checks the court order and Rule 15.1 reference without assuming a specific court. | Attorney review pending |
 | NJ | 2026-07 | N.J. Ct. R. 3:4-3(a): 20-day preliminary hearing confirmed. Discovery technically triggered by indictment return (N.J. Ct. R. 3:13-3(b)), not arraignment — string clarified to "after indictment/arraignment." No change to time values. | Engineer-verified; **attorney review pending** |
 | MI | 2026-07 | MCL § 766.4: 14-day preliminary examination confirmed. MCR 6.201(B) discovery is *request-triggered* (21 days after defense request), not a fixed post-arraignment deadline — note added to string; no change to time value. | Engineer-verified; **attorney review pending** |
 | NC | 2026-07 | N.C. Gen. Stat. § 15A-606(c): statute specifies **15 working days** (not calendar days) for in-custody defendants — corrected from prior "15 days if in custody." Discovery under § 15A-902 is request-triggered; note added. | Corrected; **attorney review pending** |

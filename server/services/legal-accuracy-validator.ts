@@ -22,6 +22,7 @@
  * Fails silently if the API key is not configured.
  */
 
+import { arizonaCustody } from './arizona-guidance';
 import { storage } from '../storage';
 import { criminalCharges, getChargeById, getChargesByJurisdiction } from '@shared/criminal-charges';
 import { JURISDICTION_DEADLINE_RULES } from '@shared/jurisdiction-procedure-rules';
@@ -98,10 +99,11 @@ interface GuidanceToValidate {
   timeline?: Array<{ stage: string; description: string; timeframe: string; completed: boolean }>;
 }
 
-interface CaseContext {
+export interface CaseContext {
   jurisdiction: string;
   charges: string | string[];
   caseStage?: string;
+  custodyStatus?: string;
 }
 
 const CITATION_PATTERNS = [
@@ -409,9 +411,56 @@ async function validateCharges(
   return { verified, total, issues };
 }
 
+export function wrongArizonaTrigger(text: string) {
+  const trigger = text.toLowerCase().replace(/\b(?:not|never)\s+(?:(?:measured|counted)\s+)?(?:from|after|of)\s+(?:(?:the|your|you were|being)\s+)?(?:arrest(?:ed)?|booking)\b|no (?:desde|después de|del) (?:el )?arresto|(?:并非|不是)(?:从)?(?:逮捕|被捕)后?/gu, '');
+  if (/\b(?:from|after|of|following|upon|since)\s+(?:(?:the|your|you were|being)\s+)?(?:arrest(?:ed)?|booking)\b|\b(?:arrest(?:ed)?|booking)\s+(?:starts|triggers)|(?:desde|después de|del) (?:el )?arresto|(?:逮捕|被捕)后|从逮捕/u.test(trigger)) return true;
+  return false;
+}
+
+export function arizonaTriggerWarning(): ValidationIssue {
+  return {type:'timeline_issue', severity:'warning', field:'deadlines',
+    message:'The Arizona arraignment period generally runs from filing, not arrest or booking. The court notice and Rule 14.2 may identify an exception.'};
+}
+
+// Rule 14.2(a): the filing starts the clock. A correct statement may show
+// both alternatives. Check each explicitly labelled interval against its
+// own condition, and an unqualified interval against the supplied answer.
+export function invalidArizonaArraignment(text: string, status: string | undefined, held: number, out: number) {
+  if (wrongArizonaTrigger(text)) return true;
+  const custody = arizonaCustody(status);
+  // Only separate comma-delimited phrases that each have an interval.
+  // A prefix such as "if held," belongs with the duration that follows.
+  const clauses = text.toLowerCase().split(/\b(?:or|and|o|y)\b|[;；或]/u).flatMap(part => {
+    // Keep a prefix with its duration. Split after the duration only when
+    // another labelled or unlabelled duration follows it.
+    const clauses:string[] = [];
+    let pending='';
+    for (const piece of part.split(/[,，]/)) {
+      if (/\d/.test(pending) && (/\d/.test(piece) || /^\s*(?:if |si |如)/u.test(piece))) {
+        clauses.push(pending);
+        pending='';
+      }
+      pending+=' '+piece;
+    }
+    return [...clauses,pending];
+  });
+  for (const clause of clauses) {
+    const released = /\b(?:released|out of custody|not in custody|not held|not detained|no está bajo custodia|no se encuentra bajo custodia|on bail|en libertad)\b|获释|未被羁押/u.test(clause);
+    const detained = !released && /\b(?:detained|held|in custody|bajo custodia)\b|被羁押/u.test(clause);
+    const expected = released ? out : detained ? held :
+      custody === 'released' || custody === 'not in custody' ? out : custody === 'detained' ? held : undefined;
+    for (const [, amount, unit] of clause.matchAll(/(\d+)\s*(days?|días?|天|hours?|horas?|小时)/gu)) {
+      const hours = Number(amount) * (/^(?:day|día|天)/u.test(unit) ? 24 : 1);
+      if (expected === undefined ? hours !== held && hours !== out : hours !== expected) return true;
+    }
+  }
+  return false;
+}
+
 function validateTimelines(
   guidance: GuidanceToValidate,
-  jurisdiction: string
+  jurisdiction: string,
+  custodyStatus?: string
 ): { issues: ValidationIssue[] } {
   const issues: ValidationIssue[] = [];
   const normalizedJurisdiction = normalizeJurisdiction(jurisdiction);
@@ -423,11 +472,19 @@ function validateTimelines(
     const eventLower = deadline.event.toLowerCase();
     const timeframeLower = deadline.timeframe.toLowerCase();
     
-    if (eventLower.includes('arraignment')) {
-      const expectedHours = parseInt(rules.arraignment);
-      const mentionedHours = extractHoursFromTimeframe(timeframeLower);
-      
-      if (mentionedHours && Math.abs(mentionedHours - expectedHours) > 24) {
+    const az = normalizedJurisdiction === 'AZ';
+    if (eventLower.includes('arraignment') || (az && /lectura de cargos|提审/u.test(eventLower))) {
+      const hours = extractHoursFromTimeframe(timeframeLower);
+      const mismatch = az && rules.releasedArraignmentHours
+        ? invalidArizonaArraignment(timeframeLower, custodyStatus, rules.arraignmentHours, rules.releasedArraignmentHours)
+        : hours !== null && Math.abs(hours - rules.arraignmentHours) > 24;
+      if (az && wrongArizonaTrigger(timeframeLower)) {
+        issues.push(arizonaTriggerWarning());
+      } else if (mismatch && az) {
+        // A free-text heuristic cannot reliably adjudicate alternative conditions.
+        // Never log the user's text or lower their score for this diagnostic.
+        devLog('validator', 'Arizona arraignment timing needs context');
+      } else if (mismatch) {
         issues.push({
           type: 'timeline_issue',
           severity: 'warning',
@@ -435,7 +492,7 @@ function validateTimelines(
           message: `Arraignment deadline may not match ${normalizedJurisdiction} rules`,
           aiValue: deadline.timeframe,
           expectedValue: rules.arraignment,
-          suggestion: `In ${normalizedJurisdiction}, arraignment typically occurs within ${rules.arraignment}`,
+          suggestion: az ? rules.arraignment : `In ${normalizedJurisdiction}, arraignment typically occurs within ${rules.arraignment}`,
         });
       }
     }
@@ -589,7 +646,7 @@ async function validateLegalGuidanceInternal(
   tier1ChecksPerformed++;
   if (chargeResult.verified >= chargeResult.total * 0.5) tier1ChecksPassed++;
   
-  const timelineResult = validateTimelines(guidance, context.jurisdiction);
+  const timelineResult = validateTimelines(guidance, context.jurisdiction, context.custodyStatus);
   tier1Issues.push(...timelineResult.issues);
   
   const jurisdictionMatch = chargeResult.issues.filter(i => i.type === 'jurisdiction_mismatch').length === 0;

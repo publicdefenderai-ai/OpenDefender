@@ -6,6 +6,7 @@ import { PRIVATE_RECORD_TTL_MS } from "./config/privacy-retention";
 import { ExpiringMap } from "./utils/expiring-map";
 import { answeredBoolean } from "../shared/guidance-answers";
 import { letterRequestSchema, buildLetter } from '../shared/neutral-letter-templates';
+import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import { attorneyUploadOptions, publicUploadSchema, summaryMode } from '../shared/document-input-policy';
 import { parseChargePagination, paginateCharges } from "./charge-pagination";
 import type { Express, Request, Response, NextFunction } from "express";
@@ -1969,6 +1970,13 @@ export async function registerRoutes(
     return true;
   }
 
+  // Language is a delivery preference, never a free-text prompt or a stored case field.
+  function guidanceLanguage(value: unknown): 'en' | 'es' | 'zh' {
+    if (typeof value !== 'string') return 'en';
+    const language = /^(es|zh)(?:[-_][a-z0-9]{2,8})*$/i.exec(value)?.[1].toLowerCase();
+    return language === 'es' || language === 'zh' ? language : 'en';
+  }
+
   // Each submission creates a fresh case, including retries. The browser's
   // session owns the result but cannot select the case or cache identity.
   function parseNewGuidanceCase(body: Request['body'], sessionId: string) {
@@ -1989,7 +1997,7 @@ export async function registerRoutes(
     try {
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
-      const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      const resolvedChargeInput = await resolveChargeInput(req.body.chargesUnknown === true ? [] : validatedData.charges, validatedData.jurisdiction);
       if (discardLateGuidance(req, res)) return;
       if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
@@ -2009,6 +2017,7 @@ export async function registerRoutes(
       const guidanceInput = {
         ...validatedData,
         charges: resolvedChargeInput.ids,
+        language: guidanceLanguage(req.body.language),
         caseStage: validatedData.caseStage.trim() || 'unsure',
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
@@ -2050,6 +2059,7 @@ export async function registerRoutes(
           jurisdiction: guidanceInput.jurisdiction,
           charges: guidanceInput.charges,
           caseStage: guidanceInput.caseStage,
+          custodyStatus: guidanceInput.custodyStatus ?? undefined,
         },
         Date.now(),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
@@ -2093,7 +2103,7 @@ export async function registerRoutes(
     try {
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
-      const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      const resolvedChargeInput = await resolveChargeInput(req.body.chargesUnknown === true ? [] : validatedData.charges, validatedData.jurisdiction);
       if (discardLateGuidance(req, res)) return;
       if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
@@ -2111,6 +2121,7 @@ export async function registerRoutes(
       const caseDataWithFlags = {
         ...validatedData,
         charges: resolvedChargeInput.ids,
+        language: guidanceLanguage(req.body.language),
         caseStage: validatedData.caseStage.trim() || 'unsure',
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
@@ -2133,7 +2144,8 @@ export async function registerRoutes(
         try {
           guidance = await streamClaudeGuidance(
             caseDataWithFlags as any,
-            (text) => sendEvent({ type: 'chunk', text }),
+            // Progress only. Raw provider text has not passed the output guards.
+            (text) => sendEvent({ type: 'chunk', text: '', characters: text.length }),
             sessionId,
             providerRequests.get(res)?.signal,
           );
@@ -2162,6 +2174,7 @@ export async function registerRoutes(
             jurisdiction: caseDataWithFlags.jurisdiction,
             charges: caseDataWithFlags.charges,
             caseStage: caseDataWithFlags.caseStage,
+            custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
           }, { includeExternalSources: false });
         } catch {
           opsLog('guidance', 'Stream core validation failed before response');
@@ -2203,6 +2216,7 @@ export async function registerRoutes(
           jurisdiction: caseDataWithFlags.jurisdiction,
           charges: caseDataWithFlags.charges,
           caseStage: caseDataWithFlags.caseStage,
+          custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
         },
         Date.now(),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
@@ -2231,7 +2245,7 @@ export async function registerRoutes(
     try {
       res.locals.guidanceStarted = true;
       const validatedData = parseNewGuidanceCase(req.body, sessionId);
-      const resolvedChargeInput = await resolveChargeInput(validatedData.charges);
+      const resolvedChargeInput = await resolveChargeInput(req.body.chargesUnknown === true ? [] : validatedData.charges, validatedData.jurisdiction);
       if (discardLateGuidance(req, res)) return;
       if (coordinator && !coordinator.usable(res.locals.clearTicket)) return retryGuidance(res);
       if (resolvedChargeInput.hasUnresolved && req.body.chargesUnknown !== true) {
@@ -2249,6 +2263,7 @@ export async function registerRoutes(
       const caseDataWithFlags = {
         ...validatedData,
         charges: resolvedChargeInput.ids,
+        language: guidanceLanguage(req.body.language),
         caseStage: validatedData.caseStage.trim() || 'unsure',
         chargesUnknown: req.body.chargesUnknown === true || resolvedChargeInput.hasUnresolved,
         ...extractBackgroundFlags(req.body),
@@ -2276,6 +2291,7 @@ export async function registerRoutes(
           jurisdiction: caseDataWithFlags.jurisdiction,
           charges: caseDataWithFlags.charges,
           caseStage: caseDataWithFlags.caseStage,
+          custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
         },
         { includeExternalSources: false },
       );
@@ -2314,6 +2330,7 @@ export async function registerRoutes(
           jurisdiction: caseDataWithFlags.jurisdiction,
           charges: caseDataWithFlags.charges,
           caseStage: caseDataWithFlags.caseStage,
+          custodyStatus: caseDataWithFlags.custodyStatus ?? undefined,
         },
         Date.now(),
         () => storage.updateLegalCaseGuidance(sessionId, legalCase.guidance),
@@ -4054,7 +4071,7 @@ export async function registerRoutes(
   return httpServer;
 }
 
-async function resolveChargeInput(charges: string[] | string | undefined): Promise<{
+async function resolveChargeInput(charges: string[] | string | undefined, jurisdiction: string): Promise<{
   ids: string[];
   hasUnresolved: boolean;
 }> {
@@ -4065,9 +4082,8 @@ async function resolveChargeInput(charges: string[] | string | undefined): Promi
   const currentAuthoritySelectableIds = await getCurrentAuthoritySelectableChargeIds();
   const isRuntimeSelectable = (id: string) => {
     const charge = getChargeById(id);
-    return Boolean(charge) && (
-      currentAuthoritySelectableIds.has(id)
-    );
+    return !!charge && normalizeJurisdictionCode(charge.jurisdiction) === normalizeJurisdictionCode(jurisdiction) &&
+      currentAuthoritySelectableIds.has(id);
   };
   const recognizedIds = ids.filter((id) => Boolean(id) && isRuntimeSelectable(id));
   return {
@@ -4134,6 +4150,7 @@ async function generateLegalGuidance(caseData: any, signal?: AbortSignal) {
       jurisdiction: caseData.jurisdiction,
       charges: caseData.charges,
       caseStage: caseData.caseStage,
+      custodyStatus: caseData.custodyStatus ?? undefined,
     }, { includeExternalSources: false });
     
     validation = {

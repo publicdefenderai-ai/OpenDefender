@@ -1,3 +1,4 @@
+import { arizonaAssault, arizonaAssaultPenalty, retiredArizonaAssault } from './arizona-assault';
 import { TEXAS_BASELINE_HOLD_IDS } from "./texas-baseline-hold";
 import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from './new-york-placeholder-hold';
 export { NY_CHARGE_IDS_REQUIRING_RESELECTION };
@@ -3448,12 +3449,12 @@ export const criminalCharges: CriminalCharge[] = [
     code: '13-1204',
     jurisdiction: 'AZ',
     category: 'felony',
-    description: 'Assault with intent to cause serious harm under Arizona law',
-    maxPenalty: 'Up to 20 years imprisonment and/or substantial fines',
+    description: arizonaAssault['az-aggravated-assault'].en,
+    maxPenalty: arizonaAssaultPenalty.en,
     commonDefenses: ['Self-defense', 'Defense of property', 'Lack of intent', 'Consent'],
     evidenceToGather: ['Medical records', 'Witness statements', 'Video surveillance', 'Physical evidence'],
     specificRights: ['Right to self-defense claim', 'Right to medical examination', 'Right to witness testimony'],
-    urgentActions: ['Seek medical attention if injured', 'Contact attorney', 'Document any self-defense claims']
+    urgentActions: []
   },
   {
     id: 'az-assault-with-deadly-weapon',
@@ -3462,11 +3463,11 @@ export const criminalCharges: CriminalCharge[] = [
     jurisdiction: 'AZ',
     category: 'felony',
     description: 'Assault using dangerous weapon under Arizona law',
-    maxPenalty: 'Up to 20 years imprisonment and/or substantial fines',
+    maxPenalty: arizonaAssaultPenalty.en,
     commonDefenses: ['Consult with attorney for applicable defenses'],
     evidenceToGather: ['Gather all relevant documentation and evidence'],
     specificRights: ['Constitutional rights apply to all criminal cases'],
-    urgentActions: ['Contact qualified criminal defense attorney immediately']
+    urgentActions: []
   },
   {
     id: 'az-domestic-violence-assault',
@@ -3488,11 +3489,11 @@ export const criminalCharges: CriminalCharge[] = [
     jurisdiction: 'AZ',
     category: 'felony',
     description: 'Assault on law enforcement officer under Arizona law',
-    maxPenalty: 'Up to 10 years imprisonment and/or substantial fines',
+    maxPenalty: arizonaAssaultPenalty.en,
     commonDefenses: ['Self-defense', 'Defense of property', 'Lack of intent', 'Consent'],
     evidenceToGather: ['Medical records', 'Witness statements', 'Video surveillance', 'Physical evidence'],
     specificRights: ['Right to self-defense claim', 'Right to medical examination', 'Right to witness testimony'],
-    urgentActions: ['Seek medical attention if injured', 'Contact attorney', 'Document any self-defense claims']
+    urgentActions: []
   },
   {
     id: 'az-menacing',
@@ -4241,12 +4242,12 @@ export const criminalCharges: CriminalCharge[] = [
     code: '13-1203',
     jurisdiction: 'AZ',
     category: 'misdemeanor',
-    description: 'Intentionally or recklessly causing injury under A.R.S. § 13-1203',
-    maxPenalty: 'Class 1 misdemeanor: up to 6 months/$2,500',
+    description: arizonaAssault['az-assault-misdemeanor'].en,
+    maxPenalty: arizonaAssaultPenalty.en,
     commonDefenses: ['Self-defense', 'Defense of others', 'Lack of intent', 'Consent'],
     evidenceToGather: ['Medical records', 'Witness statements', 'Video surveillance', 'Photos of injuries'],
     specificRights: ['Right to self-defense claim', 'Right to medical examination', 'Right to witness testimony'],
-    urgentActions: ['Contact attorney immediately', 'Document any injuries', 'Identify and preserve witness information']
+    urgentActions: []
   },
   {
     id: 'az-dui-misdemeanor',
@@ -94643,7 +94644,7 @@ export function normalizeChargeId(id: string): string {
 }
 
 export function isChargeIdRequiringReselection(id: string): boolean {
-  return TEXAS_BASELINE_HOLD_IDS.has(id) || NY_CHARGE_IDS_REQUIRING_RESELECTION.has(id) ||
+  return retiredArizonaAssault.has(id) || TEXAS_BASELINE_HOLD_IDS.has(id) || NY_CHARGE_IDS_REQUIRING_RESELECTION.has(id) ||
     OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(id) ||
     getCaliforniaLegacyDisposition(id)?.disposition === 'reselection-required';
 }
@@ -94954,7 +94955,7 @@ function withAuthorityDisplayName(charge: CriminalCharge): CriminalCharge {
 export function getChargeById(id: string): CriminalCharge | undefined {
   const normalizedId = normalizeChargeId(id);
   if (
-    TEXAS_BASELINE_HOLD_IDS.has(normalizedId) || normalizedId === texasHeldHinderingId || normalizedId === texasHeldDisorderlyId || normalizedId === texasHeldThreatId || normalizedId === texasHeldOfficerId || texasHeldFraudIds.has(normalizedId) || normalizedId === texasHeldRoadId || texasHeldDeliveryIds.has(normalizedId) || normalizedId === texasHeldCarryId || normalizedId === texasHeldTheftId ||
+    retiredArizonaAssault.has(normalizedId) || TEXAS_BASELINE_HOLD_IDS.has(normalizedId) || normalizedId === texasHeldHinderingId || normalizedId === texasHeldDisorderlyId || normalizedId === texasHeldThreatId || normalizedId === texasHeldOfficerId || texasHeldFraudIds.has(normalizedId) || normalizedId === texasHeldRoadId || texasHeldDeliveryIds.has(normalizedId) || normalizedId === texasHeldCarryId || normalizedId === texasHeldTheftId ||
     NY_CHARGE_IDS_REQUIRING_RESELECTION.has(normalizedId) ||
     OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(normalizedId)
   ) return undefined;
@@ -95021,7 +95022,7 @@ export function getChargesByJurisdiction(jurisdiction: string): CriminalCharge[]
   const normalizedJurisdiction = jurisdiction.toUpperCase().trim();
   const charges = criminalCharges.filter(charge =>
     charge.jurisdiction === normalizedJurisdiction &&
-    !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
+    !retiredArizonaAssault.has(charge.id) && !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
     charge.id !== "tx-check-fraud" &&
     !(normalizedJurisdiction === 'NY' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id)) &&
     !(normalizedJurisdiction === 'OH' && OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(charge.id)),
@@ -95045,7 +95046,7 @@ export function getSelectableCharges(): CriminalCharge[] {
   return [
     ...criminalCharges.filter((charge) =>
       charge.jurisdiction !== 'CA' &&
-      !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
+      !retiredArizonaAssault.has(charge.id) && !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
     charge.id !== "tx-check-fraud" &&
       !(charge.jurisdiction === 'NY' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id)) &&
       !(charge.jurisdiction === 'OH' && OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(charge.id)),

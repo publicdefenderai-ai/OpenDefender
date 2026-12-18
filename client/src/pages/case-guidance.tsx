@@ -1,3 +1,4 @@
+import { needsArizonaReselection } from '@shared/arizona-assault';
 import {
   GUIDANCE_RECOVERY_STORAGE_KEY, RECOVERY_TTL_MS, clearStoredGuidanceRecovery,
   notifyOtherTabsOfClear, publicSessionCleared, readStoredGuidanceRecovery, scheduleRecoveryExpiry, type StoredGuidanceRecovery,
@@ -347,7 +348,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   // A blocked plan cannot be exported. Warn only for an actionable export.
   const [verifiedOhioPlan, setVerifiedOhioPlan] = useState<GuidanceViewModel | null>(null);
   const warnBeforeLeaving = !!guidanceResult && !hasExported &&
-    !hasHeldNewYorkPlaceholder(guidanceResult) && !hasHeldTexasBaseline(guidanceResult) &&
+    !needsArizonaReselection(guidanceResult) && !hasHeldNewYorkPlaceholder(guidanceResult) && !hasHeldTexasBaseline(guidanceResult) &&
     (!requiresOhioChargeConfirmation(guidanceResult) || verifiedOhioPlan === guidanceResult);
 
   // Navigation guard callbacks - memoized to prevent recreation
@@ -414,15 +415,15 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     legalDataApi.getLegalGuidance(urlSessionId).then((data) => {
       if (data.success && data.guidance) {
         const guidance = data.guidance as any;
-        // Older sessions can carry their Ohio jurisdiction and selected IDs only on the saved case.
+        // Older sessions can carry their jurisdiction and selected IDs only on the saved case.
         const savedCase = data.case;
         const savedState = String(savedCase?.jurisdiction ?? '').trim().toUpperCase();
-        const ohioCase = savedState === 'OH' || savedState === 'OHIO';
+        const needsSavedIds = ['OH', 'OHIO', 'AZ', 'ARIZONA'].includes(savedState);
         const savedCharges = Array.isArray(savedCase?.charges) ? savedCase.charges.join(', ') : savedCase?.charges;
         setGuidanceResult(normalizeGuidance({
           ...guidance, sessionId: urlSessionId,
           newYorkReselectionRequired: requiresNewYorkReselection(guidance, savedCase),
-        }, ohioCase ? {
+        }, needsSavedIds ? {
           jurisdiction: savedState,
           charges: [...new Set([savedCharges, guidance.caseData?.charges].filter(Boolean))].join(', '),
         } : undefined) as EnhancedGuidanceResult);
@@ -615,6 +616,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
+    const requestData = { ...data, language: i18n.resolvedLanguage || i18n.language };
     const mode: 'ai' | 'rules' = data.guidanceMode === 'rules' ? 'rules' : 'ai';
     const { captchaToken: _submittedCaptchaToken, ...caseData } = data;
     setPendingGuidanceData(caseData);
@@ -657,7 +659,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           fetch('/api/legal-guidance/rules', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(data),
+            body: JSON.stringify(requestData),
             signal: controller.signal,
           }),
           new Promise(resolve => setTimeout(resolve, 600)),
@@ -665,7 +667,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         result = await response.json();
       } else {
         // AI path: streaming flow with abort signal
-        result = await legalDataApi.streamLegalGuidance(data, (_chars, progress) => {
+        result = await legalDataApi.streamLegalGuidance(requestData, (_chars, progress) => {
           if (isGuidanceRequestActive(requestIdRef.current, requestId)) {
             setStreamProgress(progress);
           }

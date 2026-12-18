@@ -14,8 +14,8 @@ const en = {
   overview: 'Overview',
   understandingCharges: 'Understanding Your Charges',
   chargesSubtitle: "Here's what these legal terms actually mean in plain English.",
-  keyTerms: 'Key legal terms the prosecution must prove:',
-  chargeDisclaimer: 'Remember: The prosecution must prove every element of these charges beyond a reasonable doubt. Your attorney can help identify which elements may be challenged based on the evidence. The sentencing ranges above are general estimates and are not specific to your state or your case. Actual penalties depend on your jurisdiction\'s statute and the facts of your case, which your attorney can confirm.',
+  keyTerms: 'Key legal terms',
+  chargeDisclaimer: 'Remember: The prosecution must prove every element of these charges beyond a reasonable doubt. Your attorney can help identify which elements may be challenged based on the evidence. Any general sentencing ranges shown are estimates and may not apply to your state or your case. Actual penalties depend on your jurisdiction\'s statute and the facts of your case, which your attorney can confirm.',
   urgentTakeaways: 'Urgent Takeaways',
   immediateActions: 'What Matters Now',
   practicalSteps: 'Practical Steps You Can Take',
@@ -58,13 +58,13 @@ const en = {
   documentName: 'Document',
   documentDescription: 'What It\'s For',
   /** Shown before charge explanations flagged pendingAttorneyReview: true */
-  pendingReviewWarning: '⚠ Note: This explanation has not yet been reviewed by a licensed criminal defense attorney. Treat it as a general starting point only.',
+  pendingReviewWarning: 'Note: This explanation has not yet been reviewed by a licensed criminal defense attorney. Treat it as a general starting point only.',
   /** Shown before charge explanations whose translation is machine-assisted and not yet reviewed */
-  translationDraftWarning: '⚠ Draft translation: This translation was machine-assisted and has not yet been reviewed by a bilingual legal professional. Verify critical terms with your attorney.',
-   jurisdictionCoverageWarning: '⚠ State-specific detail not yet verified: This is general charge information. Ask a licensed attorney to confirm the rule, deadlines, and penalties for your case.',
+  translationDraftWarning: 'Draft translation: This translation was machine-assisted and has not yet been reviewed by a bilingual legal professional. Verify critical terms with your attorney.',
+   jurisdictionCoverageWarning: 'State-specific detail not yet verified: This is general charge information. Ask a licensed attorney to confirm the rule, deadlines, and penalties for your case.',
    newYorkReselectionWarning: 'Charge selection needs to be confirmed. The saved New York charge could not be matched to an exact current choice. You can select the exact charge again from the current list.',
    unresolvedChargeWarning: 'Charge selection needs to be confirmed. The saved code does not identify one current charge. You can select the exact charge again from the current list.',
-   chargeReselectionWarning: '⚠ Charge selection needs to be confirmed: this historical record does not match a verified California charge. Choose the exact charge from the current list or ask an attorney for help.',
+   chargeReselectionWarning: 'Charge selection needs to be confirmed: this historical record does not match a verified California charge. Choose the exact charge from the current list or ask an attorney for help.',
 };
 
 type PdfLabels = typeof en;
@@ -84,8 +84,8 @@ const es = {
   overview: 'Resumen',
   understandingCharges: 'Entendiendo sus Cargos',
   chargesSubtitle: 'Esto es lo que significan estos términos legales en lenguaje sencillo.',
-  keyTerms: 'Términos legales clave que la fiscalía debe probar:',
-  chargeDisclaimer: 'Recuerde: La fiscalía debe probar cada elemento de estos cargos más allá de una duda razonable. Su abogado puede ayudar a identificar qué elementos pueden ser cuestionados basándose en la evidencia. Los rangos de sentencia anteriores son estimaciones generales y no son específicos de su estado ni de su caso. Las penas reales dependen del estatuto de su jurisdicción y de los hechos de su caso, lo cual su abogado puede confirmar.',
+  keyTerms: 'Términos legales clave',
+  chargeDisclaimer: 'Recuerde: La fiscalía debe probar cada elemento de estos cargos más allá de una duda razonable. Su abogado puede ayudar a identificar qué elementos pueden ser cuestionados basándose en la evidencia. Los rangos generales de penas son estimaciones y pueden no corresponder a su estado ni a su caso. Las penas reales dependen del estatuto de su jurisdicción y de los hechos de su caso, lo cual su abogado puede confirmar.',
   urgentTakeaways: 'Alertas Urgentes',
   immediateActions: 'Lo Que Importa Ahora',
   practicalSteps: 'Pasos Prácticos que Puede Realizar',
@@ -128,13 +128,13 @@ const es = {
   documentName: 'Documento',
   documentDescription: 'Para Qué Sirve',
   /** Shown before charge explanations flagged pendingAttorneyReview: true */
-  pendingReviewWarning: '⚠ Nota: Esta explicación aún no ha sido revisada por un abogado defensor penal autorizado. Trátela solo como un punto de partida general.',
+  pendingReviewWarning: 'Nota: Esta explicación aún no ha sido revisada por un abogado defensor penal autorizado. Trátela solo como un punto de partida general.',
   /** Shown before charge explanations whose translation is machine-assisted and not yet reviewed */
-  translationDraftWarning: '⚠ Traducción provisional: Esta traducción fue generada automáticamente y aún no ha sido revisada por un profesional legal bilingüe. Verifique términos críticos con su abogado.',
-   jurisdictionCoverageWarning: '⚠ Detalle específico del estado aún no verificado: Esta es información general sobre el cargo. Pida a un abogado autorizado que confirme la regla, los plazos y las penas de su caso.',
+  translationDraftWarning: 'Traducción provisional: Esta traducción fue generada automáticamente y aún no ha sido revisada por un profesional legal bilingüe. Verifique términos críticos con su abogado.',
+   jurisdictionCoverageWarning: 'Detalle específico del estado aún no verificado: Esta es información general sobre el cargo. Pida a un abogado autorizado que confirme la regla, los plazos y las penas de su caso.',
    newYorkReselectionWarning: 'Se necesita confirmar la selección del cargo. El cargo de Nueva York guardado no coincide con una opción actual exacta. Puede volver a seleccionar el cargo exacto en la lista actual.',
    unresolvedChargeWarning: 'Se necesita confirmar la selección del cargo. El código guardado no identifica un único cargo vigente. Puede volver a seleccionar el cargo exacto en la lista actual.',
-   chargeReselectionWarning: '⚠ Se necesita confirmar la selección del cargo: este registro histórico no coincide con un cargo de California verificable. Seleccione el cargo exacto de la lista actual o pida ayuda a un abogado.',
+   chargeReselectionWarning: 'Se necesita confirmar la selección del cargo: este registro histórico no coincide con un cargo de California verificable. Seleccione el cargo exacto de la lista actual o pida ayuda a un abogado.',
 } satisfies PdfLabels;
 
 const zh = {
@@ -152,8 +152,8 @@ const zh = {
   "overview": "概述",
   "understandingCharges": "了解您的指控",
   "chargesSubtitle": "以下以通俗语言解释这些法律术语。",
-  "keyTerms": "检方须证明的关键法律要素：",
-  "chargeDisclaimer": "请注意：检方必须排除合理怀疑地证明每项指控的所有要素。您的律师可根据证据说明哪些要素可能受到质疑。上述刑期范围是一般估算，并非针对您所在州或您的案件。实际处罚取决于管辖区的法律及案件事实，您的律师可予以核实。",
+  "keyTerms": "重要法律术语",
+  "chargeDisclaimer": "请注意：检方必须排除合理怀疑地证明每项指控的所有要素。您的律师可根据证据说明哪些要素可能受到质疑。所列的一般量刑范围仅为估计，可能不适用于您所在的州或您的案件。实际处罚取决于管辖区的法律及案件事实，您的律师可予以核实。",
   "urgentTakeaways": "紧急事项",
   "immediateActions": "当前重要事项",
   "practicalSteps": "您可以采取的实用步骤",
@@ -195,12 +195,12 @@ const zh = {
   "documentsSubtitle": "这些文件与您目前所处的法律程序阶段有关。",
   "documentName": "文件",
   "documentDescription": "用途",
-  "pendingReviewWarning": "⚠ 注意：此说明尚未经持牌刑事辩护律师审查。请仅将其视为一般起点。",
-  "translationDraftWarning": "⚠ 暂定翻译：此翻译由机器辅助生成，尚未经双语法律专业人士审核。请与您的律师核实关键术语。",
-  "jurisdictionCoverageWarning": "⚠ 州级具体信息尚未核实：这是一般性的罪名信息。请向持牌律师确认您案件适用的规则、期限和刑罚。",
+  "pendingReviewWarning": "注意：此说明尚未经持牌刑事辩护律师审查。请仅将其视为一般起点。",
+  "translationDraftWarning": "暂定翻译：此翻译由机器辅助生成，尚未经双语法律专业人士审核。请与您的律师核实关键术语。",
+  "jurisdictionCoverageWarning": "州级具体信息尚未核实：这是一般性的罪名信息。请向持牌律师确认您案件适用的规则、期限和刑罚。",
   "newYorkReselectionWarning": "需要确认所选指控。无法将已保存的纽约州指控与当前选项准确匹配。您可以从当前列表中重新选择确切的指控。",
   "unresolvedChargeWarning": "需要确认所选指控。已保存的代码无法对应到唯一的现行指控。您可以从当前列表中重新选择确切的指控。",
-  "chargeReselectionWarning": "⚠ 需要确认所选指控：此历史记录无法与可核实的加州罪名匹配。请从当前列表中选择确切罪名，或向律师寻求帮助。"
+  "chargeReselectionWarning": "需要确认所选指控：此历史记录无法与可核实的加州罪名匹配。请从当前列表中选择确切罪名，或向律师寻求帮助。"
 } satisfies PdfLabels;
 
 export const guidancePdfLabels = { en, es, zh };

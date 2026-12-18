@@ -68,6 +68,8 @@ async function mockGuidanceStream(
 }
 
 async function openQAFlow(page: Page) {
+  await page.route("**/api/ai/status", route => route.fulfill({json:{available:true}}));
+  await page.route("**/api/captcha/config", route => route.fulfill({json:{required:false}}));
   await page.goto("/case-guidance");
   await page.getByTestId("button-start-guidance").click();
   await page.getByTestId("button-choose-ai").click();
@@ -83,7 +85,8 @@ async function selectCharge(page: Page) {
   await page.locator("#charge-search").fill("murder in the first degree");
   const charge = page.getByTestId("checkbox-charge-fl-murder-in-the-first-degree");
   await charge.waitFor({ state: "visible" });
-  await charge.locator("..").click();
+  await charge.locator("..").locator("span.font-medium").first().click();
+  await expect(charge).toBeChecked();
   await page.getByTestId("button-next-case-details").click();
 }
 
@@ -96,8 +99,8 @@ async function completeStatus(page: Page) {
   await page.locator('[role="option"]').filter({ hasText: /^No$/ }).click();
   await page.getByTestId("button-continue-status").click();
   await page.getByTestId("button-continue-background").click();
-  await page.locator('button:has(svg.lucide-arrow-right)').last().click();
-  await page.locator('button:has(svg.lucide-arrow-right)').last().click();
+  await page.getByTestId("button-next-additional-details").click();
+  await page.getByTestId("button-generate-guidance").click();
 }
 
 async function expectNoHorizontalOverflow(page: Page) {
@@ -117,7 +120,7 @@ async function expectNoHorizontalOverflow(page: Page) {
   ).toBeLessThanOrEqual(dimensions.viewportWidth + 1);
 }
 
-test.describe("shared progress indicator on mobile", () => {
+test.describe("timeline stage completion on mobile", () => {
   for (const scenario of PROGRESS_SCENARIOS) {
     test(`case guidance timeline stays within the viewport at ${scenario.name}`, async ({
       page,
@@ -140,18 +143,14 @@ test.describe("shared progress indicator on mobile", () => {
         'div[data-guidance-section="timeline"]',
       );
       await expect(timelineSection).toBeVisible();
-      const progress = timelineSection.getByRole("progressbar");
-      await expect(progress).toHaveAttribute(
-        "aria-valuenow",
-        String(scenario.percent),
-      );
-      const indicator = progress.locator(":scope > div");
-      const expectedTranslation =
-        scenario.percent === 100 ? "0" : `-${100 - scenario.percent}`;
-      await expect(indicator).toHaveAttribute(
-        "style",
-        new RegExp(`translateX\\(${expectedTranslation}%\\)`),
-      );
+      // The roadmap uses completed-stage markers rather than a percentage.
+      const stages = timelineSection.getByTestId(/^timeline-stage-/);
+      await expect(stages).toHaveCount(scenario.completed.length);
+      for (const [i, done] of scenario.completed.entries()) {
+        await expect(stages.nth(i)).toContainText(`Timeline stage ${i + 1}`);
+        await expect(stages.nth(i)).toHaveAttribute('data-completed', String(done));
+        expect(await stages.nth(i).evaluate(node => node.scrollWidth <= node.clientWidth + 1)).toBe(true);
+      }
       await expectNoHorizontalOverflow(page);
     });
   }

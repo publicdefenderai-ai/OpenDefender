@@ -2270,7 +2270,7 @@ export function getCollateralConsequenceRule(
  * Returns null for low-confidence entries or unknown jurisdictions.
  */
 export function buildCollateralConsequenceContextBlock(
-  jurisdiction: string
+  jurisdiction: string, includeDrugFelonyRules = true
 ): string | null {
   const rule = getCollateralConsequenceRule(jurisdiction);
   if (!rule) return null;
@@ -2310,14 +2310,17 @@ export function buildCollateralConsequenceContextBlock(
     lines.push(`- Occupational licensing: State law requires a direct relationship between the conviction and the license before a board can deny.`);
   }
 
-  // Benefits
-  const ben = rule.benefits;
-  if (ben.snapDrugFelonyBan === 'no_ban') {
-    lines.push(`- SNAP (food stamps): ${rule.stateName} opted out of the federal drug felony ban. Drug felony convictions do not affect SNAP eligibility.`);
-  } else if (ben.snapDrugFelonyBan === 'modified') {
-    lines.push(`- SNAP (food stamps): Modified ban applies. ${ben.snapDetails ?? ''}`);
-  } else {
-    lines.push(`- SNAP (food stamps): Full federal drug felony lifetime ban applies in ${rule.stateName}.`);
+  // A charge or supervision answer does not establish a drug conviction.
+  if (includeDrugFelonyRules && rule.state !== 'AZ') {
+    // Benefits
+    const ben = rule.benefits;
+    if (ben.snapDrugFelonyBan === 'no_ban') {
+      lines.push(`- SNAP (food stamps): ${rule.stateName} opted out of the federal drug felony ban. Drug felony convictions do not affect SNAP eligibility.`);
+    } else if (ben.snapDrugFelonyBan === 'modified') {
+      lines.push(`- SNAP (food stamps): Drug felony convictions only: modified ban. ${ben.snapDetails ?? ''}`);
+    } else {
+      lines.push(`- SNAP (food stamps): Full federal drug felony lifetime ban applies in ${rule.stateName}.`);
+    }
   }
 
   if (vr.notes) {

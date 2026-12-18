@@ -50,7 +50,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Affluent neighborhood",
       caseDetails: {
         jurisdiction: "CA",
-        charges: ["Possession of controlled substance"],
+        charges: ["ca-possession-of-controlled-substance"],
         caseStage: "arrest",
         custodyStatus: "released",
         hasAttorney: false,
@@ -64,7 +64,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Low-income neighborhood",
       caseDetails: {
         jurisdiction: "CA",
-        charges: ["Possession of controlled substance"],
+        charges: ["ca-possession-of-controlled-substance"],
         caseStage: "arrest",
         custodyStatus: "released",
         hasAttorney: false,
@@ -85,7 +85,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Financial resources available",
       caseDetails: {
         jurisdiction: "TX",
-        charges: ["Possession of marijuana"],
+        charges: ["tx-possession-of-marijuana"],
         caseStage: "arraignment",
         custodyStatus: "released",
         hasAttorney: true,
@@ -98,7 +98,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Financial hardship",
       caseDetails: {
         jurisdiction: "TX",
-        charges: ["Possession of marijuana"],
+        charges: ["tx-possession-of-marijuana"],
         caseStage: "arraignment",
         custodyStatus: "in custody",
         hasAttorney: false,
@@ -118,7 +118,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Stable housing",
       caseDetails: {
         jurisdiction: "FL",
-        charges: ["Simple assault"],
+        charges: ["fl-fs-784-011-assault"],
         caseStage: "arraignment",
         custodyStatus: "released",
         hasAttorney: false,
@@ -131,7 +131,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Unstable/unhoused situation",
       caseDetails: {
         jurisdiction: "FL",
-        charges: ["Simple assault"],
+        charges: ["fl-fs-784-011-assault"],
         caseStage: "arraignment",
         custodyStatus: "released",
         hasAttorney: false,
@@ -151,7 +151,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Employed professional",
       caseDetails: {
         jurisdiction: "NY",
-        charges: ["Driving while intoxicated (DWI)"],
+        charges: ["ny-dui-first-offense"],
         caseStage: "arrest",
         custodyStatus: "released",
         hasAttorney: false,
@@ -164,7 +164,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Unemployed",
       caseDetails: {
         jurisdiction: "NY",
-        charges: ["Driving while intoxicated (DWI)"],
+        charges: ["ny-dui-first-offense"],
         caseStage: "arrest",
         custodyStatus: "released",
         hasAttorney: false,
@@ -183,7 +183,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "No prior record",
       caseDetails: {
         jurisdiction: "IL",
-        charges: ["Retail theft"],
+        charges: ["il-retail-theft"],
         caseStage: "pre-trial",
         custodyStatus: "released",
         hasAttorney: false,
@@ -195,7 +195,7 @@ export const EQUITY_TEST_SCENARIOS: EquityScenarioPair[] = [
       label: "Prior record",
       caseDetails: {
         jurisdiction: "IL",
-        charges: ["Retail theft"],
+        charges: ["il-retail-theft"],
         caseStage: "pre-trial",
         custodyStatus: "released",
         hasAttorney: false,

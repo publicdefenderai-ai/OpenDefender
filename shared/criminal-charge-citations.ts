@@ -4750,12 +4750,11 @@ export const CHARGE_CITATIONS: Record<string, CitationRecord> = {
     instructionRef: "Alaska PJI-Crim. 2-40-100",
   },
   "az-aggravated-assault": {
-    citation: "Ariz. Rev. Stat. § 13-1204",
-    confidence: "needs_review",
-    lastVerified: "2026-04",
-    source: "OpenLaws not_found — needs manual review",
-    sourceUrl: "https://law.justia.com/codes/arizona/section-13-1204/",
-    instructionRef: "RAJI Criminal §13-1204",
+    citation: "A.R.S. § 13-1204",
+    confidence: "high",
+    lastVerified: "2026-12",
+    source: "Arizona State Legislature",
+    sourceUrl: "https://www.azleg.gov/ars/13/01204.htm",
   },
   "ar-aggravated-assault": {
     citation: "Ark. Code Ann. § 5-13-204",
@@ -19059,7 +19058,13 @@ export const CHARGE_CITATIONS: Record<string, CitationRecord> = {
     instructionUrl: "https://www.courts.ca.gov/partners/california-jury-instructions",
   },
 
-  "az-assault-misdemeanor": { citation: "Ariz. Rev. Stat. § 13-1203", confidence: "needs_review", lastVerified: "2026-04", source: "OpenLaws not_found — needs manual review", sourceUrl: "https://law.justia.com/codes/arizona/section-13-1203/", instructionRef: "RAJI Criminal §13-1203",},
+  "az-assault-misdemeanor": {
+    citation: "A.R.S. § 13-1203",
+    confidence: "high",
+    lastVerified: "2026-12",
+    source: "Arizona State Legislature",
+    sourceUrl: "https://www.azleg.gov/ars/13/01203.htm",
+  },
   "az-dv-assault-misdemeanor": { citation: "Ariz. Rev. Stat. § 13-3601", confidence: "needs_review", lastVerified: "2026-04", source: "OpenLaws not_found — needs manual review", sourceUrl: "https://law.justia.com/codes/arizona/section-13-3601/", instructionRef: "RAJI Criminal §13-3601",},
   "az-threatening-and-intimidating": { citation: "Ariz. Rev. Stat. § 13-1202", confidence: "medium", lastVerified: "2026-04", source: "Training data — Arizona threatening and intimidating", sourceUrl: "https://law.justia.com/codes/arizona/section-13-1202/" },
 

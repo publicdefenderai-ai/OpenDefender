@@ -643,29 +643,16 @@ describe('Canary — P1 deadline scenarios catch rule-constant changes', () => {
     ).toBe(true);
   });
 
-  // ── AZ arraignment: canonical value is "24 hours" ─────────────────────────
-  it('AZ arraignment deadline output contains canonical keyword "24 hours" [P1-38]', () => {
+  it('AZ distinguishes arrest, initial appearance and filing as separate triggers [P1-38]', () => {
     const result = generateEnhancedGuidance({
-      jurisdiction: 'AZ',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '24 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: AZ arraignment]\n` +
-      `  The canonical P1-38 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.AZ.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-38 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
+      jurisdiction: 'AZ', charges: 'az-aggravated-assault', caseStage: 'arrest',
+      custodyStatus: 'detained', hasAttorney: false,
+    });
+    expect(result.deadlines.map(d => [d.event, d.timeframe])).toEqual([
+      ['Initial appearance', expect.stringContaining('24 hours of arrest')],
+      ['Preliminary hearing', expect.stringContaining('10 days of the initial appearance')],
+      ['Arraignment', expect.stringContaining('10 days of filing')],
+    ]);
   });
 
   // ── NJ arraignment: canonical value is "72 hours" ─────────────────────────
