@@ -1,4 +1,5 @@
 /** NY-P07. Court instructions are evidence for specific applications only. */
+import {extortionRoutes} from './extortion.mjs';
 import {createHash} from 'node:crypto';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
@@ -8,6 +9,8 @@ const read = name => readFileSync(new URL(name,import.meta.url));
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const compact = text => text.replace(/\s+/gu,' ').trim();
 const court = {
+  fourth:['https://www.nycourts.gov/judges/cji/2-PenalLaw/155/155.30%286%29.Extortion%204.pdf',5,'504b337984bdfdab64328ab5be45b72cb8ce4b91990330c0d157b177f9ba6876'],
+  second:['https://www.nycourts.gov/judges/cji/2-PenalLaw/155/155.40%282%29.Extortion%202.pdf',4,'7eddf44f572a07b5aa78484527ec711c5945ead56e6ef99c5d347bba9da6d533'],
   "petit": [
     "https://www.nycourts.gov/judges/cji/2-PenalLaw/155/155.25.Petit%20Larceny.Revision.pdf",
     4,
@@ -39,8 +42,10 @@ const court = {
     "264cfa4f818735ad7490f632a2823de48b904e0c5701924a1ee1cf1dfa70df64"
   ]
 };
-export const evidenceFiles = ['check-pages.py',...Object.keys(court).flatMap(k=>[k+'.json',k+'.pdf'])];
+export const evidenceFiles = ['extortion.mjs','removal-bill.json','check-pages.py',...Object.keys(court).flatMap(k=>[k+'.json',k+'.pdf'])];
 const statutoryPins = {
+  '155.30':'7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139',
+  '155.40':'90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad',
   '155.25':'d1900f1162edd2c680409130fd5249b070a272d454978297c6a4de260f275f90',
   '155.00':'3aff351e379bef7701baa689a53cc45471cf3a32ce9447ac8f0327b045c21cd3',
   '155.05':'d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc',
@@ -61,7 +66,10 @@ export function originals(reader=read) {
   }));
 }
 
-export function compare(docs,sources,prior) {
+const degreesPath='../new-york-property-degrees/candidate-review.json';
+export function compare(docs,sources,prior,degreeBytes=read(degreesPath)) {
+  if (sha(degreeBytes)!=='d16e819aaf8b420fa6e33d94f9eb55cfc2d750131d1dbc159130a8e011e92468')
+    throw Error('Property degree research changed');
   const cite=(key,page,...anchors)=>{
     const doc=docs[key];
     const text=compact(doc.pages[page-1]);
@@ -88,6 +96,8 @@ export function compare(docs,sources,prior) {
   const claim=[cite('claim',1,'trespassory taking or embezzlement','ordinary defense','subjective good faith, not reasonableness','Zona','under a claim of right made in good'),cite('claim',2,'faith.')];
   const defense={claimOfRight:{section:'155.15(1)',binding:bind('155.15','1. ','2. '),pages:claim,
     judicialQualification:'new-york-informational-copy/claim-of-right-judicial-excerpts.json'}};
+  const bill=read('removal-bill.json');
+  if(sha(bill)!=='15f9449ee3167543259282e49e330b8f29aec501b07299f46929a59958ce1390')throw Error('Removal bill evidence changed');
   const routes=[
     branch('a','trespassory_taking',cite('petit',3,'limited to larceny by trespassory taking'),defense),
     branch('a','embezzlement',cite('theories',3,'LARCENY BY EMBEZZLEMENT','having been entrusted'),defense),
@@ -96,12 +106,7 @@ export function compare(docs,sources,prior) {
     branch('b','lost_property',cite('theories',1,'without taking reasonable measures')),
     branch('c','bad_check',cite('theories',1,'issuing a bad check','190.05'),{pending:'190.05 elements and application'}),
     branch('d','false_promise',cite('theories',3,'LARCENY BY FALSE PROMISE','fact alone','moral certainty')),
-    ...['i','ii','iii','iv','v','vi','vii','viii','ix'].map((part,i,list)=>({
-      subdivision:'155.05(2)(e)('+part+')',role:'extortion',source:null,
-      leadIn:bind('155.05','(e) By extortion.','(i) Cause physical injury'),
-      binding:bind('155.05','('+part+') ',i===8?'(f) ':'('+list[i+1]+') '),
-      pending:'No extortion model in these six documents. Separate higher-degree and defense review required.'
-    })),
+    ...extortionRoutes({cite,bind,bill:JSON.parse(bill),records:JSON.parse(degreeBytes).records}),
     branch('f','wage_theft',cite('theories',4,'LARCENY BY WAGE THEFT','155.05 (2)(f)','multiple counties'),{pending:'Aggregation, venue and applicable grade'}),
     ...['i','ii','iii'].map((part,i,list)=>({
       subdivision:'155.05(2)(g)('+part+')',role:['instrument','impersonation','title_transfer'][i],
@@ -150,7 +155,7 @@ export function build(){
     id:theft.id,section:theft.section,subdivision:route.subdivision,scope:route.subdivision,
     status:'theory_application_hold',reason:route.pending
   }));
-  return {records,holds,remainingRequirements:['Independent legal, date, authority, translation and product checks. No automatic selection from a theory.']};
+  return {records,holds,degreeResearchSha256:sha(read(degreesPath)),remainingRequirements:['Independent legal, date, authority, translation and product checks. No automatic selection from a theory.']};
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href){
   if(process.argv.length!==3 || !['--check','--write'].includes(process.argv[2]))

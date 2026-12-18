@@ -9,7 +9,7 @@ if pymupdf.VersionBind != "1.26.5":
     raise SystemExit("Requires PyMuPDF 1.26.5")
 
 for key, count in (("petit", 4), ("theories", 4), ("obtain", 1), ("claim", 2),
-                   ("possession", 3), ("inferences", 2)):
+                   ("possession", 3), ("inferences", 2), ("fourth", 5), ("second", 4)):
     doc = json.loads((root / f"{key}.json").read_text(encoding="utf-8"))
     path = root / f"{key}.pdf"
     if sha256(path.read_bytes()).hexdigest() != doc["pageSha256"]:

@@ -251,7 +251,12 @@
         {
           "subdivision": "155.05(2)(e)(i)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 3,
+            "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -266,12 +271,122 @@
             "end": 2392,
             "text": "(i) Cause physical injury to some person in the future; or\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "secondDegree": {
+            "candidateId": "ny-pen-155-40-2a",
+            "section": "155.40",
+            "scope": "2(a)",
+            "statutoryGrade": "C felony",
+            "leadIn": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 212,
+              "end": 373,
+              "text": "2. The property, regardless of its nature and value, is obtained by\nextortion committed by instilling in the victim a fear that the actor or\nanother person will "
+            },
+            "binding": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 373,
+              "end": 432,
+              "text": "(a) cause physical injury to some person in the\nfuture, or "
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 1647,
+              "end": 1702,
+              "text": "Grand larceny in the second degree is a class C felony."
+            },
+            "model": [
+              {
+                "document": "second",
+                "page": 1,
+                "pageSha256": "f9b926fa9b9ab8fc708599176388a0eebc8eca23ed4f1ec57a4bd42a7f4e085f",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 2,
+                "pageSha256": "db85c33a1e82d555b6ad028ab42fd08217b6cdec923419837fb7669719de4dca",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 3,
+                "pageSha256": "7f4b3ffec6b638311bd334be768e972d820e2be75ff394bdf8afd9c4b3a58172",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 4,
+                "pageSha256": "f76133bff78b54b921c959a617d55556249e6b544672509370624b2321cbf81c",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              }
+            ]
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(e)(ii)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 3,
+            "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -286,12 +401,122 @@
             "end": 2427,
             "text": "(ii) Cause damage to property; or\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "secondDegree": {
+            "candidateId": "ny-pen-155-40-2b",
+            "section": "155.40",
+            "scope": "2(b)",
+            "statutoryGrade": "C felony",
+            "leadIn": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 212,
+              "end": 373,
+              "text": "2. The property, regardless of its nature and value, is obtained by\nextortion committed by instilling in the victim a fear that the actor or\nanother person will "
+            },
+            "binding": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 432,
+              "end": 465,
+              "text": "(b) cause damage to property, or "
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 1647,
+              "end": 1702,
+              "text": "Grand larceny in the second degree is a class C felony."
+            },
+            "model": [
+              {
+                "document": "second",
+                "page": 1,
+                "pageSha256": "f9b926fa9b9ab8fc708599176388a0eebc8eca23ed4f1ec57a4bd42a7f4e085f",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 2,
+                "pageSha256": "db85c33a1e82d555b6ad028ab42fd08217b6cdec923419837fb7669719de4dca",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 3,
+                "pageSha256": "7f4b3ffec6b638311bd334be768e972d820e2be75ff394bdf8afd9c4b3a58172",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 4,
+                "pageSha256": "f76133bff78b54b921c959a617d55556249e6b544672509370624b2321cbf81c",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              }
+            ]
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(e)(iii)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 3,
+            "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -306,12 +531,69 @@
             "end": 2483,
             "text": "(iii) Engage in other conduct constituting a crime; or\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(e)(iv)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 3,
+            "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -326,12 +608,96 @@
             "end": 2608,
             "text": "(iv) Accuse some person of a crime or cause criminal charges or\nremoval proceedings to be instituted against him or her; or\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "amendment": {
+            "bill": "A3412A",
+            "chapter": 447,
+            "sections": [
+              2,
+              3
+            ],
+            "signed": "2021-10-08",
+            "effective": "2021-11-07",
+            "contentSha256": "2b641fef6ed7c579042ce94b4abd89d3a28a726db10f581088dac93e40000e4a",
+            "additions": [
+              "OR REMOVAL PROCEEDINGS",
+              "OR HER"
+            ],
+            "scope": "Removal proceedings and the added pronoun. No start date inferred here for the existing criminal accusation or charge language."
+          },
+          "defense": {
+            "section": "155.15(2)",
+            "binding": {
+              "sourceKey": "ny:PEN:155.15",
+              "contentSha256": "18ff822295f0ec13eecea9dc2c8ecf52de1d46f426c7b6413d0aa716a4356722",
+              "start": 220,
+              "end": 628,
+              "text": "2. In any prosecution for larceny by extortion committed by instilling\nin the victim a fear that he or another person would be charged with a\ncrime, it is an affirmative defense that the defendant reasonably\nbelieved the threatened charge to be true and that his sole purpose was\nto compel or induce the victim to take reasonable action to make good\nthe wrong which was the subject of such threatened charge."
+            },
+            "condition": "Fear of a criminal charge. No automatic extension to removal proceedings alone."
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(e)(v)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 3,
+            "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -346,12 +712,69 @@
             "end": 2750,
             "text": "(v) Expose a secret or publicize an asserted fact, whether true or\nfalse, tending to subject some person to hatred, contempt or ridicule;\nor\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(e)(vi)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 3,
+            "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -366,12 +789,69 @@
             "end": 3031,
             "text": "(vi) Cause a strike, boycott or other collective labor group action\ninjurious to some person's business; except that such a threat shall not\nbe deemed extortion when the property is demanded or received for the\nbenefit of the group in whose interest the actor purports to act; or\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(e)(vii)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 4,
+            "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -386,12 +866,69 @@
             "end": 3159,
             "text": "(vii) Testify or provide information or withhold testimony or\ninformation with respect to another's legal claim or defense; or\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(e)(viii)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 4,
+            "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -406,12 +943,122 @@
             "end": 3387,
             "text": "(viii) Use or abuse his position as a public servant by performing\nsome act within or related to his official duties, or by failing or\nrefusing to perform an official duty, in such manner as to affect some\nperson adversely; or\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "secondDegree": {
+            "candidateId": "ny-pen-155-40-2c",
+            "section": "155.40",
+            "scope": "2(c)",
+            "statutoryGrade": "C felony",
+            "leadIn": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 212,
+              "end": 373,
+              "text": "2. The property, regardless of its nature and value, is obtained by\nextortion committed by instilling in the victim a fear that the actor or\nanother person will "
+            },
+            "binding": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 465,
+              "end": 705,
+              "text": "(c) use or abuse the actor's\nposition as a public servant by engaging in conduct within or related to\nthe actor's official duties, or by failing or refusing to perform an\nofficial duty, in such manner as to affect some person adversely; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.40",
+              "contentSha256": "90ad8725276917f367bd2d2c282c98bfdc64170e0dafcdfa6a4debb73d9a3cad",
+              "start": 1647,
+              "end": 1702,
+              "text": "Grand larceny in the second degree is a class C felony."
+            },
+            "model": [
+              {
+                "document": "second",
+                "page": 1,
+                "pageSha256": "f9b926fa9b9ab8fc708599176388a0eebc8eca23ed4f1ec57a4bd42a7f4e085f",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 2,
+                "pageSha256": "db85c33a1e82d555b6ad028ab42fd08217b6cdec923419837fb7669719de4dca",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 3,
+                "pageSha256": "7f4b3ffec6b638311bd334be768e972d820e2be75ff394bdf8afd9c4b3a58172",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              },
+              {
+                "document": "second",
+                "page": 4,
+                "pageSha256": "f76133bff78b54b921c959a617d55556249e6b544672509370624b2321cbf81c",
+                "pdfSha256": "ce15cb74553ff74ec4b50e302ecfd4ba89d955e8fde2aa71c5e9370c447a0b27"
+              }
+            ]
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(e)(ix)",
           "role": "extortion",
-          "source": null,
+          "source": {
+            "document": "fourth",
+            "page": 4,
+            "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+            "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+          },
           "leadIn": {
             "sourceKey": "ny:PEN:155.05",
             "contentSha256": "d66c1b0e09a6e31028c2307806b0a5366a2dae6dfdb5c7f7d95f04a65c634abc",
@@ -426,7 +1073,59 @@
             "end": 3668,
             "text": "(ix) Perform any other act which would not in itself materially\nbenefit the actor but which is calculated to harm another person\nmaterially with respect to such other person's health, safety, business,\ncalling, career, financial condition, reputation or personal\nrelationships;or\n"
           },
-          "pending": "No extortion model in these six documents. Separate higher-degree and defense review required."
+          "fourthDegree": {
+            "candidateId": "ny-pen-155-30-6",
+            "section": "155.30",
+            "scope": "6",
+            "statutoryGrade": "E felony",
+            "binding": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 592,
+              "end": 674,
+              "text": "6. The property, regardless of its nature and value, is obtained by\nextortion; or\n"
+            },
+            "grade": {
+              "sourceKey": "ny:PEN:155.30",
+              "contentSha256": "7f56e5d5fa2016191d345a936682fbbb566d892194eae44f8b4ae5f588d2b139",
+              "start": 2645,
+              "end": 2700,
+              "text": "Grand larceny in the fourth degree is a class E felony."
+            },
+            "model": [
+              {
+                "document": "fourth",
+                "page": 1,
+                "pageSha256": "8b7f74fa30aed9f60d0333a43a8fafcbdbbb6d16a0d4f0f56bdd577fcd192b74",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 2,
+                "pageSha256": "0997ab537509635f67906f6378be4afda231a48addbd1d8542d196a8e7178390",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 3,
+                "pageSha256": "b571799d95b32f1758b3eb5cb642a0ba8ece17be16f945d0d10f1599762b142d",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 4,
+                "pageSha256": "ce75e1716ba264d1ce4c098727062514fb69e6c9f720f3b4fe6123631f8744d6",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              },
+              {
+                "document": "fourth",
+                "page": 5,
+                "pageSha256": "72639b9eb4dda5a9e65e525df4b4e171803e2411e818ef716b43e3b1c7b14563",
+                "pdfSha256": "1444b6b7eb240e5b3a01aabce919e0cf0278990c2873c473818b026810032195"
+              }
+            ]
+          },
+          "pending": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
         },
         {
           "subdivision": "155.05(2)(f)",
@@ -659,7 +1358,7 @@
       "subdivision": "155.05(2)(e)(i)",
       "scope": "155.05(2)(e)(i)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -667,7 +1366,7 @@
       "subdivision": "155.05(2)(e)(ii)",
       "scope": "155.05(2)(e)(ii)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -675,7 +1374,7 @@
       "subdivision": "155.05(2)(e)(iii)",
       "scope": "155.05(2)(e)(iii)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -683,7 +1382,7 @@
       "subdivision": "155.05(2)(e)(iv)",
       "scope": "155.05(2)(e)(iv)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -691,7 +1390,7 @@
       "subdivision": "155.05(2)(e)(v)",
       "scope": "155.05(2)(e)(v)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -699,7 +1398,7 @@
       "subdivision": "155.05(2)(e)(vi)",
       "scope": "155.05(2)(e)(vi)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -707,7 +1406,7 @@
       "subdivision": "155.05(2)(e)(vii)",
       "scope": "155.05(2)(e)(vii)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -715,7 +1414,7 @@
       "subdivision": "155.05(2)(e)(viii)",
       "scope": "155.05(2)(e)(viii)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -723,7 +1422,7 @@
       "subdivision": "155.05(2)(e)(ix)",
       "scope": "155.05(2)(e)(ix)",
       "status": "theory_application_hold",
-      "reason": "No extortion model in these six documents. Separate higher-degree and defense review required."
+      "reason": "Extortion requires separate degree, applicable-date and defense review. No automatic petit-larceny selection."
     },
     {
       "id": "ny-petit-larceny",
@@ -758,6 +1457,7 @@
       "reason": "Separate degree and definition review. Footnotes 4 to 6 are not incorporated as statutory definitions."
     }
   ],
+  "degreeResearchSha256": "d16e819aaf8b420fa6e33d94f9eb55cfc2d750131d1dbc159130a8e011e92468",
   "remainingRequirements": [
     "Independent legal, date, authority, translation and product checks. No automatic selection from a theory."
   ]
