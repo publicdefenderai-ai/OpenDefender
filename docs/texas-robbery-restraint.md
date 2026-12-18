@@ -37,12 +37,50 @@ Publisher-verified links are CPJC 29.2 for robbery by threat, 29.3 for aggravate
 
 All summaries use the reviewed English content. Non-English requests show the explicit English-content notice rather than mislabeling it as a translation.
 
-## Offline accounting and verification
+## Original packet accounting and verification
 
 Relative to PR260: 320 to 331 configured Texas IDs; 245 to 256 eligible with all required evidence; 75 held identities unchanged. The seed builder produces 178 source keys and 2,282 per-record snapshot/links. Two existing robbery records are replaced in place; the other 318 prior manifest records and manifest generation timestamp are unchanged. These offline figures do not establish production availability. No database operation, import, activation, deployment or receipt renewal is part of this change.
 
 Reproduction: `npx tsx scripts/data-review/texas-verification/replay-assault-intoxication.ts robbery-restraint` emits the thirteen manifest records from the committed evidence through the actual importer record builder. Tests compare them exactly with the committed manifest, reject missing or changed evidence, validate every role binding, verify retained statutory conditions, preserve saved robbery IDs and check honest language fallbacks. The required-link eligibility test covers every new record.
 
-Validation: 179 focused Texas, instruction, source-inventory, explanation and PDF tests passed; six database integration checks were deliberately skipped. Typecheck and production build passed. All 16 isolated built-selector checks passed. The built selector test checks each choice's exact name, code, description, penalty and category and verifies unique robbery IDs and retained holds. PR260 is merged; this draft integrates exact main `7ac4e595` including its public-servant grading clarification, and targets main directly. No active release pin is changed.
+Validation: 179 focused Texas, instruction, source-inventory, explanation and PDF tests passed; six database integration checks were deliberately skipped. Typecheck and production build passed. All 16 isolated built-selector checks passed. The built selector test checks each choice's exact name, code, description, penalty and category and verifies unique robbery IDs and retained holds. The original check included the public-servant clarification at `7ac4e595`. No active release pin is changed.
 
-The public-servant restraint summary and penalty explicitly preserve §20.02(c)(3) second-degree grading for any legally qualifying peace officer/judge with the required knowledge and duty/retaliation connection, even if the narrower officer selector does not offer that role. The comparison is supported by retained §12.33; no additional role is cleared. Publisher editions 048 and 055 were directly compared for CPJC20.7,29.2 and29.3; the instruction bodies match, and all three links now use edition055. Retained statutory evidence and all acquisition/manifest dates remain unchanged.
+The public-servant restraint summary and penalty explicitly preserve §20.02(c)(3) second-degree grading for any legally qualifying peace officer/judge with the required knowledge and duty/retaliation connection, even if the narrower officer selector does not offer that role. The comparison is supported by retained §12.33; no additional role is cleared. Publisher editions 048 and 055 were directly compared for CPJC 20.7, 29.2 and 29.3; the instruction bodies match, and all three links now use edition 055. Retained statutory evidence and all acquisition/manifest dates remain unchanged.
+
+## Chapter 29 application crosswalk
+
+The December 17, 2026 [comparison and application list](../scripts/data-review/output/texas-chapter-29-comparison.json) maps 14 verification scenarios to five existing IDs. These are conditional alternatives within those choices. A saved whole-section ID alone cannot identify which allegations are in a filing. No new ID, classification, catalog binding, receipt or eligibility change is included.
+
+The current-text comparison is an acquisition attestation. Only the retained sections and enrolled bill are replayable offline. Reproducing the live comparison requires another extraction.
+
+All 23 distinct sections supporting the five rows matched the [retained section texts](../scripts/data-review/output/texas-robbery-restraint-evidence.json) on re-extraction with `scripts/data-review/lib/texas-document-parser.ts`. Acquisition times and hashes for the nine current chapter downloads are separate from the original observations. The packet also retains the complete enrolled [H.B. 1902](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01902F.htm). Section 1 matches the full text of [§29.04](https://tcss.legis.texas.gov/resources/PE/htm/PE.29.htm#29.04) after whitespace normalization. Section 2 sets September 1, 2025 as the effective date. The offline monitor associates the bill only with the three jugging IDs. A changed bill file needs comparison even if the current statute still matches.
+
+### Expected output and negative cases
+
+The following synthetic checks use Texas at arrest after release, with the selected ID from the table above. Ordinary ranges come from [Penal Code §§12.32–12.35](https://tcss.legis.texas.gov/resources/PE/htm/PE.12.htm#12.32). Each allows a possible fine up to $10,000. No prior conviction, additional sentencing finding, procedural date, custody or particular police evidence is inferred.
+
+| Application | Expected conditions | Unsupported inference |
+|---|---|---|
+| §29.02(a)(1) and (a)(2), separately | Course of theft and intent to obtain or keep control. Injury permits intentional, knowing or reckless conduct. Threat or fear requires intentional or knowing conduct and imminent bodily injury or death. Second degree under (b), two to 20 years. | Recklessness alone on (a)(2), a mandatory weapon, completed taking or dollar threshold. |
+| Each robbery theory plus §29.03(a)(1) | Serious bodily injury. First degree under (b), five to 99 years or life. | Ordinary bodily injury alone proves this aggravator. |
+| Each theory plus §29.03(a)(2) | Use or exhibition of a deadly weapon. Same first-degree range. | Mere possession proves the aggravator. |
+| Each theory plus §29.03(a)(3)(A) or (B), separately | Injury, threat or fear under (3) involving a person 65 or older or meeting the specific disability and substantial inability to protect oneself in (c). Same first-degree range. | Age 64 satisfies (A), disability alone satisfies (B), or a weapon is required. |
+| §29.04(a)(1) and (2), ordinary (b) | Both conduct requirements, with neither elevated predicate. State jail felony, 180 days to two years. | Following alone, one qualifying instrument, or assignment to conduct before the effective date. |
+| Same conduct plus §29.04(b)(1) | §30.04 vehicle burglary during the offense, including the consent and intent requirements. Third degree, two to ten years. | Merely following a vehicle establishes burglary. |
+| Same conduct plus §29.04(b)(2), each robbery theory | §29.02 robbery during the offense. First degree, five to 99 years or life. | §29.03 aggravated robbery is required or §29.04(c) automatically authorizes cumulative punishment. |
+
+For both robbery IDs and the robbery predicate under §29.04(b)(2), [§29.01](https://tcss.legis.texas.gov/resources/PE/htm/PE.29.htm#29.01) covers attempt, commission and immediate flight after either. Property can include intangible personal property, items severed from land and documents embodying value. For aggravated robbery, art. 42A.054(a)(11) limits judge-ordered supervision. Jury recommendation has distinct conditions.
+
+For all three jugging IDs, the money-theft intent, knowing same-route travel without substantial deviation and possession of at least two [§16.01(b)(1) criminal instruments](https://tcss.legis.texas.gov/resources/PE/htm/PE.16.htm#16.01) remain common requirements. The starting place can be a commercial business or a [Finance Code §201.101(1)(A)–(E) institution](https://tcss.legis.texas.gov/resources/FI/htm/FI.201.htm#201.101). The latter includes qualifying banks, savings institutions, credit unions and trust companies. A particular entity's charter or bank status, including incorporated definitions under §201.002(a)(4), needs separate evidence. No classification of a specific institution is supplied.
+
+### Verification boundary
+
+[Case Guidance checks](state-guidance-verification.md) cover API selector identity, restored classifications and English explanation fallback for Spanish and Simplified Chinese. The direct classification and saved-plan tests exercise five IDs. The 14 scenarios are expected conditions for independent comparison, including when an answer changes or a predicate is missing. A theory cannot be inferred just because its ID survives. Ambiguous §29.04 code-only answers must not resolve to an arbitrary grade. The shared test covers default print identity only. Questionnaire submission, model and rules outputs, rendered dashboard details, browser print and downloaded PDFs still need an independent end-to-end comparison in all three languages. Earlier versions, overlapping predicates and individualized enhancements remain open. No live-model or production verification is included.
+
+```sh
+npx vitest run tests/texas-chapter-29.test.ts tests/texas-robbery-restraint.test.ts tests/ny-tx-source-monitor.test.ts
+node --import tsx scripts/data-review/texas-verification/replay-assault-intoxication.ts robbery-restraint
+node --import tsx scripts/data-review/compact-texas-manifest.ts --check
+node --import tsx scripts/source-monitor/ny-tx-monitor.mjs --inventory --state both
+npm run test:batch-consistency
+```
