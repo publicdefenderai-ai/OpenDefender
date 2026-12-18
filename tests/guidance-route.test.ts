@@ -248,6 +248,8 @@ beforeAll(async () => {
   const { registerRoutes } = await import('../server/routes');
   testApp = express();
   testApp.use(express.json());
+  const session = (await import('express-session')).default;
+  testApp.use(session({ secret:'synthetic-parity-test-session', resave:false, saveUninitialized:true }));
   await registerRoutes(testApp);
 }, 30_000);
 
@@ -638,6 +640,7 @@ describe('legal guidance routes: canonical charge parity', () => {
   });
 
   it('keeps the canonical charge identity when saved AI guidance is retrieved', async () => {
+    const browser = request.agent(testApp);
     vi.stubEnv('ANTHROPIC_API_KEY', 'test-anthropic-key');
 
     const { generateClaudeGuidance } = await import('../server/services/claude-guidance');
@@ -647,7 +650,7 @@ describe('legal guidance routes: canonical charge parity', () => {
 
     try {
       const suppliedId = 'saved-ai-guidance-session';
-      const createResponse = await request(testApp)
+      const createResponse = await browser
         .post('/api/legal-guidance')
         .send({
           ...VALID_BODY,
@@ -665,7 +668,7 @@ describe('legal guidance routes: canonical charge parity', () => {
       expect(chargeIdentity(createResponse.body.guidance)).toEqual(EXPECTED_CHARGE_IDENTITY);
 
       // A separate request models the advocate returning to the saved session.
-      const savedResponse = await request(testApp)
+      const savedResponse = await browser
         .get(`/api/legal-guidance/${sessionId}`)
         .expect(200);
 
@@ -689,6 +692,7 @@ describe('legal guidance routes: canonical charge parity', () => {
   });
 
   it('keeps the canonical charge identity when saved streaming AI guidance is retrieved', async () => {
+    const browser = request.agent(testApp);
     vi.stubEnv('ANTHROPIC_API_KEY', 'test-anthropic-key');
 
     const { streamClaudeGuidance } = await import('../server/services/claude-guidance');
@@ -698,7 +702,7 @@ describe('legal guidance routes: canonical charge parity', () => {
 
     try {
       const suppliedId = 'saved-stream-guidance-session';
-      const createResponse = await request(testApp)
+      const createResponse = await browser
         .post('/api/legal-guidance/stream')
         .send({
           ...VALID_BODY,
@@ -719,7 +723,7 @@ describe('legal guidance routes: canonical charge parity', () => {
       expect(chargeIdentity(completeEvent?.guidance)).toEqual(EXPECTED_CHARGE_IDENTITY);
 
       // A separate request models the advocate returning to the saved stream session.
-      const savedResponse = await request(testApp)
+      const savedResponse = await browser
         .get(`/api/legal-guidance/${sessionId}`)
         .expect(200);
 
@@ -743,6 +747,7 @@ describe('legal guidance routes: canonical charge parity', () => {
   });
 
   it('keeps the canonical charge identity after optional enrichment updates saved streaming guidance', async () => {
+    const browser = request.agent(testApp);
     vi.stubEnv('ANTHROPIC_API_KEY', 'test-anthropic-key');
 
     const { streamClaudeGuidance } = await import('../server/services/claude-guidance');
@@ -754,7 +759,7 @@ describe('legal guidance routes: canonical charge parity', () => {
 
     try {
       const suppliedId = 'stream-enrichment-canonical-session';
-      const createResponse = await request(testApp)
+      const createResponse = await browser
         .post('/api/legal-guidance/stream')
         .send({
           ...VALID_BODY,
@@ -785,7 +790,7 @@ describe('legal guidance routes: canonical charge parity', () => {
       expect(JSON.stringify(updatedGuidance)).not.toContain('AI-Invented Charge Title');
       expect(JSON.stringify(updatedGuidance)).not.toContain('AI § 999.9');
 
-      const savedResponse = await request(testApp)
+      const savedResponse = await browser
         .get(`/api/legal-guidance/${sessionId}`)
         .expect(200);
 
@@ -1104,7 +1109,7 @@ describe('public document and letter privacy HTTP boundaries', () => {
     await owner.get(path + '-other').expect(404);
     expect(lookup).not.toHaveBeenCalled();
     await owner.get(path).expect(200).expect('Cache-Control', 'no-store');
-    await owner.delete('/api/session/synthetic-case-only').expect(200);
+    await owner.delete('/api/session/synthetic-case-only').expect(404);
     expect(service.cancelSummaryBatch).not.toHaveBeenCalled();
     await owner.get(path).expect(200);
     await owner.post('/api/session/clear').send({}).expect(200);
@@ -1129,7 +1134,7 @@ describe('coordinated registration races', () => {
     app.use(session({ secret: 'synthetic-race-session', resave: false, saveUninitialized: true }));
     app.use(express.json());
     const operations = {
-      ownsLiveCase: vi.fn(async () => false),
+      ownsLiveCase: vi.fn(async () => false), confirmSaved: vi.fn(async () => true),
       register, discard: vi.fn(async (_ticket: string) => {}),
       usable: vi.fn(() => true), active: vi.fn(async () => true), clear: vi.fn(async () => true), close: async () => {},
     };
@@ -1260,7 +1265,7 @@ describe('clear-session ownership and guidance races', () => {
         .field('consentGiven', 'true').field('summaryType', 'police_report').field('permittedDocumentConfirmed', 'true')
         .attach('documents', Buffer.from('Fictional report.'), 'report.txt').expect(200);
     }
-    await caller.delete('/api/session/' + sessionId).expect(403);
+    await caller.delete('/api/session/' + sessionId).expect(404);
     expect(cancel).not.toHaveBeenCalled();
     await caller.post('/api/session/clear').send({ sessionId }).expect(200);
     expect(cancel.mock.calls).toEqual([['caller-job']]);

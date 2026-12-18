@@ -1901,7 +1901,7 @@ export async function registerRoutes(
     res.locals.guidanceCaseId = caseId;
     if (coordinator) {
       try {
-        const ticket = await coordinator.register(owner, caseId, removeCase.bind(null, owner, caseId), false, res.locals.sessionOperationStarted);
+        const ticket = await coordinator.register(owner, caseId, removeCase.bind(null, owner, caseId), false, res.locals.sessionOperationStarted, true);
         if (!ticket) return guidanceWasCleared(req, res) ? endExpiredGuidance(res) : retryGuidance(res);
         if (guidanceWasCleared(req, res)) {
           await coordinator.discard(ticket);
@@ -2039,7 +2039,8 @@ export async function registerRoutes(
         if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
-      if (coordinator && !coordinator.usable(res.locals.clearTicket)) {
+      if (coordinator && (!await coordinator.confirmSaved(res.locals.clearTicket, req.sessionID, sessionId).catch(() => false)
+          || !coordinator.usable(res.locals.clearTicket))) {
         await removeCase(req.sessionID, sessionId, 'unavailable');
         return retryGuidance(res);
       }
@@ -2191,7 +2192,8 @@ export async function registerRoutes(
         if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
-      if (coordinator && !coordinator.usable(res.locals.clearTicket)) {
+      if (coordinator && (!await coordinator.confirmSaved(res.locals.clearTicket, req.sessionID, sessionId).catch(() => false)
+          || !coordinator.usable(res.locals.clearTicket))) {
         await removeCase(req.sessionID, sessionId, 'unavailable');
         return retryGuidance(res);
       }
@@ -2301,7 +2303,8 @@ export async function registerRoutes(
         if (coordinator) caseTickets.set(sessionId, res.locals.clearTicket);
       }
 
-      if (coordinator && !coordinator.usable(res.locals.clearTicket)) {
+      if (coordinator && (!await coordinator.confirmSaved(res.locals.clearTicket, req.sessionID, sessionId).catch(() => false)
+          || !coordinator.usable(res.locals.clearTicket))) {
         await removeCase(req.sessionID, sessionId, 'unavailable');
         return retryGuidance(res);
       }
@@ -2340,22 +2343,21 @@ export async function registerRoutes(
 
       // Production requires a matching signed browser, local case binding and live ticket.
       const recordedOwner = guidanceSessionOwners.get(sessionId);
-      if (recordedOwner && req.sessionID && req.sessionID !== recordedOwner) {
-        opsLog('security', 'Guidance session ownership mismatch');
-        return res.status(403).json({ success: false, code: 'SESSION_EXPIRED', error: 'Your session has expired.' });
+      if (!req.sessionID || recordedOwner !== req.sessionID) {
+        return res.status(404).json({ success: false, code: 'SESSION_EXPIRED', error: 'Session not found or expired' });
       }
 
       if (coordinator) {
         const ticket = caseTickets.get(sessionId);
         if (!ticket || !recordedOwner || recordedOwner !== req.sessionID || !await coordinator.active(ticket)) {
-          return res.status(404).json({ success: false, error: 'Session not found or expired' });
+          return res.status(404).json({ success: false, code: 'SESSION_EXPIRED', error: 'Session not found or expired' });
         }
       }
       const legalCase = await storage.getLegalCase(sessionId);
       if (coordinator && !coordinator.usable(caseTickets.get(sessionId) ?? '')) return unconfirmed(res);
 
-      if (!legalCase) {
-        return res.status(404).json({ success: false, error: "Session not found or expired" });
+      if (!legalCase || guidanceSessionOwners.get(sessionId) !== req.sessionID) {
+        return res.status(404).json({ success: false, code: 'SESSION_EXPIRED', error: "Session not found or expired" });
       }
 
       // Add creation timestamp for transparency
@@ -2378,13 +2380,13 @@ export async function registerRoutes(
   // Case Feedback API - Submit feedback on precedent case helpfulness
   // Feedback or consent can land on a different worker from the parent case.
   async function registerAssociated(req: Request, id: string) {
-    if (!coordinator) return true;
+    if (!coordinator) return ownsSavedCase(req, id);
     const ticket = await coordinator.register(req.sessionID, id, storage.deleteSessionData.bind(storage, id), true, req.res?.locals.sessionOperationStarted)
       .catch(error => { if (error instanceof RegistrationCleared) return null; throw error; });
     return !!ticket && await coordinator.active(ticket) && coordinator.usable(ticket);
   }
 
-  async function ownsFeedback(req: Request, id: string) {
+  async function ownsSavedCase(req: Request, id: string) {
     if (!req.sessionID || !id) return false;
     if (coordinator) return coordinator.ownsLiveCase(req.sessionID, id);
     return guidanceSessionOwners.get(id) === req.sessionID &&
@@ -2414,7 +2416,7 @@ export async function registerRoutes(
         });
       }
       
-      if (!await ownsFeedback(req, sessionId)) {
+      if (!await ownsSavedCase(req, sessionId)) {
         return res.status(404).json({ success: false, error: 'Session not found or expired' });
       }
       // Check for duplicate feedback (one vote per session per case) — O(1) index lookup
@@ -2427,7 +2429,7 @@ export async function registerRoutes(
         });
       }
       
-      if (!await registerAssociated(req, sessionId)) return unconfirmed(res);
+      if (!await registerAssociated(req, sessionId)) return res.status(404).json({ success: false, error: 'Session not found or expired' });
       const feedback = await storage.createCaseFeedback({
         sessionId,
         caseId,
@@ -2464,12 +2466,12 @@ export async function registerRoutes(
   app.get("/api/case-feedback/session/:sessionId", searchRateLimiter, async (req, res) => {
     try {
       const { sessionId } = req.params;
-      if (!await ownsFeedback(req, sessionId)) {
+      if (!await ownsSavedCase(req, sessionId)) {
         return res.status(404).json({ success: false, error: 'Session not found or expired' });
       }
       const feedback = await storage.getCaseFeedbackBySession(sessionId);
       // The case may have expired or been cleared during the read.
-      if (!await ownsFeedback(req, sessionId)) {
+      if (!await ownsSavedCase(req, sessionId)) {
         return res.status(404).json({ success: false, error: 'Session not found or expired' });
       }
       
@@ -2507,7 +2509,7 @@ export async function registerRoutes(
       const ip = req.ip || req.socket.remoteAddress || '';
       const ipHash = ip ? crypto.createHash('sha256').update(ip).digest('hex').slice(0, 16) : null;
       
-      if (!await registerAssociated(req, sessionId)) return unconfirmed(res);
+      if (!await registerAssociated(req, sessionId)) return res.status(404).json({ success: false, error: 'Session not found or expired' });
       const consent = await storage.recordPrivacyConsent({
         sessionHash,
         consentType,
@@ -2562,7 +2564,6 @@ export async function registerRoutes(
     }
     try {
       const confirmed = await coordinator.clear(req.sessionID, caseId);
-      if (confirmed === 'foreign') return res.status(403).json({ success: false, code: 'SESSION_EXPIRED' });
       if (confirmed === 'empty') {
         return res.status(404).json({ success: false, code: 'NO_ACTIVE_RECORDS' });
       }
@@ -2581,19 +2582,11 @@ export async function registerRoutes(
         return res.status(400).json({ success: false, error: "Valid session ID required" });
       }
 
-      if (coordinator && res.locals.newBrowserSession) return confirmedClear(req, res, sessionId);
-      // Reject local mismatches early. The shared check also binds each
-      // ticket to its original browser, including after a worker restart.
-      const recordedOwner = guidanceSessionOwners.get(sessionId);
-      if (recordedOwner && req.sessionID && req.sessionID !== recordedOwner) {
-        return res.status(403).json({
-          success: false,
-          code: 'SESSION_EXPIRED',
-          error: 'Your session has expired.',
-        });
-      }
-
+      // A shared clear only updates tickets belonging to the requesting browser.
       if (coordinator) return confirmedClear(req, res, sessionId);
+      if (!req.sessionID || guidanceSessionOwners.get(sessionId) !== req.sessionID) {
+        return res.status(404).json({ success: false, code: 'NO_ACTIVE_RECORDS' });
+      }
       await removeCase(req.sessionID, sessionId);
 
       res.json({
@@ -3847,7 +3840,7 @@ export async function registerRoutes(
       let sessionIdHash: string | undefined;
       if (parsed.data.sessionIdHash) {
         const { createHash } = await import('crypto');
-        if (!await registerAssociated(req, parsed.data.sessionIdHash)) return unconfirmed(res);
+        if (!await registerAssociated(req, parsed.data.sessionIdHash)) return res.status(404).json({ success: false, error: 'Session not found or expired' });
         sessionIdHash = createHash('sha256').update(parsed.data.sessionIdHash).digest('hex');
       }
 

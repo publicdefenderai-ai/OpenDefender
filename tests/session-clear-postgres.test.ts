@@ -94,7 +94,11 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect((await call(b,'guidance/flag',cookie,'POST',{ sessionIdHash:first.id, flagReason:'unclear' })).status).toBe(200);
       expect(await inspect({ related: first.id },1)).toEqual([1,1,1]);
       expect((await call(a,path,cookie)).status).toBe(200);
-      expect((await call(b,'session/' + first.id,foreign.cookie,'DELETE')).status).toBe(403);
+      for(const id of [first.id, 'missing']){
+        const denied=await call(b,'session/'+id,foreign.cookie,'DELETE');
+        expect(denied.status).toBe(404);
+        expect(await denied.json()).toEqual({success:false,code:'NO_ACTIVE_RECORDS'});
+      }
       expect((await call(a,path,cookie)).status).toBe(200);
       expect((await call(b,'session/' + first.id,cookie,'DELETE')).status).toBe(200);
       expect((await call(b,feedbackPath,cookie)).status).toBe(404);
@@ -102,11 +106,13 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       expect(await inspect({ related: first.id },1)).toEqual([0,0,0]);
       // Retry on the original worker, as can happen after a lost response.
       expect((await call(a,'session/' + first.id,cookie,'DELETE')).status).toBe(200);
-      expect((await call(b,'guidance/flag',cookie,'POST',{ sessionIdHash:first.id, flagReason:'unclear' })).status).toBe(503);
+      expect((await call(b,'guidance/flag',cookie,'POST',{ sessionIdHash:first.id, flagReason:'unclear' })).status).toBe(404);
       expect((await call(a,path,cookie)).status).toBe(404);
       expect((await call(b,'legal-guidance/' + second.id,cookie)).status).toBe(200);
+      // Once acknowledged records have been collected there is no proof of a
+      // prior case. Use the same no-active-records result as any unknown ID.
       await pool.query('DELETE FROM public.session_clear_tickets WHERE acknowledged');
-      expect((await call(a,'session/' + first.id,cookie,'DELETE')).status).toBe(200);
+      expect((await call(a,'session/' + first.id,cookie,'DELETE')).status).toBe(404);
       const third = await create(a,cookie);
       expect((await call(b,'session/clear',cookie,'POST',{sessionId:first.id})).status).toBe(200);
       expect(await inspect({ read: third.id })).toBe(false);
@@ -160,6 +166,13 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
       const local = new SessionClear(pool, 'synthetic-test-secret');
       clearInterval(local['timer']);
       // A registration which was already pending at clear must not survive.
+      const pendingCase=await local.register('newOwner','unsaved',async()=>{},false,performance.now(),true);
+      expect(await local.ownsLiveCase('newOwner','unsaved')).toBe(false);
+      expect(await local.register('newOwner','unsaved',async()=>{},true)).toBeNull();
+      expect(await local.confirmSaved(pendingCase!,'newOwner','wrong')).toBe(false);
+      expect(await local.confirmSaved(pendingCase!,'newOwner','unsaved')).toBe(true);
+      expect(await local.ownsLiveCase('newOwner','unsaved')).toBe(true);
+      await local.clear('newOwner');
       const waiting = local.register('racing','waiting',async () => {});
       const clearing = local.clear('racing');
       await expect(waiting).rejects.toBeInstanceOf(RegistrationCleared);
@@ -216,7 +229,7 @@ describe.skipIf(!localSocket)('cross-process session removal', () => {
         await local.close();
         expect((await pool.query('SELECT 1 FROM public.session_clear_workers WHERE worker=$1',[workerId])).rowCount).toBe(0);
         expect(await replacement.clear('owner')).toBe(true);
-        expect(await replacement.clear('owner','missing')).toBe(true);
+        expect(await replacement.clear('owner','missing')).toBe('empty');
         // Simulate a crash by expiring a paused worker's lease on the database clock.
         const old = new SessionClear(pool, 'synthetic-test-secret');
         clearInterval(old['timer']);

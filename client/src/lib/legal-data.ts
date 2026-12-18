@@ -209,7 +209,7 @@ export const legalDataApi = {
 
   async getLegalGuidance(sessionId: string): Promise<{ success: boolean; guidance: LegalGuidance; case: any }> {
     // Use fetch directly rather than apiRequest so we can read the JSON body on a
-    // 403 response.  apiRequest calls throwIfResNotOk which consumes the body via
+    // 404 response.  apiRequest calls throwIfResNotOk which consumes the body via
     // res.text() before throwing — making the SESSION_EXPIRED code unreadable.
     const response = await fetch(`/api/legal-guidance/${sessionId}`, {
       method: 'GET',
