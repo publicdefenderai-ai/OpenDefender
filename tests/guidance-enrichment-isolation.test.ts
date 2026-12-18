@@ -52,3 +52,14 @@ it('ignores late errors for cleared cases and still invalidates all work on a gl
   expect(a.status()).toBe('pending');
   expect(b.updated).not.toHaveBeenCalled();
 });
+
+it('preserves core findings and merges distinct source findings without rescoring',async()=>{
+  const core={type:'timeline_issue',message:'Filing trigger',severity:'warning'};
+  const more={type:'weak_precedents',message:'Optional sources',severity:'info'};
+  const plan={validation:{issues:[core],confidenceScore:0.6,isValid:false}};
+  vi.mocked(validateLegalGuidance).mockResolvedValueOnce({issues:[core,more],confidenceScore:1,isValid:true,sourceEnrichment:{status:'complete'}} as any);
+  const done=vi.fn();
+  startOptionalSourceEnrichment(plan as any,{jurisdiction:'AZ',charges:[]},Date.now(),done,'merge');
+  await vi.waitFor(()=>expect(done).toHaveBeenCalled());
+  expect(plan.validation).toMatchObject({issues:[core,more],isValid:false,confidenceScore:0.6,sourceEnrichment:{status:'complete'}});
+});

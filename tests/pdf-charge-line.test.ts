@@ -6,13 +6,13 @@ import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from "../shared/new-york-placehol
  * Tests (all target lines 444–451 of client/src/lib/pdf-generator.ts):
  *
  *  A. verifiedCitation populated →
- *     row reads "Murder in the First Degree (Ala. Code § 13A-6-2) - FELONY"
+ *     row reads "Murder (Ala. Code § 13A-6-2) - FELONY"
  *
  *  B. verifiedCitation is null →
- *     row reads "Murder in the First Degree - FELONY" (no parenthetical)
+ *     row reads "Murder - FELONY" (no parenthetical)
  *
  *  C. verifiedCitation is absent (field omitted entirely) →
- *     row reads "Murder in the First Degree - FELONY" (no parenthetical)
+ *     row reads "Murder - FELONY" (no parenthetical)
  *
  *  D. Multiple charges — first charge carries the "Charges" label;
  *     subsequent charges carry an empty label.
@@ -67,7 +67,7 @@ vi.mock('jspdf-autotable', () => ({
 }));
 
 vi.mock('@shared/charge-explanations', () => ({
-  getChargeExplanation: vi.fn().mockReturnValue(null),
+  getGuidanceChargeExplanation: vi.fn().mockReturnValue(null),
 }));
 
 vi.mock('@shared/legal-documents', () => ({
@@ -146,7 +146,7 @@ function makeGuidance(
     chargeClassifications,
     caseData: {
       jurisdiction: 'AL',
-      charges: 'murder-first-degree',
+      charges: 'murder',
       caseStage: 'arraignment',
       custodyStatus: 'detained',
       hasAttorney: false,
@@ -171,6 +171,12 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     clearCaptured();
     vi.clearAllMocks();
     mockDoc.splitTextToSize.mockImplementation((t: string) => [t]);
+  });
+
+  it('requires a new selection for an unsupported degree before printing a saved plan', async () => {
+    const stale = makeGuidance([{id: 'al-murder-in-the-first-degree', name: 'Murder in the First Degree', code: '13A-6-2', classification: 'felony'}]);
+    await expect(generateGuidancePDF(stale, 'en')).rejects.toThrow('degree of the charge');
+    expect(mockDoc.save).not.toHaveBeenCalled();
   });
 
   it('warns on ambiguous saved codes outside the authority states and omits stale citations', async () => {
@@ -276,7 +282,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     generateGuidancePDF(
       makeGuidance([
         {
-          name: 'murder-in-the-first-degree',
+          name: 'murder',
           classification: 'felony',
           code: 'Ala. Code § 13A-6-2',
           verifiedCitation: 'Ala. Code § 13A-6-2',
@@ -288,7 +294,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     const rows = chargeRows();
     expect(rows).toHaveLength(1);
     expect(rows[0]).toBe(
-      'Murder In The First Degree (Ala. Code § 13A-6-2) - FELONY',
+      'Murder (Ala. Code § 13A-6-2) - FELONY',
     );
   });
 
@@ -298,7 +304,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     generateGuidancePDF(
       makeGuidance([
         {
-          name: 'murder-in-the-first-degree',
+          name: 'murder',
           classification: 'felony',
           code: 'Ala. Code § 13A-6-2',
           verifiedCitation: null,
@@ -309,7 +315,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
 
     const rows = chargeRows();
     expect(rows).toHaveLength(1);
-    expect(rows[0]).toBe('Murder In The First Degree - FELONY');
+    expect(rows[0]).toBe('Murder - FELONY');
     expect(rows[0]).not.toContain('(');
   });
 
@@ -319,7 +325,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     generateGuidancePDF(
       makeGuidance([
         {
-          name: 'murder-in-the-first-degree',
+          name: 'murder',
           classification: 'felony',
           code: 'Ala. Code § 13A-6-2',
           // verifiedCitation intentionally omitted
@@ -330,7 +336,7 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
 
     const rows = chargeRows();
     expect(rows).toHaveLength(1);
-    expect(rows[0]).toBe('Murder In The First Degree - FELONY');
+    expect(rows[0]).toBe('Murder - FELONY');
     expect(rows[0]).not.toContain('(');
   });
 
@@ -340,13 +346,13 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     generateGuidancePDF(
       makeGuidance([
         {
-          name: 'murder-in-the-first-degree',
+          name: 'murder',
           classification: 'felony',
           code: 'Ala. Code § 13A-6-2',
           verifiedCitation: 'Ala. Code § 13A-6-2',
         },
         {
-          name: 'assault-second-degree',
+          name: 'assault',
           classification: 'misdemeanor',
           code: 'Ala. Code § 13A-6-21',
           verifiedCitation: 'Ala. Code § 13A-6-21',
@@ -372,13 +378,13 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     generateGuidancePDF(
       makeGuidance([
         {
-          name: 'murder-in-the-first-degree',
+          name: 'murder',
           classification: 'felony',
           code: 'Ala. Code § 13A-6-2',
           verifiedCitation: 'Ala. Code § 13A-6-2',
         },
         {
-          name: 'assault-second-degree',
+          name: 'assault',
           classification: 'misdemeanor',
           code: 'Ala. Code § 13A-6-21',
           verifiedCitation: null,
@@ -391,10 +397,10 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
     expect(rows).toHaveLength(2);
     // First charge — verified
     expect(rows[0]).toBe(
-      'Murder In The First Degree (Ala. Code § 13A-6-2) - FELONY',
+      'Murder (Ala. Code § 13A-6-2) - FELONY',
     );
     // Second charge — unverified
-    expect(rows[1]).toBe('Assault Second Degree - MISDEMEANOR');
+    expect(rows[1]).toBe('Assault - MISDEMEANOR');
     expect(rows[1]).not.toContain('(');
   });
 
@@ -415,7 +421,8 @@ describe('generateGuidancePDF — charge summary row citation logic', () => {
       };
     });
 
-    generateGuidancePDF(makeGuidance(charges), 'en');
+    const guidance = makeGuidance(charges);
+    generateGuidancePDF({ ...guidance, caseData: { ...guidance.caseData, jurisdiction: 'CA', charges: chargeIds.join(', ') } }, 'en');
 
     const rows = chargeRows();
     expect(rows).toHaveLength(3);

@@ -1,3 +1,4 @@
+import { JURISDICTION_DEADLINE_RULES } from '@shared/jurisdiction-procedure-rules';
 /**
  * Legal Accuracy Validation Service
  *
@@ -14,7 +15,7 @@
  * Tier 2 - Case Law Validation (Secondary):
  * 1. Precedent Search - Finds similar cases via CourtListener semantic search
  * 2. Relevance Scoring - Weights cases by jurisdiction, charge category, court level
- * 3. Corroboration Check - Requires multiple precedents to boost confidence
+ * 3. Corroboration Check - Reported separately from local checks
  *
  * Tier 3 - Live Statute Lookup (Citation Fallback, requires OPENLAWS_API_KEY):
  * When a citation is not found in the local statute database, OpenLaws API is
@@ -24,11 +25,13 @@
 
 import { arizonaCustody } from './arizona-guidance';
 import { storage } from '../storage';
-import { criminalCharges, getChargeById, getChargesByJurisdiction } from '@shared/criminal-charges';
-import { JURISDICTION_DEADLINE_RULES } from '@shared/jurisdiction-procedure-rules';
+import { classifyChargesForGuidance, getChargeById } from '@shared/criminal-charges';
+import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
+import { hasProceduralClock, hasSentencingClaim } from '@shared/guidance-claims';
 import { openLawsClient } from './openlaws-client';
 import { caseLawValidator, type PrecedentCase, type CaseLawValidationResult } from './case-law-validator';
 import { devLog, opsLog } from '../utils/dev-logger';
+import { referenceMatch, withoutHousingProgram } from '@shared/guidance-references';
 import { recordProviderMetric } from './operations-metrics';
 
 const LIVE_SOURCE_TIMEOUT_MS = 12_000;
@@ -83,6 +86,9 @@ export interface ValidationResult {
 }
 
 export interface LegalValidationOptions {
+  // Set only by server call sites. A missing option checks the input as
+  // untrusted prose. null means assembled rules or already screened output.
+  providerNarrative?: GuidanceToValidate | null;
   /** Skip network providers during the fast, user-facing validation phase. */
   includeExternalSources?: boolean;
 }
@@ -95,7 +101,7 @@ interface GuidanceToValidate {
   deadlines?: Array<{ event: string; timeframe: string; description: string; priority: string; daysFromNow?: number }>;
   rights?: string[];
   warnings?: string[];
-  chargeClassifications?: Array<{ code?: string; title: string; classification: string; maxPenalty: string }>;
+  chargeClassifications?: Array<{ id?: string; name?: string; code?: string; verifiedCitation?: string | null; title: string; classification: string; categories?: string[]; maxPenalty: string }>;
   timeline?: Array<{ stage: string; description: string; timeframe: string; completed: boolean }>;
 }
 
@@ -106,86 +112,17 @@ export interface CaseContext {
   custodyStatus?: string;
 }
 
-const CITATION_PATTERNS = [
-  /(?:§|section)\s*(\d+[\w.-]*)/gi,
-  /(\d+)\s+(?:U\.?S\.?C\.?|USC)\s*§?\s*(\d+)/gi,
-  /(?:Cal\.?\s*)?(?:Penal|Pen\.?)\s*(?:Code)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:N\.?Y\.?\s*)?(?:Penal|Pen\.?)\s*(?:Law)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:Tex\.?\s*)?(?:Penal|Pen\.?)\s*(?:Code)?\s*§?\s*(\d+[\w.-]*)/gi,
-  /(?:Fla\.?\s*)?(?:Stat\.?|Statutes?)\s*§?\s*(\d+[\w.-]*)/gi,
-];
-
-const PENALTY_PATTERNS = [
-  /(\d+)\s*(?:to\s*)?(\d+)?\s*years?(?:\s+(?:in\s+)?(?:prison|jail|incarceration))?/gi,
-  /(?:up\s+to\s+)?(\d+)\s*years?\s*(?:imprisonment|prison|jail)/gi,
-  /\$\s*([\d,]+)(?:\s*(?:to|-)?\s*\$?\s*([\d,]+))?\s*(?:fine)?/gi,
-  /(?:life|death)\s*(?:imprisonment|sentence|penalty)/gi,
-  /(\d+)\s*(?:months?|days?)\s*(?:in\s+)?(?:prison|jail)?/gi,
-  /(misdemeanor|felony|infraction)/gi,
-];
-
-// JURISDICTION_DEADLINE_RULES is imported from @shared/jurisdiction-procedure-rules
-// That file covers all 50 states + DC + federal. Do not add rules inline here.
-
+// Prefer one qualified citation to overlapping fragments (e.g. USC and §).
+const legalReference = /(?:\b\d+\s+U\.?S\.?C\.?\s*§?|\b(?:(?:Cal(?:ifornia)?|New York|N\.?Y|Tex(?:as)?|Fla|Florida)\.?\s*)?(?:(?:Penal|Pen\.?)\s*(?:Code|Law)|Stat\.?|Statutes?)\s*§?|§+|\bsection\b)\s*\d[\w-]*(?:\.[\w-]+)*(?:\(\w+\))*/gi;
 function extractCitations(text: string): string[] {
-  const citations: string[] = [];
-  
-  for (const pattern of CITATION_PATTERNS) {
-    const matches = Array.from(text.matchAll(new RegExp(pattern.source, pattern.flags)));
-    for (const match of matches) {
-      citations.push(match[0].trim());
-    }
-  }
-  
-  return Array.from(new Set(citations));
+  return [...new Set(withoutHousingProgram(text).match(legalReference) ?? [])];
 }
 
-function extractPenalties(text: string): Array<{ raw: string; years?: number; fine?: number; type?: string }> {
-  const penalties: Array<{ raw: string; years?: number; fine?: number; type?: string }> = [];
-  
-  for (const pattern of PENALTY_PATTERNS) {
-    const matches = Array.from(text.matchAll(new RegExp(pattern.source, pattern.flags)));
-    for (const match of matches) {
-      const penalty: { raw: string; years?: number; fine?: number; type?: string } = { raw: match[0] };
-      
-      if (match[0].toLowerCase().includes('year')) {
-        penalty.years = parseInt(match[1]) || undefined;
-      }
-      if (match[0].includes('$')) {
-        penalty.fine = parseInt(match[1]?.replace(/,/g, '')) || undefined;
-      }
-      if (/felony|misdemeanor|infraction/i.test(match[0])) {
-        penalty.type = match[0].toLowerCase();
-      }
-      
-      penalties.push(penalty);
-    }
-  }
-  
-  return penalties;
-}
-
-function normalizeJurisdiction(jurisdiction: string): string {
-  const normalized = jurisdiction.toUpperCase().trim();
-  
-  const stateMap: Record<string, string> = {
-    'CALIFORNIA': 'CA', 'TEXAS': 'TX', 'FLORIDA': 'FL', 'NEW YORK': 'NY',
-    'PENNSYLVANIA': 'PA', 'ILLINOIS': 'IL', 'OHIO': 'OH', 'GEORGIA': 'GA',
-    'NORTH CAROLINA': 'NC', 'MICHIGAN': 'MI', 'NEW JERSEY': 'NJ',
-    'VIRGINIA': 'VA', 'WASHINGTON': 'WA', 'ARIZONA': 'AZ', 'MASSACHUSETTS': 'MA',
-    'TENNESSEE': 'TN', 'INDIANA': 'IN', 'MISSOURI': 'MO', 'MARYLAND': 'MD',
-    'WISCONSIN': 'WI', 'COLORADO': 'CO', 'MINNESOTA': 'MN', 'SOUTH CAROLINA': 'SC',
-    'ALABAMA': 'AL', 'LOUISIANA': 'LA', 'KENTUCKY': 'KY', 'OREGON': 'OR',
-    'OKLAHOMA': 'OK', 'CONNECTICUT': 'CT', 'UTAH': 'UT', 'IOWA': 'IA',
-    'NEVADA': 'NV', 'ARKANSAS': 'AR', 'MISSISSIPPI': 'MS', 'KANSAS': 'KS',
-    'NEW MEXICO': 'NM', 'NEBRASKA': 'NE', 'WEST VIRGINIA': 'WV', 'IDAHO': 'ID',
-    'HAWAII': 'HI', 'NEW HAMPSHIRE': 'NH', 'MAINE': 'ME', 'MONTANA': 'MT',
-    'RHODE ISLAND': 'RI', 'DELAWARE': 'DE', 'SOUTH DAKOTA': 'SD', 'NORTH DAKOTA': 'ND',
-    'ALASKA': 'AK', 'VERMONT': 'VT', 'WYOMING': 'WY', 'DISTRICT OF COLUMBIA': 'DC',
-    'FEDERAL': 'federal',
-  };
-  
-  return stateMap[normalized] || normalized;
+function sameCitation(reference: string, stored: string, allowShort: boolean) {
+  return [stored, ...extractCitations(stored)].some(full => {
+    const match = referenceMatch(reference, full, allowShort);
+    return match === 'exact' || match === 'parent';
+  });
 }
 
 async function validateCitations(
@@ -219,13 +156,14 @@ async function validateCitations(
     return { verified: 0, total: 0, issues: [], openLawsStatus: 'not_run' };
   }
   
-  const normalizedJurisdiction = normalizeJurisdiction(jurisdiction);
+  const state = normalizeJurisdictionCode(jurisdiction);
+  const normalizedJurisdiction = state === 'federal' ? state : state.toUpperCase();
   const statutes = await storage.getStatutes(normalizedJurisdiction);
   const federalStatutes = normalizedJurisdiction !== 'federal' 
     ? await storage.getStatutes('federal') 
     : [];
   
-  const allStatutes = [...statutes, ...federalStatutes];
+
   let openLawsStatus: 'available' | 'unavailable' | 'not_run' = includeLiveStatuteLookup ? 'unavailable' : 'not_run';
   let lookupFailed = false;
   const sourceController = includeLiveStatuteLookup ? new AbortController() : undefined;
@@ -235,12 +173,18 @@ async function validateCitations(
   
   try {
     for (const citation of citations) {
-      const found = allStatutes.some(statute =>
-        statute.citation.toLowerCase().includes(citation.toLowerCase()) ||
-        citation.toLowerCase().includes(statute.section?.toLowerCase() || '')
-      );
-    
-      if (found) {
+      const found = statutes.some(statute => sameCitation(citation, statute.citation, normalizedJurisdiction !== 'federal')) ||
+        federalStatutes.some(statute => sameCitation(citation, statute.citation, false));
+
+      // Finding a parent section establishes a navigation target only.
+      // Do not award subsection credit or penalize a user for an incomplete index.
+      const parentOnly = !found && [...statutes,...federalStatutes].some(row =>
+        referenceMatch(citation,row.citation,normalizedJurisdiction !== 'federal') === 'child');
+      if (parentOnly) {
+        total--;
+        issues.push({type:'citation_not_found',field:'citations',severity:'info',
+          message:'The section is available. The exact subdivision has not been confirmed.'});
+      } else if (found) {
         verified++;
       } else {
         // Tier 3: OpenLaws live lookup as authoritative fallback before flagging.
@@ -284,131 +228,40 @@ async function validateCitations(
   return { verified, total, issues, openLawsStatus };
 }
 
-async function validatePenalties(
-  guidance: GuidanceToValidate,
-  context: CaseContext
-): Promise<{ verified: number; total: number; issues: ValidationIssue[] }> {
+function checkCatalog(guidance: GuidanceToValidate, context: CaseContext) {
   const issues: ValidationIssue[] = [];
-  let verified = 0;
-  let total = 0;
-  
-  const chargeClassifications = guidance.chargeClassifications || [];
-  total = chargeClassifications.length;
-  
-  if (total === 0) {
-    return { verified: 0, total: 0, issues: [] };
+  const jurisdiction = normalizeJurisdictionCode(context.jurisdiction).toUpperCase();
+  const ids = [...new Set((Array.isArray(context.charges) ? context.charges : [context.charges]).filter(Boolean))];
+  const selected = new Map(classifyChargesForGuidance(ids).map(row => [row.id, row]));
+  const expected = new Map(selected);
+  for (const id of selected.keys()) {
+    if (getChargeById(id)?.jurisdiction.toUpperCase() === jurisdiction) continue;
+    expected.delete(id);
+    issues.push({ type: 'jurisdiction_mismatch', severity: 'error', field: 'charges',
+      message: 'A charge does not match the selected jurisdiction.' });
   }
-  
-  const normalizedJurisdiction = normalizeJurisdiction(context.jurisdiction);
-  const chargeIds = Array.isArray(context.charges) ? context.charges : [context.charges];
-  
-  for (const classification of chargeClassifications) {
-    let matchFound = false;
-    
-    for (const chargeId of chargeIds) {
-      const charge = getChargeById(chargeId);
-      
-      if (charge) {
-        if (charge.category.toLowerCase() === classification.classification.toLowerCase()) {
-          matchFound = true;
-        } else if (
-          charge.maxPenalty.toLowerCase().includes(classification.maxPenalty.toLowerCase()) ||
-          classification.maxPenalty.toLowerCase().includes(charge.maxPenalty.toLowerCase())
-        ) {
-          matchFound = true;
-        }
-      }
-    }
-    
-    const jurisdictionCharges = getChargesByJurisdiction(normalizedJurisdiction);
-    if (!matchFound && jurisdictionCharges.length > 0) {
-      const similarCharge = jurisdictionCharges.find(c => 
-        c.name.toLowerCase().includes(classification.title.toLowerCase()) ||
-        classification.title.toLowerCase().includes(c.name.toLowerCase())
-      );
-      
-      if (similarCharge) {
-        if (similarCharge.category.toLowerCase() !== classification.classification.toLowerCase()) {
-          issues.push({
-            type: 'penalty_mismatch',
-            severity: 'warning',
-            field: 'chargeClassifications',
-            message: `Classification mismatch for "${classification.title}"`,
-            aiValue: classification.classification,
-            expectedValue: similarCharge.category,
-            suggestion: `Our records show this is typically a ${similarCharge.category}, not ${classification.classification}`,
-          });
-        } else {
-          matchFound = true;
-        }
-      }
-    }
-    
-    if (matchFound) {
-      verified++;
-    }
-  }
-  
-  return { verified, total, issues };
-}
+  if (selected.size !== ids.length) issues.push({ type: 'charge_not_found', severity: 'warning',
+    field: 'charges', message: 'A selected charge could not be matched exactly.' });
 
-async function validateCharges(
-  context: CaseContext
-): Promise<{ verified: number; total: number; issues: ValidationIssue[] }> {
-  const issues: ValidationIssue[] = [];
-  const chargeIds = Array.isArray(context.charges) ? context.charges : [context.charges];
+  const seen = new Set<string>();
   let verified = 0;
-  const total = chargeIds.length;
-  
-  const normalizedJurisdiction = normalizeJurisdiction(context.jurisdiction);
-  
-  for (const chargeId of chargeIds) {
-    const charge = getChargeById(chargeId);
-    
-    if (charge) {
-      if (charge.jurisdiction.toUpperCase() === normalizedJurisdiction.toUpperCase() ||
-          charge.jurisdiction.toLowerCase() === 'federal') {
-        verified++;
-      } else {
-        issues.push({
-          type: 'jurisdiction_mismatch',
-          severity: 'warning',
-          field: 'charges',
-          message: `Charge "${charge.name}" is from ${charge.jurisdiction}, but case jurisdiction is ${normalizedJurisdiction}`,
-          aiValue: charge.jurisdiction,
-          expectedValue: normalizedJurisdiction,
-          suggestion: 'Verify that the correct jurisdiction-specific charge was selected',
-        });
-        verified++;
-      }
-    } else {
-      const possibleMatch = criminalCharges.find(c => 
-        c.id.toLowerCase().includes(chargeId.toLowerCase()) ||
-        c.name.toLowerCase().includes(chargeId.toLowerCase())
-      );
-      
-      if (possibleMatch) {
-        verified++;
-        issues.push({
-          type: 'charge_not_found',
-          severity: 'info',
-          field: 'charges',
-          message: `Charge ID "${chargeId}" matched to "${possibleMatch.name}" by partial match`,
-          suggestion: 'Consider using the exact charge ID for better accuracy',
-        });
-      } else {
-        issues.push({
-          type: 'charge_not_found',
-          severity: 'warning',
-          field: 'charges',
-          message: `Charge "${chargeId}" not found in our database`,
-          suggestion: 'This may be a valid charge not yet in our database, or a typo',
-        });
-      }
+  const classifications = guidance.chargeClassifications ?? [];
+  for (const actual of classifications) {
+    const row = actual.id && expected.get(actual.id);
+    if (!row || seen.has(row.id) || actual.title !== row.title || actual.name !== row.name ||
+        actual.classification !== row.classification || (actual.code ?? '') !== (row.code ?? '') ||
+        JSON.stringify(actual.categories) !== JSON.stringify(row.categories) ||
+        actual.verifiedCitation !== row.verifiedCitation || actual.maxPenalty !== row.maxPenalty) {
+      issues.push({ type: 'penalty_mismatch', severity: 'error', field: 'chargeClassifications',
+        message: 'A charge or penalty does not match its selected source record.' });
+      continue;
     }
+    seen.add(row.id);
+    if (row.maxPenalty && row.verifiedCitation) verified++;
   }
-  
-  return { verified, total, issues };
+  // Count an omitted or withheld penalty as unverified, never as a pass.
+  return { issues, charges: { total: ids.length, verified: expected.size },
+    penalties: { total: Math.max(ids.length, classifications.length), verified } };
 }
 
 export function wrongArizonaTrigger(text: string) {
@@ -457,113 +310,37 @@ export function invalidArizonaArraignment(text: string, status: string | undefin
   return false;
 }
 
-function validateTimelines(
-  guidance: GuidanceToValidate,
-  jurisdiction: string,
-  custodyStatus?: string
-): { issues: ValidationIssue[] } {
+function checkNarrative(guidance: GuidanceToValidate): ValidationIssue[] {
   const issues: ValidationIssue[] = [];
-  const normalizedJurisdiction = normalizeJurisdiction(jurisdiction);
-  const rules = JURISDICTION_DEADLINE_RULES[normalizedJurisdiction] || JURISDICTION_DEADLINE_RULES['federal'];
-  
-  const deadlines = guidance.deadlines || [];
-  
-  for (const deadline of deadlines) {
-    const eventLower = deadline.event.toLowerCase();
-    const timeframeLower = deadline.timeframe.toLowerCase();
-    
-    const az = normalizedJurisdiction === 'AZ';
-    if (eventLower.includes('arraignment') || (az && /lectura de cargos|提审/u.test(eventLower))) {
-      const hours = extractHoursFromTimeframe(timeframeLower);
-      const mismatch = az && rules.releasedArraignmentHours
-        ? invalidArizonaArraignment(timeframeLower, custodyStatus, rules.arraignmentHours, rules.releasedArraignmentHours)
-        : hours !== null && Math.abs(hours - rules.arraignmentHours) > 24;
-      if (az && wrongArizonaTrigger(timeframeLower)) {
-        issues.push(arizonaTriggerWarning());
-      } else if (mismatch && az) {
-        // A free-text heuristic cannot reliably adjudicate alternative conditions.
-        // Never log the user's text or lower their score for this diagnostic.
-        devLog('validator', 'Arizona arraignment timing needs context');
-      } else if (mismatch) {
-        issues.push({
-          type: 'timeline_issue',
-          severity: 'warning',
-          field: 'deadlines',
-          message: `Arraignment deadline may not match ${normalizedJurisdiction} rules`,
-          aiValue: deadline.timeframe,
-          expectedValue: rules.arraignment,
-          suggestion: az ? rules.arraignment : `In ${normalizedJurisdiction}, arraignment typically occurs within ${rules.arraignment}`,
-        });
+
+  function visit(value: unknown, field: string) {
+    if (typeof value === 'string') {
+      if (hasProceduralClock(value, field === 'timeframe') && !issues.some(i => i.type === 'timeline_issue')) {
+        issues.push({ type: 'timeline_issue', severity: 'warning', field,
+          message: 'The timing depends on the triggering event and applicable court rules.' });
+      }
+      if (hasSentencingClaim(value) && !issues.some(i => i.type === 'penalty_mismatch')) {
+        issues.push({ type: 'penalty_mismatch', severity: 'error', field,
+          message: 'A narrative penalty could not be verified against a selected record.' });
+      }
+    } else if (value && typeof value === 'object') {
+      for (const [key, item] of Object.entries(value)) {
+        visit(item, key === 'timeframe' ? key : field);
       }
     }
-    
-    if (eventLower.includes('speedy trial') || eventLower.includes('trial deadline')) {
-      issues.push({
-        type: 'timeline_issue',
-        severity: 'info',
-        field: 'deadlines',
-        message: `Speedy trial reference detected - ${normalizedJurisdiction} rule: ${rules.speedy_trial}`,
-        aiValue: deadline.timeframe,
-        expectedValue: rules.speedy_trial,
-      });
-    }
   }
-  
-  return { issues };
-}
-
-function extractHoursFromTimeframe(timeframe: string): number | null {
-  const hoursMatch = timeframe.match(/(\d+)\s*hours?/i);
-  if (hoursMatch) return parseInt(hoursMatch[1]);
-  
-  const daysMatch = timeframe.match(/(\d+)\s*days?/i);
-  if (daysMatch) return parseInt(daysMatch[1]) * 24;
-  
-  return null;
-}
-
-function calculateConfidenceScore(result: Omit<ValidationResult, 'confidenceScore' | 'summary'>): number {
-  const { validatedData, issues, checksPerformed, checksPassed } = result;
-  
-  if (checksPerformed === 0) return 0.5;
-  
-  let score = checksPassed / checksPerformed;
-  
-  const errorCount = issues.filter(i => i.severity === 'error').length;
-  const warningCount = issues.filter(i => i.severity === 'warning').length;
-  
-  score -= errorCount * 0.15;
-  score -= warningCount * 0.05;
-  
-  if (validatedData.citationsTotal > 0) {
-    score += (validatedData.citationsVerified / validatedData.citationsTotal) * 0.1;
+  for (const [key, value] of Object.entries(guidance)) {
+    if (!['chargeClassifications', 'validation', 'caseData', 'usageMetrics'].includes(key)) visit(value, key);
   }
-  
-  if (validatedData.jurisdictionMatch) {
-    score += 0.1;
-  }
-  
-  return Math.max(0, Math.min(1, score));
+  return issues;
 }
 
 function generateSummary(result: Omit<ValidationResult, 'summary'>): string {
-  const { confidenceScore, validatedData, issues } = result;
-  
+  const { validatedData, issues } = result;
   const errorCount = issues.filter(i => i.severity === 'error').length;
   const warningCount = issues.filter(i => i.severity === 'warning').length;
-  
-  let summary = '';
-  
-  if (confidenceScore >= 0.9) {
-    summary = 'High confidence: Guidance aligns well with our legal databases. ';
-  } else if (confidenceScore >= 0.7) {
-    summary = 'Good confidence: Guidance is mostly accurate with minor notes. ';
-  } else if (confidenceScore >= 0.5) {
-    summary = 'Moderate confidence: Some information could not be verified. ';
-  } else {
-    summary = 'Low confidence: Several items require verification. ';
-  }
-  
+  let summary = 'Automated source checks do not establish legal accuracy. ';
+
   if (validatedData.citationsTotal > 0) {
     summary += `Verified ${validatedData.citationsVerified}/${validatedData.citationsTotal} citations. `;
   }
@@ -627,33 +404,36 @@ async function validateLegalGuidanceInternal(
   let tier1ChecksPerformed = 0;
   let tier1ChecksPassed = 0;
   
-  const citationResult = await validateCitations(guidance, context.jurisdiction, includeExternalSources);
+  const provider = options.providerNarrative === undefined ? guidance : options.providerNarrative;
+  const citationResult = await validateCitations(provider ?? {}, context.jurisdiction, includeExternalSources);
   tier1Issues.push(...citationResult.issues);
   if (citationResult.total > 0) {
-    tier1ChecksPerformed++;
-    if (citationResult.verified >= citationResult.total * 0.5) tier1ChecksPassed++;
+    tier1ChecksPerformed += citationResult.total;
+    tier1ChecksPassed += citationResult.verified;
   }
-  
-  const penaltyResult = await validatePenalties(guidance, context);
-  tier1Issues.push(...penaltyResult.issues);
-  if (penaltyResult.total > 0) {
-    tier1ChecksPerformed++;
-    if (penaltyResult.verified >= penaltyResult.total * 0.5) tier1ChecksPassed++;
+
+  const { issues, charges: chargeResult, penalties: penaltyResult } = checkCatalog(guidance, context);
+  const prose = provider;
+  if (prose && normalizeJurisdictionCode(context.jurisdiction)==='az') {
+    const rules=JURISDICTION_DEADLINE_RULES.AZ;
+    for(const d of prose.deadlines ?? []) {
+      if (!/arraignment|lectura de cargos|提审/i.test(d.event) || typeof d.timeframe!=='string') continue;
+      if (wrongArizonaTrigger(d.timeframe)) tier1Issues.push(arizonaTriggerWarning());
+      else if (rules.releasedArraignmentHours && invalidArizonaArraignment(d.timeframe,context.custodyStatus,rules.arraignmentHours,rules.releasedArraignmentHours))
+        devLog('validator','Arizona arraignment timing needs context');
+    }
   }
-  
-  const chargeResult = await validateCharges(context);
-  tier1Issues.push(...chargeResult.issues);
-  tier1ChecksPerformed++;
-  if (chargeResult.verified >= chargeResult.total * 0.5) tier1ChecksPassed++;
-  
-  const timelineResult = validateTimelines(guidance, context.jurisdiction, context.custodyStatus);
-  tier1Issues.push(...timelineResult.issues);
-  
-  const jurisdictionMatch = chargeResult.issues.filter(i => i.type === 'jurisdiction_mismatch').length === 0;
-  
-  // Calculate Tier 1 score
-  const tier1Score = tier1ChecksPerformed > 0 ? tier1ChecksPassed / tier1ChecksPerformed : 1;
-  
+  // Text patterns are diagnostic only. Record fixed categories without copying
+  // narrative, answers or field values into logs. Keep structured checks strict.
+  if (prose) for (const hint of checkNarrative(prose)) {
+    devLog('validator', 'Provider text check: ' + hint.type);
+  }
+  tier1Issues.push(...issues);
+  tier1ChecksPerformed += chargeResult.total + penaltyResult.total;
+  tier1ChecksPassed += chargeResult.verified + penaltyResult.verified;
+  const jurisdictionMatch = !issues.some(i => i.type === 'jurisdiction_mismatch');
+  const tier1Score = tier1ChecksPerformed ? tier1ChecksPassed / tier1ChecksPerformed : 0;
+
   // Tier 2: Case Law Validation (run in parallel with result processing)
   let caseLawResult: CaseLawValidationResult | undefined;
   let tier2Issues: ValidationIssue[] = [];
@@ -714,29 +494,12 @@ async function validateLegalGuidanceInternal(
     },
   };
   
-  // Calculate combined confidence score (Tier 1: 70%, Tier 2: 30%)
-  const tier2Score = caseLawResult?.tier2Score || 0;
-  const tier2Weight = caseLawResult?.isAvailable ? 0.3 : 0;
-  const tier1Weight = 1 - tier2Weight;
-  
-  let baseConfidenceScore = calculateConfidenceScore(partialResult);
-  
-  // Apply Tier 2 boost (only if Tier 1 is valid)
-  if (caseLawResult?.isAvailable && caseLawResult.confidenceBoost > 0 && partialResult.isValid) {
-    baseConfidenceScore = Math.min(1, baseConfidenceScore + caseLawResult.confidenceBoost);
-  }
-  
-  // Calculate weighted combined score
-  const confidenceScore = caseLawResult?.isAvailable
-    ? (baseConfidenceScore * tier1Weight) + (tier2Score * tier2Weight)
-    : baseConfidenceScore;
-  
-  let summary = generateSummary({ ...partialResult, confidenceScore });
-  
-  // Append Tier 2 summary if available
-  if (caseLawResult?.isAvailable && caseLawResult.precedentsFound > 0) {
-    summary += ` ${caseLawResult.summary}`;
-  }
+  // Compatibility field measures local check coverage only. Related case law
+  // cannot verify a sentence, compensate for a mismatch or fill a missing field.
+  const confidenceScore = partialResult.isValid ? tier1Score : 0;
+  const tier2Score = caseLawResult?.tier2Score ?? 0;
+
+  const summary = generateSummary({ ...partialResult, confidenceScore });
   
   const result: ValidationResult = {
     ...partialResult,
@@ -786,7 +549,7 @@ async function validateLegalGuidanceInternal(
   };
   
   const duration = Date.now() - startTime;
-  opsLog('validator', `Validation completed in ${duration}ms - Combined Confidence: ${(confidenceScore * 100).toFixed(1)}%`);
+  opsLog('validator', `Validation completed in ${duration}ms - Local check coverage: ${(confidenceScore * 100).toFixed(1)}%`);
   if (caseLawResult?.isAvailable) {
     opsLog('validator', `Tier 2: ${caseLawResult.precedentsFound} precedents, ${caseLawResult.corroboratingCases} corroborating`);
   }

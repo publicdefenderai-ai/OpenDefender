@@ -1344,3 +1344,23 @@ describe('clear-session ownership and guidance races', () => {
   });
 
 });
+
+
+describe('public legacy catalog boundaries', () => {
+  it.each(['en', 'es', 'zh'])('omits unsupported degrees and penalties from the %s picker', async language => {
+    const res = await request(testApp).get('/api/criminal-charges')
+      .query({ jurisdiction: 'WA', language, limit: 500 }).expect(200);
+    const rows = res.body.charges;
+    expect(rows.find((row: any) => row.id === 'wa-assault-in-the-first-degree')).toMatchObject({
+      maxPenalty: '', citation: 'Wash. Rev. Code § 9A.36.011',
+    });
+    expect(rows.some((row: any) => row.id.startsWith('wa-grand-theft-in-the-'))).toBe(false);
+  });
+  it('prevents a conflicting internal number accompanying an overlay citation', async () => {
+    const res = await request(testApp).get('/api/criminal-charges')
+      .query({ jurisdiction: 'AL', limit: 500 }).expect(200);
+    const row = res.body.charges.find((item: any) => item.id === 'al-assault-on-peace-officer');
+    expect(row).toBeDefined();
+    expect(row).not.toHaveProperty('code');
+  });
+});

@@ -62,7 +62,7 @@ const { mockGetChargeExplanation } = vi.hoisted(() => {
 });
 
 vi.mock('@shared/charge-explanations', () => ({
-  getChargeExplanation: mockGetChargeExplanation,
+  getGuidanceChargeExplanation: mockGetChargeExplanation,
 }));
 
 vi.mock('@shared/legal-documents', () => ({

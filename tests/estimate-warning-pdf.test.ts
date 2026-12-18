@@ -59,7 +59,7 @@ vi.mock('jspdf-autotable', () => ({
 
 // Stub shared modules that pdf-generator imports
 vi.mock('@shared/charge-explanations', () => ({
-  getChargeExplanation: vi.fn().mockReturnValue(null),
+  getGuidanceChargeExplanation: vi.fn().mockReturnValue(null),
 }));
 
 vi.mock('@shared/legal-documents', () => ({

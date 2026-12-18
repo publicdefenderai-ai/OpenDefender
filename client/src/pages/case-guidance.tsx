@@ -1,3 +1,4 @@
+import { needsDegreeReselection } from '@shared/guidance-fact-policy';
 import { needsArizonaReselection } from '@shared/arizona-assault';
 import {
   GUIDANCE_RECOVERY_STORAGE_KEY, RECOVERY_TTL_MS, clearStoredGuidanceRecovery,
@@ -348,7 +349,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   // A blocked plan cannot be exported. Warn only for an actionable export.
   const [verifiedOhioPlan, setVerifiedOhioPlan] = useState<GuidanceViewModel | null>(null);
   const warnBeforeLeaving = !!guidanceResult && !hasExported &&
-    !needsArizonaReselection(guidanceResult) && !hasHeldNewYorkPlaceholder(guidanceResult) && !hasHeldTexasBaseline(guidanceResult) &&
+    !needsArizonaReselection(guidanceResult) && !needsDegreeReselection(guidanceResult) && !hasHeldNewYorkPlaceholder(guidanceResult) && !hasHeldTexasBaseline(guidanceResult) &&
     (!requiresOhioChargeConfirmation(guidanceResult) || verifiedOhioPlan === guidanceResult);
 
   // Navigation guard callbacks - memoized to prevent recreation
@@ -418,7 +419,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         // Older sessions can carry their jurisdiction and selected IDs only on the saved case.
         const savedCase = data.case;
         const savedState = String(savedCase?.jurisdiction ?? '').trim().toUpperCase();
-        const needsSavedIds = ['OH', 'OHIO', 'AZ', 'ARIZONA'].includes(savedState);
+        const needsSavedIds = ['OH', 'OHIO', 'AZ', 'ARIZONA'].includes(savedState) ||
+          needsDegreeReselection({ caseData: { ...guidance.caseData, jurisdiction: savedState, charges: String(savedCase?.charges ?? '') },
+            chargeClassifications: [] });
         const savedCharges = Array.isArray(savedCase?.charges) ? savedCase.charges.join(', ') : savedCase?.charges;
         setGuidanceResult(normalizeGuidance({
           ...guidance, sessionId: urlSessionId,

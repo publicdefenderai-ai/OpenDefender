@@ -1,3 +1,4 @@
+import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { priorityLabel, topicLabel } from '../locales/guidance-topics';
 import { needsArizonaReselection, ArizonaChargeConfirmationError } from '@shared/arizona-assault';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
@@ -10,7 +11,7 @@ import { isOhioPlan, canOutputOhioPlan, OhioChargeConfirmationError } from "./oh
 import { translationUnavailableNotice, translationSupplementNotice } from "@shared/translation-unavailable-notice";
 import { jsPDF } from "jspdf";
 import autoTable from "jspdf-autotable";
-import { getChargeExplanation } from "@shared/charge-explanations";
+import { getGuidanceChargeExplanation } from "@shared/charge-explanations";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";
 import { normalizeGuidance, type GuidanceViewModel } from "@shared/guidance-view-model";
 import { isTexasAmbiguousThreat, isTexasAmbiguousOfficerAssault, isTexasAmbiguousFraud, isTexasAmbiguousCollision, isTexasAmbiguousDelivery, isTexasAmbiguousVehicleBurglary, isTexasHeldCarrySelection, needsTexasChargeReselection } from "@shared/texas-reviewed";
@@ -232,6 +233,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   if (hasHeldTexasBaseline(guidance)) throw new TexasBaselineConfirmationError();
   if (needsArizonaReselection(guidance)) throw new ArizonaChargeConfirmationError(language);
   if (hasHeldNewYorkPlaceholder(guidance)) throw new NewYorkPlaceholderConfirmationError();
+  if (needsDegreeReselection(guidance)) throw new Error(degreeNotice(language));
   const doc = new jsPDF();
   const pageWidth = doc.internal.pageSize.getWidth();
   const margin = 15;
@@ -396,7 +398,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     // Some legacy exports store a full verified citation in both fields.
     // Keep that existing summary outside NY, without using it to pick a charge.
     const savedFullCitation = charge.verifiedCitation === charge.code && charge.code?.includes('§');
-    const citation = isNewYork
+    const citation = isNewYork || charge.id
       ? resolvedCharge ? getVerifiedCitation(resolvedCharge) : null
       : unresolvedCode && !savedFullCitation ? null : charge.verifiedCitation;
     return { isNewYork, resolvedCharge, citation, unresolvedCode };
@@ -833,7 +835,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       const needsReselection = unresolvedCode || ((isCalifornia || isNewYork) && !resolvedCharge);
       const explanation = needsReselection
         ? undefined
-        : getChargeExplanation(
+        : getGuidanceChargeExplanation(
             resolvedCharge?.name ?? charge.name,
             caseData.jurisdiction,
             language,

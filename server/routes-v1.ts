@@ -1,9 +1,11 @@
+import { canOfferCharge } from "@shared/guidance-fact-policy";
 import type { Express, Request, Response } from "express";
 import { Router as ExpressRouter } from "express";
 import cors from "cors";
 import rateLimit from "express-rate-limit";
 import { addChargesToSearchIndex, search, getSearchIndexStats } from "./services/search-indexer";
 import {
+  publicCharge,
   getSelectableCharges,
   getChargesByJurisdiction,
   getChargeById,
@@ -134,8 +136,8 @@ export function registerV1Routes(app: Express): void {
 
       const currentAuthoritySelectableIds = await getCurrentAuthoritySelectableChargeIds();
       let filtered = getSelectableCharges().filter((charge) =>
-        currentAuthoritySelectableIds.has(charge.id),
-      );
+        canOfferCharge(charge) && currentAuthoritySelectableIds.has(charge.id),
+      ).map(publicCharge);
 
       if (jurisdiction) {
         filtered = filtered.filter(c => 
@@ -172,7 +174,8 @@ export function registerV1Routes(app: Express): void {
 
   router.get('/charges/:id', async (req: Request, res: Response) => {
     try {
-      const charge = getChargeById(req.params.id);
+      const record = getChargeById(req.params.id);
+      const charge = record && canOfferCharge(record) ? publicCharge(record) : undefined;
       if (!charge) {
         return res.status(404).json({ success: false, error: 'Charge not found' });
       }
@@ -277,8 +280,8 @@ export function registerV1Routes(app: Express): void {
 
       const currentAuthoritySelectableIds = await getCurrentAuthoritySelectableChargeIds();
       let data = getSelectableCharges().filter((charge) =>
-        currentAuthoritySelectableIds.has(charge.id),
-      );
+        canOfferCharge(charge) && currentAuthoritySelectableIds.has(charge.id),
+      ).map(publicCharge);
       if (jurisdiction) {
         data = data.filter(c => 
           c.jurisdiction.toLowerCase() === jurisdiction.toLowerCase()
