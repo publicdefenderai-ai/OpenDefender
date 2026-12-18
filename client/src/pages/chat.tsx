@@ -1,5 +1,5 @@
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
-import { requiresOhioChargeConfirmation } from "@/lib/ohio-guidance-output";
+import { catalogState } from "@shared/guidance-availability";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
 import { useMemo, useEffect, useRef, useCallback, useState, lazy, Suspense } from "react";
 import { motion, AnimatePresence, MotionConfig } from "framer-motion";
@@ -43,7 +43,7 @@ import { clearStoredGuidanceRecovery } from "@/lib/guidance-recovery-storage";
 import { searchPublicDefenderOffices, PublicDefenderOffice } from "@/lib/public-defender-services";
 import { searchLegalAidOrganizations, LegalAidOrganization } from "@/lib/legal-aid-services";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";
-import { buildGuidanceChatSummary, guidanceHoldNotice, normalizeChatPlan } from "@shared/guidance-chat-summary";
+import { buildGuidanceChatSummary, fixedGuidanceHold, guidanceHoldNotice, normalizeChatPlan } from "@shared/guidance-chat-summary";
 
 const US_STATES: Record<string, string> = {
   AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California",
@@ -1045,7 +1045,7 @@ function ChatConversation() {
 
   const handleClose = useCallback(() => {
     pendingView.current?.abort();
-    if (state.hasUnsavedGuidance && !guidanceHoldNotice(chatPlan, i18n.language)) {
+    if (state.hasUnsavedGuidance && !fixedGuidanceHold(chatPlan, i18n.language)) {
       toast({
         title: t('chat.exitWarning.title', "You have guidance that hasn't been exported"),
         description: t('chat.exitWarning.description', "Your guidance will be lost if you leave without exporting."),
@@ -1059,22 +1059,23 @@ function ChatConversation() {
   const handleViewGuidance = useCallback(async () => {
     if (!state.guidanceData) return;
     const data = chatPlan;
-    let ohioIds: Set<string> | undefined;
-    if (requiresOhioChargeConfirmation(data)) {
+    let currentIds: Set<string> | undefined;
+    const jurisdiction = catalogState(data);
+    if (jurisdiction) {
       pendingView.current?.abort();
       const controller = new AbortController();
       pendingView.current = controller;
-      const catalog = await fetchChargeCatalog({ jurisdiction: "OH" }, controller.signal).catch(() => null);
+      const catalog = await fetchChargeCatalog({ jurisdiction }, controller.signal).catch(() => null);
       if (controller.signal.aborted) return;
-      if (catalog) ohioIds = new Set(catalog.charges.map(charge => charge.id));
+      if (catalog) currentIds = new Set(catalog.charges.map(charge => charge.id));
     }
     // Do not append the verified badge, personal resources or export prompt to a hold.
-    const notice = guidanceHoldNotice(data, i18n.language, ohioIds);
+    const notice = guidanceHoldNotice(data, i18n.language, currentIds);
     if (notice) {
       addBotMessage(notice);
       return;
     }
-    let formattedContent = buildGuidanceChatSummary(data, i18n.language, ohioIds);
+    let formattedContent = buildGuidanceChatSummary(data, i18n.language, currentIds);
     
     // Add Documents You Should Have section based on case stage
     const casePhase = knownCasePhase(data.caseData.caseStage);

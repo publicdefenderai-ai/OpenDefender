@@ -1,3 +1,4 @@
+import { chargeTopic, selectedTopics } from './guidance-topics';
 import { citationReminder } from './guidance-citation-reminder';
 import { arizonaCustody, arizonaText, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
@@ -93,7 +94,7 @@ interface EnhancedGuidance {
 // Timing constants are retained in the research table and checked separately
 // by the eval harness. Only an event-specific schedule may supply a clock.
 // Charge-specific guidance database
-const chargeGuidance = {
+const guidanceForLanguage = (text: ReturnType<typeof arizonaText>) => ({
   'dui': {
     name: 'DUI/DWI',
     immediateActions: [
@@ -153,17 +154,15 @@ const chargeGuidance = {
   'drug': {
     name: 'Drug Possession',
     immediateActions: [
-      'Discussing the substance of the case with anyone other than an attorney is something legal professionals advise against — attorney-client communications are the protected channel.',
-      'Document any medical prescriptions',
-      'Identifying potential search and seizure issues is an early priority attorneys typically raise in drug cases.',
-      'Consider treatment program enrollment'
+      text('In drug cases, what do the papers say about the substance or item and the alleged conduct?',
+        'En casos de drogas, ¿qué dicen los documentos sobre la sustancia u objeto y la conducta alegada?', '在毒品案件中，文件如何描述相关物质或物品以及被指控的行为？'),
+      text('Are there questions about a search or seizure to discuss with a lawyer?',
+        '¿Hay preguntas sobre un registro o una incautación para consultar con un abogado?', '对于搜查或扣押，是否有需要与律师讨论的问题？')
     ],
     evidenceToGather: [
-      'Medical records and prescriptions',
-      'Evidence of constructive vs actual possession',
-      'Chain of custody documentation',
-      'Search warrant validity',
-      'Field test reliability records'
+      text('Relevant prescriptions, if any', 'Recetas médicas pertinentes, si las hay', '相关处方（如有）'),
+      text('How possession is alleged, if relevant', 'Cómo se alega la posesión, si corresponde', '有关持有的指控（如适用）'),
+      text('Chain of custody and testing records, if applicable', 'Registros de cadena de custodia y análisis, si corresponde', '证物保管链和检测记录（如适用）')
     ],
     defenseStrategies: [
       'Challenge search and seizure legality',
@@ -321,17 +320,15 @@ const chargeGuidance = {
   'weapons': {
     name: 'Weapons Offense',
     immediateActions: [
-      'Do the court papers list any limits on possessing or carrying weapons?',
-      'Document any legal ownership or permits',
-      'Identify witnesses to the circumstances',
-      'Review storage and transport laws'
+      text('Do the court papers list any limits on possessing or carrying weapons?',
+        '¿Los documentos judiciales indican límites a la posesión o al porte de armas?', '法院文件是否列出了持有或携带武器的限制？'),
+      text('What type of item is alleged, and do any ownership or transport rules apply?',
+        '¿De qué objeto se trata y se aplican normas sobre propiedad o transporte?', '指控涉及什么物品？是否有适用的所有权或运输规定？')
     ],
     evidenceToGather: [
-      'Firearm permits and licenses',
-      'Proof of legal purchase',
-      'Registration documents',
-      'Character witnesses',
-      'Evidence of lawful purpose'
+      text('Firearm permits and licenses, if relevant', 'Permisos y licencias de armas de fuego, si corresponde', '枪支许可和执照（如适用）'),
+      text('Purchase or registration records, if applicable', 'Registros de compra o inscripción, si corresponde', '购买或登记记录（如适用）'),
+      text('Witnesses and context for how the item was used', 'Testigos y circunstancias del uso del objeto', '证人和物品使用的相关情况')
     ],
     defenseStrategies: [
       'Prove lawful possession and permits',
@@ -349,17 +346,14 @@ const chargeGuidance = {
   'default': {
     name: 'Criminal Charge',
     immediateActions: [
-      'Exercise your right to remain silent',
-      'Request an attorney immediately',
-      'Document all relevant details while fresh in memory',
-      'Gather contact information for potential witnesses'
+      text('Which charge and section appear in the paperwork?',
+        '¿Qué cargo y artículo figuran en los documentos?', '文件上列出了什么指控和法条？'),
+      text('What would you like a lawyer to clarify about the allegation?',
+        '¿Qué le gustaría aclarar con un abogado sobre la acusación?', '关于这项指控，您希望请律师解释哪些问题？')
     ],
     evidenceToGather: [
-      'Any documentation related to the incident',
-      'Witness contact information',
-      'Photos or videos if available',
-      'Communication records',
-      'Alibi evidence if applicable'
+      text('Documents and communications related to the incident', 'Documentos y comunicaciones relacionados con el incidente', '与事件有关的文件和通信记录'),
+      text('Potential witnesses and any relevant photos or video', 'Posibles testigos y fotos o videos pertinentes', '可能的证人及相关照片或视频')
     ],
     defenseStrategies: [
       'Review all evidence with attorney',
@@ -374,7 +368,7 @@ const chargeGuidance = {
       'Immigration status effects if applicable'
     ]
   }
-};
+});
 
 // Case stage progression with detailed guidance
 const stageGuidance = {
@@ -401,7 +395,7 @@ const stageGuidance = {
     avoidActions: [
       'Signing documents or waivers without attorney review can limit legal options — attorneys advise reviewing any paperwork with counsel before signing.',
       'Waiving rights before consulting an attorney — including the right to silence — can significantly affect how a case proceeds.',
-      'Don\'t fight back or resist when being arrested'
+      'If an arrest occurs, physical resistance can raise additional safety concerns.'
     ]
   },
   'arraignment': {
@@ -468,6 +462,7 @@ const stageGuidance = {
 };
 
 export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
+  if (caseData.custodyStatus === 'yes') caseData = { ...caseData, custodyStatus: 'detained' };
   if (normalizeJurisdictionCode(caseData.jurisdiction) === 'az') {
     const custody = arizonaCustody(caseData.custodyStatus);
     if (caseData.custodyStatus === 'recognizance') caseData = {...caseData, custodyStatus:'ownRecognizance'};
@@ -490,27 +485,16 @@ export function generateEnhancedGuidance(caseData: CaseData): EnhancedGuidance {
       ? [publicCharge(row)] : [];
   });
   
-  // Identify a charge type for EACH individual charge so that multi-charge inputs
-  // don't silently lose consequences for the second or third charge.
-  // Each element of chargeIds is matched independently; the results are deduplicated
-  // before being passed to consequence / uncertainty builders.
-  const chargeTypeList: string[] = Array.from(
-    new Set(chargeIds.map(id => {
-      // Descriptions contain exceptions and comparisons, including the
-      // firearm exclusion in California petty theft. Use identity only.
-      const charge = getChargeById(id);
-      if (charge && !specificCharges.some(row => row.id === charge.id)) return 'default';
-      // The canonical title does not use the legacy domestic-violence keyword.
-      if (charge?.id === 'ca-pen-273-5-a') return 'domestic';
-      return identifyChargeType(`${id} ${charge?.name ?? ''}`.toLowerCase());
-    }))
-  );
-  // Keep a single "fallback" type for legacy helpers that still expect one value.
-  // We prefer the first non-default type so that specific guidance wins over the
-  // generic bucket when at least one charge is recognisable.
-  const fallbackChargeType = chargeTypeList.find(t => t !== 'default') ?? chargeTypeList[0] ?? 'default';
-  const fallbackChargeData = chargeGuidance[fallbackChargeType as keyof typeof chargeGuidance];
-  
+  const chargeTypeList = [...selectedTopics(chargeIds, jurisdiction)];
+  const topics = chargeTypeList.filter(topic => topic !== 'default');
+  // Combine distinct known topics, even when a different charge came first.
+  const chargeGuidance = guidanceForLanguage(arizonaText(caseData.language));
+  const groups = topics.length ? topics.map(topic => chargeGuidance[topic]) : [chargeGuidance.default];
+  const fallbackChargeData = {
+    immediateActions: [...new Set(groups.flatMap(group => group.immediateActions))],
+    evidenceToGather: [...new Set(groups.flatMap(group => group.evidenceToGather))],
+  };
+
   // Get stage-specific guidance
   const stageData = stageGuidance[caseStage as keyof typeof stageGuidance];
   
@@ -698,7 +682,8 @@ function buildMockQA(caseData: CaseData, specificCharges: any[]): MockQAItem[] {
   };
   
   // Get questions for current stage
-  const stageQA = stageQuestions[caseStage] || [];
+  const stageQA = caseStage === 'arrest' && !['detained', 'yes'].includes(caseData.custodyStatus)
+    ? stageQuestions.arrest.slice(1) : stageQuestions[caseStage] || [];
   mockQA.push(...stageQA);
   
   // Add charge-specific questions if available
@@ -718,42 +703,11 @@ function buildMockQA(caseData: CaseData, specificCharges: any[]): MockQAItem[] {
 }
 
 // Exported so tests can assert that every charge type has a consequence mapping.
-export const CHARGE_KEYWORDS: Record<string, string[]> = {
-  dui: ['dui', 'dwi', 'driving under', 'intoxicated', 'impaired', 'blood alcohol'],
-  assault: ['assault', 'battery', 'fighting', 'bodily harm', 'aggravated assault'],
-  drug: ['drug', 'possession', 'narcotic', 'controlled substance', 'marijuana', 'cocaine', 'heroin', 'fentanyl', 'meth'],
-  theft: ['theft', 'larceny', 'stealing', 'shoplifting', 'petty theft', 'grand theft'],
-  domestic: ['domestic', 'family violence', 'spousal', 'intimate partner'],
-  fraud: ['fraud', 'embezzlement', 'forgery', 'identity theft', 'wire fraud', 'mail fraud', 'financial crime', 'white collar'],
-  burglary: ['burglary', 'breaking and entering', 'home invasion', 'unlawful entry'],
-  traffic: ['speeding', 'reckless driving', 'hit and run', 'running red light', 'traffic violation', 'driving without license'],
-  weapons: ['weapon', 'firearm', 'gun', 'unlawful possession', 'concealed carry', 'armed'],
-};
-
-function identifyChargeType(charges: string): string {
-  // Weapons-specific keywords take priority over the generic 'possession' keyword in the
-  // drug bucket. Without this check, "possession of a firearm" or "unlawful firearm
-  // possession" would match the drug bucket first and deliver drug guidance instead of
-  // weapons guidance.
-  const weaponPriorityKeywords = ['firearm', 'gun', 'weapon', 'concealed carry', 'armed'];
-  if (weaponPriorityKeywords.some(keyword => charges.includes(keyword))) {
-    return 'weapons';
-  }
-
-  for (const [type, keywords] of Object.entries(CHARGE_KEYWORDS)) {
-    if (keywords.some(keyword => charges.includes(keyword))) {
-      return type;
-    }
-  }
-  
-  return 'default'; // Default for unrecognized charges - now uses 'default' guidance
-}
+export { legacyTopicLabels as CHARGE_KEYWORDS } from './guidance-topics';
 
 function isNewYorkDrugChargeId(chargeId: string): boolean {
   const charge = getChargeById(chargeId);
-  return charge?.jurisdiction === 'NY' &&
-    /controlled substance|drug|sale|distribution|traffick|manufactur|paraphernalia|cannabis|narcotic/i
-      .test(`${chargeId} ${charge.name} ${charge.description}`);
+  return charge?.jurisdiction === 'NY' && chargeTopic(charge) === 'drug';
 }
 
 // New charge-specific guidance functions
@@ -1157,64 +1111,38 @@ function buildResources(jurisdiction: string, hasAttorney: boolean | null | unde
 function buildOverview(caseData: CaseData, specificCharges: any[]): string {
   const { caseStage, custodyStatus, hasAttorney } = caseData;
   
-  // Part 1: Current situation
-  let situation = '';
-  if (caseStage === 'arrest') {
-    if (custodyStatus === 'detained') {
-      situation = 'You have been arrested and are currently in custody.';
-    } else if (custodyStatus === 'released' || custodyStatus === 'ownRecognizance') {
-      situation = 'You have been arrested and released.';
-    } else if (custodyStatus === 'no' && normalizeJurisdictionCode(caseData.jurisdiction) === 'az') {
-      return arizonaText(caseData.language)(
-        'You reported being out of custody. The court notice can identify the charge, hearing and date.',
-        'Indicó que no está bajo custodia. El aviso del tribunal puede indicar el cargo, la audiencia y la fecha.',
-        '您表示目前未被羁押。法院通知可能会列出指控、听证类型和日期。');
-    } else if (custodyStatus === 'notArrested') {
-      situation = 'You have not been arrested; charges or a summons may have been issued.';
-    } else {
-      // 'unsure' or blank — do not assert release status
-      situation = 'You have been arrested.';
-    }
-  } else if (caseStage === 'arraignment') {
-    situation = 'You are at the arraignment stage where charges will be formally read and you will enter a plea.';
-  } else if (caseStage === 'pre-trial') {
-    situation = 'Your case is in the pre-trial phase where evidence is being gathered and reviewed.';
-  } else if (caseStage === 'trial') {
-    situation = 'Your case is going to trial where evidence will be presented and a verdict will be reached.';
-  } else {
-    situation = 'You are facing criminal charges and navigating the legal process.';
-  }
-  
-  // Part 2: Important actions (2-3 key things)
-  let actions = '';
-  if (hasAttorney == null) {
-    actions = 'If you have a lawyer, they can help review your court papers. If you need representation, you can ask the court about appointed counsel.';
-  } else if (hasAttorney === false) {
-    actions = 'Court-appointed counsel may be available under applicable eligibility rules; the court or local defender office can explain the process. Statements to police may become evidence, and a lawyer can explain the rights and choices relevant to the case.';
-  } else if (caseStage === 'arrest') {
-    actions = 'Attorneys consistently advise against making statements without counsel present. Attending the arraignment hearing on time is the other immediate priority.';
-  } else if (caseStage === 'arraignment') {
-    actions = 'Your lawyer can explain the charge, plea options and any deadlines in the court notice.';
-  } else if (caseStage === 'pre-trial') {
-    actions = 'Work closely with your lawyer to gather evidence and prepare your defense. Follow all court orders and bail conditions.';
-  } else {
-    actions = 'Follow your lawyer\'s advice, attend all court dates, and comply with any conditions of your release.';
-  }
-  
-  // Part 3: Key issue determining outcome
-  let keyIssue = '';
-  if (specificCharges.length > 0) {
-    const charge = specificCharges[0];
-    if (charge.defenseStrategies && charge.defenseStrategies.length > 0) {
-      keyIssue = `The key issue in your case will likely be: ${charge.defenseStrategies[0].toLowerCase()}.`;
-    } else {
-      keyIssue = 'The outcome will depend on the strength of the evidence and your defense strategy.';
-    }
-  } else {
-    keyIssue = 'The strength of the prosecution\'s evidence and your defense strategy will determine the outcome.';
-  }
-  
-  return `${situation} ${actions} ${keyIssue}`;
+  const text = arizonaText(caseData.language);
+  const status = custodyStatus === 'detained' || custodyStatus === 'yes'
+    ? text('You are currently in custody.', 'Actualmente está bajo custodia.', '您目前被拘留。')
+    : ['released', 'ownRecognizance', 'recognizance', 'bail', 'on_bail', 'out_on_bail', 'released_on_bail', 'or_release'].includes(custodyStatus)
+    ? text('You have been released. Your release papers may list conditions or a return date.',
+      'Está en libertad. Sus documentos de puesta en libertad pueden indicar condiciones o una fecha de regreso.', '您已获释。释放文件可能列有附加条件或下次出庭日期。')
+    : ['notArrested', 'notInCustody', 'no'].includes(custodyStatus)
+    ? text('You are not currently in custody. Any citation or court notice may list a date to appear.',
+      'Actualmente no está bajo custodia. Una citación o un aviso judicial puede indicar cuándo comparecer.', '您目前未被拘留。传票或法院通知上可能列有出庭日期。')
+    : '';
+  const stage = ({
+    arrest: text('At the arrest or investigation stage, a citation or court notice can help distinguish a first appearance from an arraignment.',
+      'Durante la investigación o el arresto, una citación o un aviso judicial puede ayudar a distinguir la primera comparecencia de la lectura de cargos.', '在调查或逮捕阶段，传票或法院通知有助于区分首次出庭和提审。'),
+    arraignment: text('At arraignment the court addresses the charges and a plea.', 'En la lectura de cargos se tratan los cargos y la declaración.', '提审时，法院会处理指控和答辩。'),
+    pretrial: text('The pretrial stage can include disclosure of evidence and motions.', 'Antes del juicio puede haber intercambio de pruebas y mociones.', '审前程序可能包括证据披露和动议。'),
+    trial: text('At trial, the court hears evidence about the charges.', 'En el juicio se presentan pruebas sobre los cargos.', '审判时，法庭会听取有关指控的证据。'),
+    sentencing: text('The sentencing hearing concerns possible penalties.', 'La audiencia de sentencia trata sobre las posibles sanciones.', '量刑听证会涉及可能的刑罚。'),
+    appeal: text('An appeal involves review of a court decision.', 'Una apelación implica revisar una decisión judicial.', '上诉涉及复审法院的裁决。'),
+  } as Record<string, string>)[caseStage === 'pre-trial' ? 'pretrial' : caseStage];
+  const counsel = hasAttorney === true
+    ? text('Your lawyer can explain the exact charge, any release conditions and dates in your paperwork.',
+      'Su abogado puede explicarle el cargo exacto, las condiciones de libertad y las fechas de sus documentos.', '您的律师可以解释具体指控、释放条件和文件上的日期。')
+    : hasAttorney == null
+    ? text('If you have a lawyer, they can review the charge and dates with you. Otherwise, the court can explain how to apply for counsel.',
+      'Si tiene abogado, puede revisar el cargo y las fechas con usted. Si no, el tribunal puede explicar cómo solicitar uno.', '如果您有律师，可以一起核对指控和日期。如果没有，法院可以说明如何申请律师。')
+    : text('Court-appointed counsel may be available. The court or public defender’s office can explain eligibility and how to apply.',
+      'Podría tener derecho a un abogado de oficio. El tribunal o la defensoría pública puede explicar los requisitos y cómo solicitarlo.', '您可能有资格获得法院指定的律师。法院或公设辩护人办公室可以说明申请条件和流程。');
+  const context = specificCharges.some(charge => charge.categories?.length > 1)
+    ? text('More than one grade is possible. The exact subsection and any additional allegations in the charging papers matter.',
+      'Hay más de una clasificación posible. Importan el apartado exacto y las alegaciones adicionales del documento de acusación.', '指控可能有不同等级，具体取决于起诉文件所列的条款和其他指控事实。') : '';
+  return [status, stage, context, counsel].filter(Boolean).join(caseData.language === 'zh' ? '' : ' ');
+
 }
 
 function buildCaseTimeline(caseStage: string, jurisdiction?: string, language?: string): Array<{stage: string; description: string; timeframe: string; completed: boolean; isEstimate?: boolean}> {
@@ -1304,9 +1232,11 @@ export const CHARGE_CONSEQUENCE_MAP: Record<string, CollateralConsequenceItem[]>
   drug: [
     {
       category: 'benefits',
-      consequence: 'Federal drug convictions can temporarily or permanently suspend eligibility for federal student financial aid and certain public benefits depending on the offense and prior record.',
-      timing: 'Upon conviction',
-      actionNote: 'Ask your attorney whether a diversion program or deferred adjudication would avoid a disqualifying conviction. This is one of the more common consequences — drug charges can carry additional impacts (immigration, housing, licensing) depending on your circumstances. Use the [full collateral consequences screener](/collateral-consequences) for a more complete picture.',
+      // Federal Student Aid Handbook, Vol. 1, Ch. 1, Drug abuse hold.
+      // https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol1/ch1-school-determined-requirements
+      consequence: 'A drug conviction alone does not automatically end eligibility for federal student aid. A separate court order denying federal benefits can affect aid.',
+      timing: 'If a court orders a benefits restriction',
+      actionNote: 'Is there a court order that covers student aid? A lawyer or financial aid office can help clarify its scope.',
     },
   ],
   theft: [
@@ -1364,6 +1294,7 @@ export const CHARGE_CONSEQUENCE_MAP: Record<string, CollateralConsequenceItem[]>
 // multiple charges are present so consequences for each type are merged.
 function buildCollateralConsequences(caseData: CaseData, chargeType: string | string[]): CollateralConsequenceItem[] {
   const items: CollateralConsequenceItem[] = [];
+  const text = arizonaText(caseData.language);
 
   // Supervision / probation / parole
   if (['probation', 'parole', 'both'].includes(caseData.supervisionStatus ?? '')) {
@@ -1392,9 +1323,11 @@ function buildCollateralConsequences(caseData: CaseData, chargeType: string | st
   if (caseData.hasMinorChildren === true) {
     items.push({
       category: 'custody',
-      consequence: 'An arrest or conviction — especially for violent or drug charges — can be used as grounds to modify custody or visitation arrangements. If a family court order is already in place, an arrest may trigger a review.',
-      timing: 'Upon arrest or conviction',
-      actionNote: 'Inform your attorney about any existing custody orders. A family law attorney may also need to be involved.',
+      consequence: text('The effects on an existing custody arrangement depend on the circumstances and any court orders.',
+        'Los efectos en los acuerdos de cuidado de sus hijos dependen de las circunstancias y las órdenes judiciales.', '对现有子女照护安排的影响取决于具体情况和法院命令。'),
+      timing: text('If a parenting issue arises', 'Si surgen dudas sobre la custodia', '如出现子女监护问题'),
+      actionNote: text('Are there custody or visitation orders that a lawyer should know about?',
+        '¿Hay órdenes de custodia o visitas que su abogado deba conocer?', '是否有需要律师了解的监护或探视令？'),
     });
   }
 
@@ -1412,9 +1345,11 @@ function buildCollateralConsequences(caseData: CaseData, chargeType: string | st
   if (caseData.hasHousingAssistance === true) {
     items.push({
       category: 'housing',
-      consequence: 'Convictions for certain offenses — especially drug charges and crimes involving violence — can result in mandatory eviction from public housing or termination of housing vouchers under federal rules (24 CFR Part 966).',
-      timing: 'Upon conviction or guilty plea',
-      actionNote: 'Notify your attorney that you receive housing assistance. The type of charge and local housing authority discretion both matter here.',
+      consequence: text('Housing consequences can depend on the program, lease terms and the facts of the case.',
+        'Los posibles efectos en la vivienda dependen del programa, del contrato y de los hechos del caso.', '对住房的影响取决于住房计划、租约条款和案件事实。'),
+      timing: text('Depends on the program and any notice', 'Depende del programa y de los avisos recibidos', '取决于住房计划和收到的通知'),
+      actionNote: text('Does a housing notice include a response deadline?',
+        '¿Indica el aviso de vivienda un plazo para responder?', '住房通知是否列有回复期限？'),
     });
   }
 
@@ -1425,7 +1360,19 @@ function buildCollateralConsequences(caseData: CaseData, chargeType: string | st
     const chargeSpecific = CHARGE_CONSEQUENCE_MAP[type] || [];
     for (const item of chargeSpecific) {
       if (!items.some(i => i.category === item.category)) {
-        items.push(item);
+        if (type === 'drug' && item.category === 'benefits') {
+          items.push({ ...item,
+            consequence: text(item.consequence, 'Una condena por drogas por sí sola no elimina automáticamente el derecho a la ayuda federal estudiantil. Una orden judicial que deniegue beneficios federales puede afectar la ayuda.', '仅因毒品犯罪被定罪不会自动失去联邦学生资助资格。法院另行作出的取消联邦福利的命令可能会影响资助。'),
+            timing: text(item.timing, 'Si el tribunal restringe los beneficios', '如果法院限制福利'),
+            actionNote: text(item.actionNote, '¿Hay una orden que incluya la ayuda estudiantil? Un abogado o la oficina de ayuda financiera puede aclarar su alcance.', '是否有涉及学生资助的法院命令？律师或助学金办公室可以解释其适用范围。'),
+          });
+        } else if (type === 'weapons' && item.category === 'firearms') {
+          items.push({ ...item,
+            consequence: text(item.consequence, 'Las restricciones sobre armas de fuego o municiones pueden depender del cargo, del resultado del caso y de las órdenes judiciales.', '对枪支或弹药的限制可能取决于具体指控、案件结果和法院命令。'),
+            timing: text(item.timing, 'Depende de la orden o del resultado del caso', '取决于法院命令或案件结果'),
+            actionNote: text(item.actionNote, '¿Qué restricciones se aplican ahora y cuáles podrían cambiar según el resultado?', '目前有哪些限制？哪些可能随案件结果而改变？'),
+          });
+        } else items.push(item);
       }
     }
   }
@@ -1486,7 +1433,8 @@ function buildUncertainties(caseData: CaseData, fallbackChargeType?: string | st
   if (caseData.hasHousingAssistance === null || caseData.hasHousingAssistance === undefined) {
     items.push({
       area: 'Public / Subsidized Housing',
-      note: 'You did not indicate whether you receive housing assistance. Convictions for certain offenses — especially drug charges — can trigger mandatory eviction from public housing or loss of housing vouchers under federal rules. Tell your attorney if this applies to you.',
+      note: arizonaText(caseData.language)('If you receive housing assistance, a lawyer or housing advocate can explain how program rules or a notice may affect you.',
+        'Si recibe ayuda de vivienda, un abogado o asesor de vivienda puede explicarle las reglas del programa o un aviso.', '如果您领取住房补助，律师或住房顾问可以解释住房计划的规定或通知对您的影响。'),
     });
   }
 

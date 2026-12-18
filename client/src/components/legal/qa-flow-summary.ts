@@ -16,7 +16,7 @@ export function summarizeIntakeStep(step: number, data: QAFormData, t: TFunction
     ? [t('design.chatChargesUnknown')]
     : data.charges.map(id => getChargeById(id)?.name || t('design.chatSelectedCharge'));
   if (step === 3) {
-    const custody: Record<string, string> = { detained: 'yes', released: 'bail', ownRecognizance: 'recognizance', notArrested: 'no', unsure: 'unsure' };
+    const custody: Record<string, string> = { detained: 'yes', released: 'bail', ownRecognizance: 'recognizance', notInCustody: 'no', notArrested: 'no', unsure: 'unsure' };
     return [
       `${t(`${prefix}.status.caseStageLabel`)}: ${t(`${prefix}.status.stages.${data.caseStage}`)}`,
       `${t(`${prefix}.status.custodyLabel`)}: ${t(`${prefix}.status.custodyOptions.${custody[data.custodyStatus]}`)}`,

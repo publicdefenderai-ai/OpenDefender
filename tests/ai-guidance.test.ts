@@ -783,6 +783,7 @@ describe('Selected locations, stages and audit charges', () => {
       resources:[{type:'Legal assistance', description:'Court contact', contact:'Maricopa County', website:'https://wrong.invalid'}],
     }));
     for (const result of [generateEnhancedGuidance(answers), await generateClaudeGuidance(answers, 'chat-'+custodyStatus)]) {
+      if (custodyStatus === 'no') expect(result.timeline.some(item => item.completed)).toBe(false);
       expect(result.deadlines.at(-2)?.timeframe).toContain(preliminary);
       expect(result.deadlines.at(-1)?.timeframe).toContain(filing);
       expect(result.uncertainties?.filter(item => item.area === area)).toHaveLength(1);
@@ -982,4 +983,32 @@ describe('provider sentences that must survive alongside unsupported claims', ()
     expect(review({collateralConsequences},'az-animal-cruelty-misdemeanor','AZ').collateralConsequences)
       .toEqual(collateralConsequences.slice(1));
   });
+});
+
+it.each(['max_tokens','end_turn'])('counts consumed tokens once on rejected streams (%s)',async stop_reason=>{
+  const {recordAICost}=await import('../server/services/cost-tracker');
+  vi.mocked(recordAICost).mockClear();
+  mockMessagesStream.mockReturnValueOnce({
+    async *[Symbol.asyncIterator]() {
+      yield {type:'content_block_delta', delta:{type:'text_delta',text:'{' }};
+    },
+    finalMessage: async () => ({stop_reason,usage:{input_tokens:2000,output_tokens:1000}}),
+  });
+  await expect(streamClaudeGuidance({jurisdiction:'AZ',caseStage:'arrest',charges:['az-assault-misdemeanor'],custodyStatus:'no',language:'zh'},()=>{})).rejects.toThrow();
+  expect(recordAICost).toHaveBeenCalledTimes(1);
+  expect(recordAICost).toHaveBeenCalledWith(expect.closeTo(0.021,6),'claude-guidance');
+});
+
+it.each(['zh','es'])('accepts unambiguous localized machine labels on the stream (%s)',async language=>{
+  const response=makeMockApiResponse({...VALID_CLAUDE_JSON,
+    immediateActions:[{action:'Notice',urgency:language==='zh'?'高':'alta'}],
+    deadlines:[{event:'Notice',timeframe:'See order',description:'Notice',priority:language==='zh'?'重要':'importante'}],
+  });
+  mockMessagesStream.mockReturnValueOnce({
+    async *[Symbol.asyncIterator](){yield {type:'content_block_delta',delta:{type:'text_delta',text:response.content[0].text}}},
+    finalMessage:async()=>response,
+  });
+  const plan=await streamClaudeGuidance({...BASE_CASE,language} as any,()=>{});
+  expect(plan.immediateActions[0].urgency).toBe('high');
+  expect(plan.deadlines[0].priority).toBe('important');
 });

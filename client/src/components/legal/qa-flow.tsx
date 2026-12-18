@@ -1285,7 +1285,7 @@ function StatusStep({ formData, updateFormData, onNext, onPrev, isLast }: any) {
           <div>
             <Label htmlFor="custodyStatus">{t('legalGuidance.qaFlow.status.custodyLabel')}</Label>
             <Select
-              value={formData.custodyStatus}
+              value={formData.custodyStatus === 'notArrested' ? 'notInCustody' : formData.custodyStatus}
               onValueChange={(value) => updateFormData("custodyStatus", value)}
             >
               <SelectTrigger data-testid="select-custody-status">
@@ -1295,7 +1295,7 @@ function StatusStep({ formData, updateFormData, onNext, onPrev, isLast }: any) {
                 <SelectItem value="detained">{t('legalGuidance.qaFlow.status.custodyOptions.yes')}</SelectItem>
                 <SelectItem value="released">{t('legalGuidance.qaFlow.status.custodyOptions.bail')}</SelectItem>
                 <SelectItem value="ownRecognizance">{t('legalGuidance.qaFlow.status.custodyOptions.recognizance')}</SelectItem>
-                <SelectItem value="notArrested">{t('legalGuidance.qaFlow.status.custodyOptions.no')}</SelectItem>
+                <SelectItem value="notInCustody">{t('legalGuidance.qaFlow.status.custodyOptions.no')}</SelectItem>
                 <SelectItem value="unsure">{t('legalGuidance.qaFlow.status.custodyOptions.unsure')}</SelectItem>
               </SelectContent>
             </Select>

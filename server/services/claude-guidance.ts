@@ -1,3 +1,4 @@
+import { selectedTopics, unsupportedTopic, chargeTopic } from './guidance-topics';
 import { hasProceduralClock, hasSentencingClaim, hasUnsupportedGrade, soleGuidanceGrade } from '@shared/guidance-claims';
 import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
 import { citationReminder } from './guidance-citation-reminder';
@@ -163,10 +164,7 @@ function selectedChargeIds(caseDetails: CaseDetails): string[] {
     .map(normalizeChargeId)));
 }
 
-const NY_DRUG_CHARGES = getChargesByJurisdiction('NY').filter(charge =>
-  /drug|controlled-substance|paraphernalia|marijuana|cannabis|narcotic|cocaine|heroin|fentanyl|meth|traffick|nuisance/i
-    .test(`${charge.id} ${charge.name} ${charge.description}`)
-);
+const NY_DRUG_CHARGES = getChargesByJurisdiction('NY').filter(charge => chargeTopic(charge) === 'drug');
 
 function escapeRegExp(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -266,6 +264,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
     .filter((label): label is string => !!label)
     .sort((a,b)=>b.length-a.length)
     .map(label => new RegExp(escapeRegExp(label), 'gi'));
+  const topics = selectedTopics(ids, caseDetails.jurisdiction);
   const confirmedGrade = soleGuidanceGrade(selected);
   const unknownGrade = (text: string) => {
     const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
@@ -304,7 +303,7 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const recording = /\bbody[ -]?(?:worn[ -]?)?(?:cam(?:era)?s?|footage)\b|cámaras? (?:corporales?|de uniforme|corporal)|执法记录仪|随身摄像/i;
   const recordingClaim = (sentence: string) => recording.test(sentence) && !/[?？]\s*$/u.test(sentence);
   const blocked: RegExp[] = [];
-  const weapon = selected.some(row => /\b(?:firearms?|guns?|weapons?)\b/i.test(row.id+' '+row.name));
+  const weapon = topics.has('weapons');
   const voting = /\b(?:vote|votes|voting|voters?|votar|voto|votación)\b|投票权|选举权/iu;
   const firearms = /\b(?:guns?|firearms?|armas de fuego)\b|枪支|持枪/iu;
   if (az) {
@@ -370,8 +369,12 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
   const selectedSchoolChargeMentioned = (sentence: string): boolean =>
     selectedSchoolChargePatterns.some(pattern => pattern.test(sentence));
 
-  const scopeText = (value: string): string => value
+  const ownRelease = ['ownRecognizance','recognizance','or_release'].includes(caseDetails.custodyStatus);
+  const scopeText = (value: string): string => (ownRelease
+    ? value.replace(/(?:自身|自行|个人)?认罪释放/gu,'具结释放').replace(/保释条件/gu,'具结释放条件')
+    : value)
     .split(/(?<=[.!?])\s+|(?<=[。！？])/)
+    .filter(sentence => !unsupportedTopic(sentence, topics, caseDetails.custodyStatus))
     .filter(sentence => !recordingClaim(sentence))
     .filter(sentence => !hasSentencingClaim(sentence.replace(/[*_]/g, '')))
     .filter(sentence => !hasProceduralClock(sentence.replace(/[*_]/g, '')) &&
@@ -401,15 +404,16 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
     scoped.criticalAlerts = data.criticalAlerts
       .map(coerceToString)
       .filter((value: string) => !value.split(/(?<=[.!?])\s+|(?<=[。！？])/).some(recordingClaim))
-      .map(scopeText).filter(Boolean);
+      .map(scopeText).filter((value: string) => value &&
+        !/^(?:if this (?:window|deadline|period) (?:passes|expires)|si (?:vence|pasa) este plazo|如果错过此期限)/iu.test(value));
   }
-  if (az && Array.isArray(data?.collateralConsequences)) {
-    scoped.collateralConsequences = data.collateralConsequences
+  if (Array.isArray(scoped?.collateralConsequences)) {
+    scoped.collateralConsequences = scoped.collateralConsequences
       .filter((row: any) => {
         const category = typeof row?.category === 'string' ? row.category : '';
-        return !voting.test(category) && (weapon || !firearms.test(category));
-      })
-      .map(visit);
+        if (!row?.consequence?.trim?.()) return false;
+        return !az || (!voting.test(category) && (weapon || !firearms.test(category)));
+      });
   }
   // Reject the whole referral when a field identifies an unsupported county.
   // Otherwise its phone number or URL can survive removal of the office name.
@@ -597,9 +601,9 @@ function buildSystemPrompt(language?: string): string {
   const isChinese = language === 'zh';
 
   const languageInstruction = isSpanish
-    ? `IMPORTANT LANGUAGE REQUIREMENT: You MUST respond entirely in Spanish (Español). All text in the JSON response must be written in Spanish, using clear, simple language that is easy to understand. Do NOT use English anywhere in your response.`
+    ? `IMPORTANT LANGUAGE REQUIREMENT: You MUST respond entirely in Spanish (Español). All reader-facing text in the JSON response must be written in Spanish, using clear, simple language that is easy to understand. Keep JSON keys, urgency, priority and category codes exactly as specified in English.`
     : isChinese
-    ? `IMPORTANT LANGUAGE REQUIREMENT: You MUST respond entirely in Simplified Chinese (简体中文). All text in the JSON response must be written in Simplified Chinese. Use clear, everyday language that is easy to understand — avoid legalese. Do NOT use English anywhere in your response. Legal terms that have no natural Chinese equivalent may be followed by the English term in parentheses on first use only (e.g., 米兰达警告 (Miranda warning)), but the surrounding text must remain in Chinese.`
+    ? `IMPORTANT LANGUAGE REQUIREMENT: You MUST respond entirely in Simplified Chinese (简体中文). All reader-facing text in the JSON response must be written in Simplified Chinese. Use clear, everyday language that is easy to understand — avoid legalese. Keep JSON keys, urgency, priority and category codes exactly as specified in English. Legal terms that have no natural Chinese equivalent may be followed by the English term in parentheses on first use only (e.g., 米兰达警告 (Miranda warning)), but the surrounding text must remain in Chinese.`
     : '';
 
   const readingLevelNote = isSpanish
@@ -779,6 +783,7 @@ OUTPUT SIZE RULES — MUST FOLLOW TO AVOID TRUNCATION:
 - Prioritize the most important items in each array — do not pad arrays with obvious or generic content
 
 JSON FORMATTING RULES:
+- Localize only display text. Machine values for urgency (urgent, high, medium, low) and priority (critical, important, normal) must stay in English. Use brief sentences and finish every required field.
 - Return ONLY a valid JSON object, no markdown code blocks, no explanatory text before or after
 - Escape all special characters in strings properly (double quotes, backslashes, newlines)
 - Do NOT use literal newlines inside JSON string values - use \\n instead
@@ -822,16 +827,21 @@ function buildUserPrompt(caseDetails: CaseDetails, locusContext?: string | null)
     ? 'Not specified'
     : sanitizeInput(caseDetails.caseStage, 100);
 
-  const custody = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az' && ['yes', 'no'].includes(caseDetails.custodyStatus)
+  const custody = ['notArrested', 'notInCustody', 'no'].includes(caseDetails.custodyStatus)
+    ? 'Not currently in custody. Arrest history is unknown.'
+    : normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az' && ['yes', 'no'].includes(caseDetails.custodyStatus)
     ? arizonaCustody(caseDetails.custodyStatus) : caseDetails.custodyStatus;
   let prompt = `Provide general legal information for someone in this situation. Do not treat this as a case analysis — treat it as orientation for a person at this charge type, jurisdiction, and case stage:
 ${jurisdictionBlock ? `\n${jurisdictionBlock}\n` : ''}${collateralBlock ? `\n${collateralBlock}\n` : ''}${locusContext ? `\n${locusContext}\n` : ''}
 BASIC CASE INFORMATION:
 - Jurisdiction: ${sanitizeInput(caseDetails.jurisdiction, 100)}
 - Charges: ${chargesText}
-- Case Stage: ${caseStageDisplay}
+- Case Stage: ${caseDetails.caseStage === 'arrest' && custody.startsWith('Not currently') ? 'Early stage. Neither arrest nor release is confirmed.' : caseStageDisplay}
 - Custody or release status: ${sanitizeInput(custody, 100) || 'Not specified'}
 - Has Attorney: ${caseDetails.hasAttorney === true ? 'Yes' : caseDetails.hasAttorney === false ? 'No' : 'Not specified'}
+A status of ownRecognizance or recognizance means release without paying bail (具结释放，无需缴纳保释金). It does not mean a guilty plea. Never translate it as 认罪 or as a bail requirement.
+Explain each supervision or release risk once. Use short, complete JSON values. Do not repeat a risk across sections. Omit unverified benefit restrictions. A drug conviction alone does not automatically end federal student aid. A separate court order denying benefits may affect eligibility.
+Possession alone does not identify a drug offense. A title excluding weapons does not allege a weapon. Only discuss drugs or weapons as alleged facts if affirmatively established by the exact selected charge. Do not infer an arrest history from current custody.
 Treat unanswered fields as unknown; do not infer representation, stage, or urgency from another selection.${stageUnknown ? `
 
 CASE STAGE UNKNOWN — DEADLINES OVERRIDE:
@@ -1145,6 +1155,16 @@ function validateClaudeResponse(data: any): void {
   const validUrgencies = ['urgent', 'high', 'medium', 'low'];
   const validPriorities = ['critical', 'important', 'normal'];
 
+  // Accept only unambiguous equivalents. Unrecognized codes still fail validation.
+  const urgency = new Map(Object.entries({
+    紧急:'urgent', 高:'high', 中:'medium', 中等:'medium', 低:'low',
+    urgente:'urgent', alta:'high', media:'medium', baja:'low',
+  }));
+  const priority = new Map(Object.entries({
+    关键:'critical', 重要:'important', 普通:'normal', 一般:'normal',
+    crítica:'critical', importante:'important',
+  }));
+
   // Required string field
   if (typeof data.overview !== 'string' || !data.overview) {
     throw new Error('Invalid response: overview must be a non-empty string');
@@ -1164,6 +1184,7 @@ function validateClaudeResponse(data: any): void {
     if (typeof action.action !== 'string' || !action.action) {
       throw new Error('Invalid response: each immediateAction must have a non-empty action string');
     }
+    action.urgency = urgency.get(action.urgency) ?? action.urgency;
     if (!validUrgencies.includes(action.urgency)) {
       throw new Error(`Invalid response: urgency must be one of ${validUrgencies.join(', ')}`);
     }
@@ -1188,6 +1209,7 @@ function validateClaudeResponse(data: any): void {
     if (typeof deadline.description !== 'string') {
       throw new Error('Invalid response: each deadline must have a description string');
     }
+    deadline.priority = priority.get(deadline.priority) ?? deadline.priority;
     if (!validPriorities.includes(deadline.priority)) {
       throw new Error(`Invalid response: deadline priority must be one of ${validPriorities.join(', ')}`);
     }
@@ -1351,6 +1373,18 @@ export async function generateClaudeGuidance(
     const message = await callClaudeWithRetry(systemPrompt, userPrompt, 1, signal);
     opsLog('guidance', `Claude generation completed in ${Date.now() - guidanceStart}ms`);
 
+    // Calculate costs (Sonnet 4.6 pricing: $3/MTok input, $15/MTok output)
+    // With prompt caching: cache writes = $3.75/MTok (+25%), cache reads = $0.30/MTok (-90%)
+    const regularInputCost = (message.usage.input_tokens / 1_000_000) * 3.0;
+    const cacheWriteCost = ((message.usage.cache_creation_input_tokens ?? 0) / 1_000_000) * 3.75;
+    const cacheReadCost = ((message.usage.cache_read_input_tokens ?? 0) / 1_000_000) * 0.30;
+    const inputCost = regularInputCost + cacheWriteCost + cacheReadCost;
+    const outputCost = (message.usage.output_tokens / 1_000_000) * 15.0;
+
+    // Usage is billable even if local response validation fails.
+    await recordAICost(inputCost + outputCost, 'claude-guidance');
+
+    // Explicitly construct response with validated fields
     // Extract the text content
     const textContent = message.content.find(block => block.type === 'text');
     if (!textContent || textContent.type !== 'text') {
@@ -1375,18 +1409,6 @@ export async function generateClaudeGuidance(
     validateClaudeResponse(parsedData);
     const providerNarrative = assemblePlan(parsedData, processedDetails);
 
-    // Calculate costs (Sonnet 4.6 pricing: $3/MTok input, $15/MTok output)
-    // With prompt caching: cache writes = $3.75/MTok (+25%), cache reads = $0.30/MTok (-90%)
-    const regularInputCost = (message.usage.input_tokens / 1_000_000) * 3.0;
-    const cacheWriteCost = ((message.usage.cache_creation_input_tokens ?? 0) / 1_000_000) * 3.75;
-    const cacheReadCost = ((message.usage.cache_read_input_tokens ?? 0) / 1_000_000) * 0.30;
-    const inputCost = regularInputCost + cacheWriteCost + cacheReadCost;
-    const outputCost = (message.usage.output_tokens / 1_000_000) * 15.0;
-
-    // Record cost for daily budget tracking (awaited so it's durable before returning)
-    await recordAICost(inputCost + outputCost, 'claude-guidance');
-
-    // Explicitly construct response with validated fields
     const guidance: ClaudeGuidance = {
       overview: parsedData.overview,
       criticalAlerts: parsedData.criticalAlerts,
@@ -1580,26 +1602,10 @@ export async function streamClaudeGuidance(
       }
     }
 
-  const finalMessage = await stream.finalMessage();
-  opsLog('guidance', `Claude stream generation completed in ${Date.now() - guidanceStart}ms`);
+    const finalMessage = await stream.finalMessage();
+    opsLog('guidance', `Claude stream generation completed in ${Date.now() - guidanceStart}ms`);
     devLog('claude', `Stream completed in ${Date.now() - startTime}ms`);
     devLog('claude', 'Stream usage', finalMessage.usage);
-
-    // Parse accumulated JSON
-    const jsonText = extractJSON(fullText);
-    let parsedData: any;
-    try {
-      parsedData = JSON.parse(jsonText);
-    } catch (parseError) {
-      throw new Error(
-        'Failed to parse streamed response as JSON'
-      );
-    }
-
-    parsedData = scopeGuidanceToSelectedCharges(parsedData, processedDetails);
-
-    validateClaudeResponse(parsedData);
-    const providerNarrative = assemblePlan(parsedData, processedDetails);
 
     // Cost tracking
     const regularInputCost = (finalMessage.usage.input_tokens / 1_000_000) * 3.0;
@@ -1608,6 +1614,37 @@ export async function streamClaudeGuidance(
     const inputCost = regularInputCost + cacheWriteCost + cacheReadCost;
     const outputCost = (finalMessage.usage.output_tokens / 1_000_000) * 15.0;
     await recordAICost(inputCost + outputCost, 'claude-guidance');
+
+    // Only fixed diagnostic categories. Never include answers or generated text.
+    const stop = finalMessage.stop_reason;
+    if (stop === 'max_tokens' || stop === 'refusal') {
+      opsLog('guidance', 'Stream incomplete: ' + stop);
+      throw new Error('Incomplete streamed response');
+    }
+    // Parse accumulated JSON
+    let parsedData: any;
+    try {
+      parsedData = JSON.parse(extractJSON(fullText));
+    } catch {
+      opsLog('guidance', 'Stream rejected during JSON extraction');
+      throw new Error(
+        'Failed to parse streamed response as JSON'
+      );
+    }
+
+    try {
+      parsedData = scopeGuidanceToSelectedCharges(parsedData, processedDetails);
+    } catch {
+      opsLog('guidance', 'Stream rejected during provider text checks');
+      throw new Error('Invalid streamed guidance structure');
+    }
+    try {
+      validateClaudeResponse(parsedData);
+    } catch {
+      opsLog('guidance', 'Stream rejected during structure validation');
+      throw new Error('Invalid streamed guidance structure');
+    }
+    const providerNarrative = assemblePlan(parsedData, processedDetails);
 
     const guidance: ClaudeGuidance = {
       overview: parsedData.overview,
@@ -1691,7 +1728,7 @@ export async function streamClaudeGuidance(
     opsLog('guidance', `Core streamed roadmap ready in ${Date.now() - guidanceStart}ms`);
     return guidance;
   } catch (error: any) {
-    errLog('Claude stream error', error);
+    errLog('Claude stream error', new Error(error instanceof Anthropic.APIError ? 'Provider error' : 'Stream unavailable'));
     if (error instanceof Anthropic.APIError) {
       if (error.status === 429) throw new Error('AI service is currently overloaded. Please try again in a few minutes.');
       if (error.status === 401 || error.status === 403) throw new Error('AI service authentication failed. Please contact support.');

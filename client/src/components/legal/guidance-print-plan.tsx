@@ -1,3 +1,5 @@
+import { selectionIsCurrent, selectionNotice } from '@shared/guidance-availability';
+import { guidanceCaseLabel } from '../../locales/guidance-pdf';
 import { normalizeJurisdictionCode } from '@shared/guidance-jurisdiction';
 import { guidanceExportCitation, guidanceGradeText, guidanceChargeLabel, resolveGuidanceCharge } from '@shared/guidance-charge-resolution';
 import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
@@ -237,7 +239,7 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
  * Print does not depend on interactive accordion state. It renders a fresh,
  * complete plan from the normalized model in the canonical section order.
  */
-export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetails, ohioVerified = false }: { guidance: GuidanceViewModel; language?: string; chargeDetails?: React.ReactNode; ohioVerified?: boolean }) {
+export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetails, currentIds, ohioVerified = false }: { guidance: GuidanceViewModel; language?: string; chargeDetails?: React.ReactNode; currentIds?: ReadonlySet<string>; ohioVerified?: boolean }) {
   const guidance = normalizeGuidance(raw);
   if (hasHeldTexasBaseline(guidance)) {
     return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{texasBaselineNotice(language)}</p></article>;
@@ -256,6 +258,9 @@ export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetail
       </article>
     );
   }
+  if (!selectionIsCurrent(guidance, currentIds)) {
+    return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{selectionNotice(language)}</p></article>;
+  }
   const reader = guidanceReaderCopy(language);
   const labels = { ...sectionLabels(language), courtPreparation: reader.readerPrepare };
   const questions = lawyerQuestions(language, guidance.chargeClassifications.length > 0, guidance.caseData.custodyStatus, guidance.caseData.selectedConcerns);
@@ -264,7 +269,7 @@ export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetail
     <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan">
       <header>
         <h1>{printLabels.title}</h1>
-        <p>{guidance.caseData.jurisdiction}: {guidance.caseData.caseStage}</p>
+        <p>{guidance.caseData.jurisdiction}: {guidanceCaseLabel(guidance.caseData.caseStage, 'stage', language)} · {guidanceCaseLabel(guidance.caseData.custodyStatus, 'custody', language)}</p>
         <p><strong>{reader.readerAppearance}</strong> {reader.readerDateNote}</p>
         <p>{reader[counselCopyKey(guidance.caseData.hasAttorney)]}</p>
       </header>

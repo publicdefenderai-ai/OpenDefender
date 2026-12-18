@@ -1,9 +1,10 @@
+import { selectionIsCurrent, selectionNotice } from './guidance-availability';
 import { guidanceChargeLabel, guidanceGradeText, resolveGuidanceCharge } from './guidance-charge-resolution';
 import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { retiredArizonaAssault, needsArizonaReselection, arizonaReselectionNotice } from './arizona-assault';
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice, requiresNewYorkReselection } from './new-york-placeholder-hold';
 import { hasHeldTexasBaseline, texasBaselineNotice } from './texas-baseline-hold';
-import { ohioChargesAreCurrent, ohioReselectionNotice, requiresOhioChargeConfirmation } from './ohio-guidance-output';
+import { ohioReselectionNotice, requiresOhioChargeConfirmation } from './ohio-guidance-output';
 import {
   GUIDANCE_SECTION_ORDER,
   normalizeGuidance,
@@ -77,19 +78,30 @@ const casePlanLabels = (language: string) => {
 // Keep the hold even if the rendered names omit an older selection.
 export function normalizeChatPlan(raw: unknown, overrides: Partial<GuidanceViewModel['caseData']>, ids?: string[]) {
   const plan = normalizeGuidance(raw, overrides);
+  // Prefer the original IDs to translated labels. Retain any additional IDs
+  // from the saved plan so a partial historical selection cannot pass.
+  if (ids?.length) {
+    const original = normalizeGuidance(raw).caseData.charges;
+    plan.caseData.charges = [...new Set([...ids, original].filter(Boolean))].join(', ');
+  }
   if (ids && needsDegreeReselection({ ...plan, caseData: { ...plan.caseData, charges: ids.join(', ') } })) plan.degreeReselectionRequired = true;
   if (ids?.some(id => retiredArizonaAssault.has(id))) plan.arizonaReselectionRequired = true;
   if (requiresNewYorkReselection(plan, {charges: ids})) plan.newYorkReselectionRequired = true;
   return plan;
 }
 
-export function guidanceHoldNotice(plan: GuidanceViewModel, language: string, ohioIds?: ReadonlySet<string>) {
+export function fixedGuidanceHold(plan: GuidanceViewModel, language: string) {
   if (needsArizonaReselection(plan)) return arizonaReselectionNotice(language);
   if (hasHeldNewYorkPlaceholder(plan)) return newYorkPlaceholderNotice(language);
   if (needsDegreeReselection(plan)) return degreeNotice(language);
   if (hasHeldTexasBaseline(plan)) return texasBaselineNotice(language);
-  if (requiresOhioChargeConfirmation(plan) && (!ohioIds || !ohioChargesAreCurrent(plan, ohioIds))) {
-    return ohioReselectionNotice(language);
+}
+
+export function guidanceHoldNotice(plan: GuidanceViewModel, language: string, currentIds?: ReadonlySet<string>) {
+  const held = fixedGuidanceHold(plan, language);
+  if (held) return held;
+  if (!selectionIsCurrent(plan, currentIds)) {
+    return requiresOhioChargeConfirmation(plan) ? ohioReselectionNotice(language) : selectionNotice(language);
   }
   return undefined;
 }
@@ -99,9 +111,9 @@ export function guidanceHoldNotice(plan: GuidanceViewModel, language: string, oh
  * The section sequence comes from GUIDANCE_SECTION_ORDER, so chat cannot
  * silently omit a newly added safety field.
  */
-export function buildGuidanceChatSummary(raw: unknown, language = 'en', ohioIds?: ReadonlySet<string>): string {
+export function buildGuidanceChatSummary(raw: unknown, language = 'en', currentIds?: ReadonlySet<string>): string {
   const guidance = normalizeGuidance(raw);
-  const notice = guidanceHoldNotice(guidance, language, ohioIds);
+  const notice = guidanceHoldNotice(guidance, language, currentIds);
   if (notice) return notice;
   const labels = casePlanLabels(language);
   const practicalActions = guidance.immediateActions.filter(item => item.treatment === 'practical');

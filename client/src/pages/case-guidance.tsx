@@ -40,7 +40,7 @@ import { useLegalGuidance, useAIAvailability } from "@/hooks/use-legal-data";
 import { legalDataApi } from "@/lib/legal-data";
 import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
-import { requiresOhioChargeConfirmation } from "@/lib/ohio-guidance-output";
+import { catalogState } from "@shared/guidance-availability";
 import { hasHeldTexasBaseline } from "@shared/texas-baseline-hold";
 import { generateGuidancePDF } from "@/lib/pdf-generator";
 import { requiresNewYorkReselection, hasHeldNewYorkPlaceholder } from "@shared/new-york-placeholder-hold";
@@ -347,10 +347,10 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
   const searchString = useSearch();
 
   // A blocked plan cannot be exported. Warn only for an actionable export.
-  const [verifiedOhioPlan, setVerifiedOhioPlan] = useState<GuidanceViewModel | null>(null);
+  const [verifiedPlan, setVerifiedPlan] = useState<GuidanceViewModel | null>(null);
   const warnBeforeLeaving = !!guidanceResult && !hasExported &&
     !needsArizonaReselection(guidanceResult) && !needsDegreeReselection(guidanceResult) && !hasHeldNewYorkPlaceholder(guidanceResult) && !hasHeldTexasBaseline(guidanceResult) &&
-    (!requiresOhioChargeConfirmation(guidanceResult) || verifiedOhioPlan === guidanceResult);
+    (!catalogState(guidanceResult) || verifiedPlan === guidanceResult);
 
   // Navigation guard callbacks - memoized to prevent recreation
   const shouldBlockNavigation = useCallback(() => {
@@ -468,6 +468,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
           setGuidanceResult(current => current ? {
             ...current,
             ...refreshed,
+            // Source enrichment cannot replace the saved selections or answers.
+            caseData: current.caseData,
+            chargeClassifications: current.chargeClassifications,
             sessionId: current.sessionId,
           } as EnhancedGuidanceResult : current);
           return;
@@ -1194,7 +1197,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
             onNewSession={handleNewSession}
             onShowPublicDefender={() => setShowPublicDefenderModal(true)}
             onShowLegalAid={() => setShowLegalAidModal(true)}
-            onOhioVerified={setVerifiedOhioPlan}
+            onVerified={setVerifiedPlan}
             onExport={() => setHasExported(true)}
             guidanceMode={guidanceMode}
           />

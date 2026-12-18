@@ -38,7 +38,7 @@ Offline inventory (baseline `f729701a`, checked against the candidate in the sam
 | NY | 91 | Open | Use the [NY ledger](state-completion/new-york.md) and saved-output tests. Separate prior releases from research-only replacements and test historical holds. |
 | TX | 1,493 | Open | Use the [TX ledger](state-completion/texas.md), baseline holds and release specs. Compare subdivisions and grades after reselection. |
 | CA | 703 | Open | Reconcile California family release specs and legacy reselection with current guidance, including alternate charging theories. |
-| FL | 392 | Open | Reconcile reviewed and legacy families with publication specs. Distinguish ordinary grades from conditional enhancements. |
+| FL | 392 | Open | [Retrospective output checks](#florida-retrospective-output-checks). Compare live model responses with reviewed branches and conditional enhancements. |
 | OH | 515 | Open | Reconcile source-first replacements with historical holds and current evidence checks. Exercise unavailable evidence and saved-plan exports. |
 | GA | 0 | Open | Reconcile Georgia runtime boundary tests. Confirm unavailable records stay withheld across all paths and charge-free guidance works. |
 | IL | 22 | Open | Reconcile Illinois source and runtime boundary tests. Check renamed charges against older saved labels. |
@@ -53,3 +53,33 @@ Any previously reviewed work outside these registries also needs a row when iden
 Run `npm run test:batch-consistency` from a clean candidate. The [state guidance test](../tests/state-guidance-output.test.ts) uses the existing offline coverage inputs. It checks identity transport and default print markup in three languages. It does not run a browser, query a provider, assess translated meaning, establish runtime freshness or verify legal accuracy.
 
 Run the relevant state suites and use `tests/guidance-held-output.test.ts`, `tests/guidance-parity.test.ts`, `tests/e2e/case-results-design.spec.ts` and `tests/e2e/chat-intake-parity.spec.ts` as starting points. Add assertions for missing state-specific cases. Existing generic or mocked fixtures alone cannot provide the required end-to-end evidence.
+
+## Florida retrospective output checks
+
+Base `2b5d864d`. The synthetic catalog used for this comparison contained 392 candidate identities and excluded 92 legacy identities. It does not attest to production availability. The raw research catalog can still resolve historical records. A lookup there alone is insufficient evidence for displaying a saved plan.
+
+- `tests/guidance-topics.test.ts` covers the 17 unrelated possession records, two robbery branches excluding weapons, matching positive controls, mixed selections and unrelated model claims. Apply the same paired checks to each state. Include an adjacent charge for which the topic really applies. Do not infer that every member of a navigation group shares a legal consequence.
+- `tests/state-guidance-output.test.ts` compares saved selections against the offline candidate list and checks print holds. Test an interrupted catalog fetch separately from a successful fetch with a missing ID.
+- For the browser replay use a single charge at the arrest stage, with no added concerns. Compare the web result at desktop and 320px, the reopened session, print preview, a browser-created PDF and the downloaded PDF in English, Spanish and Simplified Chinese. Check citation, title, overview, custody and topic-specific text in each. Use synthetic cases only.
+
+| Florida subsection | Custody answer | Expected comparison |
+| --- | --- | --- |
+| 784.011 | Bail, has counsel | No weapon allegation inferred from assault |
+| 812.131(2)(a) | Detained | Weapons questions remain available |
+| 812.131(2)(b) | Bail | No weapons checklist |
+| 812.135(2)(c) | Own recognizance | No weapons checklist |
+| 812.014(3)(a) | Not in custody | No assumed arrest or release history |
+| 817.60(8), 379.407(5)(b)1., 322.212(5)(b) | Bail, separately | No drug-specific questions or student aid consequence |
+| 893.147(1) | Bail | Drug-specific questions and qualified aid language remain available |
+
+Use the no-lawyer answer except where indicated. The student aid comparison follows the [Federal Student Aid Handbook, volume 1, chapter 1](https://fsapartners.ed.gov/knowledge-center/fsa-handbook/2026-2027/vol1/ch1-school-determined-requirements) discussion of a court-ordered denial of benefits.
+
+**Still open.** Compare the same cases using live model responses on the reviewed revision. Some canonical charge titles and pre-existing rules text remain in English. The selector and guidance descriptions differ in seven Florida records. Compare localized fallbacks for 320.07(3)(c) and 316.191(3)(d), and the omitted English selector descriptions for the three 655.50(10)(b) branches and both 787.03 branches. Preserve the existing exclusions on unverified penalty and timing text in prompts.
+
+### Offline topic comparison
+
+The catalog test compares the former keyword lookup with current ID routing. It checks the rules result, topic consequences and recognition of conditional statements in three languages. A lookup hold takes precedence over inclusion in the raw list. For example, the generic Texas trafficking ID remains withheld while the individual §481.112 selections resolve independently.
+
+The test-only exception list groups generic results by the topic the prior classifier supplied. Possession of an unrelated object, comparisons with another offense, exceptions, and references to optional circumstances are insufficient to establish that topic. Examples include animal-at-large descriptions mentioning domestic animals, alcohol possession matching drug possession, public intoxication matching impaired driving, trespass matching burglary, and weapon references in alternative robbery descriptions. New differences require a check against the specific identity and its conditions before changing that list.
+
+This comparison does not establish legal coverage, language approval or live provider performance. For streamed results, distinguish a rejected stop reason, JSON extraction failure, provider-text processing failure and schema rejection. A rules response does not count as a successful model response. Check localized content, release terms, PDF page endings and repeated obligations on the same revision as the provider run.

@@ -37,7 +37,10 @@ it('does not assign an unspecified generic name to NY while preserving exact hel
   expect(summary('Money Laundering')).toContain(narrative.overview);
   expect(summary('Money Laundering','NY')).toBe(newYorkPlaceholderNotice('en'));
   expect(summary(' NY-CONSPIRACY ')).toBe(newYorkPlaceholderNotice('en'));
-  expect(summary('ny-petit-larceny','NY')).toContain(narrative.overview);
+  const id = 'ny-petit-larceny';
+  expect(summary(id, 'NY')).not.toContain(narrative.overview);
+  expect(buildGuidanceChatSummary({ ...narrative, caseData: { charges: id, jurisdiction: 'NY' },
+    chargeClassifications: [{ id, name: 'Petit larceny' }] }, 'en', new Set([id]))).toContain(narrative.overview);
 });
 
 it('retains a held chat ID even if the visible names omit it',()=>{

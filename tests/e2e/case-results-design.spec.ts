@@ -113,7 +113,7 @@ for (const language of ['en', 'es', 'zh']) test(`desktop export retains confirma
     const priorities = language === 'zh' ? ['紧急', '高优先级', '中优先级', '低优先级'] : language === 'es' ? ['URGENTE', 'ALTA', 'MEDIA', 'BAJA'] : ['URGENT', 'HIGH', 'MEDIUM', 'LOW'];
     for (const urgency of priorities) expect(text).toContain(`> ${urgency}`);
     if (language === 'zh') {
-      for (const fragment of ['您的案件路线图', '生成日期', '您的案件信息', '审前程序', '已获释', '估算时间范围说明', '尚不确定的事项', '法律资源与联系方式', '第 1 页，共']) expect(text).toContain(fragment);
+      for (const fragment of ['您的案件路线图', '生成日期', '您的案件信息', '审前程序', '保释获释', '估算时间范围说明', '尚不确定的事项', '法律资源与联系方式', '第 1 页，共']) expect(text).toContain(fragment);
       for (const stale of ['Your Case Roadmap', 'Your Case Information', 'Areas of Uncertainty', '> MEDIUM', 'Page 1 of']) expect(text).not.toContain(stale);
     }
     expect(text).not.toContain('%¸');
@@ -542,7 +542,7 @@ for (const jurisdiction of ['NY', 'New York']) {
 
 test('New York unrelated saved charge keeps its roadmap',async({page})=>{
   await setup(page);await page.route('**/api/legal-guidance/design-results',route=>route.fulfill({json:{success:true,guidance:{...guidance,caseData:{...guidance.caseData,jurisdiction:'NY',charges:'ny-petit-larceny'},chargeClassifications:[{id:'ny-petit-larceny',name:'Petit larceny',code:'155.25',classification:'misdemeanor'}]}}}));
-  await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'ny-petit-larceny'}],count:1,totalAvailable:1}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
+  await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'ny-petit-larceny'}],count:1,totalAvailable:1,pagination:{offset:0,limit:500,totalMatches:1,snapshot:'a'.repeat(64),nextOffset:null}}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
 });
 
 for (const language of ['en','es','zh']) for (const representation of ['id','code-only']) {
@@ -577,7 +577,7 @@ test('Texas charge-free roadmap remains usable and exportable with catalog offli
 
 test('Texas unrelated saved charge keeps its roadmap',async({page})=>{
   await setup(page);await page.route('**/api/legal-guidance/design-results',route=>route.fulfill({json:{success:true,guidance:{...guidance,caseData:{...guidance.caseData,jurisdiction:'Texas',charges:'tx-dui-first-offense'},chargeClassifications:[{id:'tx-dui-first-offense',name:'Driving While Intoxicated',code:'49.04(b)',classification:'misdemeanor'}]}}}));
-  await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'tx-dui-first-offense'}],count:1,totalAvailable:1}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
+  await page.route('**/api/criminal-charges?**',route=>route.fulfill({json:{success:true,charges:[{id:'tx-dui-first-offense'}],count:1,totalAvailable:1,pagination:{offset:0,limit:500,totalMatches:1,snapshot:'a'.repeat(64),nextOffset:null}}}));await page.goto('/case-guidance?session=design-results');await expect(page.getByTestId('guidance-dashboard')).toContainText(guidance.overview);await expect(page.getByTestId('button-export-pdf')).toBeVisible();
 });
 
 for (const locale of ['en','es','zh'] as const) {
@@ -686,4 +686,68 @@ test('Arizona assault choices offer the corresponding legislative text without t
     await expect(page.locator('.case-intake')).not.toContainText('RAJI Criminal §13-1203');
     await expect(page.getByTestId('checkbox-charge-az-assault-in-the-first-degree')).toHaveCount(0);
   }
+});
+
+for (const language of ['en', 'es', 'zh']) {
+  test('a stale mixed selection never exposes the saved narrative or export controls in ' + language, async ({ page }) => {
+    await setup(page, language);
+    const ids = ['fl-fs-784-011-assault', 'fl-retired'];
+    const plan = { ...guidance, caseData: { ...guidance.caseData, jurisdiction: 'Florida', charges: ids.join(', ') },
+      chargeClassifications: ids.map(id => ({ id, name: id, classification: 'misdemeanor' })) };
+    await page.route('**/api/legal-guidance/design-results', route => route.fulfill({ json: { success: true, guidance: plan } }));
+    await page.route('**/api/criminal-charges?**', route => route.fulfill({ json: {
+      success: true, charges: [{ id: ids[0] }], count: 1, totalAvailable: 1,
+      pagination: { offset: 0, limit: 500, totalMatches: 1, snapshot: 'a'.repeat(64), nextOffset: null },
+    } }));
+    await page.goto('/case-guidance?session=design-results');
+    const message = language === 'es' ? 'No se pudieron confirmar' : language === 'zh' ? '无法在当前列表' : 'Charge selection needs';
+    await expect(page.getByTestId('charge-reselection-warning-0')).toContainText(message);
+    await expect(page.getByTestId('button-export-pdf')).toHaveCount(0);
+    await expect(page.getByText(guidance.overview)).toHaveCount(0);
+    await page.emulateMedia({ media: 'print' });
+    await expect(page.getByText(guidance.overview)).toHaveCount(0);
+    await expect(page.getByTestId('print-guidance-plan')).toHaveCount(0);
+  });
+}
+
+test('the verified Florida citation is visible without opening the statute reader', async ({ page }) => {
+  await setup(page);
+  const charge = { id: 'fl-fs-784-011-assault', name: 'Assault', classification: 'misdemeanor' };
+  await page.route('**/api/criminal-charges?**', route => route.fulfill({ json: {
+    success: true, charges: [charge], count: 1, totalAvailable: 1,
+    pagination: { offset: 0, limit: 500, totalMatches: 1, snapshot: 'a'.repeat(64), nextOffset: null },
+  } }));
+  await page.route('**/api/legal-guidance/design-results', route => route.fulfill({ json: { success: true, guidance: {
+    ...guidance, caseData: { ...guidance.caseData, jurisdiction: 'FL', charges: charge.id }, chargeClassifications: [charge],
+  } } }));
+  await page.goto('/case-guidance?session=design-results');
+  await expect(page.getByTestId('charge-citation-0')).toBeVisible();
+  await expect(page.getByTestId('charge-citation-0')).toContainText('784.011');
+});
+
+test('current dual selection stays mounted on focus failure and hides after a verified removal',async ({page})=>{
+  await setup(page, 'zh');
+  const charges = ['ca-petty-theft','ca-dui-23152-a'].map((id,i)=>({id,name:i?'Second charge':'First charge',classification:'misdemeanor'}));
+  const plan={...guidance, caseData:{...guidance.caseData,jurisdiction:'CA',charges:charges.map(c=>c.id).join(', ')}, chargeClassifications:charges};
+  await page.route('**/api/legal-guidance/design-results', route=> route.fulfill({json:{success:true,guidance:plan}}));
+  let mode = 'ready';
+  await page.route('**/api/criminal-charges?**',route=>{
+    if(mode==='error') return route.fulfill({status:503,json:{success:false}});
+    const list = mode==='ready'?charges:charges.slice(0,1);
+    return route.fulfill({json:{success:true,charges:list,count:list.length,totalAvailable:list.length,
+      pagination:{offset:0,limit:500,totalMatches:list.length,nextOffset:null,snapshot:'a'.repeat(64)}}});
+  });
+  await page.goto('/case-guidance?session=design-results');
+  const title=page.getByTestId('guidance-dashboard').locator('h1');
+  await expect(title).toContainText('Petty Theft、Driving Under the Influence of Alcohol');
+  await expect(page.locator('#trusted-resources-heading')).toContainText('可靠');
+  await title.evaluate(e=>e.setAttribute('data-mounted','yes'));
+  for (mode of ['error','removed']){
+    const response=page.waitForResponse(r=>r.url().includes('/api/criminal-charges?'));
+    await page.evaluate(()=>window.dispatchEvent(new Event('visibilitychange')));
+    await response;
+    if (mode==='error') await expect(title).toHaveAttribute('data-mounted','yes');
+  }
+  await expect(page.getByTestId('charge-reselection-warning-0')).toBeVisible();
+  await expect(title).not.toContainText('First charge');
 });

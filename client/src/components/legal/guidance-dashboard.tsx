@@ -1,3 +1,4 @@
+import { catalogState, selectionIsCurrent, selectionNotice, ChargeConfirmationError } from '@shared/guidance-availability';
 import { authorityJurisdictions, needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
 import { guidancePdfLabels } from '../../locales/guidance-pdf';
 import { topicLabel } from '../../locales/guidance-topics';
@@ -8,7 +9,7 @@ import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baselin
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, counselCopyKey } from "../../locales/guidance-reader";
 import { flushSync } from "react-dom";
-import { requiresOhioChargeConfirmation, ohioChargesAreCurrent, canOutputOhioPlan, ohioReselectionNotice, OhioChargeConfirmationError } from "@/lib/ohio-guidance-output";
+import { requiresOhioChargeConfirmation, canOutputOhioPlan, ohioReselectionNotice, OhioChargeConfirmationError } from "@/lib/ohio-guidance-output";
 import { ChargeTranslationSupplement } from "./charge-translation-supplement";
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
 import { translationUnavailableNotice } from "@shared/translation-unavailable-notice";
@@ -130,7 +131,7 @@ interface GuidanceDashboardProps {
   onShowPublicDefender?: () => void;
   onShowLegalAid?: () => void;
   onExport?: () => void;
-  onOhioVerified?: (plan: GuidanceViewModel | null) => void;
+  onVerified?: (plan: GuidanceViewModel | null) => void;
   guidanceMode?: 'ai' | 'rules';
 }
 
@@ -685,6 +686,10 @@ function YourChargesSection({
             <div className="flex items-start justify-between gap-3">
               <div className="min-w-0">
                 <h4 className="break-words font-semibold text-foreground text-lg">{charge.name}</h4>
+                {!printOnly && !charge.needsReselection && charge.verifiedCitation &&
+                  charge.explanation?.jurisdictionDetail?.citation !== charge.verifiedCitation && (
+                    <p className="break-words text-sm text-muted-foreground" data-testid={`charge-citation-${index}`}>{charge.verifiedCitation}</p>
+                  )}
               </div>
               {charge.categories.length > 0 && !charge.needsReselection && (
                 <Badge
@@ -971,34 +976,43 @@ function DocumentsSection({ caseStage, guardedNavigate }: { caseStage: string; g
   );
 }
 
-export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, onOhioVerified, guidanceMode = 'ai' }: GuidanceDashboardProps) {
+export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, onVerified, guidanceMode = 'ai' }: GuidanceDashboardProps) {
   const guidance = normalizeGuidance(savedPlan);
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
   const normalizedJurisdiction = needsOhioConfirmation ? "OH" :
     normalizeJurisdictionCode(guidance.caseData.jurisdiction).toUpperCase();
+  const requiresCatalog = !!catalogState(guidance);
   const isAuthorityBacked = authorityJurisdictions.has(normalizedJurisdiction);
   const authority = useQuery<{ charges?: Array<{ id: string }> }>({
-    queryKey: ["/api/criminal-charges", "guidance-authority", normalizedJurisdiction, needsOhioConfirmation ? guidance.sessionId : null],
+    queryKey: ["/api/criminal-charges", "guidance-authority", normalizedJurisdiction, guidance.sessionId],
     queryFn: ({ signal }) => fetchChargeCatalog({ jurisdiction: normalizedJurisdiction ?? "" }, signal),
-    enabled: isAuthorityBacked && (needsOhioConfirmation || guidance.chargeClassifications.length > 0),
+    enabled: requiresCatalog,
     staleTime: 0,
     retry: false,
     refetchOnWindowFocus: true,
     refetchOnReconnect: true,
   });
+  // A refetch can retain data on failure. Trust it only after this plan
+  // has had its own successful fetch. A later successful removal still blocks.
+  const [verified, setVerified] = useState<{plan: typeof savedPlan, state: string}>();
+  const fresh = authority.isFetchedAfterMount && authority.isSuccess;
+  useEffect(() => {
+    if (fresh && requiresCatalog) setVerified({plan: savedPlan, state: normalizedJurisdiction});
+  }, [fresh, requiresCatalog, savedPlan, normalizedJurisdiction]);
+  const previouslyVerified = verified?.plan === savedPlan && verified?.state === normalizedJurisdiction;
   const currentAuthorityIds = new Set(
-    authority.isError ? [] : authority.data?.charges?.map((charge) => charge.id) ?? [],
+    authority.data?.charges?.map((charge) => charge.id) ?? [],
   );
 
-  const ohioBlocked = needsOhioConfirmation && (
-    !authority.isFetchedAfterMount || !authority.isSuccess || authority.fetchStatus !== "idle" ||
-    !ohioChargesAreCurrent(guidance, currentAuthorityIds)
+  const blocked = requiresCatalog && (
+    (!fresh && !previouslyVerified) ||
+    !selectionIsCurrent(guidance, currentAuthorityIds)
   );
   useEffect(() => {
-    if (!needsOhioConfirmation || ohioBlocked) return;
-    onOhioVerified?.(savedPlan);
-    return () => onOhioVerified?.(null);
-  }, [needsOhioConfirmation, ohioBlocked, savedPlan, onOhioVerified]);
+    if (!requiresCatalog || blocked) return;
+    onVerified?.(savedPlan);
+    return () => onVerified?.(null);
+  }, [requiresCatalog, blocked, savedPlan, onVerified]);
 
   const [verifiedPrintPlan, setVerifiedPrintPlan] = useState<GuidanceViewModel | null>(null);
   const { t, i18n } = useTranslation();
@@ -1080,17 +1094,6 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
     setShowExportWarning(false);
     setIsExporting(true);
     try {
-      const jurisdiction = guidance.caseData?.jurisdiction?.toUpperCase();
-      if (
-        ["NY", "TX", "FL", "PA", "SC", "IL", "GA", "CA"].includes(jurisdiction) &&
-        guidance.chargeClassifications?.length
-      ) {
-        const authorityPayload = await fetchChargeCatalog({ jurisdiction });
-        const currentIds = new Set(authorityPayload.charges?.map((charge) => charge.id) ?? []);
-        if (guidance.chargeClassifications.some((charge) => !currentIds.has(charge.id ?? ""))) {
-          throw new Error("One or more saved charges no longer has current authority");
-        }
-      }
       // Generate PDF entirely on client-side. No data sent to external servers.
       await generateGuidancePDF(guidance, i18n.language);
       // Notify parent that export has been completed
@@ -1099,7 +1102,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
       console.error('[PDF export error]', err);
       // Surface the failure — previously this threw silently and the dialog
       // just closed, leaving the user wondering why nothing happened.
-      if (err instanceof OhioChargeConfirmationError) void authority.refetch();
+      if (err instanceof OhioChargeConfirmationError || err instanceof ChargeConfirmationError) void authority.refetch();
       alert(guidanceExportNotice(err, i18n.language) ?? t('exportWarning.exportFailed', 'PDF export failed. Please try again or use your browser\'s print function (Ctrl+P / Cmd+P).'));
     } finally {
       setIsExporting(false);
@@ -1142,10 +1145,25 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
     </>;
   }
 
-  if (ohioBlocked) {
+  if (blocked && !needsOhioConfirmation) {
+    return (
+      <section className="guidance-results space-y-4" data-testid="guidance-dashboard">
+        <h1 className="guidance-result-title">{t('design.guidanceRoadmapTitle', { jurisdiction: normalizedJurisdiction })}</h1>
+        <p role="status" data-testid="charge-reselection-warning-0">{authority.isFetching ? t('common.loading') : selectionNotice(i18n.language)}</p>
+        <div className="flex flex-wrap gap-2 print:hidden">
+          {onNewSession && <Button onClick={onNewSession} data-testid="button-new-session">{t('legalGuidance.dashboard.newSession')}</Button>}
+          <Button variant="outline" onClick={() => authority.refetch()} disabled={authority.isFetching}>{t('common.retry')}</Button>
+          <Button variant="outline" onClick={onClose}>{t('legalGuidance.dashboard.close')}</Button>
+        </div>
+      </section>
+    );
+  }
+
+  if (blocked) {
     return (
       <>
-        <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} />
+        <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan}
+          currentIds={verifiedPrintPlan === savedPlan ? new Set(guidance.chargeClassifications.flatMap(row => row.id ? [row.id] : [])) : currentAuthorityIds} />
         <section className="guidance-results space-y-4 print:hidden" data-testid="guidance-dashboard">
           <h1 className="guidance-result-title">{t('design.guidanceRoadmapTitle', { jurisdiction: 'Ohio' })}</h1>
           <p role="status">{authority.isFetching ? t('common.loading') : t('guidance.ohioSavedChargeNotice')}</p>
@@ -1163,7 +1181,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
   const counselQuestions = lawyerQuestions(i18n.language, guidance.chargeClassifications.length > 0, guidance.caseData.custodyStatus, guidance.caseData.selectedConcerns);
   return (
     <>
-      <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} chargeDetails={
+      <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} currentIds={currentAuthorityIds} chargeDetails={
         <YourChargesSection printOnly
           normalizedJurisdiction={normalizedJurisdiction} isAuthorityBacked={isAuthorityBacked} currentAuthorityIds={currentAuthorityIds}
           chargeClassifications={guidance.chargeClassifications} jurisdiction={guidance.caseData.jurisdiction} />
@@ -1181,7 +1199,11 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                 <Scale className="h-5 w-5 text-muted-foreground" />
                 <h1 className="guidance-result-title">
                   {guidance.chargeClassifications && guidance.chargeClassifications.length > 0
-                    ? t('design.guidanceChargeTitle', { name: guidance.chargeClassifications.map(row => formatChargeName(row.name)).join(i18n.language.startsWith('zh') ? '、' : ', '), jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })
+                    ? t('design.guidanceChargeTitle', { name: guidance.chargeClassifications.map(row => {
+                      const current = row.id && currentAuthorityIds.has(row.id)
+                        ? resolveGuidanceCharge(row, guidance.caseData.jurisdiction) : undefined;
+                      return formatChargeName(guidanceChargeLabel(row, current).name);
+                    }).join(i18n.language.startsWith('zh') ? '、' : ', '), jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })
                     : t('design.guidanceRoadmapTitle', { jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })}
                 </h1>
                 <Badge
