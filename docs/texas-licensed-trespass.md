@@ -9,6 +9,8 @@ Eight local catalog choices use the current version of [Penal Code §§30.06 and
 | Same | (b), (c)(3)(B), (d) posted sign | sign | Class C, maximum $200 |
 | Same | (b), (d) personal oral notice after entry followed by failure to depart | remain | Class A, up to one year in jail, up to $4,000 or both |
 
+For both sections, the sign in (c)(3)(B) incorporates the wording in (c)(3)(A). The sign rows bind both clauses. The government-property exception also draws on the place and license definitions in [§46.03(c)(1) through (5)](https://tcss.legis.texas.gov/docs/PE/htm/PE.46.htm#46.03), including (3-a) and (4-a).
+
 The first three rows exclude the fourth. Each path has a separate ID for each carry method. Signs require both languages, size, contrast and visibility. Section 30.07 adds placement at each entrance. Each choice identifies the prompt departure defense at §30.06(g) or §30.07(h). Open carry also addresses §30.07(f). Each row binds the governmental-property exception in (e), §46.03, the housing and hotel defenses in (e-1) through (e-4), and the emergency and medical defenses. Sections 2.02 and 2.03 distinguish exceptions and defenses. The Class A choices separately reference §§12.21 and 12.43(a) and the Government Code license consequences, including the distinction between suspension on a charge and revocation for later ineligibility.
 
 Saved answers lacking an ID do not automatically resolve among notice routes. The reviewed English explanation is the fallback until language review. A primary binding in Chapter 30 does not establish full coverage of earlier law or every application.

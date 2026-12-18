@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import evidence from '../scripts/data-review/output/texas-robbery-restraint-evidence.json';
 import { applications, bill, comparison } from '../scripts/data-review/output/texas-chapter-29-comparison.json';
-import { texasInventory } from '../scripts/source-monitor/ny-tx-inventory.mjs';
+import { juggingSource, texasInventory } from '../scripts/source-monitor/ny-tx-inventory.mjs';
 import packet from '../shared/texas-robbery-restraint.json';
 import { classifyChargesForGuidance, getChargeById } from '../shared/criminal-charges';
 import { getChargeExplanation } from '../shared/charge-explanations';
@@ -33,6 +33,21 @@ it('matches the exact current sources across all five IDs independently of the s
     expect(c.chapterSha256).toMatch(/^[0-9a-f]{64}$/);
     expect(Date.parse(c.acquiredAt)).toBeGreaterThanOrEqual(Date.parse(retained.retrievedAt));
   }
+});
+
+it('routes from manifest grades independently of missing or incomplete comparison data', () => {
+  const records = [ordinary,vehicle,combined].map((chargeId,i) => ({
+    chargeId, provisions:[{lawId:'PE',section:'29.04',supportRole:'grading',subdivision:['(b)','(b)(1)','(b)(2)'][i]}]
+  }));
+  expect(juggingSource([], () => { throw Error('unexpected read'); })).toBeNull();
+  for (const load of [() => { throw Error('missing'); }, () => null, () => ({bill:{...bill,html:'changed'}})]) {
+    const invalid = juggingSource(records, load)!;
+    expect(invalid.retainedErrors).toMatchObject([{code:'jugging_enactment_invalid'}]);
+    expect(invalid.rawHashes).toEqual([]);
+    expect(invalid.dependents).toHaveLength(3);
+  }
+  const partial = juggingSource(records, () => ({bill,applications:[]}))!;
+  expect(partial.dependents.map((r:{id:string})=>r.id)).toEqual([ordinary,vehicle,combined]);
 });
 
 it('matches H.B. 1902 §§1–2 in full and routes the act only to the three jugging grades', () => {
@@ -74,6 +89,9 @@ it('checks each robbery theory separately under every grade and every §29.03 ag
     expect(bound[0].section + bound[0].subdivision).toBe(row.code);
     expect(bound[1].section + bound[1].subdivision).toBe(grade);
     expect(bound.some(r => r.section === ordinaryPunishment && r.supportRole === 'penalty')).toBe(true);
+    if (conduct.includes('29.03(a)(3)(B)')) {
+      expect(bound.some(r => r.section === '29.03' && r.subdivision?.split(', ').includes('(c)'))).toBe(true);
+    }
     for (const scope of conduct) {
       const ref = scope.replace(/\([AB]\)$/,''); // §29.03(a)(3) binds both lettered branches.
       expect(bound.some(r => r.subdivision?.split(', ').some(s => r.section + s === ref)), scope).toBe(true);

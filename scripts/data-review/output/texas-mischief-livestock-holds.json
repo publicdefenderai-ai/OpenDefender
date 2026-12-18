@@ -25,7 +25,8 @@
         "tx:PE:28.03",
         "tx:AG:161.001",
         "tx:AG:1.003",
-        "tx:AG:161.041"
+        "tx:AG:161.041",
+        "tx:act:SB00705F"
       ],
       "requirements": [
         "livestock_cross_reference",
@@ -57,7 +58,8 @@
         "tx:PE:28.03",
         "tx:AG:161.001",
         "tx:AG:1.003",
-        "tx:AG:161.041"
+        "tx:AG:161.041",
+        "tx:act:SB00705F"
       ],
       "requirements": [
         "livestock_cross_reference",
@@ -88,7 +90,8 @@
         "tx:PE:28.03",
         "tx:AG:161.001",
         "tx:AG:1.003",
-        "tx:AG:161.041"
+        "tx:AG:161.041",
+        "tx:act:SB00705F"
       ],
       "requirements": [
         "livestock_cross_reference",

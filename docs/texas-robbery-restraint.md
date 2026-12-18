@@ -51,6 +51,8 @@ The public-servant restraint summary and penalty explicitly preserve §20.02(c)(
 
 The December 17, 2026 [comparison and application list](../scripts/data-review/output/texas-chapter-29-comparison.json) maps 14 verification scenarios to five existing IDs. These are conditional alternatives within those choices. A saved whole-section ID alone cannot identify which allegations are in a filing. No new ID, classification, catalog binding, receipt or eligibility change is included.
 
+The current-text comparison is an acquisition attestation. Only the retained sections and enrolled bill are replayable offline. Reproducing the live comparison requires another extraction.
+
 All 23 distinct sections supporting the five rows matched the [retained section texts](../scripts/data-review/output/texas-robbery-restraint-evidence.json) on re-extraction with `scripts/data-review/lib/texas-document-parser.ts`. Acquisition times and hashes for the nine current chapter downloads are separate from the original observations. The packet also retains the complete enrolled [H.B. 1902](https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01902F.htm). Section 1 matches the full text of [§29.04](https://tcss.legis.texas.gov/resources/PE/htm/PE.29.htm#29.04) after whitespace normalization. Section 2 sets September 1, 2025 as the effective date. The offline monitor associates the bill only with the three jugging IDs. A changed bill file needs comparison even if the current statute still matches.
 
 ### Expected output and negative cases

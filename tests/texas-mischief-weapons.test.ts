@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { texasInventory } from '../scripts/source-monitor/ny-tx-inventory.mjs';
+import { texasInventory, livestockExcerptErrors } from '../scripts/source-monitor/ny-tx-inventory.mjs';
 import hold from '../scripts/data-review/output/texas-mischief-livestock-holds.json';
 import { expect, it } from 'vitest';
 import rows from '../shared/texas-mischief-weapons.json';
@@ -123,7 +123,11 @@ it('requires the exact result, exception, grade, definitions and dates on every 
       expect(penalty).toContain('Section 12.35(c) requires third-degree punishment');
       expect(references).toContainEqual({code:'PE',section:'12.42',subdivision:'(a), (d)',supportRole:'penalty'});
       expect(penalty).toContain('§12.42(d) can require 25 to 99 years or life');
-      expect(penalty).toContain('second offense occurred after the first conviction became final');
+      expect(penalty.split('second prior offense occurred after the first prior conviction became final')).toHaveLength(3);
+      expect(penalty).toContain('two prior final convictions for §12.35(a) state jail felonies');
+      expect(penalty).toContain('two prior final felony convictions other than §12.35(a) state jail felonies');
+      expect(penalty).toContain('excludes both current and prior state jail felonies punishable under §12.35(a)');
+      expect(penalty).toContain('best serve the ends of justice');
       expect(penalty).toContain('§12.425(c)');
       expect(penalty).toContain('whether a §12.44 reduction is available');
       expect(penalty).toContain('180 days to two years');
@@ -145,6 +149,9 @@ it('separates the 2015 loss threshold and 2025 express exception from the 2021 l
   }
   expect(acts[0].text).toContain('less than $2,500 [ $1,500 ], if the property damaged or destroyed is a habitation');
   expect(acts[1].text).toContain('except as provided in Subdivision (6)(B), less than $2,500');
+  expect(livestockExcerptErrors(hold.act,'test')).toEqual([]);
+  const text=hold.act.text+' drift';
+  expect(livestockExcerptErrors({...hold.act,text,textSha256:sha(text)},'test')).toMatchObject([{code:'retained_livestock_excerpt_mismatch'}]);
   expect(hold.act.id).toBe('SB00705F');
   expect(hold.act.text).toContain('rules adopted');
   expect(docs['PE:28.03'].text).toContain('S.B. 705), Sec. 36, eff. September 1, 2021');

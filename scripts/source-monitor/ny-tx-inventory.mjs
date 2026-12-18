@@ -125,6 +125,32 @@ export async function newYorkInventory() {
     entries:navigation.filter(n => n.kind === 'penal_article').map(n => ({id:n.id})),dependents:[]});
   return mergeSources(items);
 }
+export function livestockExcerptErrors(act,artifact) {
+  const expected='0b9bf31ab945dd66b978d1e5ababfdc9479571d9ed31940d5e761ddd9a22e1a6';
+  return typeof act.text==='string' && hash(act.text)===expected && act.textSha256===expected ? []
+    : [{artifact,recordSha256:hash(JSON.stringify(act)),code:'retained_livestock_excerpt_mismatch'}];
+}
+
+// The manifest owns routing even when the comparison artifact is unavailable.
+export function juggingSource(records, load = read) {
+  const dependents = records.flatMap(row => row.provisions.filter(p =>
+    p.lawId === 'PE' && p.section === '29.04' && p.supportRole === 'grading' && /^\(b\)(?:\(\d+\))?$/.test(p.subdivision)
+  ).map(p => ({
+    id:row.chargeId, packet:'texas-robbery-restraint', scope:p.section + p.subdivision,
+    role:'enactment', binding:'jugging_grade'
+  })));
+  if (!dependents.length) return null;
+  const artifact='scripts/data-review/output/texas-chapter-29-comparison.json';
+  const url='https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01902F.htm';
+  let bill;
+  try { bill = load(artifact)?.bill; } catch { /* Surface an unreadable bill on its source only. */ }
+  const valid = bill?.sourceUrl === url && typeof bill.html === 'string' && bill.html.length > 0
+    && hash(bill.html) === bill.htmlSha256;
+  return {id:'TX:document:'+url, state:'TX', kind:'document', url, dependents, artifacts:[artifact],
+    rawHashes:valid ? [bill.htmlSha256] : [],
+    retainedErrors:valid ? [] : [{artifact,code:'jugging_enactment_invalid'}]};
+}
+
 export function texasInventory(raw = read('scripts/data-review/output/tx-source-manifest.json'), ledger = read('docs/state-completion/texas.json')) {
   const manifest = expandTexasManifest(raw), items = [];
   for (const r of manifest.catalogRecords) for (const p of r.provisions) {
@@ -144,18 +170,8 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
     if (enactment) items.push({id:`TX:document:${p.sourceUrl}`,state:'TX',kind:'document',url:p.sourceUrl,
       dependents:[{id:r.chargeId,packet:'tx-source-manifest',scope:p.subdivision,role:'enactment',binding:'exact_manifest_provision'}]});
   }
-  // H.B. 1902 adds the jugging offense. The other IDs in the same
-  // content packet are robbery and restraint, neither amended by this act.
-  const juggingPath='scripts/data-review/output/texas-chapter-29-comparison.json';
-  const {bill,applications}=read(juggingPath);
-  const juggingUrl='https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01902F.htm';
-  const verifiedBill=bill?.sourceUrl===juggingUrl && typeof bill.html==='string' && hash(bill.html)===bill.htmlSha256;
-  items.push({id:'TX:document:'+juggingUrl,state:'TX',kind:'document',url:juggingUrl,
-    rawHashes:verifiedBill?[bill.htmlSha256]:[],artifacts:[juggingPath],
-    retainedErrors:verifiedBill?[]:[{artifact:juggingPath,code:'jugging_enactment_invalid'}],
-    dependents:applications.filter(row=>row.grade.startsWith('29.04(')).map(row=>({
-      id:row.id,packet:'texas-robbery-restraint',scope:row.grade,role:'enactment',binding:'jugging_grade'
-    }))});
+  const jugging = juggingSource(manifest.catalogRecords);
+  if (jugging) items.push(jugging);
   // Research-only livestock paths have no selectable IDs. Route changes to
   // each conduct subdivision and disease path, including the statutory cross-reference.
   const livestockPath='scripts/data-review/output/texas-mischief-livestock-holds.json';
@@ -173,7 +189,8 @@ export function texasInventory(raw = read('scripts/data-review/output/tx-source-
       versions:[{text:d.text,title:d.title,sha256:d.textSha256}],artifacts,dependents:heldScopes(id)});
   }
   items.push({id:'TX:document:'+livestock.act.sourceUrl,state:'TX',kind:'document',url:livestock.act.sourceUrl,
-    rawHashes:[livestock.act.htmlSha256],artifacts:[livestockPath],dependents:heldScopes('tx:AG:161.041')});
+    rawHashes:[livestock.act.htmlSha256],artifacts:[livestockPath],retainedErrors:livestockExcerptErrors(livestock.act,livestockPath),
+    dependents:heldScopes('tx:act:SB00705F')});
   // Unpublished direct-trafficking research has no charge IDs yet. Retain
   // scope associations separately from the manifest's exact bindings.
   const comparisonPath='scripts/data-review/texas-trafficking/comparison.json';
