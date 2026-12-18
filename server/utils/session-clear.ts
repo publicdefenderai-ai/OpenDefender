@@ -248,6 +248,18 @@ export class SessionClear {
     }
   }
 
+  // Feedback may reside on a different worker. Only a live parent case
+  // establishes ownership. An associated feedback ticket cannot grant access.
+  async ownsLiveCase(owner: string, caseId: string) {
+    if (!owner || !caseId || this.closed || browserDeadline(owner) <= Date.now()) return false;
+    const result = await this.pool.query(
+      `SELECT 1 FROM public.session_clear_tickets JOIN public.session_clear_workers USING (worker)
+       WHERE owner_tag=$1 AND case_tag=$2 AND parent_case AND NOT revoked
+         AND expires_at > clock_timestamp() AND lease_until > clock_timestamp() LIMIT 1`,
+      [this.tag('browser', owner), this.tag('case', caseId)]);
+    return result.rowCount === 1 && !this.closed && browserDeadline(owner) > Date.now();
+  }
+
   async active(ticket: string) {
     this.expireLocal();
     if (!this.usable(ticket)) return false;

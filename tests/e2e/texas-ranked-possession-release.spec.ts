@@ -242,7 +242,7 @@ test("Texas public-peace choices keep branch grades and retire generic disorderl
 
 test("Texas records and bail branches remain complete beyond the first 500 catalog choices", async ({ request }) => {
   const charges = await allTexasCharges(request);
-  expect(charges).toHaveLength(1479);
+  expect(charges).toHaveLength(1493);
   const batch = JSON.parse(readFileSync("shared/texas-records-bail.json", "utf8"));
   for (const row of batch) expect(charges.find(c => c.id === row.id)).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
   for (const id of ["tx-failure-to-appear", "tx-false-info-to-police"]) expect(charges.some(c => c.id === id)).toBe(false);
@@ -810,6 +810,40 @@ test('Fence, animal death and habitation criminal mischief branches preserve gra
   const rows=JSON.parse(readFileSync('shared/texas-mischief-residual.json','utf8'));
   expect(rows).toHaveLength(21);
   for(const group of ['Theft & Property','Property Crimes']){
+    const response=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group,limit:500}});
+    expect(response.ok()).toBe(true);
+    const {charges,pagination}=await response.json();
+    expect(pagination.nextOffset).toBeNull();
+    for(const catalog of [all,charges])for(const row of rows){
+      const actual=catalog.filter((c:{id:string})=>c.id===row.id);
+      expect(actual,row.id).toHaveLength(1);
+      expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+    }
+  }
+});
+
+test('Weapon damage to a habitation and trespass exception branches preserve grades and exact identities',async({request})=>{
+  const all=await allTexasCharges(request);
+  const rows=JSON.parse(readFileSync('shared/texas-mischief-weapons.json','utf8'));
+  expect(rows).toHaveLength(6);
+  for(const group of ['Theft & Property','Property Crimes']){
+    const response=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group,limit:500}});
+    expect(response.ok()).toBe(true);
+    const {charges,pagination}=await response.json();
+    expect(pagination.nextOffset).toBeNull();
+    for(const catalog of [all,charges])for(const row of rows){
+      const actual=catalog.filter((c:{id:string})=>c.id===row.id);
+      expect(actual,row.id).toHaveLength(1);
+      expect(actual[0]).toMatchObject({name:row.name,code:row.code,description:row.conduct,maxPenalty:row.penalty,category:row.category});
+    }
+  }
+});
+
+test('Licensed concealed and open carry trespass branches preserve grades and exact identities',async({request})=>{
+  const all=await allTexasCharges(request);
+  const rows=JSON.parse(readFileSync('shared/texas-licensed-trespass.json','utf8'));
+  expect(rows).toHaveLength(8);
+  for(const group of ['Theft & Property','Property Crimes','Weapons','Weapons Crimes']){
     const response=await request.get('/api/criminal-charges',{params:{jurisdiction:'TX',group,limit:500}});
     expect(response.ok()).toBe(true);
     const {charges,pagination}=await response.json();

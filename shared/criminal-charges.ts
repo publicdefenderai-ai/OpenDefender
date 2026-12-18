@@ -95123,3 +95123,10 @@ export function getSelectableCharges(): CriminalCharge[] {
 for (const group of ["Property Crimes", "Theft & Property"]) {
   chargeCategories[group] = Array.from(new Set([...(chargeCategories[group] ?? []), ...texasReviewedRecords.filter(row => ["16.01", "28.02", "28.03", "28.04", "28.07", "28.08", "28.09", "30.03", "31.15", "31.16"].includes(row.references[0].section)).map(row => row.id)]));
 }
+
+const licensedTrespassIds = texasReviewedRecords
+  .filter(row => ["30.06", "30.07"].includes(row.references[0].section))
+  .map(row => row.id);
+for (const group of ["Property Crimes", "Theft & Property", "Weapons", "Weapons Crimes"]) {
+  chargeCategories[group] = Array.from(new Set([...(chargeCategories[group] ?? []), ...licensedTrespassIds]));
+}
