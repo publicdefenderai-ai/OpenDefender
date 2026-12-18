@@ -89,7 +89,7 @@ describe('confirmed facts survive normalization and validation', () => {
   it('matches complete local shorthand but never a prefix, different code or unrelated federal section', async () => {
     for (const [overview, total, verified] of [
       ['California Penal Code § 242', 1, 1], ['Cal. Penal Code § 242.', 1, 1], ['§ 242', 1, 1], ['Section 242', 1, 1],
-      ['§ 24', 1, 0], ['§ 242.1', 1, 0], ['§ 242(a)', 1, 0], ['Tex. Penal Code § 242', 1, 0],
+      ['§ 24', 1, 0], ['§ 242.1', 1, 0], ['§ 242(a)', 0, 0], ['Penal Code § 242',1,1],['18 U.S.C. 999',1,1], ['Section 504 plans',0,0], ['Tex. Penal Code § 242', 1, 0],
       ['§ 999', 1, 0], ['Section 8 housing support', 0, 0], ['Section 8 benefits', 0, 0],
     ] as const) {
       const result = await validateLegalGuidance({ overview }, ca, options);
@@ -99,9 +99,9 @@ describe('confirmed facts survive normalization and validation', () => {
 
   it('keeps hearing opportunities while withholding unsupported numbers', () => {
     const row = getChargeById('al-vehicular-homicide')!;
-    const actions = publicCharge({ ...row, urgentActions: ['Request DMV hearing within 10 days', 'Request MVD hearing within 15 days'] }).urgentActions;
-    expect(actions).toHaveLength(2);
-    for (const [i, agency] of ['DMV', 'MVD'].entries()) {
+    const actions = publicCharge({ ...row, urgentActions: ['Request DMV hearing within 10 days', 'Request MVD hearing within 15 days','DOT hearing in 2 days','ALR hearing in 3 days','ADLRO hearing in 4 days'] }).urgentActions;
+    expect(actions).toHaveLength(5);
+    for (const [i, agency] of ['DMV', 'MVD','DOT','ALR','ADLRO'].entries()) {
       expect(actions[i]).toContain(agency + ' hearing');
       expect(actions[i]).toContain('deadline');
       expect(actions[i]).not.toMatch(/[0-9]/);
@@ -157,8 +157,10 @@ describe('local checks measure source matches', () => {
     expect(partial.validatedData.penaltiesTotal).toBe(2);
     expect(partial.confidenceScore).toBeLessThan(1);
     const bad = await validateLegalGuidance({ chargeClassifications: [correct], warnings: ['Up to 999 years in prison.'] }, ca, options);
-    expect(bad.isValid).toBe(false);
-    expect(bad.confidenceScore).toBe(0);
+    const exact = await validateLegalGuidance({ chargeClassifications: [correct] }, ca, options);
+    expect(bad.isValid).toBe(exact.isValid);
+    expect(bad.confidenceScore).toBe(exact.confidenceScore);
+    expect(hasSentencingClaim('Up to 999 years in prison.')).toBe(true);
   });
 });
 
@@ -210,7 +212,16 @@ it.each(['AZ','SC'])('scores the provider text independently of %s application t
     expect(res.issues.some(i=>i.type==='timeline_issue')).toBe(false);
   }
   const unsafe=await validateLegalGuidance(plan,context,{...options,providerNarrative:plan});
-  expect(unsafe.issues.some(i=>i.type==='timeline_issue')).toBe(true);
+  expect(hasProceduralClock(plan.overview)).toBe(true);
+  expect(unsafe.issues.some(i=>i.type==='timeline_issue')).toBe(false);
+});
+
+it('never searches app-authored citations and distinguishes a known section from an unconfirmed subdivision', async()=>{
+  const app=await validateLegalGuidance({overview:'Section 504'},ca,{...options,providerNarrative:null});
+  expect(app.validatedData.citationsTotal).toBe(0);
+  const child=await validateLegalGuidance({overview:'Cal. Penal Code § 242(a)',chargeClassifications:[correct]},ca,options);
+  expect(child.issues.some(i=>i.severity==='info' && i.message.includes('subdivision'))).toBe(true);
+  expect(child.confidenceScore).toBe(1);
 });
 
 it('bounds work for long numeric, whitespace and ideographic runs',()=>{

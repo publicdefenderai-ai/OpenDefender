@@ -193,7 +193,7 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
       citation,
       categories: charge.categories?.length ? charge.categories : [charge.category],
       displayTier: charge.category,
-      description: citation && !hasSentencingClaim(charge.description) && !hasProceduralClock(charge.description) ? charge.description : null,
+      description: hasReviewedPenalty(charge) ? charge.description : null,
       // Citation confidence alone does not verify a sentencing range.
       maxPenalty: hasReviewedPenalty(charge) ? charge.maxPenalty : null,
     };
@@ -223,12 +223,12 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   ].join('\n');
 }
 
-// Only reorder a simple, selected offense title. A degree belonging to
+// Only reorder a complete selected offense title. A degree belonging to
 // another offense (including an aggravated variant) is not interchangeable.
 function degreeAliases(title: string): string[] {
   const normalized = title.toLowerCase().replace(/[:-]/g, ' ').replace(/\s+/g,' ').trim();
-  const match = normalized.match(/^(assault|murder|theft|robbery|burglary) (?:in the )?(\w+) degree$/);
-  const reversed = normalized.match(/^(\w+) degree (assault|murder|theft|robbery|burglary)$/);
+  const match = normalized.match(/^([a-z]+(?: [a-z]+){0,7}?) (?:in the )?(\w+) degree$/);
+  const reversed = normalized.match(/^(\w+) degree ([a-z]+(?: [a-z]+){0,7})$/);
   const noun = match?.[1] ?? reversed?.[2];
   const number = match?.[2] ?? reversed?.[1];
   if (!noun || !number) return [];
@@ -244,6 +244,7 @@ function degreeAliases(title: string): string[] {
     burglary:[['allanamiento de morada','robo con allanamiento'],['入室盗窃','入室行窃']],
     theft:[['hurto'],['盗窃']],
   };
+  if (!translations[noun]) return aliases;
   const [es,zh]=translations[noun];
   for(const term of es) for(const link of [' en ', ' de ', ' '])
     aliases.push(term+link+['primer','segundo','tercer','cuarto','quinto'][index]+' grado');
@@ -427,9 +428,9 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
 }
 
 function isEarlierArizonaDeadline(deadline: ClaudeGuidance['deadlines'][number]) {
-  const text = deadline.event
+  const text = [deadline.event, deadline.timeframe, deadline.description].join(" ")
     .replace(/[-\u2010-\u2015]/g, ' ');
-  if (/pre\s*trial services|probation|restitution|revocation|revoke|restitución|libertad condicional|缓刑|赔偿/i.test(text)) return false;
+  if (/pre\s*trial services|servicios previos al juicio|审前服务|probation|restitution|revocation|revoke|restitución|libertad condicional|缓刑|赔偿/i.test(text)) return false;
   if (/arraign|initial appearance|preliminary hearing|disclosure|discovery|pre\s*trial|grand jury|indictment|\bpleas?\b|before trial|lectura de cargos|comparecencia inicial|audiencia preliminar|divulgación|intercambio de pruebas|antes del juicio|previ[ao] al juicio|gran jurado|acusación formal|declaración de culpabilidad|提审|首次出庭|预审|证据披露|审前|大陪审团|起诉书|认罪/i.test(text)) return true;
   const motion = /\bmotions?\b|moci[oó]n(?:es)?|动议/i;
   const laterMotion = /post\s*trial|new trial|sentenc|appeal|reconsider|nuevo juicio|apelación|重新审判|重审|量刑|上诉/i;
@@ -484,7 +485,7 @@ function applySourceFacts(data: ClaudeGuidance, answers: CaseDetails) {
   data.deadlines = [...schedule.deadlines, ...data.deadlines.filter(d => !courtEvent.test(d.event))];
 }
 
-function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: ValidationResult): void {
+function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: ValidationResult, enrich = false): void {
   const nextValidation = {
     confidenceScore: validationResult.confidenceScore,
     isValid: validationResult.isValid,
@@ -503,7 +504,19 @@ function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: Valid
   // Keep the original object identity so a completed background enrichment is
   // visible to the ephemeral stored case.
   if (guidance.validation) {
-    Object.assign(guidance.validation, nextValidation);
+    const core = guidance.validation;
+    if (enrich && Array.isArray(core.issues)) {
+      // Optional lookups see an assembled plan. They cannot re-score or erase
+      // core findings from the original provider response.
+      const issues = [...core.issues];
+      for (const issue of nextValidation.issues) {
+        if (!issues.some(item => item.type === issue.type && item.severity === issue.severity && item.message === issue.message))
+          issues.push(issue);
+      }
+      core.issues = issues;
+      core.sourceEnrichment = nextValidation.sourceEnrichment;
+      core.isValid = core.isValid && nextValidation.isValid;
+    } else Object.assign(core, nextValidation);
   } else {
     guidance.validation = nextValidation;
   }
@@ -529,7 +542,7 @@ function startOptionalSourceEnrichment(
   })
     .then(async (validationResult) => {
       if (!current()) return;
-      setGuidanceValidation(guidance, validationResult);
+      setGuidanceValidation(guidance, validationResult, true);
       await onUpdated?.();
       opsLog('guidance', `Optional source enrichment completed in ${Date.now() - phaseStart}ms`);
     })
