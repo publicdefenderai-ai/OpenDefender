@@ -1,3 +1,6 @@
+import { canOfferCharge } from './guidance-fact-policy';
+import { hasSentencingClaim } from './guidance-claims';
+import { arizonaAssault, arizonaAssaultPenalty } from './arizona-assault';
 import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
 import { texasStashHouseCaseSources } from "./texas-stash-house-sources";
 import { texasKidnappingCaseSources } from "./texas-kidnapping-sources";
@@ -3807,6 +3810,23 @@ export function getChargeExplanation(
   language?: string,
   canonicalChargeId?: string,
 ): ChargeExplanationWithJurisdiction | null {
+  if (normalizeJurisdictionCode(jurisdiction ?? '') === 'az' &&
+      (canonicalChargeId === 'az-aggravated-assault' || canonicalChargeId === 'az-assault-misdemeanor')) {
+    const section = canonicalChargeId === 'az-aggravated-assault' ? '1204' : '1203';
+    const lang = language?.startsWith('zh') ? 'zh' : language?.startsWith('es') ? 'es' : 'en';
+    const citation = `A.R.S. § 13-${section}`;
+    const url = `https://www.azleg.gov/ars/13/0${section}.htm`;
+    const summary = arizonaAssault[canonicalChargeId][lang];
+    return {
+      canonicalChargeId, jurisdiction: 'AZ', chargePattern: /$^/, slug: canonicalChargeId,
+      plainSummary: summary, keyTerms: [], degreeContext: arizonaAssaultPenalty[lang],
+      sources: [{ citation, url, jurisdiction: 'AZ' }],
+      jurisdictionDetail: { citation, keyRule: summary, penaltyClass: arizonaAssaultPenalty[lang],
+        source: 'Arizona State Legislature', sourceUrl: url, dataConfidence: 'high', lastVerified: '2026-12' },
+      jurisdictionDetailMissing: false, translationDraft: lang !== 'en', pendingAttorneyReview: true,
+      dataConfidence: 'high', lastVerified: '2026-12',
+    };
+  }
   if (isHeldTexasBaseline({id:canonicalChargeId,name:chargeName},jurisdiction)) return null;
   if (canonicalChargeId && texasHeldDeliveryIds.has(canonicalChargeId)) return null;
   if (canonicalChargeId === texasHeldThreatId || canonicalChargeId === texasHeldOfficerId || texasHeldFraudIds.has(canonicalChargeId ?? "") || canonicalChargeId === texasHeldRoadId || canonicalChargeId === texasHeldCarryId || canonicalChargeId === texasHeldTheftId) return null;
@@ -3984,3 +4004,29 @@ export function getChargeExplanation(
   return null;
 }
 
+
+/** Never join an allegation to a different section by an English name pattern.
+ * Preserve reviewed ID-bound explanations and neutral, scoped definitions. */
+export function getGuidanceChargeExplanation(
+  name: string, jurisdiction?: string, language?: string, id?: string,
+): ChargeExplanationWithJurisdiction | null {
+  if (!id) return null;
+  const charge = getChargeById(id);
+  if (!charge || !canOfferCharge(charge) ||
+      normalizeJurisdictionCode(charge.jurisdiction) !== normalizeJurisdictionCode(jurisdiction ?? '')) return null;
+  const result = getChargeExplanation(name, jurisdiction, language, id);
+  if (!result || result.canonicalChargeId === charge.id) return result;
+  const scoped = getScopedCaseGuidance(result.slug, language);
+  const citation = getVerifiedCitation(charge);
+  const detail = result.jurisdictionDetail;
+  const matches = citation && detail && citation === detail.citation && !hasSentencingClaim(detail.keyRule);
+  if (!scoped && !matches) return null;
+  return {
+    ...result,
+    ...(scoped ?? { plainSummary: detail!.keyRule, keyTerms: [], degreeContext: '',
+      untranslated: /^(?:es|zh)\b/i.test(language ?? ''), translationDraft: false }),
+    sources: result.sources?.filter(source => source.citation === citation),
+    jurisdictionDetail: matches ? { ...detail, penaltyClass: '' } : undefined,
+    jurisdictionDetailMissing: !matches,
+  };
+}

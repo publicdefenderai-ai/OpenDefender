@@ -110,7 +110,7 @@ for (const language of ['en', 'es', 'zh']) test(`desktop export retains confirma
   const parser = new PDFParse({ data: new Uint8Array(bytes) });
   try {
     const text = (await parser.getText()).text.replace(/\s+/g, ' ');
-    const priorities = language === 'zh' ? ['紧急', '高优先级', '中优先级', '低优先级'] : ['URGENT', 'HIGH', 'MEDIUM', 'LOW'];
+    const priorities = language === 'zh' ? ['紧急', '高优先级', '中优先级', '低优先级'] : language === 'es' ? ['URGENTE', 'ALTA', 'MEDIA', 'BAJA'] : ['URGENT', 'HIGH', 'MEDIUM', 'LOW'];
     for (const urgency of priorities) expect(text).toContain(`> ${urgency}`);
     if (language === 'zh') {
       for (const fragment of ['您的案件路线图', '生成日期', '您的案件信息', '审前程序', '已获释', '估算时间范围说明', '尚不确定的事项', '法律资源与联系方式', '第 1 页，共']) expect(text).toContain(fragment);
@@ -127,7 +127,7 @@ test('Chinese PDF translates document and collateral labels without rewriting su
   await page.route('**/api/legal-guidance/design-results', route => route.fulfill({ json: { success: true, guidance: {
     ...guidance,
     caseData: { ...guidance.caseData, caseStage: 'arrest', custodyStatus: 'bail', hasAttorney: null },
-    chargeClassifications: [{ name: 'Example charge', classification: 'misdemeanor', code: '' }],
+    chargeClassifications: [{ id: 'or-driving-while-suspended-misdemeanor', name: 'Driving While Suspended or Revoked', classification: 'misdemeanor', code: '811.182' }],
     collateralConsequences: [{ category: 'housing', consequence: 'Saved housing qualification', timing: 'Only if the stated condition applies', actionNote: 'Saved discussion topic' }],
     mockQA: [{ question: 'Saved practice question', suggestedResponse: 'Saved response', explanation: 'Saved qualification' }],
   } } }));
@@ -142,7 +142,7 @@ test('Chinese PDF translates document and collateral labels without rewriting su
   const parser = new PDFParse({ data: new Uint8Array(await readFile(path)) });
   try {
     const text = (await parser.getText()).text.replace(/\s+/g, ' ');
-    for (const fragment of ['缴纳保释金后获释', '未提供', '轻罪', '您可能收到的文件', '文件', '用途', '刑罚之外：其他可能受到影响的事项', '住房', '领域', '后果', '何时', '可采取的行动', '案件练习问题', '参考回答', '传票/罚单', '逮捕令', '财物收据', '入监文件', '米兰达权利告知书', '提审通知', 'Saved housing qualification', 'Only if the stated condition applies', 'Saved discussion topic', 'Saved practice question', 'Saved response', 'Saved qualification', 'Example charge']) expect(text).toContain(fragment);
+    for (const fragment of ['缴纳保释金后获释', '未提供', '轻罪', '您可能收到的文件', '文件', '用途', '刑罚之外：其他可能受到影响的事项', '住房', '领域', '后果', '何时', '可采取的行动', '案件练习问题', '参考回答', '传票/罚单', '逮捕令', '财物收据', '入监文件', '米兰达权利告知书', '提审通知', 'Saved housing qualification', 'Only if the stated condition applies', 'Saved discussion topic', 'Saved practice question', 'Saved response', 'Saved qualification', 'Driving While Suspended or Revoked']) expect(text).toContain(fragment);
     for (const stale of ['Beyond the Sentence', 'Documents you may receive', 'Suggested Response', 'MISDEMEANOR', 'Not specified']) expect(text).not.toContain(stale);
   } finally {
     await parser.destroy();
@@ -581,13 +581,14 @@ test('Texas unrelated saved charge keeps its roadmap',async({page})=>{
 });
 
 for (const locale of ['en','es','zh'] as const) {
-  test(`New York held case-only selection survives an enrichment refresh in ${locale}`, async ({page})=>{
+  for (const [state, id] of [['N.Y.', 'ny-minor-in-possession'], ['AZ', 'az-assault-in-the-first-degree'], ['WA', 'wa-grand-theft-in-the-first-degree']]) {
+  test(`${state} held case-only selection survives an enrichment refresh in ${locale}`, async ({page})=>{
     await setup(page,locale);
     let calls=0;
     await page.route('**/api/legal-guidance/design-results', route=>{
       const first=++calls===1;
       return route.fulfill({json:{success:true,
-        ...(first ? {case:{jurisdiction:'N.Y.', charges:['ny-petit-larceny','ny-minor-in-possession']}} : {}),
+        ...(first ? {case:{jurisdiction:state, charges:state === 'N.Y.' ? ['ny-petit-larceny',id] : [id]}} : {}),
         guidance:{...guidance,overview:'HISTORICAL_UNSAFE',chargeClassifications:[],
           caseData:{...guidance.caseData,jurisdiction:'',charges:''},
           validation:{sourceEnrichment:{status:first?'pending':'complete'}}},
@@ -604,4 +605,85 @@ for (const locale of ['en','es','zh'] as const) {
     await page.emulateMedia({media:'print'});
     await expect(page.getByTestId('print-guidance-plan')).toHaveText(notice);
   });
+  }
 }
+
+test('release and supervision details survive narrow web, browser print and downloaded PDF', async ({page}, testInfo) => {
+  await setup(page);
+  const detail = 'Separate reporting terms may apply.';
+  const question = 'How could a contact restriction affect shared housing?';
+  const preparation = 'Bring the release order to discuss conflicting terms.';
+  const date = 'Generally within 20 days of the initial appearance';
+  const plan = {
+    ...guidance,
+    validation: {confidenceScore: 1, checksPassed: 1, checksPerformed: 1, issues: [], isValid: true},
+    caseData: { ...guidance.caseData, jurisdiction: 'AZ', charges: 'az-aggravated-assault',
+      custodyStatus: 'ownRecognizance', caseStage: 'arrest', selectedConcerns: ['housing'] },
+    chargeClassifications: [{ id: 'az-aggravated-assault', name: 'Aggravated Assault', classification: 'felony', code: 'A.R.S. § 13-1204', verifiedCitation: 'A.R.S. § 13-1204' }],
+    overview: 'Release and existing probation can involve different conditions.',
+    immediateActions: [{ action: detail, urgency: 'high' }], warnings: [detail], nextSteps: [detail],
+    timeline: [{ stage: 'Release', completed: true, timeframe: 'Completed', description: 'After arrest' }],
+    deadlines: [{ event: 'Preliminary hearing', timeframe: date, description: 'For a felony complaint only. Exceptions apply.', priority: 'important' }],
+    avoidActions: [question], courtPreparation: [preparation], evidenceToGather: ['How can counsel check for records?'],
+    collateralConsequences: [{category: 'supervision_revocation', consequence: 'A separate proceeding is possible.',
+      timing: 'Depends on existing supervision terms', actionNote: 'Which terms are in effect?'}],
+    resources: [{type: 'legal_aid', description: 'Local assistance', contact: 'https://example.org', website: 'https://example.org'}],
+  };
+  await page.route('**/api/legal-guidance/design-results', route => route.fulfill({ json: {success: true, guidance: plan} }));
+  await page.setViewportSize({width: 320, height: 800});
+  await page.goto('/case-guidance?session=design-results');
+  const dashboard = page.getByTestId('guidance-dashboard');
+  await expect(dashboard).toBeVisible();
+  await settlePage(page);
+  await expect(page.getByTestId('text-validation-reassurance')).toContainText('Automated checks');
+  await expect(page.getByTestId('btn-show-verification-details')).toHaveCount(0);
+  const check = (source: string) => {
+    const text = source.replace(/\s+/g, ' ');
+    expect(text.split(detail)).toHaveLength(2);
+    expect(text).not.toMatch(/supervision_revocation|legal_aid|20 years|Completed\), completed/i);
+    for (const required of [plan.overview, date, question, preparation, 'Aggravated assault requires', 'A separate proceeding is possible.', 'Local assistance']) expect(text).toContain(required);
+    expect(text.indexOf(date)).toBeLessThan(text.indexOf(question));
+    expect(text.indexOf(question)).toBeLessThan(text.indexOf(preparation));
+    expect(text.match(/Understanding Your Charges/g)).toHaveLength(1);
+  };
+  check(await dashboard.innerText());
+  await checkBounds(page, '.guidance-results :is(p,h1,h2,h3,h4,li,[data-testid=deadline-0])');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await page.setViewportSize({width: 1280,height: 960});
+  await page.emulateMedia({media: 'print'});
+  const print = page.getByTestId('print-guidance-plan');
+  await expect(print).toBeVisible();
+  check(await print.innerText());
+  const printed = await page.pdf({format: 'Letter', landscape: true, path: testInfo.outputPath('landscape.pdf')});
+  await page.emulateMedia({media: 'screen'});
+  await page.getByTestId('button-export-pdf').click();
+  const pending = page.waitForEvent('download');
+  await page.getByTestId('button-confirm-export').click();
+  const download = await pending;
+  const path = testInfo.outputPath('downloaded.pdf');
+  await download.saveAs(path);
+  const { readFile } = await import('node:fs/promises');
+  for (const bytes of [printed, await readFile(path)]) {
+    const parser = new PDFParse({data: new Uint8Array(bytes)});
+    try { check((await parser.getText()).text); } finally { await parser.destroy(); }
+  }
+});
+
+test('Arizona assault choices offer the corresponding legislative text without the retired instruction', async ({ page }) => {
+  await setup(page);
+  await page.goto('/case-guidance');
+  await page.getByTestId('button-start-guidance').click();
+  await page.getByTestId('button-choose-rules').click();
+  await page.getByTestId('select-jurisdiction').click();
+  await page.getByRole('option', { name: 'Arizona', exact: true }).click();
+  await page.getByTestId('button-next-jurisdiction').click();
+  for (const [id, section] of [['az-aggravated-assault', '01204'], ['az-assault-misdemeanor', '01203']]) {
+    await page.locator('#charge-search').fill('assault');
+    await page.getByTestId('checkbox-charge-' + id).locator('..').click();
+    const link = page.getByTestId('link-statute-' + id);
+    await expect(link).toBeVisible();
+    await expect(link).toHaveAttribute('href', 'https://www.azleg.gov/ars/13/' + section + '.htm');
+    await expect(page.locator('.case-intake')).not.toContainText('RAJI Criminal §13-1203');
+    await expect(page.getByTestId('checkbox-charge-az-assault-in-the-first-degree')).toHaveCount(0);
+  }
+});

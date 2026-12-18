@@ -19,6 +19,14 @@ vi.mock("../server/services/california-source-database", () => ({}));
 import { OHIO_CHAPTER_2903_PILOT_SOURCE_RECORDS } from "../server/data/ohio-chapter-2903-source";
 const inputs = buildPublicSourceCoverageInputs();
 
+// Independent expected labels for each supported language. Do not derive
+// these from the renderer or collapse a conditional grade to the count tier.
+const gradeLabels: Record<string, Record<string, string>> = {
+  en: { felony: "Felony", misdemeanor: "Misdemeanor", infraction: "Infraction", violation: "Violation" },
+  es: { felony: "Delito Grave", misdemeanor: "Delito Menor", infraction: "Infracción", violation: "Infracción" },
+  zh: { felony: "重罪", misdemeanor: "轻罪", infraction: "违章", violation: "违法行为" },
+};
+
 it("keeps all public-source and authority-backed states in the review queue", () => {
   const checklist = readFileSync(new URL("../docs/state-guidance-verification.md", import.meta.url), "utf8");
   const tracked = [...checklist.matchAll(/^\| ([A-Z]{2}) \|/gm)].map(match => match[1]);
@@ -102,7 +110,10 @@ it.each(CURRENT_PUBLIC_SOURCE_JURISDICTIONS)("%s preserves candidate identities 
       const html = renderToStaticMarkup(React.createElement(GuidancePrintPlan, {
         guidance: plan, language, ohioVerified,
       }));
-      if (!html.includes(renderToStaticMarkup(row.name)) || !html.includes("</strong> " + row.category) ||
+      const grades = row.categories?.length ? row.categories : [row.category];
+      const expected = grades.map(grade => gradeLabels[language][grade] ?? grade).join(" / ");
+      const end = citation ? ', ' : '</li>';
+      if (!html.includes("<strong>" + renderToStaticMarkup(row.name) + "</strong> · " + expected + end) ||
           (citation && !html.includes(renderToStaticMarkup(citation)))) {
         problems.push(row.id + " missing title or citation in " + language + " print");
       }

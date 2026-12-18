@@ -1,3 +1,6 @@
+import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
+import { priorityLabel, topicLabel } from '../locales/guidance-topics';
+import { needsArizonaReselection, ArizonaChargeConfirmationError } from '@shared/arizona-assault';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { guidancePdfLabels, chinesePdfCaseValue } from "../locales/guidance-pdf";
 import zh from "../locales/zh";
@@ -8,12 +11,11 @@ import { isOhioPlan, canOutputOhioPlan, OhioChargeConfirmationError } from "./oh
 import { translationUnavailableNotice, translationSupplementNotice } from "@shared/translation-unavailable-notice";
 import { jsPDF } from "jspdf";
 import autoTable from "jspdf-autotable";
-import { getChargeExplanation } from "@shared/charge-explanations";
+import { getGuidanceChargeExplanation } from "@shared/charge-explanations";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";
 import { normalizeGuidance, type GuidanceViewModel } from "@shared/guidance-view-model";
 import { isTexasAmbiguousThreat, isTexasAmbiguousOfficerAssault, isTexasAmbiguousFraud, isTexasAmbiguousCollision, isTexasAmbiguousDelivery, isTexasAmbiguousVehicleBurglary, isTexasHeldCarrySelection, needsTexasChargeReselection } from "@shared/texas-reviewed";
-import { getVerifiedCitation } from "@shared/criminal-charges";
-import { resolveGuidanceCharge } from "@shared/guidance-charge-resolution";
+import { guidanceExportCitation, guidanceGradeText, guidanceChargeLabel, resolveGuidanceCharge } from "@shared/guidance-charge-resolution";
 
 // jsPDF's built-in fonts (helvetica, times, courier) only cover Latin/WinAnsi glyphs. Chinese
 // text renders as garbage without an embedded CJK font. This lazily fetches a GB2312-subset
@@ -208,11 +210,6 @@ function getDocumentDescription(docId: string, isSpanish: boolean): string {
   return isSpanish ? labels.es.description : labels.en.description;
 }
 
-function chinesePriority(priority: string): string {
-  const labels: Record<string, string> = { URGENT: '紧急', CRITICAL: '关键', HIGH: '高优先级', MEDIUM: '中优先级', LOW: '低优先级' };
-  return labels[priority.toUpperCase()] ?? priority;
-}
-
 function chineseDocumentText(key: string): string {
   const value = key.split('.').reduce<unknown>((node, part) =>
     node && typeof node === 'object' ? (node as Record<string, unknown>)[part] : undefined,
@@ -233,7 +230,9 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     throw new OhioChargeConfirmationError();
   }
   if (hasHeldTexasBaseline(guidance)) throw new TexasBaselineConfirmationError();
+  if (needsArizonaReselection(guidance)) throw new ArizonaChargeConfirmationError(language);
   if (hasHeldNewYorkPlaceholder(guidance)) throw new NewYorkPlaceholderConfirmationError();
+  if (needsDegreeReselection(guidance)) throw new Error(degreeNotice(language));
   const doc = new jsPDF();
   const pageWidth = doc.internal.pageSize.getWidth();
   const margin = 15;
@@ -380,10 +379,16 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
   doc.setFontSize(10);
   doc.setFont(FONT_NAME, 'normal');
   
+  const stageLabels: Record<string, [string, string]> = {
+    arrest: ['Arrest', 'Arresto'], investigation: ['Investigation', 'Investigación'],
+    arraignment: ['Arraignment', 'Lectura de cargos'], pretrial: ['Pretrial', 'Antes del juicio'],
+    trial: ['Trial', 'Juicio'], sentencing: ['Sentencing', 'Sentencia'], appeal: ['Appeal', 'Apelación'],
+    unknown: ['Unknown', 'Se desconoce'], unsure: ['Unsure', 'No está seguro'],
+  };
   const summaryData = [
     [labels.yourState, caseData.jurisdiction ? caseData.jurisdiction.toUpperCase() : (isChinese ? '未知' : 'Unknown')],
-    [labels.processStage, isChinese ? chinesePdfCaseValue(caseData.caseStage, 'stage') : caseData.caseStage || 'Not specified'],
-    [labels.inJail, isChinese ? chinesePdfCaseValue(caseData.custodyStatus, 'custody') : caseData.custodyStatus || 'Not specified'],
+    [labels.processStage, isChinese ? chinesePdfCaseValue(caseData.caseStage, 'stage') : stageLabels[caseData.caseStage]?.[isSpanish ? 1 : 0] || caseData.caseStage || (isSpanish ? 'Sin especificar' : 'Not specified')],
+    [labels.inJail, isChinese ? chinesePdfCaseValue(caseData.custodyStatus, 'custody') : caseData.custodyStatus === 'ownRecognizance' ? (isSpanish ? 'En libertad bajo palabra' : 'Released on own recognizance') : caseData.custodyStatus || 'Not specified'],
     [labels.hasLawyer, caseData.hasAttorney == null ? (isChinese ? "未提供" : isSpanish ? "Sin especificar" : "Not specified") : caseData.hasAttorney ? labels.yes : labels.no],
   ];
 
@@ -395,22 +400,20 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     const isNewYork = isNewYorkPlan || Boolean(charge.id?.startsWith('ny-'));
     const resolvedCharge = isNewYork && !charge.id ? undefined : resolveGuidanceCharge(charge, caseData.jurisdiction);
     const unresolvedCode = Boolean(!charge.id && charge.code && !resolvedCharge);
-    // Some legacy exports store a full verified citation in both fields.
-    // Keep that existing summary outside NY, without using it to pick a charge.
-    const savedFullCitation = charge.verifiedCitation === charge.code && charge.code?.includes('§');
-    const citation = isNewYork
-      ? resolvedCharge ? getVerifiedCitation(resolvedCharge) : null
-      : unresolvedCode && !savedFullCitation ? null : charge.verifiedCitation;
-    return { isNewYork, resolvedCharge, citation, unresolvedCode };
+    const citation = guidanceExportCitation(charge, resolvedCharge, isNewYork);
+    const label = guidanceChargeLabel(charge, resolvedCharge);
+    const name = formatChargeName(label.name);
+    const grades = guidanceGradeText(label.grades, language);
+    const suffix = grades ? ' - ' + (isChinese || isSpanish ? grades : grades.toUpperCase()) : '';
+    return { isNewYork, resolvedCharge, citation, unresolvedCode, name, suffix };
   }) ?? [];
   if (guidance.chargeClassifications && guidance.chargeClassifications.length > 0) {
     guidance.chargeClassifications.forEach((charge, idx) => {
-      const { citation } = chargeLookups[idx];
+      const { citation, name, suffix } = chargeLookups[idx];
       summaryData.push([
         idx === 0 ? labels.charges : '',
-        needsTexasChargeReselection(charge, caseData.jurisdiction) ? formatChargeName(charge.name) : citation
-          ? `${formatChargeName(charge.name)} (${citation}) - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`
-          : `${formatChargeName(charge.name)} - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`
+        needsTexasChargeReselection(charge, caseData.jurisdiction) ? name
+          : name + (citation ? ' (' + citation + ')' : '') + suffix,
       ]);
     });
   } else {
@@ -423,7 +426,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     body: summaryData,
     theme: 'grid',
     headStyles: { fillColor: [41, 128, 185] },
-    margin: { left: margin, right: margin },
+    margin: { left: margin, right: margin, bottom: 24 },
+      rowPageBreak: "avoid",
     styles: { fontSize: 10, font: FONT_NAME },
   });
 
@@ -478,7 +482,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     guidance.practicalSupportLinks.length > 0 ||
     safe.immediateActions.length > 0
   ) {
-    checkPageBreak(30);
+    // Reserve the heading, introduction, priority marker and first action.
+    checkPageBreak(78);
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(0, 100, 200);
@@ -494,7 +499,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
 
     const writeActions = (items: Array<{ action: string; urgency?: string }>, title: string, intro?: string) => {
       if (!items.length) return;
-      checkPageBreak(25);
+      checkPageBreak(60);
       doc.setFontSize(11);
       doc.setFont(FONT_NAME, 'bold');
       doc.setTextColor(0, 0, 0);
@@ -517,7 +522,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       else if (urgency === 'HIGH') doc.setTextColor(180, 100, 0);
       else doc.setTextColor(80, 80, 80);
       // Keep the marker encodable by both the built-in Latin and embedded CJK fonts.
-      doc.text(`> ${isChinese ? chinesePriority(urgency) : urgency}`, margin + 5, yPosition);
+      doc.text(`> ${priorityLabel(urgency, language)}`, margin + 5, yPosition);
       yPosition += 5;
       // Action text — markdown stripped so **bold** never appears raw
       doc.setFontSize(10);
@@ -550,9 +555,29 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 3;
   }
 
+  // Next Steps
+  if (safe.nextSteps.length > 0) {
+    checkPageBreak(30);
+    doc.setFontSize(14);
+    doc.setFont(FONT_NAME, 'bold');
+    doc.setTextColor(0, 0, 0);
+    doc.text(labels.nextSteps, margin, yPosition);
+    yPosition += 8;
+
+    doc.setFontSize(10);
+    doc.setFont(FONT_NAME, 'normal');
+
+    safe.nextSteps.forEach((step, idx) => {
+      checkPageBreak();
+      yPosition = addText(`${idx + 1}. ${stripMd(pl(typeof step === 'string' ? step : String(step)))}`, margin + 5, yPosition);
+      yPosition += 3;
+    });
+    yPosition += 5;
+  }
+
   // Case Timeline — appears after What Matters Now, matching the web dashboard
   if (safe.timeline.length > 0) {
-    checkPageBreak(40);
+    checkPageBreak(65);
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.text(labels.timeline, margin, yPosition);
@@ -562,7 +587,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       stage.completed ? '[X]' : '[ ]',
       stage.stage || '',
        pdfText(stage.description || ''),
-       stage.isEstimate ? `~${pdfText(stage.timeframe)}` : pdfText(stage.timeframe || '')
+       stage.completed && /^(?:completed|completado|已完成)$/i.test(stage.timeframe) ? '' : stage.isEstimate ? `~${pdfText(stage.timeframe)}` : pdfText(stage.timeframe || '')
     ]);
 
     autoTable(doc, {
@@ -571,7 +596,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       body: timelineData,
       theme: 'grid',
       headStyles: { fillColor: [41, 128, 185] },
-      margin: { left: margin, right: margin },
+      margin: { left: margin, right: margin, bottom: 24 },
+      rowPageBreak: "avoid",
       styles: { fontSize: 9, font: FONT_NAME },
       columnStyles: {
         0: { cellWidth: 15, halign: 'center' },
@@ -586,7 +612,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
 
   // Deadlines
   if (safe.deadlines.length > 0) {
-    checkPageBreak(40);
+    checkPageBreak(65);
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(0, 0, 0);
@@ -600,7 +626,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       doc.setFontSize(9);
       doc.setFont(FONT_NAME, 'bold');
       doc.setTextColor(180, 100, 0);
-      const estimateLabel = isChinese ? '估算时间范围说明' : isSpanish ? '⚠ Nota sobre plazos estimados' : '⚠ Note on estimated timeframes';
+      const estimateLabel = isChinese ? '估算时间范围说明' : isSpanish ? 'Nota sobre plazos estimados' : 'Note on estimated timeframes';
       doc.text(estimateLabel, margin, yPosition);
       yPosition += 5;
       doc.setFont(FONT_NAME, 'normal');
@@ -617,7 +643,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     const deadlineData = safe.deadlines.map(deadline => [
        pdfText(deadline.event),
        deadline.isEstimate ? `~${pdfText(deadline.timeframe)}` : pdfText(deadline.timeframe),
-      isChinese ? chinesePriority(deadline.priority) : deadline.priority.toUpperCase(),
+      priorityLabel(deadline.priority.toUpperCase(), language),
        pdfText(deadline.description)
     ]);
 
@@ -627,7 +653,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       body: deadlineData,
       theme: 'striped',
       headStyles: { fillColor: [41, 128, 185] },
-      margin: { left: margin, right: margin },
+      margin: { left: margin, right: margin, bottom: 24 },
+      rowPageBreak: "avoid",
       styles: { fontSize: 9, font: FONT_NAME },
       columnStyles: {
         0: { cellWidth: 40 },
@@ -640,7 +667,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition = (doc as any).lastAutoTable.finalY + 10;
   }
 
-  // Actions to Avoid — matches dashboard position (after Practice Q&A)
+  // Questions before acting follow the timeline and dates.
   if (safe.avoidActions.length > 0) {
     checkPageBreak(30);
     doc.setFontSize(14);
@@ -664,9 +691,77 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 5;
   }
 
+  // Evidence to Gather
+  if (safe.evidenceToGather.length > 0) {
+    checkPageBreak(30);
+    doc.setFontSize(14);
+    doc.setFont(FONT_NAME, 'bold');
+    doc.text(actionLabels.evidenceTitle, margin, yPosition);
+    yPosition += 8;
+
+    doc.setFontSize(10);
+    doc.setFont(FONT_NAME, 'normal');
+    doc.setTextColor(80, 80, 80);
+    yPosition = addText(actionLabels.evidenceIntro, margin, yPosition);
+    yPosition += 4;
+    doc.setTextColor(0, 0, 0);
+
+    safe.evidenceToGather.forEach((evidence) => {
+      checkPageBreak();
+       yPosition = addText(`   • ${typeof evidence === 'string' ? evidence : String(evidence)}`, margin + 5, yPosition);
+      yPosition += 3;
+    });
+    yPosition += 5;
+  }
+
+  // Court Preparation & Warnings — combined section mirrors the dashboard UI
+  const courtItems = safe.courtPreparation.length ? safe.courtPreparation : [reader.readerPrepareFallback];
+  const hasCourt = courtItems.length > 0;
+  const hasWarn  = safe.warnings.length > 0;
+  if (hasCourt || hasWarn) {
+    checkPageBreak(30);
+    doc.setFontSize(14);
+    doc.setFont(FONT_NAME, 'bold');
+    doc.setTextColor(200, 100, 0);
+    doc.text(hasWarn ? labels.warnings + (isChinese ? "与" : " & ") + reader.readerPrepare : reader.readerPrepare, margin, yPosition);
+    yPosition += 8;
+    doc.setFontSize(10);
+    doc.setFont(FONT_NAME, 'normal');
+    doc.setTextColor(0, 0, 0);
+
+    if (hasWarn) {
+      safe.warnings.forEach((warning) => {
+        checkPageBreak();
+         yPosition = addText(`   * ${typeof warning === 'string' ? warning : String(warning)}`, margin + 5, yPosition);
+        yPosition += 3;
+      });
+      if (hasCourt) {
+        yPosition += 3;
+        doc.setDrawColor(200, 200, 200);
+        doc.line(margin, yPosition, pageWidth - margin, yPosition);
+        yPosition += 6;
+      }
+    }
+
+    if (hasCourt) {
+      doc.setFontSize(9);
+      doc.setTextColor(80, 80, 80);
+      yPosition = addText(actionLabels.courtIntro, margin, yPosition);
+      yPosition += 3;
+      doc.setFontSize(10);
+      doc.setTextColor(0, 0, 0);
+      courtItems.forEach((item) => {
+        checkPageBreak();
+         yPosition = addText(`   • ${typeof item === 'string' ? item : String(item)}`, margin + 5, yPosition);
+        yPosition += 3;
+      });
+    }
+    yPosition += 5;
+  }
+
   // Understanding Your Charges Section
   if (guidance.chargeClassifications && guidance.chargeClassifications.length > 0) {
-    checkPageBreak(40);
+    checkPageBreak(65);
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(0, 100, 200);
@@ -735,16 +830,15 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
         yPosition = addText(notice[isChinese ? "zh" : isSpanish ? "es" : "en"], margin, yPosition + 6) + 6;
         return;
       }
-      const chargeHeader = `${formatChargeName(charge.name)} - ${(isChinese ? chinesePdfCaseValue(charge.classification, 'classification') : charge.classification.toUpperCase())}`;
-      doc.text(chargeHeader, margin, yPosition);
-      yPosition += 8;
+      const { name, suffix } = chargeLookups[chargeIdx];
+      yPosition = addText(name + suffix, margin, yPosition) + 1;
 
       const { resolvedCharge, isNewYork, unresolvedCode } = chargeLookups[chargeIdx];
       const isCalifornia = stateCode === 'ca';
       const needsReselection = unresolvedCode || ((isCalifornia || isNewYork) && !resolvedCharge);
       const explanation = needsReselection
         ? undefined
-        : getChargeExplanation(
+        : getGuidanceChargeExplanation(
             resolvedCharge?.name ?? charge.name,
             caseData.jurisdiction,
             language,
@@ -918,11 +1012,11 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 10;
   }
 
-  // Documents You Should Have — appears before What Matters Now, matching the web dashboard
+  // Possible documents for this stage
   const phase = knownCasePhase(caseData.caseStage);
   const legalDocuments = phase ? getDocumentsForPhase(phase, 'criminal') : [];
   if (legalDocuments.length > 0) {
-    checkPageBreak(40);
+    checkPageBreak(65);
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(0, 100, 200);
@@ -946,7 +1040,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       body: documentData,
       theme: 'striped',
       headStyles: { fillColor: [41, 128, 185] },
-      margin: { left: margin, right: margin },
+      margin: { left: margin, right: margin, bottom: 24 },
+      rowPageBreak: "avoid",
       styles: { fontSize: 9, font: FONT_NAME },
       columnStyles: {
         0: { cellWidth: 50 },
@@ -978,138 +1073,9 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 5;
   }
 
-  // Next Steps
-  if (safe.nextSteps.length > 0) {
-    checkPageBreak(30);
-    doc.setFontSize(14);
-    doc.setFont(FONT_NAME, 'bold');
-    doc.setTextColor(0, 0, 0);
-    doc.text(labels.nextSteps, margin, yPosition);
-    yPosition += 8;
-
-    doc.setFontSize(10);
-    doc.setFont(FONT_NAME, 'normal');
-
-    safe.nextSteps.forEach((step, idx) => {
-      checkPageBreak();
-      yPosition = addText(`${idx + 1}. ${stripMd(pl(typeof step === 'string' ? step : String(step)))}`, margin + 5, yPosition);
-      yPosition += 3;
-    });
-    yPosition += 5;
-  }
-
-  // Evidence to Gather
-  if (safe.evidenceToGather.length > 0) {
-    checkPageBreak(30);
-    doc.setFontSize(14);
-    doc.setFont(FONT_NAME, 'bold');
-    doc.text(actionLabels.evidenceTitle, margin, yPosition);
-    yPosition += 8;
-
-    doc.setFontSize(10);
-    doc.setFont(FONT_NAME, 'normal');
-    doc.setTextColor(80, 80, 80);
-    yPosition = addText(actionLabels.evidenceIntro, margin, yPosition);
-    yPosition += 4;
-    doc.setTextColor(0, 0, 0);
-
-    safe.evidenceToGather.forEach((evidence) => {
-      checkPageBreak();
-       yPosition = addText(`   • ${typeof evidence === 'string' ? evidence : String(evidence)}`, margin + 5, yPosition);
-      yPosition += 3;
-    });
-    yPosition += 5;
-  }
-
-  // Court Preparation & Warnings — combined section mirrors the dashboard UI
-  const courtItems = safe.courtPreparation.length ? safe.courtPreparation : [reader.readerPrepareFallback];
-  const hasCourt = courtItems.length > 0;
-  const hasWarn  = safe.warnings.length > 0;
-  if (hasCourt || hasWarn) {
-    checkPageBreak(30);
-    doc.setFontSize(14);
-    doc.setFont(FONT_NAME, 'bold');
-    doc.setTextColor(200, 100, 0);
-    doc.text(`${labels.warnings}${isChinese ? "与" : " & "}${actionLabels.courtTitle}`, margin, yPosition);
-    yPosition += 8;
-    doc.setFontSize(10);
-    doc.setFont(FONT_NAME, 'normal');
-    doc.setTextColor(0, 0, 0);
-
-    if (hasWarn) {
-      safe.warnings.forEach((warning) => {
-        checkPageBreak();
-         yPosition = addText(`   * ${typeof warning === 'string' ? warning : String(warning)}`, margin + 5, yPosition);
-        yPosition += 3;
-      });
-      if (hasCourt) {
-        yPosition += 3;
-        doc.setDrawColor(200, 200, 200);
-        doc.line(margin, yPosition, pageWidth - margin, yPosition);
-        yPosition += 6;
-      }
-    }
-
-    if (hasCourt) {
-      doc.setFontSize(9);
-      doc.setTextColor(80, 80, 80);
-      yPosition = addText(actionLabels.courtIntro, margin, yPosition);
-      yPosition += 3;
-      doc.setFontSize(10);
-      doc.setTextColor(0, 0, 0);
-      courtItems.forEach((item) => {
-        checkPageBreak();
-         yPosition = addText(`   • ${typeof item === 'string' ? item : String(item)}`, margin + 5, yPosition);
-        yPosition += 3;
-      });
-    }
-    yPosition += 5;
-  }
-
-  const questions = lawyerQuestions(language, !!guidance.chargeClassifications?.length, caseData.custodyStatus || '', caseData.selectedConcerns);
-  if (questions.length) {
-    checkPageBreak(24);
-    doc.setFont(FONT_NAME, 'bold');
-    yPosition = addText(reader.readerLawyerQuestions, margin, yPosition);
-    doc.setFont(FONT_NAME, 'normal');
-    for (const question of questions) yPosition = addText(question, margin + 5, yPosition);
-    yPosition += 5;
-  }
-
   // Beyond the Sentence: What Else May Be at Risk — matches dashboard "CollateralConsequencesCard"
   if (safe.collateralConsequences.length > 0) {
-    // Human-readable category labels matching the dashboard's categoryMeta
-    const categoryLabels: Record<string, string> = {
-      drivers_license: "Driver's License",
-      immigration: 'Immigration Status',
-      housing: 'Housing',
-      employment: 'Employment & Licensing',
-      custody: 'Child Custody',
-      benefits: 'Public Benefits',
-      firearms: 'Firearms Rights',
-      registry: 'Sex Offender Registry',
-      supervision_revocation: 'Probation / Parole',
-      other: 'Other Consequence',
-    };
-    const categoryLabelsEs: Record<string, string> = {
-      drivers_license: 'Licencia de Conducir',
-      immigration: 'Estado Migratorio',
-      housing: 'Vivienda',
-      employment: 'Empleo y Licencias',
-      custody: 'Custodia de Menores',
-      benefits: 'Beneficios Públicos',
-      firearms: 'Derecho a Portar Armas',
-      registry: 'Registro de Ofensores Sexuales',
-      supervision_revocation: 'Probatoria / Libertad Condicional',
-      other: 'Otra Consecuencia',
-    };
-    const categoryLabelsZh: Record<string, string> = { drivers_license: '驾驶执照', immigration: '移民身份', housing: '住房', employment: '就业与职业许可', custody: '子女监护权', benefits: '公共福利', firearms: '枪支相关权利', registry: '性犯罪者登记', supervision_revocation: '缓刑／假释', other: '其他后果' };
-    const catLabel = (cat: string) =>
-      isChinese ? (categoryLabelsZh[cat] || cat) : isSpanish
-        ? (categoryLabelsEs[cat] || cat)
-        : (categoryLabels[cat] || cat);
-
-    checkPageBreak(40);
+    checkPageBreak(65);
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(180, 90, 0);
@@ -1131,7 +1097,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 8;
 
     const collateralData = safe.collateralConsequences.map(item => [
-      catLabel(item.category || 'other'),
+      topicLabel(item.category || 'other', language),
        pdfText(item.consequence || ''),
        pdfText(item.timing || ''),
        pdfText(item.actionNote || ''),
@@ -1148,7 +1114,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       body: collateralData,
       theme: 'striped',
       headStyles: { fillColor: [180, 90, 0] },
-      margin: { left: margin, right: margin },
+      margin: { left: margin, right: margin, bottom: 24 },
+      rowPageBreak: "avoid",
       styles: { fontSize: 8, font: FONT_NAME },
       columnStyles: {
         0: { cellWidth: 35 },
@@ -1172,7 +1139,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 10;
   }
 
-  // Practice Q&A Section — matches dashboard position (before Actions to Avoid)
+  // Practice Q&A
   if (safe.mockQA.length > 0) {
     checkPageBreak(60);
     doc.setFontSize(14);
@@ -1226,7 +1193,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(180, 140, 0);
-    doc.text(isChinese ? '尚不确定的事项' : isSpanish ? 'Áreas de Incertidumbre' : 'Areas of Uncertainty', margin, yPosition);
+    doc.text(isChinese ? '尚不确定的事项' : isSpanish ? 'Puntos por confirmar' : 'What to confirm with a lawyer', margin, yPosition);
     yPosition += 8;
 
     doc.setFontSize(10);
@@ -1260,9 +1227,19 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 8;
   }
 
+  const questions = lawyerQuestions(language, !!guidance.chargeClassifications?.length, caseData.custodyStatus || '', caseData.selectedConcerns);
+  if (questions.length) {
+    checkPageBreak(24);
+    doc.setFont(FONT_NAME, 'bold');
+    yPosition = addText(reader.readerLawyerQuestions, margin, yPosition);
+    doc.setFont(FONT_NAME, 'normal');
+    for (const question of questions) yPosition = addText(question, margin + 5, yPosition);
+    yPosition += 5;
+  }
+
   // Resources
   if (safe.resources.length > 0) {
-    checkPageBreak(40);
+    checkPageBreak(65);
     doc.setFontSize(14);
     doc.setFont(FONT_NAME, 'bold');
     doc.setTextColor(0, 0, 0);
@@ -1270,9 +1247,9 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     yPosition += 8;
 
     const resourceData = safe.resources.map(resource => [
-      pdfText(resource.type || ''),
+      pdfText(topicLabel(resource.type || '', language)),
       pdfText(resource.description || ''),
-      pdfText(resource.contact || ''),
+      pdfText(resource.contact === resource.website ? '' : resource.contact || ''),
       pdfText(resource.hours || labels.na),
       pdfText(resource.website || labels.na)
     ]);
@@ -1283,7 +1260,8 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
       body: resourceData,
       theme: 'striped',
       headStyles: { fillColor: [41, 128, 185] },
-      margin: { left: margin, right: margin },
+      margin: { left: margin, right: margin, bottom: 24 },
+      rowPageBreak: "avoid",
       styles: { fontSize: 8, font: FONT_NAME },
       columnStyles: {
         0: { cellWidth: 30 },

@@ -2270,7 +2270,7 @@ export function getCollateralConsequenceRule(
  * Returns null for low-confidence entries or unknown jurisdictions.
  */
 export function buildCollateralConsequenceContextBlock(
-  jurisdiction: string
+  jurisdiction: string, includeDrugFelonyRules = true, includeVoting = true
 ): string | null {
   const rule = getCollateralConsequenceRule(jurisdiction);
   if (!rule) return null;
@@ -2283,18 +2283,20 @@ export function buildCollateralConsequenceContextBlock(
 
   // Voting
   const vr = rule.voting;
-  if (vr.canVoteWhileIncarcerated) {
-    lines.push(`- Voting: ${rule.stateName} does NOT disenfranchise for felony convictions. People can vote even while incarcerated.`);
-  } else if (vr.restorationPoint === 'on_release') {
-    lines.push(`- Voting: Rights restored automatically upon release from incarceration. Parolees and probationers can vote.`);
-  } else if (vr.restorationPoint === 'supervision_complete') {
-    lines.push(`- Voting: Rights restored after completing all supervision (prison, parole, and probation).`);
-  } else if (vr.restorationPoint === 'waiting_period') {
-    lines.push(`- Voting: ${vr.waitingPeriodYears}-year waiting period after completing supervision. ${vr.automaticRestoration ? 'Automatic.' : 'Application required.'}`);
-  } else if (vr.restorationPoint === 'application_required') {
-    lines.push(`- Voting: Rights are NOT automatically restored. Application or petition required. ${vr.notes ?? ''}`);
-  } else if (vr.restorationPoint === 'permanent_bar') {
-    lines.push(`- Voting: Permanent disenfranchisement for some offenses. ${vr.notes ?? ''}`);
+  if (includeVoting) {
+    if (vr.canVoteWhileIncarcerated) {
+      lines.push(`- Voting: ${rule.stateName} does NOT disenfranchise for felony convictions. People can vote even while incarcerated.`);
+    } else if (vr.restorationPoint === 'on_release') {
+      lines.push(`- Voting: Rights restored automatically upon release from incarceration. Parolees and probationers can vote.`);
+    } else if (vr.restorationPoint === 'supervision_complete') {
+      lines.push(`- Voting: Rights restored after completing all supervision (prison, parole, and probation).`);
+    } else if (vr.restorationPoint === 'waiting_period') {
+      lines.push(`- Voting: ${vr.waitingPeriodYears}-year waiting period after completing supervision. ${vr.automaticRestoration ? 'Automatic.' : 'Application required.'}`);
+    } else if (vr.restorationPoint === 'application_required') {
+      lines.push(`- Voting: Rights are NOT automatically restored. Application or petition required. ${vr.notes ?? ''}`);
+    } else if (vr.restorationPoint === 'permanent_bar') {
+      lines.push(`- Voting: Permanent disenfranchisement for some offenses. ${vr.notes ?? ''}`);
+    }
   }
 
   // Employment
@@ -2310,17 +2312,20 @@ export function buildCollateralConsequenceContextBlock(
     lines.push(`- Occupational licensing: State law requires a direct relationship between the conviction and the license before a board can deny.`);
   }
 
-  // Benefits
-  const ben = rule.benefits;
-  if (ben.snapDrugFelonyBan === 'no_ban') {
-    lines.push(`- SNAP (food stamps): ${rule.stateName} opted out of the federal drug felony ban. Drug felony convictions do not affect SNAP eligibility.`);
-  } else if (ben.snapDrugFelonyBan === 'modified') {
-    lines.push(`- SNAP (food stamps): Modified ban applies. ${ben.snapDetails ?? ''}`);
-  } else {
-    lines.push(`- SNAP (food stamps): Full federal drug felony lifetime ban applies in ${rule.stateName}.`);
+  // A charge or supervision answer does not establish a drug conviction.
+  if (includeDrugFelonyRules && rule.state !== 'AZ') {
+    // Benefits
+    const ben = rule.benefits;
+    if (ben.snapDrugFelonyBan === 'no_ban') {
+      lines.push(`- SNAP (food stamps): ${rule.stateName} opted out of the federal drug felony ban. Drug felony convictions do not affect SNAP eligibility.`);
+    } else if (ben.snapDrugFelonyBan === 'modified') {
+      lines.push(`- SNAP (food stamps): Drug felony convictions only: modified ban. ${ben.snapDetails ?? ''}`);
+    } else {
+      lines.push(`- SNAP (food stamps): Full federal drug felony lifetime ban applies in ${rule.stateName}.`);
+    }
   }
 
-  if (vr.notes) {
+  if (includeVoting && vr.notes) {
     lines.push(`- Note: ${vr.notes}`);
   }
 

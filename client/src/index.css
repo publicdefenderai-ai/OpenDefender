@@ -1459,6 +1459,13 @@ summary:focus-visible,
   .guidance-print-plan footer {
     margin-bottom: 1rem;
   }
+  /* Prevent screen spacing after the last printed block from spilling onto a blank page. */
+  :is(body, #root, main, div):has(.guidance-print-plan) {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+    min-height: 0 !important;
+  }
+  .guidance-print-plan footer { margin-bottom: 0; }
   .guidance-print-plan h1 {
     font-size: 20pt;
     font-weight: 700;
@@ -1476,7 +1483,12 @@ summary:focus-visible,
   .guidance-print-plan li {
     margin-bottom: 0.25rem;
   }
-  .guidance-print-plan [data-guidance-section] {
+  .guidance-print-plan { font-size: 10.5pt; line-height: 1.35; overflow-wrap: anywhere; }
+  .guidance-print-plan h3 { font-size: 11pt; font-weight: 600; margin-block: .4rem .2rem; }
+  .guidance-print-plan p { orphans: 3; widows: 3; }
+  .guidance-print-plan :is(h1,h2,h3,h4) { break-after: avoid; }
+  .guidance-print-plan :is(ul,ol) { list-style: revert; }
+  .guidance-print-plan li, .guidance-print-plan footer {
     break-inside: avoid;
     page-break-inside: avoid;
   }

@@ -50,7 +50,7 @@ vi.mock('jspdf-autotable', () => ({
   }),
 }));
 
-vi.mock('@shared/charge-explanations', () => ({ getChargeExplanation: mockGetChargeExplanation }));
+vi.mock('@shared/charge-explanations', () => ({ getGuidanceChargeExplanation: mockGetChargeExplanation }));
 vi.mock('@shared/legal-documents', () => ({
   getDocumentsForPhase: vi.fn(() => []),
   knownCasePhase: vi.fn(() => 'arrest'),
@@ -148,9 +148,9 @@ describe('normalized guidance surface parity', () => {
     ].forEach(value => expect(summary).toContain(value));
 
     const orderedValues = [
-      'PARITY_OVERVIEW', 'PARITY_ALERT', 'PARITY_ACTION', 'PARITY_STAGE', 'PARITY_DEADLINE',
-      'PARITY_AVOID', 'PARITY_EVIDENCE', 'PARITYCOURTPREP', 'parity-charge', 'PARITY_RIGHT',
-      'PARITY_WARNING', 'PARITY_COLLATERAL', 'PARITY_QUESTION', 'PARITY_NEXT',
+      'PARITY_OVERVIEW', 'PARITY_ALERT', 'PARITY_ACTION', 'PARITY_NEXT', 'PARITY_STAGE', 'PARITY_DEADLINE',
+      'PARITY_AVOID', 'PARITY_EVIDENCE', 'PARITY_WARNING', 'PARITYCOURTPREP', 'Fraudulent Use of an Access Card', 'PARITY_RIGHT',
+      'PARITY_COLLATERAL', 'PARITY_QUESTION',
       'PARITY_UNCERTAINTY', 'PARITY_RESOURCE',
     ];
     let previous = -1;
@@ -296,7 +296,8 @@ describe('normalized guidance surface parity', () => {
     expect(guidance.chargeClassifications[0].name).toBe('Claude Title Charge');
 
     const chat = buildGuidanceChatSummary(guidance);
-    expect(chat).toContain('Claude Title Charge: felony');
+    expect(chat).toContain('Claude Title Charge');
+    expect(chat).not.toContain('Claude Title Charge: felony');
     expect(chat).not.toContain('CLAUDE_INTERNAL_CODE');
 
     rendered.length = 0;
@@ -306,11 +307,31 @@ describe('normalized guidance surface parity', () => {
     expect(pdf).not.toContain('CLAUDE_INTERNAL_CODE');
   });
 
+  it.each([
+    ['ca-petty-theft', 'Misdemeanor / Infraction / Felony'],
+    ['ca-dui-23152-a', 'Misdemeanor / Felony'],
+    ['ca-grand-theft-firearm-487-d2', 'Felony'],
+  ])('rebuilds %s from its identity despite a stale saved title and grade', async (id, expected) => {
+    const plan = completeGuidance();
+    plan.caseData.charges = id;
+    plan.chargeClassifications = [{ id, name: 'STALE_TITLE', classification: 'infraction', categories: ['infraction'], code: 'old' }];
+    const chat = buildGuidanceChatSummary(plan);
+    const print = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan }));
+    for (const text of [chat, print]) {
+      expect(text).toContain(expected);
+      expect(text).not.toContain('STALE_TITLE');
+    }
+    await generateGuidancePDF(plan, 'en');
+    const output = rendered.join(' ');
+    expect(output).not.toContain('STALE_TITLE');
+    expect(output.split(expected.toUpperCase()).length).toBeGreaterThanOrEqual(3);
+  });
+
   it('exports every normalized case-plan field through the PDF download path', async () => {
     await generateGuidancePDF(completeGuidance(), 'en');
     const output = rendered.join('\n');
     [
-      'PARITY_ALERT', 'PARITY_OVERVIEW', 'Parity Charge', 'PARITY_ACTION',
+      'PARITY_ALERT', 'PARITY_OVERVIEW', 'Fraudulent Use of an Access Card', 'PARITY_ACTION',
       'PARITY_STAGE', 'PARITY_DEADLINE', 'PARITY_RIGHT', 'PARITY_NEXT',
       'PARITY_EVIDENCE', 'PARITY_WARNING', 'PARITYCOURTPREP',
       'PARITY_COLLATERAL', 'PARITY_COLLATERAL_ACTION',
@@ -419,4 +440,67 @@ describe('normalized guidance surface parity', () => {
       'County Sentencing Practices',
     ]);
   });
+});
+
+describe('case-plan consolidation', () => {
+  it('keeps distinct triggers, treatment, dates, and urgent context across normalization', () => {
+    const plan = normalizeGuidance({
+      criticalAlerts: ['**Release**: Check the order.'],
+      immediateActions: [{ action: 'Release: Check the order.', urgency: 'urgent' }],
+      warnings: ['Release: Check the order.', 'A condition may apply after conviction.'],
+      nextSteps: ['A condition may apply after arrest.', 'A condition may apply after conviction.'],
+      timeline: [{ stage: 'Hearing', description: 'Confirm locally.', timeframe: 'Pending', completed: false }],
+      deadlines: [{ event: 'Hearing', description: 'Confirm locally.', timeframe: 'Pending', priority: 'critical' }],
+    });
+    expect(plan.immediateActions).toEqual([]);
+    expect(plan.criticalAlerts).toHaveLength(1);
+    expect(plan.warnings).toEqual(['A condition may apply after conviction.']);
+    expect(plan.nextSteps).toEqual(['A condition may apply after arrest.']);
+    expect(plan.timeline).toEqual([]);
+    expect(plan.deadlines[0].priority).toBe('critical');
+    expect(normalizeGuidance(plan)).toEqual(plan);
+  });
+
+  it('retains the most urgent treatment of a repeated point', () => {
+    const plan = normalizeGuidance({ immediateActions: [
+      { action: 'Reporting terms', urgency: 'low' },
+      { action: '**Reporting terms**', urgency: 'urgent' },
+    ] });
+    expect(plan.immediateActions.map(a => a.urgency)).toEqual(['urgent']);
+  });
+
+  it('requires fresh selection for obsolete degree labels without substituting a charge', async () => {
+    for (const degree of ['first', 'second', 'third']) {
+      const id = 'az-assault-in-the-' + degree + '-degree';
+      expect(getChargeById(id)).toBeUndefined();
+      const plan = normalizeGuidance({ overview: 'Obsolete narrative', caseData: { jurisdiction: 'AZ', charges: id } });
+      expect(buildGuidanceChatSummary(plan)).toContain('match the charge');
+      expect(renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance: plan }))).not.toContain('Obsolete narrative');
+      await expect(generateGuidancePDF(plan)).rejects.toThrow('match the charge');
+    }
+  });
+});
+
+it('renders precisely the three alternatives for petty theft in each print language', () => {
+  const plan = completeGuidance();
+  plan.caseData.charges = 'ca-petty-theft';
+  plan.chargeClassifications = [{id:'ca-petty-theft', name:'Stale', code:'old', classification:'felony'}];
+  for (const [language, expected] of [
+    ['en','Misdemeanor / Infraction / Felony'],
+    ['es','Delito Menor / Infracción / Delito Grave'],
+    ['zh','轻罪 / 违章 / 重罪'],
+  ]) {
+    const html = renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance:plan, language }));
+    expect(html.match(/<\/strong> · ([^,<]+)(?=, |<\/li>)/u)?.[1]).toBe(expected);
+  }
+});
+
+it('keeps a complete ID-less citation in print without inferring a grade or overriding NY holds', () => {
+  const plan = completeGuidance();
+  const citation = 'Cal. Penal Code § 242';
+  plan.chargeClassifications = [{name:'Saved selection', code:citation, verifiedCitation:citation, classification:'felony'}];
+  const render = () => renderToStaticMarkup(React.createElement(GuidancePrintPlan, { guidance:plan }));
+  expect(render()).toContain(citation);
+  plan.caseData.jurisdiction = 'NY';
+  expect(render()).not.toContain(citation);
 });

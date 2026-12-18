@@ -38,6 +38,8 @@ export default {
     guidanceUrgencyLow: "低优先级",
     guidanceUrgencyGeneral: "优先级",
 
+    guidanceHelpTitle: "可靠的帮助和信息来源",
+    guidanceHelpDescription: "本地法律援助机构可以提供帮助。这里也介绍 OpenDefender 如何编写和核实这些指引。",
     guidanceRoadmapTitle: "案件路线图：{{jurisdiction}}",
     ...readerCopy.zh,
     guidanceChargeTitle: "案件指引：{{name}}（{{jurisdiction}}）",

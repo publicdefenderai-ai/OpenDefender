@@ -1,3 +1,4 @@
+import { JURISDICTION_PROCEDURE_RULES } from '../shared/jurisdiction-procedure-rules';
 /**
  * Content accuracy eval harness for the rules-based guidance engine.
  *
@@ -49,7 +50,16 @@ function runScenario(scenario: EvalScenario): void {
   // ── Deadline timeframe keywords ──────────────────────────────────────────
   if (ex.deadlineTimeframeKeywords) {
     for (const keyword of ex.deadlineTimeframeKeywords) {
-      const found = deadlines.some(d => containsKeyword(d.timeframe, keyword));
+      // Keep every legacy data canary, but never require an unverified
+      // constant to appear as a deadline for a person.
+      const rules = JURISDICTION_PROCEDURE_RULES[input.jurisdiction] ?? JURISDICTION_PROCEDURE_RULES.federal;
+      const fields = input.jurisdiction === 'AZ'
+        ? deadlines.map(d => d.timeframe)
+        : [rules.arraignment, rules.preliminaryHearing, rules.discoveryDeadline];
+      const found = fields.some(text => containsKeyword(text ?? '', keyword));
+      if (input.jurisdiction !== 'AZ') {
+        expect(deadlines.some(d => containsKeyword(d.timeframe, keyword)), label).toBe(false);
+      }
       expect(
         found,
         `[${label}]\n` +
@@ -324,447 +334,28 @@ describe('P3 — Missing background fields fire uncertainty notices', () => {
   }
 });
 
-// ── Canary: rule-change regression detection ──────────────────────────────────
-//
-// PURPOSE
-// -------
-// The P1 deadline scenarios are the authoritative source of truth for what the
-// engine should output for each jurisdiction.  They are parameterised against
-// the *keyword* expected from `jurisdictionRules` in guidance-engine.ts.
-//
-// This means:
-//   - If an engineer updates `jurisdictionRules.IL.arraignmentDeadline` from
-//     "Within 48 hours" to "Within 24 hours", the P1-23 scenario (which asserts
-//     `deadlineTimeframeKeywords: ['48 hours']`) will FAIL immediately.
-//   - The failure surfaces the discrepancy before it reaches users.
-//   - The fix is: update the scenario expected value *and* get attorney review
-//     of the new rule text, then re-run the harness.
-//
-// The tests below verify the canary mechanism is live — they confirm that the
-// actual engine output matches the P1 keyword, AND that a deliberately wrong
-// keyword is absent.  If the engine output ever stops containing the canonical
-// keyword (because the rule constant changed), BOTH the P1 scenario and these
-// canary assertions will fail, making the regression impossible to miss.
-//
-// HOW TO USE WHEN A RULE CHANGES
-// --------------------------------
-// 1.  Update `jurisdictionRules` in server/services/guidance-engine.ts.
-// 2.  Run `npx vitest run tests/evals-harness.test.ts`.
-// 3.  Failing P1 scenarios identify every scenario whose expected keyword no
-//     longer matches.  Update those `deadlineTimeframeKeywords` values to the
-//     new string.
-// 4.  Update the canary assertion below (expectedKeyword / wrongKeyword) to
-//     match the new canonical value.
-// 5.  Obtain attorney review of the updated rule text before merging.
-
-describe('Canary — P1 deadline scenarios catch rule-constant changes', () => {
-  // ── IL arraignment: canonical value is "48 hours" ─────────────────────────
-  // If jurisdictionRules.IL.arraignmentDeadline changes, P1-23 will fail AND
-  // this canary will fail.  Both failures must be resolved together.
-  it('IL arraignment deadline output contains canonical keyword "48 hours"', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'IL',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-
-    const deadlines = result.deadlines ?? [];
-    const arraignment = deadlines.filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-
-    const canonicalKeyword = '48 hours';
-    const found = arraignment.some(d =>
-      d.timeframe.toLowerCase().includes(canonicalKeyword.toLowerCase()),
-    );
-
-    expect(
-      found,
-      `[Canary: IL arraignment]\n` +
-      `  The canonical P1-23 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► This means jurisdictionRules.IL.arraignmentDeadline no longer contains\n` +
-      `    "${canonicalKeyword}".  Update the rule constant, update the P1-23\n` +
-      `    scenario's deadlineTimeframeKeywords, update the canonicalKeyword in\n` +
-      `    this canary, and obtain attorney review before merging.`,
-    ).toBe(true);
+describe('Timing boundaries for public guidance and legacy procedure data', () => {
+  it.each([
+    ['IL', '48'], ['NY', '24'], ['CA', '48'], ['TX', '48'], ['FL', '24'], ['PA', '72'],
+    ['WA', '72'], ['OH', '48'], ['GA', '48'], ['NJ', '72'], ['MI', '48'], ['NC', '96'], ['VA', '72'],
+  ])('%s keeps the source canary separate from case deadlines', (jurisdiction, hours) => {
+    expect(JURISDICTION_PROCEDURE_RULES[jurisdiction].arraignment).toContain(hours + ' hours');
+    const result = generateEnhancedGuidance({ jurisdiction, charges: 'theft', caseStage: 'arrest',
+      custodyStatus: 'detained', hasAttorney: false });
+    expect(result.deadlines.find(d => /arraign/i.test(d.event))?.timeframe).toContain('court notice');
+    expect(JSON.stringify([result.deadlines, result.timeline, result.criticalAlerts])).not.toMatch(/daysFromNow|\d+ hours/i);
   });
 
-  it('IL arraignment deadline does NOT contain wrong keyword "24 hours" (canary sensitivity check)', () => {
-    // Asserts the test is actually sensitive: if the rule were changed to
-    // "Within 24 hours", the keyword "48 hours" would disappear from the output
-    // and the P1-23 scenario would fail.  This test confirms those two values
-    // are distinguishable by the harness.
+  it('AZ distinguishes arrest, initial appearance and filing as separate triggers [P1-38]', () => {
     const result = generateEnhancedGuidance({
-      jurisdiction: 'IL',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-
-    const deadlines = result.deadlines ?? [];
-    const arraignment = deadlines.filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-
-    // "24 hours" must NOT appear as the sole timeframe: IL is a 48-hour state.
-    // If this assertion ever fails it means IL was changed to a 24-hour rule
-    // and P1-23 also needs to be updated.
-    const wrongKeyword = '24 hours';
-    const wrongFound = arraignment.some(
-      d =>
-        d.timeframe.toLowerCase().includes(wrongKeyword) &&
-        !d.timeframe.toLowerCase().includes('48'),
-    );
-
-    expect(
-      wrongFound,
-      `[Canary: IL arraignment sensitivity]\n` +
-      `  The wrong keyword "${wrongKeyword}" (without "48 hours") was found in an ` +
-      `IL arraignment timeframe, indicating jurisdictionRules.IL.arraignmentDeadline\n` +
-      `  may have been updated without updating P1-23 and this canary.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}`,
-    ).toBe(false);
+      jurisdiction: 'AZ', charges: 'az-aggravated-assault', caseStage: 'arrest',
+      custodyStatus: 'detained', hasAttorney: false,
+    });
+    expect(result.deadlines.map(d => [d.event, d.timeframe])).toEqual([
+      ['Initial appearance', expect.stringContaining('24 hours of arrest')],
+      ['Preliminary hearing', expect.stringContaining('10 days of the initial appearance')],
+      ['Arraignment', expect.stringContaining('10 days of filing')],
+    ]);
   });
 
-  // ── NY arraignment: canonical value is "24 hours" ─────────────────────────
-  // Mirrors the IL canary for a jurisdiction whose rule differs ("24 hours")
-  // so we confirm both 48-hour and 24-hour canonical values are under guard.
-  it('NY arraignment deadline output contains canonical keyword "24 hours"', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'NY',
-      charges: 'assault',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-
-    const deadlines = result.deadlines ?? [];
-    const arraignment = deadlines.filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-
-    const canonicalKeyword = '24 hours';
-    const found = arraignment.some(d =>
-      d.timeframe.toLowerCase().includes(canonicalKeyword.toLowerCase()),
-    );
-
-    expect(
-      found,
-      `[Canary: NY arraignment]\n` +
-      `  The canonical P1-07 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► This means jurisdictionRules.NY.arraignmentDeadline no longer contains\n` +
-      `    "${canonicalKeyword}".  Update the rule constant, update the P1-07\n` +
-      `    scenario's deadlineTimeframeKeywords, update the canonicalKeyword in\n` +
-      `    this canary, and obtain attorney review before merging.`,
-    ).toBe(true);
-  });
-
-  // ── CA arraignment: canonical value is "48 hours" ─────────────────────────
-  it('CA arraignment deadline output contains canonical keyword "48 hours" [P1-01]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'CA',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '48 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: CA arraignment]\n` +
-      `  The canonical P1-01 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.CA.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-01 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── TX arraignment: canonical value is "48 hours" ─────────────────────────
-  it('TX arraignment deadline output contains canonical keyword "48 hours" [P1-05]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'TX',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '48 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: TX arraignment]\n` +
-      `  The canonical P1-05 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.TX.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-05 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── FL arraignment: canonical value is "24 hours" ─────────────────────────
-  it('FL arraignment deadline output contains canonical keyword "24 hours" [P1-09]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'FL',
-      charges: 'drug possession',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '24 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: FL arraignment]\n` +
-      `  The canonical P1-09 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.FL.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-09 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── PA arraignment: canonical value is "72 hours" ─────────────────────────
-  it('PA arraignment deadline output contains canonical keyword "72 hours" [P1-26]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'PA',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '72 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: PA arraignment]\n` +
-      `  The canonical P1-26 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.PA.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-26 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── WA arraignment: canonical value is "72 hours" ─────────────────────────
-  it('WA arraignment deadline output contains canonical keyword "72 hours" [P1-29]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'WA',
-      charges: 'assault',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '72 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: WA arraignment]\n` +
-      `  The canonical P1-29 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.WA.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-29 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── OH arraignment: canonical value is "48 hours" ─────────────────────────
-  it('OH arraignment deadline output contains canonical keyword "48 hours" [P1-32]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'OH',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '48 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: OH arraignment]\n` +
-      `  The canonical P1-32 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.OH.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-32 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── GA arraignment: canonical value is "48 hours" ─────────────────────────
-  it('GA arraignment deadline output contains canonical keyword "48 hours" [P1-35]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'GA',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '48 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: GA arraignment]\n` +
-      `  The canonical P1-35 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.GA.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-35 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── AZ arraignment: canonical value is "24 hours" ─────────────────────────
-  it('AZ arraignment deadline output contains canonical keyword "24 hours" [P1-38]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'AZ',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '24 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: AZ arraignment]\n` +
-      `  The canonical P1-38 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.AZ.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-38 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── NJ arraignment: canonical value is "72 hours" ─────────────────────────
-  it('NJ arraignment deadline output contains canonical keyword "72 hours" [P1-41]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'NJ',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '72 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: NJ arraignment]\n` +
-      `  The canonical P1-41 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.NJ.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-41 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── MI arraignment: canonical value is "48 hours" ─────────────────────────
-  it('MI arraignment deadline output contains canonical keyword "48 hours" [P1-44]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'MI',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '48 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: MI arraignment]\n` +
-      `  The canonical P1-44 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.MI.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-44 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── NC arraignment: canonical value is "96 hours" ─────────────────────────
-  it('NC arraignment deadline output contains canonical keyword "96 hours" [P1-47]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'NC',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '96 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: NC arraignment]\n` +
-      `  The canonical P1-47 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.NC.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-47 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
-
-  // ── VA arraignment: canonical value is "72 hours" ─────────────────────────
-  it('VA arraignment deadline output contains canonical keyword "72 hours" [P1-50]', () => {
-    const result = generateEnhancedGuidance({
-      jurisdiction: 'VA',
-      charges: 'theft',
-      caseStage: 'arrest',
-      custodyStatus: 'detained',
-      hasAttorney: false,
-    } as any);
-    const arraignment = (result.deadlines ?? []).filter(d =>
-      d.event.toLowerCase().includes('arraignment'),
-    );
-    const canonicalKeyword = '72 hours';
-    expect(
-      arraignment.some(d => d.timeframe.toLowerCase().includes(canonicalKeyword)),
-      `[Canary: VA arraignment]\n` +
-      `  The canonical P1-50 keyword "${canonicalKeyword}" was NOT found in any ` +
-      `arraignment deadline timeframe.\n` +
-      `  Actual arraignment timeframes: ${JSON.stringify(arraignment.map(d => d.timeframe))}\n` +
-      `\n` +
-      `  ► jurisdictionRules.VA.arraignmentDeadline may have changed.\n` +
-      `    Update the rule constant, P1-50 scenario, this canary, and obtain attorney review.`,
-    ).toBe(true);
-  });
 });

@@ -11,9 +11,9 @@
  *     • case-insensitive jurisdiction match (e.g. 'mt' treated same as 'MT')
  *
  *  B. generateGuidancePDF integration:
- *     • stamped deadlines (isEstimate: true) → "⚠ Note on estimated timeframes" rendered
+ *     • stamped deadlines (isEstimate: true) → "Note on estimated timeframes" rendered
  *     • un-stamped deadlines (no isEstimate)  → notice NOT rendered
- *     • Spanish language flag → "⚠ Nota sobre plazos estimados" rendered instead
+ *     • Spanish language flag → "Nota sobre plazos estimados" rendered instead
  *     • tilde prefix (~) added to timeframe string for estimate deadlines
  */
 
@@ -59,7 +59,7 @@ vi.mock('jspdf-autotable', () => ({
 
 // Stub shared modules that pdf-generator imports
 vi.mock('@shared/charge-explanations', () => ({
-  getChargeExplanation: vi.fn().mockReturnValue(null),
+  getGuidanceChargeExplanation: vi.fn().mockReturnValue(null),
 }));
 
 vi.mock('@shared/legal-documents', () => ({
@@ -242,23 +242,23 @@ describe('generateGuidancePDF — estimate notice rendering', () => {
 
   it('renders the English estimate notice when all deadlines carry isEstimate: true', () => {
     generateGuidancePDF(makeGuidance({ deadlines: stampedDeadlines }), 'en');
-    expect(allRenderedText()).toContain('⚠ Note on estimated timeframes');
+    expect(allRenderedText()).toContain('Note on estimated timeframes');
   });
 
   it('renders the Spanish estimate notice when language is "es" and deadlines are stamped', () => {
     generateGuidancePDF(makeGuidance({ deadlines: stampedDeadlines }), 'es');
-    expect(allRenderedText()).toContain('⚠ Nota sobre plazos estimados');
+    expect(allRenderedText()).toContain('Nota sobre plazos estimados');
   });
 
   it('does NOT render the estimate notice when no deadline has isEstimate: true', () => {
     const unstampedDeadlines = stampedDeadlines.map(({ isEstimate: _drop, ...rest }) => rest);
     generateGuidancePDF(makeGuidance({ deadlines: unstampedDeadlines }), 'en');
-    expect(allRenderedText()).not.toContain('⚠ Note on estimated timeframes');
+    expect(allRenderedText()).not.toContain('Note on estimated timeframes');
   });
 
   it('does NOT render the estimate notice when deadlines array is empty', () => {
     generateGuidancePDF(makeGuidance({ deadlines: [] }), 'en');
-    expect(allRenderedText()).not.toContain('⚠ Note on estimated timeframes');
+    expect(allRenderedText()).not.toContain('Note on estimated timeframes');
   });
 });
 
@@ -296,7 +296,7 @@ describe('end-to-end: stamp → PDF', () => {
       'en',
     );
 
-    expect(allRenderedText()).toContain('⚠ Note on estimated timeframes');
+    expect(allRenderedText()).toContain('Note on estimated timeframes');
   });
 
   it('a mapped state does NOT trigger the estimate notice even after passing through stampEstimateDeadlines', () => {
@@ -319,6 +319,6 @@ describe('end-to-end: stamp → PDF', () => {
       'en',
     );
 
-    expect(allRenderedText()).not.toContain('⚠ Note on estimated timeframes');
+    expect(allRenderedText()).not.toContain('Note on estimated timeframes');
   });
 });

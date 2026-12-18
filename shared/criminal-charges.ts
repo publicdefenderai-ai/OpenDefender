@@ -1,11 +1,13 @@
+import { canOfferCharge } from "./guidance-degree";
+import { arizonaAssault, arizonaAssaultPenalty, retiredArizonaAssault } from './arizona-assault';
 import { TEXAS_BASELINE_HOLD_IDS } from "./texas-baseline-hold";
 import { NY_CHARGE_IDS_REQUIRING_RESELECTION } from './new-york-placeholder-hold';
 export { NY_CHARGE_IDS_REQUIRING_RESELECTION };
 import { texasHeldHinderingId, texasHeldDisorderlyId, texasHeldThreatId, texasHeldOfficerId, texasHeldFraudIds, texasHeldRoadId, texasHeldDeliveryIds, texasHeldCarryId, texasHeldTheftId, texasReviewedRecords } from "./texas-reviewed";
 import { texasDwiRecords } from "./texas-dwi";
-import { floridaRemainingChargeText, floridaRemainingDisplayName } from "./florida-legacy-remaining";
-import { floridaSexualChargeText, floridaSexualDisplayName } from "./florida-legacy-sexual";
-import { floridaLegacyPropertyText } from "./florida-legacy-property";
+import { FLORIDA_LEGACY_REMAINING, floridaRemainingChargeText, floridaRemainingDisplayName } from "./florida-legacy-remaining";
+import { FLORIDA_LEGACY_SEXUAL, floridaSexualChargeText, floridaSexualDisplayName } from "./florida-legacy-sexual";
+import { FLORIDA_LEGACY_PROPERTY, floridaLegacyPropertyText } from "./florida-legacy-property";
 import { isReviewedOhioChargeId } from "./ohio-reviewed-identity";
 import { FLORIDA_PERSONS_BATCH } from "./florida-persons-batch";
 import { FLORIDA_ROBBERY_BATCH } from "./florida-robbery-batch";
@@ -3448,12 +3450,12 @@ export const criminalCharges: CriminalCharge[] = [
     code: '13-1204',
     jurisdiction: 'AZ',
     category: 'felony',
-    description: 'Assault with intent to cause serious harm under Arizona law',
-    maxPenalty: 'Up to 20 years imprisonment and/or substantial fines',
+    description: arizonaAssault['az-aggravated-assault'].en,
+    maxPenalty: arizonaAssaultPenalty.en,
     commonDefenses: ['Self-defense', 'Defense of property', 'Lack of intent', 'Consent'],
     evidenceToGather: ['Medical records', 'Witness statements', 'Video surveillance', 'Physical evidence'],
     specificRights: ['Right to self-defense claim', 'Right to medical examination', 'Right to witness testimony'],
-    urgentActions: ['Seek medical attention if injured', 'Contact attorney', 'Document any self-defense claims']
+    urgentActions: []
   },
   {
     id: 'az-assault-with-deadly-weapon',
@@ -3462,11 +3464,11 @@ export const criminalCharges: CriminalCharge[] = [
     jurisdiction: 'AZ',
     category: 'felony',
     description: 'Assault using dangerous weapon under Arizona law',
-    maxPenalty: 'Up to 20 years imprisonment and/or substantial fines',
+    maxPenalty: arizonaAssaultPenalty.en,
     commonDefenses: ['Consult with attorney for applicable defenses'],
     evidenceToGather: ['Gather all relevant documentation and evidence'],
     specificRights: ['Constitutional rights apply to all criminal cases'],
-    urgentActions: ['Contact qualified criminal defense attorney immediately']
+    urgentActions: []
   },
   {
     id: 'az-domestic-violence-assault',
@@ -3488,11 +3490,11 @@ export const criminalCharges: CriminalCharge[] = [
     jurisdiction: 'AZ',
     category: 'felony',
     description: 'Assault on law enforcement officer under Arizona law',
-    maxPenalty: 'Up to 10 years imprisonment and/or substantial fines',
+    maxPenalty: arizonaAssaultPenalty.en,
     commonDefenses: ['Self-defense', 'Defense of property', 'Lack of intent', 'Consent'],
     evidenceToGather: ['Medical records', 'Witness statements', 'Video surveillance', 'Physical evidence'],
     specificRights: ['Right to self-defense claim', 'Right to medical examination', 'Right to witness testimony'],
-    urgentActions: ['Seek medical attention if injured', 'Contact attorney', 'Document any self-defense claims']
+    urgentActions: []
   },
   {
     id: 'az-menacing',
@@ -4241,12 +4243,12 @@ export const criminalCharges: CriminalCharge[] = [
     code: '13-1203',
     jurisdiction: 'AZ',
     category: 'misdemeanor',
-    description: 'Intentionally or recklessly causing injury under A.R.S. § 13-1203',
-    maxPenalty: 'Class 1 misdemeanor: up to 6 months/$2,500',
+    description: arizonaAssault['az-assault-misdemeanor'].en,
+    maxPenalty: arizonaAssaultPenalty.en,
     commonDefenses: ['Self-defense', 'Defense of others', 'Lack of intent', 'Consent'],
     evidenceToGather: ['Medical records', 'Witness statements', 'Video surveillance', 'Photos of injuries'],
     specificRights: ['Right to self-defense claim', 'Right to medical examination', 'Right to witness testimony'],
-    urgentActions: ['Contact attorney immediately', 'Document any injuries', 'Identify and preserve witness information']
+    urgentActions: []
   },
   {
     id: 'az-dui-misdemeanor',
@@ -94434,7 +94436,70 @@ criminalCharges.push(...phase5JuvenileCharges);
 // older degree-labelled Ohio homicide rows.
 criminalCharges.push(...OHIO_CHAPTER_2903_PILOT_CHARGES);
 // Additive source-first Florida identities never replace or alias legacy rows.
-criminalCharges.push(...FLORIDA_REVIEWED_BATCH.charges, ...FLORIDA_PERSONS_BATCH.charges, ...FLORIDA_ROBBERY_BATCH.charges, ...FLORIDA_FALSE_REPORTS_BATCH.charges, ...FLORIDA_OBSCENITY_BATCH.charges, ...FLORIDA_COMPUTER_FINANCIAL_BATCH.charges, ...FLORIDA_FIRE_RIOT_BATCH.charges, ...FLORIDA_REGULATORY_BATCH.charges, ...FLORIDA_CHILD_RESTRAINT_BATCH.charges, ...FLORIDA_CHILD_VICTIMS_BATCH.charges, ...FLORIDA_VEHICLE_IDENTIFIERS_BATCH.charges, ...FLORIDA_PAYMENT_FRAUD_BATCH.charges, ...FLORIDA_PRESCRIPTION_FRAUD_BATCH.charges, ...FLORIDA_THEFT_THRESHOLDS_BATCH.charges, ...FLORIDA_BOATING_BATCH.charges, ...FLORIDA_PROTECTED_PERSONS_BATCH.charges, ...FLORIDA_LICENSE_DOCUMENTS_BATCH.charges, ...FLORIDA_PROPERTY_DAMAGE_BATCH.charges, ...FLORIDA_EXPLOITATION_BATCH.charges, ...FLORIDA_FORGED_INSTRUMENTS_BATCH.charges, ...FLORIDA_CORRUPTION_BATCH.charges, ...FLORIDA_ROAD_RACING_BATCH.charges, ...FLORIDA_COURT_OFFICIALS_BATCH.charges, ...FLORIDA_JUSTICE_BATCH.charges, ...FLORIDA_CREDIT_CARD_BATCH.charges, ...FLORIDA_RESTRAINT_BATCH.charges, ...FLORIDA_CRASH_FLIGHT_BATCH.charges);
+const floridaSourceCharges = [...FLORIDA_REVIEWED_BATCH.charges, ...FLORIDA_PERSONS_BATCH.charges, ...FLORIDA_ROBBERY_BATCH.charges, ...FLORIDA_FALSE_REPORTS_BATCH.charges, ...FLORIDA_OBSCENITY_BATCH.charges, ...FLORIDA_COMPUTER_FINANCIAL_BATCH.charges, ...FLORIDA_FIRE_RIOT_BATCH.charges, ...FLORIDA_REGULATORY_BATCH.charges, ...FLORIDA_CHILD_RESTRAINT_BATCH.charges, ...FLORIDA_CHILD_VICTIMS_BATCH.charges, ...FLORIDA_VEHICLE_IDENTIFIERS_BATCH.charges, ...FLORIDA_PAYMENT_FRAUD_BATCH.charges, ...FLORIDA_PRESCRIPTION_FRAUD_BATCH.charges, ...FLORIDA_THEFT_THRESHOLDS_BATCH.charges, ...FLORIDA_BOATING_BATCH.charges, ...FLORIDA_PROTECTED_PERSONS_BATCH.charges, ...FLORIDA_LICENSE_DOCUMENTS_BATCH.charges, ...FLORIDA_PROPERTY_DAMAGE_BATCH.charges, ...FLORIDA_EXPLOITATION_BATCH.charges, ...FLORIDA_FORGED_INSTRUMENTS_BATCH.charges, ...FLORIDA_CORRUPTION_BATCH.charges, ...FLORIDA_ROAD_RACING_BATCH.charges, ...FLORIDA_COURT_OFFICIALS_BATCH.charges, ...FLORIDA_JUSTICE_BATCH.charges, ...FLORIDA_CREDIT_CARD_BATCH.charges, ...FLORIDA_RESTRAINT_BATCH.charges, ...FLORIDA_CRASH_FLIGHT_BATCH.charges];
+criminalCharges.push(...floridaSourceCharges);
+const reviewedPenaltyIds = new Set([
+  ...floridaSourceCharges.map(row => row.id),
+  ...FLORIDA_LEGACY_REMAINING.charges.map(row => row.id),
+  ...FLORIDA_LEGACY_PROPERTY.charges.map(row => row.id),
+  ...FLORIDA_LEGACY_SEXUAL.charges.map(row => row.id),
+  ...texasReviewedRecords.map(row => row.id),
+  ...texasDwiRecords.map(row => row.id),
+]);
+
+/** Field-specific evidence. A verified citation alone says nothing about sentencing. */
+export function hasReviewedPenalty(charge: CriminalCharge): boolean {
+  return !!getVerifiedCitation(charge) && (
+    (charge.jurisdiction === 'CA' && !!getCaliforniaCanonicalRecord(charge.id)) ||
+    isReviewedOhioChargeId(charge.id) || reviewedPenaltyIds.has(charge.id)
+  );
+}
+
+/** Public projection only. Leave the source catalog and import hashes unchanged. */
+export function publicCharge(charge: CriminalCharge): CriminalCharge {
+  const citation = getVerifiedCitation(charge);
+  const reviewed = hasReviewedPenalty(charge);
+  // Explicit legacy exceptions. A generic prior-record template and these
+  // two federal summaries contain unsupported penalty/threshold claims.
+  const repeat = !reviewed && charge.id.endsWith('-recidivist-enhancement');
+  const description = reviewed ? charge.description
+    : repeat ? 'This entry concerns a possible sentence enhancement based on prior convictions. Which convictions qualify depends on the applicable law.'
+    : charge.id === 'federal-firearm-in-felony-enhancement' ? 'This entry concerns a firearm allegation linked to an underlying offense. The charging document identifies the alleged conduct and underlying offense.'
+    : charge.id === 'federal-rico' ? 'This entry concerns an alleged pattern of racketeering activity involving an enterprise. The charging document identifies the alleged acts.'
+    : charge.description;
+  // Catalog text can contain offense elements, durations and exception periods.
+  // Do not run the provider narrative classifier over authored fields.
+  const title = (charge.jurisdiction === 'NY' && NEW_YORK_CANONICAL_TITLES[charge.id]) ||
+    (charge.jurisdiction === 'TX' && TEXAS_CANONICAL_TITLES[charge.id]) || charge.name;
+  return {
+    ...charge, name: title, description,
+    // The raw number can disagree with the verified overlay. Never send
+    // both as if they were independent citations for the same selection.
+    code: citation && citation.split(/[\s,;§]+/).some(part =>
+      part === charge.code || part.startsWith(charge.code + '(')
+    ) ? charge.code : '',
+    ...(!citation && { statuteCitations: undefined, sourceUrls: undefined }),
+    specificRights: !reviewed && charge.id==='wa-dui' ? charge.specificRights.map(right=>
+      right==='Right to DOL hearing within 7 days' ? 'The DOL notice may give a short deadline to request a hearing.' : right) : charge.specificRights,
+    commonDefenses: !reviewed && charge.id==='federal-illegal-reentry-1326' ? charge.commonDefenses.map(item=>
+      item.startsWith('Statute of limitations') ? 'Whether the applicable time limit for prosecution has expired' : item) : charge.commonDefenses,
+    // Handle legacy, unreviewed administrative hearing instructions by field.
+    // Keep each agency and the opportunity to request a hearing.
+    urgentActions: reviewed ? charge.urgentActions : [...new Set(charge.urgentActions.map(action => {
+      if (repeat && /^(Contact a criminal defense attorney|Retain a federal criminal defense attorney)/i.test(action))
+        return 'A defense lawyer can check which prior convictions count and how they affect the possible sentence.';
+      if (!/hearing/i.test(action) || !/\b\d{1,4}[ -]*(?:days?|hours?|weeks?)\b/i.test(action)) return action;
+      const agency = action.match(/\b(?:DMV|MVD|MVA|DPS|BMV|ALS|DOL|DOT|ALR|ADLRO)\b/i)?.[0];
+      const kind = agency ?? (/license|administrative/i.test(action) ? 'administrative' : '');
+      return 'The deadline to request a ' + (kind ? kind + ' ' : '') +
+        'hearing can be short. The notice or issuing agency may give the deadline.';
+    }))],
+    ...(!reviewed && (charge.maxPenalty === arizonaAssaultPenalty.en
+      ? { maxPenaltyEs: arizonaAssaultPenalty.es, maxPenaltyZh: arizonaAssaultPenalty.zh }
+      : { maxPenalty: '', maxPenaltyEs: undefined, maxPenaltyZh: undefined })),
+  };
+}
+
 // Source-first California additions preserve the separate legacy inventory.
 criminalCharges.push(...getCaliforniaAdditionCharges());
 
@@ -94643,7 +94708,7 @@ export function normalizeChargeId(id: string): string {
 }
 
 export function isChargeIdRequiringReselection(id: string): boolean {
-  return TEXAS_BASELINE_HOLD_IDS.has(id) || NY_CHARGE_IDS_REQUIRING_RESELECTION.has(id) ||
+  return retiredArizonaAssault.has(id) || TEXAS_BASELINE_HOLD_IDS.has(id) || NY_CHARGE_IDS_REQUIRING_RESELECTION.has(id) ||
     OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(id) ||
     getCaliforniaLegacyDisposition(id)?.disposition === 'reselection-required';
 }
@@ -94954,7 +95019,7 @@ function withAuthorityDisplayName(charge: CriminalCharge): CriminalCharge {
 export function getChargeById(id: string): CriminalCharge | undefined {
   const normalizedId = normalizeChargeId(id);
   if (
-    TEXAS_BASELINE_HOLD_IDS.has(normalizedId) || normalizedId === texasHeldHinderingId || normalizedId === texasHeldDisorderlyId || normalizedId === texasHeldThreatId || normalizedId === texasHeldOfficerId || texasHeldFraudIds.has(normalizedId) || normalizedId === texasHeldRoadId || texasHeldDeliveryIds.has(normalizedId) || normalizedId === texasHeldCarryId || normalizedId === texasHeldTheftId ||
+    retiredArizonaAssault.has(normalizedId) || TEXAS_BASELINE_HOLD_IDS.has(normalizedId) || normalizedId === texasHeldHinderingId || normalizedId === texasHeldDisorderlyId || normalizedId === texasHeldThreatId || normalizedId === texasHeldOfficerId || texasHeldFraudIds.has(normalizedId) || normalizedId === texasHeldRoadId || texasHeldDeliveryIds.has(normalizedId) || normalizedId === texasHeldCarryId || normalizedId === texasHeldTheftId ||
     NY_CHARGE_IDS_REQUIRING_RESELECTION.has(normalizedId) ||
     OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(normalizedId)
   ) return undefined;
@@ -95000,7 +95065,7 @@ export function classifyChargesForGuidance(
   return chargeIds
     .map((id) => {
       const charge = getChargeById(id);
-      if (!charge || (charge.jurisdiction === "OH" && !isReviewedOhioChargeId(id))) return null;
+      if (!charge || !canOfferCharge(charge) || (charge.jurisdiction === "OH" && !isReviewedOhioChargeId(id))) return null;
 
       const verifiedCitation = getVerifiedCitation(charge);
       return {
@@ -95011,7 +95076,7 @@ export function classifyChargesForGuidance(
         ...(verifiedCitation ? { code: verifiedCitation } : {}),
         verifiedCitation,
         title: charge.name,
-        maxPenalty: charge.maxPenalty,
+        maxPenalty: hasReviewedPenalty(charge) ? charge.maxPenalty : '',
       };
     })
     .filter((classification): classification is GuidanceChargeClassification => classification !== null);
@@ -95021,7 +95086,7 @@ export function getChargesByJurisdiction(jurisdiction: string): CriminalCharge[]
   const normalizedJurisdiction = jurisdiction.toUpperCase().trim();
   const charges = criminalCharges.filter(charge =>
     charge.jurisdiction === normalizedJurisdiction &&
-    !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
+    !retiredArizonaAssault.has(charge.id) && !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
     charge.id !== "tx-check-fraud" &&
     !(normalizedJurisdiction === 'NY' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id)) &&
     !(normalizedJurisdiction === 'OH' && OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(charge.id)),
@@ -95045,7 +95110,7 @@ export function getSelectableCharges(): CriminalCharge[] {
   return [
     ...criminalCharges.filter((charge) =>
       charge.jurisdiction !== 'CA' &&
-      !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
+      !retiredArizonaAssault.has(charge.id) && !TEXAS_BASELINE_HOLD_IDS.has(charge.id) &&
     charge.id !== "tx-check-fraud" &&
       !(charge.jurisdiction === 'NY' && NY_CHARGE_IDS_REQUIRING_RESELECTION.has(charge.id)) &&
       !(charge.jurisdiction === 'OH' && OHIO_CHAPTER_2903_LEGACY_IDS_REQUIRING_RESELECTION.has(charge.id)),

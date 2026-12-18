@@ -473,7 +473,9 @@ for (const language of LOCALIZED_ERRORS) {
         await openQAFlow(page);
         await selectJurisdiction(page);
         await selectCharge(page);
+        const submission = page.waitForRequest('**/api/legal-guidance/stream');
         await completeStatus(page);
+        expect((await submission).postDataJSON().language).toBe(language.code);
 
         await expect(page.getByTestId("button-close-dashboard")).toBeVisible({
           timeout: 30_000,

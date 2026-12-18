@@ -1,3 +1,6 @@
+import { guidanceChargeLabel, guidanceGradeText, resolveGuidanceCharge } from './guidance-charge-resolution';
+import { needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
+import { retiredArizonaAssault, needsArizonaReselection, arizonaReselectionNotice } from './arizona-assault';
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice, requiresNewYorkReselection } from './new-york-placeholder-hold';
 import { hasHeldTexasBaseline, texasBaselineNotice } from './texas-baseline-hold';
 import { ohioChargesAreCurrent, ohioReselectionNotice, requiresOhioChargeConfirmation } from './ohio-guidance-output';
@@ -74,12 +77,16 @@ const casePlanLabels = (language: string) => {
 // Keep the hold even if the rendered names omit an older selection.
 export function normalizeChatPlan(raw: unknown, overrides: Partial<GuidanceViewModel['caseData']>, ids?: string[]) {
   const plan = normalizeGuidance(raw, overrides);
+  if (ids && needsDegreeReselection({ ...plan, caseData: { ...plan.caseData, charges: ids.join(', ') } })) plan.degreeReselectionRequired = true;
+  if (ids?.some(id => retiredArizonaAssault.has(id))) plan.arizonaReselectionRequired = true;
   if (requiresNewYorkReselection(plan, {charges: ids})) plan.newYorkReselectionRequired = true;
   return plan;
 }
 
 export function guidanceHoldNotice(plan: GuidanceViewModel, language: string, ohioIds?: ReadonlySet<string>) {
+  if (needsArizonaReselection(plan)) return arizonaReselectionNotice(language);
   if (hasHeldNewYorkPlaceholder(plan)) return newYorkPlaceholderNotice(language);
+  if (needsDegreeReselection(plan)) return degreeNotice(language);
   if (hasHeldTexasBaseline(plan)) return texasBaselineNotice(language);
   if (requiresOhioChargeConfirmation(plan) && (!ohioIds || !ohioChargesAreCurrent(plan, ohioIds))) {
     return ohioReselectionNotice(language);
@@ -107,7 +114,10 @@ export function buildGuidanceChatSummary(raw: unknown, language = 'en', ohioIds?
     criticalAlerts: guidance.criticalAlerts.length ? `**Urgent Takeaways**\n${bullet(guidance.criticalAlerts)}` : '',
     overview: guidance.overview ? `**Overview**\n${guidance.overview}` : '',
     charges: guidance.chargeClassifications.length
-      ? `**Your Charges**\n${bullet(guidance.chargeClassifications.map(item => `${item.name}: ${item.classification}`))}`
+      ? `**Your Charges**\n${bullet(guidance.chargeClassifications.map(item => {
+        const label = guidanceChargeLabel(item, resolveGuidanceCharge(item, guidance.caseData.jurisdiction));
+        return [label.name, guidanceGradeText(label.grades, language)].filter(Boolean).join(' · ');
+      }))}`
       : '',
     immediateActions: practicalPlan.length || legalInformationActions.length ? [
       practicalPlan.length

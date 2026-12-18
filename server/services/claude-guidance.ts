@@ -1,3 +1,8 @@
+import { hasProceduralClock, hasSentencingClaim, hasUnsupportedGrade, soleGuidanceGrade } from '@shared/guidance-claims';
+import { canOfferCharge, hasUnsupportedDegree } from '@shared/guidance-fact-policy';
+import { citationReminder } from './guidance-citation-reminder';
+import { arizonaCustody, arizonaDefenseDirectory, arizonaSchedule, laterArizonaStage } from './arizona-guidance';
+import { withoutHousingProgram } from '@shared/guidance-references';
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { isUnknownStage } from "../../shared/guidance-answers";
 // Claude AI-Powered Legal Guidance Service
@@ -14,7 +19,7 @@ import { buildCollateralConsequenceContextBlock } from '../../shared/collateral-
 import { CLAUDE_MODEL_SONNET as CLAUDE_MODEL } from '../config/ai-model';
 import { scanGuidanceForDangerContent, stripDangerousItems } from './guidance-safety';
 import { getLocusContext, LOCUS_ATTRIBUTION } from './locus-lookup';
-import { getChargeById, getChargesByJurisdiction, normalizeChargeId, getVerifiedCitation, NY_THIRD_DEGREE_POSSESSION_ID } from '@shared/criminal-charges';
+import { classifyChargesForGuidance, hasReviewedPenalty, getChargeById, getChargesByJurisdiction, normalizeChargeId, getVerifiedCitation, NY_THIRD_DEGREE_POSSESSION_ID } from '@shared/criminal-charges';
 
 // Validate Anthropic API credentials - graceful fallback if not configured
 const apiKey = process.env.ANTHROPIC_API_KEY;
@@ -167,26 +172,29 @@ function escapeRegExp(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
-function buildSelectedChargeScope(caseDetails: CaseDetails): string {
-  const charges = caseDetails.chargesUnknown ? [] : selectedChargeIds(caseDetails)
+function selectedCharges(caseDetails: CaseDetails) {
+  return caseDetails.chargesUnknown ? [] : selectedChargeIds(caseDetails)
     .map(id => getChargeById(id))
-    .filter((charge): charge is NonNullable<typeof charge> => Boolean(charge &&
+    .filter((charge): charge is NonNullable<typeof charge> => Boolean(charge && canOfferCharge(charge) &&
       normalizeJurisdictionCode(charge.jurisdiction) === normalizeJurisdictionCode(caseDetails.jurisdiction)));
+}
+
+function buildSelectedChargeScope(caseDetails: CaseDetails): string {
+  const charges = selectedCharges(caseDetails);
   // Both the human-readable scope and the structured details reach the
   // provider. A raw NY catalog code may itself be the disputed reference.
   const selected: string[] = [];
   const reviewedDetails = charges.map(charge => {
-    const citation = getVerifiedCitation(charge) ?? (charge.jurisdiction === 'NY' ? null : charge.code);
-    const label = charge.jurisdiction === 'NY' ? citation : charge.code;
-    selected.push(label ? `${charge.name} (${label})` : charge.name);
+    const citation = getVerifiedCitation(charge);
+    selected.push(citation ? `${charge.name} (${citation})` : charge.name);
     return {
       id: charge.id,
       title: charge.name,
       citation,
       categories: charge.categories?.length ? charge.categories : [charge.category],
-      displayTier: charge.category,
-      description: charge.description,
-      maxPenalty: charge.maxPenalty,
+      description: hasReviewedPenalty(charge) ? charge.description : null,
+      // Citation confidence alone does not verify a sentencing range.
+      maxPenalty: hasReviewedPenalty(charge) ? charge.maxPenalty : null,
     };
   });
 
@@ -200,9 +208,9 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
     'CATALOG CHARGE DETAILS: ' + JSON.stringify(reviewedDetails),
     ...(reviewedDetails.some(detail => detail.citation === null)
       ? ['A null citation is withheld. Do not infer or supply a statutory reference for that charge.'] : []),
-    'The categories array lists alternatives. displayTier is for catalog display/counting only, not the filed classification or a sentence prediction.',
-    'Use the reviewed description and penalty conditions. Do not assume a felony alternative, qualifying prior conviction, registration requirement or enhancement applies without supporting facts. A generic prior-convictions answer does not establish a qualifying prior.',
-    'When the filing classification or triggering facts are unknown, explain the alternatives conditionally and ask the user to confirm the charged subdivision and classification with counsel.',
+    'The categories array lists possible grades, not the filed classification or a sentence prediction. The application displays these separately. Do not assign a grade in generated text or infer a filed charge.',
+    'A selection is a possible allegation, not proof of the facts in its description. Never infer an element, victim, injury, weapon or location. A null penalty means no range was supplied. Never supply missing facts from memory. Do not assume a felony alternative, qualifying prior conviction, registration requirement or enhancement applies without supporting facts. A generic prior-convictions answer does not establish a qualifying prior.',
+    'When the filing classification or triggering facts are unknown, explain what the charging document could clarify without naming a grade.',
 
     `School-zone or location-based drug allegation status: ${schoolStatus}.`,
     'Discuss only the selected charges and facts that are independently relevant to them.',
@@ -214,14 +222,66 @@ function buildSelectedChargeScope(caseDetails: CaseDetails): string {
   ].join('\n');
 }
 
+// Only reorder a complete selected offense title. A degree belonging to
+// another offense (including an aggravated variant) is not interchangeable.
+function degreeAliases(title: string): string[] {
+  const normalized = title.toLowerCase().replace(/[:-]/g, ' ').replace(/\s+/g,' ').trim();
+  const match = normalized.match(/^([a-z]+(?: [a-z]+){0,7}?) (?:in the )?(\w+) degree$/);
+  const reversed = normalized.match(/^(\w+) degree ([a-z]+(?: [a-z]+){0,7})$/);
+  const noun = match?.[1] ?? reversed?.[2];
+  const number = match?.[2] ?? reversed?.[1];
+  if (!noun || !number) return [];
+  const index = ['first','second','third','fourth','fifth'].indexOf(number);
+  if (index < 0) return [];
+  const short = ['1st','2nd','3rd','4th','5th'][index];
+  const aliases = [number, short].flatMap(n=>[n + '-degree ' + noun, n + ' degree ' + noun,
+    noun + ' in the ' + n + ' degree', noun + ' ' + n + ' degree']);
+  const translations: Record<string,[string[],string[]]> = {
+    assault:[['agresión','asalto'],['袭击','攻击','伤害']],
+    murder:[['asesinato','homicidio'],['谋杀','杀人']],
+    robbery:[['robo'],['抢劫']],
+    burglary:[['allanamiento de morada','robo con allanamiento'],['入室盗窃','入室行窃']],
+    theft:[['hurto'],['盗窃']],
+  };
+  if (!translations[noun]) return aliases;
+  const [es,zh]=translations[noun];
+  for(const term of es) for(const link of [' en ', ' de ', ' '])
+    aliases.push(term+link+['primer','segundo','tercer','cuarto','quinto'][index]+' grado');
+  for(const term of zh) aliases.push('一二三四五'[index]+'级'+term);
+  return aliases;
+}
+
 /**
  * Last-mile guard for AI output. The prompt is the primary scope control, but
  * generated text is also filtered before it reaches dashboard, print, or PDF
  * normalization.
  */
 export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetails): any {
-  const ids = selectedChargeIds(caseDetails);
-  if (ids.length === 0) return data;
+  const ids = caseDetails.chargesUnknown ? [] : selectedChargeIds(caseDetails);
+  const az = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az';
+  const selected = selectedCharges(caseDetails);
+  // The structured card already carries the confirmed title. Strip unselected
+  // degree and class assertions, including in states with a reviewed catalog.
+  const titles = selected.flatMap(c => [c.name, c.id, c.nameEs, c.nameZh, ...degreeAliases(c.name)])
+    .filter((label): label is string => !!label)
+    .sort((a,b)=>b.length-a.length)
+    .map(label => new RegExp(escapeRegExp(label), 'gi'));
+  const confirmedGrade = soleGuidanceGrade(selected);
+  const unknownGrade = (text: string) => {
+    const remainder = titles.reduce((value, title) => value.replace(title, ''), text);
+    return hasUnsupportedGrade(remainder, confirmedGrade) || hasUnsupportedDegree('', remainder) ||
+      /\bclass [a-z0-9](?:-[iv]+)? (?:felony|misdemeanor)\b|delito (?:grave|menor) de clase [a-z0-9]|[一二三四五六七八九0-9A-Z]级(?:重罪|轻罪)/i.test(remainder);
+  };
+  const citations = selected.map(getVerifiedCitation).filter((value): value is string => !!value);
+  // Match complete numeric references. A prefix such as § 123 is not § 123.4.
+  const references = new Set(citations.flatMap(citation =>
+    (citation.match(/[0-9][\w.-]*(?:\(\w+\))*/g) ?? []).flatMap(token => {
+      const parts = token.split('(');
+      return parts.map((_,i) => parts.slice(0,i+1).join('('));
+    })));
+  const unsupportedSection = (text: string) => Array.from(
+    withoutHousingProgram(text).matchAll(/(?:§+|\bsection|\bsección)\s*([0-9][\w.-]*(?:\(\w+\))*)/gi)
+  ).some(match => !references.has(match[1].replace(/\.$/, '')));
 
   const allowsDistribution = ids.some(id => /distribution/.test(id));
   const allowsIntentToSell = ids.some(id =>
@@ -240,7 +300,29 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
       new RegExp(`(?:§|section)?\\s*${escapeRegExp(charge.code)}\\b`, 'i'),
     ]);
   const schoolZonePattern = /\bschool[-\s]?(?:zone|grounds?)\b|\bnear\s+(?:a\s+)?school\b|\bproximity\s+to\s+(?:a\s+)?school\b/i;
+  // Neither intake path establishes that a recording or police encounter exists.
+  const recording = /\bbody[ -]?(?:worn[ -]?)?(?:cam(?:era)?s?|footage)\b|cámaras? (?:corporales?|de uniforme|corporal)|执法记录仪|随身摄像/i;
+  const recordingClaim = (sentence: string) => recording.test(sentence) && !/[?？]\s*$/u.test(sentence);
   const blocked: RegExp[] = [];
+  const weapon = selected.some(row => /\b(?:firearms?|guns?|weapons?)\b/i.test(row.id+' '+row.name));
+  const voting = /\b(?:vote|votes|voting|voters?|votar|voto|votación)\b|投票权|选举权/iu;
+  const firearms = /\b(?:guns?|firearms?|armas de fuego)\b|枪支|持枪/iu;
+  if (az) {
+    // Intake cannot establish an automatic rights loss. Preserve conditional
+    // information and questions for an actual weapons selection.
+    blocked.push(/\b(?:cannot|can't|ineligible to|no longer (?:can|eligible to)) vote\b|\b(?:lose|lost) (?:your |the )?(?:right to vote|voting rights)\b|no (?:puede|podrá) votar|丧失投票权/iu);
+    blocked.push(/(?:permanent|automatic|lifetime|automatically|will lose).{0,48}(?:gun|firearm)|(?:gun|firearm).{0,48}(?:for life|permanently|automatically)|prohibición permanente de armas|终身禁止持枪/iu);
+    // No validated county is collected. Suppress local referrals and add a
+    // statewide directory after filtering on both SDK paths.
+    blocked.push(/\bMaricopa\b|马里科帕|馬里科帕/i);
+    if (ids.some(id => /^az-(?:aggravated-assault|assault-)/.test(id))) {
+      blocked.push(/(?:first|second|third|[123](?:st|nd|rd))[ -]degree (?:aggravated )?assault|assault (?:in the )?(?:first|second|third) degree|(?:agresión|asalto) (?:en |de )?(?:primer|segundo|tercer) grado|[一二三]级(?:袭击|攻击|伤害)/i,
+        /\bclass [1-6] felony|delito grave de clase [1-6]|[一二三四五六1-6]级重罪/i);
+    }
+    blocked.push(/(?:\b(?:\d{1,12}|twenty|veinte)[ -]*(?:years?|months?|años?|meses)\b|(?:\d{1,12}|二十)年).{0,50}(?:prison|incarcerat|imprison|jail|prisión|cárcel|监禁|徒刑)|(?:maxim(?:um|o)|máximo|faces?|carr(?:ies|y)|up to|prison|sentence|prisión|最高|面临).{0,60}(?:\d+|twenty|veinte|二十)[ -]*(?:years?|months?|años?|meses|年)/i,
+      /(?:SNAP|food stamps|cupones de alimentos|食品券).{0,140}(?:ban|ineligib|disqualif|restrict|prohibit|supervision|probation|parole|supervisión|缓刑|假释|资格)|(?:probation|supervision|parole|supervisión|缓刑|假释).{0,140}(?:SNAP|food stamps|食品券)/i,
+      /(?:arraignment|lectura de cargos|提审).{0,60}24\s*(?:hours?|horas?|小时)|24\s*(?:hours?|horas?|小时).{0,60}(?:arraignment|lectura de cargos|提审)/i);
+  }
 
   // NY drug guidance needs a tighter boundary than broad offense keywords:
   // otherwise an AI response can still introduce an unselected degree, statute,
@@ -289,13 +371,18 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
     selectedSchoolChargePatterns.some(pattern => pattern.test(sentence));
 
   const scopeText = (value: string): string => value
-    .split(/(?<=[.!?])\s+/)
+    .split(/(?<=[.!?])\s+|(?<=[。！？])/)
+    .filter(sentence => !recordingClaim(sentence))
+    .filter(sentence => !hasSentencingClaim(sentence.replace(/[*_]/g, '')))
+    .filter(sentence => !hasProceduralClock(sentence.replace(/[*_]/g, '')) &&
+      !unknownGrade(sentence) && !unsupportedSection(sentence))
     .filter(sentence => !blocked.some(pattern =>
       pattern === schoolZonePattern && selectedSchoolChargeMentioned(sentence)
         ? false
         : pattern.test(sentence)
     ))
     .join(' ')
+    .replace(/([。！？]) +/gu, '$1')
     .trim();
 
   const visit = (value: any): any => {
@@ -307,10 +394,125 @@ export function scopeGuidanceToSelectedCharges(data: any, caseDetails: CaseDetai
     return value;
   };
 
-  return visit(data);
+  const scoped = visit(data);
+  // Discard a whole unsupported recording alert, including any detached
+  // deadline or instructions left after the first sentence is removed.
+  if (Array.isArray(data?.criticalAlerts)) {
+    scoped.criticalAlerts = data.criticalAlerts
+      .map(coerceToString)
+      .filter((value: string) => !value.split(/(?<=[.!?])\s+|(?<=[。！？])/).some(recordingClaim))
+      .map(scopeText).filter(Boolean);
+  }
+  if (az && Array.isArray(data?.collateralConsequences)) {
+    scoped.collateralConsequences = data.collateralConsequences
+      .filter((row: any) => {
+        const category = typeof row?.category === 'string' ? row.category : '';
+        return !voting.test(category) && (weapon || !firearms.test(category));
+      })
+      .map(visit);
+  }
+  // Reject the whole referral when a field identifies an unsupported county.
+  // Otherwise its phone number or URL can survive removal of the office name.
+  if (az && Array.isArray(data?.resources)) {
+    scoped.resources = data.resources
+      .filter((item: unknown) => !/maricopa|马里科帕|馬里科帕/i.test(JSON.stringify(item)))
+      .map(visit);
+  }
+  if (scoped) {
+    // The questionnaire supplies no date from which a relative countdown
+    // could be computed. Preserve the event and the question to confirm.
+    const checkNotice = caseDetails.language === 'es' ? 'Consulte el aviso o la orden del tribunal.'
+      : caseDetails.language === 'zh' ? '时间以法院通知或命令为准。' : 'See the court notice or order for timing.';
+    for (const key of ['timeline', 'deadlines']) {
+      if (!Array.isArray(scoped[key])) continue;
+      for (const row of scoped[key]) {
+        if (!row || typeof row !== 'object') continue;
+        delete row.daysFromNow;
+        if (!row.timeframe || hasProceduralClock(row.timeframe, true)) row.timeframe = checkNotice;
+      }
+    }
+    if (data.overview && !scoped.overview) {
+      scoped.overview = caseDetails.language === 'es' ? 'Los documentos del tribunal pueden aclarar el cargo y las condiciones que aplican.'
+        : caseDetails.language === 'zh' ? '法院文件可帮助确认具体指控和适用条件。'
+        : 'The court papers can clarify the exact allegation and which conditions apply.';
+    }
+    // Remove fragments of a rejected assertion (e.g. county-specific contact
+    // details left behind after removing an unsupported local provider).
+    for (const [field, required] of Object.entries({
+      resources: ['type', 'description'], uncertainties: ['note'],
+      immediateActions: ['action'], timeline: ['stage'], deadlines: ['event', 'timeframe'],
+      mockQA: ['question', 'suggestedResponse', 'explanation'],
+    })) {
+      if (Array.isArray(scoped[field])) {
+        scoped[field] = scoped[field].filter((item: any) => required.every(key => item?.[key]));
+      }
+    }
+    if (Array.isArray(scoped.collateralConsequences)) {
+      scoped.collateralConsequences = scoped.collateralConsequences.filter((item: any) => item?.consequence && item.timing && item.actionNote);
+    }
+  }
+  return scoped;
 }
 
-function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: ValidationResult): void {
+function isEarlierArizonaDeadline(deadline: ClaudeGuidance['deadlines'][number]) {
+  const text = [deadline.event, deadline.timeframe, deadline.description].join(" ")
+    .replace(/[-\u2010-\u2015]/g, ' ');
+  if (/pre\s*trial services|servicios previos al juicio|审前服务|probation|restitution|revocation|revoke|restitución|libertad condicional|缓刑|赔偿/i.test(text)) return false;
+  if (/arraign|initial appearance|preliminary hearing|disclosure|discovery|pre\s*trial|grand jury|indictment|\bpleas?\b|before trial|lectura de cargos|comparecencia inicial|audiencia preliminar|divulgación|intercambio de pruebas|antes del juicio|previ[ao] al juicio|gran jurado|acusación formal|declaración de culpabilidad|提审|首次出庭|预审|证据披露|审前|大陪审团|起诉书|认罪/i.test(text)) return true;
+  const motion = /\bmotions?\b|moci[oó]n(?:es)?|动议/i;
+  const laterMotion = /post\s*trial|new trial|sentenc|appeal|reconsider|nuevo juicio|apelación|重新审判|重审|量刑|上诉/i;
+  return motion.test(text) && !laterMotion.test(text);
+}
+
+// Only grade provider rows that survive into the plan. Rows inserted by the
+// server have different identities, even when their event names are identical.
+function assemblePlan(data: ClaudeGuidance, answers: CaseDetails) {
+  const provider = {...data};
+  applySourceFacts(data, answers);
+  const kept = <T>(before: T[], after: T[]) => {
+    const live = new Set(after);
+    return before.filter(row => live.has(row));
+  };
+  return {
+    ...provider,
+    deadlines: kept(provider.deadlines, data.deadlines),
+    timeline: kept(provider.timeline, data.timeline),
+    resources: kept(provider.resources, data.resources),
+    uncertainties: provider.uncertainties?.filter(u=>data.uncertainties?.some(r=>r.note===u.note)),
+  };
+}
+
+// Apply the same source boundary before local validation on both SDK paths.
+function applySourceFacts(data: ClaudeGuidance, answers: CaseDetails) {
+  data.chargeClassifications = classifyChargesForGuidance(selectedCharges(answers).map(c => c.id));
+  const reminder = citationReminder(answers.language);
+  const citationAreas = ['en','es','zh'].map(lang => citationReminder(lang).area.toLowerCase());
+  const other = answers.language?.startsWith('zh') ? '其他' : answers.language?.startsWith('es') ? 'Otros' : 'Other';
+  const notes = (Array.isArray(data.uncertainties) ? data.uncertainties : [])
+    .filter(u => typeof u?.note === 'string' && u.note.trim() && u.note !== reminder.note)
+    .map(u => ({...u, area: typeof u.area === 'string' && u.area.trim() ? u.area : other}))
+    .filter(u => !citationAreas.includes(u.area.trim().toLowerCase()));
+  data.uncertainties = [...notes, reminder];
+  if (normalizeJurisdictionCode(answers.jurisdiction) === 'az') {
+    const directory = arizonaDefenseDirectory(answers.language);
+    data.resources = [...(answers.hasAttorney === true ? [] : [directory]), ...data.resources.filter(r => r.website !== directory.website)];
+  }
+  const later = laterArizonaStage(answers);
+  if (later) {
+    data.timeline = [later];
+    // Do not treat a generated pretrial milestone as upcoming after trial
+    // has begun. Retain independent obligations and post-trial motions.
+    data.deadlines = data.deadlines.filter(d => !isEarlierArizonaDeadline(d));
+    return;
+  }
+  const schedule = arizonaSchedule(answers);
+  if (!schedule) return;
+  const courtEvent = /arraign|initial appearance|preliminary hearing|indictment|grand jury|lectura de cargos|comparecencia inicial|audiencia preliminar|gran jurado|提审|首次出庭|预审|大陪审团/i;
+  data.timeline = schedule.timeline;
+  data.deadlines = [...schedule.deadlines, ...data.deadlines.filter(d => !courtEvent.test(d.event))];
+}
+
+function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: ValidationResult, enrich = false): void {
   const nextValidation = {
     confidenceScore: validationResult.confidenceScore,
     isValid: validationResult.isValid,
@@ -329,7 +531,19 @@ function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: Valid
   // Keep the original object identity so a completed background enrichment is
   // visible to the ephemeral stored case.
   if (guidance.validation) {
-    Object.assign(guidance.validation, nextValidation);
+    const core = guidance.validation;
+    if (enrich && Array.isArray(core.issues)) {
+      // Optional lookups see an assembled plan. They cannot re-score or erase
+      // core findings from the original provider response.
+      const issues = [...core.issues];
+      for (const issue of nextValidation.issues) {
+        if (!issues.some(item => item.type === issue.type && item.severity === issue.severity && item.message === issue.message))
+          issues.push(issue);
+      }
+      core.issues = issues;
+      core.sourceEnrichment = nextValidation.sourceEnrichment;
+      core.isValid = core.isValid && nextValidation.isValid;
+    } else Object.assign(core, nextValidation);
   } else {
     guidance.validation = nextValidation;
   }
@@ -337,7 +551,7 @@ function setGuidanceValidation(guidance: ClaudeGuidance, validationResult: Valid
 
 function startOptionalSourceEnrichment(
   guidance: ClaudeGuidance,
-  context: { jurisdiction: string; charges: string | string[]; caseStage?: string },
+  context: import('./legal-accuracy-validator').CaseContext,
   phaseStart: number,
   onUpdated?: () => Promise<void> | void,
   sessionId?: string,
@@ -351,10 +565,11 @@ function startOptionalSourceEnrichment(
   // Synthetic release checks must not contact live enrichment providers.
   void validateLegalGuidance(guidance, context, {
     includeExternalSources: process.env.RELEASE_CHECK !== "true",
+    providerNarrative: null, // assembled plan, already checked at generation
   })
     .then(async (validationResult) => {
       if (!current()) return;
-      setGuidanceValidation(guidance, validationResult);
+      setGuidanceValidation(guidance, validationResult, true);
       await onUpdated?.();
       opsLog('guidance', `Optional source enrichment completed in ${Date.now() - phaseStart}ms`);
     })
@@ -394,10 +609,10 @@ function buildSystemPrompt(language?: string): string {
     : 'in simple language (6th-8th grade reading level)';
 
   const overviewNote = isSpanish
-    ? 'A 3-5 sentence summary in simple Spanish'
+    ? 'A 2-3 sentence summary in simple Spanish'
     : isChinese
-    ? '3-5句话的简明中文摘要'
-    : 'A 3-5 sentence summary in plain English';
+    ? '2-3句话的简明中文摘要'
+    : 'A 2-3 sentence summary in plain English';
 
   return `You are an expert legal guidance assistant for OpenDefender, a platform helping people without legal representation understand their rights and next steps. Your role is to provide clear, actionable legal guidance ${readingLevelNote}.
 
@@ -408,7 +623,7 @@ CRITICAL REQUIREMENTS:
 2. Be empathetic but direct - people are scared and need clear guidance
 3. Always emphasize the importance of getting a lawyer
 4. Never provide specific legal advice or tell people what to do - only explain options and rights
-5. Include specific deadlines and timeframes based on jurisdiction
+5. Use only supplied timing rules with the triggering event and exceptions. Never calculate dates or assume an appearance occurred.
 6. Prioritize immediate safety and rights protection
 7. Organize information by urgency - critical alerts first
 8. Focus on practical, actionable steps
@@ -473,7 +688,7 @@ These prohibitions apply even if the user appears to be asking for this type of 
 FACT-SPECIFIC HARD STOPS — DO NOT PROVIDE SUBSTANTIVE GUIDANCE ON THESE TOPICS:
 The following questions require an attorney to analyze the specific facts of the case. Giving generic guidance here can cause direct harm. On these topics, do not generate substantive advice in any field. Instead, redirect to an attorney before acting.
 
-1. EVIDENCE HANDLING: Do not advise what to gather, preserve, discard, or do with any evidence, documents, photos, videos, or communications. The evidenceToGather array must contain exactly ONE item with this exact text: "Evidence decisions depend entirely on your specific case facts — do not touch, move, share, or discard anything related to your case before speaking with your attorney." Do not add any other items to this array.
+1. EVIDENCE HANDLING: Do not advise what to gather, preserve, discard, or do with evidence, documents, photos, videos or communications. Include one short question for counsel about how to handle potentially relevant material, conditional on what may exist. Do not assume it exists.
 
 2. COOPERATION AND STATEMENTS TO AUTHORITIES: Do not advise whether the user should cooperate with, make statements to, or answer questions from police, investigators, or prosecutors about the facts of their case. You may state that the person has the right to remain silent and to have an attorney present before any questioning. That is all.
 
@@ -499,24 +714,9 @@ How to respond when a user raises one of these claims:
 - Then return immediately to accurate, actionable guidance.
 - Be respectful: people who raise these claims are often desperate and have received bad information. Correct directly, without condescension, and redirect to what actually helps.
 
-EVIDENCE URGENCY — ATTORNEY-ACTION NOTICE (distinct from the hard stops above):
-For early-stage cases only (arrest within the last ~72 hours, pre-arraignment, or first court appearance not yet occurred), scan the case description for facts that suggest specific types of time-sensitive evidence may exist. If found, add ONE item to criticalAlerts using the structure below. This is an attorney-action notice, not a user-action instruction — the user takes no direct action.
-
-Use this exact structure, filling in the specific evidence type based on the facts:
-"[Specific evidence type] may be relevant to your case. This type of evidence is often deleted within 24–72 hours. An attorney can send a formal letter to preserve it on your behalf — you should not contact businesses, witnesses, or others directly. This is one reason why reaching a lawyer today, not next week, matters."
-
-Evidence types and the case facts that trigger them:
-- "Surveillance footage from [specific location, e.g. the bar, the store, the parking lot]": any named business, bar, restaurant, store, parking lot, building lobby, or street intersection appears in the case description
-- "Dashcam or traffic camera footage": incident occurred on a road, involved a vehicle, or was a traffic stop
-- "Police body camera footage": police were present at the scene during or immediately after the incident
-- "Digital communications (texts, messages, or social media posts)": case involves communications between parties, especially in domestic violence, harassment, or threat charges
-- "Witness accounts": specific witnesses or bystanders are mentioned in the case description
-
-Rules:
-- Only add this alert if the case stage is early and the case description clearly supports it. Do not invent evidence types not suggested by the facts.
-- Do NOT say what the evidence will prove or what it is likely to show.
-- Do NOT tell the user to act themselves. The only user action is to reach a lawyer today.
-- This alert counts toward the criticalAlerts maximum.
+EVIDENCE QUESTIONS
+The questionnaire does not establish the incident setting, the presence of police or witnesses, recordings, or a retention deadline. Do not generate a recording or preservation alert from the charge, custody answer or stage. Frame evidence topics as questions for counsel. If represented, address questions to the existing lawyer.
+Use the overview for context, the timeline for events and the lawyer questions for unresolved facts. Give each issue one full explanation. Do not repeat a release condition, probation concern or charging uncertainty in every section.
 
 CASE COMPLEXITY ESCALATION:
 Certain case characteristics make the stakes significantly higher and reduce the ability of general orientation to be helpful. When any of the following are present, you MUST include a prominent escalation alert in criticalAlerts using the exact format below:
@@ -536,19 +736,24 @@ Rules:
 - This escalation does not replace other guidance — it supplements it.
 - The escalation alert counts toward the criticalAlerts maximum.
 
+ONE HOME FOR EACH POINT:
+The reader already shows counsel access, court notice lookup, and practical organization. Do not repeat them. Keep case-specific exceptions, concrete questions, court preparation, selected concerns and distinct legal triggers.
+Provide a single account of each issue, even across paraphrases. Put urgent risks in criticalAlerts, other immediate issues in immediateActions, process in timeline, specific unconfirmed timing in deadlines, conditional effects in collateralConsequences. Do not repeat a deadline in the timeline. Use avoidActions for specific questions before acting, courtPreparation for in-court logistics, and uncertainties only for unresolved issues that add information. Leave warnings and nextSteps empty unless they add a distinct warning or later event not covered anywhere else.
+The application supplies charge details. Do not provide numerical sentences, fines or penalty ranges. Do not supply missing penalties, grades, statutory references or deadlines from memory. Describe events conditionally, without numerical procedural timeframes or countdowns. Use the hearing notice or order for timing. Cite only the supplied authority. Address each charge without assuming a specific subdivision. No county, incident setting, violation, filed charge, supervision term or hearing date is known unless explicitly supplied. A risk is not an automatic outcome.
+
 RESPONSE STRUCTURE:
 Return a JSON object with these exact fields:
-- overview: ${overviewNote} following this pattern: (1) Current situation, (2) 2-3 important things to do to ensure the case proceeds smoothly, (3) Key issue(s) that will determine the outcome
+- overview: ${overviewNote} explaining how the known circumstances interact and what remains uncertain. Do not recite selections, predict outcomes, or repeat the plan.
 - criticalAlerts: Array of urgent warnings — MAXIMUM 2 ITEMS. Only include a criticalAlert when inaction in the next 24-48 hours has a concrete legal consequence (e.g., a missed deadline triggers a bench warrant, a bail condition violation causes re-arrest, a time-limited right is about to expire). General reminders such as "get a lawyer," "don't discuss your case," or "attend court" belong in warnings or avoidActions — NOT here. If nothing in the case rises to that standard, return an empty array [].
 - immediateActions: Array of {action: string, urgency: 'urgent'|'high'|'medium'|'low'} — describe what is typically important at this case stage and why, NOT as personal directives. Frame as what courts and attorneys generally focus on. Each action string MUST begin with a bold topic label followed by a colon, then the substantive guidance. Format: "**Legal Representation**: Having counsel before arraignment matters because..." Use short, specific topic labels (e.g., "**Bail Conditions**", "**Evidence Preservation**", "**Arraignment Date**"). Each item informs the person about what matters; it does not instruct them what to do.
 - nextSteps: Array of next steps after immediate actions. Each item string MUST begin with a bold topic label followed by a colon, then the substantive guidance. Format: "**Contact Public Defender**: If you cannot afford an attorney, contact the public defender's office as soon as possible." Use short, specific topic labels (e.g., "**Attorney Meeting**", "**Court Date**", "**Record Request**"). IMPORTANT DEDUPLICATION RULES: (1) Do NOT repeat anything from criticalAlerts or immediateActions — nextSteps covers what happens AFTER the immediate window. (2) Do NOT include record relief, expungement, or record clearing topics for early case stages (arrest, arraignment, preliminary hearing) — those are premature and not actionable. (3) Do NOT include employment, immigration, housing, custody, or other collateral consequence topics — those are displayed separately in the Collateral Consequences section and repeating them here creates clutter. Focus nextSteps on procedural actions: attorney communication, court dates, obtaining documents, understanding the charge.
-- deadlines: Array of {event, timeframe, description, priority: 'critical'|'important'|'normal', daysFromNow}
+- deadlines: Array of {event, timeframe, description, priority: 'critical'|'important'|'normal'}
 - rights: Array of charge-specific and stage-specific rights that apply to this situation. DO NOT include universal Miranda rights, the right to remain silent, the right to an attorney, or the right against self-incrimination — those are displayed separately as hardcoded content. Focus only on rights specific to this charge type or case stage.
 - resources: Array of {type, description, contact, hours?, website?}
 - warnings: Array of things to be aware of
 - evidenceToGather: Array with exactly ONE item per the FACT-SPECIFIC HARD STOPS rule above
-- courtPreparation: Array of how to prepare for court appearances
-- avoidActions: Array of charge-specific and stage-specific concerns at this stage — NOT written as prohibitions or directives. DO NOT include universal cautions (discussing the case with non-attorneys, consenting to searches, missing court dates) — those are displayed separately as hardcoded content. Focus on concerns specific to this charge type or case stage. Each item describes a concern and its legal context, not an instruction.
+- courtPreparation: Array of practical details for court (papers, time and place, accessibility, representation questions), tailored to the current circumstances
+- avoidActions: Array of concrete questions to discuss with counsel before acting, specific to the charge and stage — NOT written as prohibitions or directives. DO NOT include universal cautions (discussing the case with non-attorneys, consenting to searches, missing court dates) — those are displayed separately as hardcoded content. Focus on concerns specific to this charge type or case stage. Each item describes a concern and its legal context, not an instruction.
 - timeline: Array of {stage, description, timeframe, completed: boolean}
 - uncertainties: Array of areas where you are not fully certain. If you are unsure about a jurisdiction-specific deadline, statute, fee amount, or procedure, you MUST add an entry here instead of stating it as fact. Each entry has: {area: string, note: string}. Use an empty array [] if you are confident throughout. Do NOT repeat anything already stated in criticalAlerts as an uncertainty — only include genuinely uncertain jurisdictional or procedural facts.
   Example: {"area": "Bail eligibility in this county", "note": "This varies significantly by local court practice — confirm with your attorney or public defender."}
@@ -564,7 +769,7 @@ OUTPUT SIZE RULES — MUST FOLLOW TO AVOID TRUNCATION:
 - rights: 5 items maximum
 - resources: 3 items maximum
 - warnings: 4 items maximum
-- evidenceToGather: exactly 1 item (the standard attorney-referral message per FACT-SPECIFIC HARD STOPS)
+- evidenceToGather: exactly 1 item (a question for counsel per FACT-SPECIFIC HARD STOPS)
 - courtPreparation: 4 items maximum
 - avoidActions: 4 items maximum
 - timeline: 5 items maximum
@@ -597,39 +802,35 @@ function sanitizeInput(input: string | undefined, maxLength: number = 5000): str
 }
 
 function buildUserPrompt(caseDetails: CaseDetails, locusContext?: string | null): string {
-  // Sanitize charges array/string
-  const chargesUnknown = caseDetails.chargesUnknown || 
-    (Array.isArray(caseDetails.charges) ? caseDetails.charges.length === 0 : !caseDetails.charges);
-  const chargesText = chargesUnknown
-    ? 'Unknown — user has not been formally charged or does not yet know the charges'
-    : Array.isArray(caseDetails.charges)
-      ? caseDetails.charges.map(c => sanitizeInput(c, 200)).join(', ')
-      : sanitizeInput(caseDetails.charges, 200);
+  const charges = selectedCharges(caseDetails);
+  const chargesUnknown = !charges.length;
+  const chargesText = charges.map(charge => charge.name).join(', ') || 'Unknown';
+  const isDrugCase = charges.some(c => /drug|narcotic|controlled.?substance|marijuana|cannabis|cocaine|methamphetamine|heroin|fentanyl|opioid/i.test(c.name));
 
-  // Inject verified jurisdiction context when available (high/medium confidence states only)
-  const jurisdictionBlock = buildJurisdictionContextBlock(
-    sanitizeInput(caseDetails.jurisdiction, 100)
-  );
-  const collateralBlock = buildCollateralConsequenceContextBlock(
-    sanitizeInput(caseDetails.jurisdiction, 100)
-  );
+  // Legacy timing tables do not establish the triggering event or custody branch.
+  const jurisdictionBlock = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az'
+    ? buildJurisdictionContextBlock('AZ') : null;
+  // The generic voting block assumes a conviction. The screener does not
+  // establish one, its jurisdiction, or the disposition of any prior case.
+  const collateralBlock = charges.length ? buildCollateralConsequenceContextBlock(
+    normalizeJurisdictionCode(caseDetails.jurisdiction), false, false,
+  ) : null;
   const selectedChargeScope = buildSelectedChargeScope(caseDetails);
-
-  // Detect drug-related charges to surface treatment enrollment guidance
-  const isDrugCase = !chargesUnknown && /drug|narcotic|controlled.?substance|marijuana|cannabis|cocaine|methamphetamine|heroin|fentanyl|opioid|possession.{0,20}substance/i.test(chargesText);
 
   const stageUnknown = caseDetails.caseStageWasBlank === true || isUnknownStage(caseDetails.caseStage);
   const caseStageDisplay = stageUnknown
     ? 'Not specified'
     : sanitizeInput(caseDetails.caseStage, 100);
 
+  const custody = normalizeJurisdictionCode(caseDetails.jurisdiction) === 'az' && ['yes', 'no'].includes(caseDetails.custodyStatus)
+    ? arizonaCustody(caseDetails.custodyStatus) : caseDetails.custodyStatus;
   let prompt = `Provide general legal information for someone in this situation. Do not treat this as a case analysis — treat it as orientation for a person at this charge type, jurisdiction, and case stage:
 ${jurisdictionBlock ? `\n${jurisdictionBlock}\n` : ''}${collateralBlock ? `\n${collateralBlock}\n` : ''}${locusContext ? `\n${locusContext}\n` : ''}
 BASIC CASE INFORMATION:
 - Jurisdiction: ${sanitizeInput(caseDetails.jurisdiction, 100)}
 - Charges: ${chargesText}
 - Case Stage: ${caseStageDisplay}
-- In Custody: ${sanitizeInput(caseDetails.custodyStatus, 100) || 'Not specified'}
+- Custody or release status: ${sanitizeInput(custody, 100) || 'Not specified'}
 - Has Attorney: ${caseDetails.hasAttorney === true ? 'Yes' : caseDetails.hasAttorney === false ? 'No' : 'Not specified'}
 Treat unanswered fields as unknown; do not infer representation, stage, or urgency from another selection.${stageUnknown ? `
 
@@ -641,6 +842,13 @@ The user exported guidance before selecting a case stage. Despite the system pro
 - In the overview and immediateActions, note clearly that the person has not yet selected a case stage and should do so to receive precise deadline guidance.` : ''}`;
 
   prompt += `\n\nSELECTED CHARGE SCOPE (HARD LIMIT):\n${selectedChargeScope}`;
+
+  if (laterArizonaStage(caseDetails)) {
+    prompt += '\nThe app supplies the current stage. Do not list pretrial steps or deadlines as upcoming. Keep separate, applicable obligations.';
+  }
+  if (arizonaSchedule(caseDetails)) {
+    prompt += '\nThe app supplies the Arizona court sequence and timing. Return timeline as [] and reserve deadlines for distinct matters such as supervision or administrative deadlines. Do not restate court clocks in prose.';
+  }
 
   // Background context for collateral consequences
   const backgroundLines: string[] = [];
@@ -732,7 +940,7 @@ The user exported guidance before selecting a case stage. Despite the system pro
     prompt += `\n\nIMPORTANT: The specific charges are not yet known. Do NOT guess or speculate about what the charges might be. Instead, provide:
 1. General rights that apply at the current stage (${sanitizeInput(caseDetails.caseStage, 100)}) regardless of charge type
 2. How to find out what the official charges are (e.g., arrest record, court clerk, public defender)
-3. Jurisdiction-specific procedures and deadlines for ${sanitizeInput(caseDetails.jurisdiction, 100)} at this stage
+3. Procedures and events that can trigger deadlines for ${sanitizeInput(caseDetails.jurisdiction, 100)} at this stage
 4. Universal protective steps (right to remain silent, right to counsel, etc.)
 5. Warnings about common mistakes when charges are unclear
 
@@ -740,7 +948,7 @@ Remember: Use simple language, be specific, and prioritize by urgency. Do not fa
   } else {
     prompt += `\n\nProvide general legal information for someone in this situation. Frame all guidance as what is typically important at this case stage for this charge type in this jurisdiction — not as personalized case analysis. Focus on:
 1. What typically happens at the ${sanitizeInput(caseDetails.caseStage, 100)} stage
-2. Jurisdiction-specific deadlines and procedures for ${sanitizeInput(caseDetails.jurisdiction, 100)}
+2. Procedures and events that can trigger deadlines for ${sanitizeInput(caseDetails.jurisdiction, 100)}
 3. Rights and considerations generally applicable to ${chargesText} charges
 4. What attorneys and courts typically focus on at this stage
 5. Common issues that arise in this type of case
@@ -873,7 +1081,7 @@ function extractJSON(responseText: string): string {
 // display keys, then fall back to JSON stringification so nothing crashes the
 // renderer. Mirrors the client-side guard in renderWithLinks (guidance-dashboard).
 const CLAUDE_STRING_FALLBACK_KEYS = [
-  'action', 'step', 'text', 'description', 'consequence', 'warning',
+  'action', 'step', 'text', 'description', 'consequence', 'warning', 'message', 'alert',
   'right', 'evidence', 'preparation', 'event', 'stage', 'timeframe',
 ];
 function coerceToString(raw: unknown): string {
@@ -1165,6 +1373,7 @@ export async function generateClaudeGuidance(
 
     // Validate response structure
     validateClaudeResponse(parsedData);
+    const providerNarrative = assemblePlan(parsedData, processedDetails);
 
     // Calculate costs (Sonnet 4.6 pricing: $3/MTok input, $15/MTok output)
     // With prompt caching: cache writes = $3.75/MTok (+25%), cache reads = $0.30/MTok (-90%)
@@ -1215,7 +1424,8 @@ export async function generateClaudeGuidance(
         jurisdiction: processedDetails.jurisdiction,
         charges: processedDetails.charges,
         caseStage: processedDetails.caseStage,
-      }, { includeExternalSources: false });
+        custodyStatus: processedDetails.custodyStatus,
+      }, { includeExternalSources: false, providerNarrative });
       setGuidanceValidation(guidance, validationResult);
       opsLog('guidance', `Core validation completed in ${Date.now() - validationStart}ms`);
     } catch (validationError) {
@@ -1269,15 +1479,6 @@ export async function generateClaudeGuidance(
       devLog('guidance', 'Diversion availability check failed', diversionError);
       // Continue without diversion validation
     }
-
-    // Inject statute citation disclaimer into uncertainties (always present)
-    guidance.uncertainties = [
-      ...(guidance.uncertainties || []),
-      {
-        area: 'Statute Citations',
-        note: 'Citations in this guidance are provided for reference and cross-checked where possible. Laws change frequently and vary by jurisdiction. Verify all statute citations with your attorney or at law.cornell.edu/uscode before relying on them.',
-      },
-    ];
 
     signal?.throwIfAborted();
     opsLog('guidance', `Core roadmap ready in ${Date.now() - guidanceStart}ms`);
@@ -1398,6 +1599,7 @@ export async function streamClaudeGuidance(
     parsedData = scopeGuidanceToSelectedCharges(parsedData, processedDetails);
 
     validateClaudeResponse(parsedData);
+    const providerNarrative = assemblePlan(parsedData, processedDetails);
 
     // Cost tracking
     const regularInputCost = (finalMessage.usage.input_tokens / 1_000_000) * 3.0;
@@ -1444,7 +1646,8 @@ export async function streamClaudeGuidance(
         jurisdiction: processedDetails.jurisdiction,
         charges: processedDetails.charges,
         caseStage: processedDetails.caseStage,
-      }, { includeExternalSources: false });
+        custodyStatus: processedDetails.custodyStatus,
+      }, { includeExternalSources: false, providerNarrative });
       setGuidanceValidation(guidance, validationResult);
       opsLog('guidance', `Stream core validation completed in ${Date.now() - validationStart}ms`);
     } catch (validationError) {
@@ -1483,15 +1686,6 @@ export async function streamClaudeGuidance(
     } catch (diversionError) {
       devLog('guidance', 'Diversion check failed on stream path', diversionError);
     }
-
-    // Statute citation disclaimer
-    guidance.uncertainties = [
-      ...(guidance.uncertainties || []),
-      {
-        area: 'Statute Citations',
-        note: 'Citations in this guidance are provided for reference and cross-checked where possible. Laws change frequently and vary by jurisdiction. Verify all statute citations with your attorney or at law.cornell.edu/uscode before relying on them.',
-      },
-    ];
 
     signal?.throwIfAborted();
     opsLog('guidance', `Core streamed roadmap ready in ${Date.now() - guidanceStart}ms`);

@@ -1,3 +1,7 @@
+import { authorityJurisdictions, needsDegreeReselection, degreeNotice } from '@shared/guidance-fact-policy';
+import { guidancePdfLabels } from '../../locales/guidance-pdf';
+import { topicLabel } from '../../locales/guidance-topics';
+import { needsArizonaReselection, arizonaReselectionNotice } from '@shared/arizona-assault';
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
@@ -76,10 +80,11 @@ import {
 } from "@shared/criminal-charges";
 import { needsTexasChargeReselection } from "@shared/texas-reviewed";
 import {
+  guidanceChargeLabel,
   resolveGuidanceCharge,
   type GuidanceChargeClassification,
 } from "@shared/guidance-charge-resolution";
-import { getChargeExplanation } from "@shared/charge-explanations";
+import { getGuidanceChargeExplanation } from "@shared/charge-explanations";
 import { getDocumentsForPhase, knownCasePhase, type LegalDocument } from "@shared/legal-documents";
 import { MockQAList } from "@/components/legal/mock-qa-section";
 import { GuidancePrintPlan } from "@/components/legal/guidance-print-plan";
@@ -404,17 +409,17 @@ function PrecedentCasesSection({
 
 // categoryMeta used by CollateralConsequencesCard — defined at module level so the
 // named component below is stable across renders (no inline object recreation).
-const categoryMeta: Record<string, { label: string; Icon: React.ElementType; color: string }> = {
-  drivers_license:        { label: "Driver's License",        Icon: Car,          color: "text-amber-600" },
-  immigration:            { label: "Immigration Status",       Icon: Flag,         color: "text-red-600" },
-  housing:                { label: "Housing",                  Icon: Home,         color: "text-orange-600" },
-  employment:             { label: "Employment & Licensing",   Icon: Briefcase,    color: "text-blue-600" },
-  custody:                { label: "Child Custody",            Icon: Baby,         color: "text-purple-600" },
-  benefits:               { label: "Public Benefits",          Icon: DollarSign,   color: "text-green-600" },
-  firearms:               { label: "Firearms Rights",          Icon: Shield,       color: "text-slate-600" },
-  registry:               { label: "Sex Offender Registry",    Icon: AlertTriangle, color: "text-red-700" },
-  supervision_revocation: { label: "Probation / Parole",       Icon: Activity,     color: "text-amber-700" },
-  other:                  { label: "Other Consequence",        Icon: AlertTriangle, color: "text-slate-600" },
+const categoryMeta: Record<string, { Icon: React.ElementType; color: string }> = {
+  drivers_license:        { Icon: Car,          color: "text-amber-600" },
+  immigration:            { Icon: Flag,         color: "text-red-600" },
+  housing:                { Icon: Home,         color: "text-orange-600" },
+  employment:             { Icon: Briefcase,    color: "text-blue-600" },
+  custody:                { Icon: Baby,         color: "text-purple-600" },
+  benefits:               { Icon: DollarSign,   color: "text-green-600" },
+  firearms:               { Icon: Shield,       color: "text-slate-600" },
+  registry:               { Icon: AlertTriangle, color: "text-red-700" },
+  supervision_revocation: { Icon: Activity,     color: "text-amber-700" },
+  other:                  { Icon: AlertTriangle, color: "text-slate-600" },
 };
 
 function CollateralConsequencesCard({
@@ -422,7 +427,7 @@ function CollateralConsequencesCard({
 }: {
   items: Array<{ category: string; consequence: string; timing: string; actionNote: string }>;
 }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   return (
     <Collapsible defaultOpen>
       <CollapsibleTrigger asChild>
@@ -447,13 +452,13 @@ function CollateralConsequencesCard({
             </p>
             <div className="space-y-3">
               {items.map((item, i) => {
-                const meta = categoryMeta[item.category] || categoryMeta.other;
+                const meta = Object.hasOwn(categoryMeta, item.category) ? categoryMeta[item.category] : categoryMeta.other;
                 const IconComp = meta.Icon;
                 return (
                   <div key={i} className="p-3 rounded-lg border border-amber-100 dark:border-amber-900/40 bg-amber-50/40 dark:bg-amber-900/10">
-                    <div className="flex min-w-0 items-center gap-2 mb-1">
+                    <div className="flex flex-wrap min-w-0 items-center gap-2 mb-1">
                       <IconComp className={`h-3.5 w-3.5 ${meta.color} flex-shrink-0`} />
-                      <span className="min-w-0 break-words text-xs font-semibold text-foreground">{meta.label}</span>
+                      <span className="min-w-0 break-words text-xs font-semibold text-foreground">{topicLabel(item.category, i18n.language)}</span>
                       <Badge variant="outline" className="ml-auto shrink-0 text-xs">{item.timing}</Badge>
                     </div>
                     <p className="text-sm text-foreground mb-1">{renderGuidanceRichText(item.consequence)}</p>
@@ -624,6 +629,7 @@ function YourChargesSection({
     const dbCharge = authorityUnavailable
       ? undefined
       : resolveGuidanceCharge(classification, jurisdiction);
+    const label = guidanceChargeLabel(classification, dbCharge);
     const verifiedCitation = dbCharge ? getVerifiedCitation(dbCharge) : null;
     const isCalifornia = normalizedJurisdiction === 'CA';
     const isNewYork = normalizedJurisdiction === 'NY' || classification.id?.startsWith('ny-');
@@ -631,18 +637,18 @@ function YourChargesSection({
       Boolean(isCalifornia || isNewYork || (!classification.id && classification.code)));
     const explanation = needsReselection
       ? undefined
-      : getChargeExplanation(
+      : getGuidanceChargeExplanation(
           dbCharge?.name ?? classification.name,
           jurisdiction,
           i18n.language,
           dbCharge?.id,
         );
     return {
-      name: formatChargeName(classification.name),
+      name: formatChargeName(label.name),
       id: classification.id,
       code: classification.code,
       classification: classification.classification,
-      categories: classification.categories ?? dbCharge?.categories,
+      categories: label.grades,
       explanation,
       verifiedCitation,
       instructionRef: dbCharge ? getInstructionRef(dbCharge) : undefined,
@@ -659,7 +665,7 @@ function YourChargesSection({
 
   return (
     <Card className="guidance-section">
-      <CardHeader className="pb-3">
+      {!printOnly && <CardHeader className="pb-3">
         <CardTitle className="flex items-center gap-2 text-foreground">
           <Gavel className="h-5 w-5 text-muted-foreground" />
           {t('guidance.yourCharges.title', 'Understanding Your Charges')}
@@ -667,7 +673,7 @@ function YourChargesSection({
         <p className="text-sm text-muted-foreground mt-1">
           {t('guidance.yourCharges.subtitle', 'Here\'s what these legal terms actually mean in plain English.')}
         </p>
-      </CardHeader>
+      </CardHeader>}
       <CardContent className="space-y-6">
         {chargesWithExplanations.map((charge, index) => (
           <div 
@@ -680,12 +686,12 @@ function YourChargesSection({
               <div className="min-w-0">
                 <h4 className="break-words font-semibold text-foreground text-lg">{charge.name}</h4>
               </div>
-              {!(needsTexasChargeReselection(charge, jurisdiction) || (normalizedJurisdiction === "OH" && charge.needsReselection)) && (
+              {charge.categories.length > 0 && !charge.needsReselection && (
                 <Badge
                   variant="outline"
-                  className="shrink-0"
+                  className="max-w-full whitespace-normal break-words"
                 >
-                  {(charge.categories ?? [charge.classification])
+                  {charge.categories
                     .map(category => t(`chat.chargeSelector.categories.${category}`, category))
                     .join(" / ")}
                 </Badge>
@@ -812,7 +818,7 @@ function YourChargesSection({
             {charge.explanation?.keyTerms && charge.explanation.keyTerms.length > 0 && (
               <div className="space-y-3">
                 <p className="text-sm font-medium text-foreground">
-                  Key legal terms the prosecution must prove:
+                  {guidancePdfLabels[i18n.language.startsWith('zh') ? 'zh' : i18n.language.startsWith('es') ? 'es' : 'en'].keyTerms}
                 </p>
                 <div className="space-y-3">
                   {charge.explanation.keyTerms.map((term, termIdx) => (
@@ -837,7 +843,7 @@ function YourChargesSection({
 
             {/* Read the Law — only shown when the canonical citation gate verifies it. */}
             {jurisdiction && charge.verifiedCitation && (
-              printOnly ? <p>{charge.verifiedCitation}</p> : <ChargeReadTheLaw
+              printOnly ? (charge.verifiedCitation !== charge.explanation?.jurisdictionDetail?.citation && <p>{charge.verifiedCitation}</p>) : <ChargeReadTheLaw
                 jurisdiction={jurisdiction}
                 citation={charge.verifiedCitation}
               />
@@ -867,8 +873,7 @@ function YourChargesSection({
         {/* Disclaimer */}
         <div className="p-3 rounded-lg bg-muted/50 border border-border mt-4">
           <p className="text-xs text-muted-foreground leading-relaxed">
-            <strong>Remember: </strong>
-            The prosecution must prove every element of these charges beyond a reasonable doubt. Your attorney can help identify which elements may be challenged based on the evidence. The sentencing ranges above are general estimates and are not specific to your state or your case. Actual penalties depend on your jurisdiction's statute and the facts of your case, which your attorney can confirm.
+            {guidancePdfLabels[i18n.language.startsWith('zh') ? 'zh' : i18n.language.startsWith('es') ? 'es' : 'en'].chargeDisclaimer}
           </p>
         </div>
       </CardContent>
@@ -971,15 +976,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
   const normalizedJurisdiction = needsOhioConfirmation ? "OH" :
     normalizeJurisdictionCode(guidance.caseData.jurisdiction).toUpperCase();
-  const isAuthorityBacked = normalizedJurisdiction === "NY" ||
-    normalizedJurisdiction === "TX" ||
-    normalizedJurisdiction === "FL" ||
-    normalizedJurisdiction === "PA" ||
-    normalizedJurisdiction === "SC" ||
-    normalizedJurisdiction === "IL" ||
-    normalizedJurisdiction === "OH" ||
-    normalizedJurisdiction === "GA" ||
-    normalizedJurisdiction === "CA";
+  const isAuthorityBacked = authorityJurisdictions.has(normalizedJurisdiction);
   const authority = useQuery<{ charges?: Array<{ id: string }> }>({
     queryKey: ["/api/criminal-charges", "guidance-authority", normalizedJurisdiction, needsOhioConfirmation ? guidance.sessionId : null],
     queryFn: ({ signal }) => fetchChargeCatalog({ jurisdiction: normalizedJurisdiction ?? "" }, signal),
@@ -1130,12 +1127,12 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
     </>;
   }
 
-  if (hasHeldNewYorkPlaceholder(guidance)) {
+  if (needsArizonaReselection(guidance) || needsDegreeReselection(guidance) || hasHeldNewYorkPlaceholder(guidance)) {
     return <>
       <GuidancePrintPlan guidance={guidance} language={i18n.language} />
       <section className="guidance-results space-y-4 print:hidden" data-testid="guidance-dashboard">
-        <h1 className="guidance-result-title">{t('design.guidanceRoadmapTitle', { jurisdiction: 'New York' })}</h1>
-        <p role="status">{newYorkPlaceholderNotice(i18n.language)}</p>
+        <h1 className="guidance-result-title">{t('design.guidanceRoadmapTitle', { jurisdiction: needsArizonaReselection(guidance) ? 'AZ' : hasHeldNewYorkPlaceholder(guidance) ? 'New York' : guidance.caseData.jurisdiction })}</h1>
+        <p role="status">{needsArizonaReselection(guidance) ? arizonaReselectionNotice(i18n.language) : hasHeldNewYorkPlaceholder(guidance) ? newYorkPlaceholderNotice(i18n.language) : degreeNotice(i18n.language)}</p>
         <div className="flex flex-wrap gap-2">
           {onNewSession && <Button onClick={onNewSession} data-testid="button-new-session">{t('legalGuidance.dashboard.newSession')}</Button>}
           <Button variant="outline" onClick={handlePrint} data-testid="button-print-guidance">{t('legalGuidance.dashboard.print')}</Button>
@@ -1184,7 +1181,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                 <Scale className="h-5 w-5 text-muted-foreground" />
                 <h1 className="guidance-result-title">
                   {guidance.chargeClassifications && guidance.chargeClassifications.length > 0
-                    ? t('design.guidanceChargeTitle', { name: formatChargeName(guidance.chargeClassifications[0].name), jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })
+                    ? t('design.guidanceChargeTitle', { name: guidance.chargeClassifications.map(row => formatChargeName(row.name)).join(i18n.language.startsWith('zh') ? '、' : ', '), jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })
                     : t('design.guidanceRoadmapTitle', { jurisdiction: (guidance.caseData?.jurisdiction ?? '').toUpperCase() })}
                 </h1>
                 <Badge
@@ -1431,6 +1428,15 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
       </Card>
       )}
 
+      {guidance.nextSteps.length > 0 && (
+        <section className="guidance-reader-section" data-guidance-section="nextSteps">
+          <h2>{t('legalGuidance.dashboard.nextSteps.title')}</h2>
+          <ul>{guidance.nextSteps.map((step, index) => (
+            <li key={index}>{renderGuidanceRichText(step, guardedNavigate)}</li>
+          ))}</ul>
+        </section>
+      )}
+
       {/* Enhanced Case Timeline */}
       <Card id="guidance-timeline" tabIndex={-1} className="guidance-section" data-guidance-section="timeline">
         <CardHeader>
@@ -1469,11 +1475,13 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
             
             <div className="space-y-0">
               {guidance.timeline.map((stage, index) => {
-                const isCurrentStage = Boolean(knownCasePhase(guidance.caseData.caseStage)) && !stage.completed && (index === 0 || guidance.timeline[index - 1]?.completed);
+                // The next possible event is not evidence of the current stage.
+                const isCurrentStage = !stage.completed && !!knownCasePhase(guidance.caseData.caseStage) &&
+                  stage.stage.trim().toLowerCase() === guidance.caseData.caseStage.trim().toLowerCase();
                 const isCompleted = stage.completed;
                 
                 return (
-                  <div key={index} className="relative flex items-start gap-4 pb-6 last:pb-0" data-testid={`timeline-stage-${index}`}>
+                  <div key={index} className="relative flex items-start gap-4 pb-6 last:pb-0" data-completed={String(isCompleted)} data-testid={`timeline-stage-${index}`}>
                     {/* Stage indicator */}
                     <div className={`relative z-10 flex items-center justify-center w-6 h-6 rounded-full border-2 ${
                       isCompleted 
@@ -1492,7 +1500,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                     </div>
                     
                     {/* Stage content */}
-                    <div className={`flex-1 ${isCurrentStage ? 'bg-primary/5 -ml-2 pl-4 pr-3 py-2 rounded-lg border border-primary/20' : ''}`}>
+                    <div className={`min-w-0 flex-1 ${isCurrentStage ? 'bg-primary/5 -ml-2 pl-4 pr-3 py-2 rounded-lg border border-primary/20' : ''}`}>
                       <div className="flex items-center justify-between gap-2 flex-wrap">
                         <h4 className={`font-medium ${isCurrentStage ? 'text-primary' : isCompleted ? 'text-foreground' : 'text-muted-foreground'}`}>
                           {stage.stage}
@@ -1515,40 +1523,33 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
               })}
             </div>
           </div>
-          {!guidance.deadlines.length && <LocalCourtDisclaimer jurisdiction={guidance.caseData.jurisdiction} />}
+          {guidance.deadlines.length > 0 && (
+            <div className="mt-4 space-y-3" data-guidance-section="deadlines" data-testid="section-deadlines">
+              <h3 className="flex items-center gap-2 font-semibold">
+                <Clock className="h-5 w-5 text-muted-foreground" />
+                {guidancePdfLabels[i18n.language.startsWith('zh') ? 'zh' : i18n.language.startsWith('es') ? 'es' : 'en'].importantDates}
+              </h3>
+              {guidance.deadlines.map((deadline, index) => (
+                <div key={`${deadline.event}-${index}`} className="rounded-lg border border-border p-3" data-testid={`deadline-${index}`}>
+                  <div className="flex flex-col sm:flex-row items-start justify-between gap-3">
+                    <div>
+                      <p className="font-medium text-foreground">{deadline.event}</p>
+                      <p className="text-sm text-muted-foreground mt-1">{deadline.description}</p>
+                    </div>
+                    <Badge
+                      variant={deadline.priority === 'critical' ? 'destructive' : deadline.priority === 'important' ? 'default' : 'outline'}
+                      className="max-w-full whitespace-normal break-words sm:max-w-[42%]"
+                    >
+                      {deadline.isEstimate ? '~' : ''}{deadline.timeframe}
+                    </Badge>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+          <LocalCourtDisclaimer jurisdiction={guidance.caseData.jurisdiction} />
         </CardContent>
       </Card>
-
-      {/* Important Dates: same normalized deadlines used by chat and PDF. */}
-      {guidance.deadlines.length > 0 && (
-        <Card className="guidance-section" data-guidance-section="deadlines" data-testid="section-deadlines">
-          <CardHeader>
-            <CardTitle className="flex items-center gap-2 text-foreground">
-              <Clock className="h-5 w-5 text-muted-foreground" />
-              {t('legalGuidance.dashboard.importantDates.title', 'Important Dates')}
-            </CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-3">
-            {guidance.deadlines.map((deadline, index) => (
-              <div key={`${deadline.event}-${index}`} className="rounded-lg border border-border p-3" data-testid={`deadline-${index}`}>
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <p className="font-medium text-foreground">{deadline.event}</p>
-                    <p className="text-sm text-muted-foreground mt-1">{deadline.description}</p>
-                  </div>
-                  <Badge
-                    variant={deadline.priority === 'critical' ? 'destructive' : deadline.priority === 'important' ? 'default' : 'outline'}
-                    className="shrink-0"
-                  >
-                    {deadline.isEstimate ? '~' : ''}{deadline.timeframe}
-                  </Badge>
-                </div>
-              </div>
-            ))}
-            <LocalCourtDisclaimer jurisdiction={guidance.caseData.jurisdiction} />
-          </CardContent>
-        </Card>
-      )}
 
       {guidance.avoidActions.length > 0 && (
         <section className="guidance-reader-section" data-guidance-section="avoidActions">
@@ -1562,6 +1563,14 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
         <section className="guidance-reader-section" data-guidance-section="evidenceToGather">
           <h2>{t('legalGuidance.dashboard.evidenceToGather.title', 'Evidence topics to review with a lawyer')}</h2>
           <ul>{guidance.evidenceToGather.map((item, index) => (
+            <li key={index}>{renderGuidanceRichText(item, guardedNavigate)}</li>
+          ))}</ul>
+        </section>
+      )}
+      {guidance.warnings.length > 0 && (
+        <section className="guidance-reader-section" data-guidance-section="warnings">
+          <h2>{t('legalGuidance.dashboard.warningsAndPrep.thingsToReview')}</h2>
+          <ul>{guidance.warnings.map((item, index) => (
             <li key={index}>{renderGuidanceRichText(item, guardedNavigate)}</li>
           ))}</ul>
         </section>
@@ -1604,12 +1613,6 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
         </div>
       )}
 
-      <section className="guidance-reader-section" data-testid="counsel-path">
-        <h2>{t('chat.casePanel.attorney')}</h2>
-        <p>{t(`design.${counselCopyKey(guidance.caseData.hasAttorney)}`)}</p>
-        {counselQuestions.length > 0 && <><h3 className="mt-4 font-semibold">{t('design.readerLawyerQuestions')}</h3><ul>{counselQuestions.map(question => <li key={question}>{question}</li>)}</ul></>}
-        {guidance.caseData.hasAttorney !== true && <button onClick={onShowPublicDefender ?? (() => guardedNavigate('/legal-aid'))}>{t('home.publicDefenderSearch.title')}</button>}
-      </section>
       {/* Your Rights */}
       {guidance.rights.length > 0 && (
         <Card id="guidance-rights" tabIndex={-1} className="guidance-section" data-guidance-section="rights">
@@ -1668,14 +1671,6 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
         </div>
       </div>
 
-      {guidance.warnings.length > 0 && (
-        <section className="guidance-reader-section" data-guidance-section="warnings">
-          <h2>{t('legalGuidance.dashboard.warningsAndPrep.thingsToReview')}</h2>
-          <ul>{guidance.warnings.map((item, index) => (
-            <li key={index}>{renderGuidanceRichText(item, guardedNavigate)}</li>
-          ))}</ul>
-        </section>
-      )}
         {/* Collateral Consequences */}
         {guidance.collateralConsequences && guidance.collateralConsequences.length > 0 && (
           <div data-guidance-section="collateralConsequences">
@@ -1705,7 +1700,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                   <CardTitle className="flex min-w-0 items-center justify-between gap-3 text-foreground">
                     <div className="flex min-w-0 flex-1 items-center gap-2 break-words">
                       <HelpCircle className="h-5 w-5 shrink-0 text-amber-600 dark:text-amber-400" />
-                      Areas of Uncertainty
+                      {i18n.language.startsWith("zh") ? "尚不确定的事项" : i18n.language.startsWith("es") ? "Puntos por confirmar" : "What to confirm with a lawyer"}
                       <Badge variant="secondary" className="shrink-0 text-xs">{guidance.uncertainties.length}</Badge>
                     </div>
                     <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground" />
@@ -1730,30 +1725,12 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
             </CollapsibleContent>
           </Collapsible>
         )}
-      {/* Next Steps */}
-      {guidance.nextSteps.length > 0 && (
-        <Card className="guidance-section" data-guidance-section="nextSteps">
-          <CardHeader>
-            <CardTitle className="flex items-center gap-2 text-foreground">
-              <ArrowRight className="h-5 w-5 text-muted-foreground" />
-              {t('legalGuidance.dashboard.nextSteps.title')}
-            </CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="space-y-3">
-              {guidance.nextSteps.map((step, index) => (
-                <div key={index} className="flex items-start gap-3 p-3 rounded-lg border border-border bg-muted/20">
-                  <div className="w-6 h-6 bg-primary/10 text-primary rounded-full flex items-center justify-center text-xs font-semibold mt-0.5">
-                    {index + 1}
-                  </div>
-                  <span className="flex-1 text-sm text-foreground">{renderGuidanceRichText(step, guardedNavigate)}</span>
-                </div>
-              ))}
-            </div>
-          </CardContent>
-        </Card>
-      )}
-
+      <section className="guidance-reader-section" data-testid="counsel-path">
+        <h2>{t('chat.casePanel.attorney')}</h2>
+        <p>{t(`design.${counselCopyKey(guidance.caseData.hasAttorney)}`)}</p>
+        {counselQuestions.length > 0 && <><h3 className="mt-4 font-semibold">{t('design.readerLawyerQuestions')}</h3><ul>{counselQuestions.map(question => <li key={question}>{question}</li>)}</ul></>}
+        {guidance.caseData.hasAttorney !== true && <button onClick={onShowPublicDefender ?? (() => guardedNavigate('/legal-aid'))}>{t('home.publicDefenderSearch.title')}</button>}
+      </section>
       <button className="text-sm font-semibold text-primary underline" onClick={() => guardedNavigate('/support/finances')}>{t('design.readerFees')}</button>
 
       {/* Generated legal contacts: the same resource records shown in chat and PDF. */}
@@ -1833,15 +1810,6 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                         <ArrowRight className="h-4 w-4 text-muted-foreground group-hover:text-primary transition-colors flex-shrink-0 mt-1" />
                       </div>
                     </button>
-                    {concernId === 'finances' && (
-                      <button
-                        onClick={() => guardedNavigate('/support/finances')}
-                        className="text-xs text-emerald-700 dark:text-emerald-400 hover:underline flex items-center gap-1 px-3"
-                      >
-                        <DollarSign className="h-3 w-3" />
-                        Court Fees & Fines guide →
-                      </button>
-                    )}
                   </div>
                 );
               })}
@@ -1856,95 +1824,17 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
         </Card>
       )}
 
-        {/* Local Resources */}
-        <Collapsible defaultOpen className="min-w-0">
-          <CollapsibleTrigger asChild>
-            <Card className="min-w-0 cursor-pointer hover:bg-muted/50 border-border">
-              <CardHeader className="min-w-0">
-                <CardTitle className="flex min-w-0 items-center justify-between gap-3 text-foreground">
-                  <div className="flex min-w-0 flex-1 items-center gap-2 break-words">
-                    <Users className="h-5 w-5 shrink-0 text-muted-foreground" />
-                    {t('legalGuidance.dashboard.localResources.title')}
-                  </div>
-                  <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground" />
-                </CardTitle>
-              </CardHeader>
-            </Card>
-          </CollapsibleTrigger>
-          <CollapsibleContent>
-            <Card className="mt-2">
-              <CardContent className="pt-6">
-                <div className="space-y-3">
-                  {/* Public Defender Office - Only show if user doesn't have attorney */}
-                  {guidance.caseData.hasAttorney === false && onShowPublicDefender && (
-                    <Button
-                      variant="outline"
-                      className="w-full justify-start h-auto whitespace-normal break-words py-4 px-4"
-                      onClick={onShowPublicDefender}
-                    >
-                      <div className="flex min-w-0 w-full items-start gap-3">
-                        <MapPin className="h-5 w-5 text-blue-600 mt-0.5 flex-shrink-0" />
-                        <div className="min-w-0 flex-1 text-left">
-                          <div className="font-semibold text-base mb-1">Public Defender Office</div>
-                          <p className="text-sm text-muted-foreground">
-                            Search for public defender offices near you
-                          </p>
-                        </div>
-                        <ExternalLink className="h-4 w-4 text-muted-foreground flex-shrink-0" />
-                      </div>
-                    </Button>
-                  )}
-
-                  {/* Legal Aid Organizations */}
-                  <Button
-                    variant="outline"
-                    className="w-full justify-start h-auto whitespace-normal break-words py-4 px-4"
-                    onClick={() => guardedNavigate('/resources')}
-                  >
-                    <div className="flex min-w-0 w-full items-start gap-3">
-                      <HelpCircle className="h-5 w-5 text-green-600 mt-0.5 flex-shrink-0" />
-                      <div className="min-w-0 flex-1 text-left">
-                        <div className="font-semibold text-base mb-1">Legal Aid</div>
-                        <p className="text-sm text-muted-foreground">
-                          Find legal aid organizations and free legal services
-                        </p>
-                      </div>
-                      <ExternalLink className="h-4 w-4 text-muted-foreground flex-shrink-0" />
-                    </div>
-                  </Button>
-
-                  {/* Court Self-Help Center */}
-                  <Button
-                    variant="outline"
-                    className="w-full justify-start h-auto whitespace-normal break-words py-4 px-4"
-                    onClick={() => guardedNavigate('/court-locator')}
-                  >
-                    <div className="flex min-w-0 w-full items-start gap-3">
-                      <Building className="h-5 w-5 text-purple-600 mt-0.5 flex-shrink-0" />
-                      <div className="min-w-0 flex-1 text-left">
-                        <div className="font-semibold text-base mb-1">Court Self-Help Center</div>
-                        <p className="text-sm text-muted-foreground">
-                          Find local courthouses and court information
-                        </p>
-                      </div>
-                      <ExternalLink className="h-4 w-4 text-muted-foreground flex-shrink-0" />
-                    </div>
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-          </CollapsibleContent>
-        </Collapsible>
-
-      {/* Simple Reassurance Message with Hidden Technical Details */}
+      {/* Limits of automated checks */}
       {guidance.validation && (
         <div className="flex items-start gap-3 p-4 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-200 dark:border-slate-700">
-          <CheckCircle className="h-5 w-5 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+          <HelpCircle className="h-5 w-5 text-muted-foreground flex-shrink-0 mt-0.5" />
           <div className="flex-1">
             <p className="text-sm text-slate-700 dark:text-slate-300" data-testid="text-validation-reassurance">
-              {t('guidance.validation.reassurance',
-                `This guidance is based on ${(guidance.caseData?.jurisdiction ?? '').toUpperCase()} criminal statutes and publicly available legal information. For your specific situation, we recommend speaking with a public defender or legal aid attorney.`
-              )}
+              {i18n.language.startsWith('es')
+                ? 'Las comprobaciones automáticas no pueden confirmar qué pena o plazo se aplica a su caso. Un abogado puede revisar la acusación y los avisos del tribunal con usted.'
+                : i18n.language.startsWith('zh')
+                  ? '自动核查无法确认您的案件适用哪种处罚或期限。律师可以与您一起核对指控和法院通知。'
+                  : 'Automated checks cannot confirm which penalty or deadline applies to your case. A lawyer can review the charge and court notices with you.'}
             </p>
             {guidance.validation.sourceEnrichment?.status === 'unavailable' && (
               <p
@@ -1963,17 +1853,19 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
             {/* Collapsible technical details for advanced users */}
             <Collapsible className="mt-3">
               <div className="flex items-center gap-3 flex-wrap">
-                <CollapsibleTrigger asChild>
-                  <Button
-                    variant="ghost"
-                    size="sm"
-                    className="p-0 h-auto text-xs text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-transparent group"
-                    data-testid="btn-show-verification-details"
-                  >
-                    <ChevronRight className="h-3 w-3 mr-1 transition-transform group-data-[state=open]:rotate-90" />
-                    {t('guidance.validation.showDetails', 'How this guidance was sourced')}
-                  </Button>
-                </CollapsibleTrigger>
+                {(guidance.localOrdinance || !!guidance.validation.precedents?.length || !!guidance.validation.issues?.length) && (
+                  <CollapsibleTrigger asChild>
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      className="p-0 h-auto text-xs text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-transparent group"
+                      data-testid="btn-show-verification-details"
+                    >
+                      <ChevronRight className="h-3 w-3 mr-1 transition-transform group-data-[state=open]:rotate-90" />
+                      {t('guidance.validation.showDetails', 'How this guidance was sourced')}
+                    </Button>
+                  </CollapsibleTrigger>
+                )}
                 <a
                   href="/tech-docs#ai-validation"
                   className="text-xs text-slate-400 dark:text-slate-500 hover:text-slate-600 dark:hover:text-slate-300 underline underline-offset-2"
@@ -1985,14 +1877,6 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                 <div className="space-y-3 text-xs text-slate-600 dark:text-slate-400">
                   {/* What we checked */}
                   <div className="space-y-1.5">
-                    <div className="flex items-center gap-2">
-                      <CheckCircle className="h-3.5 w-3.5 text-green-500" />
-                      <span>{t('guidance.validation.checkedStatutes', 'Cross-referenced with state criminal statutes')}</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <CheckCircle className="h-3.5 w-3.5 text-green-500" />
-                      <span>{t('guidance.validation.checkedPenalties', 'Cross-referenced with published sentencing guidelines')}</span>
-                    </div>
                     {guidance.localOrdinance && (
                       <div className="flex items-center gap-2">
                         <MapPin className="h-3.5 w-3.5 text-blue-500" />
@@ -2015,37 +1899,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
                         <CheckCircle className="h-3.5 w-3.5 text-green-500" />
                         <span>{t('guidance.validation.foundCases', `Found ${guidance.validation.precedents.length} similar court case${guidance.validation.precedents.length !== 1 ? 's' : ''}`)}</span>
                       </div>
-                    ) : (
-                      <div className="flex items-center gap-2">
-                        <HelpCircle className="h-3.5 w-3.5 text-slate-400" />
-                        <span>{t('guidance.validation.noCasesFound', 'We searched for similar court cases but none matched closely enough to include')}</span>
-                      </div>
-                    )}
-                  </div>
-
-                  {/* Technical metrics - hidden by default, only for advanced users */}
-                  <div className="pt-2 border-t border-slate-200 dark:border-slate-600">
-                    <p className="text-slate-500 dark:text-slate-500 mb-2">
-                      {t('guidance.validation.technicalDetails', 'Technical details:')}
-                    </p>
-                    <div className="flex flex-wrap gap-2">
-                      <Badge variant="outline" className="font-normal text-xs" data-testid="badge-confidence-score">
-                        {Math.round(guidance.validation.confidenceScore * 100)}% confidence
-                      </Badge>
-                      <Badge variant="outline" className="font-normal text-xs">
-                        {guidance.validation.checksPassed}/{guidance.validation.checksPerformed} checks passed
-                      </Badge>
-                      {guidance.validation.tiers?.tier1 && (
-                        <Badge variant="outline" className="font-normal text-xs">
-                          Statutes: {Math.round(guidance.validation.tiers.tier1.score * 100)}%
-                        </Badge>
-                      )}
-                      {guidance.validation.tiers?.tier2 && (
-                        <Badge variant="outline" className="font-normal text-xs">
-                          Case law: {Math.round(guidance.validation.tiers.tier2.score * 100)}%
-                        </Badge>
-                      )}
-                    </div>
+                    ) : null}
                   </div>
 
                   {/* Issues - only show if there are any */}

@@ -1,3 +1,5 @@
+import { needsDegreeReselection } from './guidance-fact-policy';
+import { needsArizonaReselection } from './arizona-assault';
 import { requiresNewYorkReselection } from "./new-york-placeholder-hold";
 import { answeredBoolean } from "./guidance-answers";
 /**
@@ -14,9 +16,9 @@ export type GuidanceSectionId =
   | 'mockQA' | 'uncertainties' | 'resources';
 
 export const GUIDANCE_SECTION_ORDER: readonly GuidanceSectionId[] = [
-  'overview', 'criticalAlerts', 'immediateActions', 'timeline', 'deadlines',
-  'avoidActions', 'evidenceToGather', 'courtPreparation', 'charges', 'rights',
-  'warnings', 'collateralConsequences', 'mockQA', 'nextSteps',
+  'overview', 'criticalAlerts', 'immediateActions', 'nextSteps', 'timeline', 'deadlines',
+  'avoidActions', 'evidenceToGather', 'warnings', 'courtPreparation', 'charges', 'rights',
+  'collateralConsequences', 'mockQA',
   'uncertainties', 'resources',
 ] as const;
 
@@ -66,6 +68,8 @@ export interface MockQAItem { question: string; suggestedResponse: string; expla
 export interface GuidanceUncertainty { area: string; note: string; }
 
 export interface GuidanceViewModel {
+  arizonaReselectionRequired?: true;
+  degreeReselectionRequired?: true;
   newYorkReselectionRequired?: true;
   sessionId: string;
   generatedAt?: string;
@@ -176,33 +180,68 @@ export function normalizeGuidance(raw: unknown, caseDataOverride?: Partial<Guida
     strings(value.warnings),
     items<GuidanceUncertainty>(value.uncertainties).filter(item => item && typeof item.area === 'string' && typeof item.note === 'string'),
   );
+  // Keep structured dates, practice answers and legal qualifiers intact.
+  // Ignore presentation markup, not dates, quantities, conditions or link targets.
+  const key = (text: string) => text.replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
+  const seen = new Set<string>();
+  function first(text: string) {
+    const normalized = key(text);
+    if (!normalized || seen.has(normalized)) return false;
+    seen.add(normalized);
+    return true;
+  }
+  const criticalAlerts = strings(value.criticalAlerts).filter(first);
+  const immediateActions = items<ImmediateAction>(value.immediateActions)
+    .filter(item => item && typeof item.action === 'string' && item.action.trim())
+    .map(item => ({ ...item, treatment: item.treatment === 'practical' ? 'practical' as const : 'legal-information' as const }));
+  // Preserve the original position and strongest urgency of repeated actions.
+  const byAction = new Map<string, typeof immediateActions[number]>();
+  const priorities = ['low', 'medium', 'high', 'urgent'];
+  for (const item of immediateActions) {
+    const id = item.treatment + ':' + key(item.action);
+    const previous = byAction.get(id);
+    if (!previous || priorities.indexOf(item.urgency) > priorities.indexOf(previous.urgency)) byAction.set(id, item);
+  }
+  const actions = [...byAction.values()].filter(item => item.treatment === 'practical' || first(item.action));
+  const uniqueRights = uniqueStrings(rights);
+  const avoidActions = strings(value.avoidActions).filter(first);
+  const evidenceToGather = strings(value.evidenceToGather).filter(first);
+  const courtPreparation = strings(value.courtPreparation).filter(first);
+  for (const line of uniqueRights) first(line);
+  const warnings = warningContent.warnings.filter(first);
+  const nextSteps = strings(value.nextSteps).filter(first);
+  const deadlines = items<GuidanceDeadline>(value.deadlines).filter(d => d && typeof d.event === 'string');
+  const timeline = items<GuidanceTimelineItem>(value.timeline).filter(t => t && typeof t.stage === 'string')
+    .filter(t => t.completed || !deadlines.some(d =>
+      sameText(t.stage, d.event) && sameText(t.description ?? '', d.description ?? '') &&
+      sameText(t.timeframe ?? '', d.timeframe ?? '') && !!t.isEstimate === !!d.isEstimate));
+  const savedSelection = {
+    degreeReselectionRequired: value.degreeReselectionRequired,
+    arizonaReselectionRequired: value.arizonaReselectionRequired,
+    caseData: { ...sourceCase, jurisdiction: String(sourceCase.jurisdiction || caseDataOverride?.jurisdiction || ''), charges: [sourceCase.charges, caseDataOverride?.charges].filter(Boolean).join(', ') },
+    chargeClassifications: items<GuidanceViewModel['chargeClassifications'][number]>(value.chargeClassifications).filter(Boolean),
+  };
   return {
+    ...(needsDegreeReselection(savedSelection) ? { degreeReselectionRequired: true as const } : {}),
+    ...(needsArizonaReselection(savedSelection) ? { arizonaReselectionRequired: true as const } : {}),
     ...(requiresNewYorkReselection(value, caseDataOverride) ? { newYorkReselectionRequired: true as const } : {}),
     sessionId: typeof value.sessionId === 'string' ? value.sessionId : '',
     generatedAt: typeof value.generatedAt === 'string' ? value.generatedAt : undefined,
     overview: typeof value.overview === 'string' ? value.overview : '',
-    criticalAlerts: strings(value.criticalAlerts),
-    immediateActions: items<ImmediateAction>(value.immediateActions)
-      .filter(item => item && typeof item.action === 'string')
-      .map(item => ({
-        ...item,
-        // Legacy and AI-authored actions are intentionally conservative:
-        // they are legal information unless their source explicitly labels
-        // them as a practical action.
-        treatment: item.treatment === 'practical' ? 'practical' : 'legal-information',
-      })),
+    criticalAlerts,
+    immediateActions: actions,
     practicalStarterSteps: [...DEFAULT_PRACTICAL_STARTER_STEPS],
     practicalSupportLinks: DEFAULT_PRACTICAL_SUPPORT_LINKS.map(link => ({ ...link })),
-    nextSteps: strings(value.nextSteps),
-    deadlines: items<GuidanceDeadline>(value.deadlines).filter(item => item && typeof item.event === 'string'),
-    rights,
-    rightsReminders: rights,
+    nextSteps,
+    deadlines,
+    rights: uniqueRights,
+    rightsReminders: uniqueRights,
     resources: items<GuidanceResource>(value.resources).filter(item => item && typeof item.type === 'string'),
-    warnings: warningContent.warnings,
-    evidenceToGather: strings(value.evidenceToGather),
-    courtPreparation: strings(value.courtPreparation),
-    avoidActions: strings(value.avoidActions),
-    timeline: items<GuidanceTimelineItem>(value.timeline).filter(item => item && typeof item.stage === 'string'),
+    warnings,
+    evidenceToGather,
+    courtPreparation,
+    avoidActions,
+    timeline,
     chargeClassifications: items<Record<string, any>>(value.chargeClassifications)
       .filter(item => item && (typeof item.name === 'string' || typeof item.title === 'string'))
       .map(item => ({

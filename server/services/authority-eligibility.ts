@@ -1,3 +1,4 @@
+import { authorityJurisdictions, canOfferCharge } from "@shared/guidance-fact-policy";
 import { OHIO_ODOMETER_FRAUD_IDS } from "@shared/ohio-odometer-fraud-batch";
 import { OHIO_TRANSIT_VENUES_IDS } from "@shared/ohio-transit-venues-batch";
 import { OHIO_LIQUOR_ID_IDS } from "@shared/ohio-liquor-id-batch";
@@ -111,7 +112,7 @@ import { isOhioReviewedSourceFresh, OHIO_REVIEWED_SOURCES } from "../data/ohio-r
 import { isFloridaReviewedSourceFresh, FLORIDA_REVIEWED_SOURCE_RECORDS } from "../data/florida-reviewed-source-records";
 import { OHIO_CHAPTER_2903_PILOT_SOURCE_RECORDS } from "../data/ohio-chapter-2903-source";
 
-export const AUTHORITY_BACKED_JURISDICTIONS = new Set(["CA", "NY", "TX", "FL", "PA", "SC", "IL", "OH", "GA", "NC"]);
+export const AUTHORITY_BACKED_JURISDICTIONS = authorityJurisdictions;
 const OHIO_CHAPTER_2903_PILOT_IDS = new Set(
   // The shared catalog also includes the separately reviewed batch. Bind this
   // receipt only to its own source records, as the manifest and seed builders do.
@@ -240,7 +241,7 @@ function getReleaseCheckSelectableChargeIds(): Set<string> | undefined {
 
 export async function getCurrentAuthoritySelectableChargeIds(jurisdictions?: readonly string[]): Promise<Set<string>> {
   const requested = jurisdictions === undefined ? undefined : new Set(jurisdictions);
-  const charges = getSelectableCharges().filter(charge => !requested || requested.has(charge.jurisdiction));
+  const charges = getSelectableCharges().filter(charge => canOfferCharge(charge) && (!requested || requested.has(charge.jurisdiction)));
   const canUseAuthorityCharge = createAuthorityChargeGate();
   const releaseCheckSelectableIds = getReleaseCheckSelectableChargeIds();
   if (releaseCheckSelectableIds) {

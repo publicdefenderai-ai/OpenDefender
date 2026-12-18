@@ -1,9 +1,12 @@
+import { canOfferCharge } from './guidance-fact-policy';
+import { retiredArizonaAssault } from './arizona-assault';
 import { normalizeJurisdictionCode } from "./guidance-jurisdiction";
 import { isHeldNewYorkPlaceholder } from './new-york-placeholder-hold';
 import { needsTexasChargeReselection } from "./texas-reviewed";
 import { isReviewedOhioChargeId } from "./ohio-reviewed-identity";
 import {
   criminalCharges,
+  getVerifiedCitation,
   getChargeById,
   type CriminalCharge,
 } from "./criminal-charges";
@@ -27,10 +30,15 @@ export function resolveGuidanceCharge(
   jurisdiction?: string,
 ): CriminalCharge | undefined {
   jurisdiction = jurisdiction?.trim();
+  if (retiredArizonaAssault.has(classification.id ?? '')) return undefined;
   if (isHeldNewYorkPlaceholder(classification, jurisdiction)) return undefined;
   const state = normalizeJurisdictionCode(jurisdiction ?? "");
   const isNewYork = state === "ny";
   // A conflicting state and ID must not enter another state's fallback.
+  if (classification.id && state) {
+    const record = getChargeById(classification.id);
+    if (record && (!canOfferCharge(record) || normalizeJurisdictionCode(record.jurisdiction) !== state)) return undefined;
+  }
   if (classification.id && jurisdiction && isNewYork !== classification.id.startsWith("ny-")) return undefined;
   const isCalifornia = state === "ca" || classification.id?.startsWith("ca-");
 
@@ -64,9 +72,38 @@ export function resolveGuidanceCharge(
   const matches = criminalCharges.filter(charge =>
     charge.code === classification.code && (!state || charge.jurisdiction.toLowerCase() === state)
   );
-  if (matches.length !== 1 || matches[0].jurisdiction === "OH") return undefined;
+  if (matches.length !== 1 || !canOfferCharge(matches[0]) || matches[0].jurisdiction === "OH") return undefined;
   // Without a saved state, even a single catalog match may be one of
   // several Texas grading branches. Apply the same section guard.
   if (!state && matches[0].jurisdiction === "TX") return resolveGuidanceCharge(classification, "TX");
   return getChargeById(matches[0].id);
+}
+
+/** Rebuild the reader label from the same resolved identity as the citation.
+ * Saved names and maximum counting tiers cannot override current alternatives. */
+export function guidanceChargeLabel(saved: GuidanceChargeClassification, row?: CriminalCharge) {
+  return {
+    name: row?.name ?? saved.name,
+    grades: row ? (row.categories?.length ? row.categories : [row.category])
+      : [],
+  };
+}
+
+// A full legacy citation can be displayed outside NY without using it to
+// infer a current charge identity or a filing grade.
+export function guidanceExportCitation(saved: GuidanceChargeClassification & {verifiedCitation?:string|null},
+    current: CriminalCharge | undefined, isNewYork: boolean) {
+  if (isNewYork || saved.id) return current ? getVerifiedCitation(current) : null;
+  const savedFullCitation = saved.verifiedCitation === saved.code && saved.code?.includes('§');
+  if (!current && saved.code && !savedFullCitation) return null;
+  return saved.verifiedCitation ?? (current ? getVerifiedCitation(current) : null);
+}
+
+export function guidanceGradeText(grades: string[], language: string) {
+  const labels: Record<string, string> = language.startsWith('zh')
+    ? { felony: '重罪', misdemeanor: '轻罪', infraction: '违章', violation: '违法行为' }
+    : language.startsWith('es')
+      ? { felony: 'Delito Grave', misdemeanor: 'Delito Menor', infraction: 'Infracción', violation: 'Infracción' }
+      : { felony: 'Felony', misdemeanor: 'Misdemeanor', infraction: 'Infraction', violation: 'Violation' };
+  return grades.map(grade => labels[grade] ?? grade).join(' / ');
 }
