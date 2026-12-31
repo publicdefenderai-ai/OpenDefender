@@ -5524,7 +5524,7 @@ export default {
     "hero": {
       "title": "Política de Privacidad",
       "subtitle": "Estamos comprometidos a proteger su privacidad. Esta política explica cómo manejamos su información.",
-      "lastUpdated": "Última actualización: 3 de diciembre de 2026"
+      "lastUpdated": "Última actualización: 31 de diciembre de 2026"
     },
     "notice": {
       "title": "Plataforma que prioriza la privacidad:",
@@ -5534,7 +5534,7 @@ export default {
       "title": "Nuestros Principios de Privacidad",
       "noPersonalData": {
         "title": "Minimización de Datos",
-        "description": "La orientación pública no requiere nombre, correo electrónico ni teléfono. Usamos una cookie de sesión esencial de seis horas para la seguridad y la titularidad de los registros. Los registros del caso permanecen en la memoria temporal del servidor y caducan después de unas seis horas, o antes si se reinicia el servicio."
+        "description": "La orientación pública no requiere nombre, correo electrónico ni teléfono. Usamos una cookie de sesión esencial de seis horas para la seguridad y la titularidad de los registros. Los registros del caso permanecen en la memoria temporal del servidor y caducan después de unas seis horas, o antes si el servicio se reinicia o la base de datos sufre una interrupción prolongada."
       },
       "anonymizedData": {
         "title": "Información de uso agregada",
@@ -5555,7 +5555,7 @@ export default {
       "summary": "El tratamiento de la información depende de la herramienta. Algunas mantienen sus respuestas en el navegador; las herramientas con IA envían información para procesarla. A continuación se explica qué sale de su dispositivo.",
       "memoryOnly": {
         "title": "Qué se almacena — y qué no",
-        "description": "Los campos de texto libre y los mensajes de chat pueden contener datos que identifican a una persona o detalles sensibles del caso. Los datos del caso y la orientación generada permanecen en la memoria temporal del servidor, no en una base de datos permanente de casos públicos. Las funciones de IA procesan los campos o el texto del documento necesarios para la solicitud. La ocultación automática de identificadores es una protección adicional y puede omitir detalles sensibles."
+        "description": "OpenDefender procesa las respuestas sobre su caso en sus servidores y mantiene los datos del caso y la orientación generada en memoria temporal. Para la orientación del caso, incluido el chat guiado, se envían a la IA respuestas estructuradas. No se incluye la transcripción del chat ni la descripción del incidente en texto libre. Otras herramientas de IA pueden enviar texto de formularios o documentos. La ocultación automática puede dejar datos identificativos visibles."
       },
       "piiRedaction": {
         "title": "Medida adicional: redacción automática antes del procesamiento de IA",
@@ -5563,7 +5563,7 @@ export default {
       },
       "autoDelete": {
         "title": "Registros de casos de corta duración",
-        "description": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Algunos metadatos de consentimiento, auditoría y seguridad pueden permanecer en la memoria hasta que se reinicie el servicio. Los registros operativos y de proveedores tienen plazos de conservación distintos."
+        "description": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si el servicio se reinicia. Una interrupción prolongada de la base de datos también puede causar la pérdida anticipada de los registros de casos. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Algunos metadatos de consentimiento, auditoría y seguridad pueden permanecer en la memoria hasta que se reinicie el servicio. Los registros operativos y de proveedores tienen plazos de conservación distintos."
       },
       "serverRestart": {
         "title": "Formularios y herramientas que funcionan en su navegador",
@@ -5647,7 +5647,8 @@ export default {
       "title": "Detalles Técnicos",
       "sessions": {
         "title": "Datos de Sesión y Cookies",
-        "description": "OpenDefender usa una cookie de sesión esencial, od.sid, normalmente válida durante seis horas, para la seguridad y la titularidad de los registros. El almacenamiento del navegador también recuerda ajustes como idioma y tema, y algunos límites de uso de herramientas. No usamos cookies publicitarias ni píxeles de seguimiento entre sitios. Si se interrumpe la orientación de su caso, esta pestaña puede guardar temporalmente sus respuestas para recuperarlas. Caducan a las seis horas. En una pestaña suspendida, las respuestas guardadas pueden permanecer más de seis horas hasta que se reanude la pestaña."
+        "description": "OpenDefender usa una cookie de sesión esencial, od.sid, normalmente válida durante seis horas, para la seguridad y la titularidad de los registros. El almacenamiento del navegador también recuerda ajustes como idioma y tema, y algunos límites de uso de herramientas. No usamos cookies publicitarias ni píxeles de seguimiento entre sitios. Si se interrumpe la orientación de su caso, esta pestaña puede guardar temporalmente sus respuestas para recuperarlas. Caducan a las seis horas. En una pestaña suspendida, las respuestas guardadas pueden permanecer más de seis horas hasta que se reanude la pestaña.",
+        "checklists": "Su navegador puede recordar la jurisdicción elegida y los elementos que marcó en las listas de inmigración. Otra persona que use el mismo perfil del navegador podría verlos. Borrar la orientación del caso no elimina esas selecciones. Para quitarlas, desmarque los elementos o borre los datos de este sitio en el navegador."
       },
       "logs": {
         "title": "Registros del Servidor",
@@ -5683,7 +5684,7 @@ export default {
       "description": "OpenDefender minimiza los datos y no mantiene cuentas para la orientación pública. Se aplican estas prácticas:",
       "list": {
         "noDataStored": "Sin base permanente de casos públicos; los registros de casos y comentarios caducan en la memoria del servidor después de unas seis horas",
-        "sessionControl": "Cerrar el navegador no borra inmediatamente registros del servidor; la caducidad o el reinicio los elimina",
+        "sessionControl": "Cerrar el navegador no borra de inmediato los datos del servidor. Un reinicio o una interrupción prolongada de la base de datos puede borrar los casos antes de que caduquen.",
         "noTracking": "Sin cookies publicitarias ni seguimiento entre sitios; se usa una cookie de sesión esencial de seis horas"
       }
     },
@@ -8690,7 +8691,7 @@ export default {
     "hero": {
       "title": "Aviso Legal y Exenciones de Responsabilidad",
       "subtitle": "Información importante sobre el uso de OpenDefender",
-      "lastUpdated": "Última actualización: agosto de 2026"
+      "lastUpdated": "Última actualización: 31 de diciembre de 2026"
     },
     "notLegalAdvice": {
       "title": "No es Asesoramiento Legal",
@@ -8701,7 +8702,7 @@ export default {
       "p1": "Las funciones identificadas como asistidas por IA usan Claude Sonnet 4.6 de Anthropic. Incluyen la Hoja de Ruta y chat, pulido de narrativas de mitigación, resúmenes de documentos, y generación y resumen de documentos para abogados.",
       "p2": "La Hoja de Ruta incluye un modo basado en reglas y puede usarlo si la IA no está disponible. En ese modo no se envían datos de la Hoja de Ruta a Anthropic. La mayoría de las demás funciones asistidas por IA muestran un error si Anthropic no está disponible.",
       "p3": "Las páginas estáticas de derechos, apoyo, evaluación y recursos no generan texto con IA en el momento de la solicitud. Su contenido se basa en fuentes legales públicas y datos seleccionados o a veces sintetizados, y puede estar incompleto, estimado, desactualizado, mal traducido o ser incorrecto.",
-      "p4": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si se reinicia. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Algunos metadatos de consentimiento, auditoría y seguridad pueden permanecer en la memoria hasta que se reinicie el servicio. Los registros operativos y de proveedores tienen plazos de conservación distintos.",
+      "p4": "Los registros de casos, comentarios y consentimientos relacionados suelen caducar en la memoria del servidor después de unas seis horas o antes si el servicio se reinicia. Una interrupción prolongada de la base de datos también puede causar la pérdida anticipada de los registros de casos. Usamos identificadores codificados temporales en una base de datos compartida para coordinar el borrado entre servidores. No contienen detalles del caso. Algunos metadatos de consentimiento, auditoría y seguridad pueden permanecer en la memoria hasta que se reinicie el servicio. Los registros operativos y de proveedores tienen plazos de conservación distintos.",
       "p5": "El texto generado por IA no sustituye el asesoramiento de un abogado y no se adapta a todos los hechos. La IA puede omitir información, equivocarse o producir citas desactualizadas. Verifique detalles, plazos y citas importantes con un abogado y fuentes oficiales vigentes.",
       "p6_pre": "Intentamos eliminar identificadores comunes antes del procesamiento con IA. Pueden quedar nombres, números de caso y otros datos identificativos. Evite compartir información personal innecesaria. Consulte nuestra",
       "p6_post": "para obtener detalles completos sobre el manejo de datos."

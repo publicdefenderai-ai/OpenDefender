@@ -627,3 +627,24 @@ describe('questionnaire facts sent to the mocked provider', () => {
       expect(prompt).not.toContain('In public or subsidized housing:');
     });
 });
+
+it.each(['stream', 'standard'])('sends structured case answers without chat narrative in the %s prompt', async mode => {
+  const input = {...BASE_CASE, selectedConcerns:['housing'], supervisionStatus:'parole',
+    incidentDescription:'synthetic-narrative-canary', messages:[{content:'synthetic-chat-canary'}]};
+  const result = makeMockApiResponse(VALID_CLAUDE_JSON);
+  if (mode === 'stream') {
+    mockMessagesStream.mockReturnValueOnce({
+      async *[Symbol.asyncIterator]() {
+        yield {type:'content_block_delta', delta:{type:'text_delta', text:result.content[0].text}};
+      },
+      finalMessage: async () => result,
+    });
+    await streamClaudeGuidance(input as any, () => {}, 'synthetic-chat-stream');
+  } else {
+    mockMessagesCreate.mockResolvedValueOnce(result);
+    await generateClaudeGuidance(input as any, 'synthetic-chat-standard');
+  }
+  const payload = JSON.stringify((mode === 'stream' ? mockMessagesStream : mockMessagesCreate).mock.calls.at(-1)![0]);
+  expect(payload).toContain('Supervision status: parole');
+  expect(payload).not.toMatch(/synthetic-(chat|narrative)-canary/);
+});

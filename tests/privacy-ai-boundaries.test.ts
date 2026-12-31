@@ -125,3 +125,101 @@ it('handles many CRLF blank lines without reinterpreting CRLF as two competing s
  const input='\u59d3\u540d:'+ '\r\n'.repeat(300) + '18 U.S.C. \u00a7 1343';
  expect(redactText(input)).toBe(input);
 });
+
+describe('multilingual identifiers in provider requests', () => {
+  const examples = [
+    ['A-Number: A123-456-789', '123', 'ID'],
+    ['USCIS # 119887766', '119887766', 'ID'],
+    ['A 011 223 344', '223', 'ID'],
+    ['A# 09876543', '09876543', 'ID'],
+    ['A7654321', '7654321', 'ID'],
+    ['Número de registro de extranjero: 987654321', '987654321', 'ID'],
+    ['外国人登记号码：１２３４５６７８９', '１２３４５６７８９', 'ID'],
+    ['Passport number is X23233456', 'X23233456', 'PASSPORT'],
+    ['Pasaporte n.º MX0987654', 'MX0987654', 'PASSPORT'],
+    ['护 照 号 码 ： E 1 2 3 4 5 6 7 8', 'E12345678', 'PASSPORT'],
+    ["Driver's Licence No. QX-8765123", '8765123', 'ID'],
+    ['DL #: F123-4567-8901', '8901', 'ID'],
+    ['Licencia de conducir: ZX4215687', 'ZX4215687', 'ID'],
+    ['驾驶证号：B7823512', 'B7823512', 'ID'],
+    ['Dirección: Calle de la Aurora 427, Piso 2, Madrid', 'Aurora', 'ADDRESS'],
+    ['Vivo en la Calle Nube 672.', 'Nube', 'ADDRESS'],
+    ['Domicilio: 456 Avenida del Bosque, apartamento 23', 'Bosque', 'ADDRESS'],
+    ['住 址：北 京 市 海 淀 区 青 云 路 88 号 3 栋 102 室。', '青云', 'ADDRESS'],
+    ['上海市浦东新区云杉路567号3单元', '云杉', 'ADDRESS'],
+    ['Nombre del cliente: Zuleima Pérez del Valle', 'Valle', 'NAME'],
+    ['Me llamo Zuleima Pérez y vivo en Madrid.', 'Zuleima', 'NAME'],
+    ['Client: Riven Exampleton', 'Exampleton', 'NAME'],
+    ['Respondent: Ji-Hyun Quill', 'Quill', 'NAME'],
+    ['被告人：王小文', '王小文', 'NAME'],
+  ];
+  it.each(examples)('masks %s without swallowing the next field', (input, secret, kind) => {
+    const result = redactText(input + '; 18 U.S.C. § 1343\nHearing: 2030-10-12');
+    expect(result.replace(/\s/g, '')).not.toContain(secret);
+    expect(result).toContain('[REDACTED_' + kind + ']');
+    expect(result).toContain('18 U.S.C. § 1343');
+    expect(result).toContain('2030-10-12');
+  });
+
+  const passage = [
+    'A-Number: A123-456-789; Passport No. QZ4331122; Licencia de conducir: ZX4215687',
+    'Nombre del cliente: Zuleima Pérez del Valle. Dirección: Calle de la Aurora 427, Piso 2, Madrid',
+    '住址：北京市海淀区青云路88号3栋102室。护照号码：E12345678；驾驶证号：B7823512',
+    'Client: Riven Exampleton; 被告人：王小文。 Hearing: 2030-10-12. 18 U.S.C. § 1343.',
+    'community support',
+  ].join('\n');
+  function checkRequests(requests: unknown[]) {
+    expect(requests.length).toBeGreaterThan(0);
+    const sent = JSON.stringify(requests);
+    for (const secret of ['123-456', '789', 'QZ4331122', 'ZX4215687', 'Zuleima', 'Pérez', 'Valle', 'Aurora', '427', 'Madrid', '海淀', '青云', '102室', 'E12345678', 'B7823512', 'Exampleton', '王小文']) {
+      expect(sent).not.toContain(secret);
+    }
+    for (const retained of ['community support', '18 U.S.C. § 1343', '2030-10-12']) expect(sent).toContain(retained);
+  }
+
+  it('protects single and batch summaries', async () => {
+    const document = { file: Buffer.from(passage), mimeType: 'text/plain', filename: 'synthetic-form.txt' };
+    mocks.batchCreate.mockResolvedValue({ id: 'synthetic-batch', created_at: '2030-01-01' });
+    await summarizeDocument(document);
+    await createSummaryBatch([document]);
+    checkRequests(mocks.create.mock.calls);
+    checkRequests(mocks.batchCreate.mock.calls);
+  });
+
+  it('protects the mitigation narrative, including repeated client names', async () => {
+    mocks.create.mockResolvedValueOnce({content:[{type:'text',text:'community support'}],usage:{input_tokens:1,output_tokens:1}});
+    const result = await polishMitigationNarrative({clientName:'Vesper Testwell', additionalContext:'VESPER   TESTWELL has ' + passage});
+    expect(result.success).toBe(true);
+    checkRequests(mocks.create.mock.calls);
+    expect(JSON.stringify(mocks.create.mock.calls)).not.toMatch(/Testwell/i);
+  });
+
+  it('keeps names on the local attorney document but out of generated sections', async () => {
+    const {generateDocument, clearSessionDocuments} = await import('../server/services/attorney-docs/document-generator');
+    const sessionId = 'synthetic-privacy';
+    try {
+      const doc = await generateDocument({sessionId, templateId:'motion-to-continue', jurisdiction:'CA', courtType:'state', formData:{
+        courtName:'Trial Court', caseNumber:'CR1234567', defendantName:'Vesper Testwell', currentHearingDate:'2030-10-12',
+        currentHearingTime:'09:00', hearingType:'trial', primaryReason:'other', priorContinuances:'0', custodyStatus:'out_of_custody',
+        speedyTrialWaiver:'not_applicable', oppositionPosition:'unknown', attorneyName:'Tavi Demoquill',
+        address:'Sample address', phone:'202-555-0147', email:'legal@example.invalid',
+        reasonExplanation:'VESPER TESTWELL and Tavi Demoquill requested community support.\n' + passage,
+      }});
+      expect(JSON.stringify(doc.sections)).toContain('Vesper Testwell');
+      checkRequests(mocks.create.mock.calls);
+      expect(JSON.stringify(mocks.create.mock.calls)).not.toMatch(/Testwell|Demoquill/i);
+    } finally {
+      clearSessionDocuments(sessionId);
+    }
+  });
+});
+
+it('keeps hearing dates, license discussion and non-person headings intact', () => {
+  const text = 'Passport renewal is pending. The court denied a license in 2023.\nCharge name: Theft of property.\n证人在法庭作证。';
+  expect(redactText(text)).toBe(text);
+  const fields = redactText('出生日期：【1990】年5月1日 18 U.S.C. § 1343\n住址：北京市海淀区青云路88号，开庭日期2030年1月1日');
+  expect(fields).toContain('18 U.S.C. § 1343');
+  expect(fields).toContain('开庭日期2030年1月1日');
+  expect(fields).not.toMatch(/1990|青云/);
+  expect(redactText('DOB: 1990-01-02. Driver’s license # is D4523901.')).not.toMatch(/1990|D4523901/);
+});

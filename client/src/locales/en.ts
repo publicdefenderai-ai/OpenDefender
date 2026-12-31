@@ -5522,7 +5522,7 @@ export default {
     "hero": {
       "title": "Privacy Policy",
       "subtitle": "We are committed to protecting your privacy. This policy explains how we handle your information.",
-      "lastUpdated": "Last Updated: December 3, 2026"
+      "lastUpdated": "Last Updated: December 31, 2026"
     },
     "notice": {
       "title": "Privacy-First Platform:",
@@ -5532,7 +5532,7 @@ export default {
       "title": "Our Privacy Principles",
       "noPersonalData": {
         "title": "Data Minimization",
-        "description": "Public guidance does not require a name, email address, or phone number. We use an essential six-hour session cookie for security and record ownership. Case records are held in temporary server memory and expire after about six hours, or sooner on service restart."
+        "description": "Public guidance does not require a name, email address, or phone number. We use an essential six-hour session cookie for security and record ownership. Case records are held in temporary server memory and expire after about six hours, or sooner on restart or during a prolonged database outage."
       },
       "anonymizedData": {
         "title": "Aggregate usage information",
@@ -5553,7 +5553,7 @@ export default {
       "summary": "How information is handled depends on the tool. Some tools keep your answers in your browser; AI-assisted tools send information for processing. The distinctions below explain what leaves your device.",
       "memoryOnly": {
         "title": "What is stored — and what is not",
-        "description": "Case inputs and generated guidance are held in temporary server memory rather than a persistent public case database. AI features process the fields or document text needed for the request. Free-text fields and chat messages can contain identifying or sensitive case details. Automated redaction is an additional safeguard and may miss those details."
+        "description": "OpenDefender processes case answers on its servers and holds case records and generated guidance in temporary memory. For Case Guidance, including guided chat, the AI prompt uses structured answers. It does not include the chat transcript or a free-text incident description. Other AI tools can send text from forms or documents, and automated redaction can miss identifying details."
       },
       "piiRedaction": {
         "title": "Additional safeguard: automated redaction before AI processing",
@@ -5561,7 +5561,7 @@ export default {
       },
       "autoDelete": {
         "title": "Short-lived case records",
-        "description": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules."
+        "description": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. A prolonged database outage can also cause early loss of case records. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules."
       },
       "serverRestart": {
         "title": "Forms and tools that work in your browser",
@@ -5645,7 +5645,8 @@ export default {
       "title": "Technical Details",
       "sessions": {
         "title": "Session Data and Cookies",
-        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels. If Case Guidance is interrupted, this tab may temporarily save your answers for recovery. They expire after six hours. In a suspended tab, saved answers may remain beyond six hours until the tab resumes."
+        "description": "OpenDefender uses an essential od.sid session cookie, normally valid for six hours, for security and record ownership. Browser storage also remembers settings such as language and theme and some tool-usage limits. We do not use advertising cookies or cross-site tracking pixels. If Case Guidance is interrupted, this tab may temporarily save your answers for recovery. They expire after six hours. In a suspended tab, saved answers may remain beyond six hours until the tab resumes.",
+        "checklists": "Your browser can remember your selected jurisdiction and which immigration checklist items you checked. Someone using the same browser profile may see them. Clearing Case Guidance does not clear these selections. Uncheck items or clear site data in this browser to remove saved selections."
       },
       "logs": {
         "title": "Server Logs",
@@ -5681,7 +5682,7 @@ export default {
       "description": "OpenDefender minimizes data and does not maintain user accounts for public guidance. The following practices apply:",
       "list": {
         "noDataStored": "No permanent public case database; case and feedback records expire from server memory after about six hours",
-        "sessionControl": "Closing the browser does not immediately erase server records; expiry or service restart clears temporary case records",
+        "sessionControl": "Closing the browser does not immediately erase server records. Temporary cases can be lost before they expire during a restart or prolonged database outage.",
         "noTracking": "No advertising cookies or cross-site tracking; an essential six-hour session cookie is used"
       }
     },
@@ -8684,7 +8685,7 @@ export default {
     "hero": {
       "title": "Legal Notice & Disclaimers",
       "subtitle": "Important information about using OpenDefender",
-      "lastUpdated": "Last updated: August 2026"
+      "lastUpdated": "Last updated: December 31, 2026"
     },
     "notLegalAdvice": {
       "title": "Not Legal Advice",
@@ -8695,7 +8696,7 @@ export default {
       "p1": "Features identified as AI-assisted use Anthropic's Claude Sonnet 4.6. They include Case Roadmap and chat guidance, mitigation narrative polishing, document summaries, and attorney document generation and summarization.",
       "p2": "The Case Roadmap includes a rules-based mode and can use that mode if AI is unavailable. In rules-based mode, no Roadmap input is sent to Anthropic. Most other AI-assisted features return an error if Anthropic is unavailable rather than silently substituting non-AI output.",
       "p3": "Static rights, support, screening, and resource pages do not generate their text with AI at request time. Their content draws from public legal sources and curated or sometimes synthesized datasets, and may still be incomplete, estimated, outdated, mistranslated, or wrong.",
-      "p4": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules.",
+      "p4": "Case, feedback and related consent records normally expire from server memory after about six hours or sooner on restart. A prolonged database outage can also cause early loss of case records. We use temporary coded identifiers in a shared database to coordinate deletion across servers. These identifiers contain no case details. Some consent, audit and security metadata may stay in memory until the service restarts. Operational logs and provider records follow separate retention schedules.",
       "p5": "AI-generated text is not a substitute for advice from a licensed attorney and is not tailored to every fact. AI can omit information, make mistakes, or produce outdated citations. Verify important details, deadlines, and citations with an attorney and current official sources.",
       "p6_pre": "We try to remove common identifiers before AI processing. Names, case numbers and other identifying details may remain. Avoid sharing unnecessary personal information. See our",
       "p6_post": "for the full details on data handling."

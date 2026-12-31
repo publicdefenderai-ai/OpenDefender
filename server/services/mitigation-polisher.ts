@@ -1,3 +1,4 @@
+import { maskKnownNames } from './identifier-fields';
 import { redactText } from "./pii-redactor";
 /**
  * Mitigation Builder — AI Narrative Polish Service
@@ -282,7 +283,7 @@ export async function polishMitigationNarrative(
   const filtered = filterFilled(fields);
   const knownName = filtered.clientName?.trim();
   const filled = Object.fromEntries(Object.entries(filtered).map(([key, value]) => [key,
-    key === 'clientName' ? '[REDACTED_NAME]' : redactText(knownName ? value.split(knownName).join('[REDACTED_NAME]') : value)
+    key === 'clientName' ? '[REDACTED_NAME]' : redactText(maskKnownNames(value, [knownName]))
   ])) as typeof filtered;
 
   // Need at least one narrative field (beyond metadata) to polish

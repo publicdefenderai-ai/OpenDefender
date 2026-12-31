@@ -28,7 +28,8 @@ for (const language of ["en", "es", "zh"] as const) {
       expect(JSON.stringify(supplement.inventory.rows)).not.toMatch(retired);
       expect({ en, es, zh }[language].translation.disclaimers.aiDisclosure.p1).not.toMatch(retired);
       const freeTextTerms = {en:'chat messages and other free-text input',es:'mensajes de chat y otros textos ingresados libremente',zh:'聊天消息和其他自由输入的文字'};
-      expect(supplement.inventory.rows[0][1]).toContain(freeTextTerms[language]);
+      expect(supplement.inventory.rows[0][1]).not.toContain(freeTextTerms[language]);
+      await expect(article).toContainText(policy.technical.sessions.checklists);
       await expect(article).toContainText(policy.caseData.memoryOnly.description);
 
       const published = [policy.hero, policy.principles, policy.caseData, documentCopy.title,
@@ -40,6 +41,8 @@ for (const language of ["en", "es", "zh"] as const) {
       await expect(article).not.toContainText(/24-hour|24 horas|24小时|makes? no server calls/i);
       await page.emulateMedia({ media: 'print' });
       await expect(article.getByText(supplement.externalLinks.body, { exact: true })).toBeVisible();
+      await expect(article.getByText(policy.technical.sessions.checklists, {exact: true})).toBeVisible();
+      await expect(article.getByText(policy.caseData.memoryOnly.description, {exact: true})).toBeVisible();
       await expect(article.getByText(documentCopy.summaryNotStored.description, { exact: true })).toBeVisible();
       await page.emulateMedia({ media: 'screen' });
       const index = article.getByRole("navigation", { name: policy.reader.index });

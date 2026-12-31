@@ -163,6 +163,7 @@ export default function PrivacyPolicy() {
           <p>
             {t('privacyPolicy.technical.sessions.description')}
           </p>
+          <p>{t('privacyPolicy.technical.sessions.checklists')}</p>
           <h3>
             {t('privacyPolicy.technical.logs.title')}
           </h3>

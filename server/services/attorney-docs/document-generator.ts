@@ -1,3 +1,4 @@
+import { maskKnownNames } from "../identifier-fields";
 import { redactText } from "../pii-redactor";
 /**
  * Document Generator Service
@@ -366,9 +367,9 @@ async function generateAISection(
     requestedCourt: formData.requestedCourt || "",
     changeReason: formData.changeReason || "",
     changeReasonExplanation: formData.changeReasonExplanation || "",
-    currentAddress: formData.currentAddress || "",
+    currentAddress: formData.currentAddress ? "[REDACTED_ADDRESS]" : "",
     dateOfRelocation: formData.dateOfRelocation || "",
-    priorAddress: formData.priorAddress || "",
+    priorAddress: formData.priorAddress ? "[REDACTED_ADDRESS]" : "",
     distanceToCurrentCourt: formData.distanceToCurrentCourt || "",
     distanceToRequestedCourt: formData.distanceToRequestedCourt || "",
     transportationHardship: formData.transportationHardship || "",
@@ -398,13 +399,13 @@ async function generateAISection(
     priorMotionDetails: formData.priorMotionDetails || "",
     wasInAbsentia: formData.wasInAbsentia || "",
     noticeDetails: formData.noticeDetails || "",
-    addressHistory: formData.addressHistory || "",
+    addressHistory: formData.addressHistory ? "[REDACTED_ADDRESS]" : "",
     exceptionalCircumstances: formData.exceptionalCircumstances || "",
     reliefSought: formData.reliefSought || "",
     // Habeas corpus petition fields
     convictionDate: formData.convictionDate || "",
     convictionCourt: formData.convictionCourt || "",
-    originalCaseNumber: formData.originalCaseNumber || "",
+    originalCaseNumber: formData.originalCaseNumber ? "[REDACTED_ID]" : "",
     convictionCharges: formData.convictionCharges || "",
     sentenceImposed: formData.sentenceImposed || "",
     sentenceDate: formData.sentenceDate || "",
@@ -428,14 +429,14 @@ async function generateAISection(
     // Motion to sever fields
     severanceType: formData.severanceType || "",
     numberOfCodefendants: formData.numberOfCodefendants || "",
-    codefendantNames: formData.codefendantNames || "",
+    codefendantNames: formData.codefendantNames ? "[REDACTED_NAME]" : "",
     chargesToSever: formData.chargesToSever || "",
     curingInstructions: formData.curingInstructions || "",
     prosecutionPosition: formData.prosecutionPosition || "",
     // Motion for judgment of acquittal fields
     trialStartDate: formData.trialStartDate || "",
     trialPhase: formData.trialPhase || "",
-    judgeAssigned: formData.judgeAssigned || "",
+    judgeAssigned: formData.judgeAssigned ? "[REDACTED_NAME]" : "",
     insufficientElements: formData.insufficientElements || "",
     missingEvidence: formData.missingEvidence || "",
     weaknessesInProsecution: formData.weaknessesInProsecution || "",
@@ -514,13 +515,13 @@ async function generateAISection(
     scientificCommunityRejection: formData.scientificCommunityRejection || "",
     relevanceAndPrejudice: formData.relevanceAndPrejudice || "",
     daubertHearingRequested: formData.daubertHearingRequested || "in_alternative",
-    defenseExpertName: formData.defenseExpertName || "",
+    defenseExpertName: formData.defenseExpertName ? "[REDACTED_NAME]" : "",
     defenseExpertCredentials: formData.defenseExpertCredentials || "",
     // Motion for withholding of removal / CAT protection fields
     countryOfOrigin: formData.countryOfOrigin || "",
     countryOfProposedRemoval: formData.countryOfProposedRemoval || "",
-    judgeName: formData.judgeName || "",
-    dhsAttorneyName: formData.dhsAttorneyName || "",
+    judgeName: formData.judgeName ? "[REDACTED_NAME]" : "",
+    dhsAttorneyName: formData.dhsAttorneyName ? "[REDACTED_NAME]" : "",
     protectedGround: formData.protectedGround || "",
     fearedHarmDescription: formData.fearedHarmDescription || "",
     pastPersecution: formData.pastPersecution || "",
@@ -538,8 +539,18 @@ async function generateAISection(
     serviceMethod: formData.serviceMethod || "",
   };
 
-  // Process template with safe data
-  const prompt = redactText(processTemplate(section.aiPromptTemplate, safeFormData));
+  // Known names may be repeated in free-text fields. Mask them in field
+  // values only so a name cannot change the template's own instructions.
+  const names = [
+    formData.defendantName, formData.respondentName, formData.petitionerName,
+    formData.attorneyName, formData.judgeName, formData.judgeAssigned, formData.dhsAttorneyName,
+    formData.expertName, formData.defenseExpertName, formData.probationOfficerName,
+    formData.prosecutorName, formData.opposingCounselName, formData.ijName,
+    ...((formData.codefendantNames || "").split(/[,;\n]/)),
+  ];
+  const prompt = redactText(processTemplate(section.aiPromptTemplate,
+    Object.fromEntries(Object.entries(safeFormData).map(([key, value]) =>
+      [key, value ? maskKnownNames(value, names) : value]))));
 
   // Select system prompt based on court type
   const systemPrompt = courtType === "immigration"
