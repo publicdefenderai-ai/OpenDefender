@@ -16,13 +16,12 @@
  * - **Names**: NLP-detected person names + context-based patterns
  * - **Organizations**: Detected but preserved for legal context
  * 
- * **Privacy Guarantee:**
- * All NLP processing runs locally using compromise.js - no external API calls.
- * User data never leaves this server.
+ * Name detection runs locally. Other services may send the resulting text to AI.
  */
 
 import { Redactor } from '@redactpii/node';
 import nlp from 'compromise';
+import { redactIdentifierFields } from './identifier-fields';
 import { errLog } from '../utils/dev-logger';
 
 /**
@@ -207,8 +206,19 @@ function detectNamesWithNLP(text: string): Array<{ text: string; start: number; 
     errLog('[PII Redactor] NLP name detection error', error);
   }
   
-  // Sort by position (reverse order for safe replacement)
-  return names.sort((a, b) => b.start - a.start);
+  // Merge overlapping person spans before editing. Applying two sets of
+  // offsets to already-replaced text can truncate adjacent words or markers.
+  const merged: typeof names = [];
+  for (const name of names.sort((a, b) => a.start - b.start)) {
+    const last = merged.at(-1);
+    if (last && name.start < last.end) {
+      last.end = Math.max(last.end, name.end);
+      last.text = text.slice(last.start, last.end);
+    } else {
+      merged.push(name);
+    }
+  }
+  return merged.reverse();
 }
 
 /**
@@ -217,13 +227,9 @@ function detectNamesWithNLP(text: string): Array<{ text: string; start: number; 
 const ADDITIONAL_PII_PATTERNS = {
   ADDRESS: /\b\d{1,5}\s+[A-Za-z0-9\s,.-]+(?:Street|St|Avenue|Ave|Road|Rd|Boulevard|Blvd|Lane|Ln|Drive|Dr|Court|Ct|Circle|Cir|Way|Place|Pl|Parkway|Pkwy|Apartment|Apt|Suite|Ste|Unit|#)\b(?:\s*(?:Apt|Apartment|Suite|Ste|Unit|#)?\s*[A-Za-z0-9-]*)?/gi,
   
-  DRIVERS_LICENSE: /\b(?:DL|ID|LIC|LICENSE)\b\s*[:#-]?\s*(?=[A-Z0-9]*\d)[A-Z0-9]{5,15}\b/gi,
-  
-  PASSPORT: /\b(?:PASSPORT|PP)[:\s#-]?[A-Z0-9]{6,12}\b/gi,
-  
   ACCOUNT_NUMBER: /\b(?:ACCOUNT|ACCT|ACC)[:\s#-]?[0-9]{6,17}\b/gi,
   
-  DOB: /\b(?:DOB|BIRTH|BORN)[:\s]*(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s+\d{4})\b/gi,
+  DOB: /\b(?:DOB|DATE OF BIRTH|BIRTH|BORN)[:\s]*(?:\d{4}[/-]\d{1,2}[/-]\d{1,2}|\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s+\d{4})\b/gi,
   
   // Context-based name detection (fallback for explicit patterns)
   NAME_WITH_STRONG_CONTEXT: /\b(?:my\s+name\s+(?:is|was)|I\s+(?:am|was)|I'm\s+|called\s+|named\s+|(?:Officer|Detective|Sergeant|Lieutenant|Captain|Chief|Judge|Mr\.|Mrs\.|Ms\.|Dr\.|Prof\.|Professor)\s+)((?:[A-Za-z'-]+|[A-Z]\.?)(?:\s+(?:[A-Za-z'-]+|[A-Z]\.?))*(?:\s+(?:Jr\.|Sr\.|III|IV|V|Esq\.))?)/gi,
@@ -254,7 +260,7 @@ const CHINESE_MULTILINE_NAME = new RegExp(
 const LABELLED_BIRTH_DATE = new RegExp(
   `((?:fecha de nacimiento|${CHINESE_BIRTH_DATE_LABEL})\\s*[:：]?\\s*)` +
   // Date-only glyphs include brackets observed in OCR; never consume the next field.
-  String.raw`[0-9０-９][0-9０-９年月日/ .\-\[\]【】()（）]{5,39}`,
+  String.raw`[\[【(（]?[0-9０-９][0-9０-９年月/ .\-\[\]【】()（）]{5,38}?(?:日|(?=[,，;；。]|\s+(?:[0-9]{1,3} U\.S\.C\.|§)|[^\d０-９年月日/ .\-\[\]【】()（）]|$))`,
   'giu',
 );
 
@@ -269,7 +275,7 @@ export function redactText(text: string | undefined): string {
   // Chinese OCR can space the label, connector and individual name characters.
   // Match only the labelled name span; never remove spaces from the whole document.
   // Remove labelled birth dates first; a nearby name match must not hide their label.
-  text = text
+  text = redactIdentifierFields(text.normalize("NFC"))
     .replace(LABELLED_BIRTH_DATE, '$1[REDACTED_DOB]')
     .replace(CHINESE_MULTILINE_NAME, '$1[REDACTED_NAME]')
     .replace(/(\b(?:my name is|client name|full name|me llamo|mi nombre es|nombre completo)\s*:?\s+)([\p{L}][\p{L}'’-]*(?:[ \t]+[\p{L}][\p{L}'’-]*){0,3})(?=[.,;\n]|$)/giu, '$1[REDACTED_NAME]')
@@ -303,8 +309,6 @@ export function redactText(text: string | undefined): string {
   });
   
   redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.ADDRESS, '[REDACTED_ADDRESS]');
-  redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.DRIVERS_LICENSE, '[REDACTED_ID]');
-  redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.PASSPORT, '[REDACTED_PASSPORT]');
   redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.ACCOUNT_NUMBER, '[REDACTED_ACCOUNT]');
   redacted = redacted.replace(ADDITIONAL_PII_PATTERNS.DOB, '[REDACTED_DOB]');
   
@@ -437,8 +441,7 @@ export function redactCaseDetails(caseDetails: CaseDetails): RedactionResult {
  * Check if PII redaction is enabled
  *
  * SECURITY: PII redaction is now MANDATORY and cannot be disabled.
- * This protects user privacy by ensuring sensitive information is always
- * scrubbed before being sent to external AI services.
+ * The detector can still miss sensitive information.
  *
  * Previously this could be disabled via DISABLE_PII_REDACTION env var,
  * but that option has been removed to prevent accidental exposure of
@@ -457,6 +460,7 @@ export function isPIIRedactionEnabled(): boolean {
 export function hasPII(text: string): boolean {
   if (!text) return false;
   
+  if (redactIdentifierFields(text) !== text) return true;
   // Check using @redactpii/node
   const hasBasicPII = redactor.hasPII(text);
   if (hasBasicPII) return true;
@@ -468,8 +472,6 @@ export function hasPII(text: string): boolean {
   // Check additional patterns
   const patterns = {
     ADDRESS: new RegExp(ADDITIONAL_PII_PATTERNS.ADDRESS.source, 'gi'),
-    DRIVERS_LICENSE: new RegExp(ADDITIONAL_PII_PATTERNS.DRIVERS_LICENSE.source, 'gi'),
-    PASSPORT: new RegExp(ADDITIONAL_PII_PATTERNS.PASSPORT.source, 'gi'),
     ACCOUNT_NUMBER: new RegExp(ADDITIONAL_PII_PATTERNS.ACCOUNT_NUMBER.source, 'gi'),
     DOB: new RegExp(ADDITIONAL_PII_PATTERNS.DOB.source, 'gi'),
     NAME_WITH_STRONG_CONTEXT: new RegExp(ADDITIONAL_PII_PATTERNS.NAME_WITH_STRONG_CONTEXT.source, 'gi'),

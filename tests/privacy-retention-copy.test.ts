@@ -81,3 +81,17 @@ for (const [lang, locale] of Object.entries({ en, es, zh })) {
     expect(disclaimers.publicApi.item1).toMatch(/search terms|términos de búsqueda|搜索词/);
   });
 }
+
+for (const [lang, locale] of Object.entries({ en, es, zh })) {
+  it('separates chat transcript, structured answers, local checklists and service interruptions in ' + lang, () => {
+    const {privacyPolicy: policy, disclaimers} = locale.translation;
+    const inventory = privacySupplementCopy[lang as keyof typeof privacySupplementCopy].inventory;
+    expect(inventory.rows[0][1]).toMatch(/citizenship|ciudadanía|公民身份/);
+    expect(policy.caseData.memoryOnly.description).toMatch(/does not include the chat transcript|No se incluye la transcripción del chat|不包括聊天记录/);
+    expect(policy.technical.sessions.checklists).toMatch(/immigration checklist|listas de inmigración|移民事务清单/);
+    expect(policy.technical.sessions.checklists).toMatch(/clear site data|borre los datos|清除此网站的数据/);
+    for (const copy of [policy.caseData.autoDelete.description, disclaimers.aiDisclosure.p4]) {
+      expect(copy).toMatch(/prolonged database outage|interrupción prolongada|数据库长时间中断/);
+    }
+  });
+}
