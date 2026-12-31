@@ -702,7 +702,7 @@ The user exported guidance before selecting a case stage. Despite the system pro
     if (urgency.dependents === 'active') {
       urgencyLines.push('DEPENDENTS - ACTIVE: Caregiver situation for children or dependents is uncertain. Include guidance on identifying and documenting a caregiver plan immediately, notifying schools and care providers, and what documentation to prepare.');
     } else if (urgency.dependents === 'emergency') {
-      urgencyLines.push('DEPENDENTS - EMERGENCY: Child welfare agency has been involved or reached out. This requires immediate action. Include specific rights during child welfare investigations, importance of legal representation in family court proceedings, and that responding promptly and cooperatively to the agency is important. Referral to family law legal aid.');
+      urgencyLines.push('DEPENDENTS - EMERGENCY: Child welfare agency has been involved or reached out. Flag meeting and court dates for review. Include the option to speak with counsel before discussing allegations and a family law legal aid referral. Do not advise giving statements or assume the allegations are true.');
     }
 
     if (urgency.immigration === 'active') {

@@ -484,7 +484,7 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
     for (const item of support.items) {
       checkPageBreak(48);
       doc.setFont(FONT_NAME, 'bold');
-      yPosition = addText(item.title, margin, yPosition);
+      yPosition = addText(item.priority ? support.urgent + ' · ' + item.title : item.title, margin, yPosition);
       doc.setFont(FONT_NAME, 'normal');
       yPosition = addText(item.detail, margin, yPosition);
       if (item.href) yPosition = addText('opendefender.ai' + item.href, margin, yPosition);

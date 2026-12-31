@@ -13,10 +13,11 @@ interface Props {
 
 export function GuidanceSupport({topics, language, navigate}: Props) {
   if (!topics.length) return null;
-  const {heading, more, items} = supportCopy(topics, language);
-  const visible = navigate ? Math.max(3, items.filter(item => item.priority).length) : items.length;
-  const rows = items.map(({key, title, detail, href}) => (
+  const {heading, more, urgent, items} = supportCopy(topics, language);
+  const visible = navigate ? Math.max(3, items.reduce((count, item, i) => item.pinned ? i + 1 : count, 0)) : items.length;
+  const rows = items.map(({key, title, detail, href, priority}) => (
     <li key={key} className="min-w-0 break-inside-avoid">
+      {priority && <span className="block font-semibold text-destructive" data-testid="support-urgent">{urgent}</span>}
       {href && navigate ? (
         <a href={href} className="font-semibold underline underline-offset-4" onClick={event => {
           if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

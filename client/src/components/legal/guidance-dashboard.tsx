@@ -8,6 +8,7 @@ import { requiresOhioChargeConfirmation, ohioChargesAreCurrent, canOutputOhioPla
 import { ChargeTranslationSupplement } from "./charge-translation-supplement";
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
 import { translationUnavailableNotice } from "@shared/translation-unavailable-notice";
+import { supportCopy } from "../../locales/guidance-support";
 import { supportTopics } from "../../lib/guidance-support";
 import { BrowserSupport, GuidanceSupport } from "./guidance-support";
 import React, { useState, useCallback, useEffect } from "react";
@@ -1245,6 +1246,9 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
           
         </CardHeader>
       </Card>
+      {topics.length > 0 && <p className="text-sm print:hidden" data-testid="support-export-notice">
+        {supportCopy([], i18n.language).exportNotice}
+      </p>}
       {/* Safety flag notice — shown when server stripped dangerous content */}
       {guidance.dangerFlags && guidance.dangerFlags.length > 0 && (
         <Alert className="border-orange-300 bg-orange-50 dark:bg-orange-900/20" data-testid="banner-safety-flag">
@@ -2205,6 +2209,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
             </AlertDialogTitle>
             <AlertDialogDescription asChild>
               <div className="space-y-3 text-left">
+                {topics.length > 0 && <p>{supportCopy([], i18n.language).exportNotice}</p>}
                 <p>{t('exportWarning.intro', 'This document contains details about your legal situation that you provided. Please be aware:')}</p>
                 <ul className="space-y-2 text-sm">
                   <li className="flex items-start gap-2">

@@ -183,6 +183,8 @@ for (const [language, order, care, license] of [
     await expect(support).toBeVisible();
     expect(submitted).toMatchObject({supervisionStatus:'both',hasMinorChildren:true,priorConvictions:true});
     expect(submitted).not.toHaveProperty('browserTopics');
+    expect(submitted.civilUrgency).toEqual({dependents:'active', housing:'active'});
+    await expect(screen.getByTestId('support-export-notice')).toBeVisible();
     await expect(screen).toContainText('Existing case guidance');
     await expect(screen).toContainText('Existing alert');
     await expect(support.getByRole('link',{name:care})).toHaveAttribute('href','/support/family-care');
@@ -214,6 +216,7 @@ for (const [language, order, care, license] of [
     expect(await page.evaluate(()=>sessionStorage.getItem('open-defender:case-guidance-recovery'))).toBeNull();
     await page.goto('/case-guidance?session=design-results');
     await expect(screen).toContainText(guidance.overview);
+    await expect(screen.getByTestId('guidance-support')).toContainText(/Reopened guidance|Orientación reabierta|重新打开的指导/);
     await expect(screen).not.toContainText(order);
     await expect(screen).not.toContainText(license);
   });
@@ -673,5 +676,40 @@ for (const locale of ['en','es','zh'] as const) {
     const notice=await status.innerText();
     await page.emulateMedia({media:'print'});
     await expect(page.getByTestId('print-guidance-plan')).toHaveText(notice);
+  });
+}
+
+for (const language of ['en','es','zh']) {
+  test('mixed urgent topics stay visible before and after printing in ' + language, async ({page}) => {
+    await setup(page, language);
+    await page.setViewportSize({width:320,height:800});
+    await page.addInitScript(() => {
+      sessionStorage.setItem('open-defender:case-guidance-recovery',JSON.stringify({
+        expiresAt:Date.now()+3600000, guidanceTimedOut:true, reviewingTimedOutAnswers:false,
+        guidanceRecoveryError:false, guidanceRecoveryOffline:false,
+        pendingGuidanceData:{
+          jurisdiction:'OR', charges:[], chargesUnknown:true, caseStage:'pretrial', custodyStatus:'detained',
+          hasAttorney:false, guidanceMode:'rules', supervisionStatus:'parole', citizenshipStatus:'non_citizen',
+          priorConvictions:true, hasMinorChildren:true, hasProfessionalLicense:true,
+          selectedConcerns:['familyCare','immigration','employment','housing','transportation'],
+          civilUrgency:{dependents:'emergency',immigration:'emergency',housing:'emergency',employment:'emergency'},
+        },
+      }));
+    });
+    await page.route('**/api/legal-guidance/rules', route => route.fulfill({json:{success:true,sessionId:'urgent',guidance}}));
+    await page.goto('/case-guidance');
+    await page.getByTestId('button-use-rules-guidance').click();
+    const panel = page.getByTestId('guidance-dashboard').getByTestId('guidance-support');
+    await expect(panel.getByTestId('support-urgent')).toHaveCount(5);
+    await expect(panel.locator('a[href$="know-your-rights"]')).toBeVisible();
+    await expect(panel.locator('a[href$="find-attorney"]')).toBeVisible();
+    await expect(panel.getByText(/^(Parole|Libertad bajo palabra \(parole\)|假释)$/)).toBeVisible();
+    await expect(panel.locator('a[href$="family-care"]')).toHaveCount(2);
+    await checkBounds(page, '[data-testid="guidance-support"] :is(a,strong,p,summary)');
+    await page.emulateMedia({media:'print'});
+    const printed = page.getByTestId('print-guidance-plan').getByTestId('guidance-support');
+    await expect(printed.getByTestId('support-urgent')).toHaveCount(5);
+    await expect(printed).toContainText(/ICE/);
+    await expect(printed).toContainText(/recorded|grabarse|录音/);
   });
 }

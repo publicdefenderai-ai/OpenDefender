@@ -18,18 +18,19 @@ export function supportTopics(answers: Answers): SupportTopic[] {
 
   // Back navigation can leave an old follow-up answer behind. Only consult
   // it while the corresponding concern is still selected.
+  const detained = answers.custodyStatus === "detained";
   const care = concerns.has("childcare") || concerns.has("familyCare");
-  if (care && urgency?.dependents === "emergency") now.push("agency");
-  else if (care && urgency?.dependents === "active") {
-    (answers.custodyStatus === "detained" ? now : active).push(
-      answers.custodyStatus === "detained" ? "careWhileDetained" : "careGap");
-  } else if (answers.hasMinorChildren === true) other.push("children");
-  else if (care) other.push("dependents");
+  const agency = care && urgency?.dependents === "emergency";
+  if (agency) now.push("agency");
+  if (detained && (care || answers.hasMinorChildren === true)) now.push("careWhileDetained");
+  else if (care && urgency?.dependents === "active") active.push("careGap");
+  else if (!agency && answers.hasMinorChildren === true) other.push("children");
+  else if (!agency && care) other.push("dependents");
 
+  const review = answers.citizenshipStatus === "non_citizen";
   if (concerns.has("immigration") && urgency?.immigration === "emergency") now.push("immigrationNotice");
   else if (concerns.has("immigration") && urgency?.immigration === "active") active.push("immigrationCase");
-  else if (answers.citizenshipStatus === "non_citizen") other.push("immigrationReview");
-  else if (concerns.has("immigration")) other.push("immigrationHelp");
+  else if (!review && concerns.has("immigration")) other.push("immigrationHelp");
 
   if (concerns.has("housing") && urgency?.housing === "emergency") now.push("housingNotice");
   else if (concerns.has("housing") && urgency?.housing === "active") active.push("landlord");
@@ -39,7 +40,7 @@ export function supportTopics(answers: Answers): SupportTopic[] {
   if (concerns.has("employment")) {
     if (urgency?.employment === "emergency") now.push("workChange");
     else if (urgency?.employment === "active") active.push("employer");
-    else other.push("work");
+    else other.push(detained ? "detainedWork" : "work");
   }
 
   const questions: SupportTopic[] = [];
@@ -49,10 +50,21 @@ export function supportTopics(answers: Answers): SupportTopic[] {
     case "both": questions.push("both"); break;
     case "unsure": questions.push("supervision"); break;
   }
+  if (review) questions.push("immigrationReview");
   if (answers.priorConvictions === true) questions.push("prior");
   if (answers.hasProfessionalLicense === true) questions.push("license");
   for (const topic of ["personalHealth", "mentalHealth", "transportation", "courtLogistics", "finances", "reputation"] as const) {
-    if (concerns.has(topic)) other.push(topic);
+    if (!concerns.has(topic)) continue;
+    if (detained && topic === "transportation") other.push("detainedTransport");
+    else if (detained && topic === "personalHealth") other.push("detainedHealth");
+    else other.push(topic);
   }
   return [...now, ...active, ...questions, ...other];
+}
+
+// Saved guidance does not retain all follow-ups. Never reinterpret missing
+// urgency as "routine" or reconstruct sensitive facts from narrative text.
+export function reopenedTopics(answers: Answers): SupportTopic[] {
+  const routine = new Set<SupportTopic>(["children", "dependents", "housing", "work", "detainedWork", "immigrationHelp"]);
+  return ["savedLimit", ...supportTopics(answers).filter(key => !routine.has(key))];
 }

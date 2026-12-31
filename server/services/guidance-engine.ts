@@ -1344,14 +1344,12 @@ function buildCollateralConsequences(caseData: CaseData, chargeType: string | st
 
   // Supervision / probation / parole
   if (['probation', 'parole', 'both'].includes(caseData.supervisionStatus ?? '')) {
-    const isParole = caseData.supervisionStatus === 'parole';
+    const supervision = caseData.supervisionStatus === 'both' ? 'probation and parole' : caseData.supervisionStatus;
     items.push({
       category: 'supervision_revocation',
-      consequence: isParole
-        ? 'A new arrest or conviction can trigger a parole revocation hearing and return you to prison to serve the remainder of your sentence.'
-        : 'A new charge may be reported to your probation officer and can trigger a revocation hearing, leading to incarceration.',
-      timing: 'Upon arrest or conviction',
-      actionNote: `Tell your attorney about your ${isParole ? 'parole' : 'probation'} status immediately — they must factor this into every decision, including bail and plea discussions.`,
+      consequence: `A new case may lead to a separate review of ${supervision} conditions. The outcome depends on the order and the facts.`,
+      timing: 'Depends on the terms of each order',
+      actionNote: `A lawyer can check each ${supervision} order for reporting requirements and hearing dates.`,
     });
   }
 
@@ -1379,19 +1377,18 @@ function buildCollateralConsequences(caseData: CaseData, chargeType: string | st
   if (caseData.hasProfessionalLicense === true) {
     items.push({
       category: 'employment',
-      consequence: 'Most state licensing boards (medical, legal, nursing, teaching, contracting, financial, etc.) require self-reporting of arrests and convictions. Failure to report can result in separate disciplinary action beyond the criminal case.',
-      timing: 'Upon arrest, charge, or conviction (varies by board)',
-      actionNote: 'Review your license board\'s reporting rules with your attorney. Proactive disclosure is almost always better than discovery by the board.',
+      consequence: 'A professional licensing board may review a case separately from the criminal court.',
+      timing: 'Depends on the license and board rules',
+      actionNote: 'A lawyer can help check which events, if any, require reporting and whether a deadline applies.',
     });
   }
 
-  // Public housing / housing assistance
   if (caseData.hasHousingAssistance === true) {
     items.push({
       category: 'housing',
-      consequence: 'Convictions for certain offenses — especially drug charges and crimes involving violence — can result in mandatory eviction from public housing or termination of housing vouchers under federal rules (24 CFR Part 966).',
-      timing: 'Upon conviction or guilty plea',
-      actionNote: 'Notify your attorney that you receive housing assistance. The type of charge and local housing authority discretion both matter here.',
+      consequence: 'A case may affect housing assistance depending on the program, lease and circumstances.',
+      timing: 'Depends on the applicable rules and any notice',
+      actionNote: 'A housing advocate can help identify review options and response dates.',
     });
   }
 
@@ -1455,7 +1452,7 @@ function buildUncertainties(caseData: CaseData, jurisdictionData: any, fallbackC
   if (caseData.hasProfessionalLicense === null || caseData.hasProfessionalLicense === undefined) {
     items.push({
       area: 'Professional License',
-      note: 'You did not indicate whether you hold a professional license (nursing, teaching, CDL, contracting, etc.). Most licensing boards require self-reporting of arrests and convictions — failure to report can result in separate disciplinary action. Tell your attorney if this applies to you.',
+      note: 'If you hold a professional license, a lawyer can check the board rules for any reporting requirements.',
     });
   }
 
@@ -1463,7 +1460,7 @@ function buildUncertainties(caseData: CaseData, jurisdictionData: any, fallbackC
   if (caseData.hasHousingAssistance === null || caseData.hasHousingAssistance === undefined) {
     items.push({
       area: 'Public / Subsidized Housing',
-      note: 'You did not indicate whether you receive housing assistance. Convictions for certain offenses — especially drug charges — can trigger mandatory eviction from public housing or loss of housing vouchers under federal rules. Tell your attorney if this applies to you.',
+      note: 'If you receive housing assistance, a housing advocate can review your lease, program rules and any notices.',
     });
   }
 

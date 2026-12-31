@@ -1081,7 +1081,7 @@ function ChatConversation() {
     const support = supportCopy(supportTopics(data.caseData), i18n.language);
     if (support.items.length) {
       formattedContent += `\n\n**${support.heading}**\n` +
-        support.items.map(item => `• **${item.title}** ${item.detail}`).join("\n");
+        support.items.map(item => `• **${item.priority ? support.urgent + " · " : ""}${item.title}** ${item.detail}${item.href ? " [opendefender.ai" + item.href + "](" + item.href + ")" : ""}`).join("\n");
     }
 
     // Add Documents You Should Have section based on case stage
@@ -1498,6 +1498,7 @@ function ChatConversation() {
             </AlertDialogTitle>
             <AlertDialogDescription asChild>
               <div className="space-y-3 text-left">
+                <p>{supportCopy([], i18n.language).exportNotice}</p>
                 <p>{t('exportWarning.intro', 'This document contains details about your legal situation that you provided. Please be aware:')}</p>
                 <ul className="space-y-2 text-sm">
                   <li className="flex items-start gap-2">

@@ -3,6 +3,29 @@
 type Entry = readonly [title: string, detail: string];
 type Topic = { priority?: boolean; href?: string; en: Entry; es: Entry; zh: Entry };
 const topics = {
+  savedLimit: {
+    en: ["Reopened guidance", "Some answers, including urgent follow-ups, may be missing here. A missing topic does not mean a concern has ended. A new session can include updated answers."],
+    es: ["Orientación reabierta", "Aquí pueden faltar respuestas, incluidas las de seguimiento urgente. Que no aparezca un tema no significa que se haya resuelto. Una nueva sesión permite actualizar las respuestas."],
+    zh: ["重新打开的指导", "这里可能缺少部分回答，包括关于紧急情况的后续回答。未显示某个问题并不代表问题已解决。可以在新会话中更新回答。"],
+  },
+  detainedWork: {
+    href: "/support/employment",
+    en: ["Work during detention", "Who can check the absence policy and help communicate with work without discussing the allegations?"],
+    es: ["Trabajo durante la detención", "¿Quién puede revisar las normas sobre ausencias y ayudar a comunicarse con el trabajo sin hablar de las acusaciones?"],
+    zh: ["拘留期间的工作安排", "谁可以核实缺勤规定，并在不讨论指控的情况下协助联系单位？"],
+  },
+  detainedTransport: {
+    href: "/support/court-logistics",
+    en: ["Attending court from custody", "Who at the facility can confirm whether the hearing is by video or requires transport?"],
+    es: ["Comparecer desde el centro de detención", "¿Quién en el centro puede confirmar si la audiencia será por video o si se requiere traslado?"],
+    zh: ["拘留期间出庭", "拘留场所的哪位工作人员能确认是视频出庭还是需要押送到法院？"],
+  },
+  detainedHealth: {
+    href: "/support/personal-health",
+    en: ["Medical care in custody", "How can I reach the medical team at the facility about a prescription or interruption in care?"],
+    es: ["Atención médica en detención", "¿Cómo puedo hablar con el equipo médico del centro sobre una receta o interrupción del tratamiento?"],
+    zh: ["拘留期间的医疗服务", "处方用药或治疗中断时，如何联系拘留场所的医务人员？"],
+  },
   probation: {
     en: ["Probation", "What does my probation order say about reporting an arrest, citation or charge? Is there a separate hearing or deadline to check?"],
     es: ["Libertad condicional (probation)", "¿Qué dice mi orden de probation sobre informar de un arresto, una citación o un cargo? ¿Hay otra audiencia o algún plazo que confirmar?"],
@@ -43,30 +66,30 @@ const topics = {
   careGap: {
     priority: true,
     href: "/support/family-care",
-    en: ["Finding a caregiver", "Who could cover the next few hours? A second contact, a handoff time and a list of care needs can help if the first person is unavailable."],
-    es: ["Encontrar a alguien que cuide", "¿Quién podría ayudar en las próximas horas? Si esa persona no está disponible, puede servir tener otro contacto, un horario de relevo y una lista de necesidades."],
-    zh: ["寻找照护人", "接下来几小时谁能帮忙照护？如果首选的人无法前来，备用联系人、交接时间和照护清单会有帮助。"],
+    en: ["Finding a caregiver", "Who could help with care, and when? A second contact, a handoff time and a list of care needs can help if the first person is unavailable."],
+    es: ["Encontrar a alguien que cuide", "¿Quién podría ayudar con el cuidado y cuándo? Si esa persona no está disponible, puede servir tener otro contacto, un horario de relevo y una lista de necesidades."],
+    zh: ["寻找照护人", "谁可以帮忙照护，什么时候可以帮忙？如果首选的人无法前来，备用联系人、交接时间和照护清单会有帮助。"],
   },
   careWhileDetained: {
     priority: true,
     href: "/support/family-care",
-    en: ["Care during detention", "If you can reach someone you trust, could they confirm who is providing care now, who can take over and what medication or other supplies are needed?"],
-    es: ["Cuidados durante la detención", "Si puede comunicarse con alguien de confianza, ¿podría confirmar quién cuida ahora, quién puede relevarle y qué medicamentos u otros suministros hacen falta?"],
-    zh: ["拘留期间的照护", "如果能联系到信任的人，对方能否确认目前由谁照护、谁能接替，以及需要哪些药物或用品？"],
+    en: ["Care during detention", "Personal calls from jail may be recorded. If you can reach someone you trust, could they confirm who is providing care now, who can take over and what medication or other supplies are needed?"],
+    es: ["Cuidados durante la detención", "Las llamadas personales desde la cárcel pueden grabarse. Si puede comunicarse con alguien de confianza, ¿podría confirmar quién cuida ahora, quién puede relevarle y qué medicamentos u otros suministros hacen falta?"],
+    zh: ["拘留期间的照护", "拘留期间的私人通话可能会被录音。如果能联系到信任的人，对方能否确认目前由谁照护、谁能接替，以及需要哪些药物或用品？"],
   },
   agency: {
     priority: true,
     href: "/support/family-care",
-    en: ["Child welfare contact", "An agency letter or call record can help a lawyer identify any meeting dates. Who can help coordinate the family matter with the criminal case?"],
-    es: ["Contacto con protección infantil", "Una carta o el registro de una llamada puede ayudar a un abogado a identificar fechas de reuniones. ¿Quién puede coordinar el asunto familiar con el caso penal?"],
-    zh: ["儿童福利机构的联系", "机构来信或通话记录可帮助律师核实会面日期。谁能协助协调家庭事务与刑事案件？"],
+    en: ["Child welfare contact", "What meeting or court dates are coming up? Could I speak with a lawyer before discussing the allegations with the agency?"],
+    es: ["Contacto con protección infantil", "¿Qué reuniones o citas judiciales se acercan? ¿Podría hablar con un abogado antes de comentar las acusaciones con la agencia?"],
+    zh: ["儿童福利机构的联系", "有哪些即将到来的会面或开庭日期？在与该机构讨论指控前，我能否先咨询律师？"],
   },
   immigrationNotice: {
     priority: true,
-    href: "/immigration-guidance/find-attorney",
-    en: ["Immigration contact or notice", "What does the notice or contact mean? Are there dates separate from criminal court that an immigration lawyer can check?"],
-    es: ["Contacto o aviso de inmigración", "¿Qué significa el aviso o contacto? ¿Hay fechas distintas a las del tribunal penal que pueda revisar un abogado de inmigración?"],
-    zh: ["移民部门的联系或通知", "这次联系或通知意味着什么？除了刑事法院的日期，是否还有其他日期需要移民律师核实？"],
+    href: "/immigration-guidance/know-your-rights",
+    en: ["Immigration contact or notice", "What does the contact, notice or ICE detainer request mean for me? Are there dates separate from criminal court that an immigration lawyer can check?"],
+    es: ["Contacto o aviso de inmigración", "¿Qué significa para mí el contacto, el aviso o la solicitud de retención de ICE? ¿Hay fechas distintas a las del tribunal penal que pueda revisar un abogado de inmigración?"],
+    zh: ["移民部门的联系或通知", "这次联系、通知或美国移民与海关执法局（ICE）的拘留请求对我意味着什么？除了刑事法院的日期，是否还有其他日期需要移民律师核实？"],
   },
   immigrationCase: {
     priority: true,
@@ -90,9 +113,9 @@ const topics = {
   housingNotice: {
     priority: true,
     href: "/support/housing",
-    en: ["Housing deadlines", "A housing notice may list a response date or hearing. A housing advocate can help identify which date matters and where to get help."],
-    es: ["Plazos de vivienda", "El aviso puede indicar una fecha para responder o una audiencia. Un asesor de vivienda puede ayudarle a identificar la fecha relevante y dónde solicitar ayuda."],
-    zh: ["住房相关期限", "住房通知上可能列有答复日期或听证日期。住房援助人员可帮助核实重要日期和求助途径。"],
+    en: ["Housing deadlines", "Missing a response deadline or hearing in an eviction or lease termination case can have serious consequences. Can a housing advocate check the dates on the notice with me?"],
+    es: ["Plazos de vivienda", "En un proceso de desalojo o terminación del contrato, dejar pasar el plazo para responder o faltar a una audiencia puede tener consecuencias graves. ¿Puede un asesor de vivienda revisar las fechas del aviso conmigo?"],
+    zh: ["住房相关期限", "在驱逐或终止租约的程序中，错过答复期限、听证日期或开庭日期可能会有严重后果。住房援助人员能否帮我核实通知上的日期？"],
   },
   landlord: {
     priority: true,
@@ -136,7 +159,7 @@ const topics = {
   license: {
     en: ["Professional license", "Which board rules apply to my license? Is there a reporting deadline, and does it depend on an arrest, a charge or a conviction?"],
     es: ["Licencia profesional", "¿Qué normas de la junta se aplican a mi licencia? ¿Hay un plazo para informar y depende de un arresto, un cargo o una condena?"],
-    zh: ["职业执照", "我的执照适用哪些监管规定？是否有报告期限？起算时间取决于被捕、被起诉还是被定罪？"],
+    zh: ["职业执照", "我的执照适用哪些监管规定？被捕、被起诉或被定罪是否会触发报告义务？如需报告，期限是多久？"],
   },
   mentalHealth: {
     href: "/support/mental-health",
@@ -182,11 +205,18 @@ export function supportCopy(keys: readonly SupportTopic[], language: string) {
   const locale = language.startsWith("es") ? "es" : language.startsWith("zh") ? "zh" : "en";
   return {
     heading: { en: "Practical options and questions", es: "Opciones prácticas y preguntas", zh: "实用选择和可讨论的问题" }[locale],
+    urgent: { en: "Time-sensitive", es: "Requiere atención pronta", zh: "需尽快关注" }[locale],
+    exportNotice: {
+      en: "Printouts and PDFs include all preparation topics, even those folded away. They may reveal sensitive details.",
+      es: "Las copias impresas y los PDF incluyen todos los temas de preparación, incluso los contraídos. Pueden revelar datos sensibles.",
+      zh: "打印件和 PDF 包含所有准备事项，包括已折叠的内容，可能会透露敏感信息。",
+    }[locale],
     more: { en: "More topics", es: "Más temas", zh: "更多主题" }[locale],
     items: keys.map(key => {
       const topic: Topic = topics[key];
       const [title, detail] = topic[locale];
-      return { key, title, detail, href: topic.href, priority: topic.priority };
+      const pinned = topic.priority || ["savedLimit","immigrationReview","probation","parole","both"].includes(key);
+      return { key, title, detail, href: topic.href, priority: topic.priority, pinned };
     }),
   };
 }

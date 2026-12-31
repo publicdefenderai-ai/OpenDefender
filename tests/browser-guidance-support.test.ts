@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { supportTopics } from "../client/src/lib/guidance-support";
+import { reopenedTopics, supportTopics } from "../client/src/lib/guidance-support";
 import { supportCopy, type SupportTopic } from "../client/src/locales/guidance-support";
 
 const concerns = ["familyCare", "childcare", "housing", "employment", "immigration"];
@@ -30,8 +30,8 @@ describe("Browser preparation material", () => {
       selectedConcerns: concerns, citizenshipStatus: "non_citizen",
       civilUrgency: {housing:"active", immigration:"emergency", dependents:"active", employment:"emergency"} as const,
     };
-    expect(supportTopics(answers)).toEqual(["immigrationNotice","workChange","careGap","landlord","both","assistance"]);
-    expect(supportTopics({...answers, selectedConcerns: []})).toEqual(["both","children","immigrationReview","assistance"]);
+    expect(supportTopics(answers)).toEqual(["immigrationNotice","workChange","careGap","landlord","both","immigrationReview","assistance"]);
+    expect(supportTopics({...answers, selectedConcerns: []})).toEqual(["both","immigrationReview","children","assistance"]);
     expect(supportTopics({...answers, selectedConcerns: ["childcare"]})).toContain("careGap");
   });
 
@@ -48,7 +48,7 @@ describe("Browser preparation material", () => {
     const rest = ["mentalHealth","personalHealth","reputation","finances","courtLogistics","transportation"] as const;
     const selected = supportTopics({selectedConcerns:[...rest,...concerns]});
     expect(selected.sort()).toEqual([...rest,"dependents","housing","work","immigrationHelp"].sort());
-    const keys: SupportTopic[] = [...selected,"probation","parole","both","supervision","prior","children","careWhileDetained",
+    const keys: SupportTopic[] = [...selected, "savedLimit", "detainedTransport", "detainedHealth", "detainedWork","probation","parole","both","supervision","prior","children","careWhileDetained",
       "careGap","agency","immigrationCase","immigrationNotice","immigrationReview","housingNotice","landlord","assistance","workChange","employer","license"];
     const routes = readFileSync("client/src/App.tsx","utf8");
     const all = ["en", "es-MX", "zh-CN"].map(language => supportCopy(keys, language));
@@ -62,4 +62,31 @@ describe("Browser preparation material", () => {
       }
     }
   });
+});
+
+it('preserves separate care, agency, supervision and plea questions even with four emergencies', () => {
+  const keys = supportTopics({
+    custodyStatus: 'detained', supervisionStatus: 'parole', citizenshipStatus: 'non_citizen',
+    selectedConcerns: concerns, hasMinorChildren: true,
+    civilUrgency: {dependents:'emergency', housing:'emergency', employment:'emergency', immigration:'emergency'},
+  });
+  expect(keys).toEqual(['agency','careWhileDetained','immigrationNotice','housingNotice','workChange','parole','immigrationReview']);
+  for (const locale of ['en','es','zh']) {
+    const {items} = supportCopy(keys, locale);
+    expect(items.every(item => item.pinned)).toBe(true);
+    expect(items.filter(item => item.priority)).toHaveLength(5);
+    expect(items.find(item => item.key === 'immigrationNotice')?.href).toBe('/immigration-guidance/know-your-rights');
+  }
+});
+it('distinguishes detention from routine arrangements and limits restored topics', () => {
+  const answers = {custodyStatus:'detained', hasMinorChildren:true, selectedConcerns:[...concerns, 'transportation','personalHealth']};
+  const topics = supportTopics(answers);
+  expect(topics).toContain('careWhileDetained');
+  expect(topics).toContain('detainedWork');
+  expect(topics).toContain('detainedTransport');
+  expect(topics).toContain('detainedHealth');
+  expect(supportTopics({custodyStatus:'detained',hasMinorChildren:true})).toEqual(['careWhileDetained']);
+  expect(reopenedTopics({selectedConcerns:concerns})).toEqual(['savedLimit']);
+  expect(supportTopics({citizenshipStatus:'non_citizen',priorConvictions:true,supervisionStatus:'both',hasProfessionalLicense:true}))
+    .toEqual(['both','immigrationReview','prior','license']);
 });

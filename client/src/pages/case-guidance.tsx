@@ -33,7 +33,9 @@ import { searchLegalAidOrganizations, LegalAidOrganization } from "@/lib/legal-a
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { QAFlow } from "@/components/legal/qa-flow";
-import { supportTopics } from "@/lib/guidance-support";
+import { currentUrgency } from "@shared/guidance-urgency";
+import { supportCopy } from "@/locales/guidance-support";
+import { reopenedTopics, supportTopics } from "@/lib/guidance-support";
 import type { SupportTopic } from "@/locales/guidance-support";
 import { BrowserSupport } from "@/components/legal/guidance-support";
 import { GuidanceDashboard } from "@/components/legal/guidance-dashboard";
@@ -422,13 +424,14 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         const savedState = String(savedCase?.jurisdiction ?? '').trim().toUpperCase();
         const ohioCase = savedState === 'OH' || savedState === 'OHIO';
         const savedCharges = Array.isArray(savedCase?.charges) ? savedCase.charges.join(', ') : savedCase?.charges;
-        setGuidanceResult(normalizeGuidance({
+        const restored = normalizeGuidance({
           ...guidance, sessionId: urlSessionId,
           newYorkReselectionRequired: requiresNewYorkReselection(guidance, savedCase),
         }, ohioCase ? {
           jurisdiction: savedState,
           charges: [...new Set([savedCharges, guidance.caseData?.charges].filter(Boolean))].join(', '),
-        } : undefined) as EnhancedGuidanceResult);
+        } : undefined) as EnhancedGuidanceResult;
+        setGuidanceResult({...restored, browserTopics: reopenedTopics(restored.caseData)});
       }
     }).catch((err: Error & { code?: string }) => {
       if (err.code === 'SESSION_EXPIRED') {
@@ -613,8 +616,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     };
   }, [isStreaming, pendingGuidanceData, guidanceTimedOut, reviewingTimedOutAnswers, expireRecovery]);
 
-  const handleQAComplete = async (data: any) => {
+  const handleQAComplete = async (answers: any) => {
     if (guidanceAttemptInFlightRef.current || expireRecovery()) return;
+    const data = {...answers, civilUrgency: currentUrgency(answers.civilUrgency ?? {}, answers.selectedConcerns ?? [])};
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
@@ -1379,7 +1383,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
             </DialogHeader>
             <div className="space-y-4">
               <p className="text-muted-foreground">
-                {t('case.exitWarning.message')}
+                {t('case.exitWarning.message')} {supportCopy([], i18n.language).exportNotice}
               </p>
               <div className="flex gap-3 justify-end">
                 <Button

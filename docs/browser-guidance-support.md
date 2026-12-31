@@ -1,14 +1,14 @@
 # Browser-side Case Guidance preparation
 
-The first increment adds practical options and questions. It leaves provider inputs, the existing overview, legal explanations, warnings and deadlines unchanged. It does not establish that any existing provider field is safe to remove.
+This increment adds practical options and questions. All current structured answer categories remain available to the provider. No field has been approved for retirement.
 
 ## Data flow
 
 - Form and guided chat use the same final submission. On success, the browser selects topic keys from the submitted answers. Those keys live with the current result in component memory. They are not included in the request, server record, analytics or a new browser storage entry.
 - Screen, browser print and downloaded PDF use the same topic keys and localized copy. Priority topics remain visible. Printed and downloaded copies include even the folded topics, which can reveal sensitive circumstances.
-- A successful retry uses the final retry inputs. Reopening a server-saved plan can only reconstruct the new material from available structured fields, such as selected concerns. It does not recover a supervision order, citizenship or urgent circumstances from old narrative text. The original saved guidance remains available subject to the existing charge checks.
+- A successful retry uses the final retry inputs. Reopening a server-saved plan can only reconstruct the new material from available structured fields, such as selected concerns. It does not recover a supervision order, citizenship or urgent circumstances from old narrative text. Reopened guidance displays a limitations notice and omits routine substitutes for missing urgent answers. The original saved guidance remains available subject to the existing charge checks.
 - Legacy chat has fewer questions. Its summary and PDF use the available structured concerns. A missing answer never establishes a negative, a violation, a qualifying conviction or an emergency.
-- A follow-up for a deselected concern is ignored here. This change does not filter the existing request to the server or change the provider prompt.
+- The browser drops follow-ups for withdrawn concerns before submission and retry. The server applies the same filter when a concern list is present. The child welfare prompt raises the option of counsel before discussing allegations. The rules fallback keeps supervision, licensing and housing consequences conditional.
 
 ## Before retiring any provider input
 
