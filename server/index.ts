@@ -7,6 +7,7 @@ import express, { type Request, Response, NextFunction } from "express";
 import helmet from "helmet";
 import cookieParser from "cookie-parser";
 import { SessionClear } from "./utils/session-clear";
+import { assertSessionClearSchema } from "./utils/session-clear-schema";
 import { registerRoutes } from "./routes";
 import { registerV1Routes } from "./routes-v1";
 import { setupVite, serveStatic, log } from "./vite";
@@ -159,9 +160,15 @@ app.use(requestLogger(log));
     await initializeCostTracker();
   }
   registerV1Routes(app);
-  const sessionClear = SessionClear.required()
-    ? new SessionClear((await import('./db')).pool, sessionSecret)
-    : undefined;
+  let sessionClear: SessionClear | undefined;
+  if (SessionClear.required()) {
+    const { pool } = await import('./db');
+    await assertSessionClearSchema(pool, errLog).catch(error => {
+      errLog(error.message);
+      process.exit(1);
+    });
+    sessionClear = new SessionClear(pool, sessionSecret);
+  }
   const server = await registerRoutes(app, { sessionClear });
   if (sessionClear) sessionClear.installShutdown(server);
 
