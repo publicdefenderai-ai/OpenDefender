@@ -19,6 +19,7 @@ describe.skipIf(!available)('database disconnects do not end the server', () => 
   const secretPassword = 'synthetic-db-password-never-logged';
   const sockets = new Set<Socket>();
   let offline = false;
+  let stalled = false;
   // The application reaches PostgreSQL only through this proxy.
   const proxy = createServer(client => {
     if (offline) return void client.destroy();
@@ -29,6 +30,7 @@ describe.skipIf(!available)('database disconnects do not end the server', () => 
       socket.on('close', () => { sockets.delete(socket); client.destroy(); upstream.destroy(); });
     }
     client.pipe(upstream).pipe(client);
+    if (stalled) { client.pause(); upstream.pause(); }
   });
   let admin: Pool;
   let worker: ChildProcess;
@@ -156,8 +158,47 @@ describe.skipIf(!available)('database disconnects do not end the server', () => 
       offline = false;
     }
     expect((await call('legal-guidance/' + kept.body.sessionId, kept.cookie)).status).toBe(200);
+    // Local access stays blocked even after a failed clear. Retrying
+    // still needs the database's acknowledgement.
+    expect((await call('legal-guidance/' + cleared.body.sessionId, cleared.cookie)).status).not.toBe(200);
     expect((await call('session/clear', cleared.cookie, 'POST')).status).toBe(200);
     expect((await call('legal-guidance/' + cleared.body.sessionId, cleared.cookie)).status).toBe(404);
+    expect((await create()).status).toBe(200);
+  }, 30000);
+
+  it('bounds stalled queries and handshakes and releases saturated slots', async () => {
+    const kept = await create();
+    const removed = await create(kept.cookie);
+    const path = 'legal-guidance/' + kept.body.sessionId;
+    const target = 'session/' + removed.body.sessionId;
+    const started = performance.now();
+    stalled = true;
+    for (const socket of sockets) socket.pause();
+    try {
+      // Existing connections cannot return a query. New ones accept TCP
+      // but never finish the protocol handshake. Exceed the ten-slot pool.
+      const [clear, registration, read] = await Promise.all([
+        call(target, kept.cookie, 'DELETE'), create(),
+        call(path, kept.cookie),
+      ]);
+      expect(clear.status).toBe(503);
+      expect(clear.body.success).toBe(false);
+      expect(registration.body.code).toBe('SESSION_UNAVAILABLE');
+      expect(registration.status).toBe(503);
+      expect(read.status).not.toBe(200);
+      expect(read.status).not.toBe(429);
+      const saturated = once(worker, 'message');
+      worker.send({ saturate: true });
+      expect((await saturated)[0]).toEqual(Array(12).fill('rejected'));
+      expect(performance.now() - started).toBeLessThan(12000);
+    } finally {
+      // Previously stalled sockets stay stalled. Recovery must use new ones.
+      stalled = false;
+    }
+    expect((await call(path, kept.cookie)).status).toBe(200);
+    expect((await call('legal-guidance/' + removed.body.sessionId, kept.cookie)).status).not.toBe(200);
+    expect((await call(target, kept.cookie, 'DELETE')).status).toBe(200);
+    expect((await call(path, kept.cookie)).status).toBe(200);
     expect((await create()).status).toBe(200);
   }, 30000);
 

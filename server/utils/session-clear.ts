@@ -10,7 +10,7 @@ const LOCAL_LEASE_MS = LEASE_MS - 10_000;
 const HEARTBEAT_TIMEOUT_MS = 4_000;
 export class RegistrationCleared extends Error {}
 type Cleanup = (reason: 'unavailable' | 'clear') => Promise<void>;
-type Entry = { worker: string; purge: Cleanup; expires: number; purged?: boolean; clearing?: Promise<void> };
+type Entry = { ownerTag: string; caseTag: string | null; blocked?: boolean; worker: string; purge: Cleanup; expires: number; purged?: boolean; clearing?: Promise<void> };
 
 // Registration is the point at which a private operation begins. A clear
 // addresses a snapshot of those tickets, never a later case in the same tab.
@@ -158,7 +158,7 @@ export class SessionClear {
   // Call again at the point of use after awaiting a DB read or local storage.
   usable(ticket: string) {
     const entry = this.local.get(ticket);
-    return !!entry && !this.closed && !entry.clearing && !entry.purged && entry.worker === this.worker &&
+    return !!entry && !this.closed && !entry.blocked && !entry.clearing && !entry.purged && entry.worker === this.worker &&
       performance.now() < this.deadline && entry.expires > Date.now();
   }
 
@@ -170,6 +170,7 @@ export class SessionClear {
   // Never hold the lock while waiting for another worker or calling a provider.
   private async scoped<T>(tag: string, fn: (client: PoolClient) => Promise<T>, registering = false) {
     const client = await this.pool.connect();
+    let committed = false;
     try {
       await client.query('BEGIN');
       await client.query("SET LOCAL lock_timeout = '750ms'");
@@ -184,12 +185,13 @@ export class SessionClear {
       }
       const result = await fn(client);
       await client.query('COMMIT');
+      committed = true;
       return result;
-    } catch (error) {
-      await client.query('ROLLBACK').catch(() => {});
-      throw error;
     } finally {
-      client.release();
+      // A client-side timeout does not cancel SQL. Closing the connection
+      // rolls back an open transaction and avoids queuing a second timeout
+      // or returning a stuck connection to the next borrower.
+      client.release(!committed);
     }
   }
 
@@ -209,7 +211,8 @@ export class SessionClear {
       if (attempt.cancelled) return null;
       const values = [ticket, worker, tag,
         caseId ? this.tag('case', caseId) : null, new Date(expires), !!caseId && !associated && !pendingCase];
-      this.local.set(ticket, { worker, purge, expires });
+      this.local.set(ticket, { worker, purge, expires, ownerTag: tag,
+        caseTag: caseId ? this.tag('case', caseId) : null });
       const inserted = await this.scoped(tag, async client => {
         if (attempt.cancelled) return false;
         // Subtract elapsed local monotonic time from a DB clock sample.
@@ -351,6 +354,12 @@ export class SessionClear {
 
   async clear(owner: string, caseId?: string) {
     const tag = this.tag('browser', owner);
+    // Revoke access on the receiving worker before waiting for PostgreSQL.
+    // Keep tickets for retry. Only a coordinated snapshot can confirm removal.
+    const target = caseId ? this.tag('case', caseId) : null;
+    for (const entry of this.local.values()) {
+      if (entry.ownerTag === tag && (!target || entry.caseTag === target)) entry.blocked = true;
+    }
     if (!caseId) for (const attempt of this.registering) {
       if (attempt.tag === tag) attempt.cleared = attempt.cancelled = true;
     }
