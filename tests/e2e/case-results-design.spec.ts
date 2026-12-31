@@ -605,3 +605,70 @@ for (const locale of ['en','es','zh'] as const) {
     await expect(page.getByTestId('print-guidance-plan')).toHaveText(notice);
   });
 }
+
+for (const [language, order, care, license] of [
+  ['en', 'Probation and parole', 'Care during detention', 'Professional license'],
+  ['es', 'Probation y parole', 'Cuidados durante la detención', 'Licencia profesional'],
+  ['zh', '缓刑监管和假释', '拘留期间的照护', '职业执照'],
+]) {
+  test(`local support survives retry, print and PDF without storing new answers: ${language}`, async ({page}) => {
+    await setup(page, language, 'dark');
+    await page.setViewportSize({width:320,height:800});
+    await page.addInitScript(() => {
+      if (location.search) return;
+      sessionStorage.setItem('open-defender:case-guidance-recovery', JSON.stringify({
+        expiresAt:Date.now()+3600000, guidanceTimedOut:true, reviewingTimedOutAnswers:false,
+        guidanceRecoveryError:false, guidanceRecoveryOffline:false,
+        pendingGuidanceData:{
+          jurisdiction:'OR', charges:[], chargesUnknown:true, caseStage:'pretrial', custodyStatus:'detained',
+          hasAttorney:false, guidanceMode:'ai', supervisionStatus:'both', priorConvictions:true,
+          hasMinorChildren:true, hasProfessionalLicense:true, selectedConcerns:['childcare','housing'],
+          civilUrgency:{dependents:'active', immigration:'emergency', housing:'active'},
+        },
+      }));
+    });
+    let submitted: any;
+    await page.route('**/api/legal-guidance/stream', route => {
+      submitted = route.request().postDataJSON();
+      const payload = {type:'complete', success:true, sessionId:'support', guidance:{overview:'Existing case guidance',criticalAlerts:['Existing alert']}};
+      return route.fulfill({contentType:'text/event-stream', body:`data: ${JSON.stringify(payload)}\n\n`});
+    });
+    await page.goto('/case-guidance');
+    await page.getByTestId('button-retry-ai-guidance').click();
+    const screen = page.getByTestId('guidance-dashboard');
+    const support = screen.getByTestId('guidance-support');
+    await expect(support).toBeVisible();
+    expect(submitted).toMatchObject({supervisionStatus:'both',hasMinorChildren:true,priorConvictions:true});
+    expect(submitted).not.toHaveProperty('browserTopics');
+    await expect(screen).toContainText('Existing case guidance');
+    await expect(screen).toContainText('Existing alert');
+    await expect(support.getByRole('link',{name:care})).toHaveAttribute('href','/support/family-care');
+    await expect(support.locator('a[href*="immigration"]')).toHaveCount(0);
+    await expect(support.getByText(order,{exact:true})).toBeVisible();
+    const toggle = support.locator('summary');
+    await toggle.focus();
+    await toggle.press('Enter');
+    await expect(support.getByText(license,{exact:true})).toBeVisible();
+    await checkBounds(page, '[data-testid="guidance-support"] :is(a,strong,p,summary)');
+    await toggle.press('Enter');
+    await expect(support.getByText(license,{exact:true})).toBeHidden();
+    await page.emulateMedia({media:'print'});
+    const print = page.getByTestId('print-guidance-plan').getByTestId('guidance-support');
+    for (const title of [order,care,license]) await expect(print.getByText(title,{exact:true})).toBeVisible();
+    await page.emulateMedia({media:'screen'});
+    await page.getByTestId('button-export-pdf').click();
+    const pending = page.waitForEvent('download');
+    await page.getByTestId('button-confirm-export').click();
+    const file = await pending;
+    const parser = new PDFParse({data:new Uint8Array(await (await file.createReadStream()).toArray().then(parts=>Buffer.concat(parts)))});
+    try {
+      const text = (await parser.getText()).text.replace(/\s/g,'');
+      for (const part of [order,care,license,'Existing case guidance','Existing alert']) expect(text).toContain(part.replace(/\s/g,''));
+    } finally { await parser.destroy(); }
+    expect(await page.evaluate(()=>sessionStorage.getItem('open-defender:case-guidance-recovery'))).toBeNull();
+    await page.goto('/case-guidance?session=design-results');
+    await expect(screen).toContainText(guidance.overview);
+    await expect(screen).not.toContainText(order);
+    await expect(screen).not.toContainText(license);
+  });
+}

@@ -1,3 +1,6 @@
+import { supportTopics } from "../../lib/guidance-support";
+import type { SupportTopic } from "../../locales/guidance-support";
+import { GuidanceSupport } from "./guidance-support";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../../locales/guidance-reader";
@@ -230,7 +233,7 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
  * Print does not depend on interactive accordion state. It renders a fresh,
  * complete plan from the normalized model in the canonical section order.
  */
-export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetails, ohioVerified = false }: { guidance: GuidanceViewModel; language?: string; chargeDetails?: React.ReactNode; ohioVerified?: boolean }) {
+export function GuidancePrintPlan({ browserTopics, guidance: raw, language = "en", chargeDetails, ohioVerified = false }: { browserTopics?: SupportTopic[]; guidance: GuidanceViewModel; language?: string; chargeDetails?: React.ReactNode; ohioVerified?: boolean }) {
   const guidance = normalizeGuidance(raw);
   if (hasHeldTexasBaseline(guidance)) {
     return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{texasBaselineNotice(language)}</p></article>;
@@ -271,6 +274,7 @@ export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetail
           </section>
         );
       })}
+      <GuidanceSupport topics={browserTopics ?? supportTopics(guidance.caseData)} language={language} />
       {questions.length > 0 && <section><h2>{reader.readerLawyerQuestions}</h2>{list(questions)}</section>}
       <footer>{printLabels.footer}</footer>
     </article>

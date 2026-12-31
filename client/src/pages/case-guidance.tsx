@@ -1,3 +1,5 @@
+import { supportTopics } from "@/lib/guidance-support";
+import type { SupportTopic } from "@/locales/guidance-support";
 import {
   GUIDANCE_RECOVERY_STORAGE_KEY, RECOVERY_TTL_MS, clearStoredGuidanceRecovery,
   notifyOtherTabsOfClear, publicSessionCleared, readStoredGuidanceRecovery, scheduleRecoveryExpiry, type StoredGuidanceRecovery,
@@ -52,7 +54,7 @@ import {
   type GuidanceRetryMode,
 } from "@/lib/case-guidance-retry";
 
-type EnhancedGuidanceResult = GuidanceViewModel;
+type EnhancedGuidanceResult = GuidanceViewModel & { browserTopics?: SupportTopic[] };
 
 function PublicDefenderOfficeCard({ office }: { office: PublicDefenderOffice }) {
   const { t } = useTranslation();
@@ -513,7 +515,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     if (guidanceResult) {
       try {
         // Generate the PDF directly
-        await generateGuidancePDF(guidanceResult, i18n.language);
+        await generateGuidancePDF(guidanceResult, i18n.language, guidanceResult.browserTopics);
         setHasExported(true);
       } catch (error) {
         console.error('[PDF export error]', error);
@@ -702,7 +704,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         
         // Then set the complete guidance result in one atomic update
         // This ensures the guidance dashboard receives complete, stable data
-        setGuidanceResult(guidanceData);
+        // Derive these only on success, after the final answers are known. A
+        // new or restored plan never inherits a previous submission’s topics.
+        setGuidanceResult({ ...guidanceData, browserTopics: supportTopics(data) });
         onGuidanceComplete?.();
         // A successful retry has completed recovery; do not let a later reload
         // reopen the obsolete timeout state with the old answers.
@@ -1184,7 +1188,8 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         <Header />
         <div data-skip-content tabIndex={-1} className="case-results-workspace px-4 py-8">
           <GuidanceDashboard 
-            guidance={guidanceResult} 
+            guidance={guidanceResult}
+            browserTopics={guidanceResult.browserTopics}
             onClose={() => handleAttemptClose(onExit)}
             onNewSession={handleNewSession}
             onShowPublicDefender={() => setShowPublicDefenderModal(true)}

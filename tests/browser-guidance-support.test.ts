@@ -1,0 +1,65 @@
+import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
+import { supportTopics } from "../client/src/lib/guidance-support";
+import { supportCopy, type SupportTopic } from "../client/src/locales/guidance-support";
+
+const concerns = ["familyCare", "childcare", "housing", "employment", "immigration"];
+
+describe("Browser preparation material", () => {
+  it("distinguishes supervision orders without treating uncertainty as a violation", () => {
+    for (const [status, result] of Object.entries({
+      probation: ["probation"], parole: ["parole"], both: ["both"], unsure: ["supervision"], none: [], "": [],
+    })) expect(supportTopics({supervisionStatus: status})).toEqual(result);
+    expect(supportCopy(["both"], "en").items[0].title).toMatch(/probation and parole/i);
+  });
+
+  it("uses care arrangements rather than predicting custody issues or assuming a child", () => {
+    expect(supportTopics({hasMinorChildren: true})).toEqual(["children"]);
+    const care = {selectedConcerns: ["familyCare"], hasMinorChildren: false};
+    expect(supportTopics(care)).toEqual(["dependents"]);
+    const civilUrgency = {dependents: "active"} as const;
+    expect(supportTopics({...care, civilUrgency})).toEqual(["careGap"]);
+    expect(supportTopics({...care, civilUrgency, custodyStatus: "detained"})).toEqual(["careWhileDetained"]);
+    expect(supportTopics({...care, civilUrgency: {dependents: "emergency"}})).toEqual(["agency"]);
+    expect(supportTopics({...care, civilUrgency: {dependents: "none"}})).toEqual(["dependents"]);
+  });
+
+  it("orders contact and deadline questions before routine preparation without duplicating shared topics", () => {
+    const answers = {
+      supervisionStatus: "both", hasMinorChildren: true, hasHousingAssistance: true,
+      selectedConcerns: concerns, citizenshipStatus: "non_citizen",
+      civilUrgency: {housing:"active", immigration:"emergency", dependents:"active", employment:"emergency"} as const,
+    };
+    expect(supportTopics(answers)).toEqual(["immigrationNotice","workChange","careGap","landlord","both","assistance"]);
+    expect(supportTopics({...answers, selectedConcerns: []})).toEqual(["both","children","immigrationReview","assistance"]);
+    expect(supportTopics({...answers, selectedConcerns: ["childcare"]})).toContain("careGap");
+  });
+
+  it("does not turn skipped, declined or invalid answers into personal facts", () => {
+    expect(supportTopics({})).toEqual([]);
+    expect(supportTopics({citizenshipStatus:"prefer_not", priorConvictions:null, hasMinorChildren:null,
+      hasProfessionalLicense: null, hasHousingAssistance: null, selectedConcerns:["private notes","constructor"]})).toEqual([]);
+    expect(supportTopics({citizenshipStatus:"prefer_not",selectedConcerns:["immigration"]})).toEqual(["immigrationHelp"]);
+    expect(supportTopics({supervisionStatus:"unexpected",hasMinorChildren: "false" as any})).toEqual([]);
+    expect(supportTopics({priorConvictions:true, hasProfessionalLicense:true})).toEqual(["prior","license"]);
+  });
+
+  it("covers every practical selection and retains distinct topics in each language", () => {
+    const rest = ["mentalHealth","personalHealth","reputation","finances","courtLogistics","transportation"] as const;
+    const selected = supportTopics({selectedConcerns:[...rest,...concerns]});
+    expect(selected.sort()).toEqual([...rest,"dependents","housing","work","immigrationHelp"].sort());
+    const keys: SupportTopic[] = [...selected,"probation","parole","both","supervision","prior","children","careWhileDetained",
+      "careGap","agency","immigrationCase","immigrationNotice","immigrationReview","housingNotice","landlord","assistance","workChange","employer","license"];
+    const routes = readFileSync("client/src/App.tsx","utf8");
+    const all = ["en", "es-MX", "zh-CN"].map(language => supportCopy(keys, language));
+    for (const [i,key] of keys.entries()) {
+      const entries = all.map(copy => copy.items[i]);
+      expect(new Set(entries.map(e=>e.detail)).size,key).toBe(3);
+      for (const entry of entries) {
+        expect(entry.title.length).toBeGreaterThan(0);
+        expect(entry.detail.length).toBeGreaterThan(10);
+        if (entry.href) expect(routes).toContain('path="'+entry.href+'"');
+      }
+    }
+  });
+});

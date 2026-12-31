@@ -80,6 +80,14 @@ for (const mode of ['ai', 'rules']) for (const known of [true, false]) {
       }
       await page.getByTestId('button-generate-guidance').click();
       await expect(page.getByTestId('guidance-dashboard')).toBeVisible();
+      const support = page.getByTestId('guidance-dashboard').getByTestId('guidance-support');
+      if (known) {
+        await expect(support.getByText('Probation', {exact:true})).toBeVisible();
+        await expect(support.getByText('Immigration contact or notice')).toBeVisible();
+        await expect(support).toContainText('Prior convictions');
+        await expect(support).toContainText('Childcare on court days');
+        await expect(support).toContainText('Housing assistance');
+      } else await expect(support).toHaveCount(0);
     }
     expect(wrongEndpoint).toBe(0);
     expect(payloads).toHaveLength(2);

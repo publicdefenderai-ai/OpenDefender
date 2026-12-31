@@ -1,3 +1,6 @@
+import { supportTopics } from "../../lib/guidance-support";
+import type { SupportTopic } from "../../locales/guidance-support";
+import { GuidanceSupport } from "./guidance-support";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
@@ -119,6 +122,7 @@ interface TierValidation {
 type EnhancedGuidanceData = GuidanceViewModel;
 
 interface GuidanceDashboardProps {
+  browserTopics?: SupportTopic[];
   guidance: EnhancedGuidanceData;
   onClose: () => void;
   onNewSession?: () => void;
@@ -966,8 +970,9 @@ function DocumentsSection({ caseStage, guardedNavigate }: { caseStage: string; g
   );
 }
 
-export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, onOhioVerified, guidanceMode = 'ai' }: GuidanceDashboardProps) {
+export function GuidanceDashboard({ guidance: savedPlan, browserTopics, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, onOhioVerified, guidanceMode = 'ai' }: GuidanceDashboardProps) {
   const guidance = normalizeGuidance(savedPlan);
+  const topics = browserTopics ?? supportTopics(guidance.caseData);
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
   const normalizedJurisdiction = needsOhioConfirmation ? "OH" :
     normalizeJurisdictionCode(guidance.caseData.jurisdiction).toUpperCase();
@@ -1095,7 +1100,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
         }
       }
       // Generate PDF entirely on client-side. No data sent to external servers.
-      await generateGuidancePDF(guidance, i18n.language);
+      await generateGuidancePDF(guidance, i18n.language, topics);
       // Notify parent that export has been completed
       onExport?.();
     } catch (err) {
@@ -1166,7 +1171,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
   const counselQuestions = lawyerQuestions(i18n.language, guidance.chargeClassifications.length > 0, guidance.caseData.custodyStatus, guidance.caseData.selectedConcerns);
   return (
     <>
-      <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} chargeDetails={
+      <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} browserTopics={topics} chargeDetails={
         <YourChargesSection printOnly
           normalizedJurisdiction={normalizedJurisdiction} isAuthorityBacked={isAuthorityBacked} currentAuthorityIds={currentAuthorityIds}
           chargeClassifications={guidance.chargeClassifications} jurisdiction={guidance.caseData.jurisdiction} />
@@ -1312,6 +1317,8 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
           </AlertDescription>
         </Alert>
       )}
+
+      <GuidanceSupport topics={topics} language={i18n.language} navigate={guardedNavigate} />
 
       {/* Practical support is intentionally separate from case-specific legal information. */}
       <Card id="practical-action-plan" tabIndex={-1} className="guidance-section guidance-practical-plan" data-testid="practical-action-plan">

@@ -1,3 +1,5 @@
+import { supportTopics } from "@/lib/guidance-support";
+import { supportCopy } from "@/locales/guidance-support";
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
 import { requiresOhioChargeConfirmation } from "@/lib/ohio-guidance-output";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
@@ -1076,6 +1078,12 @@ function ChatConversation() {
     }
     let formattedContent = buildGuidanceChatSummary(data, i18n.language, ohioIds);
     
+    const support = supportCopy(supportTopics(data.caseData), i18n.language);
+    if (support.items.length) {
+      formattedContent += `\n\n**${support.heading}**\n` +
+        support.items.map(item => `• **${item.title}** ${item.detail}`).join("\n");
+    }
+
     // Add Documents You Should Have section based on case stage
     const casePhase = knownCasePhase(data.caseData.caseStage);
     const relevantDocuments = casePhase ? getDocumentsForPhase(casePhase, 'criminal') : [];
