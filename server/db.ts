@@ -1,6 +1,7 @@
 import { Pool } from "pg";
 import { drizzle } from "drizzle-orm/node-postgres";
 import * as schema from "@shared/schema";
+import { containDatabaseErrors } from "./utils/contain-database-errors";
 
 const databaseUrl =
   process.env.DATABASE_URL ??
@@ -20,4 +21,5 @@ if (!databaseUrl) {
 }
 
 export const pool = new Pool({ connectionString: databaseUrl });
+containDatabaseErrors(pool);
 export const db = drizzle({ client: pool, schema });
