@@ -1,6 +1,10 @@
 import React from "react";
 import { supportCopy, type SupportTopic } from "../../locales/guidance-support";
 
+// Scoped to one result tree, including its print view. Do not attach the
+// selected topics to the shared server guidance schema.
+export const BrowserSupport = React.createContext<SupportTopic[] | undefined>(undefined);
+
 interface Props {
   topics: readonly SupportTopic[];
   language: string;

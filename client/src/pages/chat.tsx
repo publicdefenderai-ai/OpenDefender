@@ -1,5 +1,3 @@
-import { supportTopics } from "@/lib/guidance-support";
-import { supportCopy } from "@/locales/guidance-support";
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
 import { requiresOhioChargeConfirmation } from "@/lib/ohio-guidance-output";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
@@ -10,6 +8,8 @@ import { useTranslation } from "react-i18next";
 import i18nInstance from "@/i18n";
 import { useLocation, useSearch } from "wouter";
 const ConversationalCaseGuidance = lazy(() => import("./case-guidance").then(module => ({ default: module.CaseGuidanceExperience })));
+import { supportTopics } from "@/lib/guidance-support";
+import { supportCopy } from "@/locales/guidance-support";
 import { useProgressiveReveal } from "@/hooks/use-progressive-reveal";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";

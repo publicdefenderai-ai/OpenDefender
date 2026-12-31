@@ -1,5 +1,3 @@
-import { supportTopics } from "./guidance-support";
-import { supportCopy, type SupportTopic } from "../locales/guidance-support";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { guidancePdfLabels, chinesePdfCaseValue } from "../locales/guidance-pdf";
 import zh from "../locales/zh";
@@ -8,6 +6,8 @@ import { hasHeldNewYorkPlaceholder, NewYorkPlaceholderConfirmationError } from "
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../locales/guidance-reader";
 import { isOhioPlan, canOutputOhioPlan, OhioChargeConfirmationError } from "./ohio-guidance-output";
 import { translationUnavailableNotice, translationSupplementNotice } from "@shared/translation-unavailable-notice";
+import { supportTopics } from "./guidance-support";
+import { supportCopy, type SupportTopic } from "../locales/guidance-support";
 import { jsPDF } from "jspdf";
 import autoTable from "jspdf-autotable";
 import { getChargeExplanation } from "@shared/charge-explanations";

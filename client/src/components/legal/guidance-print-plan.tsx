@@ -1,9 +1,8 @@
-import { supportTopics } from "../../lib/guidance-support";
-import type { SupportTopic } from "../../locales/guidance-support";
-import { GuidanceSupport } from "./guidance-support";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
 import { hasHeldNewYorkPlaceholder, newYorkPlaceholderNotice } from "@shared/new-york-placeholder-hold";
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../../locales/guidance-reader";
+import { supportTopics } from "../../lib/guidance-support";
+import { BrowserSupport, GuidanceSupport } from "./guidance-support";
 import React from "react";
 import { requiresOhioChargeConfirmation, ohioReselectionNotice } from "../../lib/ohio-guidance-output";
 import {
@@ -233,8 +232,9 @@ function sectionContent(section: GuidanceSectionId, guidance: GuidanceViewModel,
  * Print does not depend on interactive accordion state. It renders a fresh,
  * complete plan from the normalized model in the canonical section order.
  */
-export function GuidancePrintPlan({ browserTopics, guidance: raw, language = "en", chargeDetails, ohioVerified = false }: { browserTopics?: SupportTopic[]; guidance: GuidanceViewModel; language?: string; chargeDetails?: React.ReactNode; ohioVerified?: boolean }) {
+export function GuidancePrintPlan({ guidance: raw, language = "en", chargeDetails, ohioVerified = false }: { guidance: GuidanceViewModel; language?: string; chargeDetails?: React.ReactNode; ohioVerified?: boolean }) {
   const guidance = normalizeGuidance(raw);
+  const browserTopics = React.useContext(BrowserSupport);
   if (hasHeldTexasBaseline(guidance)) {
     return <article className="hidden print:block guidance-print-plan" data-testid="print-guidance-plan"><p>{texasBaselineNotice(language)}</p></article>;
   }

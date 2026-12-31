@@ -1,5 +1,3 @@
-import { supportTopics } from "@/lib/guidance-support";
-import type { SupportTopic } from "@/locales/guidance-support";
 import {
   GUIDANCE_RECOVERY_STORAGE_KEY, RECOVERY_TTL_MS, clearStoredGuidanceRecovery,
   notifyOtherTabsOfClear, publicSessionCleared, readStoredGuidanceRecovery, scheduleRecoveryExpiry, type StoredGuidanceRecovery,
@@ -35,6 +33,9 @@ import { searchLegalAidOrganizations, LegalAidOrganization } from "@/lib/legal-a
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { QAFlow } from "@/components/legal/qa-flow";
+import { supportTopics } from "@/lib/guidance-support";
+import type { SupportTopic } from "@/locales/guidance-support";
+import { BrowserSupport } from "@/components/legal/guidance-support";
 import { GuidanceDashboard } from "@/components/legal/guidance-dashboard";
 import { useLegalGuidance, useAIAvailability } from "@/hooks/use-legal-data";
 import { legalDataApi } from "@/lib/legal-data";
@@ -1187,9 +1188,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       <div className="min-h-screen bg-background">
         <Header />
         <div data-skip-content tabIndex={-1} className="case-results-workspace px-4 py-8">
-          <GuidanceDashboard 
+          <BrowserSupport.Provider value={guidanceResult.browserTopics}>
+          <GuidanceDashboard
             guidance={guidanceResult}
-            browserTopics={guidanceResult.browserTopics}
             onClose={() => handleAttemptClose(onExit)}
             onNewSession={handleNewSession}
             onShowPublicDefender={() => setShowPublicDefenderModal(true)}
@@ -1198,6 +1199,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
             onExport={() => setHasExported(true)}
             guidanceMode={guidanceMode}
           />
+          </BrowserSupport.Provider>
           <aside
             className="case-trusted-resources"
             aria-labelledby="trusted-resources-heading"

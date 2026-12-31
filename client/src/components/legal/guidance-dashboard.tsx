@@ -1,6 +1,3 @@
-import { supportTopics } from "../../lib/guidance-support";
-import type { SupportTopic } from "../../locales/guidance-support";
-import { GuidanceSupport } from "./guidance-support";
 import { guidanceExportNotice } from "@/lib/guidance-export-error";
 import { normalizeJurisdictionCode } from "@shared/guidance-jurisdiction";
 import { hasHeldTexasBaseline, texasBaselineNotice } from "@shared/texas-baseline-hold";
@@ -11,6 +8,8 @@ import { requiresOhioChargeConfirmation, ohioChargesAreCurrent, canOutputOhioPla
 import { ChargeTranslationSupplement } from "./charge-translation-supplement";
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
 import { translationUnavailableNotice } from "@shared/translation-unavailable-notice";
+import { supportTopics } from "../../lib/guidance-support";
+import { BrowserSupport, GuidanceSupport } from "./guidance-support";
 import React, { useState, useCallback, useEffect } from "react";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { JuryInstructionBadge } from "@/components/legal/jury-instruction-badge";
@@ -122,7 +121,6 @@ interface TierValidation {
 type EnhancedGuidanceData = GuidanceViewModel;
 
 interface GuidanceDashboardProps {
-  browserTopics?: SupportTopic[];
   guidance: EnhancedGuidanceData;
   onClose: () => void;
   onNewSession?: () => void;
@@ -970,9 +968,9 @@ function DocumentsSection({ caseStage, guardedNavigate }: { caseStage: string; g
   );
 }
 
-export function GuidanceDashboard({ guidance: savedPlan, browserTopics, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, onOhioVerified, guidanceMode = 'ai' }: GuidanceDashboardProps) {
+export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, onOhioVerified, guidanceMode = 'ai' }: GuidanceDashboardProps) {
   const guidance = normalizeGuidance(savedPlan);
-  const topics = browserTopics ?? supportTopics(guidance.caseData);
+  const topics = React.useContext(BrowserSupport) ?? supportTopics(guidance.caseData);
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
   const normalizedJurisdiction = needsOhioConfirmation ? "OH" :
     normalizeJurisdictionCode(guidance.caseData.jurisdiction).toUpperCase();
@@ -1171,7 +1169,7 @@ export function GuidanceDashboard({ guidance: savedPlan, browserTopics, onClose,
   const counselQuestions = lawyerQuestions(i18n.language, guidance.chargeClassifications.length > 0, guidance.caseData.custodyStatus, guidance.caseData.selectedConcerns);
   return (
     <>
-      <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} browserTopics={topics} chargeDetails={
+      <GuidancePrintPlan guidance={guidance} language={i18n.language} ohioVerified={verifiedPrintPlan === savedPlan} chargeDetails={
         <YourChargesSection printOnly
           normalizedJurisdiction={normalizedJurisdiction} isAuthorityBacked={isAuthorityBacked} currentAuthorityIds={currentAuthorityIds}
           chargeClassifications={guidance.chargeClassifications} jurisdiction={guidance.caseData.jurisdiction} />
