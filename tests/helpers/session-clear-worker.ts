@@ -16,7 +16,7 @@ app.use((req, _res, next) => {
 });
 app.use(express.json());
 app.use(browserSession('synthetic-worker-test-secret', false));
-const coordinator = new SessionClear(pool, 'synthetic-worker-test-secret', 1800);
+const coordinator = new SessionClear(pool, 'synthetic-worker-test-secret');
 const server = await registerRoutes(app, { sessionClear: coordinator });
 coordinator.installShutdown(server);
 server.listen(0, '127.0.0.1', () => process.send!(server.address()));

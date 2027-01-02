@@ -175,6 +175,9 @@ export class SessionClear {
       await client.query('BEGIN');
       await client.query("SET LOCAL lock_timeout = '750ms'");
       await client.query("SET LOCAL statement_timeout = '1500ms'");
+      // A lost peer may leave the transaction idle while the server still
+      // holds the browser lock. Bound that interval on PostgreSQL itself.
+      await client.query("SET LOCAL idle_in_transaction_session_timeout = '3s'");
       if (registering) {
         // Never queue a registration behind an exclusive clear and publish
         // it just after that clear has taken its snapshot.

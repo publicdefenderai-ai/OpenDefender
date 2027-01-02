@@ -20,6 +20,7 @@ describe.skipIf(!available)('database disconnects do not end the server', () => 
   const sockets = new Set<Socket>();
   let offline = false;
   let stalled = false;
+  let interruptClear = false;
   // The application reaches PostgreSQL only through this proxy.
   const proxy = createServer(client => {
     if (offline) return void client.destroy();
@@ -29,6 +30,15 @@ describe.skipIf(!available)('database disconnects do not end the server', () => 
       socket.on('error', () => {});
       socket.on('close', () => { sockets.delete(socket); client.destroy(); upstream.destroy(); });
     }
+    // Let PostgreSQL acquire the browser lock, then withhold the response.
+    // The upstream connection stays open even after the web client times out.
+    client.on('data', chunk => {
+      if (interruptClear && chunk.includes('SELECT pg_advisory_xact_lock(')) {
+        interruptClear = false;
+        upstream.pause();
+        client.pause();
+      }
+    });
     client.pipe(upstream).pipe(client);
     if (stalled) { client.pause(); upstream.pause(); }
   });
@@ -199,8 +209,37 @@ describe.skipIf(!available)('database disconnects do not end the server', () => 
     expect((await call('legal-guidance/' + removed.body.sessionId, kept.cookie)).status).not.toBe(200);
     expect((await call(target, kept.cookie, 'DELETE')).status).toBe(200);
     expect((await call(path, kept.cookie)).status).toBe(200);
-    expect((await create()).status).toBe(200);
-  }, 30000);
+    // A checkout can race the last timed-out connection leaving the pool.
+    const first = await create();
+    if (first.status === 503) {
+      expect(first.body.code).toBe('SESSION_UNAVAILABLE');
+      await sleep(3200);
+      expect((await create()).status).toBe(200);
+    } else {
+      expect(first.status).toBe(200);
+    }
+  }, 35000);
+
+  it('releases an abandoned deletion lock on the database before retry', async () => {
+    const existing = await create();
+    expect(existing.status).toBe(200);
+    interruptClear = true;
+    try {
+      const pending = call('session/clear', existing.cookie, 'POST');
+      await expect.poll(async () => (await admin.query(
+        `SELECT count(*)::int AS n FROM pg_stat_activity
+          WHERE application_name='od-app' AND state='idle in transaction'
+          AND query LIKE 'SELECT pg_advisory_xact_lock(%'`)).rows[0].n,
+        {timeout: 2500, interval: 50}).toBe(1);
+      const first = await pending;
+      expect(first.status).toBe(503);
+      expect(first.body.success).toBe(false);
+      expect((await call('session/clear', existing.cookie, 'POST')).status).toBe(200);
+      expect((await call('legal-guidance/' + existing.body.sessionId, existing.cookie)).status).toBe(404);
+    } finally {
+      interruptClear = false;
+    }
+  }, 25000);
 
   it('discards cases only after the safety lease lapses in an extended outage', async () => {
     const stale = await create();
