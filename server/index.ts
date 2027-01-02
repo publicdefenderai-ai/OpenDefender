@@ -2,6 +2,8 @@ import { protectPrivateResponses } from './utils/private-responses';
 import { browserSession } from "./utils/private-session-store";
 import { requestLogger } from "./utils/request-log";
 import "dotenv/config";
+import { configureWebPool } from "./utils/contain-database-errors";
+import { pool } from "./db";
 import { execSync } from "child_process";
 import express, { type Request, Response, NextFunction } from "express";
 import helmet from "helmet";
@@ -26,6 +28,7 @@ import { isCrossOriginRequest } from "./middleware/csrf-check";
 // immediately, by whoever is deploying it, instead of discovered later.
 assertProductionEnv(process.env);
 
+configureWebPool(pool);
 const app = express();
 // Trust only the first proxy hop (Replit's load balancer).
 // 'true' would trust all hops, letting clients spoof X-Forwarded-For and bypass

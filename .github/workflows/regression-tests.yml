@@ -38,7 +38,15 @@ jobs:
           echo "$pg_bin" >> "$GITHUB_PATH"
 
       - name: Run regression tests
-        run: ./node_modules/.bin/vitest run tests/
+        run: |
+          set -euo pipefail
+          cluster="$(mktemp -d)"
+          export OD_TEST_PG_SOCKET="$cluster"
+          export OD_TEST_PG_PORT=55432
+          initdb -D "$cluster/data" -A trust -U odprivacy --no-locale --encoding=UTF8
+          trap 'pg_ctl -D "$cluster/data" -m immediate -w stop' EXIT
+          pg_ctl -D "$cluster/data" -o "-k $cluster -p $OD_TEST_PG_PORT -c listen_addresses=''" -l "$cluster/postgres.log" -w start
+          ./node_modules/.bin/vitest run tests/
 
       - name: Check procedure-rules freshness
         run: npx tsx scripts/check-procedure-rules-freshness.ts
