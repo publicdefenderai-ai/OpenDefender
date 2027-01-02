@@ -9,10 +9,16 @@ import { assertSessionClearSchema, sessionClearSchemaProblems } from '../server/
 describe('session-clear schema gate without a reachable database', () => {
   it('reports rather than blocking startup', async () => {
     const reports: string[] = [];
-    const pool = { query: async () => { throw Error('synthetic-secret-detail'); } } as any;
+    const pool = { query: async () => { throw Object.assign(Error('synthetic-secret-detail'), { code: 'ECONNREFUSED' }); } } as any;
     expect(await assertSessionClearSchema(pool, m => reports.push(m), 2, 1, 50)).toBe(false);
     expect(reports).toEqual(['Session-clear schema could not be verified; case routes remain fail-closed']);
   });
+
+  it.each(['28000', '28P01', '3D000', '42501', '25006', '08004', undefined])(
+    'rejects denied or unknown errors without exposing details (%s)', async code => {
+      const pool = { query: async () => { throw Object.assign(Error('synthetic-secret-detail'), {code}); } } as any;
+      await expect(assertSessionClearSchema(pool, () => {}, 1)).rejects.toThrow(/^Session-clear database access or schema check failed$/);
+    });
 
   it('gives up on a stalled query', async () => {
     const pool = { query: () => new Promise(() => {}) } as any;
@@ -56,6 +62,15 @@ describe.skipIf(!available)('session-clear schema gate on PostgreSQL', () => {
   });
 
   it.each([
+    ['DROP INDEX session_clear_owner; CREATE UNIQUE INDEX session_clear_owner ON session_clear_tickets(owner_tag)', 'unexpected constraint'],
+    ['ALTER TABLE session_clear_tickets ADD UNIQUE(case_tag)', 'unexpected constraint'],
+    ['ALTER TABLE session_clear_tickets ADD CHECK (false)', 'unexpected constraint'],
+    ['ALTER TABLE session_clear_tickets ADD FOREIGN KEY (worker) REFERENCES session_clear_workers(worker)', 'unexpected constraint'],
+    ['ALTER TABLE session_clear_tickets ENABLE ROW LEVEL SECURITY', 'row-level security'],
+    ['ALTER TABLE session_clear_barriers DROP CONSTRAINT session_clear_barriers_pkey, ADD PRIMARY KEY(owner_tag) DEFERRABLE', 'primary key session_clear_barriers'],
+    ['DROP INDEX session_clear_owner; CREATE INDEX session_clear_owner ON session_clear_tickets(case_tag)', 'missing index session_clear_owner'],
+    ['DROP INDEX session_clear_owner; CREATE INDEX session_clear_owner ON session_clear_barriers(owner_tag)', 'missing index session_clear_owner'],
+    ['DROP INDEX session_clear_worker; CREATE INDEX session_clear_worker ON session_clear_tickets(worker) WHERE acknowledged', 'missing index session_clear_worker'],
     ['DROP TABLE session_clear_tickets', 'missing table session_clear_tickets'],
     ['ALTER TABLE session_clear_tickets DROP COLUMN parent_case', 'column session_clear_tickets.parent_case'],
     ['ALTER TABLE session_clear_tickets ALTER COLUMN case_tag SET NOT NULL', 'column session_clear_tickets.case_tag'],
@@ -68,6 +83,21 @@ describe.skipIf(!available)('session-clear schema gate on PostgreSQL', () => {
     await expect(assertSessionClearSchema(admin, () => {})).rejects.toThrow(problem);
   });
 
+  it.each([['missing_role', 'postgres'], ['odprivacy', 'missing_database']])(
+    'blocks rejected connections for %s / %s', async (user, database) => {
+      const invalid = new Pool({host: root, port, user, database});
+      try {
+        await expect(assertSessionClearSchema(invalid, () => {}, 1)).rejects.toThrow('database access');
+      } finally { await invalid.end(); }
+    });
+
+  it('blocks a read-only session even when table grants allow writes', async () => {
+    const limited = new Pool({host: root, port, user: 'odprivacy', database: 'postgres', options: '-c default_transaction_read_only=on'});
+    try {
+      await expect(assertSessionClearSchema(limited, () => {})).rejects.toThrow('read-only');
+    } finally { await limited.end(); }
+  });
+
   it('blocks a role without write permission', async () => {
     await admin.query('DROP ROLE IF EXISTS reader');
     await admin.query('CREATE ROLE reader LOGIN');
@@ -75,7 +105,10 @@ describe.skipIf(!available)('session-clear schema gate on PostgreSQL', () => {
     const limited = new Pool({ host: root, port, user: 'reader', database: 'postgres' });
     try {
       expect(await sessionClearSchemaProblems(limited)).toContain('permissions session_clear_tickets');
+      await admin.query('REVOKE USAGE ON SCHEMA public FROM PUBLIC');
+      await expect(assertSessionClearSchema(limited, () => {})).rejects.toThrow('permissions public');
     } finally {
+      await admin.query('GRANT USAGE ON SCHEMA public TO PUBLIC');
       await limited.end();
       await admin.query('DROP OWNED BY reader');
       await admin.query('DROP ROLE reader');
