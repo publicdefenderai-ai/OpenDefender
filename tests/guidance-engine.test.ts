@@ -1374,3 +1374,13 @@ describe('unanswered case guidance facts', () => {
     expect(g.mockQA?.some(x => x.question.includes('plead'))).toBe(false);
   });
 });
+
+it('keeps both orders visible and avoids categorical licensing and housing claims', () => {
+  for (const answer of [true, null]) {
+    const result = generateEnhancedGuidance({...baseCase, supervisionStatus:'both',
+      hasProfessionalLicense:answer, hasHousingAssistance:answer});
+    const item = result.collateralConsequences?.find(c => c.category === 'supervision_revocation');
+    expect(item?.consequence).toContain('probation and parole');
+    expect(JSON.stringify(result)).not.toMatch(/most (state )?licensing boards|almost always better|mandatory eviction/i);
+  }
+});

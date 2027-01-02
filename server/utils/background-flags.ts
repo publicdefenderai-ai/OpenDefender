@@ -21,6 +21,7 @@
  * over one malformed field.
  */
 
+import { currentUrgency } from '../../shared/guidance-urgency';
 import { opsLog } from './dev-logger';
 
 export const SUPERVISION_STATUS_VALUES = ['none', 'probation', 'parole', 'both', 'unsure'] as const;
@@ -109,8 +110,9 @@ export function extractBackgroundFlags(body: Record<string, unknown>): Backgroun
           hadInvalidEntry = true;
         }
       }
-      if (Object.keys(cleaned).length > 0) {
-        flags.civilUrgency = cleaned;
+      const selected = Array.isArray(body.selectedConcerns) ? currentUrgency(cleaned, body.selectedConcerns) : cleaned;
+      if (Object.keys(selected).length > 0) {
+        flags.civilUrgency = selected;
       }
       if (hadInvalidEntry) {
         dropped.push('civilUrgency (one or more entries)');

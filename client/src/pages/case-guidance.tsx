@@ -33,6 +33,11 @@ import { searchLegalAidOrganizations, LegalAidOrganization } from "@/lib/legal-a
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { QAFlow } from "@/components/legal/qa-flow";
+import { currentUrgency } from "@shared/guidance-urgency";
+import { supportCopy } from "@/locales/guidance-support";
+import { reopenedTopics, supportTopics } from "@/lib/guidance-support";
+import type { SupportTopic } from "@/locales/guidance-support";
+import { BrowserSupport } from "@/components/legal/guidance-support";
 import { GuidanceDashboard } from "@/components/legal/guidance-dashboard";
 import { useLegalGuidance, useAIAvailability } from "@/hooks/use-legal-data";
 import { legalDataApi } from "@/lib/legal-data";
@@ -52,7 +57,7 @@ import {
   type GuidanceRetryMode,
 } from "@/lib/case-guidance-retry";
 
-type EnhancedGuidanceResult = GuidanceViewModel;
+type EnhancedGuidanceResult = GuidanceViewModel & { browserTopics?: SupportTopic[] };
 
 function PublicDefenderOfficeCard({ office }: { office: PublicDefenderOffice }) {
   const { t } = useTranslation();
@@ -419,13 +424,14 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         const savedState = String(savedCase?.jurisdiction ?? '').trim().toUpperCase();
         const ohioCase = savedState === 'OH' || savedState === 'OHIO';
         const savedCharges = Array.isArray(savedCase?.charges) ? savedCase.charges.join(', ') : savedCase?.charges;
-        setGuidanceResult(normalizeGuidance({
+        const restored = normalizeGuidance({
           ...guidance, sessionId: urlSessionId,
           newYorkReselectionRequired: requiresNewYorkReselection(guidance, savedCase),
         }, ohioCase ? {
           jurisdiction: savedState,
           charges: [...new Set([savedCharges, guidance.caseData?.charges].filter(Boolean))].join(', '),
-        } : undefined) as EnhancedGuidanceResult);
+        } : undefined) as EnhancedGuidanceResult;
+        setGuidanceResult({...restored, browserTopics: reopenedTopics(restored.caseData)});
       }
     }).catch((err: Error & { code?: string }) => {
       if (err.code === 'SESSION_EXPIRED') {
@@ -513,7 +519,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     if (guidanceResult) {
       try {
         // Generate the PDF directly
-        await generateGuidancePDF(guidanceResult, i18n.language);
+        await generateGuidancePDF(guidanceResult, i18n.language, guidanceResult.browserTopics);
         setHasExported(true);
       } catch (error) {
         console.error('[PDF export error]', error);
@@ -610,8 +616,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
     };
   }, [isStreaming, pendingGuidanceData, guidanceTimedOut, reviewingTimedOutAnswers, expireRecovery]);
 
-  const handleQAComplete = async (data: any) => {
+  const handleQAComplete = async (answers: any) => {
     if (guidanceAttemptInFlightRef.current || expireRecovery()) return;
+    const data = {...answers, civilUrgency: currentUrgency(answers.civilUrgency ?? {}, answers.selectedConcerns ?? [])};
     guidanceAttemptInFlightRef.current = true;
 
     const requestId = ++requestIdRef.current;
@@ -702,7 +709,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
         
         // Then set the complete guidance result in one atomic update
         // This ensures the guidance dashboard receives complete, stable data
-        setGuidanceResult(guidanceData);
+        // Derive these only on success, after the final answers are known. A
+        // new or restored plan never inherits a previous submission’s topics.
+        setGuidanceResult({ ...guidanceData, browserTopics: supportTopics(data) });
         onGuidanceComplete?.();
         // A successful retry has completed recovery; do not let a later reload
         // reopen the obsolete timeout state with the old answers.
@@ -1183,8 +1192,9 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
       <div className="min-h-screen bg-background">
         <Header />
         <div data-skip-content tabIndex={-1} className="case-results-workspace px-4 py-8">
-          <GuidanceDashboard 
-            guidance={guidanceResult} 
+          <BrowserSupport.Provider value={guidanceResult.browserTopics}>
+          <GuidanceDashboard
+            guidance={guidanceResult}
             onClose={() => handleAttemptClose(onExit)}
             onNewSession={handleNewSession}
             onShowPublicDefender={() => setShowPublicDefenderModal(true)}
@@ -1193,6 +1203,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
             onExport={() => setHasExported(true)}
             guidanceMode={guidanceMode}
           />
+          </BrowserSupport.Provider>
           <aside
             className="case-trusted-resources"
             aria-labelledby="trusted-resources-heading"
@@ -1372,7 +1383,7 @@ export function CaseGuidanceExperience({ presentation = "form", onExit, onGuidan
             </DialogHeader>
             <div className="space-y-4">
               <p className="text-muted-foreground">
-                {t('case.exitWarning.message')}
+                {t('case.exitWarning.message')} {supportCopy([], i18n.language).exportNotice}
               </p>
               <div className="flex gap-3 justify-end">
                 <Button

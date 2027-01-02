@@ -6,6 +6,8 @@ import { hasHeldNewYorkPlaceholder, NewYorkPlaceholderConfirmationError } from "
 import { lawyerQuestions, guidanceReaderCopy, counselCopyKey } from "../locales/guidance-reader";
 import { isOhioPlan, canOutputOhioPlan, OhioChargeConfirmationError } from "./ohio-guidance-output";
 import { translationUnavailableNotice, translationSupplementNotice } from "@shared/translation-unavailable-notice";
+import { supportTopics } from "./guidance-support";
+import { supportCopy, type SupportTopic } from "../locales/guidance-support";
 import { jsPDF } from "jspdf";
 import autoTable from "jspdf-autotable";
 import { getChargeExplanation } from "@shared/charge-explanations";
@@ -227,7 +229,7 @@ function chineseDocumentText(key: string): string {
  * @param guidance - The legal guidance data to export
  * @param language - The language for the PDF (en, es, or zh)
  */
-export async function generateGuidancePDF(guidance: EnhancedGuidanceData, language: string = 'en') {
+export async function generateGuidancePDF(guidance: EnhancedGuidanceData, language: string = 'en', browserTopics?: SupportTopic[]) {
   guidance = normalizeGuidance(guidance) as EnhancedGuidanceData;
   if (isOhioPlan(guidance) && !await canOutputOhioPlan(guidance)) {
     throw new OhioChargeConfirmationError();
@@ -469,6 +471,25 @@ export async function generateGuidancePDF(guidance: EnhancedGuidanceData, langua
 
       yPosition = addText(guidance.overview, margin + 5, yPosition);
     yPosition += 10;
+  }
+
+  const support = supportCopy(browserTopics ?? supportTopics(guidance.caseData), language);
+  if (support.items.length) {
+    checkPageBreak(58);
+    doc.setTextColor(0, 0, 0);
+    doc.setFontSize(12);
+    doc.setFont(FONT_NAME, 'bold');
+    yPosition = addText(support.heading, margin, yPosition) + 2;
+    doc.setFontSize(10);
+    for (const item of support.items) {
+      checkPageBreak(48);
+      doc.setFont(FONT_NAME, 'bold');
+      yPosition = addText(item.priority ? support.urgent + ' · ' + item.title : item.title, margin, yPosition);
+      doc.setFont(FONT_NAME, 'normal');
+      yPosition = addText(item.detail, margin, yPosition);
+      if (item.href) yPosition = addText('opendefender.ai' + item.href, margin, yPosition);
+      yPosition += 3;
+    }
   }
 
   // The shared practical plan is always available, even when there are no

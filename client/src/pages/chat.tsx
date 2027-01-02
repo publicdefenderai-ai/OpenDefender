@@ -8,6 +8,8 @@ import { useTranslation } from "react-i18next";
 import i18nInstance from "@/i18n";
 import { useLocation, useSearch } from "wouter";
 const ConversationalCaseGuidance = lazy(() => import("./case-guidance").then(module => ({ default: module.CaseGuidanceExperience })));
+import { supportTopics } from "@/lib/guidance-support";
+import { supportCopy } from "@/locales/guidance-support";
 import { useProgressiveReveal } from "@/hooks/use-progressive-reveal";
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -1076,6 +1078,12 @@ function ChatConversation() {
     }
     let formattedContent = buildGuidanceChatSummary(data, i18n.language, ohioIds);
     
+    const support = supportCopy(supportTopics(data.caseData), i18n.language);
+    if (support.items.length) {
+      formattedContent += `\n\n**${support.heading}**\n` +
+        support.items.map(item => `• **${item.priority ? support.urgent + " · " : ""}${item.title}** ${item.detail}${item.href ? " [opendefender.ai" + item.href + "](" + item.href + ")" : ""}`).join("\n");
+    }
+
     // Add Documents You Should Have section based on case stage
     const casePhase = knownCasePhase(data.caseData.caseStage);
     const relevantDocuments = casePhase ? getDocumentsForPhase(casePhase, 'criminal') : [];
@@ -1490,6 +1498,7 @@ function ChatConversation() {
             </AlertDialogTitle>
             <AlertDialogDescription asChild>
               <div className="space-y-3 text-left">
+                <p>{supportCopy([], i18n.language).exportNotice}</p>
                 <p>{t('exportWarning.intro', 'This document contains details about your legal situation that you provided. Please be aware:')}</p>
                 <ul className="space-y-2 text-sm">
                   <li className="flex items-start gap-2">

@@ -8,6 +8,9 @@ import { requiresOhioChargeConfirmation, ohioChargesAreCurrent, canOutputOhioPla
 import { ChargeTranslationSupplement } from "./charge-translation-supplement";
 import { fetchChargeCatalog } from "@/lib/charge-catalog";
 import { translationUnavailableNotice } from "@shared/translation-unavailable-notice";
+import { supportCopy } from "../../locales/guidance-support";
+import { supportTopics } from "../../lib/guidance-support";
+import { BrowserSupport, GuidanceSupport } from "./guidance-support";
 import React, { useState, useCallback, useEffect } from "react";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { JuryInstructionBadge } from "@/components/legal/jury-instruction-badge";
@@ -968,6 +971,7 @@ function DocumentsSection({ caseStage, guardedNavigate }: { caseStage: string; g
 
 export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, onShowPublicDefender, onShowLegalAid, onExport, onOhioVerified, guidanceMode = 'ai' }: GuidanceDashboardProps) {
   const guidance = normalizeGuidance(savedPlan);
+  const topics = React.useContext(BrowserSupport) ?? supportTopics(guidance.caseData);
   const needsOhioConfirmation = requiresOhioChargeConfirmation(guidance);
   const normalizedJurisdiction = needsOhioConfirmation ? "OH" :
     normalizeJurisdictionCode(guidance.caseData.jurisdiction).toUpperCase();
@@ -1095,7 +1099,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
         }
       }
       // Generate PDF entirely on client-side. No data sent to external servers.
-      await generateGuidancePDF(guidance, i18n.language);
+      await generateGuidancePDF(guidance, i18n.language, topics);
       // Notify parent that export has been completed
       onExport?.();
     } catch (err) {
@@ -1242,6 +1246,9 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
           
         </CardHeader>
       </Card>
+      {topics.length > 0 && <p className="text-sm print:hidden" data-testid="support-export-notice">
+        {supportCopy([], i18n.language).exportNotice}
+      </p>}
       {/* Safety flag notice — shown when server stripped dangerous content */}
       {guidance.dangerFlags && guidance.dangerFlags.length > 0 && (
         <Alert className="border-orange-300 bg-orange-50 dark:bg-orange-900/20" data-testid="banner-safety-flag">
@@ -1312,6 +1319,8 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
           </AlertDescription>
         </Alert>
       )}
+
+      <GuidanceSupport topics={topics} language={i18n.language} navigate={guardedNavigate} />
 
       {/* Practical support is intentionally separate from case-specific legal information. */}
       <Card id="practical-action-plan" tabIndex={-1} className="guidance-section guidance-practical-plan" data-testid="practical-action-plan">
@@ -2200,6 +2209,7 @@ export function GuidanceDashboard({ guidance: savedPlan, onClose, onNewSession, 
             </AlertDialogTitle>
             <AlertDialogDescription asChild>
               <div className="space-y-3 text-left">
+                {topics.length > 0 && <p>{supportCopy([], i18n.language).exportNotice}</p>}
                 <p>{t('exportWarning.intro', 'This document contains details about your legal situation that you provided. Please be aware:')}</p>
                 <ul className="space-y-2 text-sm">
                   <li className="flex items-start gap-2">

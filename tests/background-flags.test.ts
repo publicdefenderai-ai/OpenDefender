@@ -146,3 +146,11 @@ describe('extractBackgroundFlags — logging never includes the invalid value it
     expect(opsLogSpy).not.toHaveBeenCalled();
   });
 });
+
+it('drops follow-ups withdrawn in the questionnaire, retaining either caregiver category', () => {
+  const civilUrgency = {dependents:'active',immigration:'emergency',housing:'active'};
+  for (const key of ['childcare','familyCare']) {
+    expect(extractBackgroundFlags({selectedConcerns:[key], civilUrgency}).civilUrgency).toEqual({dependents:'active'});
+  }
+  expect(extractBackgroundFlags({selectedConcerns:[], civilUrgency}).civilUrgency).toBeUndefined();
+});
