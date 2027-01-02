@@ -22,8 +22,10 @@ export function supportTopics(answers: Answers): SupportTopic[] {
   const care = concerns.has("childcare") || concerns.has("familyCare");
   const agency = care && urgency?.dependents === "emergency";
   if (agency) now.push("agency");
-  if (detained && (care || answers.hasMinorChildren === true)) now.push("careWhileDetained");
-  else if (care && urgency?.dependents === "active") active.push("careGap");
+  if (detained && (care || answers.hasMinorChildren === true)) {
+    if (agency || (care && urgency?.dependents === "active")) now.push("careWhileDetained");
+    else other.push("routineDetainedCare");
+  } else if (care && urgency?.dependents === "active") active.push("careGap");
   else if (!agency && answers.hasMinorChildren === true) other.push("children");
   else if (!agency && care) other.push("dependents");
 
@@ -65,6 +67,6 @@ export function supportTopics(answers: Answers): SupportTopic[] {
 // Saved guidance does not retain all follow-ups. Never reinterpret missing
 // urgency as "routine" or reconstruct sensitive facts from narrative text.
 export function reopenedTopics(answers: Answers): SupportTopic[] {
-  const routine = new Set<SupportTopic>(["children", "dependents", "housing", "work", "detainedWork", "immigrationHelp"]);
+  const routine = new Set<SupportTopic>(["children", "dependents", "routineDetainedCare", "housing", "work", "detainedWork", "immigrationHelp"]);
   return ["savedLimit", ...supportTopics(answers).filter(key => !routine.has(key))];
 }

@@ -199,7 +199,7 @@ const topics = {
   },
 } satisfies Record<string, Topic>;
 
-export type SupportTopic = keyof typeof topics;
+export type SupportTopic = keyof typeof topics | "routineDetainedCare";
 
 export function supportCopy(keys: readonly SupportTopic[], language: string) {
   const locale = language.startsWith("es") ? "es" : language.startsWith("zh") ? "zh" : "en";
@@ -213,9 +213,11 @@ export function supportCopy(keys: readonly SupportTopic[], language: string) {
     }[locale],
     more: { en: "More topics", es: "Más temas", zh: "更多主题" }[locale],
     items: keys.map(key => {
-      const topic: Topic = topics[key];
+      const topic: Topic = key === "routineDetainedCare"
+        ? { ...topics.careWhileDetained, priority: false }
+        : topics[key];
       const [title, detail] = topic[locale];
-      const pinned = topic.priority || ["savedLimit","immigrationReview","probation","parole","both"].includes(key);
+      const pinned = topic.priority || ["savedLimit","immigrationReview","probation","parole","both","supervision"].includes(key);
       return { key, title, detail, href: topic.href, priority: topic.priority, pinned };
     }),
   };

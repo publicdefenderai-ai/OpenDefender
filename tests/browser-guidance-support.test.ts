@@ -81,12 +81,28 @@ it('preserves separate care, agency, supervision and plea questions even with fo
 it('distinguishes detention from routine arrangements and limits restored topics', () => {
   const answers = {custodyStatus:'detained', hasMinorChildren:true, selectedConcerns:[...concerns, 'transportation','personalHealth']};
   const topics = supportTopics(answers);
-  expect(topics).toContain('careWhileDetained');
+  expect(topics).toContain('routineDetainedCare');
   expect(topics).toContain('detainedWork');
   expect(topics).toContain('detainedTransport');
   expect(topics).toContain('detainedHealth');
-  expect(supportTopics({custodyStatus:'detained',hasMinorChildren:true})).toEqual(['careWhileDetained']);
+  expect(supportTopics({custodyStatus:'detained',hasMinorChildren:true})).toEqual(['routineDetainedCare']);
   expect(reopenedTopics({selectedConcerns:concerns})).toEqual(['savedLimit']);
   expect(supportTopics({citizenshipStatus:'non_citizen',priorConvictions:true,supervisionStatus:'both',hasProfessionalLicense:true}))
     .toEqual(['both','immigrationReview','prior','license']);
+});
+
+it('requires a current care gap or agency answer for urgent detention care', () => {
+  const base = { custodyStatus: 'detained', hasMinorChildren: true, selectedConcerns: ['familyCare'] };
+  for (const language of ['en','es','zh']) {
+    for (const dependents of ['none','active','emergency',undefined] as const) {
+      const keys = supportTopics({...base, civilUrgency: {dependents}});
+      const items = supportCopy(keys, language).items;
+      const care = items.filter(item => item.key !== 'agency');
+      expect(care).toHaveLength(1);
+      expect(care[0].priority).toBe(dependents === 'active' || dependents === 'emergency');
+    }
+    expect(supportCopy(['supervision'], language).items[0]).toMatchObject({pinned:true});
+  }
+  expect(supportTopics({...base, selectedConcerns: [], civilUrgency:{dependents:'active'}})).toEqual(['routineDetainedCare']);
+  expect(reopenedTopics(base)).toEqual(['savedLimit']);
 });
